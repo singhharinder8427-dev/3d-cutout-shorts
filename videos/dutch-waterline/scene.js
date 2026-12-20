@@ -27,10 +27,10 @@ const clamp01 = (u) => Math.min(1, Math.max(0, u));
 const K = (pos, look, fov = 58) => ({ pos, look, fov });
 /** Aim the lens so `head` sits `frac` of the frame height from the top (0.35 = above the caption band), from `pos` at `fov`. */
 const KH = (pos, head, frac, fov = 56) => { const d = Math.hypot(head[0] - pos[0], head[2] - pos[2]), vis = 2 * d * Math.tan((fov * Math.PI) / 360); return K(pos, [head[0], head[1] - (0.5 - frac) * vis, head[2]], fov); };
-function cam(w, keys, { wobble = 0.1, seed = 1 } = {}) {
+function cam(w, keys, { wobble = 0.1, seed = 1, stretch = true } = {}) {
   const d = (a, b) => Math.hypot(a.pos[0] - b.pos[0], a.pos[1] - b.pos[1], a.pos[2] - b.pos[2]), n = keys.length, VMAX = 26;
-  if (n > 2) keys[1][0] = Math.max(keys[1][0], keys[0][0] + d(keys[0][1], keys[1][1]) / VMAX);
-  if (n > 3) { const need = d(keys[n - 2][1], keys[n - 1][1]) / VMAX, t = keys[n - 1][0] - need; if (keys[n - 2][0] > t) keys[n - 2][0] = Math.max(t, keys[n - 3][0] + 0.05); }
+  if (stretch && n > 2) keys[1][0] = Math.max(keys[1][0], keys[0][0] + d(keys[0][1], keys[1][1]) / VMAX);
+  if (stretch && n > 3) { const need = d(keys[n - 2][1], keys[n - 1][1]) / VMAX, t = keys[n - 1][0] - need; if (keys[n - 2][0] > t) keys[n - 2][0] = Math.max(t, keys[n - 3][0] + 0.05); }
   w.cameraFn = keyedCamera(keys.map(([t, k, e]) => ({ t, ...k, ...(e ? { ease: e } : {}) })), { wobble, seed }); }
 /** A card with [t, pose, expr, marks?] keys (shot-local), feet planted (no rock, no bob), optional lip sync on chapter words. */
 function person(w, look, pos, { keys = [[0, 'stand', 'neutral', TC]], speak, from = 0, name, behind = false } = {}) {
@@ -321,8 +321,8 @@ function b13(s) {
   const tb = toyBoat(); g.hold(tb, { hand: 'lift' }); w.onUpdate((t) => { g.group.position.y = -0.2; g.motion.lean = 0.1 * sm(tK, tK + 0.5, t); });
   keeper(w, [0.2, MAP.crest, MAP.keeper[1]], [[0, 'hips', 'smug', TR], [len - 1.4, 'raise', 'smug', TR]]);
   const GH13 = [30.06, 1.25, -1], A = KH([28.72, 1.5, 3.6], GH13, 0.38, 50);
-  cam(w, [[0, EXIT[11]], [0.5, A, 'out'], [tK - 0.55, KH(add3(A.pos, [-0.4, 0.1, 0.4]), GH13, 0.38, 52), 'linear'], [tK + 0.05, KH([28.88, 1.4, 3.0], GH13, 0.38, 46)], [tHand - 0.55, KH([29.05, 1.4, 2.6], GH13, 0.38, 44), 'linear'], [len, K([5.2, 2.0, -0.4], [0, 1.9, -3.9], 56), 'linear']]);
-  story(w, s, { keys: [192, 198], focus: [{ name: 'general', obj: () => g.group, words: [192], dt: 0.2, minArea: 0.03 }], asserts: [levelOk(api)] });
+  cam(w, [[0, EXIT[11]], [0.5, A, 'out'], [tK - 0.55, KH(add3(A.pos, [-0.4, 0.1, 0.4]), GH13, 0.38, 52), 'linear'], [tK + 0.05, KH([28.88, 1.4, 3.0], GH13, 0.38, 46)], [tHand - 0.5, KH([29.05, 1.4, 2.6], GH13, 0.38, 44), 'linear'], [tHand + 0.05, KH([29.3, 1.4, 2.2], GH13, 0.38, 42)], [tHand + 0.3, KH([29.32, 1.4, 2.18], GH13, 0.38, 42), 'linear'], [len, K([5.2, 2.0, -0.4], [0, 1.9, -3.9], 56), 'linear']], { stretch: false });
+  story(w, s, { keys: [192, 198], focus: [{ name: 'general', obj: () => g.group, words: [192], dt: 0.2, minArea: 0.03 }, { name: 'general holds the toy boat on the last word', obj: () => g.group, words: [198], dt: 0.2, minArea: 0.03 }], asserts: [levelOk(api)] });
   lightShot(w, [19.56, 0], 40, null);
   animate(w); return w;
 }
