@@ -9,19 +9,19 @@ import {
   normalTex, paintedTexture, plant, realTree, rng, roundedBox, woodTexture,
 } from 'cutout';
 
-const TAU = Math.PI * 2;
+export const TAU = Math.PI * 2;
 /** roundedBox at its true size: the kit's bevel grows 0.9·r past w and h on every side, so shrink first (corner r clamped). */
-const rbox = (w, h, d, r = 0.05) => { r = Math.max(0.005, Math.min(r, w / 3.8, h / 3.8, d / 2 - 0.002)); return roundedBox(w - 1.8 * r, h - 1.8 * r, d, r); };
+export const rbox = (w, h, d, r = 0.05) => { r = Math.max(0.005, Math.min(r, w / 3.8, h / 3.8, d / 2 - 0.002)); return roundedBox(w - 1.8 * r, h - 1.8 * r, d, r); };
 export const V = (x, y, z) => new THREE.Vector3(x, y, z);
-const SD = (color, o = {}) => new THREE.MeshStandardMaterial({ color, roughness: 0.85, metalness: 0, ...o });
+export const SD = (color, o = {}) => new THREE.MeshStandardMaterial({ color, roughness: 0.85, metalness: 0, ...o });
 export const M = (geo, mat, cast = true, recv = true) => { const m = new THREE.Mesh(geo, mat); m.castShadow = cast; m.receiveShadow = recv; return m; };
-const box = (w, h, d, x = 0, y = 0, z = 0) => new THREE.BoxGeometry(w, h, d).translate(x, y, z);
-const rgb = (h) => { const c = new THREE.Color(h); return [c.r * 255, c.g * 255, c.b * 255]; };
-const lerp3 = (a, b, k) => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k];
-const hash = (a, b) => { const s = Math.sin(a * 127.1 + b * 311.7) * 43758.5453; return s - Math.floor(s); };
+export const box = (w, h, d, x = 0, y = 0, z = 0) => new THREE.BoxGeometry(w, h, d).translate(x, y, z);
+export const rgb = (h) => { const c = new THREE.Color(h); return [c.r * 255, c.g * 255, c.b * 255]; };
+export const lerp3 = (a, b, k) => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k];
+export const hash = (a, b) => { const s = Math.sin(a * 127.1 + b * 311.7) * 43758.5453; return s - Math.floor(s); };
 export const smooth = (a, b, x) => { const u = Math.min(1, Math.max(0, (x - a) / (b - a))); return u * u * (3 - 2 * u); };
-const woodM = (hex, rep = [1, 1]) => { const t = woodTexture().clone(); t.needsUpdate = true; t.repeat.set(...rep); return SD(hex, { map: t, roughness: 0.9 }); };
-const tube = (pts, r, mat, seg = 16) => M(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map((p) => V(...p))), seg, r, 8), mat);
+export const woodM = (hex, rep = [1, 1]) => { const t = woodTexture().clone(); t.needsUpdate = true; t.repeat.set(...rep); return SD(hex, { map: t, roughness: 0.9 }); };
+export const tube = (pts, r, mat, seg = 16) => M(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map((p) => V(...p))), seg, r, 8), mat);
 
 // ================================================================ the valley map (shared by every beat)
 export const MAP = {
@@ -48,7 +48,7 @@ export function gy(x, z) {
 export const P = (x, z, dy = 0) => [x, gy(x, z) + dy, z];
 
 // ================================================================ textures
-const savannaTex = () => colorTex('ce-savanna', 512, 512, (u, v, x, y) => {
+export const savannaTex = () => colorTex('ce-savanna', 512, 512, (u, v, x, y) => {
   const n = fbm(u * 7, v * 7, 31, 4), m = fbm(u * 36, v * 36, 41, 2), blade = hash(x, Math.floor(y / 3)) > 0.58 ? 1 : 0;
   let c = lerp3(rgb('#b89a52'), rgb('#dcc078'), n); c = lerp3(c, rgb('#8a7a3a'), 0.38 * blade * m);
   if (fbm(u * 3, v * 3, 47, 2) > 0.62) c = lerp3(c, rgb('#9a7a52'), 0.5);          // bare earth patches
@@ -61,12 +61,12 @@ const mudTex = () => colorTex('ce-mud', 256, 256, (u, v, x, y) => { const row = 
 const thatchTex = () => colorTex('ce-thatch', 256, 256, (u, v, x) => { const s = 0.75 + 0.25 * Math.sin(x * 1.7 + fbm(u * 6, v * 30, 81, 2) * 6); return lerp3(rgb('#8a6a32'), rgb('#d8b866'), fbm(u * 4, v * 40, 82, 3)).map((k) => k * s); });
 const tinTex = () => colorTex('ce-tin', 256, 256, (u, v) => { const r = 0.8 + 0.2 * Math.cos(u * TAU * 12); return lerp3(rgb('#8a9098'), rgb('#c4c8cc'), fbm(u * 5, v * 5, 91, 3)).map((k) => k * r * (fbm(u * 3, v * 3, 92, 2) > 0.6 ? 0.85 : 1)); });
 const canvasTex = () => colorTex('ce-canvas', 256, 256, (u, v, x, y) => { const w = (x + y) % 3 ? 1 : 0.94; return lerp3(rgb('#a89a6a'), rgb('#cfc08a'), fbm(u * 12, v * 12, 101, 3)).map((k) => k * w); });
-const coatTex = (key, base, spot, seed) => paintedTexture(`ce-coat-${key}`, 512, 256, (ctx, w, h) => {
+export const coatTex = (key, base, spot, seed) => paintedTexture(`ce-coat-${key}`, 512, 256, (ctx, w, h) => {
   ctx.fillStyle = base; ctx.fillRect(0, 0, w, h); const R = rng(seed);
   if (spot) { ctx.fillStyle = spot; for (let i = 0; i < 9; i++) { ctx.beginPath(); const cx = R() * w, cy = R() * h, r = 30 + R() * 60; for (let k = 0; k <= 18; k++) { const a = (k / 18) * TAU, rr = r * (0.7 + 0.5 * R()); k ? ctx.lineTo(cx + Math.cos(a) * rr * 1.4, cy + Math.sin(a) * rr) : ctx.moveTo(cx + Math.cos(a) * rr * 1.4, cy + Math.sin(a) * rr); } ctx.closePath(); ctx.fill(); } }
   const img = ctx.getImageData(0, 0, w, h), d = img.data; for (let i = 0; i < d.length; i += 4) { const k = 0.93 + 0.07 * hash(i, seed); d[i] *= k; d[i + 1] *= k; d[i + 2] *= k; } ctx.putImageData(img, 0, 0);
 });
-const furTex = (key, base, dark) => colorTex(`ce-fur-${key}`, 256, 256, (u, v, x, y) => { const s = 0.88 + 0.12 * Math.sin(y * 0.9 + fbm(u * 8, v * 8, 111, 2) * 5); return lerp3(rgb(dark), rgb(base), 0.55 + 0.45 * fbm(u * 6, v * 6, 112, 3)).map((k) => k * s); });
+export const furTex = (key, base, dark) => colorTex(`ce-fur-${key}`, 256, 256, (u, v, x, y) => { const s = 0.88 + 0.12 * Math.sin(y * 0.9 + fbm(u * 8, v * 8, 111, 2) * 5); return lerp3(rgb(dark), rgb(base), 0.55 + 0.45 * fbm(u * 6, v * 6, 112, 3)).map((k) => k * s); });
 /** Big painted eye on a cow's rump: rough white disc, ink outline, black pupil looking slightly up, a glint and paint drips. */
 const paintedEyeTex = () => paintedTexture('ce-painted-eye', 256, 320, (ctx, w, h) => {
   ctx.clearRect(0, 0, w, h); const cx = w / 2, cy = 128, R = rng(9);
@@ -378,7 +378,7 @@ export function dustPuff(color = '#d8c09a') {
 //   face({ lids, brow, pupil:[x,y], mouth, ears })   cartoon face state
 //   tail(a)                 tail swing angle
 //   stride(amp, period)     ground speed (m/s) that matches a walk with this amp and period (no foot sliding)
-function quadruped({ len = 1.6, hip = 0.8, wid = 0.5, upper = 0.42, lower = 0.4, legR = 0.07, body, coat, belly, hoof = '#2a2420', head, tailLen = 0.7, tuft = '#2a1e14', tailRest = -0.25, name = 'animal' }) {
+export function quadruped({ len = 1.6, hip = 0.8, wid = 0.5, upper = 0.42, lower = 0.4, legR = 0.07, body, coat, belly, hoof = '#2a2420', head, tailLen = 0.7, tuft = '#2a1e14', tailRest = -0.25, name = 'animal' }) {
   const g = new THREE.Group(); g.name = name;
   const root = new THREE.Group(); g.add(root);                 // body root at hip height (moves with crouch and bob)
   const torso = new THREE.Group(); root.add(torso); body(torso);
@@ -433,7 +433,7 @@ function quadruped({ len = 1.6, hip = 0.8, wid = 0.5, upper = 0.42, lower = 0.4,
   return g;
 }
 /** Cartoon eyes on a head: white ellipsoids, black pupils, glints, lids in `lidColor`, thick brows. Returns a face(state) setter. */
-function cartoonEyes(hd, { at = [0.2, 0.1], sep = 0.11, r = 0.065, lidColor = '#ffffff', fwd = 0.35, mouth } = {}) {
+export function cartoonEyes(hd, { at = [0.2, 0.1], sep = 0.11, r = 0.065, lidColor = '#ffffff', fwd = 0.35, mouth } = {}) {
   const white = new THREE.MeshLambertMaterial({ color: '#ffffff', emissive: '#ffffff', emissiveIntensity: 0.2 }), ink = SD('#111111', { roughness: 0.3 }), lid = SD(lidColor);
   const eyes = [];
   for (const s of [1, -1]) {
