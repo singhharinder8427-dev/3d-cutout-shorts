@@ -12,10 +12,10 @@ import WORDS from './words.js';
 // ---------------------------------------------------------------- cast (costume pack)
 const CAST = {
   keeper: { id: 'dw-keeper', body: '#e9e1cc', pattern: ['suspenders', 'collar'], accent: '#6a4a2a', hat: 'cap', hatColor: '#3a3a40', hair: 'part', hairColor: '#6a4a2a', skin: '#d9a37a', beard: 'goatee' },
-  general: { id: 'dw-general', body: '#2a4a9a', pattern: ['sash', 'epaulettes', 'medals'], accent: '#c8302a', hat: 'pirate', hatColor: '#1c1c24', hatBand: '#e8e0c8', accentHat: '#f4f4f4', mustache: 'handlebar', hairColor: '#3a2a1a', skin: '#f0c8a8' },
-  soldier: { id: 'dw-soldier', body: '#2a4a9a', pattern: ['belt', 'collar'], accent: '#e8e0c8', hat: 'pirate', hatColor: '#1c1c24', hatBand: '#e8e0c8', hairColor: '#4a3020', skin: '#e2b894' },
-  soldier2: { id: 'dw-soldier2', body: '#2a4a9a', pattern: ['belt', 'collar', 'buttons'], accent: '#e8e0c8', hat: 'pirate', hatColor: '#1c1c24', hatBand: '#e8e0c8', mustache: 'chevron', hairColor: '#2a1a10', skin: '#d6a47c' },
-  soldier3: { id: 'dw-soldier3', body: '#2a4a9a', pattern: ['belt', 'collar'], accent: '#e8e0c8', hat: 'pirate', hatColor: '#1c1c24', hatBand: '#e8e0c8', hairColor: '#8a6a3a', skin: '#efc9a6', beard: 'goatee' },
+  general: { id: 'dw-general', body: '#2a4a9a', pattern: ['sash', 'epaulettes', 'medals'], accent: '#c8302a', hat: 'pirate', skull: false, hatColor: '#1c1c24', hatBand: '#e8e0c8', mustache: 'handlebar', hairColor: '#3a2a1a', skin: '#f0c8a8' },
+  soldier: { id: 'dw-soldier', body: '#2a4a9a', pattern: ['belt', 'collar'], accent: '#e8e0c8', hat: 'pirate', skull: false, feather: false, hatColor: '#1c1c24', hatBand: '#e8e0c8', hairColor: '#4a3020', skin: '#e2b894' },
+  soldier2: { id: 'dw-soldier2', body: '#2a4a9a', pattern: ['belt', 'collar', 'buttons'], accent: '#e8e0c8', hat: 'pirate', skull: false, feather: false, hatColor: '#1c1c24', hatBand: '#e8e0c8', mustache: 'chevron', hairColor: '#2a1a10', skin: '#d6a47c' },
+  soldier3: { id: 'dw-soldier3', body: '#2a4a9a', pattern: ['belt', 'collar'], accent: '#e8e0c8', hat: 'pirate', skull: false, feather: false, hatColor: '#1c1c24', hatBand: '#e8e0c8', hairColor: '#8a6a3a', skin: '#efc9a6', beard: 'goatee' },
 };
 const SOLDIERS = [CAST.soldier, CAST.soldier2, CAST.soldier3];
 const TL = { turn: -0.45 }, TR = { turn: 0.45 }, TC = { turn: 0 };
@@ -67,8 +67,10 @@ function polderAt(w, s, { seed = 1 } = {}) {
   // the plug crumbles on "drowned"; the breach jet and the flood follow
   w.onUpdate((t) => {
     const T = tc(t), br = sm(TB - 0.05, TB + 0.45, T);
-    api.plug.visible = br < 0.98; api.plug.scale.set(1, 1 - br, 1 - 0.3 * br); api.plug.position.y = -0.4 * br; api.plug.rotation.z = 0.15 * br;
-    api.jetBreach.set(sm(TB, TB + 0.4, T));
+    api.debris(T, [0.42, 1.22, TB + 0.05]); const shake = [0.42, 1.22].reduce((m, t0) => Math.max(m, Math.exp(-(T - t0) * 9) * (T > t0 ? 1 : 0)), 0) * 0.08;
+    api.plug.position.x = shake * Math.sin(T * 60); api.plug.rotation.z = 0.15 * br + shake * 0.5 * Math.sin(T * 47);
+    api.plug.visible = br < 0.98; api.plug.scale.set(1, 1 - br, 1 - 0.3 * br); api.plug.position.y = -0.4 * br;
+    api.jetBreach.set(Math.max(0.12 * sm(1.1, 1.3, T), sm(TB, TB + 0.4, T)));
     api.level(sm(TB, TB + 4.6, T) * 1.0, 0.5 * sm(TB, 11.5, T));
     api.gate.userData.open(sm(TOPEN, TOPEN + 1.4, T)); api.jetGate.set(sm(TOPEN, TOPEN + 1.0, T));
     api.gate2.userData.open(sm(TOPEN2, TOPEN2 + 1.2, T)); api.jetGate2.set(sm(TOPEN2, TOPEN2 + 0.9, T));
@@ -111,8 +113,8 @@ function b1(s) {
   const w = new World(), api = polderAt(w, s), tB = at(4);
   const kp = MAP.keeper;
   keeper(w, [0.2, MAP.crest, kp[1]], [[0, 'raise', 'smug', TR], [0.42, 'push', 'smug', TR], [0.85, 'raise', 'neutral', TR], [1.22, 'push', 'smug', TR], [1.5, 'raise', 'neutral', TR], [tB - 0.2, 'heave', 'smug', TR], [tB + 0.08, 'push', 'smug', TR], [tB + 0.7, 'hips', 'smug', TL]]);
-  const A = K([6.6, 2.3, 1.2], [0, 1.9, -3.9], 56);
-  cam(w, [[0, A], [0.9, K([5.4, 2.2, 0.2], [0.4, 1.8, -4.0], 54), 'linear'], [tB + 0.1, K([4.0, 2.0, -1.0], [0.2, 1.5, -4.5], 52)], [tB + 1.3, K([9, 1.6, -6], [24, 0.9, -4], 62)], [at(14) - 0.25, K([14, 4.8, -4], [34, 0.5, -1], 66), 'linear'], [len, EXIT[0], 'in']]);
+  const A = K([5.2, 2.0, -0.4], [0, 1.9, -3.9], 56);
+  cam(w, [[0, K([8.2, 2.9, 2.6], [0.6, 1.9, -3.7], 60)], [0.9, K([4.4, 2.0, -1.0], [0.4, 1.8, -4.1], 52), 'linear'], [tB + 0.1, K([3.6, 2.0, -1.6], [0.2, 1.6, -4.5], 50)], [tB + 1.7, K([7.5, 3.4, -0.5], [20, 0.3, -5], 64)], [at(14) - 0.9, K([13, 6.5, -1], [36, 0.2, -3], 68), 'linear'], [len, EXIT[0], 'in']]);
   lightShot(w, [6, -3], 22, A);
   animate(w); return w;
 }
@@ -125,7 +127,7 @@ function b2(s) {
   for (let i = 0; i < 8; i++) { const c = w.addCard(new Card(SOLDIERS[i % 3], { pose: 'walk', expr: 'shout', marks: TC, name: `col${i}` })); c.motion.rock = 0; c.motion.bob = 0; const z = -6 + (i % 4) * 3.2, row = Math.floor(i / 4); march(w, c, [66 - row * 1.4 + (i % 2) * 0.5, z], [58.6 - row * 1.4, z + 0.2 * (i % 2)], 0.15, tS + 2.6, { expr: 'shout' }); const m = musket(); c.hold(m, { hand: 'push' }); }
   const fb = flagStaff(); const fl = person(w, CAST.soldier, [62.5, 0, 1.6], { keys: [[0, 'push', 'shout', TL]] }); fl.hold(fb, { hand: 'push' }); march(w, fl, [66, 1.6], [58.8, 1.6], 0.15, tS + 2.6);
   const kp = keeper(w, [0.6, MAP.crest, MAP.gate[1] + 1.9], [[0, 'stand', 'smug', TR], [tO - 0.35, 'push', 'smug', TR], [tO + 1.7, 'hips', 'smug', TR]]);
-  const G = K([9.5, 2.2, 12.4], [0.3, 1.8, 7.4], 58), GA = K([8, 1.4, 11.5], [4.2, 0.55, 8.6], 52);
+  const G = K([9.5, 2.2, 12.4], [0.3, 1.8, 7.4], 58), GA = K([11.4, 1.4, 12.4], [7.2, 0.55, 9.4], 52);
   cam(w, [[0, EXIT[0]], [0.5, K([40, 1.4, 2], [60, 1.3, -3], 64), 'out'], [tS + 0.3, K([42, 1.5, 2.4], [60, 1.3, -2.4], 62), 'linear'], [tS + 1.7, K([26, 2.0, 10], [4, 1.6, 8], 70)], [tO - 0.1, G], [tO + 1.9, K(add3(G.pos, [-0.4, -0.5, -0.7]), G.look, 56), 'linear'], [tH - 0.5, GA], [len - 0.4, K(add3(GA.pos, [-0.2, 0, -0.2]), GA.look, 50), 'linear'], [len, EXIT[1], 'in']]);
   lightShot(w, [10, 3], 26, G);
   animate(w); return w;
@@ -134,12 +136,12 @@ function b2(s) {
 function b3(s) {
   const len = s.to - s.from, at = (i) => wordAt(WORDS, s, i);
   const w = new World(), api = polderAt(w, s);
-  const h = put(w, horse({ seed: 1 }), GEN, Math.PI + 0.3, 0.86), tJ = at(40), tH = at(41), tS = at(43);
+  const h = put(w, horse({ seed: 1 }), GEN, Math.PI / 2 + 0.15, 0.86), tJ = at(40), tH = at(41), tS = at(43);
   w.onUpdate((t) => { h.userData.gait(0, 0, 0); h.userData.look(0.2 * sm(tJ, tJ + 0.4, t), -0.05); h.userData.face({ lids: blinkAt(t, 1) ? 1 : 0.15 }); h.userData.tail(0.3 * Math.sin(t * 2.2)); });
   const g = person(w, CAST.general, [GEN[0], 0.62, GEN[1] - 0.05], { behind: true, keys: [[0, 'hips', 'smug', TL], [tJ - 0.1, 'stunned', 'surprised', TL], [tH, 'stunned', 'stunned', TL]] });
   w.onUpdate((t) => { g.motion.lean = 0.35 * sm(tJ, tH + 0.2, t); g.group.position.y = 0.62 - 0.12 * sm(tJ, tS, t); });
-  const A = K([49.5, 1.5, 4.2], [56.2, 1.8, 0.4], 54);
-  cam(w, [[0, EXIT[1]], [0.4, A, 'out'], [tJ - 0.2, K(add3(A.pos, [0.3, 0, -0.2]), A.look, 52), 'linear'], [tS + 0.05, EXIT[2]], [len, K(add3(EXIT[2].pos, [0.05, 0, -0.03]), EXIT[2].look, 47), 'linear']]);
+  const A = K([51.4, 1.5, 6.3], [56.4, 1.4, 0.3], 56);
+  cam(w, [[0, EXIT[1]], [0.4, A, 'out'], [tJ - 0.2, K(add3(A.pos, [0.3, 0, -0.2]), A.look, 54), 'linear'], [tS + 0.05, EXIT[2]], [len, K(add3(EXIT[2].pos, [0.05, 0, -0.03]), EXIT[2].look, 47), 'linear']]);
   lightShot(w, [55, 1], 14, A);
   animate(w); return w;
 }
@@ -147,7 +149,7 @@ function b3(s) {
 function b4(s) {
   const len = s.to - s.from, at = (i) => wordAt(WORDS, s, i);
   const w = new World(), api = polderAt(w, s);
-  const h = put(w, horse({ seed: 1 }), GEN, Math.PI + 0.3, 0.86); w.onUpdate((t) => { h.userData.gait(0, 0, 0); h.userData.look(0.1, -0.05); h.userData.face({ lids: 0.2 }); h.userData.tail(0.3 * Math.sin(t * 2.2)); });
+  const h = put(w, horse({ seed: 1 }), GEN, Math.PI / 2 + 0.15, 0.86); w.onUpdate((t) => { h.userData.gait(0, 0, 0); h.userData.look(0.1, -0.05); h.userData.face({ lids: 0.2 }); h.userData.tail(0.3 * Math.sin(t * 2.2)); });
   const tM = at(46), tP = at(54);
   const g = person(w, CAST.general, [GEN[0], 0.62, GEN[1] - 0.05], { behind: true, from: s.from, speak: { words: [44, 54], open: 'shout', closed: 'laugh', stress: { 46: 'laugh', 54: 'laugh', 49: 'shout' } },
     keys: [[0, 'stunned', 'laugh', TL], [tM - 0.2, 'point', 'laugh', TL], [tP - 0.15, 'point', 'shout', TL]] });
@@ -182,7 +184,7 @@ function b6(s) {
 function b7(s) {
   const len = s.to - s.from, at = (i) => wordAt(WORDS, s, i);
   const w = new World(), api = polderAt(w, s), tB = at(84), tD = at(90);
-  const h = put(w, horse({ seed: 1 }), GEN, Math.PI + 0.3, 0.86); w.onUpdate((t) => { h.userData.gait(0, 0, 0); h.userData.look(0.1, 0.0); h.userData.face({ lids: 0.2 }); h.userData.tail(0.3 * Math.sin(t * 2.2)); });
+  const h = put(w, horse({ seed: 1 }), GEN, Math.PI / 2 + 0.15, 0.86); w.onUpdate((t) => { h.userData.gait(0, 0, 0); h.userData.look(0.1, 0.0); h.userData.face({ lids: 0.2 }); h.userData.tail(0.3 * Math.sin(t * 2.2)); });
   const g = person(w, CAST.general, [GEN[0], 0.62, GEN[1] - 0.05], { behind: true, from: s.from, speak: { words: [88, 96], open: 'shout', closed: 'smug', stress: { 90: 'laugh', 96: 'laugh' } },
     keys: [[0, 'lean', 'smug', TL], [tB - 0.5, 'lift', 'smug', TL], [tD - 0.1, 'point', 'laugh', TL], [at(96), 'hips', 'laugh', TL]] });
   const tb = toyBoat(); let held = true; g.hold(tb, { hand: 'lift' });
@@ -195,13 +197,13 @@ function b7(s) {
   });
   const A = K([52, 1.2, 4.6], [56.2, 1.2, 0.6], 56), boatP = (t) => { const u = clamp01((t - at(84)) / (len - at(84))), k = sm(0, 1, u); return [lerp(p0.x, 40, k), lerp(p0.z, 4, k)]; };
   const f = (t, dx, dy, dz) => { const [x, z] = boatP(t); return K([x + dx, dy, z + dz], [x - 3, 0.7, z - 0.6], 54); };
-  cam(w, [[0, EXIT[5]], [0.4, A, 'out'], [tB - 0.2, K(add3(A.pos, [0.2, 0, -0.1]), A.look, 52), 'linear'], [tD + 0.3, f(tD + 0.3, 3.2, 0.8, 2.4)], [len - 0.45, f(len - 0.45, 4.2, 1.6, 3.0), 'linear'], [len, EXIT[6], 'in']]);
+  cam(w, [[0, EXIT[5]], [0.4, A, 'out'], [tB - 0.2, K(add3(A.pos, [0.2, 0, -0.1]), A.look, 52), 'linear'], [tD + 0.3, K([51.4, 1.5, 3.2], [56.2, 1.7, 0.4], 48)], [len - 1.3, K([51.2, 1.5, 3.1], [56.2, 1.7, 0.4], 47), 'linear'], [len - 0.4, f(len - 0.4, 3.4, 1.4, 2.8)], [len, EXIT[6], 'in']]);
   lightShot(w, [50, 2], 20, A);
   animate(w); return w;
 }
 // ---- the army (shared by beats 8-13): ranks at the shore step into the water together on "marches ... same second" and bog down
 const RANKS = [];
-for (let r = 0; r < 3; r++) for (let c = 0; c < 6; c++) RANKS.push({ r, c, x: SHORE + r * 1.5, z: -7.5 + c * 3 + (r % 2) * 1.3, look: SOLDIERS[(r + c) % 3] });
+for (let r = 0; r < 2; r++) for (let c = 0; c < 7; c++) RANKS.push({ r, c, x: SHORE + r * 2.4, z: -9 + c * 2.7 + r * 1.35, look: SOLDIERS[(r + c) % 3] });
 function army(w, s, { visible = true } = {}) {
   const at = (i) => wordAt(WORDS, s, i), tM = at(104), tSame = at(111), tF = at(144), tBog = at(121), out = [];
   RANKS.forEach((q, i) => {
@@ -210,9 +212,9 @@ function army(w, s, { visible = true } = {}) {
     // step in together from tM: 5 steps of 0.62 m west, then each soldier bogs (staggered) and freezes mid-step on "freezes"
     const x1 = q.x - 3.1, tEnd = tSame + 0.5, T = 0.34, steps = 5, t0 = tM + 0.05 * (q.c % 2);
     w.onUpdate((t) => {
-      const k = Math.floor((t - t0) / T), f = (t - t0) / T - k, walking = t > t0 && k < steps && t < tF, stuck = t >= tBog + (i % 5) * 0.1;
+      const k = Math.floor((t - t0) / T), f = (t - t0) / T - k, walking = t > t0 && k < steps && t < tF, stuck = t >= tBog + (i % 7) * 0.1;
       const n = t <= t0 ? 0 : Math.min(steps, k + (walking ? sm(0.15, 0.85, f) : 0)), x = lerp(q.x, x1, clamp01(n / steps));
-      const sink = stuck ? -0.18 * sm(tBog + (i % 5) * 0.1, tBog + 0.9, t) : 0;
+      const sink = stuck ? -0.18 * sm(tBog + (i % 7) * 0.1, tBog + 0.9, t) : 0;
       c.group.position.set(x, sink, q.z); c.pivot.scale.x = walking && k % 2 ? -1 : 1;
       const worried = t > tBog;
       c.set(walking && !stuck ? 'walk' : stuck && t < tF ? 'walk' : 'stand', worried ? 'worried' : 'shout', worried ? { turn: 0, sweat: 1 } : TC);
@@ -234,7 +236,7 @@ function b8(s) {
 function b9(s) {
   const len = s.to - s.from, at = (i) => wordAt(WORDS, s, i), tSink = at(114), tBog = at(121), tScr = at(126);
   const w = new World(), api = polderAt(w, s); army(w, s);
-  const hs = [put(w, horse({ seed: 2, coat: '#6a4028' }), [52.6, 1.2], Math.PI + 0.2, 0.86), put(w, horse({ seed: 3, coat: '#2a2220', blaze: false }), [54.4, -3.8], Math.PI - 0.3, 0.86)];
+  const hs = [put(w, horse({ seed: 2, coat: '#9a5a30' }), [52.6, 1.2], Math.PI + 0.2, 0.86), put(w, horse({ seed: 3, coat: '#5a3a28', dark: '#3a2418', blaze: false }), [54.4, -3.8], Math.PI - 0.3, 0.86)];
   hs.forEach((h, i) => w.onUpdate((t) => { const k = sm(tSink - 0.1 + 0.2 * i, tSink + 0.7 + 0.2 * i, t); h.position.y = -0.62 * k; h.userData.gait(0.5 * Math.sin(t * 9) * (1 - k), 0.3 * (1 - k * 0.6), 0.4); h.userData.look(0, 0.35 * Math.sin(t * 7) * k); h.userData.face({ lids: 0, brow: -0.6, pupil: [0, 0.3] }); h.userData.root.rotation.z = 0.28 * Math.sin(Math.PI * k) - 0.1 * k; h.userData.tail(0.9); }));
   const rider = person(w, CAST.general, [52.6, 0.62, 1.15], { behind: true, keys: [[0, 'stunned', 'surprised', TL], [tSink, 'cheer', 'shout', TL]] }); w.onUpdate((t) => { rider.group.position.y = 0.62 - 0.55 * sm(tSink, tSink + 0.8, t); });
   const c1 = cannon(); c1.position.set(51.4, 0, -3.2); c1.rotation.y = Math.PI; w.scene.add(c1); w.onUpdate((t) => { const k = sm(tBog - 0.1, tBog + 0.9, t); c1.userData.sink(k); c1.userData.roll(Math.max(0, 5 * (1 - k)) * 0 + (1 - k) * (t - at(104)) * 1.8); c1.position.x = lerp(55, 51.4, sm(at(104), tBog, t)); });
@@ -251,9 +253,9 @@ function b10(s) {
   const len = s.to - s.from, at = (i) => wordAt(WORDS, s, i), tD = at(138), tF = at(144);
   const w = new World(), api = polderAt(w, s); army(w, s);
   keeper(w, [0.4, MAP.crest, MAP.gate[1] + 1.9], [[0, 'hips', 'smug', TR], [tD - 0.3, 'point', 'smug', TR]]);
-  const hs = put(w, horse({ seed: 3, coat: '#2a2220', blaze: false }), [54.4, -3.8], Math.PI - 0.3, 0.86); hs.position.y = -0.62; hs.userData.gait(0, 0, 0); hs.userData.face({ lids: 0, brow: -0.6 });
+  const hs = put(w, horse({ seed: 3, coat: '#5a3a28', dark: '#3a2418', blaze: false }), [54.4, -3.8], Math.PI - 0.3, 0.86); hs.position.y = -0.62; hs.userData.gait(0, 0, 0); hs.userData.face({ lids: 0, brow: -0.6 });
   const c1 = cannon(); c1.position.set(51.4, 0, -3.2); c1.rotation.y = Math.PI; c1.userData.sink(1); w.scene.add(c1);
-  const GA = K([8, 1.4, 11.5], [4.2, 0.55, 8.6], 52);
+  const GA = K([11.4, 1.4, 12.4], [7.2, 0.55, 9.4], 52);
   cam(w, [[0, EXIT[8]], [0.45, GA, 'out'], [tD + 0.2, K(add3(GA.pos, [-0.3, 0, -0.3]), GA.look, 48), 'linear'], [tF - 0.7, K([10, 2.4, 4], [30, 1.4, 0], 66)], [tF + 0.5, K([34, 1.8, 8], [52, 1.2, 0], 62), 'linear'], [len, EXIT[9], 'in']]);
   lightShot(w, [10, 8], 20, GA);
   animate(w); return w;
@@ -263,10 +265,10 @@ function b11(s) {
   const len = s.to - s.from, at = (i) => wordAt(WORDS, s, i), t50 = at(156), tShip = at(162), tHorse = at(167);
   const w = new World(), api = polderAt(w, s); army(w, s);
   const ship = merchantShip(); ship.position.set(30, 0.2, -14); ship.rotation.y = 0.5; ship.rotation.z = 0.05; w.scene.add(ship);
-  const g2 = api.gauge.clone(); g2.position.set(47.5, 0, -1.0); w.scene.add(g2); w.onUpdate((t) => { const k = sm(t50 - 0.2, t50 + 0.35, t); g2.scale.set(k * 1.6, k * 1.6, k * 1.6); g2.visible = k > 0.01; });
-  const hs = put(w, horse({ seed: 2, coat: '#6a4028' }), [52.6, 1.2], Math.PI + 0.2, 0.86); hs.position.y = -0.62; hs.userData.gait(0, 0, 0); hs.userData.face({ lids: 0, brow: -0.6 }); w.onUpdate((t) => { hs.userData.look(0, 0.3 * sm(tHorse - 0.2, tHorse + 0.3, t)); });
+  const g2 = api.gauge.clone(); g2.position.set(46.0, 0, -0.5); w.scene.add(g2); w.onUpdate((t) => { const k = sm(t50 - 0.2, t50 + 0.35, t); g2.scale.set(k * 1.6, k * 1.6, k * 1.6); g2.visible = k > 0.01; });
+  const hs = put(w, horse({ seed: 2, coat: '#9a5a30' }), [52.6, 1.2], Math.PI + 0.2, 0.86); hs.position.y = -0.62; hs.userData.gait(0, 0, 0); hs.userData.face({ lids: 0, brow: -0.6 }); w.onUpdate((t) => { hs.userData.look(0, 0.3 * sm(tHorse - 0.2, tHorse + 0.3, t)); });
   const ch = person(w, CAST.keeper, [0.5, MAP.crest, MAP.gate[1] + 1.9], { keys: [[0, 'hips', 'smug', TR]] });
-  cam(w, [[0, EXIT[9]], [0.6, K([30, 24, 22], [40, 0, -4], 72), 'out'], [t50 - 0.5, K([44, 6, 9], [47.5, 0.6, -1], 56)], [tShip - 0.6, K([36, 7, -2], [30, 1.5, -14], 60)], [tHorse - 0.4, K([48, 3.5, 6], [53, 1.0, 1.2], 58)], [len - 0.4, K([49, 1.5, 3.6], [54, 0.9, 1], 54), 'linear'], [len, EXIT[10], 'in']]);
+  cam(w, [[0, EXIT[9]], [0.6, K([26, 15, 16], [44, 0.5, -3], 70), 'out'], [t50 - 0.5, K([40, 5.5, 9], [48, 0.8, -1], 58)], [tShip - 0.6, K([32, 6.5, 2], [30, 1.5, -14], 62)], [tHorse - 0.4, K([47, 3.2, 6.5], [53, 1.0, 1.2], 58)], [len - 0.4, K([49, 1.5, 3.6], [54, 0.9, 1], 54), 'linear'], [len, EXIT[10], 'in']]);
   lightShot(w, [40, -2], 36, null);
   animate(w); return w;
 }
@@ -289,11 +291,11 @@ function b13(s) {
   for (let i = 0; i < dutch.geometry.attributes.position.count; i++) { const y = dutch.geometry.attributes.position.getY(i); const c = y > 0.17 ? cols[0] : y > -0.17 ? cols[1] : cols[2]; dc.push(c.r, c.g, c.b); } dutch.geometry.setAttribute('color', new THREE.Float32BufferAttribute(dc, 3));
   const p0 = dutch.geometry.attributes.position.array.slice(); dutch.position.set(MAP.mill[0] + 0.1, 10.4, MAP.mill[1]); w.scene.add(dutch);
   dutch.userData.update = (t) => { const p = dutch.geometry.attributes.position; for (let i = 0; i < p.count; i++) p.setZ(i, 0.1 * p0[i * 3] * Math.sin(p0[i * 3] * 5 - t * 6)); p.needsUpdate = true; };
-  const g = person(w, CAST.general, [55.0, -0.5, -1.0], { keys: [[0, 'stunned', 'angry', TL], [tK - 0.3, 'hips', 'sad', TL], [tHand - 0.3, 'lift', 'sad', TL]] });
-  const tb = toyBoat(); g.hold(tb, { hand: 'lift' }); w.onUpdate((t) => { g.group.position.y = -0.5 - 0.0 * t; g.motion.lean = 0.1 * sm(tK, tK + 0.5, t); });
+  const g = person(w, CAST.general, [55.0, -0.2, -1.0], { keys: [[0, 'stunned', 'angry', TL], [tK - 0.3, 'hips', 'sad', TL], [tHand - 0.3, 'lift', 'sad', TL]] });
+  const tb = toyBoat(); g.hold(tb, { hand: 'lift' }); w.onUpdate((t) => { g.group.position.y = -0.2; g.motion.lean = 0.1 * sm(tK, tK + 0.5, t); });
   keeper(w, [0.2, MAP.crest, MAP.keeper[1]], [[0, 'hips', 'smug', TR], [len - 1.4, 'raise', 'smug', TR]]);
-  const A = K([48, 2.2, 6], [55, 1.3, -1], 58);
-  cam(w, [[0, EXIT[11]], [0.5, A, 'out'], [tK + 0.3, K([50, 1.6, 3], [55, 1.2, -1], 50), 'linear'], [tHand + 0.3, K([50.5, 1.5, 2.6], [55, 1.2, -1], 48), 'linear'], [len - 1.5, K([20, 6, 10], [0, 1.8, -3], 66)], [len, K([6.6, 2.3, 1.2], [0, 1.9, -3.9], 56)]]);
+  const A = K([51.8, 1.5, 3.6], [55, 1.1, -1], 50);
+  cam(w, [[0, EXIT[11]], [0.5, A, 'out'], [tK + 0.3, K([52.2, 1.4, 3.0], [55, 1.1, -1], 46), 'linear'], [tHand + 0.3, K([52.6, 1.4, 2.6], [55, 1.1, -1], 44), 'linear'], [len - 1.5, K([20, 6, 10], [0, 1.8, -3], 66)], [len, K([5.2, 2.0, -0.4], [0, 1.9, -3.9], 56)]]);
   lightShot(w, [30, 0], 40, null);
   animate(w); return w;
 }

@@ -4,9 +4,9 @@
 // (z = -32) that leads west over the dike to Amsterdam's spires on the horizon. Every beat builds this same world at the same coordinates.
 import * as THREE from 'three';
 import {
-  addDaylight, cloudSprites, colorTex, fbm, fitSun, aimSun, glow, grassTufts, makeSky, normalTex, paintedTexture, realTree, rng, roundedBox,
+  addDaylight, aimSun, barkMat, cloudSprites, colorTex, fbm, fitSun, foliageMat, glow, grassTufts, leafAtlas, makeSky, normalTex, paintedTexture, plant, realTree, rng,
 } from 'cutout';
-import { M, SD, TAU, V, box, cartoonEyes, hash, quadruped, rbox, smooth, tube, woodM } from '../cow-eyes/props.js';
+import { M, SD, TAU, V, box, cartoonEyes, hash, quadruped, rbox, smooth, tube, woodM } from './ce-base.js';
 
 export { M, SD, V, smooth, TAU };
 const lerp3 = (a, b, k) => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k];
@@ -17,8 +17,8 @@ export const MAP = {
   keeper: [0.2, -2.9],                // the dike keeper's spot on the crest (z, see scene)
   breach: [0.0, -4.5],                // the plug in the dike that the spade breaks
   gate: [0.0, 7.0],                   // the sluice gate
-  gauge: [4.2, 8.6],                  // the 50 cm gauge post in the flood
-  farm: [10.0, -2.0], barn: [15.0, 5.0], mill: [-6.0, -9.0],
+  gauge: [7.2, 9.4],                  // the 50 cm gauge post in the flood
+  farm: [15.0, -12.0], barn: [17.0, 9.0], mill: [-22.0, -16.0],
   shore: 58,                          // east edge of the flood
   road: -32,                          // causeway road z
   naarden: [86, -42], spires: -150,
@@ -60,23 +60,25 @@ export function polder(w, { seed = 1 } = {}) {
   const s = w.scene, R = rng(seed + 5), api = {};
   // ground: a huge green polder with ditches' dark lines, mud under the flood
   const gt = mk(polderTex(), [100, 100]); s.add(M(new THREE.PlaneGeometry(600, 600).rotateX(-Math.PI / 2), gt, false, true));
-  const mudM = mk(mudTex(), [14, 20]); const mud = M(new THREE.PlaneGeometry(58, 90).rotateX(-Math.PI / 2).translate(30, 0.012, 0), mudM, false, true); s.add(mud);
+  const mudM = mk(mudTex(), [14, 20]); const mud = M(new THREE.PlaneGeometry(55, 90).rotateX(-Math.PI / 2).translate(28.5, 0.012, 0), mudM, false, true); s.add(mud);
   // the dike: a long grassy embankment along x = 0 with a flat crest; a timber-faced inner slope
   const dk = new THREE.Shape(); dk.moveTo(-5.2, 0); dk.lineTo(-1.5, MAP.crest); dk.lineTo(1.5, MAP.crest); dk.lineTo(4.6, 0); dk.closePath();
-  const bz = MAP.breach[1], dikeM = mk(dikeTex(), [0.2, 8]);
+  const bz = MAP.breach[1], dikeM = mk(dikeTex(), [0.2, 8], { emissive: '#2a4818', emissiveIntensity: 0.4 });
   const seg = (z0, z1) => { const geo = new THREE.ExtrudeGeometry(dk, { depth: z1 - z0, bevelEnabled: false }).translate(0, 0, z0); geo.computeVertexNormals(); const m = M(geo, dikeM); s.add(m); return m; };
   seg(-60, bz - 0.85); seg(bz + 0.85, 60); api.dike = true;
   // the breach plug: the earth block the keeper breaks through (a box with the dike's grass top and earth sides)
   const plug = new THREE.Group(); plug.position.set(0, 0, MAP.breach[1]);
-  const pm = M(new THREE.ExtrudeGeometry(dk, { depth: 1.7, bevelEnabled: false }).translate(0, 0, -0.85), mk(dikeTex(), [0.2, 1])); plug.add(pm);
+  const pm = M(new THREE.ExtrudeGeometry(dk, { depth: 1.7, bevelEnabled: false }).translate(0, 0, -0.85), mk(mudTex(), [1, 1], { emissive: '#4a3018', emissiveIntensity: 0.35 })); plug.add(pm); plug.add(M(box(3.4, 0.14, 1.9, 0, MAP.crest + 0.08, 0), woodM('#8a6a3a'))); for (const x of [-1.3, 1.3]) plug.add(M(box(0.16, 0.5, 1.8, x, MAP.crest + 0.3, 0), woodM('#6a4a2a')));
   s.add(plug); api.plug = plug;
+  const lumps = []; for (let i = 0; i < 18; i++) { const m = M(new THREE.SphereGeometry(0.09 + 0.07 * hash(i, 1), 6, 5), SD('#6a5236', { roughness: 1 }), true, false); m.visible = false; s.add(m); lumps.push(m); }
+  api.debris = (t, strikes) => { lumps.forEach((m, i) => { const t0 = strikes[i % strikes.length]; const u = t - t0 - 0.02 * (i % 4); const on = u > 0 && u < 0.9; m.visible = on; if (on) { const a = hash(i, 5) * 6.28, v = 1.4 + 1.8 * hash(i, 6); m.position.set(0.6 + Math.cos(a) * v * u * 0.8, MAP.crest + 0.4 + 2.6 * u - 4.9 * u * u, MAP.breach[1] + Math.sin(a) * v * u); } }); };
   // water jet through the breach (a sloping translucent ramp that scrolls) and the pool it feeds
   const wn = waterN().clone(); wn.needsUpdate = true; wn.repeat.set(6, 2);
   const waterM = new THREE.MeshStandardMaterial({ color: '#5a9aa4', roughness: 0.16, metalness: 0.15, normalMap: wn, normalScale: new THREE.Vector2(0.5, 0.5), transparent: true, opacity: 0.9, emissive: '#0c2a30', depthWrite: false });
   const jets = [];
   const jetAt = (z, wd) => {
     const g = new THREE.Group(), ramp = M(new THREE.PlaneGeometry(7.5, wd, 8, 2).rotateX(-Math.PI / 2), waterM, false, false); ramp.position.set(3.1, 0.7, 0); ramp.rotation.z = -0.28; g.add(ramp);
-    const foam = new THREE.Group(); for (let i = 0; i < 14; i++) foam.add(M(new THREE.SphereGeometry(0.22, 8, 6), SD('#f4f8fa', { roughness: 0.5 }), false, false)); foam.position.set(0.8, 0.9, 0); g.add(foam);
+    const foam = new THREE.Group(); for (let i = 0; i < 14; i++) foam.add(M(new THREE.SphereGeometry(0.12, 6, 5), new THREE.MeshBasicMaterial({ color: '#eef6f8', transparent: true, opacity: 0.75, fog: true }), false, false)); foam.position.set(0.8, 0.9, 0); g.add(foam);
     g.position.set(0, 0, z); s.add(g);
     const o = { g, set: (k) => { g.visible = k > 0.01; ramp.scale.set(1, 1, Math.min(1, k)); foam.visible = k > 0.01; } };
     w.onUpdate((t) => { foam.children.forEach((b, i) => { const u = ((t * 1.6 + i / 14) % 1); b.position.set(u * 6, 0.05 + 0.5 * Math.sin(u * Math.PI) * (1 - u), (hash(i, 3) - 0.5) * wd * 0.7); b.scale.setScalar(0.5 + 0.5 * (1 - u)); }); });
@@ -84,7 +86,7 @@ export function polder(w, { seed = 1 } = {}) {
   };
   api.jetBreach = jetAt(bz, 1.7); api.jetGate = jetAt(MAP.gate[1], 1.9); api.jetGate2 = jetAt(MAP.gate[1] + 5.2, 1.9);
   // the flood: a half-disc from the dike, level rising from 0 to 0.5 m; k = radius fraction, lv = depth
-  const flood = M(new THREE.CircleGeometry(60, 64, -Math.PI / 2, Math.PI).rotateX(-Math.PI / 2), waterM, false, true); flood.position.set(1.2, 0.02, MAP.breach[1]); flood.scale.setScalar(0.001); s.add(flood); api.flood = flood;
+  const flood = M(new THREE.CircleGeometry(54, 64, -Math.PI / 2, Math.PI).rotateX(-Math.PI / 2), waterM, false, true); flood.position.set(1.2, 0.02, MAP.breach[1]); flood.scale.setScalar(0.001); s.add(flood); api.flood = flood;
   api.level = (k, lv) => { flood.visible = k > 0.002; flood.scale.set(Math.max(0.001, k), 1, Math.max(0.001, k)); flood.position.y = 0.02 + lv; };
   api.level(1, 0.5);
   w.onUpdate((t) => { wn.offset.set(t * 0.12, -t * 0.4); });
@@ -97,8 +99,13 @@ export function polder(w, { seed = 1 } = {}) {
   const farm = farmhouse(); farm.position.set(MAP.farm[0], 0, MAP.farm[1]); farm.rotation.y = -0.4; s.add(farm); api.farm = farm;
   const barn = barnMesh(); barn.position.set(MAP.barn[0], 0, MAP.barn[1]); barn.rotation.y = 0.3; s.add(barn);
   const mill = windmill(); mill.position.set(MAP.mill[0], 0, MAP.mill[1]); s.add(mill); api.mill = mill;
-  const mill2 = windmill(); mill2.position.set(-14, 0, 14); mill2.scale.setScalar(0.9); mill2.rotation.y = 0.5; s.add(mill2);
-  for (const [x, z, sc] of [[8, -9, 1.0], [20, -12, 1.1], [26, 8, 1.0], [34, -4, 1.1], [-9, 4, 0.9], [-18, -6, 1.0], [-22, 20, 1.0], [14, 14, 0.9], [44, 12, 1.0], [48, -14, 1.1]]) willow(w, x, z, sc, Math.floor(hash(x, z) * 90));
+  const mill2 = windmill(); mill2.position.set(-26, 0, 20); mill2.scale.setScalar(0.9); mill2.rotation.y = 0.5; s.add(mill2);
+  willows(w, [[8, -9, 1.0], [-9, 4, 0.9], [-18, -6, 1.0], [-22, 20, 1.0], [-12, -22, 1.0], [-30, 8, 1.1], [24, -22, 1.1], [40, -24, 1.0], [30, 27, 1.0], [46, 24, 1.1]], seed);
+  const pop = realTree(seed + 41, { H: 11, crown: 1.5, density: 0.8 }), pfm = foliageMat(leafAtlas('summer'), { color: '#8ab060' }), pbm = barkMat({ color: '#7a6a5a' });
+  const pl = []; for (let i = 0; i < 16; i++) pl.push({ x: 12 + i * 2.7, z: -25 + hash(i, 4) * 1.2, y: -0.1, s: 0.9 + 0.3 * hash(i, 2) }); for (let i = 0; i < 12; i++) pl.push({ x: 20 + i * 3.0, z: 29 + hash(i, 6), y: -0.1, s: 0.9 + 0.3 * hash(i, 8) });
+  s.add(plant(pop.trunk, pbm, pl, { cast: true }), plant(pop.foliage, pfm, pl, { cast: true }));
+  for (const [x, z, ry, sc] of [[30, -10, 0.6, 0.9], [38, 12, -0.5, 1.0], [24, 14, 1.2, 0.8]]) { const f = farmhouse(); f.position.set(x, 0, z); f.rotation.y = ry; f.scale.setScalar(sc); s.add(f); }
+  for (const [x, z] of [[20, -5], [33, 2], [44, -9], [27, 9], [47, 6]]) { const h = M(new THREE.ConeGeometry(1.1, 2.0, 10).translate(0, 1.0, 0), SD('#d8b866', { roughness: 1 })); h.position.set(x, 0, z); s.add(h); }
   const reeds = []; for (let i = 0; i < 260; i++) { const x = 2 + R() * 54, z = -42 + R() * 84; reeds.push({ x, z, y: 0, s: 0.5 + R() * 0.5 }); }
   const rg = grassTufts(reeds, { h: 0.7, w: 0.5, tint: [0.2, 0.4, 0.55] }); rg.userData.dressing = true; s.add(rg);
   const dry = []; for (let i = 0; i < 500; i++) { const x = -46 + R() * 44, z = -42 + R() * 90; dry.push({ x, z, y: 0, s: 0.5 + R() * 0.6 }); }
@@ -111,7 +118,11 @@ export function polder(w, { seed = 1 } = {}) {
   return api;
 }
 
-function willow(w, x, z, sc, seed) { const t = realTree(seed, { H: 6.5 * sc, crown: 3.2 * sc, density: 0.9 }); t.position.set(x, 0, z); w.scene.add(t); }
+function willows(w, list, seed) {
+  const tree = realTree(seed + 31, { H: 7, crown: 4.0, density: 0.9 }), fm = foliageMat(leafAtlas('summer'), { color: '#a8c070' }), bm = barkMat({ color: '#8a7a6a' });
+  const pl = list.map(([x, z, s]) => ({ x, z, y: -0.1, s }));
+  w.scene.add(plant(tree.trunk, bm, pl, { cast: true }), plant(tree.foliage, fm, pl, { cast: true }));
+}
 
 // ================================================================ the dike works
 function sluiceGate() {
@@ -143,7 +154,7 @@ export function spade() {
   const g = new THREE.Group(); g.add(M(new THREE.CylinderGeometry(0.022, 0.022, 1.25, 8).translate(0, -0.2, 0), woodM('#8a6a3a')));
   const blade = M(rbox(0.22, 0.3, 0.025, 0.02).translate(0, -0.95, 0), SD('#8a9098', { metalness: 0.5, roughness: 0.4 })); g.add(blade);
   g.add(M(box(0.16, 0.035, 0.035, 0, 0.42, 0), woodM('#8a6a3a')));
-  g.userData.grips = { R: [0, 0.3], L: [0, 0.05] }; return g;
+  return g;
 }
 
 // ================================================================ buildings
@@ -193,7 +204,7 @@ function amsterdam() {
   return g;
 }
 function starFort() {
-  const g = new THREE.Group(), wall = mk(brickTex(), [8, 1]);
+  const g = new THREE.Group(), wall = mk(brickTex(), [8, 1], { side: THREE.DoubleSide, emissive: '#7a3a22', emissiveIntensity: 0.55 });
   const star = new THREE.Shape(); const n = 5; for (let i = 0; i < n * 2; i++) { const a = (i / (n * 2)) * TAU, r = i % 2 ? 11 : 20; i ? star.lineTo(Math.cos(a) * r, Math.sin(a) * r) : star.moveTo(Math.cos(a) * r, Math.sin(a) * r); } star.closePath();
   const geo = new THREE.ExtrudeGeometry(star, { depth: 5, bevelEnabled: false }).rotateX(-Math.PI / 2);
   g.add(M(geo, wall, true, true));
@@ -226,9 +237,9 @@ function camp() {
 }
 
 // ================================================================ people's gear
-export function musket() { const g = new THREE.Group(); g.add(M(new THREE.CylinderGeometry(0.018, 0.02, 1.5, 6).translate(0, -0.2, 0), SD('#5a4630')), M(new THREE.CylinderGeometry(0.014, 0.014, 0.9, 6).translate(0, 0.35, 0), SD('#2a2c30', { metalness: 0.6, roughness: 0.4 }))); g.userData.grips = { R: [0, 0.2], L: [0, -0.3] }; return g; }
-export function flagStaff() { const g = new THREE.Group(); g.add(M(new THREE.CylinderGeometry(0.025, 0.025, 2.4, 6).translate(0, 0.4, 0), SD('#3a2a1a'))); const f = frenchFlag(0.9, 0.6); f.position.set(0, 1.35, 0); g.add(f); g.userData.flag = f; g.userData.grips = { R: [0, 0.1], L: [0, -0.3] }; return g; }
-export function drum() { const g = new THREE.Group(); g.add(M(new THREE.CylinderGeometry(0.24, 0.24, 0.3, 16), SD('#c8302a', { roughness: 0.6 })), M(new THREE.CylinderGeometry(0.245, 0.245, 0.04, 16).translate(0, 0.14, 0), SD('#f2ecd8')), M(new THREE.CylinderGeometry(0.245, 0.245, 0.04, 16).translate(0, -0.14, 0), SD('#f2ecd8'))); g.userData.grips = { R: [0, 0], L: [0, 0] }; return g; }
+export function musket() { const g = new THREE.Group(); g.add(M(new THREE.CylinderGeometry(0.018, 0.02, 1.5, 6).translate(0, -0.2, 0), SD('#5a4630')), M(new THREE.CylinderGeometry(0.014, 0.014, 0.9, 6).translate(0, 0.35, 0), SD('#2a2c30', { metalness: 0.6, roughness: 0.4 }))); return g; }
+export function flagStaff() { const g = new THREE.Group(); g.add(M(new THREE.CylinderGeometry(0.025, 0.025, 2.4, 6).translate(0, 0.4, 0), SD('#3a2a1a'))); const f = frenchFlag(0.9, 0.6); f.position.set(0, 1.35, 0); g.add(f); g.userData.flag = f; return g; }
+export function drum() { const g = new THREE.Group(); g.add(M(new THREE.CylinderGeometry(0.24, 0.24, 0.3, 16), SD('#c8302a', { roughness: 0.6 })), M(new THREE.CylinderGeometry(0.245, 0.245, 0.04, 16).translate(0, 0.14, 0), SD('#f2ecd8')), M(new THREE.CylinderGeometry(0.245, 0.245, 0.04, 16).translate(0, -0.14, 0), SD('#f2ecd8'))); return g; }
 /** The general's toy boat: a little wooden hull and a blue-white-red sail on a mast, about 22 cm long. */
 export function toyBoat() {
   const g = new THREE.Group(), hull = new THREE.Shape(); hull.moveTo(-0.11, 0.035); hull.lineTo(0.12, 0.035); hull.lineTo(0.08, -0.02); hull.lineTo(-0.08, -0.02); hull.closePath();
@@ -236,7 +247,7 @@ export function toyBoat() {
   g.add(M(new THREE.CylinderGeometry(0.004, 0.004, 0.22, 6).translate(0, 0.14, 0), SD('#3a2a1a')));
   const tex = paintedTexture('dw-toysail', 96, 96, (ctx, w, h) => { ctx.fillStyle = '#2a4aa8'; ctx.fillRect(0, 0, 32, 96); ctx.fillStyle = '#f6f2e6'; ctx.fillRect(32, 0, 32, 96); ctx.fillStyle = '#c8302a'; ctx.fillRect(64, 0, 32, 96); }, { repeat: false });
   const sail = new THREE.Mesh(new THREE.PlaneGeometry(0.15, 0.17).translate(0, 0.15, 0), new THREE.MeshLambertMaterial({ map: tex, side: THREE.DoubleSide })); g.add(sail);
-  g.userData.grips = { R: [0, 0], L: [0, 0] }; return g;
+  return g;
 }
 /** A field gun on a carriage with two big spoked wheels; muzzle toward +x. userData.sink(k) tips it into the mud. */
 export function cannon() {
@@ -283,27 +294,25 @@ export function merchantShip() {
 
 // ================================================================ horses (real proportions: barrel, withers, arched neck, wedge head, jointed legs)
 /** A horse: nose toward +x, origin on the ground. Same API as the cow (gait, crouch, look, face, tail), plus userData.sink(m) to mire it. */
-export function horse({ coat = '#7a4a2a', dark = '#2a1a12', mane = '#1a120c', blaze = true, seed = 1 } = {}) {
+export function horse({ coat = '#b06c3a', dark = '#80502c', mane = '#2a1a10', blaze = true, seed = 1 } = {}) {
   const ct = colorTex(`dw-horse-${coat}`, 256, 256, (u, v, x, y) => { const n = fbm(u * 7, v * 7, 401 + seed, 3), s = 0.9 + 0.1 * Math.sin(y * 1.1 + n * 5); return lerp3(rgb(dark), rgb(coat), 0.62 + 0.38 * n).map((k) => k * s); });
-  const body = SD('#ffffff', { map: ct, roughness: 0.78 }), legM = SD(coat, { roughness: 0.78 }), sock = SD('#e8e2d4', { roughness: 0.8 }), maneM = SD(mane, { roughness: 0.9 }), skin = SD('#3a2a24', { roughness: 0.6 });
+  const body = SD('#ffffff', { map: ct, roughness: 0.78, emissive: coat, emissiveMap: ct, emissiveIntensity: 0.28 }), legM = SD('#ffffff', { map: ct, roughness: 0.78, emissive: coat, emissiveMap: ct, emissiveIntensity: 0.28 }), sock = SD('#e8e2d4', { roughness: 0.8 }), maneM = SD(mane, { roughness: 0.9 }), skin = SD('#3a2a24', { roughness: 0.6 });
   let eyeFace = null;
   const g = quadruped({
-    name: 'horse', len: 2.0, wid: 0.62, upper: 0.55, lower: 0.56, legR: 0.052, coat: legM, hoof: '#1e1812', tailLen: 0.95, tuft: mane, tailRest: -0.18,
+    name: 'horse', len: 2.1, wid: 0.62, upper: 0.44, lower: 0.46, legR: 0.075, coat: legM, hoof: '#1e1812', tailLen: 0.95, tuft: mane, tailRest: -0.18,
     body(t) {
-      const cap = (r, l) => new THREE.CapsuleGeometry(r, l, 10, 22).rotateZ(Math.PI / 2);
-      t.add(M(cap(0.36, 0.95).scale(1, 1.02, 0.86).translate(0.0, 0.34, 0), body));                              // barrel
-      t.add(M(new THREE.SphereGeometry(0.38, 22, 16).scale(1.05, 1.08, 0.84).translate(0.62, 0.42, 0), body));       // shoulders and chest
-      t.add(M(new THREE.SphereGeometry(0.4, 22, 16).scale(1.05, 1.0, 0.9).translate(-0.7, 0.44, 0), body));         // hindquarters
-      for (const z of [-0.2, 0.2]) { t.add(M(new THREE.SphereGeometry(0.2, 14, 10).scale(1.3, 1.1, 0.8).translate(-0.62, 0.0, z * 1.15), body)); t.add(M(new THREE.SphereGeometry(0.17, 12, 10).scale(1.2, 1.5, 0.8).translate(0.66, 0.02, z * 1.1), body)); }   // thigh and forearm muscle
-      t.add(M(new THREE.SphereGeometry(0.1, 10, 8).scale(1.5, 0.8, 0.9).translate(-0.05, 0.0, 0), skin));            // sheath
-      // mane strands along the neck's crest and a long tail of strands
-      for (let i = 0; i < 12; i++) t.add(tube([[0.48 + i * 0.045, 0.72 + i * 0.045, 0.0], [0.5 + i * 0.045, 0.62 + i * 0.045, 0.05 - (i % 3) * 0.04], [0.5 + i * 0.045, 0.45 + i * 0.045, 0.08 - (i % 3) * 0.05]], 0.012, maneM, 4));
-      const R = rng(seed + 9); for (let i = 0; i < 9; i++) t.add(tube([[-1.06, 0.62, (R() - 0.5) * 0.12], [-1.2, 0.35, (R() - 0.5) * 0.2], [-1.18 - 0.05 * R(), -0.2 - 0.3 * R(), (R() - 0.5) * 0.28]], 0.016, maneM, 6));
+      const cap = (r, l) => new THREE.CapsuleGeometry(r, l, 12, 28).rotateZ(Math.PI / 2);
+      t.add(M(cap(0.4, 1.0).scale(1, 1.0, 0.82).translate(0.0, 0.3, 0), body));                                   // deep barrel
+      t.add(M(new THREE.SphereGeometry(0.4, 26, 18).scale(1.12, 1.05, 0.8).translate(0.66, 0.34, 0), body));        // chest and shoulders
+      t.add(M(new THREE.SphereGeometry(0.44, 26, 18).scale(1.1, 0.98, 0.84).translate(-0.72, 0.38, 0), body));      // croup and haunches (one smooth mass)
+      t.add(M(new THREE.CylinderGeometry(0.14, 0.22, 0.55, 14).rotateZ(Math.PI / 2).translate(0.28, 0.5, 0).scale(1, 0.8, 1), body));  // withers ridge
+      for (let i = 0; i < 12; i++) t.add(tube([[0.46 + i * 0.045, 0.78 + i * 0.045, 0.0], [0.48 + i * 0.045, 0.68 + i * 0.045, 0.05 - (i % 3) * 0.04], [0.48 + i * 0.045, 0.52 + i * 0.045, 0.08 - (i % 3) * 0.05]], 0.014, maneM, 4));
+      const R = rng(seed + 9); for (let i = 0; i < 9; i++) t.add(tube([[-1.1, 0.66, (R() - 0.5) * 0.12], [-1.24, 0.4, (R() - 0.5) * 0.2], [-1.22 - 0.05 * R(), -0.2 - 0.3 * R(), (R() - 0.5) * 0.28]], 0.016, maneM, 6));
     },
     head(hd) {
       hd.position.set(0.0, 0.0, 0.0);
       // arched neck from the withers (back and below the pivot) up to the poll, built here so it turns with look()
-      hd.add(M(new THREE.CylinderGeometry(0.16, 0.26, 0.95, 16).translate(0, 0, 0).rotateZ(-0.78).translate(-0.12, 0.38, 0), body));
+      hd.add(M(new THREE.CylinderGeometry(0.19, 0.3, 0.95, 18).translate(0, 0, 0).rotateZ(-0.78).translate(-0.14, 0.36, 0), body));
       hd.add(M(new THREE.SphereGeometry(0.2, 14, 12).scale(1.0, 1.0, 0.8).translate(0.2, 0.84, 0), body));
       const head = new THREE.Group(); head.position.set(0.22, 0.88, 0); head.rotation.z = -0.95; hd.add(head);
       head.add(M(new THREE.SphereGeometry(0.17, 18, 14).scale(1.1, 0.95, 0.78), body));
