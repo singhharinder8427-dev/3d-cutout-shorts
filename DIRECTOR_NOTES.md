@@ -1,0 +1,100 @@
+# Director Notes
+
+## Standing approval rule
+
+Carry the user's approved creative and production rules into every future Short made with this kit until the user changes them. Record new approvals here and read them before planning, building, or reviewing a Short. Save approvals of individual scripts, shots, and edits with their project. Follow the user's latest direction about editing, generating stills, or rendering. A request to save a rule is a notes update.
+
+## Environment studies checkpoint
+
+The user approved the detail, texturing, and environmental realism of all five studies in [Environment Studies](guide/visual-references/environment-studies.jpg). The rain-soaked street, jungle ruin, snowy mountain hut, sandstone canyon, and moonlit fishing dock are the standing quality reference. Preserve the close-up surface detail, differences in roughness and reflection, believable depth, and lighting palettes specific to each place.
+
+The user flagged the shadows again. Treat the [required shadow checkpoint](RENDER_PREFERENCES.md#required-shadow-checkpoint) as a condition of delivery. Pay particular attention to shadows falling onto the subject and shadows cast by the subject and props from the light that visibly drives the shot.
+
+The studies' local point lights illuminated the set without shadow maps. In lantern and streetlamp shots, verify that the visible pool of light produces its own occlusion and that the card material responds to that light's shadows. A separate directional shadow can still appear even when the local light fails this check.
+
+## Face shading approval (20 Dec 2026)
+
+The user approved the fix for uneven face shading and asked to keep it as a standing rule. Apply the [face shading checkpoint](RENDER_PREFERENCES.md#required-face-shading-checkpoint) on every Short alongside the shadow checkpoint: heads shaded as their own sphere, a soft terminator, nothing crossing a face, and a full-resolution face crop checked before stills or a video render.
+
+## Face lighting approval (20 Dec 2026)
+
+The user approved the evenly lit faces: the middle of every face lit, only a light lavender shade at the far edge, no half-grey face (`LIT.card.bias` 0.55, `shadowLum` 0.74, shade colour `#d9ddf2`), together with the head-as-sphere shading and the character shadows that start at the feet with both legs. Keep these on every Short; see the [face shading checkpoint](RENDER_PREFERENCES.md#required-face-shading-checkpoint) and the [shadow checkpoint](RENDER_PREFERENCES.md#required-shadow-checkpoint).
+
+## House camera style (20 Dec 2026)
+
+The user chose the camera style measured from the reference channel's genre for every Short: the camera never stops (drift and a slight handheld wobble between 15–20 eased moves a minute); most changes of place are hidden inside a fast, motivated move (a push into something that fills the frame, a ride on a moving object, a match on a shape, a whip with motion blur) so the story feels carried by one camera; a few quick hard cuts where a hidden move would feel forced. Every new place lands on its story word. Write the storyboard with a "move into the next beat" column; the audit's `early-move` flags at hidden joins are expected.
+
+## Voice tightening (20 Dec 2026)
+
+The user found voice-overs sped up 1.19–1.21× after recording "so robotic". Never speed a take up by more than about 1.05×. Get the reference channel's fast energy from the voice generator itself, cut only the long pauses (keep about 0.15 s of breath between sentences), and if a take is too long for the target length, ask for a faster take or a shorter script instead of stretching it.
+
+## Reference channel: Ricks Clips (studied 20 Dec 2026)
+
+The user named Ricks Clips (@RicksClips3000, about 249K subscribers) as their inspiration. Its most-viewed Shorts (about 4M median, up to 36M) use this same card-in-3D-world style with one-word captions. Carry forward what it does well:
+- **Titles:** 4–8 plain words in three patterns: "Why ___" (Why Sailors Carried Storm Oil), "How ___" (How Mine Salting Worked), "The ___ That/Who ___" (The Burglar Who Only Moved Furniture). Never give the answer away in the title.
+- **Topics:** clever tricks and loopholes from history, odd jobs, psychology and odds, everyday "why is it like this" engineering.
+- **Look:** every character dressed for their job and period; sweat drops, a red flush and glowing eyes for big reactions; detailed, warmly lit interiors with many props; soft background blur behind sharp characters; close, often low, wide-angle framing with a foreground object at the frame edge.
+Make original stories and staging; never copy a video's script, shots or characters.
+
+## Direct every narration line as a scene
+
+For every line, decide **what the viewer sees happening, what changes during the line, and which word makes that change land.** Start with what the audience needs to understand or feel. Stage a visible action, discovery, reaction, or consequence that makes the line work even with the sound off. For exposition, find something the characters can do in the physical world to convey the idea.
+
+In each storyboard row, record the narration cue, opening image, character or prop action, camera angle and move, and the reveal or reaction that takes us into the next beat. A shot can carry several lines when the action develops naturally. If the first idea feels generic, try a different point of view, prop interaction, or reaction and pick the one that tells the story most clearly.
+
+- **Character and prop action.** Decide where the character is looking, what their hands are doing, and what changes in their posture or expression. Let props react to the action. On a discovery line, show the character noticing something, then reveal what caught their eye. When one character's reaction depends on another, frame both together where practical.
+- **Camera and timing.** Choose the angle for what the viewer needs to notice. Start with a readable frame, then move with the action or to reveal new information. Use wide frames for geography and scale, close views for small physical changes, and holds to let a reaction register. Time those moves and gestures to the final voiceover.
+- **World, color, and detail.** Give each location its own light and palette, with naturally vivid accents on the people and objects that carry the beat. Check cast shadows, foot contact, and readable faces. Place the richest texture where the camera looks closely. Give background characters purposeful activity at different depths while keeping the main action clear at phone size.
+- **Story buildup.** Plant details that can matter later. Use repeated objects or angles to make a contrast easy to read. Build from setup through action to a visible consequence, and give the payoff enough screen time to register.
+- **Reference study.** When the user supplies a clip, break down what happens on each spoken line, including the character's movement, prop action, camera angle and move, lighting, and what carries the viewer into the next shot. Use those observations to invent original staging for the new story.
+
+## Railroad remake checkpoint
+
+The user approved the finished railroad remake and called for richer storytelling inside scenes and more convincing character motion on future videos.
+
+- **Use the railroad remake as a visual benchmark.** The user approved its textures, colors, locomotive build, sky, and canyon for making the world feel realistic and engaging. Carry forward the distinct surfaces on the steel, timber, and rock, the train's recognizable mechanical detail, and the contrast between the layered canyon and the sky. See the [approved railroad remake board](guide/visual-references/railroad-remake.jpg).
+- **Build a story inside the scene.** Give the character a clear objective, show what prompts the action, and let the viewer see the response or consequence. Carry a look, prop, or decision into the next shot where it helps tell the story. For example, show a passenger read the headline, notice the other departure board, then take the first step out of the queue and turn for their companion. Stage this within the approved narration and let the decisive action read at phone size.
+- **Animate the action through the pose.** Walks and runs need alternating steps, body weight moving from foot to foot, and starts and stops that land on the ground. Bends need a bend through the knees and hips, a clear reach or look, and a recovery where the situation calls for it. Standing gestures should come from the beat. Reserve whole-body rocking for a motivated reaction, such as bracing on a bumpy train.
+- **Review movement in playback.** Watch travelling actions at normal speed and step through any doubtful foot plant or bend. Check against fixed set features to catch sliding, then confirm that the action and outcome read with the sound off.
+
+## The Tree Beside the Road checkpoint
+
+The user approved [The Tree Beside the Road](guide/visual-references/tree-beside-the-road.jpg) and its detailed tree, clouds, road surface, and gravel. Carry that detail into future outdoor sets. Add visible patches of naturally green grass or tufts where the setting supports them, such as the verge and around the tree, and let the gravel and road edges remain distinct.
+
+- **Direct expressions for the whole cast.** Give every visible character an expression that fits their role and a readable reaction when the action affects them. Use eyes, brows, mouth, gaze, and posture together. When a character gets visibly furious, as the sheriff does after the crash, key a red flush on the face with the angry expression and carry it through the beat.
+- **Show impacts and their consequences.** For a car hitting a tree, frame the bumper and trunk together. Show the approach, the actual contact, a jolt or change in the car's movement, and a visible response such as the trunk or sign shaking. Place the impact sound on the contact frame. Use the same approach for other story-critical hits.
+- **Create the complete sound-effects track.** The user provides the narration. Create the effects needed for the scene, such as tires on gravel, a car impact, doors, footsteps, tool handling, and chopping. Cue them to the actual action frames and mix them under the narration, with enough presence for the action to register. Check the export for sync and clear narration.
+- **Review pickups and strikes frame by frame.** For the axe pickup, make the eyes lead the reach, bend through the knees and hips, close the hand on the handle before the lift, and keep the hand and handle together until release. For the chop, show the windup, acceleration, blade contact with the trunk, recoil, and follow-through. Check every frame of these actions at delivery frame rate for slipping, clipping, sudden jumps, and uneven spacing. Review at normal speed after correcting problems. Keep the approach and recovery smooth and the strike sharp. See [character motion](guide/scene.md#character-motion).
+
+## Examples from the railroad breakdown
+
+- **“The boss sees the gap.”** Follow the boss's eyes and bend down with him. Get to rail height so the audience discovers the gap at the same moment. Hold enough of the two characters in frame for his anger and the engineer's composure to play against each other.
+- **“Without a sound … clickety-clack.”** Put a steady cup in the quiet carriage, then show a cup jump and a passenger brace in the rough carriage. The same everyday action makes the difference immediately visible.
+- **“By July, barely a sheet of paper.”** Return to the same marked joint. Let the engineer's hand slide the paper into it on the spoken cue. The familiar angle lets viewers see how much the opening has changed.
+- **“The track kicks sideways.”** Set up the straight rail and approaching train, show the rail move on “sideways,” then land on a consequence or a witness's reaction.
+
+## Ghost Army feedback (20 Dec 2026)
+- **Praised, keep in every Short:** the detail of the 3D scenes: sky, clouds, grass, trees, the tank, the characters, the river.
+- **Rules added** (full text in `STANDING_ORDERS.md`): never render without consent; full QA before showing anything to save usage;
+  camera moves must land on the voice-over's words and be quicker; characters' feet must stay on the ground, no pendulum swinging
+  (`motion.rock` and `motion.bob` off), walks must step like real people, never glide.
+- **Push next time:** tighter camera-to-voice sync and real step cycles for every walk.
+- **Camera continuity (20 Dec 2026, user):** the moves and transitions were smooth, but the film did not yet feel like one
+  continuous camera. Minimise glide-like joins, hard cuts and flash/fade effects. The camera must travel from place to place along
+  the script's geography, as one unbroken journey (`STANDING_ORDERS.md` §4b). This supersedes the "three hard cuts" allowance
+  in the House camera style note above.
+- **Sync (20 Dec 2026, user):** in the Ghost Army's last ~10 s the narration ran fast and the pictures did not match it. Rules added
+  (`STANDING_ORDERS.md` §4c): check the voice is clear to the end before building; captions match the exact spoken words; each beat's
+  picture matches its words; speaking characters lip-sync to the word timings.
+- **Render location (20 Dec 2026, user):** at the render step always ask "render on the cloud or on your PC?" before rendering (`STANDING_ORDERS.md` §7).
+
+## Cow Eyes feedback (20 Dec 2026)
+- **Results:** the user reports the previous Short in this style reached about 4,000 views, and a Short posted today about 1,000
+  views in under 30 minutes. This method is working; keep it.
+- **Praised, keep in every Short:** the overall video quality has improved a lot; the environments are good.
+- **Flagged:** the animals (the lions especially) did not look realistic: they read like dummies. Future animals need real
+  anatomy, proportions and texture (fur, muscle, faces), not tube legs and ball-cluster manes. The Cow Eyes video is uploaded as is.
+- **Rule added (`STANDING_ORDERS.md` §8):** the first ~4 seconds of this Short and the last one felt static. Every Short opens
+  on action and continuous motion from frame 0 to make the hook stronger.
+- **Push next time:** an action-packed opening that moves from the first frame, and more realistic animals.
+

@@ -1,0 +1,43 @@
+# Storyboard v2: Why Four Soldiers Could Lift a Tank (58.6 s, one camera, 16 beats)
+
+**Style (user direction, 20 Dec 2026): one camera carries the whole story with fast moves, no visible cuts.** The 16 beats are
+still separate sets, but every change of place is hidden inside a fast, motivated camera move: a whip, a push-through into
+something that fills the frame, a ride on a moving object, or a match on a shape. Each new place **lands on its story word**
+(the times below); the move that carries us there starts 0.25–0.4 s before the word and finishes on it, with motion blur
+across the join. Between transitions the camera keeps drifting and reframing with the action, never parked.
+
+Voice: `vo.wav` (take 3, pauses shortened, no speed change). Times from `words.json`.
+
+**Cast** (costume pack): **Painter** (hero: olive uniform, white paint-splashed apron, dark beret, pencil mustache; calm, smug) ·
+**Tank sergeant** (mocker: olive army helmet, walrus mustache, medals) · **General** (olive peaked cap, gold band, medals,
+epaulettes) · **Two Frenchmen** (berets, striped shirts, one handlebar mustache, bicycles) · **Four soldiers** (army helmets) ·
+**German spotter and gun officer** (grey helmets, grey-green coats; furious face with glowing eyes and red flush on the guns) ·
+**Clerk** (square glasses, tie) · **Magician** (top hat, handlebar mustache, black suit, red tie).
+
+**Running gag:** the safety pin (tossed in beat 5, handed back in beat 16). **Hero prop:** the rubber Sherman (flat → pumped → lifted → 600 of them).
+
+| # | Lands on (time) | Line | Place | Prompt → action → result (reactions) | Camera inside the beat | Move into the next beat | Sound |
+|---|---|---|---|---|---|---|---|
+| 1 | 0 "In" (0.00) | In 1944, the US Army sent 1,100 artists to war — | French farm lane, 1944, morning | An army truck stops; artists in uniform hop down with paint tins, brushes and rolled canvas (the general counts them, stunned on "artists") | opens low on the tailgate, rises with the artists as they jump down | **rushes down** past their boots to a flat rubber bundle on the grass | truck brakes, boots on gravel |
+| 2 | 10 "not" (4.66) | not to fight, but to fake an entire army. | the field, the bundle | The painter pulls a cord → a rubber Sherman inflates on "fake" and stands up behind him (painter smug) | tilts up with the inflating tank | **swings around** the rising tank's turret to find the sergeant beyond it | long air hiss, rubber creak |
+| 3 | 19 "In" (7.24) | In a French field, a tank sergeant watches a painter pump up a rubber Sherman. | Normandy field: hedgerows, farmhouse, a real Sherman | The sergeant leans on his real tank → watches the painter work a foot pump → the rubber tank swells with each pump (sergeant smirks) | arcs slowly round the pair, pump in the foreground | **snap push** straight into the sergeant's face | pump squeaks in rhythm |
+| 4 | 34 "Rubber" (11.40) | "Rubber tanks? One pin, and your whole army goes pop!" | by the real tank | The sergeant points and laughs → mimes a pin jab on "pop" (laugh → shout) | close, low angle, a small push on "pop" | **follows the safety pin** as he flips it through the air | big laugh, a mock "pop" |
+| 5 | 44 "He" (14.32) | He tosses the painter a safety pin, and the painter just keeps pumping. | the field | The pin lands in the painter's hand without him looking → he tucks it in his apron → keeps pumping (painter calm, sergeant's grin fades) | lands with the pin on the painter's hand, drifts out to him pumping | **whips up** into the sky, then **drops** straight down onto a map table | tiny metal "ting", pump wheeze |
+| 6 | 57 "You" (17.76) | You see, the real tanks must cross the Rhine, | army map tent | The general's finger slides along an arrow to the blue "RHINE" line (general grim) | top-down, following the finger along the arrow | **pushes along the arrow into the blue line**; the map's river becomes the real river and the camera **rises** up a watchtower | paper rustle, pencil tap |
+| 7 | 66 "and" (20.32) | and someone has to make the Germans look away. | German watchtower over the river | A German spotter scans with binoculars → they swing toward the lens (spotter alert) | low, climbing toward the spotter | **flies into the binocular lens**; out the other side onto a country lane | wind, binocular click |
+| 8 | 75 "Two" (22.50) | Two Frenchmen on bicycles stare as four soldiers lift a 40-ton tank. | country lane by a hedge | Two Frenchmen pedal in → brake hard → stare as four soldiers lift a Sherman over their heads on "lift" (Frenchmen surprised, soldiers casual) | travels with the bicycles, then past them toward the lift | **rises with the lifted tank** to the shrugging soldier | bicycle bell, brake squeal, a light "boing" |
+| 9 | 87 "Americans" (26.72) | "Americans," one soldier shrugs, "are very strong." | the lane | One soldier shrugs with the tank balanced on one hand (soldier smug, Frenchmen stunned behind) | close, slight arc | **whips up into the sky**; day turns to night as it comes down over the Rhine | rubber squeak |
+| 10 | 94 "Then" (29.46) | Then, in March 1945, the artists set up 600 fake tanks by the river. | Rhine riverbank at night, moon on the water | Artists unroll and pump a long row of rubber tanks → on "600" the row runs to the horizon (painter proud) | high, gliding along the row | **glides down the row** to the speaker truck at its end | dozens of hisses, frogs, the river |
+| 11 | 108 "Speakers" (34.88) | Speakers blast tank noises that carry 15 miles, | the riverbank | A truck's huge loudspeakers boom → sound rings pulse out across the water (artists cover their ears) | low on the speaker cones, pushing in | **rides a sound ring** out across the river to the German side | engine roar, clanking tracks, deep rumble |
+| 12 | 116 "and" (38.24) | and German guns swing toward the balloons. | German gun pit across the river | The officer points, furious → a big gun barrel swings toward the rubber tanks (glowing eyes, red flush) | medium, turning with the barrel | **follows the barrel's swing and keeps going**, racing 10 miles north along the river | gear grinding, a shout in German tone (no words) |
+| 13 | 123 "But" (40.52) | But ten miles north, the real tanks cross the Rhine and meet almost no one. | pontoon bridge at night | Real Shermans roll quietly across, the sergeant grinning in the hatch → on the far bank one German sentry dozes against a post (sergeant relieved) | tracks alongside the bridge, then eases onto the sleeping sentry | **pushes into the sentry's dark helmet**; the darkness becomes a filing drawer | water lapping, soft engines, a snore |
+| 14 | 138 "You" (45.18) | You see, the Ghost Army really was that good — it stayed secret until 1985. | a records office | A clerk slides a folder marked GHOST ARMY into the drawer → slams a TOP SECRET stamp on "secret" → the wall calendar flips to 1985 (clerk shocked) | out of the drawer onto the folder and stamp, then back to the clerk | **pulls back fast into a spotlight**; red curtains swish open around the frame | drawer slide, stamp thud, calendar flip |
+| 15 | 152 "It's" (49.64) | It's like a magician waving one hand so you never watch the other. | theatre stage, red curtains | The magician waves a glittering hand high → his other hand quietly pockets a toy tank (magician smug) | follows the waving hand, dips to the hiding hand on "other" | **follows the hand into the pocket**; out of the dark into dawn light at the river | sparkle chime, a tiny "clunk" |
+| 16 | 165 "At" (53.22) | At the river, the sergeant salutes the painter and hands back the pin — very, very carefully. | riverbank at dawn, one rubber tank behind them | The sergeant salutes → holds out the safety pin at arm's length, inching it toward the painter, eyes on the rubber tank → the painter takes it (sergeant sweating, painter smug; the tank wobbles) | two-shot, slow push in to the pin on "carefully" | ends on the pin; the tank's wobble loops back toward beat 1 | birdsong, then a tiny worried squeak from the tank |
+
+**Building it:** each beat is its own set; every move into the next beat ends inside something that fills the frame (a
+whip blur, the binocular lens, a helmet, the dark pocket, the sky) so the place change is invisible, and the next beat opens
+mid-move in the same direction and speed. Motion blur on (`--blur standard`) sells the whips. The framing audit's
+`early-move` flag is expected at every join in this style; it is not a fault here. **Looks:** day field and lane, night
+river (cool moonlight, warm truck and lamp glows), warm office, stage spotlight, dawn finale. Depth of field on the close
+beats; wides stay sharp.

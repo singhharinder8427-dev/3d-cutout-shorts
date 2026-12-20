@@ -1,0 +1,13 @@
+---
+name: 3d-cutout-shorts
+description: Make a vertical animated story Short (1080x1920, 30 fps) where flat 2D card characters act in a code-built 3D world under a camera that never stops, rendered with three.js in headless Chrome. Starts with a script generator (recreate the user's script, or find and validate a true idea) in the house storytelling style, then a voice, a storyboard, the build, a per-shot check and the render. Use when asked to make, continue or fix a 3D cutout Short.
+---
+
+# 3D cutout Shorts
+
+The full skill is the root of this repository. Read, in this order, before doing anything else:
+1. `STANDING_ORDERS.md` (repository root): the user's standing instructions.
+2. `SKILL.md` (repository root): the workflow.
+3. `DIRECTOR_NOTES.md` and `RENDER_PREFERENCES.md`.
+
+Then follow `SKILL.md`. Commit and push every update to `main` (see `CLAUDE.md`).
