@@ -3,7 +3,13 @@
 This repository **is** the `3d-cutout-shorts` skill: the user's permanent copy, used in place of uploading a zip in every chat.
 When the user asks for a 3D cutout Short (or links this repository), work from here.
 
+## FIRST THING, EVERY CHAT: read `START_HERE.md`
+Before planning, research, scripts, storyboards, building, animation, rendering or answering anything about a Short, read
+`START_HERE.md` and every file it lists, in full. Your first reply starts with the three lines it asks for (last Short, latest
+rules, won't repeat). After every Short, update `START_HERE.md` and push it.
+
 ## Read first, every new Short and every revision
+0. `START_HERE.md`: the last Short, the latest rules, the don't-repeat list.
 1. `STANDING_ORDERS.md`: the user's standing instructions (render consent, full QA before showing anything, one continuous
    camera, sync, feet on the ground, ask "cloud or PC?" before rendering, action from the first frame, …).
 2. `SKILL.md`: the step-by-step workflow and its STOP points.

@@ -114,3 +114,8 @@ The first ~4 seconds of the last two Shorts felt static. The hook must be strong
   hook line's key words. No holds in the first 4 seconds.
 - Check it in QA: render frames at 0.0, 1.0, 2.0, 3.0 and 4.0 s; each must show visible movement and action, not a static scene.
 
+## 9. Read the instructions before doing anything (user, 20 Dec 2026)
+Before any planning, idea search, script, storyboard, build, animation or render, in every chat, read `START_HERE.md` and every
+file it lists, in full, so you know what was done last time, the latest instructions and the mistakes not to repeat. Start
+your first reply with its three lines (last Short, latest rules, won't repeat). After every Short, update `START_HERE.md`.
+

@@ -5,6 +5,9 @@ description: Make a vertical animated story Short (1080x1920, 30 fps) where flat
 
 # 3D cutout Shorts
 
+**FIRST, before anything else in any chat: read [START_HERE.md](START_HERE.md) and every file it lists** (what we did last
+time, the latest instructions, the mistakes not to repeat). Start your first reply with its three lines. Update it after every Short.
+
 **Read [Standing Orders](STANDING_ORDERS.md) first, before anything else, for every new Short and every revision.** They are the user's
 standing instructions: never render without the user's consent; full QA before showing anything (save usage); keep the Ghost Army
 detail level; camera moves land on the voice's words and are quicker; one continuous camera travels the script's geography (no hard cuts,
