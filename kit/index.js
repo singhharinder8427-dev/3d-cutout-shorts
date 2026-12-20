@@ -193,6 +193,8 @@ export function film({ shots, words = [], caption } = {}) {
       shotAt(t) { const i = shotAt(t); return { i, local: t - shots[i].from, shot: shots[i] }; },
       shots,
       core,
+      /** The built World of shot i (QA tools). */
+      world(i) { return worldFor(i); },
       timing() { return { duration }; },
       probeFrame() { return {}; },
       /** Dev and test aid (not used by the engine): framing problems and early moves over the whole film. */

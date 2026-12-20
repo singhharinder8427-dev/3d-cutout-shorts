@@ -147,7 +147,19 @@ if (has('serve')) {
 const info = await probe();
 console.log(`GPU: ${info.gpu} | ${info.shots.length} shots, ${info.duration.toFixed(2)} s`);
 
-if (has('board') || has('stills')) {
+if (has('anatomy')) {
+  state.provider = (() => { let sent = false; return () => (sent ? { type: 'done' } : (sent = true, { type: 'anatomy' })); })(); state.stats = [];
+  await runWorkers(1, { timeoutS: 300 });
+  const a = state.stats.find((s) => s.kind === 'anatomy')?.data; fs.writeFileSync(path.join(OUT, 'anatomy.json'), JSON.stringify(a)); console.log('ANATOMY ' + JSON.stringify(a));
+} else if (has('qa')) {
+  const beats = (arg('beats', '') ? arg('beats', '').split(',').map((n) => parseInt(n) - 1) : info.shots.map((_, i) => i));
+  state.provider = (() => { let sent = false; return () => (sent ? { type: 'done' } : (sent = true, { type: 'qa', beats, step: parseFloat(arg('step', '0.1')), pixelAt: arg('pixelAt', '0.2,0.5,0.8').split(',').map(Number) })); })();
+  state.stats = [];
+  await runWorkers(1, { timeoutS: 1500 });
+  const data = state.stats.find((s) => s.kind === 'qa')?.data || [];
+  fs.writeFileSync(path.join(OUT, 'qa_raw.json'), JSON.stringify(data));
+  console.log(`QA metrics for ${data.length} beats -> out/qa_raw.json`);
+} else if (has('board') || has('stills')) {
   const board = has('board');
   const times = board ? info.shots.map(([a, b]) => +((a + b) / 2).toFixed(2)) : arg('stills', '1').split(',').map(Number);
   const dir = path.join(OUT, (board ? 'board' : 'stills') + (LOOK === 'flat' ? '_flat' : ''));

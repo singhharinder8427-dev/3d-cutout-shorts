@@ -19,7 +19,12 @@ Your first reply in a chat starts with three short lines before anything else:
 - **Won't repeat:** the items from the list below that matter for this task.
 If you cannot list them, you have not read the files: go back to step 1.
 
-## 3. The last Short
+## 3. The Short in progress: "Why the Dutch Flooded Their Own Country" (`videos/dutch-waterline/`, 20 Dec 2026)
+Script, title, voice (58 s) and storyboard approved; all 13 beats built, **QA-passed and locked** (`lock.json`). Not yet rendered as video
+(needs the user's OK and the "cloud or PC?" answer). Known soft spots: horses are still stylised (buckskin, round limbs); lip sync, caption timing
+and face/shadow crops still to check before showing the board for approval (STOP 4).
+
+## 3b. The last finished Short
 **"Why Farmers Paint Eyes on Cow Butts"** (`videos/cow-eyes/`, 20 Dec 2026): 59 s, 13 beats, one continuous camera through one
 valley in Botswana, code-built cows, lions and a donkey, rendered on the cloud (24 min, software renderer).
 - **The user's verdict:** video quality "improved so much"; environments good; uploaded as is. The channel is growing: the
@@ -27,6 +32,7 @@ valley in Botswana, code-built cows, lions and a donkey, rendered on the cloud (
 - **What fell short:** the animals (lions especially) looked like dummies, not realistic; the first ~4 seconds felt static.
 
 ## 4. The latest rules (newest first; full text in `STANDING_ORDERS.md`)
+- **§10 QA by arithmetic + locks:** `node tools/qa.mjs`; measure with numbers, lock passing beats, never edit a locked beat.
 - **§9 Read the instructions first:** this file and everything it lists, before any work, every chat.
 - **§8 Action from frame 0:** the opening is already moving, with a clear action and no holds in the first 4 seconds.
   QA frames at 0, 1, 2, 3 and 4 s must each show visible action.
@@ -36,6 +42,8 @@ valley in Botswana, code-built cows, lions and a donkey, rendered on the cloud (
 - **§1–2 Consent and QA:** never render anything without the user's OK; full QA before showing anything.
 
 ## 5. Don't repeat (mistakes already made and flagged)
+- **Eyeballing instead of measuring.** Camera teleports, a camera inside a tree, hooves under the ground and neon horses all slipped past looking.
+- **Editing shared props after beats are locked.** Make it a beat-local option (see `polder(w, { clear })`); the lock catches the rest.
 - **Static openings.** A posed first frame or a slow drift in the first 4 seconds (Cow Eyes and the Short before it).
 - **Dummy animals.** Tube legs, ball-cluster manes, capsule bodies. Animals need real anatomy, proportions, fur and faces.
 - **Sped-up voices.** Never stretch a take past about 1.05× (1.19–1.21× sounded robotic). Shorten pauses instead.

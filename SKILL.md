@@ -134,6 +134,8 @@ agrees with its light source. If anything fails, fix it and inspect a new frame 
 to still-only requests as well. Then apply the [face shading checkpoint](RENDER_PREFERENCES.md#required-face-shading-checkpoint): crop every visible face at full resolution and confirm it shades as one smooth rounded head, with no crease from the chin, no flat patch, no hard split and nothing crossing it. Use the approved [environment studies checkpoint](DIRECTOR_NOTES.md#environment-studies-checkpoint)
 as the quality reference for texture and realism.
 
+**QA by arithmetic first** (Standing Orders §10): `node tools/qa.mjs videos/<slug>` until every beat passes, then `lock` them.
+
 **STOP 4:** show the user the board (`out/board.jpg`) and say in one line what each check found. Wait. When the user
 asks for a change in plain words ("add a few fish swimming past the boss in the fish tank shot"), make it in `scene.js`
 or `props.js`, run the board again and show it again. Render only when the user says so ("Render it").

@@ -119,3 +119,17 @@ Before any planning, idea search, script, storyboard, build, animation or render
 file it lists, in full, so you know what was done last time, the latest instructions and the mistakes not to repeat. Start
 your first reply with its three lines (last Short, latest rules, won't repeat). After every Short, update `START_HERE.md`.
 
+
+## 10. QA by arithmetic, and lock what passes (user, 20 Dec 2026)
+Looking and fixing by eye missed things (a camera "whip" that was really a 450 m/s teleport, a horse hoof 9 cm under the ground, a camera
+inside a tree). From now on every beat is **measured with numbers** and **locked** when it passes, so later passes only touch what is still wrong.
+- **Measure:** `node tools/qa.mjs videos/<slug>` (cloud: set `CHROME=` as in CLAUDE.md; about 90 s for a whole film). `RULES` in `tools/qa.mjs` are the limits:
+  framing counts (head cut, in the caption band, hidden, small), camera inside a solid or tree, nearest surface to the lens, camera still too long,
+  camera speed (no teleports), the first 4 s moving, camera hand-off between beats, feet float/sink, head overlap, empty frames (dominant colour,
+  detail), face brightness, animal brightness/saturation/blue, a camera move on every key word, per-beat story assertions and focus objects
+  (`w.keyTimes`, `w.focus`, `w.asserts`, `w.pixelNeeds`, set with `story()` in the scene), and horse anatomy ratios (`--anatomy`).
+- **A rule the numbers missed is a bug in the rules:** add a rule for it (the neon horse added the saturation rule; the empty flood added `pixelNeeds`).
+- **Lock:** `node tools/qa.mjs lock videos/<slug> --beats 3,4` (refuses a beat that fails). A lock stores three frame hashes and the beat's source hash.
+  `node tools/qa.mjs videos/<slug>` verifies locked beats first: **LOCK BROKEN** means an edit changed an approved beat: revert it or make it a
+  beat-local option (the old value stays the default). Measure only unlocked beats; never edit a locked beat's code. `unlock` only when the user asks for a change to it.
+- **Fix order:** one QA pass lists every failure with numbers; fix all of them, re-run, lock what passes, repeat. Eyeball the board once at the end.

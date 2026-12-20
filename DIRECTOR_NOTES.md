@@ -98,3 +98,10 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
   on action and continuous motion from frame 0 to make the hook stronger.
 - **Push next time:** an action-packed opening that moves from the first frame, and more realistic animals.
 
+
+## Dutch Waterline build notes (20 Dec 2026)
+- **User rule:** measure everything with maths and lock what is fixed so only broken things are regenerated (`STANDING_ORDERS.md` §10, `tools/qa.mjs`, `kit/qa.js`).
+- **Learned:** a camera route must fit the world: a 55 m world made every "whip" a 90-450 m/s teleport; compressing the east side fixed all of them.
+  Aim shots with `KH(pos, headPoint, frac, fov)` (head at a set height in the frame) instead of guessing look points. Keep scenery out of camera routes
+  (`polder(w, { clear })`). Soldiers: plain tricorn (`hat: 'pirate', skull: false`). Horses: measure anatomy (`--anatomy`), keep coats desaturated (the grade pushes reds to neon).
+- **Push next time:** more natural horse limbs and gait; richer opening action; check lip sync and captions with numbers too.

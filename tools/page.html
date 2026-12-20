@@ -40,6 +40,17 @@ if (!S) {
         times.push(r.ms);
         await post(`/frame?f=${job.f}`, r.pixels);
       }
+      if (job.type === 'qa') {
+        const { qaBeat, qaPixels } = await import('/kit/qa.js'); const s = await scene('off'), out = [];
+        for (const i of job.beats) {
+          const m = qaBeat(s, i, { step: job.step || 0.1, panDeg: job.panDeg || 25 }), len = m.len; m.pixels = [];
+          for (const u of job.pixelAt || [0.2, 0.5, 0.8]) m.pixels.push(qaPixels(s, i, Math.min(len - 0.02, Math.max(0.02, u * len)), width, height));
+          for (const n of m.needs || []) n.px = qaPixels(s, i, Math.min(len - 0.02, Math.max(0.02, n.t)), width, height);
+          out.push(m);
+        }
+        await post('/stat', { kind: 'qa', data: out }, true);
+      }
+      if (job.type === 'anatomy') { const P = await import('/video/props.js'); await post('/stat', { kind: 'anatomy', data: P.horse({}).userData.measure() }, true); }
       if (job.type === 'audit') { const s = await scene('off'); await post('/stat', { kind: 'audit', audit: s.audit({ step: 0.25 }) }, true); }
     }
     await post('/report', { w: WID, times }, true);
