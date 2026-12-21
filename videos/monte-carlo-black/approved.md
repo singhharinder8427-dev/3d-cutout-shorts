@@ -25,3 +25,4 @@
   rake, the top hat borrows from the lady beside him and the gentleman at the table's end. Awaiting STOP 4 (board).
 - 21 Dec 2026, STOP 4: the user approved the board. Next: ask cloud or PC (Standing Orders §7), then render and mux the sound mix.
 - 21 Dec 2026: the user chose to render on the cloud.
+- 21 Dec 2026: rendered on the cloud (1719 frames, motion blur, 4 workers, 21 min), sound mix muxed (out/monte-carlo-black_sound.mp4, 57.0 s). Checked: opening 0-4 s in motion, last 10 s picture matches words, audio report all PASS. Awaiting the user's verdict.
