@@ -19,17 +19,18 @@ Your first reply in a chat starts with three short lines before anything else:
 - **Won't repeat:** the items from the list below that matter for this task.
 If you cannot list them, you have not read the files: go back to step 1.
 
-## 3. The Short in progress: "Why the Dutch Flooded Their Own Country" (`videos/dutch-waterline/`, 20 Dec 2026)
-Script, title, voice (58 s) and storyboard approved; all 13 beats built, **QA-passed and locked** (`lock.json`). Not yet rendered as video
-(needs the user's OK and the "cloud or PC?" answer). Known soft spots: horses are still stylised (buckskin, round limbs); lip sync, caption timing
-and face/shadow crops still to check before showing the board for approval (STOP 4).
+## 3. The last Short
+**"Why the Dutch Flooded Their Own Country"** (`videos/dutch-waterline/`, 20-21 Dec 2026): 58 s, 13 beats, one continuous camera over one
+Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon, boats, code-built horses), rendered on the cloud (28 min).
+- **The user's verdict:** "amazing", "this is what one camera carrying the story means": the camera angles, shots and details "on point".
+  Wrapped up as finished. **Keep this method:** a compact connected world, camera aimed with `KH`, per-beat QA by arithmetic, locks.
+- **What was still soft:** horses stylised (buckskin, round limbs); no sound effects or music yet (voice only); lip sync, caption timing and
+  face crops were not measured; the first render's last words showed the camera leaving the general (fixed, re-rendered and spliced).
+- **Method that worked (reuse it):** `node tools/qa.mjs` (Standing Orders §10) measures framing, camera clearance and speed, feet, brightness,
+  empty frames and story assertions; `lock` freezes passing beats; `story(w, s, {...})` in `scene.js` declares key words, focus objects and assertions.
 
-## 3b. The last finished Short
-**"Why Farmers Paint Eyes on Cow Butts"** (`videos/cow-eyes/`, 20 Dec 2026): 59 s, 13 beats, one continuous camera through one
-valley in Botswana, code-built cows, lions and a donkey, rendered on the cloud (24 min, software renderer).
-- **The user's verdict:** video quality "improved so much"; environments good; uploaded as is. The channel is growing: the
-  previous Short in this style about 4,000 views, a Short posted the same day about 1,000 views in under 30 minutes.
-- **What fell short:** the animals (lions especially) looked like dummies, not realistic; the first ~4 seconds felt static.
+## 3b. The Short before it
+**"Why Farmers Paint Eyes on Cow Butts"** (`videos/cow-eyes/`): the animals (lions especially) looked like dummies; the first ~4 s felt static.
 
 ## 4. The latest rules (newest first; full text in `STANDING_ORDERS.md`)
 - **§10 QA by arithmetic + locks:** `node tools/qa.mjs`; measure with numbers, lock passing beats, never edit a locked beat.

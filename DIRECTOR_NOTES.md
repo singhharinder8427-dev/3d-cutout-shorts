@@ -105,3 +105,12 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
   Aim shots with `KH(pos, headPoint, frac, fov)` (head at a set height in the frame) instead of guessing look points. Keep scenery out of camera routes
   (`polder(w, { clear })`). Soldiers: plain tricorn (`hat: 'pirate', skull: false`). Horses: measure anatomy (`--anatomy`), keep coats desaturated (the grade pushes reds to neon).
 - **Push next time:** more natural horse limbs and gait; richer opening action; check lip sync and captions with numbers too.
+
+## Dutch Waterline feedback (21 Dec 2026)
+- **Praised, keep in every Short:** "one camera carrying the story": the connected world and the camera route from beat to beat, the angles and
+  shots, the detail. The user called it amazing and wrapped it up.
+- **Keep:** the build order that got there: script, voice, storyboard route, a world small enough for real camera moves (no move over ~25 m/s
+  average), `KH` head-aimed shots, `qa.mjs` per-beat measuring, locks, one eyeball pass at the end.
+- **Flagged / still soft:** horses are stylised; no SFX or music yet; the last line must show its picture (the camera left the general on the
+  last words in the first render; fixed and covered by a focus rule). Add numeric checks for lip sync and caption timing next time.
+- **Push next time:** a sound-effects and music mix built from the picture cues; more natural animals; an action-packed opening again.
