@@ -58,6 +58,7 @@ that makes it watchable. The story does not need to be real. Only the phenomenon
 1. **Pick a phenomenon.** Any "why is it like this?" thing: an object, a rule, a natural effect, a design detail, a habit of the body or of
    money. Examples already used: sound tearing a rocket apart (water tower), a tiny hole in a plane window, a tree beside a road, a flooded
    country. Do not limit yourself to history anecdotes or earlier research; the pool is everything in the physical and human world.
+   The bank is `ideas/phenomena.json`; `node tools/ideas.mjs` ranks it and shows each idea's open gates (`show <id>` for the full wrapper).
    For a batch, list 15–20 phenomena with a one-line true explanation each, grouped by area (engineering, transport, body, money, food,
    nature, safety rules, odd jobs, buildings, machines).
 2. **Gates (all must pass):** one true explanation with two independent sources; a **visible cause and effect** (you can show it going

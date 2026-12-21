@@ -1,0 +1,451 @@
+[
+ {
+  "id": "plane-window-hole",
+  "area": "transport",
+  "title": "Why Airplane Windows Have a Tiny Hole",
+  "phenomenon": "Tiny hole in the middle pane of airliner windows",
+  "explanation": "Lets the outer pane carry the cabin pressure load, keeps the middle pane as a spare, and lets moisture escape so the glass does not fog.",
+  "number": "about 8 psi cabin-to-outside difference at cruise",
+  "numberNote": "sources give roughly 8-8.7 psi",
+  "subject": "a rookie engineer",
+  "objective": "prove the hole is needed",
+  "mocker": "boss and a rival with airtight windows",
+  "taunt": "a cork (\"Need a plug?\")",
+  "test": "both jets climb; the airtight window frosts over and its spare pane is already loaded",
+  "sources": [
+   "https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371",
+   "https://fortune.com/2015/06/01/airplane-window-holes/",
+   "https://www.afar.com/magazine/why-airplane-windows-have-tiny-holes"
+  ],
+  "caveats": "Script written (videos/plane-window-hole) but NOT approved: it was the example of the method.",
+  "scores": {
+   "curiosity": 5,
+   "stakes": 4,
+   "visual": 4,
+   "familiarity": 5,
+   "twist": 4
+  },
+  "status": "example-not-approved",
+  "pagesRead": false
+ },
+ {
+  "id": "tuned-mass-damper",
+  "area": "buildings",
+  "title": "Why Taipei 101 Has a Giant Steel Ball Inside",
+  "phenomenon": "A skyscraper hangs a huge weight inside that swings against the sway",
+  "explanation": "A heavy pendulum lags behind the building and pushes against its motion, turning the sway into heat.",
+  "number": "660 tonnes, hung between floors 87 and 92",
+  "numberNote": "Guinness: swung 1 m in Typhoon Soudelor, Aug 2015; 40% damping is a vendor claim",
+  "subject": "a young structural engineer",
+  "objective": "stop the tower swaying in a typhoon",
+  "mocker": "an owner who wants that space sold as offices",
+  "taunt": "a toy pendulum on the desk",
+  "test": "typhoon hits two towers; the one without the ball sways until cups slide",
+  "sources": [
+   "https://www.guinnessworldrecords.com/world-records/774616-largest-tuned-mass-damper",
+   "https://www.slate.com/blogs/atlas_obscura/2014/11/17/the_tuned_mass_damper_of_taipei_101_in_taiwan.html"
+  ],
+  "caveats": "Mass quoted as 660 metric tonnes (728 short tons); swing limit 59 in vs 1.5 m differ by source.",
+  "scores": {
+   "curiosity": 5,
+   "stakes": 4,
+   "visual": 5,
+   "familiarity": 3,
+   "twist": 4
+  },
+  "status": "candidate",
+  "pagesRead": false
+ },
+ {
+  "id": "crumple-zone",
+  "area": "cars",
+  "title": "Why Cars Are Built to Crush",
+  "phenomenon": "A car body that collapses on purpose in a crash",
+  "explanation": "The front crushes in a controlled way, so the stop takes longer and the force on people is lower, while the stiff cabin stays intact.",
+  "number": "none firm",
+  "numberNote": "Thatcham 15,000 lives/year (UK) is second-hand, unverified",
+  "subject": "a car designer",
+  "objective": "make the car crush on purpose",
+  "mocker": "a boss who wants a car that looks \"strong\"",
+  "taunt": "a hammer he taps on every fender",
+  "test": "two cars hit the same wall; the rigid one stops dead, the crumpling one eases to a stop",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Crumple_zone",
+   "https://physicstoday.aip.org/opinion/crumple-zones"
+  ],
+  "caveats": "Needs one hard number (for example a measured stopping distance) from a crash-test source.",
+  "scores": {
+   "curiosity": 4,
+   "stakes": 5,
+   "visual": 4,
+   "familiarity": 5,
+   "twist": 3
+  },
+  "status": "candidate",
+  "pagesRead": false
+ },
+ {
+  "id": "otis-safety-brake",
+  "area": "history",
+  "title": "The Man Who Cut His Own Rope",
+  "phenomenon": "Elevator safety brake that locks when the cable fails",
+  "explanation": "A spring-loaded catch engages ratchet bars on the shaft walls if the rope goes slack.",
+  "number": "1854 demonstration, New York Crystal Palace",
+  "numberNote": "Details differ: axe (most sources) vs saber (PBS); date 1853 vs 1854",
+  "subject": "an elevator inventor",
+  "objective": "prove his brake works in public",
+  "mocker": "a crowd that is sure he will fall",
+  "taunt": "an axe he lifts for the crowd",
+  "test": "he rides the platform up, the rope is cut, it drops a few inches and stops",
+  "sources": [
+   "https://www.asme.org/topics-resources/content/elisha-graves-otis",
+   "https://www.scientificamerican.com/blog/anecdotes-from-the-archive/hold-the-elevator-how-otis-s-early-systems-worked/"
+  ],
+  "caveats": "A real named person: no invented quotes allowed; dramatize with roles only or keep to sourced words.",
+  "scores": {
+   "curiosity": 4,
+   "stakes": 5,
+   "visual": 5,
+   "familiarity": 4,
+   "twist": 4
+  },
+  "status": "candidate",
+  "pagesRead": false
+ },
+ {
+  "id": "ablative-heat-shield",
+  "area": "space",
+  "title": "Why a Spacecraft Burns on Purpose",
+  "phenomenon": "A heat shield that is designed to burn away",
+  "explanation": "Material melts, chars and vaporizes, carrying heat away from the capsule instead of into it.",
+  "number": "surface about 1,480 C (2,700 F)",
+  "numberNote": "Figure is uncited on Wikipedia: treat as approximate; find NASA figure",
+  "subject": "a capsule engineer",
+  "objective": "keep the crew alive through re-entry",
+  "mocker": "a boss who wants a shield that does not burn",
+  "taunt": "a cooking pan he waves",
+  "test": "two capsules re-enter; the shield that burns away keeps the cabin cool",
+  "sources": [
+   "https://engineering.mit.edu/ask-an-engineer/why-dont-spacecraft-burn-up-or-veer-off-course-during-reentry-from-space",
+   "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/spacecraft-re-entry/"
+  ],
+  "caveats": "Needs a solid NASA temperature before use.",
+  "scores": {
+   "curiosity": 4,
+   "stakes": 5,
+   "visual": 5,
+   "familiarity": 4,
+   "twist": 4
+  },
+  "status": "candidate",
+  "pagesRead": false
+ },
+ {
+  "id": "expansion-joints",
+  "area": "transport",
+  "title": "Why Bridges Have Gaps in Them",
+  "phenomenon": "Gaps in bridge decks",
+  "explanation": "Steel and concrete expand with heat; joints give the bridge room so it does not buckle or crack.",
+  "number": "steel expands about 12 millionths per degree C",
+  "numberNote": "a 100 m span with a 50 C swing moves about 6 cm: my calculation, illustrative only",
+  "subject": "a bridge contractor",
+  "objective": "build a smooth, gapless bridge",
+  "mocker": "an inspector who wants it seamless",
+  "taunt": "a ruler he measures the gap with",
+  "test": "a summer heat wave pushes the gapless deck up while the gapped bridge breathes",
+  "sources": [
+   "https://practical.engineering/blog/2018/8/1/why-do-bridges-move",
+   "https://azdot.gov/blog-article/expansion-joints-give-bridges-room-breathe"
+  ],
+  "caveats": "No sourced real-world joint width; do not state the calculated inches as fact.",
+  "scores": {
+   "curiosity": 4,
+   "stakes": 4,
+   "visual": 5,
+   "familiarity": 4,
+   "twist": 4
+  },
+  "status": "candidate",
+  "pagesRead": false
+ },
+ {
+  "id": "tyre-treads",
+  "area": "cars",
+  "title": "Why Tires Have Grooves",
+  "phenomenon": "Tread grooves pump water out from under a tire",
+  "explanation": "Grooves channel water away so rubber, not water, touches the road (hydroplaning).",
+  "number": "about 30 litres of water per second at 80 km/h (Continental)",
+  "numberNote": "Other sources: about a gallon per second; about 8 gallons at 50 mph: figures differ",
+  "subject": "a tire maker",
+  "objective": "sell a perfectly smooth, \"faster\" tire",
+  "mocker": "a racing fan who loves slicks",
+  "taunt": "a water pistol he squirts",
+  "test": "rain: the smooth tire skates on water, the grooved tire grips",
+  "sources": [
+   "https://www.continental-tires.com/au/en/b2c/tire-knowledge/aquaplaning.html",
+   "https://www.ipm.org/show/amomentofscience/2019-09-13/tires-treads"
+  ],
+  "caveats": "Pick one sourced figure; quote it with its speed.",
+  "scores": {
+   "curiosity": 4,
+   "stakes": 4,
+   "visual": 5,
+   "familiarity": 5,
+   "twist": 3
+  },
+  "status": "candidate",
+  "pagesRead": false
+ },
+ {
+  "id": "runway-numbers",
+  "area": "transport",
+  "title": "Why Runways Get Renamed",
+  "phenomenon": "Runway numbers are compass headings and change when magnetic north drifts",
+  "explanation": "The number is the magnetic heading divided by 10 and rounded; as the pole moves, the heading, and the number, changes.",
+  "number": "01-36; Tampa renumbered in 2011",
+  "numberNote": "Threshold for renumbering differs by source (3, 5 or 7 degrees)",
+  "subject": "a young airport planner",
+  "objective": "paint the numbers once and forever",
+  "mocker": "a boss who hates repainting",
+  "taunt": "a paint roller",
+  "test": "a pilot lines up by compass and the old number is wrong",
+  "sources": [
+   "https://www.flyingmag.com/?p=174641",
+   "https://www.nbcnews.com/news/amp/wbna40977699"
+  ],
+  "caveats": "Do not state a degree threshold as fact.",
+  "scores": {
+   "curiosity": 5,
+   "stakes": 3,
+   "visual": 4,
+   "familiarity": 4,
+   "twist": 5
+  },
+  "status": "candidate",
+  "pagesRead": false
+ },
+ {
+  "id": "marker-balls",
+  "area": "power",
+  "title": "Why Power Lines Wear Orange Balls",
+  "phenomenon": "Big spheres on power lines make them visible to aircraft",
+  "explanation": "Thin wires are nearly invisible from the air; marker balls make them easy to see.",
+  "number": "36-inch balls (20-inch allowed in some cases)",
+  "numberNote": "FAA advised use from the 1950s",
+  "subject": "a lineman",
+  "objective": "hang bright balls on a line",
+  "mocker": "a crew that calls them silly decorations",
+  "taunt": "a party balloon",
+  "test": "a helicopter in haze: the unmarked line vs the marked one",
+  "sources": [
+   "https://www.popsci.com/technology/what-are-those-orange-balls-on-some-power-lines/",
+   "https://www.slashgear.com/1788029/power-lines-balls-function-explained"
+  ],
+  "caveats": "Debunk myths (weights, sensors) are unproven; do not repeat them.",
+  "scores": {
+   "curiosity": 4,
+   "stakes": 4,
+   "visual": 4,
+   "familiarity": 4,
+   "twist": 3
+  },
+  "status": "candidate",
+  "pagesRead": false
+ },
+ {
+  "id": "conical-wheels",
+  "area": "trains",
+  "title": "Why Train Wheels Are Cone-Shaped",
+  "phenomenon": "Train wheels are slightly tapered so the axle steers itself around curves",
+  "explanation": "On a curve the outer wheel rides a larger diameter, covers more ground, and the pair follows the track without grinding.",
+  "number": "taper about 1 in 20",
+  "numberNote": "Too much taper causes oscillation at speed; BART used cylindrical wheels until 2016",
+  "subject": "a rail mechanic",
+  "objective": "make the wheels flat and simple",
+  "mocker": "a boss who thinks cones are a mistake",
+  "taunt": "a spirit level",
+  "test": "train enters a curve: flat wheels squeal and grind, cones glide",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wheelset_(rail_transport)",
+   "https://the-contact-patch.com/book/rail/r1610-the-wheelset"
+  ],
+  "caveats": "Good twist; confirm the 1 in 20 against a rail-industry source.",
+  "scores": {
+   "curiosity": 5,
+   "stakes": 3,
+   "visual": 4,
+   "familiarity": 3,
+   "twist": 5
+  },
+  "status": "candidate",
+  "pagesRead": false
+ },
+ {
+  "id": "arch-dam",
+  "area": "buildings",
+  "title": "Why Dams Curve",
+  "phenomenon": "Arch dams push the water load sideways into the canyon walls",
+  "explanation": "The curve turns horizontal water pressure into compression carried into the valley rock.",
+  "number": "none firm",
+  "numberNote": "Dara Dam (6th century) is a historical note, not a number",
+  "subject": "a young dam builder",
+  "objective": "build a curved, thin dam",
+  "mocker": "a boss who wants a straight, heavy wall",
+  "taunt": "a ruler held to the curve",
+  "test": "the reservoir fills: the straight thin wall slides, the arch locks into the rock",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arch_dam",
+   "https://engineerfix.com/how-an-arch-dam-works-the-engineering-explained/"
+  ],
+  "caveats": "Needs a number (a real dam height, thickness or cost saving).",
+  "scores": {
+   "curiosity": 4,
+   "stakes": 5,
+   "visual": 4,
+   "familiarity": 4,
+   "twist": 3
+  },
+  "status": "candidate",
+  "pagesRead": false
+ },
+ {
+  "id": "track-ballast",
+  "area": "trains",
+  "title": "Why Railroad Tracks Sit on Rocks",
+  "phenomenon": "Crushed stone under rails",
+  "explanation": "The stone drains water, spreads the load and locks the ties in place.",
+  "number": "none firm",
+  "numberNote": "—",
+  "subject": "a track worker",
+  "objective": "keep the rocks under the track",
+  "mocker": "a boss who wants a clean, flat track",
+  "taunt": "a broom",
+  "test": "heavy train and a storm: the rockless track sinks and shifts",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Track_ballast",
+   "https://www.txdot.gov/manuals/rrd/rho/exhibit_a_and_pse_design/track_design-i1005639/ballast-i1005789.html"
+  ],
+  "caveats": "Needs a real number; weaker visual twist.",
+  "scores": {
+   "curiosity": 4,
+   "stakes": 3,
+   "visual": 4,
+   "familiarity": 3,
+   "twist": 3
+  },
+  "status": "candidate",
+  "pagesRead": false
+ },
+ {
+  "id": "bulbous-bow",
+  "area": "ships",
+  "title": "Why Big Ships Have a Bulb on the Nose",
+  "phenomenon": "Bulbous bow cancels the ship's own bow wave",
+  "explanation": "The bulb makes a wave that cancels the bow wave, cutting drag.",
+  "number": "12-15% better fuel efficiency (large ships, encyclopedia range)",
+  "numberNote": "Not a single controlled study; slower ships gain less",
+  "subject": "a naval architect",
+  "objective": "add the bulb",
+  "mocker": "a captain who says it looks ugly",
+  "taunt": "a bath toy duck",
+  "test": "two ships at speed: one drags a huge wave, one cuts clean",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bulbous_bow",
+   "https://maritime-forum.ec.europa.eu/5-hull-modifications_en"
+  ],
+  "caveats": "Quote the 12-15% as \"about\", with its caveat.",
+  "scores": {
+   "curiosity": 3,
+   "stakes": 3,
+   "visual": 4,
+   "familiarity": 3,
+   "twist": 4
+  },
+  "status": "candidate",
+  "pagesRead": false
+ },
+ {
+  "id": "cooling-tower-shape",
+  "area": "power",
+  "title": "Why Cooling Towers Curve In",
+  "phenomenon": "Hyperboloid cooling towers are strong with very thin concrete",
+  "explanation": "The double-curved shape resists wind and allows a very thin shell, and the narrow waist helps airflow.",
+  "number": "none firm",
+  "numberNote": "Student-style page claims about straight-line construction: low confidence",
+  "subject": "a power-plant engineer",
+  "objective": "build the tower with straight walls",
+  "mocker": "a boss who thinks curves cost more",
+  "taunt": "a plumb line",
+  "test": "wind storm: the straight tower buckles, the curved one stands",
+  "sources": [
+   "https://www.designingbuildings.co.uk/w/Cooling_tower_design_and_construction",
+   "https://www.wikipedia.org/wiki/Hyperboloid_structure"
+  ],
+  "caveats": "Needs a number.",
+  "scores": {
+   "curiosity": 3,
+   "stakes": 3,
+   "visual": 4,
+   "familiarity": 3,
+   "twist": 3
+  },
+  "status": "candidate",
+  "pagesRead": false
+ },
+ {
+  "id": "round-manholes",
+  "area": "cities",
+  "title": "Why Manhole Covers Are Round",
+  "phenomenon": "A round lid cannot fall through its own hole",
+  "explanation": "A circle has the same width in every direction, so it cannot tilt and drop through.",
+  "number": "none",
+  "numberNote": "Some sources say the real reason is the hole is round for earth pressure: contested",
+  "subject": "a city worker",
+  "objective": "make the lid square",
+  "mocker": "a boss who likes square lids",
+  "taunt": "a tape measure",
+  "test": "a square lid tips and drops into the hole; the round one never can",
+  "sources": [
+   "https://www.livescience.com/32441-why-are-manhole-covers-round.html",
+   "https://www.mentalfloss.com/transportation/roads/why-are-manhole-covers-round"
+  ],
+  "caveats": "Contested explanation and no number: lowest priority.",
+  "scores": {
+   "curiosity": 4,
+   "stakes": 2,
+   "visual": 3,
+   "familiarity": 5,
+   "twist": 3
+  },
+  "status": "candidate",
+  "pagesRead": false
+ },
+ {
+  "id": "control-joints",
+  "area": "roads",
+  "title": "Why Sidewalks Have Lines",
+  "phenomenon": "Cuts in concrete tell it where to crack",
+  "explanation": "Concrete shrinks as it dries; a cut a quarter of the slab thick makes the crack form in a straight line.",
+  "number": "cut depth about a quarter of slab thickness; spacing at most 15 ft (NRMCA)",
+  "numberNote": "Spacing rules differ across sources",
+  "subject": "a concrete worker",
+  "objective": "skip the cuts",
+  "mocker": "a boss who wants a smooth slab",
+  "taunt": "a chalk line",
+  "test": "slab dries: the uncut one cracks in random zig-zags, the cut one cracks in the cut",
+  "sources": [
+   "https://www.cement.org/learn/concrete-technology/concrete-construction/contraction-control-joints-in-concrete-flatwork",
+   "https://www.jlconline.com/how-to/foundations/q-a-preventing-cracks-in-concrete-slabs_o"
+  ],
+  "caveats": "Use only the quarter-thickness figure.",
+  "scores": {
+   "curiosity": 3,
+   "stakes": 3,
+   "visual": 4,
+   "familiarity": 3,
+   "twist": 3
+  },
+  "status": "candidate",
+  "pagesRead": false
+ }
+]
