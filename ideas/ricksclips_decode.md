@@ -61,3 +61,37 @@ None has an exclamation. Two have no number. None has a "not X, but Y" hook. The
 6. The ending is the payoff or a hard aphorism. There is no moral sermon and no subscribe line.
 7. A second-person variant ("Imagine your boss…") works for social and psychological phenomena.
 8. Real people are never named (Zhang Heng is not named in the Jar).
+
+## Update 2: three more transcripts (21 Dec 2026)
+Idea Zone (17.0M), the gambling window (16.9M) and the roller coaster (16.1M). Storm Oil was sent again (same text).
+
+| | Idea Zone | Gambling window | Roller coaster |
+|---|---|---|---|
+| Words / read time | 122 / ~35 s | 160 / ~46 s | 237 / ~68 s |
+| Mode | "you" how-to + mechanism | "you" mystery walk | rival story |
+| Phenomenon | hypnagogia (half-sleep state) | pachinko prize-exchange loophole | clothoid loop (gentle bottom curve) |
+| Line 1 | odd act + promise ("If you fall asleep holding two steel balls, you might wake up a genius.") | contradiction ("Gambling is illegal in Japan. Yet…") | odd act ("He bent the roller coaster's loop out of shape.") |
+| Conflict | none: just a weird act | none: a mystery the viewer walks through | rival copies, then sabotages, and the sabotage backfires |
+| Hero loses first | — | the counter won't pay you | his test dummy comes back crushed |
+| "You see" | once, early (the how-to) | once, before the reveal | twice (the stakes, then the fact) |
+| Real name | Edison, hedged as "rumored" | none | none |
+| Everyday picture | — | — | a car on a hairpin turn at 5 vs 60 |
+| Last line | ends on "forget everything" (loops into line 1) | "on paper, nobody gambled" | the rival's cart hits the bottom of the circle |
+
+Our checker on these: Idea Zone and the window FAIL on length and mockery; the coaster FAILs only on mockery (the rival laughs, but there is no quoted line).
+**Two 17M hits would fail our own check.** Length 190–245 words and a quoted mocker are not requirements.
+
+## The formula so far (7 videos: Jar, Railroad, Japan job, Storm Oil, Idea Zone, gambling window, roller coaster)
+Three modes, all built on one real phenomenon:
+- **A. Rival or mocker story** (Jar, Railroad, Storm Oil, Roller coaster): odd act, mockery, the hero loses first, escalation in steps,
+  a one-line climax, then the explanation. Sometimes the rival's own sabotage causes his fall (coaster).
+- **B. "You" mystery walk** (Japan job, gambling window): the viewer is the subject. Contradiction, then step-by-step discovery,
+  then "You see" the loophole, then a hard one-liner.
+- **C. "You" weird-act mini** (Idea Zone): an odd act plus a promise, then the mechanism, in about 35 s. No conflict at all.
+What every one of them shares:
+- Line 1 is the odd act or a contradiction, in plain words (no "not X, but Y" needed).
+- "You see" marks the turn to the truth: once, sometimes twice.
+- The explanation sits in the last third. No exclamations, no moral sermon, no subscribe line.
+- Length 120–240 words (35–68 s).
+- Real people are not named, or hedged ("was rumored to").
+- The hero is not always smart: "Does he know what he's doing? Not really." Luck and irony are allowed.
