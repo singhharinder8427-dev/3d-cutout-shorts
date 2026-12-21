@@ -140,3 +140,8 @@ cannon, drum). The engine exists (`guide/audio.md`, `kit/audio.js`, `tools/audio
 - Never add music or effects to a finished or locked video unless the user asks for it for that video.
 - When asked: declare cues with `sound()`, extract (`--audio-cues`), mix (`tools/audio/mix.py`), pass the audio report, then mux onto the video (no re-render).
 - Sound is a separate step after the picture is locked; it never changes a locked beat.
+
+## 12. Reuse the shared library (user, 21 Dec 2026)
+Characters and world pieces are saved once in `kit/library/` (catalogue: `LIBRARY.md`) so no Short rewrites a sky, tree row, park, bench or character.
+- Before building any place or character, check `LIBRARY.md` and `kit/`; reuse first, build only what is missing.
+- After each Short, move its new reusable pieces and looks into `kit/library/` and update `LIBRARY.md` (copy; never edit a locked Short's files).

@@ -23,6 +23,8 @@ export * from './textures.js';
 export * from './nature.js';
 export * from './interiors.js';
 export * from './audio.js';
+/** Shared cast and world pieces (kit/library, see LIBRARY.md): `import { library } from 'cutout'`. */
+export * as library from './library/index.js';
 
 /** How many built shot worlds stay in memory; older ones are disposed (geometries, materials, shadow maps). */
 export const KEEP_WORLDS = 3;
