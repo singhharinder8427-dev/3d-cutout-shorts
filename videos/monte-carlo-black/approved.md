@@ -23,3 +23,4 @@
   turned to the lens. Sound: 46 cues + D-minor tension music; audio.json "cue_gain": "relative" (new opt-in in mix.py); audio report all PASS
   (-14.1 LUFS, voice 20.5 dB over the bed). Staging changes vs storyboard: the cat sits on the table (not a lap), a second croupier works the
   rake, the top hat borrows from the lady beside him and the gentleman at the table's end. Awaiting STOP 4 (board).
+- 21 Dec 2026, STOP 4: the user approved the board. Next: ask cloud or PC (Standing Orders §7), then render and mux the sound mix.
