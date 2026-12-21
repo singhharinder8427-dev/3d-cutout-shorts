@@ -1,0 +1,38 @@
+# Ricks Clips story-format Shorts (Oct-Dec 2026): YouTube id | title. Listed with yt-dlp --flat-playlist on 21 Dec 2026.
+# Transcripts not fetched: YouTube blocks this cloud server's IP. Run from a home connection:
+#   yt-dlp --skip-download --write-auto-subs --sub-langs en --sub-format json3 -o "%(id)s" https://www.youtube.com/shorts/<id>
+fRiuArwaa5E|The Spike Effect
+uvpU0esVoKc|The Strangest Tree of World War I
+NpRAk-5VKlo|Why Astronauts Can't Flush in Space
+7dGWuCeZ8Ic|The Prisoner Who Tunneled Into a Bank
+R-mWVMM-LAs|Why Samurai Feared The Flying Thunder
+aD73kaL_PtY|The Instinct That Makes You Crash
+TRUkQ1wbV2E|How Mine Salting Worked
+i4hYq1oSXTg|How One Cart Stopped an Entire Army
+e9NoHjAXYIY|Why Drivers Started Filming The Road
+QlDPMzGmYac|This Shape Saved Roller Coasters
+HxqtHI62otM|The Pink Prison Cell Experiment
+7xS87iActkU|Why Perfect Railroads Don't Work
+Mz72MuPgnGY|Why Sailors Carried Storm Oil
+5WMQhPObNqQ|How a Mirror Rigged a Horse Race
+ZDy3xXA2iHk|The Town Built Around a Button
+LC8hYwUZ-kU|Why the Second Draw Always Wins
+t3OXkhlI6NQ|Every Memory Has a Price
+DEe0iKH4KIw|He Could Spot Winning Tickets Just by Looking
+GM9UKnZ6JFw|What the Grave Bell Really Meant
+VKsamN3Fk4U|Why Cashiers Keep Winning The Lottery
+0m6G8pDtzNs|The Job Nobody Wants in Japan
+nzbkkEZFM8g|The Burglar Who Only Moved Furniture
+VS1Z_Q-Klt8|The Ancient Jar That Warned an Empire
+lnYLIWP2l-I|Levels of Pirate Cannonballs
+jpFJ8Z_F-qU|This Knight Found the Ultimate Loophole
+PLe2Gu3FDuA|An Unstoppable Spear vs an Unbreakable Shield
+_sUAXTvJquk|How Painkillers Actually Work
+eQR3pgMiUF0|The Window That Breaks Japan's Gambling Law
+CJwgTrfrHL0|The Science Behind Slot Machines
+hdhggSABEws|The Scientist's Insane Time Test
+TgyHSIttwdM|Why Humans Can't Pick Random Numbers
+PL-Yro2meY4|Your Brain's Secret Idea Zone
+uRkLhDrKQeU|This Tree Hates You
+eSRnuL-fVSE|Would You Upload Your Brain?
+WbRdDyaPuAU|What If Humans Invented Teleportation?
