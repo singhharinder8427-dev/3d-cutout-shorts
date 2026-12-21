@@ -140,6 +140,9 @@ as the quality reference for texture and realism.
 asks for a change in plain words ("add a few fish swimming past the boss in the fish tank shot"), make it in `scene.js`
 or `props.js`, run the board again and show it again. Render only when the user says so ("Render it").
 
+## 6b. Sound (only when the user asks): music + sound effects
+After the picture is locked: [guide/audio.md](guide/audio.md). Declare `sound()` cues and a tension curve in the scene, extract them, mix with `tools/audio/mix.py`, pass its numbers, mux onto the rendered video.
+
 ## 7. Render (after the user's OK at STOP 4)
 **First ask: render on the cloud or on the user's PC?** ([Standing Orders §7](STANDING_ORDERS.md)). Wait for the answer.
 ```bash

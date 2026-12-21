@@ -33,6 +33,7 @@ Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon
 **"Why Farmers Paint Eyes on Cow Butts"** (`videos/cow-eyes/`): the animals (lions especially) looked like dummies; the first ~4 s felt static.
 
 ## 4. The latest rules (newest first; full text in `STANDING_ORDERS.md`)
+- **§11 Sound engine:** music from a tension curve + sound effects on picture cues (`guide/audio.md`). Built, not used on any Short yet; use only when the user asks.
 - **§10 QA by arithmetic + locks:** `node tools/qa.mjs`; measure with numbers, lock passing beats, never edit a locked beat.
 - **§9 Read the instructions first:** this file and everything it lists, before any work, every chat.
 - **§8 Action from frame 0:** the opening is already moving, with a clear action and no holds in the first 4 seconds.

@@ -1,0 +1,124 @@
+#!/usr/bin/env python3
+"""Audio pipeline: cues + tension curve -> sfx + music -> ducked under the voice -> loudness-matched mix, checked with numbers.
+
+    python3 tools/audio/mix.py videos/<slug>                       build out/audio/{sfx,music,mix}.wav and the report
+    python3 tools/audio/mix.py videos/<slug> --mux video.mp4 out.mp4   also lay the mix over a rendered video (video stream copied, no re-render)
+    python3 tools/audio/mix.py videos/<slug> --check               only measure an existing out/audio/mix.wav
+    options: --no-music  --no-sfx  --music-db -23  --target-lufs -14
+
+Inputs (all optional except the voice):
+  videos/<slug>/vo.wav|mp3|m4a      the voice (kept clear: music and effects duck under it)
+  videos/<slug>/words.json          word times; a cue may say {"word": 7, "dt": -0.05} so a re-timed voice re-times its sound
+  videos/<slug>/audio.json          hand-written cues and tension: {"music": {...}, "tension": [[t, 0..1]], "sfx": [{"t"|"word", "kind", "gain_db", ...}]}
+  videos/<slug>/out/audio_cues.json cues the scene declared with kit/audio.js `sound()` (extracted by: node tools/render-sw.mjs videos/<slug> --audio-cues)
+Cue fields: kind (see sfxlib.SFX), t (chapter s) or word+dt, gain_db (default per kind), dur/pitch/n/gap (per-sound options), duck (true: dip under speech).
+"""
+import json, os, re, subprocess, sys
+import numpy as np
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from sfxlib import SR, SFX
+import music as MUSIC
+
+KIT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+FF = os.environ.get('FFMPEG') or (os.path.join(KIT, 'node_modules', 'ffmpeg-static', 'ffmpeg') if os.path.exists(os.path.join(KIT, 'node_modules', 'ffmpeg-static', 'ffmpeg')) else 'ffmpeg')
+args = sys.argv[1:]
+flag = lambda k: f'--{k}' in args
+opt = lambda k, d=None: (args[args.index(f'--{k}') + 1] if f'--{k}' in args and args.index(f'--{k}') + 1 < len(args) else d)
+V = os.path.abspath(next((a for a in args if not a.startswith('--') and os.path.isdir(a)), '.'))
+OUT = os.path.join(V, 'out', 'audio'); os.makedirs(OUT, exist_ok=True)
+
+# per-kind default level in dB relative to the voice's loudness reference (peak 0 dB = the voice's own level)
+DB = {'splash': -9, 'water_rush': -16, 'drip': -18, 'squelch': -14, 'whoosh': -12, 'thud': -10, 'impact': -8, 'boom': -8, 'clank': -12, 'wood_scrape': -15, 'creak': -15, 'winch': -14,
+      'gulp': -14, 'hooves': -12, 'snort': -14, 'whinny': -12, 'footsteps': -16, 'crowd': -22, 'drum_hit': -10, 'drum_roll': -12, 'horn': -14, 'bugle': -13, 'bell': -15, 'chime': -16,
+      'tick': -20, 'riser': -16, 'downer': -14, 'sting_dark': -10, 'sting_win': -12, 'wind': -24}
+
+def decode(path):
+    r = subprocess.run([FF, '-v', 'error', '-i', path, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True)
+    return np.frombuffer(r.stdout, dtype=np.float32).astype(np.float64)
+def load_json(p, d):
+    return json.load(open(p)) if os.path.exists(p) else d
+def voice_path():
+    return next((os.path.join(V, f) for f in ('vo.wav', 'vo.mp3', 'vo.m4a') if os.path.exists(os.path.join(V, f))), None)
+def write_wav(path, x):
+    import wave
+    with wave.open(path, 'wb') as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
+def smooth_env(x, attack=0.04, release=0.35, win=0.05):
+    """Voice activity envelope 0..1: RMS in 50 ms hops, then attack/release smoothing, upsampled to samples."""
+    h = int(SR * win); n = len(x) // h; r = np.sqrt(np.mean(x[: n * h].reshape(n, h) ** 2, axis=1) + 1e-12)
+    thr = max(np.percentile(r, 95) * 0.12, 1e-4); a = (r > thr).astype(float); out = np.zeros(n); s = 0.0
+    for i in range(n):
+        k = attack / win if a[i] > s else release / win; s += (a[i] - s) / max(1.0, k); out[i] = s
+    return np.interp(np.arange(len(x)) / h, np.arange(n) + 0.5, out)
+
+voice_f = voice_path()
+if not voice_f: sys.exit('no vo.wav / vo.mp3 / vo.m4a in ' + V)
+voice = decode(voice_f); WORDS = load_json(os.path.join(V, 'words.json'), []); WORDS = WORDS['words'] if isinstance(WORDS, dict) else WORDS
+cfg = load_json(os.path.join(V, 'audio.json'), {}); scene = load_json(os.path.join(V, 'out', 'audio_cues.json'), {'sfx': [], 'tension': []})
+DUR = max(len(voice) / SR, WORDS[-1]['end'] if WORDS else 0) + float(cfg.get('tail', 0.5)); N = int(SR * DUR)
+
+def cue_time(c):
+    if 't' in c: return float(c['t'])
+    if 'word' in c: return WORDS[int(c['word'])]['start'] + float(c.get('dt', 0))
+    raise ValueError(f'cue needs t or word: {c}')
+cues = [dict(c) for c in (scene.get('sfx', []) + cfg.get('sfx', []))]
+if flag('check'):
+    mix = decode(os.path.join(OUT, 'mix.wav'))
+else:
+    sfx = np.zeros(N + SR); unknown = []
+    vo_env = smooth_env(np.pad(voice, (0, max(0, N - len(voice))))[:N])
+    for c in sorted(cues, key=cue_time):
+        k = c.get('kind')
+        if k not in SFX: unknown.append(k); continue
+        sig = SFX[k](c); g = 10 ** (float(c.get('gain_db', DB.get(k, -14))) / 20); t0 = cue_time(c); i = int(max(0, t0) * SR)
+        if c.get('duck'): sig = sig * (1 - 0.5 * vo_env[i: i + len(sig)] if i + len(sig) <= N else 1)
+        j = min(len(sfx), i + len(sig)); sfx[i:j] += sig[: j - i] * g
+    sfx = sfx[:N]
+    # music: tension curve = scene's + hand-written (hand-written wins when both give points); ducked under speech
+    tension = cfg.get('tension') or scene.get('tension') or []
+    mus = np.zeros(N) if flag('no-music') or not tension and not cfg.get('music') else MUSIC.render(tension or [[0, 0.3], [DUR, 0.3]], DUR, cfg.get('music', {}))
+    mus = np.pad(mus, (0, max(0, N - len(mus))))[:N]
+    mdb = float(opt('music-db', cfg.get('music', {}).get('gain_db', -23)))
+    duck = 1 - 0.55 * vo_env; mus = mus * 10 ** (mdb / 20) * duck
+    if flag('no-sfx'): sfx = sfx * 0
+    vo = np.pad(voice, (0, max(0, N - len(voice))))[:N]
+    peak = np.max(np.abs(vo)) + 1e-9; vo = vo / peak * 0.85                       # the voice leads: normalised to -1.4 dBFS before the master
+    sfx_s, mus_s = sfx * 0.85, mus * 0.85
+    raw = np.tanh((vo + sfx_s + mus_s) * 0.95) / np.tanh(0.95)
+    write_wav(os.path.join(OUT, 'sfx.wav'), sfx_s); write_wav(os.path.join(OUT, 'music.wav'), mus_s); write_wav(os.path.join(OUT, 'raw.wav'), raw)
+    tgt = opt('target-lufs', cfg.get('lufs', '-14'))
+    subprocess.run([FF, '-v', 'error', '-y', '-i', os.path.join(OUT, 'raw.wav'), '-af', f'loudnorm=I={tgt}:TP=-1.2:LRA=9', '-ar', str(SR), '-ac', '1', os.path.join(OUT, 'mix.wav')], check=True)
+    mix = decode(os.path.join(OUT, 'mix.wav'))
+    if unknown: print('UNKNOWN SOUNDS (skipped):', sorted(set(map(str, unknown))), '; known:', ', '.join(sorted(SFX)))
+
+# ---------------------------------------------------------------- the numbers
+def lufs(path):
+    r = subprocess.run([FF, '-hide_banner', '-i', path, '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    i = re.findall(r'I:\s+(-?[\d.]+) LUFS', r); p = re.findall(r'Peak:\s+(-?[\d.]+) dBFS', r)
+    return (float(i[-1]) if i else None, float(p[-1]) if p else None)
+I, TP = lufs(os.path.join(OUT, 'mix.wav'))
+n = min(len(mix), len(voice)); vo_env_c = smooth_env(np.pad(voice, (0, max(0, len(mix) - len(voice))))[: len(mix)])
+vo_loud = np.pad(voice, (0, max(0, len(mix) - len(voice))))[: len(mix)]
+voiced = vo_env_c > 0.6
+# how loud is the bed (everything but the voice) against the voice while someone speaks: scale the voice to its place in the mix by least squares
+k = float(np.dot(mix[voiced], vo_loud[voiced]) / (np.dot(vo_loud[voiced], vo_loud[voiced]) + 1e-12)) if voiced.any() else 1.0
+bed = mix - k * vo_loud; snr = 20 * np.log10(np.sqrt(np.mean((k * vo_loud[voiced]) ** 2) + 1e-12) / np.sqrt(np.mean(bed[voiced] ** 2) + 1e-12)) if voiced.any() else 99
+clip = float(np.mean(np.abs(mix) > 0.99))
+times = [cue_time(c) for c in cues]; bad_t = [t for t in times if t < 0 or t > DUR]
+dens = (len(times) / DUR) * 60 if DUR else 0
+rows = [('loudness', I, f'{I} LUFS', I is not None and abs(I - float(cfg.get('lufs', -14))) <= 1.5, 'target ±1.5'),
+        ('true peak', TP, f'{TP} dBFS', TP is not None and TP <= -0.9, '≤ -0.9'),
+        ('voice over bed while speaking', snr, f'{snr:.1f} dB', snr >= 13.0, '≥ 13 dB'),
+        ('clipped samples', clip, f'{clip * 100:.3f}%', clip < 0.0005, '< 0.05%'),
+        ('cue times inside the film', len(bad_t), f'{len(bad_t)} outside', not bad_t, '0'),
+        ('cue density', dens, f'{dens:.0f} per minute ({len(times)} cues)', dens <= 70, '≤ 70/min'),
+        ('mix length vs voice', abs(len(mix) / SR - DUR), f'{len(mix) / SR:.2f} s vs {DUR:.2f} s', abs(len(mix) / SR - DUR) < 0.6, '< 0.6 s')]
+lines = ['# Audio report (numbers)', '']; fails = 0
+for name, v, shown, ok, lim in rows:
+    lines.append(f'{"PASS" if ok else "FAIL"}  {name}: {shown}  (limit {lim})'); fails += 0 if ok else 1
+open(os.path.join(OUT, 'audio_report.md'), 'w').write('\n'.join(lines) + '\n'); print('\n'.join(lines))
+if flag('mux') or opt('mux'):
+    src = opt('mux'); dst = args[args.index('--mux') + 2]
+    subprocess.run([FF, '-v', 'error', '-y', '-i', src, '-i', os.path.join(OUT, 'mix.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', dst], check=True)
+    print('muxed ->', dst)
+sys.exit(1 if fails else 0)

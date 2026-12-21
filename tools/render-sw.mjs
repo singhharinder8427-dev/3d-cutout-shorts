@@ -147,7 +147,12 @@ if (has('serve')) {
 const info = await probe();
 console.log(`GPU: ${info.gpu} | ${info.shots.length} shots, ${info.duration.toFixed(2)} s`);
 
-if (has('anatomy')) {
+if (has('audio-cues')) {
+  state.provider = (() => { let sent = false; return () => (sent ? { type: 'done' } : (sent = true, { type: 'audio' })); })(); state.stats = [];
+  await runWorkers(1, { timeoutS: 600 });
+  const a = state.stats.find((s) => s.kind === 'audio')?.data || { sfx: [], tension: [] }; const dst = path.resolve(arg('out', path.join(OUT, 'audio_cues.json')));
+  fs.writeFileSync(dst, JSON.stringify(a, null, 1)); console.log(`AUDIO CUES: ${a.sfx.length} sound cues, ${a.tension.length} tension points -> ${dst}`);
+} else if (has('anatomy')) {
   state.provider = (() => { let sent = false; return () => (sent ? { type: 'done' } : (sent = true, { type: 'anatomy' })); })(); state.stats = [];
   await runWorkers(1, { timeoutS: 300 });
   const a = state.stats.find((s) => s.kind === 'anatomy')?.data; fs.writeFileSync(path.join(OUT, 'anatomy.json'), JSON.stringify(a)); console.log('ANATOMY ' + JSON.stringify(a));

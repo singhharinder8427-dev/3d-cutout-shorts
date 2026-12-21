@@ -1,0 +1,44 @@
+# Part: audio (music and sound effects), engine added 21 Dec 2026
+
+The picture is made first and locked (Standing Orders §10); sound is made after it, from **cues** the scene declares and a **tension curve**.
+Nothing plays in the renderer: the soundtrack is a separate file laid over the finished video, so adding sound never re-renders frames.
+
+## The pipeline
+```
+scene.js  sound(w, s, { sfx: [...], tension: [...] })     declare cues next to the beat they belong to (kit/audio.js)
+   │  node tools/render-sw.mjs videos/<slug> --audio-cues     -> out/audio_cues.json   (chapter seconds; word cues stay word-based)
+   ▼
+audio.json (optional, hand-written overrides)  +  words.json  +  vo.wav
+   │  python3 tools/audio/mix.py videos/<slug>                 -> out/audio/{sfx,music,mix}.wav + audio_report.md (numbers)
+   ▼
+python3 tools/audio/mix.py videos/<slug> --mux out/<slug>.mp4 out/<slug>_sound.mp4      video copied, audio replaced (seconds, no re-render)
+```
+## Declaring cues in a scene
+```js
+import { sound } from 'cutout';
+sound(w, s, {
+  sfx: [{ word: 7, dt: -0.05, kind: 'splash' },            // lands on word 7's start, 50 ms early (re-timed voice => re-timed sound)
+        { t: 1.78, kind: 'impact', gain_db: -6 },            // shot-local seconds
+        { word: 25, kind: 'winch', dur: 1.4, duck: true }],  // duck: dip under speech
+  tension: [[0, 0.5], [2.0, 0.9], [4.8, 0.3]],              // shot-local seconds, 0 calm .. 1 peak
+});
+```
+A cue lands on the **first visible frame of the action** (contact, release, start of the move), not on the word that names it; use `dt` for the
+gap. The cue's sound is chosen from the library (`tools/audio/sfxlib.py`: splash, water_rush, squelch, whoosh, thud, impact, boom, clank,
+wood_scrape, creak, winch, hooves, snort, whinny, footsteps, crowd, drum_hit, drum_roll, horn, bugle, bell, chime, riser, downer, sting_dark,
+sting_win, wind ...). Add a sound = one function in `sfxlib.py` + one line in `SFX` (+ a default level in `mix.py` `DB`). Per-cue options: `dur`, `pitch`, `n`, `gap`, `gain_db`, `duck`.
+
+## The music (tools/audio/music.py)
+Procedural, deterministic, follows the tension curve: sub drone and pad (minor third bends to major as tension falls, harsher harmonics as it rises),
+heartbeat (60 to 132 bpm), arpeggio ostinato above 0.35, a riser into every steep climb, a boom on every sudden jump, a soft pluck melody when calm.
+`audio.json` -> `"music": {"key": "D2", "mode": "minor", "seed": 3, "gain_db": -23}`. Write the tension curve from the story: calm setup (0.2-0.35),
+rising stakes (0.5-0.7), the big moment (0.85-1.0), release at the payoff (0.2-0.3).
+
+## The numbers (audio_report.md, all must PASS)
+loudness -14 LUFS ±1.5, true peak ≤ -0.9 dBFS, voice over everything else while speaking ≥ 13 dB, clipped samples < 0.05 %, every cue inside the film,
+cue density ≤ 70 per minute, mix length matches the voice. The voice is always the loudest thing: music ducks 55 % under speech.
+
+## Rules of thumb
+- Sound supports the picture: at most one hero sound per beat plus ambience; leave the voice's key words free of loud effects (use `duck`).
+- Impacts get a pre-hit riser or silence; releases get a downer or chime. No music bed in the first 0.3 s of a hard impact.
+- Never edit a locked beat's picture to fit a sound; change the cue instead.

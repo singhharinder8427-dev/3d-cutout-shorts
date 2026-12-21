@@ -133,3 +133,10 @@ inside a tree). From now on every beat is **measured with numbers** and **locked
   `node tools/qa.mjs videos/<slug>` verifies locked beats first: **LOCK BROKEN** means an edit changed an approved beat: revert it or make it a
   beat-local option (the old value stays the default). Measure only unlocked beats; never edit a locked beat's code. `unlock` only when the user asks for a change to it.
 - **Fix order:** one QA pass lists every failure with numbers; fix all of them, re-run, lock what passes, repeat. Eyeball the board once at the end.
+
+## 11. Sound: the audio engine (user, 21 Dec 2026)
+The user wants background music that follows the story's tension and sound effects that land on the picture's action (splash, gate, hooves,
+cannon, drum). The engine exists (`guide/audio.md`, `kit/audio.js`, `tools/audio/`); the user decides when it is used on a Short.
+- Never add music or effects to a finished or locked video unless the user asks for it for that video.
+- When asked: declare cues with `sound()`, extract (`--audio-cues`), mix (`tools/audio/mix.py`), pass the audio report, then mux onto the video (no re-render).
+- Sound is a separate step after the picture is locked; it never changes a locked beat.
