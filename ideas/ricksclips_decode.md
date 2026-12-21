@@ -28,3 +28,36 @@ Only these two of the channel's Shorts are on SozAI. YouTube blocks transcript d
 5. One single catastrophic moment for the mockers, staged big: the track buckling under a train, the palace in rubble.
 6. The mechanism is explained last and briefly, as the reveal, not as a lecture.
 7. History is changed freely for drama. For us the fact line stays true and the staging is labeled (SCRIPT_GENERATOR.md, "True and made up").
+
+## Update: three full transcripts pasted by the user (21 Dec 2026)
+The user pasted the full transcripts of the Jar (36.9M), the Japan job (19.7M) and Storm Oil (18.1M). The texts stay out of the repo
+(they are the channel's words). Below are only the structure and a few short quotes.
+
+| | Jar | Japan job | Storm Oil |
+|---|---|---|---|
+| Words / read time | 220 / ~63 s | 224 / ~64 s | 233 / ~67 s |
+| Phenomenon | seismoscope (history object) | "banishment rooms" (social practice, law loophole) | oil calms waves (folk practice + physics) |
+| Fable | the warning nobody believes | the trap that looks like paradise | the fool who is right (steer into the storm) |
+| Line 1 | odd act + quoted warning ("If this ever falls out, run.") | contradiction ("impossible to get fired… something way worse") | odd act + danger (oil into the sea, pirates close) |
+| Mockery | court laughs, then "world's most expensive toy" | boss's Friday smile (silent taunt) | "you're making soup" |
+| Hero loses first | ball falls, nothing happens, banished | paradise turns to isolation | steers into the storm, pirates gleeful |
+| Escalation in steps | one ball, another, all eight | stares, emails stop, desk taken, Fridays | waves taller than the mast, crew tied down, pirates board |
+| Second taunt with a callback | guards: "Did your frogs get hungry again?" | the happy veteran in the corner | pirates: why waste a cannonball? |
+| Climax | "the palace was a pile of rubble" (one line) | "he's gone" (one line) | wave big enough to swallow both ships |
+| "You see" | once, early (sets up the device) | once, at the end (the law) | once, at the end (the fact) |
+| Explanation | mechanism last, step by step | the law, then a grim aphorism | an everyday picture that turns the mockery (soup) into the explanation |
+| Last line | mechanism punchline | "nobody can do nothing forever" | the ship survives |
+
+Our checker (`tools/script-check.mjs`) on these real hits: 0 FAIL, but 6–8 WARN each. None uses "You see" twice. None uses "It's like".
+None has an exclamation. Two have no number. None has a "not X, but Y" hook. The Jar is told in the past tense. All three land at
+220–233 words, inside our length rule.
+**So our template over-fits the one NASA example.** What the hits really share:
+1. Line 1 is an odd act or a contradiction, with a quoted line or a clear danger.
+2. Mockery comes in the first 2–3 lines, and returns later with a callback to the same object or insult.
+3. The hero or viewer loses first or looks foolish. Tension builds in 3–4 counted steps.
+4. The climax is one short image.
+5. "You see" is used once, as the pivot to the truth. The explanation comes last, often through an everyday picture that reuses the
+   mockery's object (soup).
+6. The ending is the payoff or a hard aphorism. There is no moral sermon and no subscribe line.
+7. A second-person variant ("Imagine your boss…") works for social and psychological phenomena.
+8. Real people are never named (Zhang Heng is not named in the Jar).
