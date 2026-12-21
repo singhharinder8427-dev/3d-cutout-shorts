@@ -1,6 +1,8 @@
-# Shared library: reuse, don't rewrite (user, 21 Dec 2026)
+# Shared library: reuse worlds, never characters (user, 21 Dec 2026)
 
-Characters and world pieces live once in `kit/library/` and every Short imports them:
+**World pieces** live once in `kit/library/` and every Short imports them. **Characters are not reused:** every Short designs a new cast so nothing
+looks like a copy. The list below is a record of past looks to avoid repeating, not a casting pool.
+
 
 ```js
 import { Card, library } from 'cutout';
@@ -8,7 +10,7 @@ const hero = library.look('worker');                    // a look (plain object 
 const w = new World(); const gy = library.buildPark(w, 'day');   // 'day' | 'dawn' | 'night'
 ```
 
-## Characters (`kit/library/cast.js`, 51 looks, `library.castKeys()` lists them)
+## Past characters, for reference only (`kit/library/cast.js`, 51 looks, `library.castKeys()` lists them)
 Keys are `group.name`; the short name works when unique (`'worker'`, `'boss'`, `'chef'`).
 - **kitShowcase:** worker, boss, colleague, owner, miner, pirate, sailor, admiral, samurai, cowboy, chef, police, king, soldier
 - **fiveWorlds:** driver, friend, hiker, explorer, surfer, walker
@@ -44,7 +46,7 @@ Smoke test: `videos/library-check/` renders every world once (`node tools/render
 Each builder lights and frames for its own Short: aim `w.sun` and the camera yourself (`fitSun`, `aimSun`, `frameShot`) when you reuse one.
 
 ## Rules
-1. **Before building any place or character, look here first** (and `kit/`). Reuse; only build what is missing.
+1. **Before building any place or prop, look here first** (and `kit/`). Reuse; only build what is missing. Characters: always new.
 2. **After a Short, move what is new and reusable** into `kit/library/` (copy first; a locked Short's own files stay untouched, because
    `tools/qa.mjs` hashes `props.js`, `ce-base.js` and `kit/card.js` into each lock).
 3. Never edit a library piece in a way that changes how an old Short looks: add an option with the old value as the default.

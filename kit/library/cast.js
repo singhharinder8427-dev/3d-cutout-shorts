@@ -1,4 +1,5 @@
-// Shared cast library: every character look made so far, in one place, so a new Short picks one instead of rewriting it.
+// RECORD of every character look made so far (Standing Order 12: characters are never reused; design a new, different cast for each Short).
+// Use it only to check that a new character does not look like an old one.
 // A look is the plain object `new Card(look, {...})` takes. Use `look('worker')`, or `look('worker', { body: '#c83' })` to change it.
 // Ids inside each look are unchanged, so a look here is identical to the one in its first Short. Add new looks to the right group.
 import { PALETTE } from '../palette.js';

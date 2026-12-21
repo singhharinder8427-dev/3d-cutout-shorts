@@ -10,7 +10,7 @@ know what we did last time, what the latest instructions are, and what must not 
 3. `DIRECTOR_NOTES.md`: approved looks, feedback from every past Short, what to push next.
 4. `RENDER_PREFERENCES.md`: the shadow and face checkpoints.
 5. `SKILL.md`: the workflow and its STOP points; `SCRIPT_GENERATOR.md` when a new script is needed.
-5b. `LIBRARY.md`: the saved characters and world pieces to reuse.
+5b. `LIBRARY.md`: the saved world pieces to reuse (characters are always new).
 6. The newest Short's folder in `videos/` (see below): its `storyboard.md`, `approved.md` and `scene.js`.
 
 ## 2. Prove it in your first reply
@@ -34,7 +34,7 @@ Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon
 **"Why Farmers Paint Eyes on Cow Butts"** (`videos/cow-eyes/`): the animals (lions especially) looked like dummies; the first ~4 s felt static.
 
 ## 4. The latest rules (newest first; full text in `STANDING_ORDERS.md`)
-- **§12 Shared library:** characters and world pieces live in `kit/library/` (`LIBRARY.md`); reuse them, add new ones after each Short.
+- **§12 Reuse worlds, never characters:** world pieces live in `kit/library/` (`LIBRARY.md`); every Short gets a brand-new cast that looks different from past ones.
 - **§11 Sound engine:** music from a tension curve + sound effects on picture cues (`guide/audio.md`). Built, not used on any Short yet; use only when the user asks.
 - **§10 QA by arithmetic + locks:** `node tools/qa.mjs`; measure with numbers, lock passing beats, never edit a locked beat.
 - **§9 Read the instructions first:** this file and everything it lists, before any work, every chat.

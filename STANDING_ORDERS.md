@@ -141,7 +141,9 @@ cannon, drum). The engine exists (`guide/audio.md`, `kit/audio.js`, `tools/audio
 - When asked: declare cues with `sound()`, extract (`--audio-cues`), mix (`tools/audio/mix.py`), pass the audio report, then mux onto the video (no re-render).
 - Sound is a separate step after the picture is locked; it never changes a locked beat.
 
-## 12. Reuse the shared library (user, 21 Dec 2026)
-Characters and world pieces are saved once in `kit/library/` (catalogue: `LIBRARY.md`) so no Short rewrites a sky, tree row, park, bench or character.
-- Before building any place or character, check `LIBRARY.md` and `kit/`; reuse first, build only what is missing.
-- After each Short, move its new reusable pieces and looks into `kit/library/` and update `LIBRARY.md` (copy; never edit a locked Short's files).
+## 12. Reuse worlds, never characters (user, 21 Dec 2026)
+World pieces (sky, land, trees, park, road, props, vehicles) are saved once in `kit/library/` (catalogue: `LIBRARY.md`) so no Short rewrites them.
+- Before building a place or prop, check `LIBRARY.md` and `kit/`; reuse first, build only what is missing.
+- **Characters are never reused.** Every Short gets its own new cast, designed for its story, with a different face, hair, build, colours and
+  costume from every earlier character, so nothing reads as a copy. `kit/library/cast.js` is only a record of past looks to avoid; do not cast from it.
+- After each Short, move its new reusable world pieces into `kit/library/` and update `LIBRARY.md` (copy; never edit a locked Short's files).
