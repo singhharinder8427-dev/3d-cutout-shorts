@@ -13,4 +13,6 @@
 - 21 Dec 2026: the user asked for under 60 s by removing words from the script and the audio. Three whole sentences removed from both
   (v1 lines 7 "The top hat doubles his tower…", 9 "Now the whole table is shoving…", 15 "Then the wheel spins once more…"), cut in the
   middle of the pauses around them (line_cuts_v2.json). Script v2: 168 words, 17 lines; vo.wav 57.1 s; speech recognition matches
-  (number spellings only). Old versions kept: script_71s_v1.txt, vo_v1_71s.wav. Awaiting the user's OK on v2.
+  (number spellings only). Old versions kept: script_71s_v1.txt, vo_v1_71s.wav. Approved by the user (STOP 2, v2).
+- 21 Dec 2026: the user asked for background music and sound effects on this Short (Standing Orders §11): build sound cues in scene.js
+  and mix after the picture is locked. Needs new library sounds: roulette wheel spin, ball rattle and drop, chip clatter.
