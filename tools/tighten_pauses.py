@@ -13,7 +13,8 @@ d = json.load(open(os.path.join(V, 'words.json'))); ws = d['words'] if isinstanc
 # Silence from the waveform itself (word times from the recogniser can be off by a few tenths at names and quotes):
 fr = int(0.005 * sr); nf = len(x) // fr
 db = 20 * np.log10(np.sqrt(np.mean(x[:nf * fr].reshape(nf, fr) ** 2, axis=1)) / 32768 + 1e-9)
-thr = max(np.percentile(db, 5) + 8, -52)
+off = float(a[a.index('--thr') + 1]) if '--thr' in a else 8   # dB above the noise floor that still counts as pause/breath
+thr = max(np.percentile(db, 5) + off, -52)
 quiet = db < thr
 ends = [(w_['end'], w_['w']) for w_ in ws if w_['w'].rstrip('"\u201d\u2019)')[-1:] in '.!?']   # sentence ends from the script
 cuts = []; i = 0
@@ -26,7 +27,7 @@ while i < nf:
     mid = (r0 + r1) / 2
     sent = any(abs(mid - e) < 0.9 for e, _ in ends)
     keep = line if sent else inner
-    if r1 - r0 > keep + 0.1:
+    if r1 - r0 > keep + 0.04:
         cuts.append((round(r0 + keep / 2, 3), round(r1 - keep / 2, 3)))
 keepsegs, t0 = [], 0.0
 for c0, c1 in cuts: keepsegs.append((t0, c0)); t0 = c1
