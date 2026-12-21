@@ -2,3 +2,4 @@ node_modules/
 .chrome/
 videos/*/out/
 *.raw
+__pycache__/
