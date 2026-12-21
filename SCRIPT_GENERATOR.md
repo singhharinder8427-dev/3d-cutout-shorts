@@ -55,7 +55,10 @@ The reference channel does not hunt for stories. Every one of its videos takes *
 **builds a story around it** with a made-up character who has an objective. The phenomenon is the source; the story is only the vehicle
 that makes it watchable. The story does not need to be real. Only the phenomenon and the fact line must be.
 
-1. **Pick a phenomenon.** Any "why is it like this?" thing: an object, a rule, a natural effect, a design detail, a habit of the body or of
+1. **Pick a phenomenon. It is not only science (user, 21 Dec 2026).** It can be a science or engineering fact, a real event, **or a moral / lesson / mind trap**
+   (a principle, a proverb, a story's moral). For a moral, the lesson is the phenomenon and the story is invented staging; never claim the
+   staging is true, and when a famous anecdote is partly legend (the cobra bounty, the bomber armor) say "a story goes" or keep it as
+   plain staging. Any "why is it like this?" thing: an object, a rule, a natural effect, a design detail, a habit of the body or of
    money. Examples already used: sound tearing a rocket apart (water tower), a tiny hole in a plane window, a tree beside a road, a flooded
    country. Do not limit yourself to history anecdotes or earlier research; the pool is everything in the physical and human world.
    The bank is `ideas/phenomena.json`; `node tools/ideas.mjs` ranks it and shows each idea's open gates (`show <id>` for the full wrapper).

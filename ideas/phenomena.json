@@ -26,7 +26,9 @@
    "twist": 4
   },
   "status": "example-not-approved",
-  "pagesRead": false
+  "pagesRead": false,
+  "kind": "science",
+  "claimsTrue": true
  },
  {
   "id": "tuned-mass-damper",
@@ -54,7 +56,9 @@
    "twist": 4
   },
   "status": "candidate",
-  "pagesRead": false
+  "pagesRead": false,
+  "kind": "science",
+  "claimsTrue": true
  },
  {
   "id": "crumple-zone",
@@ -82,7 +86,9 @@
    "twist": 3
   },
   "status": "candidate",
-  "pagesRead": false
+  "pagesRead": false,
+  "kind": "science",
+  "claimsTrue": true
  },
  {
   "id": "otis-safety-brake",
@@ -110,7 +116,9 @@
    "twist": 4
   },
   "status": "candidate",
-  "pagesRead": false
+  "pagesRead": false,
+  "kind": "history-story",
+  "claimsTrue": true
  },
  {
   "id": "ablative-heat-shield",
@@ -138,7 +146,9 @@
    "twist": 4
   },
   "status": "candidate",
-  "pagesRead": false
+  "pagesRead": false,
+  "kind": "science",
+  "claimsTrue": true
  },
  {
   "id": "expansion-joints",
@@ -166,7 +176,9 @@
    "twist": 4
   },
   "status": "candidate",
-  "pagesRead": false
+  "pagesRead": false,
+  "kind": "science",
+  "claimsTrue": true
  },
  {
   "id": "tyre-treads",
@@ -194,7 +206,9 @@
    "twist": 3
   },
   "status": "candidate",
-  "pagesRead": false
+  "pagesRead": false,
+  "kind": "science",
+  "claimsTrue": true
  },
  {
   "id": "runway-numbers",
@@ -222,7 +236,9 @@
    "twist": 5
   },
   "status": "candidate",
-  "pagesRead": false
+  "pagesRead": false,
+  "kind": "science",
+  "claimsTrue": true
  },
  {
   "id": "marker-balls",
@@ -250,7 +266,9 @@
    "twist": 3
   },
   "status": "candidate",
-  "pagesRead": false
+  "pagesRead": false,
+  "kind": "science",
+  "claimsTrue": true
  },
  {
   "id": "conical-wheels",
@@ -278,7 +296,9 @@
    "twist": 5
   },
   "status": "candidate",
-  "pagesRead": false
+  "pagesRead": false,
+  "kind": "science",
+  "claimsTrue": true
  },
  {
   "id": "arch-dam",
@@ -306,7 +326,9 @@
    "twist": 3
   },
   "status": "candidate",
-  "pagesRead": false
+  "pagesRead": false,
+  "kind": "science",
+  "claimsTrue": true
  },
  {
   "id": "track-ballast",
@@ -334,7 +356,9 @@
    "twist": 3
   },
   "status": "candidate",
-  "pagesRead": false
+  "pagesRead": false,
+  "kind": "science",
+  "claimsTrue": true
  },
  {
   "id": "bulbous-bow",
@@ -362,7 +386,9 @@
    "twist": 4
   },
   "status": "candidate",
-  "pagesRead": false
+  "pagesRead": false,
+  "kind": "science",
+  "claimsTrue": true
  },
  {
   "id": "cooling-tower-shape",
@@ -390,7 +416,9 @@
    "twist": 3
   },
   "status": "candidate",
-  "pagesRead": false
+  "pagesRead": false,
+  "kind": "science",
+  "claimsTrue": true
  },
  {
   "id": "round-manholes",
@@ -418,7 +446,9 @@
    "twist": 3
   },
   "status": "candidate",
-  "pagesRead": false
+  "pagesRead": false,
+  "kind": "science",
+  "claimsTrue": true
  },
  {
   "id": "control-joints",
@@ -446,6 +476,159 @@
    "twist": 3
   },
   "status": "candidate",
-  "pagesRead": false
+  "pagesRead": false,
+  "kind": "science",
+  "claimsTrue": true
+ },
+ {
+  "id": "survivorship-bias",
+  "kind": "moral",
+  "area": "mind",
+  "title": "Why the Safest Spot Was the Empty One",
+  "moral": "Look at what is missing from the data, not only at what you can see.",
+  "phenomenon": "Count damage on planes that came home, then armor the places with no holes",
+  "explanation": "Look at what is missing from the data, not only at what you can see.",
+  "number": "none",
+  "numberNote": "moral ideas need no number; a real one is a bonus",
+  "subject": "a quiet statistician",
+  "objective": "tell the generals where to add armor",
+  "mocker": "generals who want armor where the holes are",
+  "taunt": "a pencil he taps on a bomber diagram",
+  "test": "the planes that did not return were hit in the empty spots",
+  "sources": [
+   "https://www.ams.org/samplings/feature-column/fc-2016-06",
+   "https://www.johndcook.com/blog/2008/01/21/selection-bias-and-bombers"
+  ],
+  "caveats": "The principle (survivorship bias) is real; the popular anecdote is partly legend (AMS calls it a myth). Tell it as staging, name no real person, or say \"a story goes\".",
+  "scores": {
+   "curiosity": 5,
+   "stakes": 4,
+   "visual": 5,
+   "familiarity": 4,
+   "twist": 5
+  },
+  "status": "candidate",
+  "pagesRead": false,
+  "claimsTrue": false
+ },
+ {
+  "id": "cobra-effect",
+  "kind": "moral",
+  "area": "mind",
+  "title": "The Bounty That Bred More Snakes",
+  "moral": "A reward for fixing a problem can make people grow the problem.",
+  "phenomenon": "Pay for every dead snake and people start breeding snakes",
+  "explanation": "A reward for fixing a problem can make people grow the problem.",
+  "number": "none",
+  "numberNote": "moral ideas need no number; a real one is a bonus",
+  "subject": "a city official",
+  "objective": "pay a reward for every dead snake",
+  "mocker": "a clerk who warns \"they will breed them\"",
+  "taunt": "a snake-skin hat he keeps on the desk",
+  "test": "the bounty ends and the breeders release their snakes",
+  "sources": [
+   "https://www.historic-uk.com/HistoryUK/HistoryofBritain/Cobra-Effect",
+   "https://www.wikiwand.com/en/articles/Cobra_effect"
+  ],
+  "caveats": "The Delhi anecdote is unverified; the term \"cobra effect\" is real (Horst Siebert, 2001). Frame as \"an old story goes\" and make the moral the claim.",
+  "scores": {
+   "curiosity": 5,
+   "stakes": 4,
+   "visual": 5,
+   "familiarity": 4,
+   "twist": 5
+  },
+  "status": "candidate",
+  "pagesRead": false,
+  "claimsTrue": false
+ },
+ {
+  "id": "chestertons-fence",
+  "kind": "moral",
+  "area": "mind",
+  "title": "The Fence Nobody Understood",
+  "moral": "Do not tear down what you do not understand until you know why it was put there.",
+  "phenomenon": "A reformer wants to remove a fence across a road for no visible reason",
+  "explanation": "Do not tear down what you do not understand until you know why it was put there.",
+  "number": "none",
+  "numberNote": "moral ideas need no number; a real one is a bonus",
+  "subject": "a new town manager",
+  "objective": "tear down a pointless-looking fence",
+  "mocker": "a mayor who says \"just remove it\"",
+  "taunt": "a hammer he swings at the post",
+  "test": "the fence was holding back a washout the manager never saw",
+  "sources": [
+   "https://www.lesswrong.com/tag/chesterton-s-fence",
+   "https://www.chesterton.org/taking-a-fence-down/"
+  ],
+  "caveats": "Source is G.K. Chesterton, The Thing (1929). Do not quote the popular wording as his; it is not his exact words.",
+  "scores": {
+   "curiosity": 4,
+   "stakes": 4,
+   "visual": 4,
+   "familiarity": 4,
+   "twist": 4
+  },
+  "status": "candidate",
+  "pagesRead": false,
+  "claimsTrue": false
+ },
+ {
+  "id": "sunk-cost-mine",
+  "kind": "moral",
+  "area": "mind",
+  "title": "The Mine That Ate Its Owner",
+  "moral": "Money already spent is gone; only what happens next should decide.",
+  "phenomenon": "An owner keeps digging a dry mine because he has already dug so much",
+  "explanation": "Money already spent is gone; only what happens next should decide.",
+  "number": "none",
+  "numberNote": "moral ideas need no number; a real one is a bonus",
+  "subject": "a stubborn mine owner",
+  "objective": "keep digging to avoid wasting the money already spent",
+  "mocker": "a bookkeeper who shows the numbers",
+  "taunt": "a pickaxe he will not put down",
+  "test": "the neighbor who stopped early digs one new hole and strikes ore",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sunk_cost"
+  ],
+  "caveats": "A named bias (sunk cost fallacy); confirm a second source. The parable itself is original and invented.",
+  "scores": {
+   "curiosity": 4,
+   "stakes": 4,
+   "visual": 4,
+   "familiarity": 4,
+   "twist": 3
+  },
+  "status": "candidate",
+  "pagesRead": false,
+  "claimsTrue": false
+ },
+ {
+  "id": "small-leak",
+  "kind": "moral",
+  "area": "life",
+  "title": "The Leak No One Fixed",
+  "moral": "Small neglected problems grow until they sink the whole thing.",
+  "phenomenon": "A tiny leak the crew keeps calling \"nothing\"",
+  "explanation": "Small neglected problems grow until they sink the whole thing.",
+  "number": "none",
+  "numberNote": "moral ideas need no number; a real one is a bonus",
+  "subject": "a new deckhand",
+  "objective": "plug the tiny leak while everyone laughs",
+  "mocker": "a captain who says it is only a drip",
+  "taunt": "a teacup he uses to bail",
+  "test": "the storm turns the drip into a flood",
+  "sources": [],
+  "caveats": "Original parable with no factual claim; the proverb needs no source, but do not present the story as true.",
+  "scores": {
+   "curiosity": 3,
+   "stakes": 4,
+   "visual": 4,
+   "familiarity": 4,
+   "twist": 3
+  },
+  "status": "candidate",
+  "pagesRead": false,
+  "claimsTrue": false
  }
 ]

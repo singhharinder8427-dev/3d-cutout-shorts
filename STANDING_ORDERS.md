@@ -148,3 +148,4 @@ every upcoming Short made the same way, so each one can go viral on its own idea
   mocker and test around it. Do not wait for the user to supply a topic, and do not restrict ideas to earlier research.
 - When asked for ideas, bring 15–20 phenomena already wrapped as story (subject, objective, test), not just topics.
 - The story is invented staging; the phenomenon and the fact line are true and sourced twice.
+- "Phenomenon" is not only science: a real event, a moral, a lesson or a mind trap works too. A moral's story is staging, not claimed as true.
