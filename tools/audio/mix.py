@@ -30,7 +30,8 @@ OUT = os.path.join(V, 'out', 'audio'); os.makedirs(OUT, exist_ok=True)
 # per-kind default level in dB relative to the voice's loudness reference (peak 0 dB = the voice's own level)
 DB = {'splash': -9, 'water_rush': -16, 'drip': -18, 'squelch': -14, 'whoosh': -12, 'thud': -10, 'impact': -8, 'boom': -8, 'clank': -12, 'wood_scrape': -15, 'creak': -15, 'winch': -14,
       'gulp': -14, 'hooves': -12, 'snort': -14, 'whinny': -12, 'footsteps': -16, 'crowd': -22, 'drum_hit': -10, 'drum_roll': -12, 'horn': -14, 'bugle': -13, 'bell': -15, 'chime': -16,
-      'tick': -20, 'riser': -16, 'downer': -14, 'sting_dark': -10, 'sting_win': -12, 'wind': -24}
+      'tick': -20, 'riser': -16, 'downer': -14, 'sting_dark': -10, 'sting_win': -12, 'wind': -24,
+      'roulette': -18, 'rattle': -15, 'ball_drop': -11, 'chips': -14, 'chip_click': -13, 'marker': -14, 'rake': -15, 'paper': -18, 'purr': -16}
 
 def decode(path):
     r = subprocess.run([FF, '-v', 'error', '-i', path, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True)

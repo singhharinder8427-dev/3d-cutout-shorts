@@ -16,3 +16,4 @@
   (number spellings only). Old versions kept: script_71s_v1.txt, vo_v1_71s.wav. Approved by the user (STOP 2, v2).
 - 21 Dec 2026: the user asked for background music and sound effects on this Short (Standing Orders §11): build sound cues in scene.js
   and mix after the picture is locked. Needs new library sounds: roulette wheel spin, ball rattle and drop, chip clatter.
+- 21 Dec 2026, STOP 3: the user approved storyboard v1 (13 beats, one camera in the 1913 salon).
