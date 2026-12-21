@@ -8,7 +8,7 @@ const hero = library.look('worker');                    // a look (plain object 
 const w = new World(); const gy = library.buildPark(w, 'day');   // 'day' | 'dawn' | 'night'
 ```
 
-## Characters (`kit/library/cast.js`, 52 looks, `library.castKeys()` lists them)
+## Characters (`kit/library/cast.js`, 51 looks, `library.castKeys()` lists them)
 Keys are `group.name`; the short name works when unique (`'worker'`, `'boss'`, `'chef'`).
 - **kitShowcase:** worker, boss, colleague, owner, miner, pirate, sailor, admiral, samurai, cowboy, chef, police, king, soldier
 - **fiveWorlds:** driver, friend, hiker, explorer, surfer, walker
