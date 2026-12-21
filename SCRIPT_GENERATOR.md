@@ -10,10 +10,14 @@ story or characters of any existing video.
 Before anything else for a new Short, ask the user one question with two choices (use the question tool when you have one, else a
 numbered list) and wait for the answer:
 
+**Default (user, 21 Dec 2026): phenomenon-first.** Unless the user hands you a script, use Route 3. Every Short is a phenomenon with a
+story built around it, the way the reference channel does it.
+
 1. **"I already have a script"**: the user pastes it (or a rough idea, notes, a transcript of their own). You recreate it in the house style.
 2. **"Find an idea for me"**: you search for true story ideas, validate them, the user picks one, and you write the script.
+3. **"Phenomenon-first" (default)**: you pick any real phenomenon (see Route 3) and invent the story around it.
 
-Then follow that route below. Both routes end at the same **script check** and the same STOP.
+Then follow that route below. All routes end at the same **script check** and the same STOP.
 
 ## Route 1: recreate the user's script
 
@@ -44,6 +48,29 @@ Then follow that route below. Both routes end at the same **script check** and t
 4. **Present a numbered list of 6–8**, best first. For each: a title in a house pattern, one line (who, the odd act, how it was proven
    right), the score, and the two sources. Wait for the user to pick a number.
 5. For the pick, write `sources.md` (two sources per fact), write the beats below, and run the script check.
+
+## Route 3: phenomenon-first (the default; user's discovery, 21 Dec 2026)
+
+The reference channel does not hunt for stories. Every one of its videos takes **one phenomenon** (a thing that works a certain way) and
+**builds a story around it** with a made-up character who has an objective. The phenomenon is the source; the story is only the vehicle
+that makes it watchable. The story does not need to be real. Only the phenomenon and the fact line must be.
+
+1. **Pick a phenomenon.** Any "why is it like this?" thing: an object, a rule, a natural effect, a design detail, a habit of the body or of
+   money. Examples already used: sound tearing a rocket apart (water tower), a tiny hole in a plane window, a tree beside a road, a flooded
+   country. Do not limit yourself to history anecdotes or earlier research; the pool is everything in the physical and human world.
+   For a batch, list 15–20 phenomena with a one-line true explanation each, grouped by area (engineering, transport, body, money, food,
+   nature, safety rules, odd jobs, buildings, machines).
+2. **Gates (all must pass):** one true explanation with two independent sources; a **visible cause and effect** (you can show it going
+   right and going wrong); a surprise (most viewers guess wrong); a real number; fits 60 seconds.
+3. **Wrap it as a story** by answering four questions, in one line each:
+   - **Subject:** a role (a rookie engineer, a warden), never a real person.
+   - **Objective:** what they must achieve. The phenomenon has to be what decides it.
+   - **Mocker and contest:** who says it will not work, and the rule or rival that raises the stakes (with a taunt object for the running gag).
+   - **Test:** the moment the phenomenon plays out. The hero's side works, the rival's side shows the failure.
+4. **Write it to the house beats** (below), the fact line in "You see, … really …", then the script check and the STOP.
+5. **Sources** in `sources.md`: two per fact; list the invented staging separately.
+
+First Short made this way: `videos/plane-window-hole/` ("Why Airplane Windows Have a Tiny Hole").
 
 ## The house storytelling style
 

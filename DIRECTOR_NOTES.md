@@ -114,3 +114,12 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Flagged / still soft:** horses are stylised; no SFX or music yet; the last line must show its picture (the camera left the general on the
   last words in the first render; fixed and covered by a focus rule). Add numeric checks for lip sync and caption timing next time.
 - **Push next time:** a sound-effects and music mix built from the picture cues; more natural animals; an action-packed opening again.
+
+
+## Phenomenon-first discovery (21 Dec 2026)
+- **User insight:** every Ricks Clips video, whatever the subject (including the roadside tree one), takes one phenomenon and builds a
+  story around it with a character and an objective. The user loved the plane-window-hole script made this way and wants every upcoming
+  Short built like it ("pick any phenomenon, build the story, so it goes viral").
+- **Rule:** `STANDING_ORDERS.md` §12; method in `SCRIPT_GENERATOR.md` Route 3.
+- **First use:** `videos/plane-window-hole/` (script, title, sources; awaiting STOP 2 approval).
+- **Push next time:** bring a batch of 15–20 wrapped phenomena for each new Short; keep the fact line sourced twice.

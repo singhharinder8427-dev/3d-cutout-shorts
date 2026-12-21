@@ -33,6 +33,7 @@ Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon
 **"Why Farmers Paint Eyes on Cow Butts"** (`videos/cow-eyes/`): the animals (lions especially) looked like dummies; the first ~4 s felt static.
 
 ## 4. The latest rules (newest first; full text in `STANDING_ORDERS.md`)
+- **§12 Phenomenon-first:** every Short takes one real phenomenon and builds a story around it (subject, objective, mocker, test); `SCRIPT_GENERATOR.md` Route 3. Next Short in progress: `videos/plane-window-hole/` (script awaiting approval).
 - **§11 Sound engine:** music from a tension curve + sound effects on picture cues (`guide/audio.md`). Built, not used on any Short yet; use only when the user asks.
 - **§10 QA by arithmetic + locks:** `node tools/qa.mjs`; measure with numbers, lock passing beats, never edit a locked beat.
 - **§9 Read the instructions first:** this file and everything it lists, before any work, every chat.

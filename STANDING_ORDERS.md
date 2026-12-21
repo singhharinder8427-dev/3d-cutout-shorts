@@ -140,3 +140,11 @@ cannon, drum). The engine exists (`guide/audio.md`, `kit/audio.js`, `tools/audio
 - Never add music or effects to a finished or locked video unless the user asks for it for that video.
 - When asked: declare cues with `sound()`, extract (`--audio-cues`), mix (`tools/audio/mix.py`), pass the audio report, then mux onto the video (no re-render).
 - Sound is a separate step after the picture is locked; it never changes a locked beat.
+
+## 12. Every Short is phenomenon-first (user, 21 Dec 2026)
+The user noticed that every Ricks Clips video takes a phenomenon and builds a story around it (a character with an objective), and wants
+every upcoming Short made the same way, so each one can go viral on its own idea.
+- Default route for any new Short is `SCRIPT_GENERATOR.md` Route 3: pick any real phenomenon (random or similar), build subject, objective,
+  mocker and test around it. Do not wait for the user to supply a topic, and do not restrict ideas to earlier research.
+- When asked for ideas, bring 15–20 phenomena already wrapped as story (subject, objective, test), not just topics.
+- The story is invented staging; the phenomenon and the fact line are true and sourced twice.
