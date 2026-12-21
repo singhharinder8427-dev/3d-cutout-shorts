@@ -17,3 +17,9 @@
 - 21 Dec 2026: the user asked for background music and sound effects on this Short (Standing Orders §11): build sound cues in scene.js
   and mix after the picture is locked. Needs new library sounds: roulette wheel spin, ball rattle and drop, chip clatter.
 - 21 Dec 2026, STOP 3: the user approved storyboard v1 (13 beats, one camera in the 1913 salon).
+- 21 Dec 2026: build and QA. All 13 beats pass tools/qa.mjs (framing, camera clearance and speed, one continuous camera, feet, brightness,
+  key words, story assertions: board counts 12/13-14/20/25/26/wiped, ball in black 15 and 26, chip on black, tower gone, money raked) and are
+  locked (LOCK OK). Eyeball fixes: calendar moved clear of the drape, wheel frets thinner, tower lower, board whip framed from the front, cat
+  turned to the lens. Sound: 46 cues + D-minor tension music; audio.json "cue_gain": "relative" (new opt-in in mix.py); audio report all PASS
+  (-14.1 LUFS, voice 20.5 dB over the bed). Staging changes vs storyboard: the cat sits on the table (not a lap), a second croupier works the
+  rake, the top hat borrows from the lady beside him and the gentleman at the table's end. Awaiting STOP 4 (board).

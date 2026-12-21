@@ -9,7 +9,8 @@
 Inputs (all optional except the voice):
   videos/<slug>/vo.wav|mp3|m4a      the voice (kept clear: music and effects duck under it)
   videos/<slug>/words.json          word times; a cue may say {"word": 7, "dt": -0.05} so a re-timed voice re-times its sound
-  videos/<slug>/audio.json          hand-written cues and tension: {"music": {...}, "tension": [[t, 0..1]], "sfx": [{"t"|"word", "kind", "gain_db", ...}]}
+  videos/<slug>/audio.json          hand-written cues and tension: {"music": {...}, "tension": [[t, 0..1]], "sfx": [{"t"|"word", "kind", "gain_db", ...}], "cue_gain": "relative"}
+                                    (cue_gain relative: a cue's gain_db is an offset from the sound's default level, not an absolute level)
   videos/<slug>/out/audio_cues.json cues the scene declared with kit/audio.js `sound()` (extracted by: node tools/render-sw.mjs videos/<slug> --audio-cues)
 Cue fields: kind (see sfxlib.SFX), t (chapter s) or word+dt, gain_db (default per kind), dur/pitch/n/gap (per-sound options), duck (true: dip under speech).
 """
@@ -31,7 +32,7 @@ OUT = os.path.join(V, 'out', 'audio'); os.makedirs(OUT, exist_ok=True)
 DB = {'splash': -9, 'water_rush': -16, 'drip': -18, 'squelch': -14, 'whoosh': -12, 'thud': -10, 'impact': -8, 'boom': -8, 'clank': -12, 'wood_scrape': -15, 'creak': -15, 'winch': -14,
       'gulp': -14, 'hooves': -12, 'snort': -14, 'whinny': -12, 'footsteps': -16, 'crowd': -22, 'drum_hit': -10, 'drum_roll': -12, 'horn': -14, 'bugle': -13, 'bell': -15, 'chime': -16,
       'tick': -20, 'riser': -16, 'downer': -14, 'sting_dark': -10, 'sting_win': -12, 'wind': -24,
-      'roulette': -18, 'rattle': -15, 'ball_drop': -11, 'chips': -14, 'chip_click': -13, 'marker': -14, 'rake': -15, 'paper': -18, 'purr': -16}
+      'roulette': -18, 'rattle': -15, 'ball_drop': -11, 'chips': -15, 'chip_click': -13, 'marker': -14, 'rake': -16, 'paper': -18, 'purr': -17}
 
 def decode(path):
     r = subprocess.run([FF, '-v', 'error', '-i', path, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True)
@@ -68,10 +69,11 @@ if flag('check'):
 else:
     sfx = np.zeros(N + SR); unknown = []
     vo_env = smooth_env(np.pad(voice, (0, max(0, N - len(voice))))[:N])
+    # audio.json "cue_gain": "relative": a cue's gain_db is added to the sound's default level (DB) instead of replacing it
     for c in sorted(cues, key=cue_time):
         k = c.get('kind')
         if k not in SFX: unknown.append(k); continue
-        sig = SFX[k](c); g = 10 ** (float(c.get('gain_db', DB.get(k, -14))) / 20); t0 = cue_time(c); i = int(max(0, t0) * SR)
+        sig = SFX[k](c); base = DB.get(k, -14); gdb = (base + float(c['gain_db'])) if ('gain_db' in c and cfg.get('cue_gain') == 'relative') else float(c.get('gain_db', base)); g = 10 ** (gdb / 20); t0 = cue_time(c); i = int(max(0, t0) * SR)
         if c.get('duck'): sig = sig * (1 - 0.5 * vo_env[i: i + len(sig)] if i + len(sig) <= N else 1)
         j = min(len(sfx), i + len(sig)); sfx[i:j] += sig[: j - i] * g
     sfx = sfx[:N]

@@ -1,0 +1,4 @@
+{
+  "cue_gain": "relative",
+  "music": {"key": "D2", "mode": "minor", "seed": 3, "gain_db": -24}
+}

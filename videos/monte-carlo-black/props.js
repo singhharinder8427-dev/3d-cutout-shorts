@@ -24,7 +24,7 @@ export const MAP = {
   wheelY: 0.925,                    // the wheel's rim (its local y = 0) sits on the surround's top
   wheel: [0, 0],                    // wheel centre (x, z)
   table: { x0: -2.5, x1: 2.5, z0: -0.7, z1: 0.7 },
-  topHat: [-1.75, 1.05],            // the top hat's spot (red end)
+  topHat: [-1.75, 0.95],            // the top hat's spot (red end)
   oldMan: [1.95, 1.0],              // the old man's spot (black end)
   croupier: [0.15, -1.05],          // behind the wheel
   board: [1.05, -1.75],             // the streak board on its brass stand (behind the croupier, his left)
@@ -33,8 +33,8 @@ export const MAP = {
   chandelier: [0, 4.3, 0],
   windows: [-4.2, 0, 4.2],          // window centres along the back wall (x)
   backZ: -6, sideX: 9, frontZ: 9, ceil: 6.2,
-  calendar: [2.45, 2.05, -5.93],    // the wall calendar beside the middle window
-  cat: [2.42, 0.0, 0.5],            // the black cat sits on the table rail at the old man's end (y set by the rail)
+  calendar: [1.91, 2.05, -5.88],    // the wall calendar between the middle window's drape and the gilt pilaster
+  cat: [2.15, 0.0, 0.45],            // the black cat sits on the table rail at the old man's end (y set by the rail)
 };
 export const HEAD = 1.45;           // a standing card's head centre above its feet (1.75 m card)
 
@@ -87,8 +87,8 @@ export function wheel({ spins = [] } = {}) {
   const nr = new THREE.RingGeometry(0.345, 0.375, 74, 1).rotateX(-Math.PI / 2); nr.translate(0, -0.036, 0);
   { const uv = nr.attributes.uv, p = nr.attributes.position; for (let k = 0; k < p.count; k++) uv.setXY(k, 0.5 + p.getX(k) / 0.75, 0.5 - p.getZ(k) / 0.75); }   // r 0.375 -> the canvas edge
   rotor.add(M(nr, SD('#ffffff', { map: numberRingTex(), roughness: 0.45 }), false, true));
-  const frets = []; for (let i = 0; i < 37; i++) { const a = i * POCKET; frets.push(place(box(0.13, 0.022, 0.005), [Math.cos(a) * 0.28, -0.038, -Math.sin(a) * 0.28], [0, a, 0])); }
-  rotor.add(M(merge(frets), BRASS(), false, false));
+  const frets = []; for (let i = 0; i < 37; i++) { const a = i * POCKET; frets.push(place(box(0.12, 0.009, 0.003), [Math.cos(a) * 0.282, -0.04, -Math.sin(a) * 0.282], [0, a, 0])); }
+  rotor.add(M(merge(frets), SD('#e0bc62', { metalness: 0.35, roughness: 0.35, emissive: '#4a3a10', emissiveIntensity: 0.5 }), false, false));
   rotor.add(M(new THREE.CylinderGeometry(0.06, 0.215, 0.06, 48).translate(0, -0.02, 0), woodM('#7a3a1c', [2, 1]), false, true));
   rotor.add(M(new THREE.CylinderGeometry(0.03, 0.05, 0.05, 24).translate(0, 0.03, 0), BRASS()));
   for (let i = 0; i < 4; i++) { const arm = M(new THREE.CylinderGeometry(0.008, 0.008, 0.2, 8).rotateZ(Math.PI / 2).translate(0.1, 0.06, 0), BRASS()); arm.rotation.y = (i / 4) * TAU; rotor.add(arm); const knob = M(new THREE.SphereGeometry(0.016, 10, 8).translate(0.2, 0.06, 0), BRASS()); knob.rotation.y = (i / 4) * TAU; rotor.add(knob); }
@@ -369,15 +369,16 @@ export function salon(w, { seed = 1 } = {}) {
   let x = -sideX; for (const wx of MAP.windows) { wallGeos.push(box(wx - W2 - x, ceil, 0.2, (x + wx - W2) / 2, ceil / 2, backZ)); wallGeos.push(box(2 * W2, WIN_Y0, 0.2, wx, WIN_Y0 / 2, backZ), box(2 * W2, ceil - WIN_Y0 - WIN_H, 0.2, wx, (WIN_Y0 + WIN_H + ceil) / 2, backZ)); x = wx + W2; }
   wallGeos.push(box(sideX - x, ceil, 0.2, (x + sideX) / 2, ceil / 2, backZ));
   wallGeos.push(box(0.2, ceil, frontZ - backZ, -sideX, ceil / 2, (frontZ + backZ) / 2), box(0.2, ceil, frontZ - backZ, sideX, ceil / 2, (frontZ + backZ) / 2), box(sideX * 2, ceil, 0.2, 0, ceil / 2, frontZ));
-  s.add(M(merge(wallGeos), wallM, false, true));
-  const wains = [box(sideX * 2, 1.0, 0.06, 0, 0.5, backZ + 0.12), box(0.06, 1.0, frontZ - backZ, -sideX + 0.12, 0.5, (frontZ + backZ) / 2), box(0.06, 1.0, frontZ - backZ, sideX - 0.12, 0.5, (frontZ + backZ) / 2)];
-  s.add(M(merge(wains), woodM('#3a1a0c', [8, 1]), false, true));
-  const gilt = [];
+  // one mesh per wall (QA tests bounding boxes: a merged room shell would 'contain' the camera)
+  const nBack = wallGeos.length - 3; s.add(M(merge(wallGeos.slice(0, nBack)), wallM, false, true)); for (const g of wallGeos.slice(nBack)) s.add(M(g, wallM, false, true));
+  const wainM = woodM('#3a1a0c', [8, 1]);
+  for (const g of [box(sideX * 2, 1.0, 0.06, 0, 0.5, backZ + 0.12), box(0.06, 1.0, frontZ - backZ, -sideX + 0.12, 0.5, (frontZ + backZ) / 2), box(0.06, 1.0, frontZ - backZ, sideX - 0.12, 0.5, (frontZ + backZ) / 2)]) s.add(M(g, wainM, false, true));
+  const gilt = [], giltSide = [];
   for (const px of [-8, -6.1, -2.3, 2.3, 6.1, 8]) gilt.push(box(0.34, ceil, 0.16, px, ceil / 2, backZ + 0.16), box(0.48, 0.3, 0.22, px, 0.15, backZ + 0.16), box(0.48, 0.3, 0.22, px, ceil - 0.15, backZ + 0.16));
-  for (const pz of [-3, 1, 5]) for (const sx of [-1, 1]) gilt.push(box(0.16, ceil, 0.34, sx * (sideX - 0.16), ceil / 2, pz));
+  for (const pz of [-3, 1, 5]) for (const sx of [-1, 1]) giltSide.push(box(0.16, ceil, 0.34, sx * (sideX - 0.16), ceil / 2, pz));
   gilt.push(box(sideX * 2, 0.22, 0.3, 0, ceil - 0.11, backZ + 0.2), box(sideX * 2, 0.06, 0.1, 0, 1.03, backZ + 0.16));
   for (const wx of MAP.windows) { gilt.push(box(2 * W2 + 0.2, 0.12, 0.2, wx, WIN_Y0 - 0.02, backZ + 0.12), box(0.12, WIN_H, 0.2, wx - W2 - 0.04, WIN_Y0 + WIN_H / 2, backZ + 0.12), box(0.12, WIN_H, 0.2, wx + W2 + 0.04, WIN_Y0 + WIN_H / 2, backZ + 0.12), box(2 * W2 + 0.2, 0.12, 0.2, wx, WIN_Y0 + WIN_H, backZ + 0.12)); gilt.push(box(0.05, WIN_H, 0.06, wx, WIN_Y0 + WIN_H / 2, backZ + 0.05)); for (let k = 1; k < 4; k++) gilt.push(box(2 * W2, 0.04, 0.06, wx, WIN_Y0 + (WIN_H * k) / 4, backZ + 0.05)); }
-  s.add(M(merge(gilt), GOLD(), false, true));
+  const goldM = GOLD(); s.add(M(merge(gilt), goldM, false, true)); for (const sx of [-1, 1]) s.add(M(merge(giltSide.filter((g) => { g.computeBoundingBox(); return Math.sign(g.boundingBox.min.x) === sx; })), goldM, false, true));
   // the ceiling: coffered with gilt bands
   s.add(M(new THREE.PlaneGeometry(sideX * 2, frontZ - backZ).rotateX(Math.PI / 2).translate(0, ceil, (frontZ + backZ) / 2), SD('#4a2a1c', { roughness: 0.9 }), false, false));
   const beams = []; for (let bx = -8; bx <= 8; bx += 2.7) beams.push(box(0.14, 0.16, frontZ - backZ, bx, ceil - 0.08, (frontZ + backZ) / 2)); for (let bz = backZ + 2; bz < frontZ; bz += 2.7) beams.push(box(sideX * 2, 0.16, 0.14, 0, ceil - 0.08, bz));
@@ -399,10 +400,10 @@ export function salon(w, { seed = 1 } = {}) {
   for (const pz of [-3, 1, 5]) for (const sx of [-1, 1]) sc.push(new THREE.SphereGeometry(0.07, 10, 8).scale(1, 1.3, 1).translate(sx * (sideX - 0.35), 2.6, pz));
   s.add(new THREE.Mesh(merge(sc), sconceM));
   const cal = new THREE.Group(); cal.add(M(roundedBox(0.62, 0.76, 0.04, 0.01), GOLD()), new THREE.Mesh(new THREE.PlaneGeometry(0.54, 0.68).translate(0, 0, 0.025), SD('#ffffff', { map: calendarTex(), roughness: 0.8, emissive: '#ffffff', emissiveMap: calendarTex(), emissiveIntensity: 0.25 })));
-  cal.position.set(...MAP.calendar); s.add(cal);
+  cal.position.set(...MAP.calendar); cal.scale.setScalar(0.55); s.add(cal);
   // two more roulette tables further back, dressed with chips (a busy room)
   const far = []; for (const [fx, fz] of [[-5.6, -3.2], [5.6, -3.2]]) { far.push(box(3.4, 0.12, 1.2, fx, 0.8, fz)); for (const lx of [-1.5, 1.5]) for (const lz of [-0.45, 0.45]) far.push(new THREE.CylinderGeometry(0.04, 0.03, 0.75, 8).translate(fx + lx, 0.37, fz + lz)); }
-  s.add(M(merge(far), woodM('#4a1c10', [2, 1])));
+  { const fm = woodM('#4a1c10', [2, 1]), half = far.length / 2; s.add(M(merge(far.slice(0, half)), fm), M(merge(far.slice(half)), fm)); }
   for (const [fx, fz] of [[-5.6, -3.2], [5.6, -3.2]]) s.add(M(new THREE.PlaneGeometry(3.3, 1.1).rotateX(-Math.PI / 2).translate(fx, 0.865, fz), SD('#1f6a3c', { roughness: 0.95 }), false, true));
   // potted palms by the walls: tapered trunks and arching fronds
   const palmM = SD('#3f6a2a', { roughness: 0.8, side: THREE.DoubleSide }), potM = SD('#c9b48a', { roughness: 0.6 }), trunkM = woodM('#6a4a2a');
