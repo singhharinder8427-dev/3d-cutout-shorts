@@ -1,5 +1,5 @@
 # Sources: "How Aliens Would Rate Humanity" (Kardashev scale)
-Invented staging (the engineer, the scorekeeper, the meter, the mirrors and solar panels as a story) is dramatization.
+Invented staging (the engineer, the scorekeeper, his candle and taunt, the furnace, the meter, the solar panels and the mirror swarm as a story) is dramatization.
 
 | Fact in the script | Source 1 | Source 2 |
 |---|---|---|
@@ -11,6 +11,7 @@ Invented staging (the engineer, the scorekeeper, the meter, the mirrors and sola
 | 2015: Tabby's star (KIC 8462852) dimmed, once by 22 %; best explanation is dust, not a megastructure | https://www.jpl.nasa.gov/news/mysterious-dimming-of-tabbys-star-may-be-caused-by-dust/ | https://www.scientificamerican.com/article/dust-not-aliens-is-likely-cause-of-star-rsquo-s-weird-dimming/ |
 
 ## Left out on purpose
+- The 2015 dimming star (Tabby's star, probably dust) was cut for length; the sources are kept above in case a longer cut returns.
 - Exact watt values for each type (sources differ: Kardashev's 1964 values 4x10^12 / 4x10^26 / 4x10^37 W, versus common rounded 10^16 / 10^26 / 10^36 W).
 - "Type III civilizations are rare or absent in the local Universe" (one 2015 infrared survey; kept out for length).
 - Sagan's exact formula (credited to him, but the original source is unclear): the script says "often credited to".
