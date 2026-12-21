@@ -10,3 +10,7 @@
   0.40 s before "He just liked black."), 1.04x pitch-keeping stretch, loudness normalized: 71.0 s. A first try that cut on recognizer word
   edges clipped "laughs", "rings" and "gamblers"; rejected. Speech recognition on the final vo.wav matches the script (number spellings only).
   71 s is just over the 55-70 s range: the user decides between this take and a faster one.
+- 21 Dec 2026: the user asked for under 60 s by removing words from the script and the audio. Three whole sentences removed from both
+  (v1 lines 7 "The top hat doubles his tower…", 9 "Now the whole table is shoving…", 15 "Then the wheel spins once more…"), cut in the
+  middle of the pauses around them (line_cuts_v2.json). Script v2: 168 words, 17 lines; vo.wav 57.1 s; speech recognition matches
+  (number spellings only). Old versions kept: script_71s_v1.txt, vo_v1_71s.wav. Awaiting the user's OK on v2.
