@@ -26,9 +26,22 @@ The ids inside each look are unchanged, so a look here is identical to the one i
 - **Already shared in `kit/`:** `buildDesert`, `buildRoom`, `buildOffice`, `buildMine`, `buildShipDeck`, `buildCab`, `realTree`, `realPine`,
   `cloudSprites`, `grassTufts`, `makeSky`, `addDaylight`, `makePickup`, fx (smoke, flame, sparks), the costume and face pack in `card.js`.
 
-## Still inside single Shorts (to move here, in this order, when a Short needs them again)
-`videos/five-worlds/worlds.js`: road drive (`buildDrive`, car), snow hut, canyon, beach with palms, neon street, mountains, log cabin.
-`videos/ghost-army/props.js`: Sherman tank, trucks, farmhouse, bridge, lantern, tent. `videos/dutch-waterline`: polder, dike, windmill, horse.
+## Worlds and props moved from past Shorts (one namespace each, `library.<name>`)
+Copied unchanged (imports repointed at the kit); the original videos keep their own files so their locks stay valid.
+- **`library.worlds`:** `buildDrive` (sunny road + red convertible, scrolling trees), `buildSnow` (dusk hut with lit window, pines),
+  `buildCanyon` (sandstone arch), `buildBeach` (sunset, palms, surfboard), `buildNeon` (rainy neon street), plus `makeCar`, `makeLantern`, `particles`.
+- **`library.army`:** Ghost Army: `sherman`, `armyTruck`, `speakerTruck`, `germanGun`, `farmhouse`, `pontoonBridge`, `sandbags`, `bicycle`,
+  `binoculars`, `mapTent`, `watchtower`, `recordsRoom`, `stage`, `lantern`, `footPump`, `safetyPin`, plus its own `sky`, `land`, `hedges`.
+- **`library.savanna`:** Cow Eyes: `valley` (savanna), `rondavel` (hut), `fenceLine`, `quadruped` (animal body builder), `cartoonEyes`, small props
+  (`paintPot`, `brush`, `sunglasses`, `cup`, `stool`, `clipboard`, `sprayCan`, `paperPlane`), `dustPuff`, `mist`.
+- **`library.dutch`:** Dutch Waterline: `polder` (dike, sluices, farms, windmills, fort), `horse`, `cannon`, `musket`, `drum`, `frenchFlag`, `flagStaff`,
+  `spade`, `riverBoat`, `merchantShip`, `toyBoat`.
+- **`library.jungle`:** jungle storm: `buildStorm`, `jungle`, `river`, `rain`, `rainRipples`, `lightningBolt`, `makeJetty`, `makeRod`, `makeLine`,
+  `makeBobber`, `makeMonster`, `makeSplash`, `hangingLeaves`.
+- **`library.launch`:** NASA: `buildSite` (launch complex), `shuttle`, `launchPad`, `waterTower`, `chainFence`, `valveWheel`, `rubberDuck`,
+  `buildControlRoom`, `buildLounge`.
+Smoke test: `videos/library-check/` renders every world once (`node tools/render-sw.mjs videos/library-check --stills 1,3,5,7,9,11,13,15,17,19,21 --scale 0.3`).
+Each builder lights and frames for its own Short: aim `w.sun` and the camera yourself (`fitSun`, `aimSun`, `frameShot`) when you reuse one.
 
 ## Rules
 1. **Before building any place or character, look here first** (and `kit/`). Reuse; only build what is missing.
