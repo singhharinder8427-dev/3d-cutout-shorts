@@ -10,3 +10,4 @@
 - 22 Dec 2026: built. All 15 beats pass the numeric QA and are locked; the same frames drawn in two orders match. Board sent, awaiting approval (STOP 4).
   Changes from storyboard v1: "exactly 25" is a road sign beside the hole (not a speedometer); the "25" sign in beat 3 is left out; the girl is not at the hut in beat 6 and
   only the girl runs to the hole (the foreman and officer stay behind); the trucker shouts from his own window in beat 8.
+- 22 Dec 2026, STOP 4: the user approved the board and chose the cloud for the video render. Voice only (no sound or music asked for).
