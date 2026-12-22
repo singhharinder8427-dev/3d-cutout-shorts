@@ -78,6 +78,17 @@ Object.assign(ARMS, {
 const mirror = (p) => [CARD_W - p[0], p[1]];
 ARMS.pushL = { L: ARMS.push.R.map(mirror), R: ARMS.push.L.map(mirror) };
 ARMS.runL = { L: ARMS.run.R.map(mirror), R: ARMS.run.L.map(mirror), legs: 'runL' };
+// feelings and driving (22 Dec 2026, ice trucker): drive (both hands on a wheel or handlebar), ride/rideL (the same, legs pedalling),
+// sip (a cup at the mouth, the other hand on the wheel), pull (a fist up beside the head on a cord), headhold (both hands on the head), tray (palms up in front)
+Object.assign(ARMS, {
+  drive: { L: [[CX - 74, BODY_TOP + 78], [CX - 156, BODY_TOP + 156], [CX - 84, BODY_TOP + 150]] },
+  sip: { L: [[CX - 74, BODY_TOP + 78], [CX - 156, BODY_TOP + 156], [CX - 84, BODY_TOP + 150]], R: [[CX + 74, BODY_TOP + 80], [CX + 214, BODY_TOP + 96], [CX + 104, BODY_TOP - 6]] },
+  pull: { L: [[CX - 74, BODY_TOP + 78], [CX - 156, BODY_TOP + 156], [CX - 84, BODY_TOP + 150]], R: [[CX + 70, BODY_TOP + 64], [CX + 234, BODY_TOP + 20], [CX + 222, CY - R * 0.5]] },
+  headhold: { L: [[CX - 70, BODY_TOP + 70], [CX - 238, BODY_TOP + 60], [CX - R * 0.98, CY - R * 0.1]] },
+  tray: { L: [[CX - 74, BODY_TOP + 78], [CX - 150, BODY_TOP + 160], [CX - 96, BODY_TOP + 112]] },
+});
+ARMS.ride = { L: ARMS.drive.L, legs: 'run' }; ARMS.rideL = { L: ARMS.drive.L, legs: 'runL' };
+ARMS.trayWalk = { L: ARMS.tray.L, legs: 'walk' }; ARMS.trayRun = { L: ARMS.tray.L, legs: 'run' };
 export const POSES = Object.keys(ARMS);
 const toM = (h) => [+((h[0] - CX) * PX_M).toFixed(3), +((CARD_H - h[1]) * PX_M).toFixed(3)];
 /** Where each pose's prop hand is, in card metres from the card's foot centre ([x right, y up]). */
@@ -112,6 +123,10 @@ export const EXPRESSIONS = {
   sad: { eyes: 'oval', brow: [-0.45, 6], mouth: 'frown' },
   laugh: { eyes: 'arc', brow: [-0.2, 10], mouth: 'laugh', cheeks: true },
   sleepy: { eyes: 'half', brow: [0, -2], mouth: 'o' },
+  // 22 Dec 2026 (Standing Orders 13): crying (swap cry and cry2 every 0.12 s: the tears run) and screaming
+  cry: { eyes: 'squeeze', brow: [-0.6, 10], mouth: 'wail', flush: 0.3, tears: 1 },
+  cry2: { eyes: 'squeeze', brow: [-0.68, 13], mouth: 'wail', flush: 0.3, tears: 2 },
+  scream: { eyes: 'wide', brow: [-0.42, 18], mouth: 'scream' },
 };
 
 function drawEyes(ctx, type, ex, ey, turn) {
@@ -128,6 +143,8 @@ function drawEyes(ctx, type, ex, ey, turn) {
       }
     } else if (type === 'arc') {
       ctx.beginPath(); ctx.arc(x, ey + h * 0.35, w * 1.25, Math.PI * 1.12, Math.PI * 1.88); stroke(ctx, 9);
+    } else if (type === 'squeeze') {   // crying: > <
+      ctx.beginPath(); ctx.moveTo(x + s * w * 1.3, ey - h * 0.55); ctx.lineTo(x - s * w * 1.1, ey + h * 0.02); ctx.lineTo(x + s * w * 1.3, ey + h * 0.5); stroke(ctx, 9);
     } else if (type === 'closed') {
       ctx.beginPath(); ctx.moveTo(x - w * 1.2, ey); ctx.quadraticCurveTo(x, ey + h * 0.35, x + w * 1.2, ey); stroke(ctx, 8);
     } else if (type === 'glow') {      // furious: red glowing eyes (also painted into the emissive map so they bloom)
@@ -211,6 +228,10 @@ function drawMouth(ctx, type, mx, my, goldTeeth) {
     ctx.beginPath(); ctx.moveTo(mx - gw / 2, my); ctx.lineTo(mx + gw / 2, my);
     for (let i = 1; i < 5; i++) { const x = mx - gw / 2 + (gw * i) / 5; ctx.moveTo(x, my - gh / 2); ctx.lineTo(x, my + gh / 2); }
     stroke(ctx, 4);
+  } else if (type === 'wail' || type === 'scream') {   // the biggest mouths: a wobbling cry, a tall scream
+    const k = type === 'scream' ? 1.18 : 1.05, top = my - w * (type === 'scream' ? 0.62 : 0.35), bot = my + w * (type === 'scream' ? 1.32 : 1.0);
+    const P = () => { ctx.beginPath(); if (type === 'scream') ctx.ellipse(mx, (top + bot) / 2, w * 0.82 * k, (bot - top) / 2, 0, 0, Math.PI * 2); else { ctx.moveTo(mx - w * 1.05, my + w * 0.5); ctx.quadraticCurveTo(mx - w * 0.9, top - 2, mx, top); ctx.quadraticCurveTo(mx + w * 0.9, top - 2, mx + w * 1.05, my + w * 0.5); for (let i = 1; i <= 6; i++) ctx.quadraticCurveTo(mx + w * 1.05 - ((i - 0.5) / 6) * w * 2.1, bot + (i % 2 ? -16 : 12), mx + w * 1.05 - (i / 6) * w * 2.1, i === 6 ? my + w * 0.5 : bot - 4); } ctx.closePath(); };
+    P(); ctx.fillStyle = INK; ctx.fill(); ctx.save(); ctx.clip(); ctx.fillStyle = PALETTE.tongue; ctx.beginPath(); ctx.ellipse(mx, bot - w * 0.12, w * 0.55, w * 0.42, 0, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = '#fff'; ctx.fillRect(mx - w * 1.1, top - 2, w * 2.2, w * 0.3); if (goldTeeth) drawGoldTeeth(ctx, mx - w * 0.21, top, w * 0.29, w * 0.27); ctx.restore(); P(); stroke(ctx, 6);
   } else if (type === 'shout') {
     ctx.beginPath(); ctx.moveTo(mx - w * 0.75, my - w * 0.2); ctx.quadraticCurveTo(mx, my - w * 0.42, mx + w * 0.75, my - w * 0.2);
     ctx.quadraticCurveTo(mx + w * 0.6, my + w * 1.15, mx, my + w * 1.2); ctx.quadraticCurveTo(mx - w * 0.6, my + w * 1.15, mx - w * 0.75, my - w * 0.2); ctx.closePath();
@@ -360,7 +381,7 @@ function drawSoot(ctx) {
 // Tall hats sit on the head and rise into the card's headroom (PAD); mustaches, beards and glasses go on the face; sweat drops,
 // a red flush and glowing furious eyes are marks/expressions. Colours: cfg.hatColor, cfg.hatBand, cfg.hairColor, cfg.skin, cfg.accent.
 const TAU2 = Math.PI * 2;
-export const TALL_HATS = ['tophat', 'bowler', 'fedora', 'police', 'captain', 'cowboy', 'helmet', 'samurai', 'pirate', 'chef', 'beanie', 'crown', 'beret'];
+export const TALL_HATS = ['tophat', 'bowler', 'fedora', 'police', 'captain', 'cowboy', 'helmet', 'samurai', 'pirate', 'chef', 'beanie', 'crown', 'beret', 'ushanka'];
 let SKIN = PALETTE.head, EMIT = null;
 const inkFill = (ctx, fill, w = 7) => { ctx.fillStyle = fill; ctx.fill(); stroke(ctx, w); };
 const star = (ctx, x, y, r, fill) => { ctx.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + (i * Math.PI) / 5, rr = i % 2 ? r * 0.45 : r; ctx.lineTo(x + Math.cos(a) * rr, y + Math.sin(a) * rr); } ctx.closePath(); inkFill(ctx, fill, 3); };
@@ -412,6 +433,12 @@ function drawTallHat(ctx, cfg) {
     ctx.save(); ctx.clip(); for (let i = -6; i <= 6; i++) { ctx.beginPath(); ctx.moveTo(CX + i * R * 0.16, by); ctx.lineTo(CX + i * R * 0.13, by - R * 0.8); stroke(ctx, 3, 'rgba(0,0,0,0.18)'); } ctx.restore();
     ctx.beginPath(); ctx.roundRect(CX - R * 1.02, by - R * 0.12, R * 2.04, R * 0.26, R * 0.1); inkFill(ctx, band || '#9a2020', 6);
     ctx.beginPath(); ctx.arc(CX, by - R * 0.78, R * 0.17, 0, TAU2); inkFill(ctx, cfg.accent || '#f4f2ea', 5);
+  } else if (k === 'ushanka') {      // fur hat, flaps down over the ears (22 Dec 2026)
+    const c = cfg.hatColor || '#7a4a2c', fur = band || '#c9a27a', by = CY - R * 0.5, fluff = (pts, seed) => { ctx.beginPath(); const n = pts.length; pts.forEach(([x, y], i) => { const [x2, y2] = pts[(i + 1) % n], L = Math.hypot(x2 - x, y2 - y), m = Math.max(1, Math.round(L / 26)); for (let j = 0; j < m; j++) { const u = j / m, nx = (y2 - y) / L, ny = -(x2 - x) / L, o = (j + i + seed) % 2 ? 11 : 0; ctx.lineTo(x + (x2 - x) * u + nx * o, y + (y2 - y) * u + ny * o); } }); ctx.closePath(); inkFill(ctx, fur, 6); };
+    for (const s of [-1, 1]) { const q = [[0.74, -0.52], [1.1, -0.56], [1.2, 0.36], [0.98, 0.56], [0.8, 0.34]].map(([x, y]) => [CX + s * R * x, CY + R * y]); fluff(s > 0 ? q : q.reverse(), 0); }
+    ctx.beginPath(); ctx.moveTo(CX - R * 0.92, by); ctx.bezierCurveTo(CX - R * 1.0, by - R * 1.2, CX + R * 1.0, by - R * 1.2, CX + R * 0.92, by); ctx.closePath(); inkFill(ctx, c);
+    ctx.beginPath(); ctx.moveTo(CX - R * 0.5, by - R * 0.7); ctx.quadraticCurveTo(CX - R * 0.3, by - R * 0.83, CX, by - R * 0.84); stroke(ctx, 6, 'rgba(255,255,255,0.18)');
+    fluff([[-1.06, -0.42], [-0.98, -0.84], [0, -0.94], [0.98, -0.84], [1.06, -0.42], [0, -0.36]].map(([x, y]) => [CX + R * x, CY + R * y]), 1);
   } else if (k === 'beret') {
     const c = cfg.hatColor || '#2a2a36', by = CY - R * 0.62;
     ctx.save(); ctx.translate(CX - R * 0.08, by); ctx.rotate(-0.16);
@@ -458,6 +485,33 @@ function drawSweat(ctx, n = 1) {
     ctx.beginPath(); ctx.ellipse(x - s * 0.3, y + s * 0.1, s * 0.18, s * 0.32, 0.4, 0, TAU2); ctx.fillStyle = 'rgba(255,255,255,0.85)'; ctx.fill();
   }
 }
+/** Tears (22 Dec 2026): a stream down each cheek and a drop falling off it; phase 1 and 2 swapped make them run. */
+function drawTears(ctx, ex, ey, phase) {
+  for (const s of [-1, 1]) {
+    const x = ex + s * R * 0.34, y0 = ey + R * 0.1, y1 = ey + R * 0.62, b = phase === 2 ? 1 : 0;
+    ctx.beginPath(); ctx.moveTo(x - 9, y0); ctx.quadraticCurveTo(x + s * 16 - 10, (y0 + y1) / 2, x + s * 14 - 12 - b * 3, y1); ctx.quadraticCurveTo(x + s * 14, y1 + 22 + b * 8, x + s * 14 + 12 + b * 3, y1); ctx.quadraticCurveTo(x + s * 16 + 10, (y0 + y1) / 2, x + 9, y0); ctx.closePath(); inkFill(ctx, '#7fd2ff', 4);
+    ctx.beginPath(); ctx.moveTo(x + s * 10 - 3, y0 + 16 + b * 34); ctx.lineTo(x + s * 13 - 3, y0 + 44 + b * 34); stroke(ctx, 5, 'rgba(255,255,255,0.9)');
+    const dx = x + s * (R * 0.34 + b * 16), dy = ey + R * (b ? 0.52 : 0.16), d = R * 0.075; ctx.beginPath(); ctx.moveTo(dx, dy - d * 1.7); ctx.quadraticCurveTo(dx + d * 1.2, dy, dx, dy + d); ctx.quadraticCurveTo(dx - d * 1.2, dy, dx, dy - d * 1.7); ctx.closePath(); inkFill(ctx, '#7fd2ff', 4);
+  }
+}
+/** Frozen wet (22 Dec 2026): a blue nose and cheeks, white rime, icicles under the nose and off the chin. */
+function drawFrost(ctx, cfg, fx, turn) {
+  ctx.save(); headPath(ctx); ctx.clip();
+  const g = ctx.createRadialGradient(CX, CY + R * 0.1, R * 0.2, CX, CY, R * 1.05); g.addColorStop(0, 'rgba(120,180,245,0.28)'); g.addColorStop(1, 'rgba(110,170,245,0.5)'); ctx.fillStyle = g; ctx.fillRect(0, 0, CARD_W, CARD_H);
+  ctx.fillStyle = 'rgba(255,255,255,0.8)'; for (let i = 0; i < 46; i++) { const a = i * 2.4, r = R * (0.72 + 0.26 * Math.abs(Math.sin(i * 7.1))); ctx.beginPath(); ctx.arc(CX + Math.cos(a) * r, CY + Math.sin(a) * r, 3 + 4 * Math.abs(Math.sin(i * 3.3)), 0, TAU2); ctx.fill(); }
+  ctx.restore();
+  const ice = (x, y, w, l) => { ctx.beginPath(); ctx.moveTo(x - w, y); ctx.lineTo(x + w, y); ctx.lineTo(x + w * 0.1, y + l); ctx.closePath(); inkFill(ctx, '#dff3ff', 4); };
+  const nx = fx + turn * R * 0.06, ny = CY + R * 0.4; for (const [o, l] of [[-0.27, 40], [-0.16, 26], [0.15, 30], [0.27, 46]]) ice(nx + o * R, ny + Math.abs(o) * 14, 9, l);
+  for (const [o, l] of [[-0.4, 34], [-0.14, 50], [0.16, 38], [0.42, 28]]) ice(CX + o * R, CY + R * Math.sqrt(1 - o * o) - 6, 11, l);
+}
+/** Coffee (22 Dec 2026): 1 = the wet splash over face and chest, 2 = the stain that stays on the clothes. */
+function drawCoffee(ctx, k) {
+  const blob = (x, y, r, a) => { ctx.beginPath(); for (let i = 0; i <= 22; i++) { const an = (i / 22) * TAU2, rr = r * (0.78 + 0.3 * Math.abs(Math.sin(an * 3 + x))); ctx.lineTo(x + Math.cos(an) * rr, y + Math.sin(an) * rr * 0.9); } ctx.closePath(); ctx.fillStyle = `rgba(92,52,24,${a})`; ctx.fill(); };
+  const run = (x, y, l, w, a) => { ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + 3, y + l); stroke(ctx, w, `rgba(92,52,24,${a})`); };
+  ctx.save(); bodyPath(ctx); ctx.clip(); for (const [x, y, r] of [[-10, 96, 58], [46, 140, 34], [-52, 160, 30], [18, 200, 26]]) blob(CX + x, BODY_TOP + y, r, 0.85); for (const [x, y, l] of [[-24, 120, 110], [30, 150, 90], [-56, 170, 60]]) run(CX + x, BODY_TOP + y, l, 11, 0.8); ctx.restore();
+  if (k !== 1) return;
+  ctx.save(); headPath(ctx); ctx.clip(); for (const [x, y, r] of [[-0.42, 0.16, 0.3], [0.34, 0.34, 0.26], [0.02, 0.62, 0.3], [0.52, -0.2, 0.16], [-0.1, -0.34, 0.14]]) blob(CX + x * R, CY + y * R, r * R, 0.72); for (const [x, y, l] of [[-0.5, 0.3, 90], [0.4, 0.45, 80], [-0.05, 0.7, 60], [0.55, -0.1, 70]]) run(CX + x * R, CY + y * R, l, 10, 0.72); ctx.restore();
+}
 function drawFlush(ctx, k) {
   ctx.save(); headPath(ctx); ctx.clip();
   const g = ctx.createRadialGradient(CX, CY + R * 0.2, R * 0.1, CX, CY + R * 0.1, R * 1.05); g.addColorStop(0, `rgba(235,40,30,${0.5 * k})`); g.addColorStop(0.75, `rgba(235,40,30,${0.38 * k})`); g.addColorStop(1, `rgba(200,20,20,${0.15 * k})`);
@@ -470,11 +524,13 @@ function drawPatternsOutside(ctx, cfg) {
     ctx.beginPath(); ctx.moveTo(CX + 30, BODY_TOP + 10); ctx.lineTo(CX + 74, BODY_TOP + 150); ctx.lineTo(CX + 30, BODY_TOP + 160); ctx.lineTo(CX + 4, BODY_TOP + 20); ctx.closePath(); inkFill(ctx, acc, 6);
     for (const y of [BODY_TOP + 120, BODY_TOP + 135]) { ctx.beginPath(); ctx.moveTo(CX + 36, y); ctx.lineTo(CX + 66, y - 6); stroke(ctx, 3, 'rgba(255,255,255,0.5)'); }
   }
+  if (p.includes('furcollar')) { ctx.beginPath(); for (let i = 0; i <= 40; i++) { const an = (i / 40) * TAU2, rr = i % 2 ? 1 : 0.86; ctx.lineTo(CX + Math.cos(an) * 104 * rr, BODY_TOP + 20 + Math.sin(an) * 44 * rr); } ctx.closePath(); inkFill(ctx, cfg.fur || '#d9c3a0', 5); }
   if (p.includes('epaulettes')) for (const s of [-1, 1]) { ctx.beginPath(); ctx.ellipse(CX + s * 76, BODY_TOP + 34, 40, 15, s * 0.35, 0, TAU2); inkFill(ctx, '#e8b840', 5); for (let i = 0; i < 4; i++) { ctx.beginPath(); ctx.moveTo(CX + s * (50 + i * 16), BODY_TOP + 44); ctx.lineTo(CX + s * (52 + i * 16), BODY_TOP + 66); stroke(ctx, 4, '#c89420'); } }
 }
 function drawPatternsInside(ctx, cfg) {
   const p = cfg.pattern || [], acc = cfg.accent || '#c8302a';
   if (p.includes('apron')) { ctx.beginPath(); ctx.roundRect(CX - 70, BODY_TOP + 70, 140, 260, 18); inkFill(ctx, '#f6f4ee', 5); ctx.beginPath(); ctx.moveTo(CX - 60, BODY_TOP + 70); ctx.lineTo(CX - 80, BODY_TOP); ctx.moveTo(CX + 60, BODY_TOP + 70); ctx.lineTo(CX + 80, BODY_TOP); stroke(ctx, 8, '#f6f4ee'); ctx.beginPath(); ctx.roundRect(CX - 36, BODY_TOP + 150, 72, 48, 8); stroke(ctx, 4, 'rgba(0,0,0,0.25)'); }
+  if (p.includes('plaid')) { ctx.fillStyle = 'rgba(20,16,20,0.42)'; for (let x = CX - 150; x < CX + 150; x += 52) ctx.fillRect(x, BODY_TOP - 20, 24, 400); for (let y = BODY_TOP - 10; y < BODY_BOT + 20; y += 52) ctx.fillRect(0, y, CARD_W, 24); ctx.fillStyle = 'rgba(255,236,200,0.4)'; for (let x = CX - 140; x < CX + 150; x += 52) ctx.fillRect(x + 27, BODY_TOP - 20, 3, 400); for (let y = BODY_TOP; y < BODY_BOT + 20; y += 52) ctx.fillRect(0, y + 27, CARD_W, 3); }
   if (p.includes('suspenders')) for (const s of [-1, 1]) { ctx.beginPath(); ctx.moveTo(CX + s * 44, BODY_TOP); ctx.lineTo(CX + s * 36, BODY_BOT); stroke(ctx, 14, acc); ctx.beginPath(); ctx.arc(CX + s * 40, BODY_TOP + 120, 6, 0, TAU2); ctx.fillStyle = '#e8b840'; ctx.fill(); }
   if (p.includes('armor')) { for (let i = 0; i < 6; i++) { const y = BODY_TOP + 40 + i * 44; ctx.beginPath(); ctx.roundRect(0, y, CARD_W, 40, 10); ctx.fillStyle = i % 2 ? '#8a8e98' : '#a4a8b2'; ctx.fill(); stroke(ctx, 4); for (let k = -2; k <= 2; k++) { ctx.beginPath(); ctx.arc(CX + k * 48, y + 20, 4, 0, TAU2); ctx.fillStyle = '#d8dce4'; ctx.fill(); } } }
   if (p.includes('sash')) { ctx.beginPath(); ctx.moveTo(CX - 120, BODY_TOP + 10); ctx.lineTo(CX - 70, BODY_TOP - 10); ctx.lineTo(CX + 130, BODY_TOP + 250); ctx.lineTo(CX + 80, BODY_TOP + 270); ctx.closePath(); inkFill(ctx, acc, 5); }
@@ -535,6 +591,7 @@ export function drawCard(ctx, cfg, pose = 'stand', expr = 'neutral', marks = {},
     ctx.globalAlpha = 1;
   }
   if (marks.soot) drawSoot(ctx);
+  if (marks.coffee) drawCoffee(ctx, marks.coffee);
   drawEyes(ctx, e.eyes, fx, ey, turn);
   drawBrows(ctx, e, fx, ey, cfg);
   if (cfg.glasses) drawGlasses(ctx, cfg.glasses, fx, ey);
@@ -547,6 +604,8 @@ export function drawCard(ctx, cfg, pose = 'stand', expr = 'neutral', marks = {},
   }
   if (cfg.hair !== 'part' || marks.singed) drawHair(ctx, cfg, marks.singed);
   if (!marks.singed) { drawHat(ctx, cfg); if (TALL_HATS.includes(cfg.hat)) drawTallHat(ctx, cfg); }
+  if (marks.frost) drawFrost(ctx, cfg, fx, turn);
+  if (e.tears) drawTears(ctx, fx, ey, e.tears);
   if (marks.sweat) drawSweat(ctx, marks.sweat === 2 ? 2 : 1);
   EMIT = null;
 }
@@ -611,7 +670,7 @@ function normalFromAlpha(alpha, w, h, radius = LIT.card.dome, strength = LIT.car
 // ---------------------------------------------------------------- textures (cached)
 const texCache = new Map();
 export function cardTextures(cfg, pose, expr, marks = {}) {
-  const key = `${cfg.id}|${pose}|${expr}|${marks.soot ? 1 : 0}${marks.singed ? 1 : 0}${marks.sweat || 0}${marks.flush || 0}|${marks.turn ?? cfg.turn ?? 0.4}|${cfg.articulated ? 'rig' : 'card'}`;
+  const key = `${cfg.id}|${pose}|${expr}|${marks.soot ? 1 : 0}${marks.singed ? 1 : 0}${marks.sweat || 0}${marks.flush || 0}${marks.frost ? '|fr' : ''}${marks.coffee ? '|co' + marks.coffee : ''}|${marks.turn ?? cfg.turn ?? 0.4}|${cfg.articulated ? 'rig' : 'card'}`;
   if (texCache.has(key)) return texCache.get(key);
   const c = document.createElement('canvas'); c.width = CARD_W; c.height = CARD_H;
   const ctx = c.getContext('2d', { willReadFrequently: true });
