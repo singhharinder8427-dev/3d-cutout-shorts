@@ -33,6 +33,11 @@ On a finished, locked Short put everything in `videos/<slug>/audio.json` (`tail`
 `videos/iceland-lava/audio.json`. Set `tail` so voice + tail = the film's length. Needs numpy (`python3 -m venv`, `pip install numpy`).
 Added 22 Dec 2026: jet, lava, fire, ignite, sizzle, engine, rock_crack, rocks, timber, grind, wave (`rise`), sea, gulls, squeak, pop, flop, clicks, counter;
 `pan` per cue; the mix is stereo.
+Added 22 Dec 2026 (jet tank): people: yell, scream, gasp, sob, laugh, cheer, cough (`pitch` = the voice, 150 deep .. 320 high; keep them near -20 dB, under the narration); machines: turbine
+(`up`/`down` seconds, `top` whine), backfire, slam, ratchet, tracks, hairdryer; paper, rip, boing, snuffs, spit. When the voice margin fails, measure it per 2 seconds: one or two booms are usually the cause.
+
+Added by Empty Crossroads (22 Dec 2026): crash, glass, screech, car (`up` false = drives away), honk, sweep_broom, hubcap_roll. `--mux` can drop the last video frame
+(`-shortest`): check the frame count, or join with ffmpeg without that flag. Keep gasps, engines and sobs off spoken words; compare speech recognition on the voice alone and on the mix.
 
 ## The music, style "score" (preferred, 22 Dec 2026)
 `"music": {"style": "score", "loop": <film seconds>, "gain_db": -9.5, "chords": [one per bar], "hits": [s], "breaks": [[from, to, level]], "lead": [bar, bar]}`.
