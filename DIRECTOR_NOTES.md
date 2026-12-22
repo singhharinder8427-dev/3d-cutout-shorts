@@ -223,5 +223,5 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 
 ## Love stories (22 Dec 2026)
 - **The user asked for** Shorts like an Instagram reel about Winston Howes' heart-shaped meadow (about 35 lakh views): true stories of love between husband and wife, under 60 seconds.
-- **Approved script style for these** (`videos/clasped-graves/script.txt`): a mystery object in line 1, quiet telling, the reveal near the end, a closing question to the viewer. No mocker or running gag.
+- **Approved script style for these** (`videos/clasped-graves/script.txt`): a mystery object in line 1, quiet telling, the reveal near the end. The user dropped the closing question. No mocker or running gag.
 - **Ideas not used yet**, from the same list: guitar forest (Argentina), rotating house (Bosnia), blind wife's flower garden (Japan), stranger in her old photo (China), the tsunami diver (Japan), Stan's lost voicemail (England), 39 roses (Auschwitz).
