@@ -20,19 +20,25 @@ Your first reply in a chat starts with three short lines before anything else:
 If you cannot list them, you have not read the files: go back to step 1.
 
 ## 3. The last Short
-**"Why the Dutch Flooded Their Own Country"** (`videos/dutch-waterline/`, 20-21 Dec 2026): 58 s, 13 beats, one continuous camera over one
-Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon, boats, code-built horses), rendered on the cloud (28 min).
-- **The user's verdict:** "amazing", "this is what one camera carrying the story means": the camera angles, shots and details "on point".
-  Wrapped up as finished. **Keep this method:** a compact connected world, camera aimed with `KH`, per-beat QA by arithmetic, locks.
-- **What was still soft:** horses stylised (buckskin, round limbs); no sound effects or music yet (voice only); lip sync, caption timing and
-  face crops were not measured; the first render's last words showed the camera leaving the general (fixed, re-rendered and spliced).
-- **Method that worked (reuse it):** `node tools/qa.mjs` (Standing Orders §10) measures framing, camera clearance and speed, feet, brightness,
-  empty frames and story assertions; `lock` freezes passing beats; `story(w, s, {...})` in `scene.js` declares key words, focus objects and assertions.
+**"The Night Black Came Up 26 Times"** (`videos/monte-carlo-black/`, 21-22 Dec 2026): 57 s, 13 beats, one continuous camera in one room
+(the Monte Carlo casino's roulette salon, 18 Aug 1913: a real 37-pocket wheel with a scheduled ball, a streak board as the visible clock,
+the top hat's chip tower, a sculpted black cat). The first Short written with the **decoded Ricks Clips formula** (`ideas/ricksclips_decode.md`)
+and the first with **music and sound effects** (46 cues, D-minor tension music; audio report all PASS). Rendered on the cloud (21 min).
+On the experiment branch `claude/stoic-cori-oxasn6`, not on `main` (the user's call).
+- **The user's verdict:** approved. **Flagged:** the casino needed more set dressing to read as a casino: a bar, background silhouettes of
+  people, more casino things in the room (rule: Standing Orders §13).
+- **Method that worked (reuse it):** `frameShot` through an `FS([...stands], { size, yaw })` helper for every shot with people (cards' heads
+  are 0.67 m: a close shot needs the lens about 2 m away, a medium about 3 m); `only` cast lists per beat so extras never clip a frame edge;
+  QA by arithmetic, eyeball board, fix, lock; `audio.json` `"cue_gain": "relative"` for scene sound cues.
+- **What was still soft:** the table read small when seen end-on; the board in beat 3 slightly soft from depth of field; the room was bare
+  apart from the one table (the user's note).
 
 ## 3b. The Short before it
-**"Why Farmers Paint Eyes on Cow Butts"** (`videos/cow-eyes/`): the animals (lions especially) looked like dummies; the first ~4 s felt static.
+**"Why the Dutch Flooded Their Own Country"** (`videos/dutch-waterline/`): "amazing", one camera carrying the story. Horses were stylised;
+no sound yet.
 
 ## 4. The latest rules (newest first; full text in `STANDING_ORDERS.md`)
+- **§13 Dress the place as what it is:** every set gets the signature things of its kind (a casino: a bar with bottles and a bartender, card tables, a cashier cage, smoke haze, waiters) and background people at several depths (silhouettes are cheap and never clip QA framing).
 - **§12 Phenomenon-first:** every Short takes one real phenomenon and builds a story around it (subject, objective, mocker, test); `SCRIPT_GENERATOR.md` Route 3. Next Short in progress: `videos/plane-window-hole/` (script awaiting approval).
 - **§11 Sound engine:** music from a tension curve + sound effects on picture cues (`guide/audio.md`). Built, not used on any Short yet; use only when the user asks.
 - **§10 QA by arithmetic + locks:** `node tools/qa.mjs`; measure with numbers, lock passing beats, never edit a locked beat.
@@ -45,6 +51,10 @@ Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon
 - **§1–2 Consent and QA:** never render anything without the user's OK; full QA before showing anything.
 
 ## 5. Don't repeat (mistakes already made and flagged)
+- **A bare set** (Monte Carlo): one hero prop in an empty room. Dress the location with its signature things and background life (§13).
+- **Cameras too close to cards:** a card's head is 0.67 m; hand-placed keys 1 m from a face overflow the frame. Use `frameShot` (`FS`).
+- **Merged meshes across a room:** QA tests bounding boxes; a merged room shell "contains" the camera. One mesh per wall.
+- **Absolute sound-cue gains:** a cue's `gain_db` replaces the sound's level unless `audio.json` says `"cue_gain": "relative"`.
 - **Eyeballing instead of measuring.** Camera teleports, a camera inside a tree, hooves under the ground and neon horses all slipped past looking.
 - **Editing shared props after beats are locked.** Make it a beat-local option (see `polder(w, { clear })`); the lock catches the rest.
 - **Static openings.** A posed first frame or a slow drift in the first 4 seconds (Cow Eyes and the Short before it).

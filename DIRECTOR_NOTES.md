@@ -123,3 +123,15 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Rule:** `STANDING_ORDERS.md` §12; method in `SCRIPT_GENERATOR.md` Route 3.
 - **First use:** `videos/plane-window-hole/` (script, title, sources; awaiting STOP 2 approval).
 - **Push next time:** bring a batch of 15–20 wrapped phenomena for each new Short; keep the fact line sourced twice.
+
+## Monte Carlo feedback (22 Dec 2026)
+- **Approved:** "The Night Black Came Up 26 Times" (videos/monte-carlo-black/), the first Short on the decoded Ricks Clips formula
+  (phenomenon in a fable, hero looks foolish, counted escalation with a visible clock, one-line climax, "You see" then the explanation,
+  an ironic last line) and the first with music and sound effects.
+- **Flagged:** the casino needed more casino in it: a bar, background silhouettes of people, more of the room's signature things.
+  Rule added: Standing Orders §13.
+- **Learned (build):** frame people with `frameShot` (cards' heads are 0.67 m); per-beat `only` cast lists; one mesh per wall (QA bounding
+  boxes); a streak board or counter is a strong visible clock; check the board with your own eyes after the numbers pass (it caught a calendar
+  hidden behind a drape, staircase-like frets, a cat facing away).
+- **Push next time:** a fully dressed location (bar, side tables, silhouettes, haze); bigger reads of the hero prop from the side; the next
+  script straight from the idea bank on the decoded formula.

@@ -149,3 +149,13 @@ every upcoming Short made the same way, so each one can go viral on its own idea
 - When asked for ideas, bring 15–20 phenomena already wrapped as story (subject, objective, test), not just topics.
 - The story is invented staging; the phenomenon and the fact line are true and sourced twice.
 - "Phenomenon" is not only science: a real event, a moral, a lesson or a mind trap works too. A moral's story is staging, not claimed as true.
+
+## 13. Dress every location as what it is (user, 22 Dec 2026)
+After the Monte Carlo Short the user said the casino needed "a few more things inside to give it a proper casino look, like a bar, more
+silhouettes". A beautiful room with one hero prop still reads empty.
+- Give every set the signature things of its kind, as many as the budget allows, placed where the camera actually looks. A casino: a bar
+  with bottles, glasses and a bartender, card and dice tables, a cashier's cage, cigar smoke haze, waiters with trays, ashtrays, a
+  doorman. A ship: rigging, crates, barrels, gulls. An office: desks, files, phones, a water cooler. List them in the storyboard's set notes.
+- Fill the background with people at several depths: full cards where they act, and dark silhouettes (flat cut-out shapes, a lit rim)
+  further back. Silhouettes are not cards, so they never trip the framing QA, and they make the room feel alive.
+- Keep the hero action clear: the dressing lives at middle and far depth and frames the story; check it in the board (Standing Orders §2).
