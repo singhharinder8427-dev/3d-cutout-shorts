@@ -139,6 +139,54 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Added later the same day:** "make the character shout, cry, this way they look more alive rather than just side characters" (`STANDING_ORDERS.md` §13). In Iceland the crew
   and townspeople mostly held one worried or straining face; next time they shout, cry over the lost houses and argue.
 
+## Pisa tower build notes (22 Dec 2026)
+- **One timeline per person in film time** (`ACT` in `videos/pisa-tower/scene.js`: places, walks, poses, faces, hidden spans). Every beat reads the same table, so people cannot pop at a join.
+  They can still pop inside a beat when they change place: render a pair of frames 0.04 s apart at every change of place and move the change to a moment when they are out of frame.
+- **Depth of field can jump at a join** when the nearest card changes: ease `w.dof.focus` through the join.
+- **Marble and other pale stone** went navy on the shaded side: a sun closer to the front (`dir [-0.3, 0.7, 0.66]`) plus a soft ambient light keeps it stone-coloured.
+- **A past event inside a prop:** the paper theatre in the postcard rack plays 1934 without a cut.
+- **QA in three jobs side by side** (`RENDER_PORT=...`, `--beats`) takes about 50 s for the whole film.
+- **Kit fixes (audit only, pictures unchanged):** props in a hidden group no longer count as covering a face; small people (`group.scale`) and people lying down (`card.bodyPoint`) are measured at their real size.
+
+## Empty crossroads build notes (22 Dec 2026)
+- **Emotions as an arc:** sad, cross, startled, sobbing, angry, proud, screaming. Each change lands on a word or an action.
+- **Moves that cross a join:** give both beats the same two keys on film time (`SPAN12`, `SPAN67` in `scene.js`) and use one hand-held sway on film time.
+- **Shared debris:** `glass()` puts the same pieces in six beats, so nothing appears or vanishes.
+- **Seen only in motion:** a one-second hold in the opening, a flat laugh, a "scan" that did not scan, and an ending that left the joke too early.
+- **Fast runs past repeating objects** (the fence) show ghost copies at standard blur: render those stretches with `--blur best`.
+
+## Jet tank build notes (22 Dec 2026)
+- **Fire that reads as real:** one camera-facing sheet with a noise shader (`wellFire` in `videos/jet-tank/base.js`): narrow at the pipe, ragged and sooty at the top, with
+  controls for `lift`, `tear` and `bend`, so a blast can rip it off. Reuse it for any big fire. Smoke is `smoke` there (solid billows sorted back to front, never soft dots).
+- **Look past the subject:** a far burning well lined up behind the pipe and made the fire look as if it had never gone out. Check what stands behind the subject at the story moment.
+- **Joins:** compare the last frame before and the first after every join side by side. Numbers alone missed six people popping in. A person visible at a join gets a
+  stand-in card in both beats (`smallWellMen`, `endPair`).
+- **Turns near 180 degrees go through the ground or the sky.** Split them: end the beat about half-way round and let the next beat finish the turn.
+- **Run checks in parallel:** three copies of the video folder (links to the same files, their own `out/`) on different ports measure all beats in about 30 seconds.
+- **Full-rate pop test:** compare every rendered frame with its neighbours in blocks. It found snap pushes and one-frame costume changes that a 6-per-second strip hides.
+- **Costume changes need a cover:** someone who turns black with soot is swallowed by the cloud first, then the white eyes appear.
+- **Patches start where the camera drift starts,** not where the visible change starts: moving a key also changes the slow drift before it.
+- **Two chats, one kit:** the Crossroads chat built `cry` and `scream` on the same day. Fetch `main` before changing `kit/`, and keep the version a locked Short uses.
+
+## Empty crossroads feedback (22 Dec 2026)
+- **The user:** "Finished as it is", said about the version with music and sound effects. No changes asked for, nothing singled out.
+
+## Jet tank feedback (22 Dec 2026)
+- **The user's words:** "Video is finished". No changes asked for and nothing singled out, so do not read more into it than that.
+- **Push next time:** more camera movement in wide establishing shots and over the last gag; plan the sound with the storyboard when the user wants it, so big hits do not sit on key words.
+
+## Turning office build notes (22 Dec 2026)
+- **Background people:** set `extra: true` on a card the beat is not about; the framing audit skips it. Keep it off everyone the line is about.
+- **Walls with real windows:** `userData.openings` lets the lens fly through; its clearance to the frame is still measured.
+- **Shared scenery at joins goes in one function on film time** (`puddle`, `rollerCrew`, `toys`, `callers`, `left` in `scene.js`), called from both beats.
+- **Readable signs need about half a second at rest:** a board that flipped as the camera left could not be read.
+- **Length:** scripts run 188-205 words a minute on the user's takes, not 210. About 215 words fill 67 s.
+- **Other chats' jokes:** two scripts written on the same day had the same spit-take. Read the newest scripts in `videos/` before writing one.
+
+## Turning office feedback (22 Dec 2026)
+- **The user's words:** "Video is finished", about the version with music and sound effects. No changes asked for, nothing singled out.
+- **Push next time:** crowds that follow the action with their eyes; a last frame that matches frame 0 in more than one object.
+
 ## Ice trucker build notes (22 Dec 2026)
 - **One world, one timeline, one camera list** (`videos/ice-trucker/motion.js`, `camera.js`): reuse for any story with moving vehicles. Camera keys take a frame (truck, person, world).
 - **Found only by numbers:** faces behind wing mirrors, a person standing still while the ice wave passed under them. **Found only in motion:** a camera that drifts past a face and back,

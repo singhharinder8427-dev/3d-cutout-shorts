@@ -6,3 +6,10 @@
 - 22 Dec 2026: voice take received (take_original.wav, 65.8 s, every word matches the script). vo.wav = pauses cut to about 0.2 s between sentences and
   0.1 s inside them (30 cuts, nothing louder than -35 dB removed), no speed-up, -15.5 LUFS, peak -1.4 dB: 57.7 s of speech, film length about 58.6 s.
   Storyboard v1 written, awaiting approval (STOP 3).
+- 22 Dec 2026, STOP 3: the user approved storyboard v1, including rendering small test stills. No sound asked for. Next: build, numeric QA, board (STOP 4).
+
+- **STOP 4, board:** "Approve, render on cloud" (22 Dec 2026). Full video render on the cloud approved; no music or effects asked for.
+- **Video:** rendered on the cloud and delivered 22 Dec 2026 (59.0 s, 1080x1920, 30 fps). Waiting for the user's verdict.
+- **Sound:** "Add music and effects" (22 Dec 2026).
+- **Sound version:** delivered 22 Dec 2026 (score music, about 67 effects, picture unchanged). Waiting for the user's verdict.
+- **Final:** "Finished as it is" (22 Dec 2026), the version with music and effects.

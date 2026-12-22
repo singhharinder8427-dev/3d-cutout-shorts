@@ -1,0 +1,245 @@
+{
+ "version": 1,
+ "beats": {
+  "1": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    0.86,
+    1.89,
+    2.92
+   ],
+   "frames": [
+    "489c64ba7184c9f2",
+    "a4914a2e61c8e09a",
+    "c7ba6faf62a2def1"
+   ],
+   "srcHash": "fe69a61e0bff4243",
+   "sharedHash": "ffa2126208790977"
+  },
+  "2": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    4.4,
+    5.55,
+    6.7
+   ],
+   "frames": [
+    "3471a61c2b530611",
+    "fddb7d6aea90af0a",
+    "a7c5738b85ea0458"
+   ],
+   "srcHash": "d6300c4ae81ce4ed",
+   "sharedHash": "ffa2126208790977"
+  },
+  "3": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    7.88,
+    8.61,
+    9.34
+   ],
+   "frames": [
+    "7ac5af0ff72020e9",
+    "9527952c8dc9d0e8",
+    "fb760229c5e5cd0c"
+   ],
+   "srcHash": "8a816c8dd4473380",
+   "sharedHash": "ffa2126208790977"
+  },
+  "4": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    10.25,
+    10.91,
+    11.57
+   ],
+   "frames": [
+    "176ba8324b7675b3",
+    "5005574a02fe97f8",
+    "37ca4e624ca01499"
+   ],
+   "srcHash": "c5ddfad769965fcc",
+   "sharedHash": "ffa2126208790977"
+  },
+  "5": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    12.51,
+    13.24,
+    13.97
+   ],
+   "frames": [
+    "a24a585e3fca18ef",
+    "1c25743b0dd79322",
+    "bda4368504a0d192"
+   ],
+   "srcHash": "c2ce2b1cd8c850d6",
+   "sharedHash": "ffa2126208790977"
+  },
+  "6": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    15.53,
+    16.96,
+    18.39
+   ],
+   "frames": [
+    "284b3b3afbeab0b4",
+    "ea1d41a2f81fdebe",
+    "6d6a4507dc875d6c"
+   ],
+   "srcHash": "f9ccc0c16c559edb",
+   "sharedHash": "ffa2126208790977"
+  },
+  "7": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    20.13,
+    21.36,
+    22.59
+   ],
+   "frames": [
+    "6c97a4835b51bda9",
+    "d9eada8f5974c651",
+    "dcb47a62ade85b5a"
+   ],
+   "srcHash": "e2b0ba322c30b331",
+   "sharedHash": "ffa2126208790977"
+  },
+  "8": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    23.79,
+    24.49,
+    25.19
+   ],
+   "frames": [
+    "b16329266a3d3e32",
+    "fe7dd69345bee243",
+    "af461d6ee824998d"
+   ],
+   "srcHash": "1e49b5b951fa5e0d",
+   "sharedHash": "ffa2126208790977"
+  },
+  "9": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    26.94,
+    28.62,
+    30.3
+   ],
+   "frames": [
+    "be15db77beaafdfe",
+    "dcdb7965fdf8216b",
+    "ffa2ae575dccc2a0"
+   ],
+   "srcHash": "0db51543a46b51a6",
+   "sharedHash": "ffa2126208790977"
+  },
+  "10": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    31.88,
+    32.76,
+    33.64
+   ],
+   "frames": [
+    "a68d35a65ea79b92",
+    "10feeecfe755b760",
+    "62d072027aaaac3a"
+   ],
+   "srcHash": "bd4f18d57d40fae4",
+   "sharedHash": "ffa2126208790977"
+  },
+  "11": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    35.45,
+    37.1,
+    38.75
+   ],
+   "frames": [
+    "eaa9cd922c9a0875",
+    "21dcc587fd021ed6",
+    "410ca227496b7721"
+   ],
+   "srcHash": "0ca631f434eea3c3",
+   "sharedHash": "ffa2126208790977"
+  },
+  "12": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    40.15,
+    40.83,
+    41.52
+   ],
+   "frames": [
+    "2a8f8d79b49bb520",
+    "3343d839c9422733",
+    "90aebfea15dc2bb5"
+   ],
+   "srcHash": "842a67014cc23de2",
+   "sharedHash": "ffa2126208790977"
+  },
+  "13": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    43,
+    44.37,
+    45.74
+   ],
+   "frames": [
+    "401bf20cd2feaae0",
+    "609cf8ea68a12cf8",
+    "9d021c98e7cd8740"
+   ],
+   "srcHash": "594da294d6e1c9c4",
+   "sharedHash": "ffa2126208790977"
+  },
+  "14": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    47.54,
+    48.88,
+    50.23
+   ],
+   "frames": [
+    "aa193d188f8d3027",
+    "aade89caf81dc4b1",
+    "d5fd896a84d79e6f"
+   ],
+   "srcHash": "8ff283d1f3ef9e8d",
+   "sharedHash": "ffa2126208790977"
+  },
+  "15": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    51.84,
+    52.96,
+    54.08
+   ],
+   "frames": [
+    "179ac26184209e03",
+    "1b43207235e91e0d",
+    "d973561c409ec6a8"
+   ],
+   "srcHash": "f5d2ca0979a09e9a",
+   "sharedHash": "ffa2126208790977"
+  },
+  "16": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    55.72,
+    57.02,
+    58.32
+   ],
+   "frames": [
+    "d3799020ad284142",
+    "1b7f1b815b692c62",
+    "1abaaa39be2c2ccd"
+   ],
+   "srcHash": "30ce797984657221",
+   "sharedHash": "ffa2126208790977"
+  }
+ }
+}
