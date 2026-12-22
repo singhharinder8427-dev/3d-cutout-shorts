@@ -220,3 +220,8 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Chosen by the user:** the name "Story Not Heard" (their own idea) and the listening-book logo (number 4 of six). Files in `brand/`.
 - **Rejected:** a flaming-hair mascot ("we dont have a channel mascot"), a burning light bulb with the name "Mad But Brilliant", a speech bubble with a keyhole.
 - **Learned:** for taste decisions show several clearly different pictures side by side with numbers. Rounds of single designs and long name lists took much longer.
+
+## Love stories (22 Dec 2026)
+- **The user asked for** Shorts like an Instagram reel about Winston Howes' heart-shaped meadow (about 35 lakh views): true stories of love between husband and wife, under 60 seconds.
+- **Approved script style for these** (`videos/clasped-graves/script.txt`): a mystery object in line 1, quiet telling, the reveal near the end, a closing question to the viewer. No mocker or running gag.
+- **Ideas not used yet**, from the same list: guitar forest (Argentina), rotating house (Bosnia), blind wife's flower garden (Japan), stranger in her old photo (China), the tsunami diver (Japan), Stan's lost voicemail (England), 39 roses (Auschwitz).

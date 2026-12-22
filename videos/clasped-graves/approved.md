@@ -1,0 +1,7 @@
+# Approvals: The Couple Who Beat a Graveyard Wall
+
+- 22 Dec 2026, STOP 1: the user picked idea 2 (Grave with the Hands, Roermond), in English, from eight researched love stories.
+- 22 Dec 2026, STOP 2: the user approved the script (script.txt, 183 words, 16 lines, about 58 s, sha256 854d9f93199b…) and the title. Use it word for word.
+- Style agreed for this Short: quiet, mysterious, late reveal, closing question, like the user's reference reel (Winston Howes' heart-shaped meadow, about 35 lakh views).
+  No mocker, no "You see" lines, no invented quotes: script-check fails on those two rules on purpose.
+- Next: the user's voice take (slow, warm), then the storyboard (STOP 3).
