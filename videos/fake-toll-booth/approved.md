@@ -12,3 +12,5 @@
 - 22 Dec 2026: rendered on the cloud (23 min + about 13 min of corrected stretches). Motion checked at 5 frames a second: eight faults fixed (lens through a wall edge, a truck load and
   over a blank roof, boss and cyclist cut at the frame edge, paper across a face, hidden cash tin, light changing too fast). Seams match (44 dB or better). 72.4 s, 1080x1920, 30 fps,
   -15.9 LUFS, voice only. Delivered; waiting for the user's verdict.
+- 22 Dec 2026: the user asked for music and effects. audio.json: score music and 83 effects, -14.1 LUFS, voice 14.7 dB over the rest, every word recognised in the mix, picture unchanged.
+  Delivered as fake-toll-booth_sound.mp4; waiting for the user's verdict.

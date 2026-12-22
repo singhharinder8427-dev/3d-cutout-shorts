@@ -39,6 +39,8 @@ Added 22 Dec 2026 (jet tank): people: yell, scream, gasp, sob, laugh, cheer, cou
 Added by Empty Crossroads (22 Dec 2026): crash, glass, screech, car (`up` false = drives away), honk, sweep_broom, hubcap_roll. `--mux` can drop the last video frame
 (`-shortest`): check the frame count, or join with ffmpeg without that flag. Keep gasps, engines and sobs off spoken words; compare speech recognition on the voice alone and on the mix.
 
+Added by Fake toll booth (22 Dec 2026): siren (`rate` wails a second), dialtone (`gap` between beeps).
+
 ## The music, style "score" (preferred, 22 Dec 2026)
 `"music": {"style": "score", "loop": <film seconds>, "gain_db": -9.5, "chords": [one per bar], "hits": [s], "breaks": [[from, to, level]], "lead": [bar, bar]}`.
 One steady beat, a chord per bar, bar length = loop / bars, so the music joins its own start when the Short loops. Tension decides how much plays. Use `breaks`
