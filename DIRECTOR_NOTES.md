@@ -174,3 +174,11 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 ## Jet tank feedback (22 Dec 2026)
 - **The user's words:** "Video is finished". No changes asked for and nothing singled out, so do not read more into it than that.
 - **Push next time:** more camera movement in wide establishing shots and over the last gag; plan the sound with the storyboard when the user wants it, so big hits do not sit on key words.
+
+## Fake toll booth build notes (22 Dec 2026)
+- **Never rename a character to `col-` to silence a framing fail** when their face matters: a gate pole really crossed the guard's face. Move the person or the camera. Only true background people get `col-`.
+- **Check fast camera moves at 5 frames a second before the full render** (`--stills` through each move): stills at the held shots missed a lens passing through a wall edge, a truck's load and over a blank roof.
+- **Merged meshes:** wires, poles, canopies and trusses go in as separate meshes, or the QA thinks the lens is inside them.
+- **A camera arc round a person keeps them in frame only with a middle key aimed at their head;** two keys swing past them.
+- The renderer serves only the Short's own folder: copy shared helpers in (`ce-base.js`).
+
