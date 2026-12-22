@@ -1,8 +1,8 @@
 # Storyboard v2: The Office That Turned With Everyone Inside (66.8 s, one camera, 14 beats)
 
-Voice: `vo.wav` (the user's take of 22 Dec 2026, 83.0 s; 40 pauses cut to about 0.2 s between sentences and 0.1 s inside them, a little longer after the insult and
+Voice: `vo.wav` (the user's take of 22 Dec 2026, 83.0 s; 35 pauses cut to about 0.2 s between sentences and 0.1 s inside them, a little longer after the insult and
 round "But the office isn't there anymore!"; **no speed-up**, -15.8 LUFS, peak -1.6 dB). Every word matches `script.txt`. Times from `words.json`, checked with a second
-recognizer (median difference 0.06 s). Last word ends 74.10 s + 0.9 s tail = 75.0 s.
+recognizer (median difference 0.06 s).
 
 **This is the approved 67-second cut** (lines 7 and 10 of the first script are gone; last word ends 65.94 s, film 66.84 s). The 75-second text is kept as `script_75s_full.txt`.
 Built from this table on 22 Dec 2026; the camera numbers now come from `node tools/qa.mjs`, which measures the built scenes.
