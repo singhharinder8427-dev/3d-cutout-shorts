@@ -15,3 +15,6 @@
 - Open choice for the user at STOP 3: all 16 lines (75.0 s) or without lines 7 and 10 (about 67 s, cuts ready in tighten_cuts_short.json and tested). Until the
   user chooses, script.txt stays as approved.
 - The Jet Tank voice is already recorded with the same "spits out his coffee", so the two spit takes are staged differently (there on two men, here on a wet sign).
+- 22 Dec 2026, STOP 3: the user chose the **67-second cut** (lines 7 and 10 removed) and approved storyboard v1 for it, including small test stills. script.txt now has 14 lines, 220
+  words (sha256 42dfed780074…); the full version is kept as script_75s_full.txt and tighten_cuts_75s_full.json. vo.wav 66.07 s, last word ends 65.94 s, film 66.9 s. No sound asked for.
+  Beats renumbered 1-14 (old 7 and 10 are gone). Next: build, numeric QA, board (STOP 4).
