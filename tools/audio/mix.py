@@ -36,7 +36,7 @@ DB = {'splash': -9, 'water_rush': -16, 'drip': -18, 'squelch': -14, 'whoosh': -1
       'squeak': -19, 'pop': -15, 'flop': -11, 'clicks': -17, 'counter': -18,
       'yell': -20, 'scream': -18, 'gasp': -18, 'sob': -20, 'laugh': -20, 'cheer': -19, 'cough': -17, 'turbine': -20, 'backfire': -11, 'slam': -8, 'ratchet': -17, 'tracks': -19, 'hairdryer': -25, 'paper': -18, 'rip': -15, 'boing': -12,
       'snuffs': -14, 'spit': -10,
-      'glass': -18, 'crash': -10, 'screech': -19, 'car': -20, 'honk': -20, 'sweep_broom': -22, 'hubcap_roll': -21, 'phone': -22,
+      'glass': -18, 'crash': -10, 'screech': -19, 'car': -20, 'honk': -20, 'sweep_broom': -22, 'hubcap_roll': -21, 'phone': -22, 'siren': -22, 'dialtone': -24,
       'truckhorn': -11, 'rumble': -23, 'ice_groan': -13, 'ice_ping': -17, 'tinkle': -14, 'wobble': -15, 'shout': -17, 'howl': -16, 'weep': -18, 'chuckle': -17, 'slurp': -14}
 
 def decode(path):

@@ -319,8 +319,15 @@ def phone(p):
     for k in range(int(d * 22)):
         j = int(k * SR / 22); u = t[: len(t) - j]; q = f * (1 if k % 2 else 1.19); out[j:] += (np.sin(2 * np.pi * q * u) + 0.45 * np.sin(2 * np.pi * q * 2.41 * u)) * np.exp(-u / 0.09)
     return norm(out * np.clip((d - t) / 0.06, 0, 1))
+def siren(p):
+    """A police wail: one tone that climbs and falls."""
+    d = p.get('dur', 1.6); t = T(d); r = p.get('rate', 1.1); f = p.get('pitch', 760) * (1 + 0.38 * np.sin(2 * np.pi * r * t - np.pi / 2)); ph = 2 * np.pi * np.cumsum(f) / SR
+    return norm((np.sin(ph) + 0.35 * np.sin(2 * ph) + 0.18 * np.sin(3 * ph)) * fade(d, p.get('a', 0.08), p.get('r', 0.3)))
+def dialtone(p):
+    """A dead telephone line: short beeps."""
+    d = p.get('dur', 1.2); t = T(d); g = p.get('gap', 0.3); return norm((np.sin(2 * np.pi * 425 * t) + 0.3 * np.sin(2 * np.pi * 850 * t)) * ((t % g) < g * 0.55) * fade(d, 0.005, 0.02))
 SFX = {k: v for k, v in globals().items() if callable(v) and k in (
-    'phone', 'splash', 'water_rush', 'drip', 'squelch', 'whoosh', 'thud', 'impact', 'boom', 'clank', 'wood_scrape', 'creak', 'winch', 'gulp', 'hooves', 'snort',
+    'siren', 'dialtone', 'phone', 'splash', 'water_rush', 'drip', 'squelch', 'whoosh', 'thud', 'impact', 'boom', 'clank', 'wood_scrape', 'creak', 'winch', 'gulp', 'hooves', 'snort',
     'whinny', 'footsteps', 'crowd', 'drum_hit', 'drum_roll', 'horn', 'bugle', 'bell', 'chime', 'tick', 'riser', 'downer', 'sting_dark', 'sting_win', 'wind',
     'jet', 'lava', 'fire', 'ignite', 'sizzle', 'engine', 'rock_crack', 'rocks', 'timber', 'grind', 'wave', 'sea', 'gulls', 'squeak', 'pop', 'flop', 'clicks', 'counter',
     'yell', 'scream', 'gasp', 'sob', 'laugh', 'cheer', 'cough', 'turbine', 'backfire', 'slam', 'ratchet', 'tracks', 'hairdryer', 'paper', 'rip', 'boing', 'snuffs', 'spit',
