@@ -63,6 +63,8 @@ Object.assign(ARMS, {
   cheer: { L: [[CX - 70, BODY_TOP + 64], [CX - 196, BODY_TOP + 10], [CX - 232, CY - 70]], R: [[CX + 70, BODY_TOP + 64], [CX + 200, BODY_TOP + 4], [CX + 236, CY - 80]], open: 'both' },
   hips: { L: [[CX - 74, BODY_TOP + 78], [CX - 176, BODY_TOP + 150], [CX - 100, BODY_TOP + 214]] },
   run: { L: [[CX - 74, BODY_TOP + 78], [CX - 160, BODY_TOP + 90], [CX - 196, BODY_TOP + 8]], R: [[CX + 74, BODY_TOP + 80], [CX + 120, BODY_TOP + 190], [CX + 200, BODY_TOP + 240]], legs: 'run' },
+  // walking with something held in both hands in front of the chest (the arms of `hold`, the legs of `walk`)
+  carry: { L: [[CX - 74, BODY_TOP + 78], [CX - 138, BODY_TOP + 150], [CX - 34, BODY_TOP + 172]], legs: 'walk' },
   walk: { L: [[CX - 74, BODY_TOP + 78], [CX - 140, BODY_TOP + 140], [CX - 150, BODY_TOP + 226]], R: [[CX + 74, BODY_TOP + 80], [CX + 112, BODY_TOP + 172], [CX + 172, BODY_TOP + 230]], legs: 'walk' },
   thumb: { L: [[CX - 74, BODY_TOP + 78], [CX - 134, BODY_TOP + 160], [CX - 112, BODY_TOP + 250]], R: [[CX + 74, BODY_TOP + 80], [CX + 196, BODY_TOP + 150], [CX + 226, BODY_TOP + 50]], thumb: true },
   wave: { L: [[CX - 74, BODY_TOP + 78], [CX - 134, BODY_TOP + 160], [CX - 112, BODY_TOP + 250]], R: [[CX + 70, BODY_TOP + 66], [CX + 214, BODY_TOP + 30], [CX + 232, CY - 30]], open: true },
