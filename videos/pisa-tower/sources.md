@@ -19,9 +19,9 @@ quoted line are invented. No search found a real person who mocked the digging; 
 | Leaned a little further every year (5) | S1, S2, S3 (about 1/20 inch) |
 | 1934 cement in the base made it lean more (7) | S1, S2, S3 (about 200 tons) |
 | Dug on the high (north) side, a little at a time (8) | S1, S2, S4, S6; "raised end" S5 |
-| About 70 tons of soil (11) | S5 (70 metric tons), S3 (77 tons, the same in US short tons) |
-| Came back about 17 inches (11) | S2 (16-17), S8 (425 mm = 16.7), S5 and S7 (45 cm = 17.7) |
-| Some lean kept on purpose (13) | S2, S3 (to keep its cultural heritage) |
+| About 70 tons of soil (10) | S5 (70 metric tons), S3 (77 tons, the same in US short tons) |
+| Came back about 17 inches (10) | S2 (16-17), S8 (425 mm = 16.7), S5 and S7 (45 cm = 17.7) |
+| Some lean kept on purpose (12) | S2, S3 (to keep its cultural heritage) |
 
 Caveats
 - "Nobody buys a ticket to the Straight Tower" is a joke; the real reason was heritage.

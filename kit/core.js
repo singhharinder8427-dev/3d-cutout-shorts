@@ -353,8 +353,8 @@ function covered(world, card, point) {
       const al = cardAlpha(m, hit.uv);
       if (al !== null ? al < 0.5 : hit.uv.y * m.userData.cardH > m.userData.coverTop || Math.abs(hit.uv.x - 0.5) * m.userData.cardW > m.userData.coverHalfW) continue;
     }
-    let own = false; for (let p = m; p; p = p.parent) if (p === card.group) { own = true; break; }
-    if (own) continue;
+    let own = false, off = false; for (let p = m; p; p = p.parent) { if (p === card.group) own = true; if (!p.visible) off = true; }
+    if (own || off) continue;   // a prop inside a hidden group draws nothing
     return m.name || m.parent?.name || 'something';
   }
   return null;
@@ -375,8 +375,8 @@ export function framing(world) {
     heads.push(head);
     if (head.left < 0 || head.right > 1 || head.top < 0) out.push({ name: c.name, issue: 'head-cut', head });
     else {
-      const body = _b.copy(c.group.position).add(new THREE.Vector3(0, 0.75, 0));
-      const bl = toScreen(body.clone().addScaledVector(right, -0.3), cam), br = toScreen(body.clone().addScaledVector(right, 0.3), cam);
+      const gs = c.group.scale.x, body = c.bodyPoint ? c.bodyPoint(_b) : _b.copy(c.group.position).add(new THREE.Vector3(0, 0.75 * gs, 0));   // scaled people (a child, a paper figure) and people lying down (card.bodyPoint)
+      const bl = toScreen(body.clone().addScaledVector(right, -0.3 * gs), cam), br = toScreen(body.clone().addScaledVector(right, 0.3 * gs), cam);
       if (bl.front && br.front && b.y < 0.98 && (bl.x < 0 || br.x > 1)) out.push({ name: c.name, issue: 'body-cut', head });
     }
     if (head.bottom > 0.64 && head.top < 0.77 && head.right > 0.15 && head.left < 0.85) out.push({ name: c.name, issue: 'in-band', head });

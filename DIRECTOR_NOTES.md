@@ -138,3 +138,12 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
   2. The merchant's hat fire goes out by itself: he should pat it out with his hand, and smoke should rise from the hat afterwards.
 - **Added later the same day:** "make the character shout, cry, this way they look more alive rather than just side characters" (`STANDING_ORDERS.md` §13). In Iceland the crew
   and townspeople mostly held one worried or straining face; next time they shout, cry over the lost houses and argue.
+
+## Pisa tower build notes (22 Dec 2026)
+- **One timeline per person in film time** (`ACT` in `videos/pisa-tower/scene.js`: places, walks, poses, faces, hidden spans). Every beat reads the same table, so people cannot pop at a join.
+  They can still pop inside a beat when they change place: render a pair of frames 0.04 s apart at every change of place and move the change to a moment when they are out of frame.
+- **Depth of field can jump at a join** when the nearest card changes: ease `w.dof.focus` through the join.
+- **Marble and other pale stone** went navy on the shaded side: a sun closer to the front (`dir [-0.3, 0.7, 0.66]`) plus a soft ambient light keeps it stone-coloured.
+- **A past event inside a prop:** the paper theatre in the postcard rack plays 1934 without a cut.
+- **QA in three jobs side by side** (`RENDER_PORT=...`, `--beats`) takes about 50 s for the whole film.
+- **Kit fixes (audit only, pictures unchanged):** props in a hidden group no longer count as covering a face; small people (`group.scale`) and people lying down (`card.bodyPoint`) are measured at their real size.
