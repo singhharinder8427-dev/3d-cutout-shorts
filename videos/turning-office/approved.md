@@ -9,3 +9,9 @@
   (no new recording needed): without line 10 about 69-76 s, without lines 7 and 10 about 64-70 s.
 - Overlap: `videos/jet-tank/script.txt` line 2 has the same "spits out his coffee". Coffee is the running gag here (lines 2, 6, 9, 16) and appears once there, so
   the change belongs in the Jet Tank script, if the user wants one. Its files are untouched.
+- 22 Dec 2026: voice take received (take_original.wav, 83.0 s, every word matches the script; the user recorded all 16 lines). vo.wav = 40 pauses cut to about
+  0.2 s between sentences and 0.1 s inside them, no speed-up, -15.8 LUFS, peak -1.6 dB: 74.1 s of speech, film length about 75.0 s.
+  Storyboard v1 written and its camera route tested with numbers (route_check.py), awaiting approval (STOP 3).
+- Open choice for the user at STOP 3: all 16 lines (75.0 s) or without lines 7 and 10 (about 67 s, cuts ready in tighten_cuts_short.json and tested). Until the
+  user chooses, script.txt stays as approved.
+- The Jet Tank voice is already recorded with the same "spits out his coffee", so the two spit takes are staged differently (there on two men, here on a wet sign).
