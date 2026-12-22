@@ -9,11 +9,11 @@
 |---|---|
 | Road through a closed ceramics factory beside the real toll plaza (1, 2) | S1, S2 (gates in the factory's boundary wall) |
 | Far cheaper than the real toll (5) | S1 (Rs 20-200 against Rs 110-595), S2 ("lower fee"), S4 (half the standard rate) |
-| Drivers did not complain because it was cheap (10) | S1 only (locals). Told as story, not in the fact line |
-| Warnings to officials went nowhere (11) | S1 only (local leaders). Told as story |
-| It came out through footage and news reports (12) | S3 (visuals went viral), S1 (news reports) |
-| 2023, five people booked (13) | S1, S2 |
-| Police said about 18 months (13) | S2; also reported in S1, S3, S4 |
+| Drivers did not complain because it was cheap (cut from the script) | S1 only (locals). Told as story, not in the fact line |
+| Warnings to officials went nowhere (10) | S1 only (local leaders). Told as story |
+| It came out through footage and news reports (11) | S3 (visuals went viral), S1 (news reports) |
+| 2023, five people booked (12) | S1, S2 |
+| Police said about 18 months (12) | S2; also reported in S1, S3, S4 |
 
 Caveats
 - The district collector said the "over one-and-a-half-year" claim was not true (S1). Keep "police said".
