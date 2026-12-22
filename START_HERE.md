@@ -22,7 +22,7 @@ If you cannot list them, you have not read the files: go back to step 1.
 ## 3. The last Short
 **"Why Ice Truckers Never Speed"** (`videos/ice-trucker/`, 22 Dec 2026): 70 s, 15 beats, one camera over one frozen road, with music and 81 sound effects.
 Rendered on the cloud (32 min + 8 min of corrected stretches). Made on the branch `claude/gallant-hamilton-11w32l`.
-- **The user's verdict:** not given yet. Record it here and in `DIRECTOR_NOTES.md`.
+- **The user's verdict:** "Video is finished" (22 Dec 2026), with music and sound effects, no changes asked for.
 - **What was new:** one timeline (`motion.js`: both trucks' real speeds and the ice wave) and one camera list for the whole film (`camera.js`, keys that ride with a truck),
   so every beat builds the same world and nothing can pop at a join. Bending ice, three passes through water, crying and screaming faces, wordless voices in the sound library.
 - **What is still soft:** the sound was checked with numbers and speech recognition, not by ear; "bends" is subtler than the other ice shots.
