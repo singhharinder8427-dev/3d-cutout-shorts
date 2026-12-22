@@ -6,3 +6,4 @@
 - 22 Dec 2026: the user sent the take twice, calling the second "the correct voice"; both files are byte-for-byte identical (76.56 s, matches the script). The user has been told. vo.wav = 30 pauses cut
   (nothing louder than -37 dB removed), no speed-up, -15.6 LUFS, peak -1.2 dB: 68.3 s of speech, film about 69.3 s. Storyboard v1 written, awaiting approval (STOP 3).
 - 22 Dec 2026, STOP 3: the user approved storyboard v1, including small test stills while building. No sound asked for. Next: build, numeric QA, board (STOP 4).
+- 22 Dec 2026, STOP 4: the user approved the picture board and chose the cloud for the video render. No sound or music asked for: voice only.
