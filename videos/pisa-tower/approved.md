@@ -6,3 +6,9 @@
 - 22 Dec 2026: voice take received (take_original.wav, 79.9 s, matches the script). vo.wav = 25 pauses cut to about 0.2 s between sentences and 0.1 s inside them,
   no speed-up, -16.1 LUFS, peak -1.7 dB; last word ends 74.14 s, film about 75.0 s. Storyboard v1 written and its camera route tested with numbers, awaiting approval (STOP 3).
 - Open choice for the user at STOP 3: all 15 lines (75.0 s) or without line 9 (about 70.5 s). Until the user chooses, script.txt stays as approved.
+- 22 Dec 2026, STOP 3: the user chose the **70-second cut** (line 9 removed) and approved storyboard v1 for it, including small test stills. script.txt now has 14 lines, 226 words;
+  the full version is kept as script_75s_full.txt and tighten_cuts_75s_full.json. vo.wav 70.04 s, last word ends 69.72 s, film 70.9 s. No sound asked for. Beats renumbered 1-14 (old 9 is gone).
+- 22 Dec 2026: built (props.js, scene.js, base.js). All 14 beats pass the numeric QA and are locked. Joins and every off-screen change of place checked in pairs of frames.
+  Board made, awaiting approval (STOP 4), then ask: render on the cloud or on the PC?
+- Changed from the storyboard: the tower's shadow does not sweep over the stall in beat 5 (it hid the marble; the frightened tourists prop the tower up instead);
+  in the last beat the boy laughs with his gelato, and the engineer screams but does not set the flat model upright. The praying crewman is only seen in beats 1 and 10.

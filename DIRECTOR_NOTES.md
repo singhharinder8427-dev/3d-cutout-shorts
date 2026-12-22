@@ -139,6 +139,15 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Added later the same day:** "make the character shout, cry, this way they look more alive rather than just side characters" (`STANDING_ORDERS.md` §13). In Iceland the crew
   and townspeople mostly held one worried or straining face; next time they shout, cry over the lost houses and argue.
 
+## Pisa tower build notes (22 Dec 2026)
+- **One timeline per person in film time** (`ACT` in `videos/pisa-tower/scene.js`: places, walks, poses, faces, hidden spans). Every beat reads the same table, so people cannot pop at a join.
+  They can still pop inside a beat when they change place: render a pair of frames 0.04 s apart at every change of place and move the change to a moment when they are out of frame.
+- **Depth of field can jump at a join** when the nearest card changes: ease `w.dof.focus` through the join.
+- **Marble and other pale stone** went navy on the shaded side: a sun closer to the front (`dir [-0.3, 0.7, 0.66]`) plus a soft ambient light keeps it stone-coloured.
+- **A past event inside a prop:** the paper theatre in the postcard rack plays 1934 without a cut.
+- **QA in three jobs side by side** (`RENDER_PORT=...`, `--beats`) takes about 50 s for the whole film.
+- **Kit fixes (audit only, pictures unchanged):** props in a hidden group no longer count as covering a face; small people (`group.scale`) and people lying down (`card.bodyPoint`) are measured at their real size.
+
 ## Empty crossroads build notes (22 Dec 2026)
 - **Emotions as an arc:** sad, cross, startled, sobbing, angry, proud, screaming. Each change lands on a word or an action.
 - **Moves that cross a join:** give both beats the same two keys on film time (`SPAN12`, `SPAN67` in `scene.js`) and use one hand-held sway on film time.
@@ -154,7 +163,14 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
   stand-in card in both beats (`smallWellMen`, `endPair`).
 - **Turns near 180 degrees go through the ground or the sky.** Split them: end the beat about half-way round and let the next beat finish the turn.
 - **Run checks in parallel:** three copies of the video folder (links to the same files, their own `out/`) on different ports measure all beats in about 30 seconds.
+- **Full-rate pop test:** compare every rendered frame with its neighbours in blocks. It found snap pushes and one-frame costume changes that a 6-per-second strip hides.
+- **Costume changes need a cover:** someone who turns black with soot is swallowed by the cloud first, then the white eyes appear.
+- **Patches start where the camera drift starts,** not where the visible change starts: moving a key also changes the slow drift before it.
 - **Two chats, one kit:** the Crossroads chat built `cry` and `scream` on the same day. Fetch `main` before changing `kit/`, and keep the version a locked Short uses.
 
 ## Empty crossroads feedback (22 Dec 2026)
 - **The user:** "Finished as it is", said about the version with music and sound effects. No changes asked for, nothing singled out.
+
+## Jet tank feedback (22 Dec 2026)
+- **The user's words:** "Video is finished". No changes asked for and nothing singled out, so do not read more into it than that.
+- **Push next time:** more camera movement in wide establishing shots and over the last gag; plan the sound with the storyboard when the user wants it, so big hits do not sit on key words.
