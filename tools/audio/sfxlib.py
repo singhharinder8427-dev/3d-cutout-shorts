@@ -319,6 +319,12 @@ def phone(p):
     for k in range(int(d * 22)):
         j = int(k * SR / 22); u = t[: len(t) - j]; q = f * (1 if k % 2 else 1.19); out[j:] += (np.sin(2 * np.pi * q * u) + 0.45 * np.sin(2 * np.pi * q * 2.41 * u)) * np.exp(-u / 0.09)
     return norm(out * np.clip((d - t) / 0.06, 0, 1))
+def sprinkler(p):
+    """A farm sprinkler: the rocker arm ticks (`rate` a second) over a pulsing hiss of water."""
+    d = p.get('dur', 2.0); t = T(d); r = p.get('rate', 7.0); ph = (t * r) % 1.0
+    hiss = norm(band(noise(d), 1800, 9000)) * (0.45 + 0.55 * np.exp(-ph * 3.0)); tick_ = norm(band(noise(d), 2200, 5200)) * np.exp(-ph / r / 0.006)
+    ring = np.sin(2 * np.pi * 2650 * t) * np.exp(-ph / r / 0.012)
+    return norm((0.5 * hiss + 0.9 * tick_ + 0.35 * ring) * np.minimum(1, t / p.get('a', 0.05)) * np.minimum(1, (d - t) / p.get('r', 0.25)))
 def siren(p):
     """A police wail: one tone that climbs and falls."""
     d = p.get('dur', 1.6); t = T(d); r = p.get('rate', 1.1); f = p.get('pitch', 760) * (1 + 0.38 * np.sin(2 * np.pi * r * t - np.pi / 2)); ph = 2 * np.pi * np.cumsum(f) / SR
@@ -327,7 +333,7 @@ def dialtone(p):
     """A dead telephone line: short beeps."""
     d = p.get('dur', 1.2); t = T(d); g = p.get('gap', 0.3); return norm((np.sin(2 * np.pi * 425 * t) + 0.3 * np.sin(2 * np.pi * 850 * t)) * ((t % g) < g * 0.55) * fade(d, 0.005, 0.02))
 SFX = {k: v for k, v in globals().items() if callable(v) and k in (
-    'siren', 'dialtone', 'phone', 'splash', 'water_rush', 'drip', 'squelch', 'whoosh', 'thud', 'impact', 'boom', 'clank', 'wood_scrape', 'creak', 'winch', 'gulp', 'hooves', 'snort',
+    'sprinkler', 'siren', 'dialtone', 'phone', 'splash', 'water_rush', 'drip', 'squelch', 'whoosh', 'thud', 'impact', 'boom', 'clank', 'wood_scrape', 'creak', 'winch', 'gulp', 'hooves', 'snort',
     'whinny', 'footsteps', 'crowd', 'drum_hit', 'drum_roll', 'horn', 'bugle', 'bell', 'chime', 'tick', 'riser', 'downer', 'sting_dark', 'sting_win', 'wind',
     'jet', 'lava', 'fire', 'ignite', 'sizzle', 'engine', 'rock_crack', 'rocks', 'timber', 'grind', 'wave', 'sea', 'gulls', 'squeak', 'pop', 'flop', 'clicks', 'counter',
     'yell', 'scream', 'gasp', 'sob', 'laugh', 'cheer', 'cough', 'turbine', 'backfire', 'slam', 'ratchet', 'tracks', 'hairdryer', 'paper', 'rip', 'boing', 'snuffs', 'spit',

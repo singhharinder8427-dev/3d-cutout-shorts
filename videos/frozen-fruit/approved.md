@@ -10,3 +10,4 @@
 - 22 Dec 2026: rendered on the cloud in seven 10-second parts and checked in motion; five stretches (11 s) polished and re-rendered: the cone stays in one hand on the walk home, the pump coughs and
   roars real smoke, the hero berry's ice is whole until "cracks", the last two-shot stays sharp. All 16 beats pass and are locked. Delivered (69.3 s, 2079 frames, -15.6 LUFS, voice only).
   Differs from storyboard v1: the film ends held on the farmer and the neighbour (the way back to frame 0 crossed a field of jugs). Waiting for the user's verdict.
+- 22 Dec 2026: the user asked for music and sound. Added from audio.json (score music, 74 effects, -14.1 LUFS, voice 13.9 dB over the bed); picture unchanged, 2079 frames. Waiting for the verdict.
