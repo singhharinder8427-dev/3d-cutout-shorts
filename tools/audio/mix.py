@@ -35,7 +35,8 @@ DB = {'splash': -9, 'water_rush': -16, 'drip': -18, 'squelch': -14, 'whoosh': -1
       'jet': -22, 'lava': -22, 'fire': -20, 'ignite': -12, 'sizzle': -20, 'engine': -13, 'rock_crack': -9, 'rocks': -17, 'timber': -12, 'grind': -16, 'wave': -11, 'sea': -27, 'gulls': -21,
       'squeak': -19, 'pop': -15, 'flop': -11, 'clicks': -17, 'counter': -18,
       'yell': -20, 'scream': -18, 'gasp': -18, 'sob': -20, 'laugh': -20, 'cheer': -19, 'cough': -17, 'turbine': -20, 'backfire': -11, 'slam': -8, 'ratchet': -17, 'tracks': -19, 'hairdryer': -25, 'paper': -18, 'rip': -15, 'boing': -12,
-      'snuffs': -14, 'spit': -10}
+      'snuffs': -14, 'spit': -10,
+      'glass': -18, 'crash': -10, 'screech': -19, 'car': -20, 'honk': -20, 'sweep_broom': -22, 'hubcap_roll': -21}
 
 def decode(path):
     r = subprocess.run([FF, '-v', 'error', '-i', path, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True)

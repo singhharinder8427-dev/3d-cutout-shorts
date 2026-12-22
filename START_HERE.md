@@ -21,7 +21,7 @@ If you cannot list them, you have not read the files: go back to step 1.
 
 ## 3. The last Short
 **"Why Cars Keep Crashing at an Empty Crossroads"** (`videos/empty-crossroads/`, 22 Dec 2026): 59 s, 16 beats, one continuous camera over one flat
-crossroads (hubcap fence, pumpkin field, tractor, truck cab, bent road), rendered on the cloud (25 min + 7 min of corrected stretches). Voice only.
+crossroads (hubcap fence, pumpkin field, tractor, truck cab, bent road), rendered on the cloud (25 min + 7 min of corrected stretches). Music and effects added on request (`audio.json`).
 - **The user's verdict:** not given yet. Ask, then record it here.
 - **What was new:** first Short under §12 and §13; the kit got `cry`, `scream`, `clutch` and `carry`; morning returns at the end so the last frame meets frame 0.
 - **What is still soft:** both cars are partly cropped for about half a second (1.5-2.1 s) as the camera climbs over the first crash.

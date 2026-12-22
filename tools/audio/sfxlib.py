@@ -235,10 +235,40 @@ def snuffs(p):
     for k in range(n): d = 0.26; t = T(d); h = norm(band(noise(d), 120, 1500)) * np.exp(-t / 0.06) * np.minimum(1, t / 0.008) + 0.7 * np.sin(2 * np.pi * (210 - 12 * k) * t * (1 - 0.7 * t / d)) * np.exp(-t / 0.05); i = int(SR * k * gap); out[i:i + len(h)] += h
     return norm(out)
 def spit(p): d = 0.5; t = T(d); return norm(norm(band(noise(d), 900, 7000)) * np.minimum(1, t / 0.006) * np.exp(-t / 0.07) + 0.6 * splash({'dur': d}))
+# ---- cars (22 Dec 2026, Empty Crossroads Short)
+def glass(p):
+    """Broken glass: a bright burst, then pieces ringing and settling."""
+    d = p.get('dur', 0.9); x = 0.7 * band(noise(d), 3000, 12000) * np.exp(-T(d) / 0.04); n = len(x)
+    for _ in range(int(p.get('n', 22))):
+        i = int(_rng.random() ** 1.7 * n * 0.85); g = T(0.12); f = 2300 + 5200 * _rng.random(); h = (np.sin(2 * np.pi * f * g) + 0.5 * np.sin(2 * np.pi * f * 1.53 * g)) * np.exp(-g / 0.02) * (0.15 + 0.45 * _rng.random()); j = min(n, i + len(h)); x[i:j] += h[: j - i]
+    return norm(x * fade(d, 0.001, 0.15))
+def crash(p):
+    """Two cars meet: a low hit, crumpling metal, then glass."""
+    d = p.get('dur', 1.5); t = T(d); x = 0.9 * np.sin(2 * np.pi * (72 - 22 * t / d) * t) * np.exp(-t / 0.13) + 0.9 * norm(band(noise(d), 180, 3200)) * np.exp(-t / 0.11)
+    for f, a in ((310, 0.35), (487, 0.3), (743, 0.25), (1190, 0.18)): x += a * np.sin(2 * np.pi * f * t + 2 * np.sin(2 * np.pi * 31 * t)) * np.exp(-t / 0.16)
+    x += 0.5 * norm(grains(d, 34, 300, 4000, 0.006)) * np.exp(-t / 0.35); g = glass({'dur': d - 0.05, 'n': 30}); x[-len(g):] += 0.45 * g[: len(x)]
+    return norm(x * fade(d, 0.001, 0.25))
+def screech(p):
+    d = p.get('dur', 0.6); t = T(d); f = 1050 - 260 * (t / d) ** 2 + 45 * np.interp(t * 60, np.arange(int(d * 60) + 3), _rng.standard_normal(int(d * 60) + 3)); ph = 2 * np.pi * np.cumsum(f) / SR
+    return norm((np.sin(ph) + 0.6 * np.sin(1.5 * ph) + 0.4 * np.sin(2.02 * ph) + 0.35 * norm(band(noise(d), 900, 4200))) * fade(d, 0.04, 0.12))
+def car(p):
+    """A small car at speed: motor and tyre hiss, swelling as it comes; `up` False lets it drive away."""
+    d = p.get('dur', 1.5); t = T(d); f = p.get('pitch', 82) * (1 + 0.22 * t / d); ph = 2 * np.pi * np.cumsum(f) / SR; m = sum(np.sin(k * ph) / k ** 0.9 for k in range(1, 9)) * (0.85 + 0.15 * np.sin(ph / 2)); u = t / d if p.get('up', True) else 1 - t / d
+    return norm((norm(m) + 0.6 * norm(band(noise(d), 300, 2600))) * (0.3 + 0.7 * u ** 1.5) * fade(d, p.get('a', 0.03), p.get('r', 0.1)))
+def honk(p):
+    d = p.get('dur', 0.3); t = T(d); f = p.get('pitch', 415); return norm(sum(sum(np.sin(2 * np.pi * f * q * k * t) / k for k in range(1, 8)) for q in (1, 1.26)) * fade(d, 0.012, 0.05))
+def sweep_broom(p):
+    n = p.get('n', 3); gap = p.get('gap', 0.436); out = np.zeros(int(SR * (n * gap + 0.4)))
+    for k in range(n): h = norm(band(noise(0.32), 1500, 7500)) * np.sin(np.pi * T(0.32) / 0.32) ** 1.4 + 0.4 * glass({'dur': 0.32, 'n': 6}); i = int(SR * k * gap); out[i:i + len(h)] += h
+    return norm(out)
+def hubcap_roll(p):
+    """A thin steel plate rolling: a wobbling ring that ticks once a turn."""
+    d = p.get('dur', 0.9); t = T(d); w = 0.6 + 0.4 * np.sin(2 * np.pi * (7 + 5 * t / d) * t); return norm((0.5 * np.sin(2 * np.pi * 1240 * t) + 0.35 * np.sin(2 * np.pi * 2090 * t) + 0.6 * norm(band(noise(d), 700, 3800))) * w * fade(d, 0.05, 0.25))
 WIDE = ('turbine', 'cheer', 'jet', 'lava', 'fire', 'sea', 'wave', 'water_rush', 'wind', 'crowd', 'engine', 'rocks', 'timber', 'grind')   # mixed wide: a second take fills the sides
 
 SFX = {k: v for k, v in globals().items() if callable(v) and k in (
     'splash', 'water_rush', 'drip', 'squelch', 'whoosh', 'thud', 'impact', 'boom', 'clank', 'wood_scrape', 'creak', 'winch', 'gulp', 'hooves', 'snort',
     'whinny', 'footsteps', 'crowd', 'drum_hit', 'drum_roll', 'horn', 'bugle', 'bell', 'chime', 'tick', 'riser', 'downer', 'sting_dark', 'sting_win', 'wind',
     'jet', 'lava', 'fire', 'ignite', 'sizzle', 'engine', 'rock_crack', 'rocks', 'timber', 'grind', 'wave', 'sea', 'gulls', 'squeak', 'pop', 'flop', 'clicks', 'counter',
-    'yell', 'scream', 'gasp', 'sob', 'laugh', 'cheer', 'cough', 'turbine', 'backfire', 'slam', 'ratchet', 'tracks', 'hairdryer', 'paper', 'rip', 'boing', 'snuffs', 'spit')}
+    'yell', 'scream', 'gasp', 'sob', 'laugh', 'cheer', 'cough', 'turbine', 'backfire', 'slam', 'ratchet', 'tracks', 'hairdryer', 'paper', 'rip', 'boing', 'snuffs', 'spit',
+    'glass', 'crash', 'screech', 'car', 'honk', 'sweep_broom', 'hubcap_roll')}
