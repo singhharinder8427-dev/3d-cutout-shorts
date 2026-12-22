@@ -20,6 +20,14 @@ Your first reply in a chat starts with three short lines before anything else:
 If you cannot list them, you have not read the files: go back to step 1.
 
 ## 3. The last Short
+**"Why Farmers Freeze Their Own Fruit"** (`videos/frozen-fruit/`, 22 Dec 2026): 69 s, 16 beats, one camera over two strawberry farms in one night (blue midnight, green 3 a.m., gold sunrise).
+Rendered on the cloud (about 35 min + 11 s of corrected stretches). Voice only so far.
+- **The user's verdict:** not given yet.
+- **What was new:** clear ice that goes milky, cracks and slides (`iceMaterial`), thousands of water streaks computed on the graphics side (`sprinklers`), dawn on film time, 1,000 falling jugs, all in
+  `videos/frozen-fruit/props.js`; every time cue in one file (`schedule.js`); `guest()` puts people from the next beat on screen before a join.
+- **What is still soft:** the last frame does not meet frame 0 (dawn, not night); the ending two-shot is held about 2 s; no sound yet.
+
+## 3.0 The Short before it
 **"Why Ice Truckers Never Speed"** (`videos/ice-trucker/`, 22 Dec 2026): 70 s, 15 beats, one camera over one frozen road, with music and 81 sound effects.
 Rendered on the cloud (32 min + 8 min of corrected stretches). Made on the branch `claude/gallant-hamilton-11w32l`.
 - **The user's verdict:** "Video is finished" (22 Dec 2026), with music and sound effects, no changes asked for.

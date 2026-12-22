@@ -205,3 +205,12 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Passing through water works** when it goes through an open hole with clear edges and lasts under 0.3 s.
 - **No glowing eyes on ordinary people:** use `angry` with a flush, not `furious`.
 - **Push next time:** a stronger picture for "bends"; more people reacting in the background of the wide shots.
+
+## Frozen fruit build notes (22 Dec 2026)
+- **Look at the last and first frame of every join on one sheet before the board:** people popped in or out at seven of fifteen joins although every beat passed the numeric QA. `guest()` in
+  `videos/frozen-fruit/scene.js` fixes it: the next beat's people stand in the last half second of this one.
+- **QA at the full 0.1 s step before calling a beat done:** a coarser step passed four beats that the lock then refused.
+- **A held prop is mirrored with the card on every other step:** counter-mirror it, or it jumps from hand to hand.
+- **An effect must not give the word away:** the split in the ice showed before "cracks"; keep one whole shell until the word.
+- **GLSL names must not start with `gl_`:** the material silently draws nothing.
+- **Push next time:** an ending that returns to frame 0, and a longer look at the payoff.
