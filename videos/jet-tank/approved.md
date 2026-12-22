@@ -10,3 +10,4 @@
   same frames in two opposite orders. Changes from storyboard v1: the cake stands on an oil drum beside the tank (not on its deck), the camera arcs past the crate and
   day counter beside the tank, the bulldozer backs away after its blast. Picture board shown, awaiting approval (STOP 4) and the cloud or PC choice.
 - 22 Dec 2026, STOP 4: the user approved the picture board and chose the cloud for the video render. Voice only (no sound asked for).
+- 22 Dec 2026: during the render the user asked for music and sound effects: add them once the picture is done. audio.json written (score music, 84 effects, -14.0 LUFS, voice 13.3 dB over the bed; every word still recognised).
