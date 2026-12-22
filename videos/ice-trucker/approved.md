@@ -5,3 +5,5 @@
   "Why Ice Truckers Never Speed". Use script.txt word for word from now on. Next: voice take, then storyboard (STOP 3).
 - 22 Dec 2026: voice take received (take_original.wav, 76.9 s, every word matches the script). vo.wav = pauses cut to about 0.2 s between sentences and 0.1 s inside them (35 cuts,
   nothing louder than -46 dB removed), no speed-up, -15.7 LUFS, peak -1.5 dB: 68.7 s of speech, film length about 69.9 s. Storyboard v1 written, awaiting approval (STOP 3).
+- 22 Dec 2026, STOP 3: the user approved storyboard v1, including the three passes through open water and small test stills while building. No sound asked for.
+  Next: build, numeric QA, board (STOP 4).
