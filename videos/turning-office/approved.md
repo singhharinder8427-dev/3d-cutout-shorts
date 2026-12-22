@@ -21,3 +21,4 @@
 - 22 Dec 2026: all 14 beats built (props.js, scene.js), every beat passes the numeric QA and is locked (lock.json); joins compared frame by frame, pops fixed. Board shown, awaiting approval
   (STOP 4) and the cloud-or-PC answer. Kit additions: pose `hang`, `card.extra` (background figures the framing audit skips), `userData.openings` (walls with real windows the lens may fly through).
   Not built from the storyboard: the tram (a street of parked cars instead).
+- 22 Dec 2026, STOP 4: the user approved the board and chose to render on the cloud.
