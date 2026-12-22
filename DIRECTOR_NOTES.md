@@ -138,3 +138,13 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
   2. The merchant's hat fire goes out by itself: he should pat it out with his hand, and smoke should rise from the hat afterwards.
 - **Added later the same day:** "make the character shout, cry, this way they look more alive rather than just side characters" (`STANDING_ORDERS.md` §13). In Iceland the crew
   and townspeople mostly held one worried or straining face; next time they shout, cry over the lost houses and argue.
+
+## Jet tank build notes (22 Dec 2026)
+- **Fire that reads as real:** one camera-facing sheet with a noise shader (`wellFire` in `videos/jet-tank/base.js`): narrow at the pipe, ragged and sooty at the top, with
+  controls for `lift`, `tear` and `bend`, so a blast can rip it off. Reuse it for any big fire. Smoke is `smoke` there (solid billows sorted back to front, never soft dots).
+- **Look past the subject:** a far burning well lined up behind the pipe and made the fire look as if it had never gone out. Check what stands behind the subject at the story moment.
+- **Joins:** compare the last frame before and the first after every join side by side. Numbers alone missed six people popping in. A person visible at a join gets a
+  stand-in card in both beats (`smallWellMen`, `endPair`).
+- **Turns near 180 degrees go through the ground or the sky.** Split them: end the beat about half-way round and let the next beat finish the turn.
+- **Run checks in parallel:** three copies of the video folder (links to the same files, their own `out/`) on different ports measure all beats in about 30 seconds.
+- **Two chats, one kit:** the Crossroads chat built `cry` and `scream` on the same day. Fetch `main` before changing `kit/`, and keep the version a locked Short uses.
