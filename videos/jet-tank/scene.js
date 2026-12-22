@@ -30,7 +30,7 @@ function cam(w, keys, { wobble = 0.1, seed = 1 } = {}) { w.cameraFn = keyedCamer
 function person(w, look, pos, { keys = [[0, 'stand', 'neutral', TC]], speak, from = 0, name, behind = false, flip = false, show, contact = true } = {}) {
   const c = w.addCard(new Card(look, { pose: keys[0][1], expr: keys[0][2], marks: keys[0][3] || TC, name: name || look.id, contact })).at(...pos);
   c.motion.rock = 0; c.motion.bob = 0; c.behind = behind; if (flip) c.pivot.scale.x = -1;
-  w.onUpdate((t) => { let k = keys[0]; for (const q of keys) if (q[0] <= t) k = q; let expr = k[2]; if (speak) { const m = mouthAt(from + t, speak); if (m) expr = m; } c.set(k[1], expr, k[3] || TC); if (show) c.group.visible = !!show(t); });
+  w.onUpdate((t) => { let k = keys[0]; for (const q of keys) if (q[0] <= t) k = q; let expr = k[2]; if (speak) { const m = mouthAt(from + t, speak); if (m) expr = m; } if (expr === 'cry') c.set(k[1], Math.floor(t * 8) % 2 ? 'cry2' : 'cry', { ...(k[3] || TC), tears: 1 + (Math.floor(t * 9) % 3) }); else c.set(k[1], expr, k[3] || TC); if (show) c.group.visible = !!show(t); });
   return c;
 }
 function mouthAt(tc, { words: [i0, i1], open = 'shout', closed = 'smug', stress = {} }) {
@@ -172,7 +172,7 @@ function b7(s) {
   const c = person(w, CAST.champion, [CH7[0], 0, CH7[1]], { name: 'champion', keys: [[0, 'hold', 'smug', TC], [bang - 0.5, 'hold', 'happy', TC], [bang - 0.06, 'hold', 'shout', TC], [bang + 0.12, 'cheer', 'laugh', TC], [at(103), 'hips', 'smug', TR]] });
   const p = plunger(); p.position.set(CH7[0] + 0.05, 0, CH7[1] + 0.32); w.scene.add(p); w.onUpdate((t) => { p.userData.rod.position.y = 0.42 - 0.3 * sm(bang - 0.1, bang - 0.01, t); c.motion.lean = 0; c.pivot.scale.y = 1 - 0.07 * sm(bang - 0.14, bang - 0.03, t) * (1 - sm(bang + 0.04, bang + 0.14, t)); });
   const m1 = person(w, CAST.man1, [20.75, 0, -5.2], { name: 'jt-man1', keys: [[0, 'peek', 'worried', COF], [bang - 0.1, 'peek', 'scream', COF], [bang + 0.4, 'cheer', 'laugh', COF]] }); m1.motion.hop = { t0: bang + 0.45, every: 0.45, dur: 0.32, h: 0.12 };
-  const blk = at(105) + 0.22, crew = [[CAST.control, 14.35, -5.05, [[0, 'hold', 'worried', SWQ], [at(105) - 0.05, 'stunned', 'scream', SWQ], [blk, 'stunned', 'stunned', BLK], [at(106) + 0.12, 'peek', 'cry', BLK]], 'control'], [CAST.mechanic, 15.35, -4.95, [[0, 'raise', 'neutral', TR], [at(105) - 0.05, 'shrug', 'surprised', TR], [blk, 'shrug', 'stunned', BLK], [at(106) + 0.1, 'hips', 'sleepy', BLK]], 'mechanic']].map(([q, x, z, keys, name]) => person(w, q, [x, 0, z], { name, keys, show: (t) => t > 0.6 }));
+  const blk = at(105) + 0.22, crew = [[CAST.control, 14.35, -5.05, [[0, 'hold', 'worried', SWQ], [at(105) - 0.05, 'stunned', 'scream', SWQ], [blk, 'stunned', 'stunned', BLK], [at(106) + 0.12, 'clutch', 'cry', BLK]], 'control'], [CAST.mechanic, 15.35, -4.95, [[0, 'raise', 'neutral', TR], [at(105) - 0.05, 'shrug', 'surprised', TR], [blk, 'shrug', 'stunned', BLK], [at(106) + 0.1, 'hips', 'sleepy', BLK]], 'mechanic']].map(([q, x, z, keys, name]) => person(w, q, [x, 0, z], { name, keys, show: (t) => t > 0.6 }));
   sobs(w, s, crew[0], (b) => (b > s.from + at(106) + 0.12 ? 1 : 0));
   const dv = driver(w, T, [[0, 'raise', 'happy', TR], [at(105) - 0.05, 'cheer', 'scream', TR], [blk, 'stunned', 'stunned', BLK], [at(106) + 0.05, 'raise', 'shout', BLK]]); w.onUpdate((t) => { dv.motion.lean = t > at(106) ? 0.07 * Math.sin(t * 27) : 0; dv.group.visible = t > 0.6; });
   w.onUpdate((t) => (t < 0.55 ? lightAt(w, [3, 3], 9) : lightAt(w, [18, -7], 8)));
@@ -247,7 +247,7 @@ function b11(s) {
 function b12(s) {
   const { w, api, len, at, T } = begin(s, { at: [34, 3], r: 9 });
   const br = onTank([-1.72, 0, 2.05]), m = person(w, CAST.mechanic, br, { name: 'mechanic', flip: true, keys: [[0, 'lift', 'happy', DTR], [at(187), 'lift', 'neutral', DTR], [at(189) + 0.12, 'lift', 'laugh', DTR]] }), b = brush(); m.hold(b, { hand: 'lift', z: 0.08 }); const r0 = b.rotation.z; w.onUpdate((t) => { const k = t > at(187) - 0.2 && t < at(189) + 0.05 ? Math.sin(t * 30) : 0; b.rotation.z = r0 + 0.25 * k; });
-  const c = control(w, T, [[0, 'cheer', 'scream', DIRT], [at(176) + 0.3, 'cheer', 'laugh', DIRT], [at(183), 'peek', 'cry', DIRT], [at(191), 'cheer', 'laugh', DIRT]], { name: 'col-control' }); sobs(w, s, c, (x) => (x > s.from + at(183) && x < s.from + at(191) ? 1 : 0));
+  const c = control(w, T, [[0, 'cheer', 'scream', DIRT], [at(176) + 0.3, 'cheer', 'laugh', DIRT], [at(183), 'clutch', 'cry', DIRT], [at(191), 'cheer', 'laugh', DIRT]], { name: 'col-control' }); sobs(w, s, c, (x) => (x > s.from + at(183) && x < s.from + at(191) ? 1 : 0));
   const d = driver(w, T, [[0, 'cheer', 'laugh', DIRT], [at(180), 'wave', 'happy', DIRT], [at(188), 'cheer', 'laugh', DIRT]], { name: 'col-driver' }); for (const [q, p] of [[c, 0], [d, 1]]) q.motion.hop = { t0: p * 0.2, every: 0.55, dur: 0.36, h: 0.09 };
   person(w, CAST.mechanic, [CAKE[0] - 0.2, 0, CAKE[1] - 0.72], { name: 'col-mechanic', behind: true, show: (t) => t > at(193) + 0.1, keys: [[0, 'hold', 'happy', DIRT]] });
   const CR = api.crate.position;

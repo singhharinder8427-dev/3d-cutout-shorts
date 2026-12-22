@@ -75,3 +75,24 @@ So beat 9 needs no trick: the 3D world does it. QA will count tractor pixels: no
 ## What is true and what is staging
 True (see `sources.md`): empty, open crossroads can be crash spots; signs and markings that wore off; the pillar effect and the steady angle; leaning to see past it; the road that was
 bent into a staggered junction; 52 injury crashes in about thirty years. Staging: everyone, the hubcaps, the flashing lights, the pumpkins, the unrolling road and the time of day.
+
+## Added 22 Dec 2026: feelings and effect endings (Standing Orders §12 and §13)
+
+| Scene | Who | Feels, and why | Effect: contact → reaction → aftermath |
+|---|---|---|---|
+| 1 | two drivers; pickers in the field | happy, then scream as they hit; pickers jump and throw their arms up | crash: star → glass, dust, crumpled hood → steam, tyre marks, glass on the road |
+| 2 | two drivers | shout at each other; she sees her van and bursts into tears; he goes quiet and worried | (the glass stays where it fell) |
+| 3 | boss | shouts his joke, then laughs with shaking shoulders; the engineer sweeps in behind him | |
+| 4 | engineer | sad, then cross, then startled by the hubcap | broom gathers the glass; dropped, it bounces and lies there |
+| 5 | engineer, boss | sad walk; he shouts and slaps up the slip; she sobs, he laughs | hubcap hits the nail → swings → hangs still |
+| 6 | engineer, two drivers | tears turn to anger, pride, a cheer, then a scream; drivers scream | each sign lands → earth and dust fly → clods stay |
+| 7 | boss | smug, then laughs | the lost hubcap rolls to him |
+| 8 | engineer | angry, shouts, then worried when there is nothing | |
+| 9-10 | farmer; her eyes in the mirror | he is happy, startled, laughs and waves; her eyes go wide, then angry at the pillar | |
+| 11 | farmer, engineer | both scream at the last second; she laughs in relief on the roof | hard stop → tyre smoke → tyre marks |
+| 12 | engineer | laughs, then squints, then beams | |
+| 13 | engineer, two new drivers | strains and shouts, laughs when it works; one driver is cross, then startled; the other waves | road drops → dust rolls out → crops lie flat |
+| 15 | boss, farmer | angry, cackles, boasts, screams; the farmer screams with his arms up | barrier: splinters → planks fly → planks lie on the road |
+| 16 | boss, farmer, engineer | boss stunned, sad, sobs, is hit again; farmer cries over his pumpkins; she is startled, smug, laughs | pumpkins: pulp and glass → some burst → shells, seeds and pulp stay |
+
+Joins checked frame by frame: everything visible at a join is in both scenes, on film time; one hand-held sway for the whole film.

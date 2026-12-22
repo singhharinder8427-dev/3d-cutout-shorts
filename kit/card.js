@@ -63,6 +63,8 @@ Object.assign(ARMS, {
   cheer: { L: [[CX - 70, BODY_TOP + 64], [CX - 196, BODY_TOP + 10], [CX - 232, CY - 70]], R: [[CX + 70, BODY_TOP + 64], [CX + 200, BODY_TOP + 4], [CX + 236, CY - 80]], open: 'both' },
   hips: { L: [[CX - 74, BODY_TOP + 78], [CX - 176, BODY_TOP + 150], [CX - 100, BODY_TOP + 214]] },
   run: { L: [[CX - 74, BODY_TOP + 78], [CX - 160, BODY_TOP + 90], [CX - 196, BODY_TOP + 8]], R: [[CX + 74, BODY_TOP + 80], [CX + 120, BODY_TOP + 190], [CX + 200, BODY_TOP + 240]], legs: 'run' },
+  // head in hands (a sob, a scream): palms on the cheeks, drawn over the face
+  clutch: { L: [[CX - 72, BODY_TOP + 70], [CX - 214, BODY_TOP + 34], [CX - R * 0.93, CY + R * 0.34]], over: true },
   // walking with something held in both hands in front of the chest (the arms of `hold`, the legs of `walk`)
   carry: { L: [[CX - 74, BODY_TOP + 78], [CX - 138, BODY_TOP + 150], [CX - 34, BODY_TOP + 172]], legs: 'walk' },
   walk: { L: [[CX - 74, BODY_TOP + 78], [CX - 140, BODY_TOP + 140], [CX - 150, BODY_TOP + 226]], R: [[CX + 74, BODY_TOP + 80], [CX + 112, BODY_TOP + 172], [CX + 172, BODY_TOP + 230]], legs: 'walk' },
@@ -114,9 +116,10 @@ export const EXPRESSIONS = {
   sad: { eyes: 'oval', brow: [-0.45, 6], mouth: 'frown' },
   laugh: { eyes: 'arc', brow: [-0.2, 10], mouth: 'laugh', cheeks: true },
   sleepy: { eyes: 'half', brow: [0, -2], mouth: 'o' },
-  // 22 Dec 2026 (Standing Orders §13): big readable feelings
-  scream: { eyes: 'wide', brow: [-0.6, 20], mouth: 'scream' },
-  cry: { eyes: 'squeeze', brow: [-0.75, 4], mouth: 'cry', tears: true },
+  // big feelings (STANDING_ORDERS §13). cry / cry2 are two wobbles of one sob: swap them ~8 times a second; marks.tears 1..3 runs the tears.
+  cry: { eyes: 'squeeze', brow: [-0.6, 8], mouth: 'sob', tears: true, flush: 0.35 },
+  cry2: { eyes: 'squeeze', brow: [-0.6, 11], mouth: 'sob2', tears: true, flush: 0.35 },
+  scream: { eyes: 'wide', brow: [-0.45, 20], mouth: 'scream' },
 };
 
 function drawEyes(ctx, type, ex, ey, turn) {
@@ -133,10 +136,10 @@ function drawEyes(ctx, type, ex, ey, turn) {
       }
     } else if (type === 'arc') {
       ctx.beginPath(); ctx.arc(x, ey + h * 0.35, w * 1.25, Math.PI * 1.12, Math.PI * 1.88); stroke(ctx, 9);
+    } else if (type === 'squeeze') {        // screwed shut: > on the left, < on the right
+      ctx.beginPath(); ctx.moveTo(x + s * w * 1.35, ey - h * 0.62); ctx.lineTo(x - s * w * 1.15, ey + h * 0.05); ctx.lineTo(x + s * w * 1.35, ey + h * 0.6); stroke(ctx, 10);
     } else if (type === 'closed') {
       ctx.beginPath(); ctx.moveTo(x - w * 1.2, ey); ctx.quadraticCurveTo(x, ey + h * 0.35, x + w * 1.2, ey); stroke(ctx, 8);
-    } else if (type === 'squeeze') {   // eyes squeezed shut: > <
-      ctx.beginPath(); ctx.moveTo(x + s * w * 1.5, ey - h * 0.55); ctx.lineTo(x - s * w * 1.0, ey); ctx.lineTo(x + s * w * 1.5, ey + h * 0.55); stroke(ctx, 10);
     } else if (type === 'glow') {      // furious: red glowing eyes (also painted into the emissive map so they bloom)
       for (const c of EMIT ? [ctx, EMIT] : [ctx]) {
         if (c === EMIT) { const g = c.createRadialGradient(x, ey, 0, x, ey, w * 3.2); g.addColorStop(0, 'rgba(255,60,30,0.9)'); g.addColorStop(1, 'rgba(255,0,0,0)'); c.fillStyle = g; c.fillRect(x - w * 3.4, ey - w * 3.4, w * 6.8, w * 6.8); }
@@ -204,6 +207,12 @@ function drawMouth(ctx, type, mx, my, goldTeeth) {
     if (goldTeeth) drawGoldTeeth(ctx, mx - w * 0.23, my - 12, w * 0.29, w * 0.3);
     ctx.fillStyle = PALETTE.tongue; ctx.beginPath(); ctx.ellipse(mx, my + w * 0.75, w * 0.4, w * 0.25, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore();
     ctx.beginPath(); ctx.moveTo(mx - w * 0.8, my - 8); ctx.quadraticCurveTo(mx, my - 2, mx + w * 0.8, my - 8); ctx.quadraticCurveTo(mx, my + w * 0.95, mx - w * 0.8, my - 8); stroke(ctx, 6);
+  } else if (type === 'sob' || type === 'sob2') {        // a wide wobbling cry: the lower lip shakes between the two
+    const k = type === 'sob' ? 1 : -1, D = () => { ctx.beginPath(); ctx.moveTo(mx - w * 0.86, my + w * 0.42); ctx.quadraticCurveTo(mx - w * 0.5, my - w * 0.52, mx, my - w * 0.36); ctx.quadraticCurveTo(mx + w * 0.5, my - w * 0.52, mx + w * 0.86, my + w * 0.42); ctx.quadraticCurveTo(mx + w * 0.5, my + w * (0.74 + 0.2 * k), mx + w * 0.16, my + w * (0.72 - 0.16 * k)); ctx.quadraticCurveTo(mx - w * 0.3, my + w * (0.66 + 0.24 * k), mx - w * 0.86, my + w * 0.42); ctx.closePath(); };
+    D(); ctx.fillStyle = INK; ctx.fill(); ctx.save(); ctx.clip(); ctx.fillStyle = PALETTE.tongue; ctx.beginPath(); ctx.ellipse(mx, my + w * 0.62, w * 0.46, w * 0.26, 0, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = '#fff'; ctx.fillRect(mx - w * 0.5, my - w * 0.5, w, w * 0.24); ctx.restore(); D(); stroke(ctx, 6);
+  } else if (type === 'scream') {
+    const D = () => { ctx.beginPath(); ctx.ellipse(mx, my + w * 0.22, w * 0.8, w * 1.12, 0, 0, Math.PI * 2); };
+    D(); ctx.fillStyle = INK; ctx.fill(); ctx.save(); ctx.clip(); ctx.fillStyle = '#fff'; ctx.fillRect(mx - w, my - w * 0.95, w * 2, w * 0.34); ctx.fillStyle = PALETTE.tongue; ctx.beginPath(); ctx.ellipse(mx, my + w * 1.12, w * 0.55, w * 0.42, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore(); D(); stroke(ctx, 6);
   } else if (type === 'frown') {
     ctx.beginPath(); ctx.moveTo(mx - w * 0.6, my + 10); ctx.quadraticCurveTo(mx, my - 14, mx + w * 0.6, my + 10); stroke(ctx, 8);
   } else if (type === 'wavy') {
@@ -211,12 +220,6 @@ function drawMouth(ctx, type, mx, my, goldTeeth) {
   } else if (type === 'laugh') {
     const k = 1.3, D = () => { ctx.beginPath(); ctx.moveTo(mx - w * 0.8 * k, my - 10); ctx.quadraticCurveTo(mx, my - 4, mx + w * 0.8 * k, my - 10); ctx.quadraticCurveTo(mx, my + w * 1.25 * k, mx - w * 0.8 * k, my - 10); ctx.closePath(); };
     D(); ctx.fillStyle = INK; ctx.fill(); ctx.save(); ctx.clip(); ctx.fillStyle = '#fff'; ctx.fillRect(mx - w * k, my - 14, w * 2 * k, w * 0.32); ctx.fillStyle = PALETTE.tongue; ctx.beginPath(); ctx.ellipse(mx, my + w * 0.95 * k, w * 0.5, w * 0.3, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore(); D(); stroke(ctx, 6);
-  } else if (type === 'scream') {
-    const D = () => { ctx.beginPath(); ctx.ellipse(mx, my + w * 0.42, w * 0.72, w * 1.08, 0, 0, Math.PI * 2); };
-    D(); ctx.fillStyle = INK; ctx.fill(); ctx.save(); ctx.clip(); ctx.fillStyle = '#fff'; ctx.fillRect(mx - w, my - w * 0.8, w * 2, w * 0.36); ctx.fillStyle = PALETTE.tongue; ctx.beginPath(); ctx.ellipse(mx, my + w * 1.35, w * 0.5, w * 0.5, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore(); D(); stroke(ctx, 6);
-  } else if (type === 'cry') {        // a wobbling open mouth, corners pulled down
-    const D = () => { ctx.beginPath(); ctx.moveTo(mx - w * 0.95, my + w * 0.62); ctx.quadraticCurveTo(mx - w * 0.6, my - w * 0.4, mx, my - w * 0.36); ctx.quadraticCurveTo(mx + w * 0.6, my - w * 0.4, mx + w * 0.95, my + w * 0.62); for (let i = 1; i <= 6; i++) ctx.lineTo(mx + w * 0.95 - (i / 6) * w * 1.9, my + w * (i % 2 ? 0.44 : 0.62)); ctx.closePath(); };
-    D(); ctx.fillStyle = INK; ctx.fill(); ctx.save(); ctx.clip(); ctx.fillStyle = PALETTE.tongue; ctx.beginPath(); ctx.ellipse(mx, my + w * 0.6, w * 0.5, w * 0.26, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore(); D(); stroke(ctx, 7);
   } else if (type === 'gritted') {
     const gw = w * 1.4, gh = w * 0.5;
     ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.roundRect(mx - gw / 2, my - gh / 2, gw, gh, gh * 0.4); ctx.fill(); stroke(ctx, 7);
@@ -234,6 +237,16 @@ function drawMouth(ctx, type, mx, my, goldTeeth) {
     ctx.restore();
   }
   ctx.restore();
+}
+
+/** Tears: a stream down each cheek with fat drops running along it; phase 1..3 moves the drops down. */
+function drawTears(ctx, ex, ey, phase = 1) {
+  const T2 = Math.PI * 2;
+  for (const s of [-1, 1]) {
+    const x0 = ex + s * R * 0.36, y0 = ey + R * 0.1, x1 = ex + s * R * 0.56, y1 = CY + R * 0.78, wd = R * 0.075;
+    ctx.beginPath(); ctx.moveTo(x0 - wd * 0.5, y0); ctx.quadraticCurveTo(x0 + s * R * 0.16 - wd, (y0 + y1) / 2, x1 - wd, y1); ctx.lineTo(x1 + wd, y1 - 4); ctx.quadraticCurveTo(x0 + s * R * 0.16 + wd, (y0 + y1) / 2, x0 + wd * 0.5, y0); ctx.closePath(); ctx.fillStyle = '#8fdcff'; ctx.fill(); stroke(ctx, 3.5, 'rgba(40,110,170,0.75)');
+    for (let i = 0; i < 2; i++) { const u = ((phase - 1) / 3 + i / 2 + (s > 0 ? 0.17 : 0)) % 1, x = x0 + (x1 - x0) * u + s * R * 0.05 * Math.sin(u * Math.PI), y = y0 + (y1 - y0) * u + 8, r = R * (0.055 + 0.05 * u); ctx.beginPath(); ctx.moveTo(x, y - r * 2); ctx.quadraticCurveTo(x + r * 1.5, y, x, y + r); ctx.quadraticCurveTo(x - r * 1.5, y, x, y - r * 2); ctx.closePath(); ctx.fillStyle = '#d4f3ff'; ctx.fill(); stroke(ctx, 3.5, 'rgba(40,110,170,0.9)'); }
+  }
 }
 
 function drawNose(ctx, nx, ny, turn) {
@@ -374,10 +387,6 @@ function drawBlack(ctx) {
 function drawCoffee(ctx) {
   ctx.fillStyle = '#6b3d1c';
   for (const [clip, list] of [[() => headPath(ctx), [[-0.5, -0.32, 0.24], [0.42, -0.42, 0.2], [0.62, 0.2, 0.17], [-0.62, 0.34, 0.2], [0.05, 0.78, 0.18]]], [() => bodyPath(ctx), [[-0.2, 1.1, 0.24], [0.24, 1.35, 0.18], [-0.05, 1.7, 0.13]]]]) { ctx.save(); clip(); ctx.clip(); for (const [x, y, r] of list) { ctx.beginPath(); ctx.ellipse(CX + R * x, CY + R * y, R * r * 1.2, R * r * 0.85, 0.3, 0, Math.PI * 2); ctx.fill(); ctx.beginPath(); ctx.roundRect(CX + R * x - 7, CY + R * y, 14, R * r * 2.1, 7); ctx.fill(); } ctx.restore(); }
-}
-/** Tears running down both cheeks (the drops that fall off the chin are a prop). */
-function drawTears(ctx, ex, ey) {
-  for (const s of [-1, 1]) { const x = ex + s * R * 0.42; ctx.beginPath(); ctx.moveTo(x - R * 0.07, ey + R * 0.12); ctx.lineTo(x + R * 0.07, ey + R * 0.12); ctx.lineTo(x + R * 0.1 + s * 4, ey + R * 0.62); ctx.arc(x + s * 4, ey + R * 0.64, R * 0.1, 0, Math.PI); ctx.closePath(); ctx.fillStyle = '#7fcfff'; ctx.fill(); stroke(ctx, 4); ctx.beginPath(); ctx.moveTo(x, ey + R * 0.2); ctx.lineTo(x + s * 2, ey + R * 0.56); stroke(ctx, 6, 'rgba(255,255,255,0.7)'); }
 }
 function drawSoot(ctx) {
   ctx.save(); headPath(ctx); ctx.clip();
@@ -567,14 +576,14 @@ export function drawCard(ctx, cfg, pose = 'stand', expr = 'neutral', marks = {},
     for (const s of [-1, 1]) { ctx.beginPath(); ctx.ellipse(fx + s * R * 0.48, CY + R * 0.28, R * 0.13, R * 0.08, 0, 0, Math.PI * 2); ctx.fill(); }
     ctx.globalAlpha = 1;
   }
-  if (marks.soot === 2) drawBlack(ctx); else if (marks.soot) drawSoot(ctx);
+  if (marks.soot === 2) { drawBlack(ctx); SKIN = '#3e3333'; /* eyelids match the soot */ } else if (marks.soot) drawSoot(ctx);
   if (marks.coffee) drawCoffee(ctx);
   drawEyes(ctx, e.eyes, fx, ey, turn);
   drawBrows(ctx, e, fx, ey, cfg);
-  if (e.tears) drawTears(ctx, fx, ey);
   if (cfg.glasses) drawGlasses(ctx, cfg.glasses, fx, ey);
   drawNose(ctx, fx + turn * R * 0.08, CY + R * 0.2, turn);
   if (cfg.beard) drawBeard(ctx, cfg.beard, cfg.hairColor || PALETTE.hair);
+  if (e.tears) drawTears(ctx, fx, ey, marks.tears || 1);
   drawMouth(ctx, e.mouth, fx + turn * R * 0.05, CY + R * 0.46, cfg.goldTeeth);
   if (cfg.mustache) drawMustache(ctx, cfg.mustache, fx + turn * R * 0.06, CY + R * 0.33, cfg.hairColor || PALETTE.hair);
   if (e.dazed) {                       // little dizzy swirl beside the head
@@ -582,6 +591,10 @@ export function drawCard(ctx, cfg, pose = 'stand', expr = 'neutral', marks = {},
   }
   if ((cfg.hair !== 'part' || marks.singed) && marks.hair !== 'none') drawHair(ctx, cfg, marks.singed);
   if (!marks.singed) { drawHat(ctx, cfg); if (TALL_HATS.includes(cfg.hat)) drawTallHat(ctx, cfg); }
+  if (a.over && !cfg.articulated) for (const [h, s] of [[a.L[2], -1], [r[2], 1]]) {        // palms over the cheeks, fingers up the face
+    ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(h[0], h[1], 17, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); for (let i = 0; i < 4; i++) { const an = -Math.PI / 2 - s * (0.1 + i * 0.32); ctx.moveTo(h[0], h[1]); ctx.lineTo(h[0] + Math.cos(an) * 40, h[1] + Math.sin(an) * 40); } stroke(ctx, LIMB * 0.95);
+  }
   if (marks.sweat) drawSweat(ctx, marks.sweat === 2 ? 2 : 1);
   EMIT = null;
 }
@@ -646,7 +659,7 @@ function normalFromAlpha(alpha, w, h, radius = LIT.card.dome, strength = LIT.car
 // ---------------------------------------------------------------- textures (cached)
 const texCache = new Map();
 export function cardTextures(cfg, pose, expr, marks = {}) {
-  const key = `${cfg.id}|${pose}|${expr}|${marks.soot === 2 ? 2 : marks.soot ? 1 : 0}${marks.singed ? 1 : 0}${marks.coffee ? 'c' : ''}${marks.hair || ''}${marks.sweat || 0}${marks.flush || 0}|${marks.turn ?? cfg.turn ?? 0.4}|${cfg.articulated ? 'rig' : 'card'}`;
+  const key = `${cfg.id}|${pose}|${expr}|${marks.soot === 2 ? 2 : marks.soot ? 1 : 0}${marks.singed ? 1 : 0}${marks.coffee ? 'c' : ''}${marks.hair || ''}${marks.sweat || 0}${marks.flush || 0}${marks.tears ? 't' + marks.tears : ''}|${marks.turn ?? cfg.turn ?? 0.4}|${cfg.articulated ? 'rig' : 'card'}`;
   if (texCache.has(key)) return texCache.get(key);
   const c = document.createElement('canvas'); c.width = CARD_W; c.height = CARD_H;
   const ctx = c.getContext('2d', { willReadFrequently: true });
