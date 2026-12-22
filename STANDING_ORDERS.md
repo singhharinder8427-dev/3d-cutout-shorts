@@ -140,3 +140,11 @@ cannon, drum). The engine exists (`guide/audio.md`, `kit/audio.js`, `tools/audio
 - Never add music or effects to a finished or locked video unless the user asks for it for that video.
 - When asked: declare cues with `sound()`, extract (`--audio-cues`), mix (`tools/audio/mix.py`), pass the audio report, then mux onto the video (no re-render).
 - Sound is a separate step after the picture is locked; it never changes a locked beat.
+
+## 12. Finish every effect: contact, reaction, aftermath (user, 22 Dec 2026)
+The user on the Iceland Short: "go an extra mile ... then it will be 100% fine". No effect may stop at first contact or switch off by itself.
+- **Water** that hits something splashes: a crown of drops thrown back, mist, foam at the foot, then water that runs off and leaves the surface wet.
+  On hot surfaces it also flashes to steam. The end of a stream is never a visible cut edge.
+- **Fire, sparks, dust, breakage** are ended by a visible cause (a hand pats it out, water douses it) and leave something behind: smoke, a scorch, embers, debris.
+- **Characters deal with what happens to them:** a burning hat gets patted, not ignored. Hand, contact and effect land on the same frame, with a matching sound.
+- **Check in QA:** for every effect, look at stills of the contact, 0.2 s after and 1 s after, and name all three stages.

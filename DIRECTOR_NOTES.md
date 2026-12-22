@@ -132,4 +132,7 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **The user's words:** "the video was a danger mind blowing master piece", "it is 99.99 perfect". Said about the version with music and sound effects.
 - **Keep (the method behind it, not singled out by the user):** a true story with a mocker and a running gag (the merchant, his burnt hat, his herring); action from
   frame 0; one camera through one small world; the motion check on the rendered parts; the score-style music and effects tied to picture moments.
-- **Not known:** what the missing 0.01 is. If the user says, write it here.
+- **Praised by name:** the camera movement, the detailing on the boats, the lava mountain.
+- **The missing 0.01 (the user):** "go an extra mile" on two effects.
+  1. Water has no splash: the crew's jets end in a few dots on the lava, and the big pour from the pipe is cut off in a straight edge where it meets the ground.
+  2. The merchant's hat fire goes out by itself: he should pat it out with his hand, and smoke should rise from the hat afterwards.
