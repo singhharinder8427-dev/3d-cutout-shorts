@@ -13,3 +13,4 @@
   Delivered as iceland-lava_sound.mp4.
 - 22 Dec 2026: the user confirmed: "Video is finished". Final version: the one with music and sound effects.
 - 22 Dec 2026, the user's verdict: "a danger mind blowing master piece", "99.99 perfect".
+- 22 Dec 2026: offered to add the water splash and the hat pat with smoke; the user chose "Keep video as it is". Final. Both notes apply to future Shorts (STANDING_ORDERS §12).
