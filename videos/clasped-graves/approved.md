@@ -5,3 +5,5 @@
 - Style agreed for this Short: quiet, mysterious, late reveal, closing question, like the user's reference reel (Winston Howes' heart-shaped meadow, about 35 lakh views).
   No mocker, no "You see" lines, no invented quotes: script-check fails on those two rules on purpose.
 - Next: the user's voice take (slow, warm), then the storyboard (STOP 3).
+- 22 Dec 2026: voice take received (take_original.wav, 61.35 s, -21.2 LUFS). Lines 1-15 match the script word for word; line 16 ("Whose hand would you never let go of?") is not in the recording,
+  which stops 0.2 s after "let go". The user chooses: a new take of the last two lines, or ending on line 15. No vo.wav or words.json until then.
