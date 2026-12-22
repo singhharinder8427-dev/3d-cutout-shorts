@@ -31,7 +31,7 @@ export const heroYaw = (t) => { const x = heroX(t); return Math.atan2(-(bypass(x
 
 // ---------------------------------------------------------------- the ice as a surface
 const L0 = 22;                                                   // wave length, m
-const AMP = track([[36.6, 0], [37.5, 0.15], [37.95, 1.7], [38.35, 1.7], [39.2, 1.25], [43.6, 1.5], [47.5, 1.35], [48.6, 0.4], [50.5, 0.06], [53, 0]]);
+const AMP = track([[36.6, 0], [37.5, 0.15], [37.95, 1.9], [38.4, 1.9], [39.2, 1.25], [43.6, 1.5], [47.5, 1.35], [48.6, 0.4], [50.5, 0.06], [53, 0]]);
 const WIDE = track([[36.6, 8.5], [38.2, 9.5], [39.4, 27], [47, 30]]);
 const PHASE = track([[42.4, Math.PI], [43.5, 0]]);              // the truck starts in the trough (the ice bends under it), then sits on the crest
 const lead = (t) => track([[43.7, 0], [44.3, 1]])(t) * (1 - sm(45.3, 45.6, t));
@@ -44,7 +44,7 @@ export function wave(x, z, t) {
   const hx = heroX(t) - 3, hz = heroZ(t), dh = ((x - hx) / 6.5) ** 2 + ((z - hz) / 4.5) ** 2;
   if (dh < 9) y -= (0.05 + 0.2 * sm(4.45, 4.95, t) * (1 - sm(5.9, 6.6, t))) * Math.exp(-dh);       // the ice sags under the trucker as he says "sink"
   const rx = rivalX(t) - 3, on = sm(MAP.neck[1], MAP.neck[1] + 8, x) * (1 - sm(MAP.shore - 2.5, MAP.shore + 2.5, x)), a = AMP(t);
-  if (a > 0 && on > 0) { const u = x - rx, zz = (z - 0.6) / 17, env = Math.exp(-((u / WIDE(t)) ** 2) - zz * zz), near = sm(38.0, 39.3, t); y += on * a * env * (near * Math.cos((u * TAU) / L0 + PHASE(t)) - (1 - near)); }
+  if (a > 0 && on > 0) { const u = x - rx, zz = (z - 0.6) / 17, env = Math.exp(-((u / WIDE(t)) ** 2) - zz * zz), near = sm(38.0, 39.3, t); y += on * a * (env * near * Math.cos((u * TAU) / L0 + PHASE(t)) - (1 - near) * Math.exp(-((u / 8.5) ** 2) - (((z - 0.6) / 4.6) ** 2))); }
   if (on > 0 && t > 43.7 && t < 48.4) { const l = lead(t), b = backA(t), k = Math.exp(-((z / 22) ** 2)); if (l > 0) y += on * l * 1.5 * k * Math.exp(-(((x - leadX(t)) / 4.2) ** 2)); if (b > 0) y += on * b * 1.6 * k * Math.exp(-(((x - backX(t)) / 3.4) ** 2)); }
   return y;
 }

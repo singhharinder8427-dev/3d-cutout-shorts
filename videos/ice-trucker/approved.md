@@ -7,3 +7,6 @@
   nothing louder than -46 dB removed), no speed-up, -15.7 LUFS, peak -1.5 dB: 68.7 s of speech, film length about 69.9 s. Storyboard v1 written, awaiting approval (STOP 3).
 - 22 Dec 2026, STOP 3: the user approved storyboard v1, including the three passes through open water and small test stills while building. No sound asked for.
   Next: build, numeric QA, board (STOP 4).
+- 22 Dec 2026: built. All 15 beats pass the numeric QA and are locked; the same frames drawn in two orders match. Board sent, awaiting approval (STOP 4).
+  Changes from storyboard v1: "exactly 25" is a road sign beside the hole (not a speedometer); the "25" sign in beat 3 is left out; the girl is not at the hut in beat 6 and
+  only the girl runs to the hole (the foreman and officer stay behind); the trucker shouts from his own window in beat 8.
