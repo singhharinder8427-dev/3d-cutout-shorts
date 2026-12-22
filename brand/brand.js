@@ -1,25 +1,8 @@
-// Channel branding, drawn with the same card characters as the Shorts (flat 2D canvas, no film render).
-import { drawCard, CARD_W, CARD_H, CARD_M } from '/kit/card.js';
-const INK = '#1a1a1f', CX = 256, R = 0.19 * 1024, CY = 256 + 40 + R;
-const HERO = { id: 'brand-hero', body: '#16a99f', pattern: ['collar', 'tie', 'buttons'], tie: '#e3262b', hair: 'bald', skin: '#ffd2a6' };
-const LOOKS = {
-  mechanic: { id: 'b1', body: '#2f5fa8', pattern: ['scarf', 'buttons'], accent: '#c8302a', hat: 'beret', hatColor: '#7a6448', mustache: 'walrus', hairColor: '#c4c0ba', skin: '#ecb890' },
-  general: { id: 'b2', body: '#2a4a8a', pattern: ['medals', 'epaulettes', 'belt'], hat: 'pirate', skull: false, hatColor: '#23233a', accent: '#e3262b', mustache: 'handlebar', hairColor: '#4a2f1a', skin: '#f2c4a0' },
-  fireman: { id: 'b3', body: '#f2b71e', pattern: ['buttons', 'belt'], hat: 'hardhat', hatColor: '#e3262b', beard: 'full', hairColor: '#3a2a1a', skin: '#c98f64' },
-  tourist: { id: 'b4', body: '#e8568a', pattern: ['buttons', 'collar'], hair: 'curls', hairColor: '#5a2f1c', skin: '#a86a44' },
-};
+// Channel branding (flat 2D canvas, no film render). No characters: the channel has no mascot (user, 22 Dec 2026).
+const INK = '#1a1a1f';
 await new FontFace('MB', 'url(/fonts/montserrat-latin-900-normal.woff2)', { weight: '900' }).load().then((f) => document.fonts.add(f));
 const mk = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; };
 
-/** A card at `s` px per card pixel, with the soft lavender shade the lit cards have. */
-function card(look, pose, expr, marks, s) {
-  const c = mk(CARD_W * s, CARD_H * s), x = c.getContext('2d'); x.scale(s, s); x.lineCap = x.lineJoin = 'round';
-  drawCard(x, look, pose, expr, marks);
-  x.globalCompositeOperation = 'source-atop';
-  const g = x.createRadialGradient(CX - R * 0.45, CY - R * 0.5, R * 0.7, CX - R * 0.3, CY - R * 0.3, R * 1.75);
-  g.addColorStop(0, 'rgba(70,50,130,0)'); g.addColorStop(1, 'rgba(70,50,130,0.38)'); x.fillStyle = g; x.fillRect(0, 0, CARD_W, CY + R);
-  return c;
-}
 /** Cartoon flame, base centre (x, y), width w. */
 function flame(x, cx, y, w, h) {
   const P = (k, col, line) => {
@@ -27,37 +10,23 @@ function flame(x, cx, y, w, h) {
     x.beginPath(); x.moveTo(...p(-0.36, 0));
     x.bezierCurveTo(...p(-0.66, 0.2), ...p(-0.5, 0.46), ...p(-0.44, 0.7)); x.quadraticCurveTo(...p(-0.3, 0.6), ...p(-0.25, 0.46));
     x.bezierCurveTo(...p(-0.22, 0.75), ...p(-0.08, 0.86), ...p(0.06, 1.06)); x.bezierCurveTo(...p(0.08, 0.84), ...p(0.24, 0.7), ...p(0.25, 0.5));
-    x.quadraticCurveTo(...p(0.36, 0.58), ...p(0.42, 0.76)); x.bezierCurveTo(...p(0.52, 0.5), ...p(0.66, 0.2), ...p(0.36, 0)); x.closePath();
+    x.quadraticCurveTo(...p(0.36, 0.58), ...p(0.42, 0.76)); x.bezierCurveTo(...p(0.52, 0.5), ...p(0.66, 0.2), ...p(0.36, 0)); x.quadraticCurveTo(...p(0, -0.1), ...p(-0.36, 0)); x.closePath();
     if (line) { x.strokeStyle = INK; x.lineWidth = line; x.lineJoin = 'round'; x.stroke(); } x.fillStyle = col; x.fill();
   };
   P(1, '#f4391c', w * 0.085); P(0.76, '#ff8a1e'); P(0.48, '#ffd93b');
 }
-/** The mascot: his hair is on fire and he could not be happier. X, Y = head centre. */
-function hero(x, X, Y, s, pose = 'stand') {
-  x.drawImage(card(HERO, pose, 'happy', { turn: 0.35 }, s), X - CX * s, Y - CY * s);
-  x.save(); x.translate(X, Y); x.scale(R * s, R * s); x.lineCap = x.lineJoin = 'round'; x.strokeStyle = INK;
-  // clean face under bigger features than the film cards have, so it still reads at 48 px
-  x.fillStyle = HERO.skin; x.beginPath(); x.ellipse(0, 0.08, 0.86, 0.82, 0, 0, 7); x.fill();
-  const g = x.createRadialGradient(-0.4, -0.35, 0.8, -0.3, -0.2, 1.65); g.addColorStop(0, 'rgba(110,60,130,0)'); g.addColorStop(1, 'rgba(110,60,130,.5)');
-  x.beginPath(); x.ellipse(0, 0, 0.97, 0.97, 0, 0, 7); x.clip(); x.fillStyle = HERO.skin; x.fillRect(-1, -1, 2, 2); x.fillStyle = g; x.fillRect(-1, -1, 2, 2); x.restore();
-  x.save(); x.translate(X, Y); x.scale(R * s, R * s); x.lineCap = x.lineJoin = 'round'; x.strokeStyle = INK;
-  // hair: one flame, from the temples up, licking over the forehead
-  const hair = () => { x.beginPath(); x.moveTo(-0.97, -0.34); x.bezierCurveTo(-1.2, -0.75, -0.98, -1.05, -0.92, -1.42); x.quadraticCurveTo(-0.62, -1.3, -0.5, -1.06);
-    x.bezierCurveTo(-0.46, -1.45, -0.12, -1.62, 0.1, -2.0); x.bezierCurveTo(0.12, -1.62, 0.46, -1.45, 0.5, -1.1); x.quadraticCurveTo(0.7, -1.26, 0.86, -1.54); x.bezierCurveTo(0.94, -1.1, 1.2, -0.75, 0.97, -0.34);
-    x.quadraticCurveTo(0.8, -0.44, 0.68, -0.68); x.quadraticCurveTo(0.52, -0.4, 0.3, -0.42); x.quadraticCurveTo(0.24, -0.54, 0.22, -0.66); x.quadraticCurveTo(0.02, -0.36, -0.24, -0.4); x.quadraticCurveTo(-0.32, -0.52, -0.34, -0.66); x.quadraticCurveTo(-0.52, -0.42, -0.74, -0.42); x.quadraticCurveTo(-0.86, -0.36, -0.97, -0.34); x.closePath(); };
-  hair(); x.lineWidth = 0.15; x.stroke(); x.fillStyle = '#f4391c'; x.fill();
-  x.save(); hair(); x.clip();
-  for (const [k, c, y] of [[0.74, '#ff8a1e', -0.62], [0.42, '#ffd93b', -0.7]]) { x.save(); x.translate(0.02, y); x.scale(k, k); x.beginPath(); x.moveTo(0, 0.12); x.bezierCurveTo(-0.6, 0.12, -1.0, -0.2, -0.78, -0.92); x.quadraticCurveTo(-0.52, -0.78, -0.44, -0.52); x.bezierCurveTo(-0.38, -0.95, -0.08, -1.1, 0.1, -1.5); x.bezierCurveTo(0.12, -1.1, 0.4, -0.95, 0.46, -0.56); x.quadraticCurveTo(0.6, -0.78, 0.78, -1.0); x.bezierCurveTo(1.0, -0.2, 0.6, 0.12, 0, 0.12); x.fillStyle = c; x.fill(); x.restore(); }
-  x.restore();
-  // mad-scientist glasses: one eye wide, one a dot
-  for (const [a, b, rr, p] of [[-0.33, -0.03, 0.335, 0.15], [0.41, -0.03, 0.285, 0.085]]) { x.beginPath(); x.arc(a, b, rr, 0, 7); x.fillStyle = '#fff'; x.fill(); x.lineWidth = 0.075; x.stroke(); x.beginPath(); x.arc(a + 0.05, b + 0.02, p, 0, 7); x.fillStyle = INK; x.fill(); x.beginPath(); x.arc(a + 0.05 + p * 0.35, b + 0.02 - p * 0.38, p * 0.33, 0, 7); x.fillStyle = '#fff'; x.fill(); }
-  x.lineWidth = 0.075; x.beginPath(); x.moveTo(0.02, -0.05); x.lineTo(0.11, -0.05); x.stroke();
-  x.fillStyle = 'rgba(255,100,130,.55)'; for (const a of [-0.66, 0.7]) { x.beginPath(); x.ellipse(a, 0.4, 0.13, 0.085, 0, 0, 7); x.fill(); }
-  // grin
-  const mouth = () => { x.beginPath(); x.moveTo(-0.44, 0.42); x.quadraticCurveTo(0.04, 0.52, 0.54, 0.38); x.bezierCurveTo(0.5, 0.92, -0.32, 0.96, -0.44, 0.42); x.closePath(); };
-  mouth(); x.fillStyle = '#7a1420'; x.fill(); x.save(); x.clip(); x.fillStyle = '#ff5a6e'; x.beginPath(); x.ellipse(0.08, 0.88, 0.26, 0.16, 0, 0, 7); x.fill();
-  x.fillStyle = '#fff'; x.beginPath(); x.moveTo(-0.5, 0.3); x.lineTo(0.6, 0.3); x.lineTo(0.56, 0.54); x.quadraticCurveTo(0.04, 0.68, -0.46, 0.56); x.fill(); x.restore(); mouth(); x.lineWidth = 0.075; x.stroke();
-  x.restore();
+/** The logo: a light bulb (brilliant) with a fire inside (mad). (X, Y) = glass centre, r = glass radius. */
+function bulb(x, X, Y, r) {
+  x.save(); x.translate(X, Y); x.scale(r, r); x.lineCap = x.lineJoin = 'round'; x.strokeStyle = INK;
+  const glass = () => { x.beginPath(); x.moveTo(-0.4, 1.2); x.bezierCurveTo(-0.42, 0.92, -0.98, 0.7, -1, 0); x.arc(0, 0, 1, Math.PI, 0); x.bezierCurveTo(0.98, 0.7, 0.42, 0.92, 0.4, 1.2); x.closePath(); };
+  // screw base
+  x.lineWidth = 0.2; x.beginPath(); x.roundRect(-0.18, 1.8, 0.36, 0.14, 0.07); x.stroke(); x.fillStyle = INK; x.fill();
+  for (const [y, w, c] of [[1.3, 0.43, '#eef3fb'], [1.58, 0.36, '#b9c6da']]) { x.beginPath(); x.roundRect(-w, y, 2 * w, 0.24, 0.1); x.stroke(); x.fillStyle = c; x.fill(); }
+  glass(); x.lineWidth = 0.26; x.stroke();
+  const g = x.createRadialGradient(0, 0.25, 0.1, 0, 0.1, 1.15); g.addColorStop(0, '#fff3b0'); g.addColorStop(0.55, '#ffe05a'); g.addColorStop(1, '#ffc21f'); x.fillStyle = g; x.fill();
+  x.save(); glass(); x.clip(); x.strokeStyle = 'rgba(190,90,0,.28)'; x.lineWidth = 0.2; x.beginPath(); x.arc(-0.1, -0.1, 1.02, -0.5, 1.2); x.stroke(); x.restore();
+  x.restore(); flame(x, X, Y + r * 0.9, r * 1.1, r * 1.44);
+  x.save(); x.translate(X, Y); x.scale(r, r); x.lineCap = 'round'; x.strokeStyle = '#fff'; x.lineWidth = 0.13; x.beginPath(); x.arc(0, 0, 0.78, Math.PI * 1.08, Math.PI * 1.36); x.stroke(); x.beginPath(); x.arc(0, 0, 0.78, Math.PI * 1.45, Math.PI * 1.47); x.stroke(); x.restore();
 }
 function rays(x, cx, cy, r, a, b, n = 14) {
   x.fillStyle = a; x.fillRect(cx - r, cy - r, 2 * r, 2 * r); x.fillStyle = b;
@@ -65,8 +34,8 @@ function rays(x, cx, cy, r, a, b, n = 14) {
 }
 export function avatar(n = 1600) {
   const c = mk(n, n), x = c.getContext('2d'), k = n / 800; x.scale(k, k);
-  rays(x, 400, 430, 620, '#1f62e6', '#2f7bf5');
-  hero(x, 400, 505, 1.18, 'stand');
+  rays(x, 400, 322, 620, '#1f62e6', '#2f7bf5');
+  bulb(x, 400, 322, 222);
   return c;
 }
 function text(x, s, X, Y, size, col, { align = 'left', tilt = 0, line = 0.16, drop = 0.07 } = {}) {
@@ -101,6 +70,20 @@ function jetTank(x, X, Y, s) {
   for (const y of [-200, -252]) { b('#cfd8e2', -120, y, 230, 50, 20); b('#55596a', 100, y + 5, 26, 40, 6); b('#e3262b', -84, y, 18, 50, 0); }
   x.restore();
 }
+function windmill(x, X, Y, s) {
+  x.save(); x.translate(X, Y); x.scale(s, s);
+  paper(x, () => { x.fillStyle = '#b8472e'; x.beginPath(); x.moveTo(-74, 0); x.lineTo(-44, -210); x.lineTo(44, -210); x.lineTo(74, 0); x.fill(); x.fillStyle = '#3a2f4a'; x.beginPath(); x.moveTo(-56, -206); x.quadraticCurveTo(0, -296, 56, -206); x.fill(); });
+  x.fillStyle = '#ffe08a'; for (const y of [-150, -90]) { x.beginPath(); x.roundRect(-13, y, 26, 34, 5); x.fill(); } x.fillStyle = '#4a2a24'; x.beginPath(); x.roundRect(-18, -46, 36, 46, [18, 18, 0, 0]); x.fill();
+  x.translate(0, -222); x.rotate(0.42);
+  for (let i = 0; i < 4; i++) { x.rotate(Math.PI / 2); paper(x, () => { x.fillStyle = '#fbf3e2'; x.fillRect(4, -168, 38, 138); x.fillStyle = '#5a3a2a'; x.fillRect(-5, -176, 10, 176); }); x.fillStyle = 'rgba(90,58,42,.55)'; for (let j = 0; j < 5; j++) x.fillRect(4, -164 + j * 29, 38, 5); }
+  x.fillStyle = INK; x.beginPath(); x.arc(0, 0, 13, 0, 7); x.fill(); x.restore();
+}
+function oilWell(x, X, Y, s) {
+  flame(x, X, Y - 205 * s, 150 * s, 200 * s);
+  x.save(); x.translate(X, Y); x.scale(s, s); x.strokeStyle = '#4a3a52'; x.lineCap = 'round';
+  paper(x, () => { x.lineWidth = 13; x.beginPath(); x.moveTo(-74, 0); x.lineTo(-22, -205); x.lineTo(22, -205); x.lineTo(74, 0); x.stroke(); });
+  x.lineWidth = 7; x.beginPath(); for (const [a, b, y, z] of [[70, 53, -14, -80], [53, 37, -80, -146], [37, 23, -146, -200]]) { x.moveTo(-a, y); x.lineTo(b, z); x.moveTo(a, y); x.lineTo(-b, z); x.moveTo(-b, z); x.lineTo(b, z); } x.stroke(); x.restore();
+}
 export function banner() {
   const W = 2560, H = 1440, c = mk(W, H), x = c.getContext('2d');
   let g = x.createLinearGradient(0, 0, 0, 1000); g.addColorStop(0, '#0f3fc8'); g.addColorStop(0.75, '#4f9bf5'); g.addColorStop(1, '#a5d4ff'); x.fillStyle = g; x.fillRect(0, 0, W, H);
@@ -109,14 +92,11 @@ export function banner() {
   volcano(x, 170, 860, 0.92); tower(x, 2385, 880, 0.98);
   layer(x, '#8a6fc0', [[-60, 850], [400, 800], [900, 875], [1500, 815], [2100, 870], [2620, 815]]);
   layer(x, '#f08a4a', [[-60, 905], [500, 880], [1200, 905], [1800, 875], [2620, 900]]);
-  const put = (l, p, e, X, foot, s, m = { turn: 0.3 }) => { x.save(); x.fillStyle = 'rgba(60,20,50,.28)'; x.beginPath(); x.ellipse(X + 18 * s, foot, 150 * s, 20 * s, 0, 0, 7); x.fill(); x.drawImage(card(l, p, e, m, s), X - CX * s, foot - (CARD_H - 8) * s); x.restore(); };
-  jetTank(x, 2200, 935, 0.8);
-  put(LOOKS.general, 'cheer', 'shout', 345, 925, 0.32); put(LOOKS.mechanic, 'thumb', 'laugh', 1915, 925, 0.34);
+  windmill(x, 345, 905, 0.92); oilWell(x, 2205, 915, 0.9);
+  jetTank(x, 1910, 925, 0.72);
   layer(x, '#f7b267', [[-60, 965], [600, 940], [1280, 960], [1900, 935], [2620, 965]]);
-  // hero and name: everything important sits in the phone-safe box x 507-2053, y 508-931
-  x.save(); x.beginPath(); x.rect(0, 0, W, 950); x.clip(); hero(x, 700, 772, 0.63, 'stand'); x.restore();
-  layer(x, '#f7b267', [[-60, 972], [600, 946], [1280, 966], [1900, 941], [2620, 971]], 12);
-  put(LOOKS.fireman, 'point', 'worried', 170, 1290, 0.42, { sweat: 2, turn: 0.4 }); put(LOOKS.tourist, 'clutch', 'scream', 2410, 1290, 0.42);
+  // logo and name: everything important sits in the phone-safe box x 507-2053, y 508-931
+  bulb(x, 700, 662, 121);
   layer(x, '#d9703c', [[-60, 1310], [700, 1240], [1700, 1270], [2620, 1310]]);
   wordmark(x, 925, 680, 148);
   text(x, 'Crazy plans. True stories.', 930, 906, 50, '#fff', { line: 0.22, drop: 0.04 });
