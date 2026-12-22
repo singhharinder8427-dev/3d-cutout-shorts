@@ -1,0 +1,230 @@
+{
+ "version": 1,
+ "beats": {
+  "1": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    1.63,
+    3.59,
+    5.54
+   ],
+   "frames": [
+    "69c1768db2b705ef",
+    "4f443b027f06374b",
+    "a55bc96cc34b6618"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "536335617176fe87"
+  },
+  "2": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    7.5,
+    8.69,
+    9.87
+   ],
+   "frames": [
+    "bd9b166497158013",
+    "f91ef7288f98b7e3",
+    "5769e623547c21c2"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "536335617176fe87"
+  },
+  "3": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    11.35,
+    12.41,
+    13.48
+   ],
+   "frames": [
+    "034f9aa547858631",
+    "3763ea3092cc3e4d",
+    "3c03429b16cd0490"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "536335617176fe87"
+  },
+  "4": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    14.44,
+    14.94,
+    15.45
+   ],
+   "frames": [
+    "879cebb8f1b85a86",
+    "bcd7299998f4ff82",
+    "46dafec3073e0922"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "536335617176fe87"
+  },
+  "5": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    16.84,
+    18.22,
+    19.59
+   ],
+   "frames": [
+    "2ce58986f6b29f5b",
+    "a9522257ca3ecc5a",
+    "2d418cadb5b88773"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "536335617176fe87"
+  },
+  "6": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    21.55,
+    23.07,
+    24.59
+   ],
+   "frames": [
+    "38b97e1615ddffde",
+    "54fde51941f148ad",
+    "f67bfb68319fa27f"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "536335617176fe87"
+  },
+  "7": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    26.67,
+    28.25,
+    29.83
+   ],
+   "frames": [
+    "dcdf0764b433acb6",
+    "1e18aa7e46a774b9",
+    "eb62f8c6a473715e"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "536335617176fe87"
+  },
+  "8": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    31.84,
+    33.3,
+    34.77
+   ],
+   "frames": [
+    "95c084bee9e0039f",
+    "aedc7a33612fe96b",
+    "e1ca8de6d3e24e66"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "536335617176fe87"
+  },
+  "9": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    36.62,
+    37.97,
+    39.32
+   ],
+   "frames": [
+    "c637765489974327",
+    "7bd8e4cf0abb4497",
+    "a1d02289608b81df"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "536335617176fe87"
+  },
+  "10": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    41.2,
+    42.66,
+    44.11
+   ],
+   "frames": [
+    "bc4ff2e578d3aabd",
+    "14dd78df2d39bc61",
+    "bbee25b8689883b3"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "536335617176fe87"
+  },
+  "11": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    45.88,
+    47.13,
+    48.38
+   ],
+   "frames": [
+    "6102d5f04f3d2174",
+    "843c7be71792cd57",
+    "0cc81c37beb5a601"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "536335617176fe87"
+  },
+  "12": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    50.55,
+    52.38,
+    54.21
+   ],
+   "frames": [
+    "a2f27e658b32b6fd",
+    "54343afa5662a76e",
+    "9571cf892b13eec5"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "536335617176fe87"
+  },
+  "13": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    56.37,
+    57.87,
+    59.38
+   ],
+   "frames": [
+    "b2da9f484384d92a",
+    "e7bd0c12e47eb987",
+    "572c6a8c76faf856"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "536335617176fe87"
+  },
+  "14": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    61.62,
+    63.4,
+    65.19
+   ],
+   "frames": [
+    "ca5281363c724180",
+    "58d823bde8625684",
+    "9bbd25cbf17d1ca9"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "536335617176fe87"
+  },
+  "15": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    67.05,
+    68.2,
+    69.36
+   ],
+   "frames": [
+    "eb717f7765885674",
+    "ca5854a12b717118",
+    "298a0612eefbb0fb"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "536335617176fe87"
+  }
+ }
+}
