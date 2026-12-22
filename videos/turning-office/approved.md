@@ -26,3 +26,4 @@
   joined). Captions against the finished sound: median 0.02 s apart. Delivered voice only as turning-office.mp4 (66.9 s, 1080x1920, 30 fps, -15.8 LUFS). Waiting for the user's verdict.
 - 22 Dec 2026: the user asked for music and sound effects. Added from audio.json (score music, 78 effects, -14.0 LUFS, voice 13.4 dB over the bed, every word still recognised); picture unchanged.
   Delivered as turning-office_sound.mp4. New sound in the library: `phone` (an old telephone bell).
+- 22 Dec 2026: the user confirmed: "Video is finished". Final version: turning-office_sound.mp4, with music and sound effects.

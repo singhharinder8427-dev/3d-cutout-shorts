@@ -22,7 +22,7 @@ If you cannot list them, you have not read the files: go back to step 1.
 ## 3. The last Short
 **"The Office That Turned With Everyone Inside"** (`videos/turning-office/`, 22 Dec 2026): 67 s, 14 beats, one continuous camera round one street corner of 1930 (an 8-floor office on
 rollers with a furnished third floor, crane, wrecking ball, truck), rendered on the cloud (24 min). Music and 78 sound effects added on request.
-- **The user's verdict:** not given yet.
+- **The user's verdict:** "Video is finished" (22 Dec 2026), with music and sound effects, no changes asked for.
 - **What was new:** the lens flies in and out of real windows; a room that slides while its coffee stays still; painted crowds in 100 windows (`folkMat`); a truck that is crushed flat.
 - **What is still soft:** the storyboard's tram was left out; the staff do not turn their heads after the ball; the last frame meets frame 0 on the mug only.
 
