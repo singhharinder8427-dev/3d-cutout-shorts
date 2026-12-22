@@ -9,8 +9,8 @@ const srv = http.createServer((q, s) => {
 }).listen(0, '127.0.0.1');
 await new Promise((r) => srv.on('listening', r));
 const b = await chromium.launch(), p = await b.newPage(); p.on('pageerror', (e) => console.error(e)); await p.goto(`http://127.0.0.1:${srv.address().port}/`);
-for (const [f, call] of [['logo', 'avatar(1600)'], ['banner', 'banner()'], ['watermark', 'watermark()'], ['preview', 'preview()'], ['options', 'sheet()']]) {
-  const d = await p.evaluate(`import('/brand/${f === 'options' ? 'options' : 'brand'}.js').then((m) => m.${call}.toDataURL('image/png'))`);
+for (const [f, call] of [['logo', 'avatar(1600)'], ['banner', 'banner()'], ['watermark', 'watermark()'], ['preview', 'preview()']]) {
+  const d = await p.evaluate(`import('/brand/brand.js').then((m) => m.${call}.toDataURL('image/png'))`);
   fs.writeFileSync(path.join(root, 'brand', `${f}.png`), Buffer.from(d.split(',')[1], 'base64'));
 }
 await b.close(); srv.close();
