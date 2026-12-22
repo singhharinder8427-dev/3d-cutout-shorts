@@ -148,6 +148,7 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **QA in three jobs side by side** (`RENDER_PORT=...`, `--beats`) takes about 50 s for the whole film.
 - **One shadow area for the whole film** (`lightAt(w, [3, 1], 25)` in every beat): a shadow camera fitted to each beat makes distant shadows appear and vanish at the joins. At 4096 px it stays sharp enough close up.
 - **Render a draft first** (`--blur off --crf 22`, about 7 minutes for 71 s): it showed six motion problems before the 25-minute final render.
+- **Measure turns frame by frame:** `render-sw.mjs --qa --step 0.0334`, then read `cam.peakAng` and `cam.peakSpeed` in `out/qa_raw.json`. Over 400 degrees or 70 metres a second reads as a cut; the usual 0.1 s step hides it.
 - **The story's big move must happen while the camera is still:** the tower first tipped back during the camera's travel and nobody would have seen it.
 - **Kit fixes (audit only, pictures unchanged):** props in a hidden group no longer count as covering a face; small people (`group.scale`) and people lying down (`card.bodyPoint`) are measured at their real size.
 

@@ -16,3 +16,5 @@
 - 22 Dec 2026: a draft of the whole film was checked in motion before the final render. Fixed: one shadow area for the whole film (far shadows popped at the joins), a moving opening
   (starts close on the engineer and swings back through flying dirt), the tower tips back in full view and further (9 to 4.8 degrees), the camera stays on "17 inches", dirt flies on
   "steals the dirt", the shovel stays in his hand while he walks, the closed hole disappears. All 14 beats pass and are locked again.
+- 22 Dec 2026: final render checked in motion; three camera moves that were too fast to follow were slowed (13.6, 33.6 and 45.5 s), the swing home made one unbroken move, those stretches re-rendered and
+  joined. Finished video delivered: pisa-tower.mp4, 70.9 s, 1080x1920, 30 fps, -15.0 LUFS, voice only. Waiting for the user's verdict and whether to add music and sound effects.

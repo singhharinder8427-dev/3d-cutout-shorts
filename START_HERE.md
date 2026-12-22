@@ -20,6 +20,14 @@ Your first reply in a chat starts with three short lines before anything else:
 If you cannot list them, you have not read the files: go back to step 1.
 
 ## 3. The last Short
+**"Why Engineers Dug Under the Leaning Tower"** (`videos/pisa-tower/`, 22 Dec 2026): 70.9 s, 14 beats, one camera over one Italian square (marble tower that really tilts, open pit with a drill, souvenir
+stall, 1934 paper theatre in a postcard rack, ticket booths). Rendered on the cloud (about 27 min + 6 min of corrected stretches). Voice only so far.
+- **The user's verdict:** not given yet. Ask, and record it here.
+- **What was new:** one timeline per person in film time (`ACT` in `scene.js`), one shadow area for the whole film, a draft render without blur checked in motion before the final one,
+  every beat's peak turn and speed measured frame by frame, `glide()` for one unbroken move through a via point.
+- **What is still soft:** the 1934 opening hold and the wobbly-table shot (52-55 s) move little; no sound yet.
+
+## 3.0 The Short before it
 **"Why Farmers Freeze Their Own Fruit"** (`videos/frozen-fruit/`, 22 Dec 2026): 69 s, 16 beats, one camera over two strawberry farms in one night (blue midnight, green 3 a.m., gold sunrise).
 Rendered on the cloud (about 35 min + 11 s of corrected stretches). Voice only so far.
 - **The user's verdict:** not given yet.
@@ -27,7 +35,7 @@ Rendered on the cloud (about 35 min + 11 s of corrected stretches). Voice only s
   `videos/frozen-fruit/props.js`; every time cue in one file (`schedule.js`); `guest()` puts people from the next beat on screen before a join.
 - **What is still soft:** the last frame does not meet frame 0 (dawn, not night); the ending two-shot is held about 2 s; no sound yet.
 
-## 3.0 The Short before it
+## 3.1 The Short before it
 **"Why Ice Truckers Never Speed"** (`videos/ice-trucker/`, 22 Dec 2026): 70 s, 15 beats, one camera over one frozen road, with music and 81 sound effects.
 Rendered on the cloud (32 min + 8 min of corrected stretches). Made on the branch `claude/gallant-hamilton-11w32l`.
 - **The user's verdict:** "Video is finished" (22 Dec 2026), with music and sound effects, no changes asked for.
@@ -35,14 +43,14 @@ Rendered on the cloud (32 min + 8 min of corrected stretches). Made on the branc
   so every beat builds the same world and nothing can pop at a join. Bending ice, three passes through water, `bawl` and `howl` faces, wordless voices in the sound library.
 - **What is still soft:** the sound was checked with numbers and speech recognition, not by ear; "bends" is subtler than the other ice shots.
 
-## 3.1 The Short before it
+## 3.2 The Short before it
 **"The Office That Turned With Everyone Inside"** (`videos/turning-office/`, 22 Dec 2026): 67 s, 14 beats, one continuous camera round one street corner of 1930 (an 8-floor office on
 rollers with a furnished third floor, crane, wrecking ball, truck), rendered on the cloud (24 min). Music and 78 sound effects added on request.
 - **The user's verdict:** "Video is finished" (22 Dec 2026), with music and sound effects, no changes asked for.
 - **What was new:** the lens flies in and out of real windows; a room that slides while its coffee stays still; painted crowds in 100 windows (`folkMat`); a truck that is crushed flat.
 - **What is still soft:** the storyboard's tram was left out; the staff do not turn their heads after the ball; the last frame meets frame 0 on the mug only.
 
-## 3.2 The Short before it
+## 3.3 The Short before it
 **"Why Hungary Put Jet Engines on a Tank"** (`videos/jet-tank/`, 22 Dec 2026): 73 s, 15 beats, one continuous camera over one burning desert (jet tank, crane, camp, two wells,
 a ring of 20 burning wells, bulldozer), rendered on the cloud (21 min + 8 min of corrected stretches), with music and 84 sound effects asked for during the render.
 - **The user's verdict:** "Video is finished" (22 Dec 2026), with music and sound effects, no changes asked for.
@@ -51,14 +59,14 @@ a ring of 20 burning wells, bulldozer), rendered on the cloud (21 min + 8 min of
 - **What is still soft:** the wide shot of the tank (52.3-54.5 s) and the last gag (70-72 s) move little; the last frame has a blue sky and frame 0 a smoky one, so the loop
   matches in shape, not colour; the sound was checked with numbers and speech recognition, not by ear.
 
-## 3.3 The Short before it
+## 3.4 The Short before it
 **"Why Cars Keep Crashing at an Empty Crossroads"** (`videos/empty-crossroads/`, 22 Dec 2026): 59 s, 16 beats, one continuous camera over one flat
 crossroads (hubcap fence, pumpkin field, tractor, truck cab, bent road), rendered on the cloud (25 min + 7 min of corrected stretches). Music and effects added on request (`audio.json`).
 - **The user's verdict:** "Finished as it is" (22 Dec 2026), with music and sound effects, no changes asked for.
 - **What was new:** first Short under §12 and §13; the kit got `cry`, `scream`, `clutch` and `carry`; morning returns at the end so the last frame meets frame 0.
 - **What is still soft:** both cars are partly cropped for about half a second (1.5-2.1 s) as the camera climbs over the first crash.
 
-## 3.4 The Short before it
+## 3.5 The Short before it
 **"Why Iceland Hosed Down a Volcano"** (`videos/iceland-lava/`, 22 Dec 2026): 68 s, 14 beats, one continuous camera over one harbour town
 (lava wall, boats, stall, burning street, pumps, pipe over the crust, sea wall), rendered on the cloud (39 min + 17 min of corrected stretches).
 - **The user's verdict:** "a danger mind blowing master piece", "99.99 perfect" (22 Dec 2026), with music and sound effects, no changes asked for.
@@ -67,7 +75,7 @@ crossroads (hubcap fence, pumpkin field, tractor, truck cab, bent road), rendere
 - **Sound:** the user asked for music and effects after seeing the finished video; first Short to use the audio engine (`audio.json`, score style, 79 cues).
 - **What is still soft:** the crew-on-the-pipe shot (39.4-42.5 s) moves little; the sound was checked with numbers and speech recognition, not by ear.
 
-## 3.5 The Short before it
+## 3.6 The Short before it
 **"Why the Dutch Flooded Their Own Country"** (`videos/dutch-waterline/`, 20-21 Dec 2026): 58 s, 13 beats, one continuous camera over one
 Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon, boats, code-built horses), rendered on the cloud (28 min).
 - **The user's verdict:** "amazing", "this is what one camera carrying the story means": the camera angles, shots and details "on point".
@@ -77,7 +85,7 @@ Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon
 - **Method that worked (reuse it):** `node tools/qa.mjs` (Standing Orders §10) measures framing, camera clearance and speed, feet, brightness,
   empty frames and story assertions; `lock` freezes passing beats; `story(w, s, {...})` in `scene.js` declares key words, focus objects and assertions.
 
-## 3.6 The Short before it
+## 3.7 The Short before it
 **"Why Farmers Paint Eyes on Cow Butts"** (`videos/cow-eyes/`): the animals (lions especially) looked like dummies; the first ~4 s felt static.
 
 ## 4. The latest rules (newest first; full text in `STANDING_ORDERS.md`)
