@@ -125,5 +125,5 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
   same stills in two opposite orders.
 - **The voice file can end before the film:** the render tools now pad it with silence; before, the loop shot at the end was cut.
 - **Sound added on request:** score-style music that loops with the film, stops for the merchant's rant, the dying lights, the lava's stop and the flop;
-  79 effects tied to words and picture moments. Waiting for the user's verdict on it.
+  79 effects tied to words and picture moments. The user accepted the version with sound as finished, without changes (22 Dec 2026).
 - **Push next time:** more camera movement in long held shots.

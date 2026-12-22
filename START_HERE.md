@@ -22,7 +22,7 @@ If you cannot list them, you have not read the files: go back to step 1.
 ## 3. The last Short
 **"Why Iceland Hosed Down a Volcano"** (`videos/iceland-lava/`, 22 Dec 2026): 68 s, 14 beats, one continuous camera over one harbour town
 (lava wall, boats, stall, burning street, pumps, pipe over the crust, sea wall), rendered on the cloud (39 min + 17 min of corrected stretches).
-- **The user's verdict:** not given yet. Ask, then write it here and in `DIRECTOR_NOTES.md`.
+- **The user's verdict:** "Video is finished" (22 Dec 2026), with music and sound effects, no changes asked for. No detailed praise or criticism given.
 - **What was new:** the finished film was checked in motion, part by part, and ten problems turned up that no still had shown (next section, "pops").
 - **Sound:** the user asked for music and effects after seeing the finished video; first Short to use the audio engine (`audio.json`, score style, 79 cues).
 - **What is still soft:** the crew-on-the-pipe shot (39.4-42.5 s) moves little; the sound was checked with numbers and speech recognition, not by ear.
