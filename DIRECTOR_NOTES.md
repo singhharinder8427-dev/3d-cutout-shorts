@@ -136,3 +136,5 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **The missing 0.01 (the user):** "go an extra mile" on two effects.
   1. Water has no splash: the crew's jets end in a few dots on the lava, and the big pour from the pipe is cut off in a straight edge where it meets the ground.
   2. The merchant's hat fire goes out by itself: he should pat it out with his hand, and smoke should rise from the hat afterwards.
+- **Added later the same day:** "make the character shout, cry, this way they look more alive rather than just side characters" (`STANDING_ORDERS.md` §13). In Iceland the crew
+  and townspeople mostly held one worried or straining face; next time they shout, cry over the lost houses and argue.

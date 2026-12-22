@@ -42,6 +42,7 @@ Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon
 **"Why Farmers Paint Eyes on Cow Butts"** (`videos/cow-eyes/`): the animals (lions especially) looked like dummies; the first ~4 s felt static.
 
 ## 4. The latest rules (newest first; full text in `STANDING_ORDERS.md`)
+- **§13 Characters feel things:** everyone on screen, background people too, shouts, cries, laughs or panics for a reason. No one just stands and watches.
 - **§12 Finish every effect:** contact, reaction, aftermath. Water splashes, foams and runs off; fire is put out by someone and leaves smoke.
 - **§11 Sound engine:** music from a tension curve + sound effects on picture cues (`guide/audio.md`). First used on Iceland (22 Dec 2026); use only when the user asks.
 - **§10 QA by arithmetic + locks:** `node tools/qa.mjs`; measure with numbers, lock passing beats, never edit a locked beat.

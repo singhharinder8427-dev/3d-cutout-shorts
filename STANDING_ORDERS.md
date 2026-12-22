@@ -35,7 +35,7 @@ new Short keeps at least this level, and each new Short should add to it, never 
 - Plants: real-looking trees and hedgerows from `nature.js` (`realTree`, `plant`, leaf atlas, bark), never flat blobs.
 - Props and vehicles: real sizes and real detail (the Sherman's hull, turret, tracks, road wheels, star; trucks with canvas,
   tailgates; lanterns with warm light). Build them as `videos/ghost-army/props.js` does and reuse its techniques.
-- Characters: dressed for their job and period with the costume pack; expressions on the key words.
+- Characters: dressed for their job and period with the costume pack; expressions on the key words; everyone on screen feels and reacts (§13).
 - Light: the lit look, depth of field on close shots, glow on lamps; the face and shadow checkpoints.
 - Use `videos/ghost-army/` (props.js, scene.js) as the reference for quality before building a new set.
 
@@ -148,3 +148,17 @@ The user on the Iceland Short: "go an extra mile ... then it will be 100% fine".
 - **Fire, sparks, dust, breakage** are ended by a visible cause (a hand pats it out, water douses it) and leave something behind: smoke, a scorch, embers, debris.
 - **Characters deal with what happens to them:** a burning hat gets patted, not ignored. Hand, contact and effect land on the same frame, with a matching sound.
 - **Check in QA:** for every effect, look at stills of the contact, 0.2 s after and 1 s after, and name all three stages.
+
+## 13. Characters feel things: they shout, cry, laugh, panic (user, 22 Dec 2026)
+The user: "make the character shout, cry, this way they look more alive rather than just side characters". Nobody stands and watches.
+- **Every visible character has a feeling of their own in every beat**, caused by what is happening to them, and it shows in face and body together: they
+  shout at each other, cry over a lost house, scream and run, laugh, argue, beg, cheer, sulk. This includes the crowd and the people in the background.
+- **Plan it in the storyboard:** each beat names, for every character on screen, what they feel, what caused it and what they do about it. "Watches" or "stands" is not an answer.
+- **Emotions build and change** inside a beat (calm, notices, shouts), landing on a word or an action. Different people react differently and at slightly different moments.
+- **Make it big and readable on a phone:** open mouth, leaning body, arms, shaking shoulders, a red flush, tears that fall. Hold the peak at least 0.4 s.
+- **Mouth against the voice:** a big shout or sob may move the mouth freely while the narrator speaks, but only the person being quoted lip-syncs to the words.
+- **Sound, when the user has asked for sound on that Short:** give the big reactions a voice (a shout, a sob, a gasp), kept under the narration.
+- **Faces the kit has:** shout, laugh, happy, angry, furious, surprised, stunned, worried, sad, smug, sleepy. **Missing, build before the next Short that needs them:**
+  `cry` (squeezed eyes, wobbling open mouth, tears running down and dripping), `scream` (wide eyes, huge mouth), a head-in-hands pose, and shout, sob and gasp sounds in `sfxlib.py`.
+  `furious` paints glowing red eyes; use `angry` with a flush for ordinary people.
+- **Check in QA:** in every beat's still, point at each visible face and name its feeling. If two people in a row are neutral, fix it.
