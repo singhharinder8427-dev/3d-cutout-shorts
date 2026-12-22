@@ -197,3 +197,20 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 ## Turning office feedback (22 Dec 2026)
 - **The user's words:** "Video is finished", about the version with music and sound effects. No changes asked for, nothing singled out.
 - **Push next time:** crowds that follow the action with their eyes; a last frame that matches frame 0 in more than one object.
+
+## Ice trucker build notes (22 Dec 2026)
+- **One world, one timeline, one camera list** (`videos/ice-trucker/motion.js`, `camera.js`): reuse for any story with moving vehicles. Camera keys take a frame (truck, person, world).
+- **Found only by numbers:** faces behind wing mirrors, a person standing still while the ice wave passed under them. **Found only in motion:** a camera that drifts past a face and back,
+  an effect whose landing happens off screen, dark hair vanishing against a dark cab. Give dark-haired people a lighter background.
+- **Passing through water works** when it goes through an open hole with clear edges and lasts under 0.3 s.
+- **No glowing eyes on ordinary people:** use `angry` with a flush, not `furious`.
+- **Push next time:** a stronger picture for "bends"; more people reacting in the background of the wide shots.
+
+## Frozen fruit build notes (22 Dec 2026)
+- **Look at the last and first frame of every join on one sheet before the board:** people popped in or out at seven of fifteen joins although every beat passed the numeric QA. `guest()` in
+  `videos/frozen-fruit/scene.js` fixes it: the next beat's people stand in the last half second of this one.
+- **QA at the full 0.1 s step before calling a beat done:** a coarser step passed four beats that the lock then refused.
+- **A held prop is mirrored with the card on every other step:** counter-mirror it, or it jumps from hand to hand.
+- **An effect must not give the word away:** the split in the ice showed before "cracks"; keep one whole shell until the word.
+- **GLSL names must not start with `gl_`:** the material silently draws nothing.
+- **Push next time:** an ending that returns to frame 0, and a longer look at the payoff.
