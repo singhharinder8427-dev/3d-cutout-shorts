@@ -7,7 +7,7 @@ import { augur, blendDirt, burst, clamp01, cone, drillRig, hash, Kit, lean, lerp
 import WORDS from './words.js';
 
 const W = (i) => WORDS[i].start, E = (i) => WORDS[i].end;
-Object.assign(TIMES, { leans: W(64), further: W(66), shut: W(130), sinks: W(134) - 0.05, up: W(141), dig: W(207), boom: W(213) - 0.05 });
+Object.assign(TIMES, { leans: W(64), further: W(66), shut: W(130), sinks: W(134) - 0.05, tips: W(138) - 0.05, up: W(141), dig: W(207), boom: W(213) - 0.05 });
 
 // ---------------------------------------------------------------- cast (costume pack)
 const CAST = {
@@ -105,7 +105,7 @@ const shakeAt = (T) => 0.007 * (1 - sm(1.6, 2.2, T)) + hit(T, W(29) + 0.42, 0.02
 const story = (w, s, { keys = [], focus = [], asserts = [] } = {}) => { const at = (i) => wordAt(WORDS, s, i); w.keyTimes = keys.map(at); w.asserts = asserts.map((a) => ({ name: a.name, fn: (t) => a.fn(s.from + t) })); w.focus = focus.map((f) => ({ name: f.name, obj: f.obj, minArea: f.minArea, times: f.words.map((i) => Math.min(s.to - s.from, at(i) + (f.dt ?? 0.3))) })); };
 
 // ================================================================ things that live all through the film
-const DRILLING = (T) => (T < 6 || T > W(219) + 0.05 ? 1 : 0);
+const DRILLING = (T) => (T < 6 || T > W(219) + 0.05 ? 1 : 0.75 * sm(W(115) - 0.1, W(115) + 0.05, T) * (1 - sm(W(118), W(119), T)));   // roars at both ends of the film, once more as the screw comes out
 function world(s, light, names, stars = names) {
   const w = new World(), T = (t) => s.from + t; w.after = []; const api = piazza(w, T, light), C = folk(w, api, names, s, stars); api.C = C; w.api = api;
   // the rig, its spinning screw and the dirt it throws
@@ -114,7 +114,7 @@ function world(s, light, names, stars = names) {
   api.step(dirtJet({ on: DRILLING }));
   api.step(steam({ at: () => [RIG.x + 0.9, -0.5, RIG.z - 0.2], n: 18, rise: 1.8, spread: 0.3, size: 0.42, life: 1.3, color: '#6a625c', opacity: 0.42, wind: [-0.6, -0.4], seed: 5, on: DRILLING }));
   // the plug of clay that comes out with the screw and drops into the bucket
-  const plug = M(new THREE.IcosahedronGeometry(0.17, 1), new THREE.MeshStandardMaterial({ color: '#7d5a40', roughness: 1, flatShading: true })); plug.scale.set(1.5, 1, 1); w.scene.add(plug); const pEnd = V(0, 0, 0), pB = V(-3.72, -1.12, 5.2);
+  const plug = M(new THREE.IcosahedronGeometry(0.23, 1), new THREE.MeshStandardMaterial({ color: '#7d5a40', roughness: 1, flatShading: true })); plug.scale.set(1.5, 1, 1); plug.raycast = () => {}; w.scene.add(plug); const pEnd = V(0, 0, 0), pB = V(-3.72, -1.12, 5.2);
   api.steps.push((T0) => { plug.visible = T0 > W(115) && T0 < W(122) + 0.02; pEnd.copy(RIG).addScaledVector(RDIR, RLEN - 0.1 - BACK(T0)); const u = clamp01((T0 - W(121) + 0.05) / (W(122) - W(121) + 0.05)); plug.position.lerpVectors(pEnd, pB, u); plug.position.y += 0.55 * 4 * u * (1 - u) * 0.5; plug.rotation.set(T0 * 7 * (T0 < W(116) + 0.4 ? 1 : 0), 0, u * 4); });
   api.step(burst({ at: [pB.x, pB.y + 0.1, pB.z], t0: W(122), n: 26, v: [0.3, 1.1], up: [1, 2.4], size: [0.012, 0.035], color: '#7d5a40', floor: -1.96, stay: true, seed: 8, keepOff: 0.5, mat: blendDirt() }));
   api.step(burst({ at: [-2.75, -1.55, 3.65], t0: TIMES.shut, n: 40, v: [0.4, 1.6], up: [0.2, 1.6], size: [0.015, 0.05], cone: [2.2, 1.6], color: '#7d5a40', floor: -1.96, stay: true, seed: 9, keepOff: 0.4, mat: blendDirt() }));
@@ -131,7 +131,7 @@ function world(s, light, names, stars = names) {
     api.spill = api.step(tinySpill({ n: 34, at: (i) => [SEL[0] - 0.28 + 0.6 * hash(i, 41), 0.84, SEL[1] + 0.25 + 0.2 * hash(i, 42)], t0: W(29) + 0.04, spread: 1.7, up: 1.5, dir: [0.1, 0.55], seed: 11, s: 1.1 }));
     api.step(burst({ at: [SEL[0], 0.1, SEL[1] + 0.5], t0: W(29) + 0.44, n: 60, v: [0.6, 2.4], up: [0.8, 2.8], size: [0.008, 0.024], color: '#fff2da', stay: true, seed: 14, floor: 0.02 }));
     const md = tiny(2.3), mg = new THREE.Group(); mg.add(md); give(w, api, C.seller, mg, { hand: 'lift', rot: [0, 0, 0.45] }, (T0) => T0 >= W(68) - 0.4 && T0 < W(103), (T0) => { const f = sm(W(76) + 0.25, W(77) + 0.12, T0); mg.rotation.z = -1.5 * f; md.position.set(0, -0.1 * (1 - f) - 0.12 * f, 0); mg.position.y = 1.14 + 0.16 * sm(W(72), W(73) + 0.1, T0) * (1 - f); });
-    const sv = shovel(); give(w, api, C.seller, sv, { hand: 'push', rot: [0, 0, 0.2] }, (T0) => T0 >= W(197) - 0.05 && T0 < W(203)); const sv2 = shovel(); give(w, api, C.seller, sv2, { hand: 'pushL', rot: [0, 0, Math.PI + 0.55] }, (T0) => T0 >= W(207) - 0.25 && T0 < W(213) - 0.05);
+    const sv = shovel(); give(w, api, C.seller, sv, { hand: 'push', rot: [0, 0, 0.2] }, (T0) => T0 >= W(197) - 0.05 && T0 < W(200)); { const c = C.seller, s3 = shovel(); s3.position.set(0.3, 0.86, 0.09); s3.rotation.z = -0.5; c.group.add(s3); w.onUpdate((t) => { s3.visible = T(t) >= W(200) && T(t) < W(207) - 0.25; }); } const sv2 = shovel(); give(w, api, C.seller, sv2, { hand: 'pushL', rot: [0, 0, Math.PI + 0.55] }, (T0) => T0 >= W(207) - 0.25 && T0 < W(213) - 0.05);
   }
   { const fm = tiny(2.6); fm.position.set(LIE[0] + 0.1, 0.13, LIE[1] + 0.7); fm.rotation.set(0, 0.1, -1.5); w.scene.add(fm); api.flat = fm; api.steps.push((T0) => { fm.visible = T0 > W(103); }); }
   if (C.B) { const bk = bucket(); give(w, api, C.B, bk, { hand: 'hold', z: 0.16 }, (T0) => T0 >= W(103) && T0 < W(129) + 0.3); }
@@ -158,23 +158,23 @@ function bucket() { const g = new THREE.Group(), k = new Kit(); k.add(SD('#8f9aa
 /** Clods the screw throws up and back in a rooster tail; they fall into the pit. */
 function dirtJet({ on, n = 190, life = 0.95 }) {
   const m = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1, 0), blendDirt(), n), mx = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler(); m.frustumCulled = false; m.castShadow = true; m.name = 'dirtjet';
-  m.userData.step = (T, w) => { let any = false; for (let i = 0; i < n; i++) { const ph = hash(i, 1) + T / life, u = ph % 1, c = Math.floor(ph), born = T - u * life, k = on(born), t = u * life, h = (a) => hash(i + c * 7.13, a), o = RIG.clone().addScaledVector(RDIR, 1.5 + 1.7 * h(2)), vx = -1.0 + 2.2 * h(3), vy = 2.6 + 3.4 * h(4), vz = 0.5 + 2.4 * h(5) ** 2; const p = V(o.x + vx * t, o.y + vy * t - 4.9 * t * t, o.z + vz * t); let s = k * (0.018 + 0.06 * h(6) ** 2.2); if (p.y < pitY(p.x, p.z) - 0.02 || w.camera.position.distanceTo(p) < 0.7) s = 0; if (s > 0) any = true; e.set(t * 9 * h(7), t * 7, i); q.setFromEuler(e); mx.compose(p, q, V(s * 1.3, s, s)); m.setMatrixAt(i, mx); } m.visible = any; m.instanceMatrix.needsUpdate = true; };
+  m.userData.step = (T, w) => { let any = false; for (let i = 0; i < n; i++) { const ph = hash(i, 1) + T / life, u = ph % 1, c = Math.floor(ph), born = T - u * life, k = on(born), t = u * life, h = (a) => hash(i + c * 7.13, a), o = RIG.clone().addScaledVector(RDIR, 1.5 + 1.7 * h(2)), vx = -1.0 + 2.2 * h(3), vy = 2.6 + 3.4 * h(4), vz = 0.5 + 2.4 * h(5) ** 2; const p = V(o.x + vx * t, o.y + vy * t - 4.9 * t * t, o.z + vz * t); let s = k * (0.024 + 0.085 * h(6) ** 2.2); if (p.y < pitY(p.x, p.z) - 0.02 || w.camera.position.distanceTo(p) < 0.7) s = 0; if (s > 0) any = true; e.set(t * 9 * h(7), t * 7, i); q.setFromEuler(e); mx.compose(p, q, V(s * 1.3, s, s)); m.setMatrixAt(i, mx); } m.visible = any; m.instanceMatrix.needsUpdate = true; };
   return m;
 }
 function crackDecal() { const g = new THREE.Group(), mt = new THREE.MeshBasicMaterial({ color: '#3a3026', side: THREE.DoubleSide }); for (let b = 0; b < 7; b++) { let a = -1.1 + b * 0.42, x = 0, z = 0, wd = 0.05; const P = []; for (let i = 0; i < 6; i++) { const nx = x + Math.cos(a) * (0.28 + 0.2 * hash(b, i)), nz = z + Math.sin(a) * (0.28 + 0.2 * hash(b, i)), L = Math.hypot(nx - x, nz - z), s = new THREE.Mesh(new THREE.PlaneGeometry(L + 0.03, wd).rotateX(-Math.PI / 2), mt); s.position.set((x + nx) / 2, 0, (z + nz) / 2); s.rotation.y = -Math.atan2(nz - z, nx - x); g.add(s); x = nx; z = nz; a += (hash(b, i + 9) - 0.5) * 1.3; wd *= 0.78; P.push(s); } } return g; }
 
 // ================================================================ the camera route
 const TH = [MAP.rack[0], MAP.rack[1]];
-const K0 = K([-5.0, -0.2, 9.9], [-6.0, -0.98, 4.6], 58);
+const K0 = K([-5.6, -1.0, 7.35], [-6.35, -0.85, 4.6], 62);
 const X = {
   1: K([8.9, 3.4, 13.4], [8.5, 1.3, 6.4], 56), 2: KH([9.5, 1.55, 9.6], [SEL[0], HEAD, SEL[1]], 0.42, 52), 3: KH([8.0, 1.6, 9.5], [SEL[0], HEAD, SEL[1]], 0.43, 54), 4: K([-5.2, 1.0, 11.6], [-5.0, -0.2, 6.2], 60),
   5: K([10.6, 4.2, 14.2], [8.4, 1.0, 6.4], 56), 6: KH([8.3, 1.55, 9.7], [SEL[0], HEAD, SEL[1]], 0.43, 52), 7: K([6.35, 1.3, 8.25], [6.5, 1.22, 6.6], 52), 8: K([-4.5, -0.35, 7.6], [-3.6, -1.1, 4.4], 54),
-  9: K([-9.5, 6.5, 20], [-6, 7, 0], 60), 10: K([8.5, 14, 17], [13.6, 1.0, 8.6], 56), 11: K([14.7, 1.9, 14.4], [13.3, 1.55, 8.4], 57), 12: K([18.6, 1.7, 9.4], [19.8, 1.25, 3.6], 54), 13: K([12.1, 1.75, 12.2], [12.5, 1.1, 6.0], 58),
+  9: K([-9.5, 6.5, 20], [-6, 7, 0], 60), 10: K([7.0, 17, 15.5], [11.5, 6.0, 7.0], 56), 11: K([14.7, 1.9, 14.4], [13.3, 1.55, 8.4], 57), 12: K([18.6, 1.7, 9.4], [19.8, 1.25, 3.6], 54), 13: K([12.1, 1.75, 12.2], [12.5, 1.1, 6.0], 58),
 };
 const NEAR = ['eng', 'seller', 'boy', 'A', 'B', 'C', 't1', 't2', 't3', 't4'], FEW = ['eng', 'seller', 'boy', 'A', 'B', 'C'];
 const beat = (light, names, keys, st, stars) => (s) => { const w = world(s, light, names, stars); if (s.word === 103) play1934(w, s); cam(w, s, keys(s)); story(w, s, st(w.api, w)); return w; };
 
-const b1 = beat({ at: [-1, 4], r: 17 }, NEAR, (s) => [[0, K0], [0.75, K([-5.35, -0.15, 9.6], [-6.02, -0.95, 4.5], 58), 'linear'], [W(5) + 0.1, K([-5.8, 0.0, 9.5], [-6.0, -0.8, 4.2], 59)], [W(9), K([-8.0, 3.4, 14.5], [-0.4, 8.2, 0], 62)], [W(12) + 0.05, K([-3.6, 11.5, 29], [1.4, 14.0, 0], 62)], [W(17), K([5.4, 14.5, 25], [2.6, 12.5, 0], 60)], [W(20), K([8.6, 9.5, 19.5], [3.6, 2.6, 7.6], 58)], [W(22) + 0.05, K([8.4, 5.6, 17.4], [4.6, 1.0, 9.6], 56)], [s.to, X[1]]],
+const b1 = beat({ at: [-1, 4], r: 17 }, NEAR, (s) => [[0, K0], [0.62, K([-4.75, -0.55, 8.7], [-6.0, -0.95, 4.5], 60)], [W(5) + 0.05, K([-5.7, 0.0, 9.6], [-6.0, -0.8, 4.2], 59)], [W(9), K([-8.0, 3.4, 14.5], [-0.4, 8.2, 0], 62)], [W(12) + 0.05, K([-3.6, 11.5, 29], [1.4, 14.0, 0], 62)], [W(17), K([5.4, 14.5, 25], [2.6, 12.5, 0], 60)], [W(20), K([8.6, 9.5, 19.5], [3.6, 2.6, 7.6], 58)], [W(22) + 0.05, K([8.4, 5.6, 17.4], [4.6, 1.0, 9.6], 56)], [s.to, X[1]]],
   (api) => ({ keys: [9, 12, 17, 22], focus: [{ name: 'engineer drilling', obj: () => api.C.eng.mesh, words: [0], dt: 0.2, minArea: 0.03 }, { name: 'tower', obj: () => api.tower, words: [12], minArea: 0.12 }], asserts: [{ name: 'drill runs from frame 0', fn: (T) => T > 6 || DRILLING(T) === 1 }] }), ['eng']);
 const b2 = beat({ at: [8.5, 6.5], r: 8 }, FEW, (s) => [[s.from, X[1]], [W(25), KH([9.0, 1.75, 10.4], [SEL[0], HEAD, SEL[1]], 0.42, 54)], [W(28), KH([8.7, 1.6, 9.7], [SEL[0], HEAD, SEL[1]], 0.42, 52)], [W(29) + 0.38, K([8.9, 1.35, 9.9], [8.5, 0.72, 6.6], 54), 'out'], [W(33), K([9.1, 1.3, 9.8], [8.6, 0.68, 6.7], 54), 'linear'], [W(35) + 0.02, K([9.5, 1.15, 9.3], [8.72, 0.7, 6.6], 54)], [s.to, X[2]]],
   (api) => ({ keys: [28, 29, 35], focus: [{ name: 'seller', obj: () => api.C.seller.mesh, words: [25, 28], minArea: 0.08 }] }));
@@ -205,7 +205,7 @@ const b8 = beat({ at: [-3, 7], r: 11, y: -0.5 }, FEW, (s) => [[s.from, X[7]], [W
   (api) => ({ keys: [106, 113, 116, 122], focus: [{ name: 'engineer', obj: () => api.C.eng.mesh, words: [107, 110], minArea: 0.05 }, { name: 'crewman with the bucket', obj: () => api.C.B.mesh, words: [121], minArea: 0.05 }] }));
 const b9 = beat({ at: [-1, 4], r: 17 }, NEAR, (s) => [[s.from, X[8]], [W(128) + 0.1, K([-3.1, -0.8, 6.9], [-2.65, -1.42, 3.5], 50)], [W(130) + 0.1, K([-2.85, -0.95, 6.2], [-2.6, -1.4, 3.5], 50)], [W(134) + 0.02, K([-6.0, 0.7, 9.6], [-3.3, -0.6, 2.4], 57)], [W(136), K([-7.2, 2.8, 14.5], [-1.4, 4.4, 0], 60)], [W(138) + 0.05, K([-5.6, 9.5, 28.5], [0.9, 13.0, 0], 62)], [W(141) + 0.1, K([-3.4, 11.4, 29.5], [1.2, 13.8, 0], 61)], [s.to, X[9]]],
   (api) => ({ keys: [130, 134, 138, 141], focus: [{ name: 'hole', obj: () => api.hole, words: [128], dt: 0, minArea: 0.012 }, { name: 'tower', obj: () => api.tower, words: [138, 140], minArea: 0.12 }], asserts: [{ name: 'tower is back up after "up"', fn: (T) => T < W(141) + 0.4 || lean(T) < 0.1 }] }), []);
-const b10 = beat({ at: [-6, 4], r: 18 }, [...NEAR, 'A2', 'waiter'], (s) => [[s.from, X[9]], [W(146), K([-12.2, 3.0, 14.4], [-12.75, 2.1, 5.9], 58)], [W(149) + 0.06, K([-13.0, 2.7, 13.9], [-12.85, 2.05, 5.9], 58)], [W(152) + 0.1, K([-12.4, 2.5, 13.8], [-12.7, 1.7, 6.4], 58)], [W(155) + 0.05, K([-2.6, 21.5, 15.5], [1.6, 23.5, 2], 58)], [W(157), K([1.0, 25.5, 11.6], [2.25, 24.75, 3.2], 56)], [W(159) + 0.1, K([1.8, 25.3, 10.6], [2.4, 24.75, 3.2], 54)], [s.to, X[10]]],
+const b10 = beat({ at: [-6, 4], r: 18 }, [...NEAR, 'A2', 'waiter'], (s) => [[s.from, X[9]], [W(146), K([-12.2, 3.0, 14.4], [-12.75, 2.1, 5.9], 58)], [W(149) + 0.06, K([-13.0, 2.7, 13.9], [-12.85, 2.05, 5.9], 58)], [W(152) + 0.1, K([-12.4, 2.5, 13.8], [-12.7, 1.7, 6.4], 58)], [W(155) + 0.05, K([-2.6, 21.5, 15.5], [1.6, 23.5, 2], 58)], [W(157), K([1.0, 25.5, 11.6], [2.0, 24.75, 3.2], 56)], [W(159) + 0.1, K([1.7, 25.3, 10.6], [2.15, 24.75, 3.2], 54)], [W(160) + 0.02, K([1.9, 25.3, 10.4], [2.15, 24.75, 3.2], 54), 'linear'], [s.to, X[10]]],
   (api) => ({ keys: [146, 149, 155, 157, 159], focus: [{ name: '70 TONS sign', obj: () => api.sign70, words: [149, 150], minArea: 0.03 }, { name: 'ruler', obj: () => api.ruler, words: [159], minArea: 0.03 }, { name: 'strong man', obj: () => api.C.B.mesh, words: [149], minArea: 0.02 }] }), ['A2', 'B', 'A', 'C']);
 const b11 = beat({ at: [14.6, 8], r: 8 }, ['eng', 'waiter', 'seller'], (s) => [[s.from, X[10]], [W(164) + 0.12, K([14.2, 1.9, 14.1], [14.44, 1.0, 8.6], 53)], [W(166), K([14.4, 1.75, 14.0], [14.44, 0.95, 8.6], 53), 'linear'], [W(167) + 0.1, K([15.2, 1.1, 13.8], [14.44, 0.8, 8.6], 53)], [W(170), K([15.0, 1.08, 13.75], [14.44, 0.8, 8.6], 53), 'linear'], [W(172), K([13.7, 1.0, 13.8], [14.42, 0.78, 8.6], 53)], [W(174), K([13.9, 1.0, 13.7], [14.42, 0.78, 8.6], 53), 'linear'], [W(175) + 0.12, K([14.4, 1.75, 14.0], [14.44, 0.95, 8.6], 53)], [s.to, X[11]]],
   (api) => ({ keys: [164, 167, 172, 175], focus: [{ name: 'table', obj: () => api.table, words: [164, 167, 172, 175], minArea: 0.06 }, { name: 'waiter', obj: () => api.C.waiter.mesh, words: [164], minArea: 0.04 }] }));
