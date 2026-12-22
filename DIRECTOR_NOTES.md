@@ -215,3 +215,8 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **An effect must not give the word away:** the split in the ice showed before "cracks"; keep one whole shell until the word.
 - **GLSL names must not start with `gl_`:** the material silently draws nothing.
 - **Push next time:** an ending that returns to frame 0, and a longer look at the payoff.
+
+## Channel rebrand (22 Dec 2026)
+- **Chosen by the user:** the name "Story Not Heard" (their own idea) and the listening-book logo (number 4 of six). Files in `brand/`.
+- **Rejected:** a flaming-hair mascot ("we dont have a channel mascot"), a burning light bulb with the name "Mad But Brilliant", a speech bubble with a keyhole.
+- **Learned:** for taste decisions show several clearly different pictures side by side with numbers. Rounds of single designs and long name lists took much longer.
