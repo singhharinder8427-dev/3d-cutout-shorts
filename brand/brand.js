@@ -15,18 +15,17 @@ function flame(x, cx, y, w, h) {
   };
   P(1, '#f4391c', w * 0.085); P(0.76, '#ff8a1e'); P(0.48, '#ffd93b');
 }
-/** The logo: a light bulb (brilliant) with a fire inside (mad). (X, Y) = glass centre, r = glass radius. */
-function bulb(x, X, Y, r) {
+/** The logo: a speech bubble (story) locked behind a keyhole (not heard), with a volcano erupting inside. (X, Y) = bubble centre, r = half width. */
+function bubble(x, X, Y, r) {
   x.save(); x.translate(X, Y); x.scale(r, r); x.lineCap = x.lineJoin = 'round'; x.strokeStyle = INK;
-  const glass = () => { x.beginPath(); x.moveTo(-0.4, 1.2); x.bezierCurveTo(-0.42, 0.92, -0.98, 0.7, -1, 0); x.arc(0, 0, 1, Math.PI, 0); x.bezierCurveTo(0.98, 0.7, 0.42, 0.92, 0.4, 1.2); x.closePath(); };
-  // screw base
-  x.lineWidth = 0.2; x.beginPath(); x.roundRect(-0.18, 1.8, 0.36, 0.14, 0.07); x.stroke(); x.fillStyle = INK; x.fill();
-  for (const [y, w, c] of [[1.3, 0.43, '#eef3fb'], [1.58, 0.36, '#b9c6da']]) { x.beginPath(); x.roundRect(-w, y, 2 * w, 0.24, 0.1); x.stroke(); x.fillStyle = c; x.fill(); }
-  glass(); x.lineWidth = 0.26; x.stroke();
-  const g = x.createRadialGradient(0, 0.25, 0.1, 0, 0.1, 1.15); g.addColorStop(0, '#fff3b0'); g.addColorStop(0.55, '#ffe05a'); g.addColorStop(1, '#ffc21f'); x.fillStyle = g; x.fill();
-  x.save(); glass(); x.clip(); x.strokeStyle = 'rgba(190,90,0,.28)'; x.lineWidth = 0.2; x.beginPath(); x.arc(-0.1, -0.1, 1.02, -0.5, 1.2); x.stroke(); x.restore();
-  x.restore(); flame(x, X, Y + r * 0.9, r * 1.1, r * 1.44);
-  x.save(); x.translate(X, Y); x.scale(r, r); x.lineCap = 'round'; x.strokeStyle = '#fff'; x.lineWidth = 0.13; x.beginPath(); x.arc(0, 0, 0.78, Math.PI * 1.08, Math.PI * 1.36); x.stroke(); x.beginPath(); x.arc(0, 0, 0.78, Math.PI * 1.45, Math.PI * 1.47); x.stroke(); x.restore();
+  const body = () => { x.beginPath(); x.moveTo(-0.52, 0.72); x.bezierCurveTo(-0.86, 0.66, -1, 0.42, -1, 0); x.bezierCurveTo(-1, -0.62, -0.72, -0.84, 0, -0.84); x.bezierCurveTo(0.72, -0.84, 1, -0.62, 1, 0); x.bezierCurveTo(1, 0.6, 0.72, 0.8, 0.06, 0.8);
+    x.quadraticCurveTo(-0.2, 1.12, -0.68, 1.2); x.quadraticCurveTo(-0.48, 1.0, -0.52, 0.72); x.closePath(); };
+  body(); x.lineWidth = 0.24; x.stroke(); const g = x.createLinearGradient(0, -0.9, 0, 1); g.addColorStop(0, '#ffe25e'); g.addColorStop(1, '#ffbe1f'); x.fillStyle = g; x.fill();
+  x.save(); body(); x.clip(); x.strokeStyle = 'rgba(200,90,0,.28)'; x.lineWidth = 0.2; x.beginPath(); x.moveTo(0.9, -0.5); x.bezierCurveTo(1.04, 0.5, 0.8, 0.79, 0.0, 0.79); x.quadraticCurveTo(-0.25, 1.12, -0.7, 1.2); x.stroke(); x.restore();
+  x.strokeStyle = '#fff'; x.lineWidth = 0.11; x.beginPath(); x.moveTo(-0.8, -0.16); x.bezierCurveTo(-0.77, -0.42, -0.66, -0.56, -0.46, -0.63); x.stroke(); x.beginPath(); x.moveTo(-0.27, -0.675); x.lineTo(-0.24, -0.68); x.stroke();
+  const key = () => { x.beginPath(); x.arc(0, -0.2, 0.37, Math.PI * 0.7, Math.PI * 0.3); x.lineTo(0.4, 0.55); x.quadraticCurveTo(0, 0.62, -0.4, 0.55); x.closePath(); };
+  key(); x.strokeStyle = INK; x.lineWidth = 0.17; x.stroke(); const n = x.createRadialGradient(0, 0.05, 0.05, 0, 0, 0.65); n.addColorStop(0, '#7a3fd0'); n.addColorStop(1, '#1b1250'); x.fillStyle = n; x.fill();
+  x.save(); key(); x.clip(); volcano(x, 0, 0.62, 0.00145, 2.5); x.restore(); x.restore();
 }
 function rays(x, cx, cy, r, a, b, n = 14) {
   x.fillStyle = a; x.fillRect(cx - r, cy - r, 2 * r, 2 * r); x.fillStyle = b;
@@ -34,8 +33,8 @@ function rays(x, cx, cy, r, a, b, n = 14) {
 }
 export function avatar(n = 1600) {
   const c = mk(n, n), x = c.getContext('2d'), k = n / 800; x.scale(k, k);
-  rays(x, 400, 322, 620, '#1f62e6', '#2f7bf5');
-  bulb(x, 400, 322, 222);
+  rays(x, 400, 375, 620, '#1f62e6', '#2f7bf5');
+  bubble(x, 400, 375, 268);
   return c;
 }
 function text(x, s, X, Y, size, col, { align = 'left', tilt = 0, line = 0.16, drop = 0.07 } = {}) {
@@ -44,18 +43,18 @@ function text(x, s, X, Y, size, col, { align = 'left', tilt = 0, line = 0.16, dr
 }
 /** Two-line wordmark, left edge X, top line baseline Y. */
 export function wordmark(x, X, Y, s) {
-  const w = text(x, 'MAD', X, Y, s * 1.12, '#ffffff');
-  x.save(); x.translate(X + w + s * 0.75, Y - s * 0.36); x.rotate(-0.09); x.fillStyle = '#e3262b'; x.strokeStyle = INK; x.lineWidth = s * 0.08;
-  x.beginPath(); x.roundRect(-s * 0.62, -s * 0.32, s * 1.24, s * 0.64, s * 0.12); x.stroke(); x.fill(); x.fillStyle = '#fff'; x.font = `900 ${s * 0.5}px MB`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('BUT', 0, s * 0.03); x.restore();
-  text(x, 'BRILLIANT', X, Y + s * 1.02, s, '#ffd23f');
+  const w = text(x, 'STORY', X, Y, s * 1.04, '#ffffff');
+  x.save(); x.translate(X + w + s * 0.72, Y - s * 0.36); x.rotate(-0.09); x.fillStyle = '#e3262b'; x.strokeStyle = INK; x.lineWidth = s * 0.08;
+  x.beginPath(); x.roundRect(-s * 0.62, -s * 0.34, s * 1.24, s * 0.68, s * 0.12); x.stroke(); x.fill(); x.fillStyle = '#fff'; x.font = `900 ${s * 0.47}px MB`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('NOT', 0, s * 0.03); x.restore();
+  text(x, 'HEARD', X, Y + s * 1.13, s * 1.3, '#ffd23f');
 }
 const layer = (x, col, pts, blur = 26) => { x.save(); x.shadowColor = 'rgba(20,12,50,.45)'; x.shadowBlur = blur; x.shadowOffsetY = -6; x.fillStyle = col; x.beginPath(); x.moveTo(-60, 1500); pts.forEach((p, i) => { if (!i) x.lineTo(...p); else { const q = pts[i - 1], m = (q[0] + p[0]) / 2; x.bezierCurveTo(m, q[1], m, p[1], ...p); } }); x.lineTo(2620, 1500); x.closePath(); x.fill(); x.restore(); };
 function cloud(x, X, Y, s) { x.save(); x.shadowColor = 'rgba(20,20,80,.35)'; x.shadowBlur = 24; x.shadowOffsetY = 10; x.fillStyle = '#fff'; x.beginPath(); for (const [a, b, r] of [[-90, 0, 46], [-35, -34, 62], [38, -24, 54], [95, 4, 40], [0, 8, 50]]) { x.moveTo(X + (a + r) * s, Y + b * s); x.arc(X + a * s, Y + b * s, r * s, 0, 7); } x.fill(); x.restore(); }
 function paper(x, f) { x.save(); x.shadowColor = 'rgba(20,12,50,.45)'; x.shadowBlur = 20; x.shadowOffsetX = 8; x.shadowOffsetY = 4; x.lineJoin = 'round'; f(); x.restore(); }
-function volcano(x, X, Y, s) {
+function volcano(x, X, Y, s, big = 1) {
   paper(x, () => { x.fillStyle = '#6a4a78'; x.beginPath(); x.moveTo(X - 300 * s, Y); x.quadraticCurveTo(X - 110 * s, Y - 90 * s, X - 62 * s, Y - 290 * s); x.lineTo(X + 62 * s, Y - 290 * s); x.quadraticCurveTo(X + 110 * s, Y - 90 * s, X + 300 * s, Y); x.fill(); });
   x.fillStyle = '#ff6a1a'; x.beginPath(); x.moveTo(X - 62 * s, Y - 290 * s); x.lineTo(X + 62 * s, Y - 290 * s); x.lineTo(X + 78 * s, Y - 205 * s); x.quadraticCurveTo(X + 50 * s, Y - 150 * s, X + 36 * s, Y - 215 * s); x.quadraticCurveTo(X + 16 * s, Y - 50 * s, X - 8 * s, Y - 205 * s); x.quadraticCurveTo(X - 40 * s, Y - 120 * s, X - 74 * s, Y - 215 * s); x.fill();
-  flame(x, X, Y - 282 * s, 120 * s, 150 * s);
+  flame(x, X, Y - 282 * s, 120 * s * big, 150 * s * big);
 }
 function tower(x, X, Y, s) {
   x.save(); x.translate(X, Y); x.rotate(0.1); x.scale(s, s);
@@ -96,10 +95,10 @@ export function banner() {
   jetTank(x, 1910, 925, 0.72);
   layer(x, '#f7b267', [[-60, 965], [600, 940], [1280, 960], [1900, 935], [2620, 965]]);
   // logo and name: everything important sits in the phone-safe box x 507-2053, y 508-931
-  bulb(x, 700, 662, 121);
+  bubble(x, 705, 700, 150);
   layer(x, '#d9703c', [[-60, 1310], [700, 1240], [1700, 1270], [2620, 1310]]);
-  wordmark(x, 925, 680, 148);
-  text(x, 'Crazy plans. True stories.', 930, 906, 50, '#fff', { line: 0.22, drop: 0.04 });
+  wordmark(x, 960, 658, 142);
+  text(x, 'True stories you missed.', 965, 901, 50, '#fff', { line: 0.22, drop: 0.04 });
   return c;
 }
 export function watermark() { const c = mk(150, 150), x = c.getContext('2d'); x.beginPath(); x.arc(75, 75, 75, 0, 7); x.clip(); x.drawImage(avatar(600), 0, 0, 150, 150); return c; }
@@ -108,9 +107,9 @@ export const small = (n) => { const c = mk(n, n), x = c.getContext('2d'); x.imag
 export function preview() {
   const c = mk(1080, 1180), x = c.getContext('2d'); x.fillStyle = '#0f0f0f'; x.fillRect(0, 0, 1080, 1180);
   x.save(); x.beginPath(); x.roundRect(48, 60, 984, 269, 24); x.clip(); x.drawImage(banner(), 507, 508, 1546, 423, 48, 60, 984, 269); x.restore();
-  x.drawImage(small(230), 48, 375); x.fillStyle = '#f1f1f1'; x.font = '700 66px Inter'; x.fillText('Mad But Brilliant', 312, 450);
-  x.font = '600 34px Inter'; x.fillText('@madbutbrilliant', 314, 512); x.fillStyle = '#aaa'; x.font = '400 34px Inter'; x.fillText('40 subscribers', 314, 568);
-  x.fillText('Crazy plans that sounded insane… and worked.', 48, 680); x.fillText('True stories, told in 60 seconds.', 48, 728);
+  x.drawImage(small(230), 48, 375); x.fillStyle = '#f1f1f1'; x.font = '700 66px Inter'; x.fillText('Story Not Heard', 312, 450);
+  x.font = '600 34px Inter'; x.fillText('@storynotheard', 314, 512); x.fillStyle = '#aaa'; x.font = '400 34px Inter'; x.fillText('40 subscribers', 314, 568);
+  x.fillText('True stories you missed. Strange plans, odd', 48, 680); x.fillText('places and clever people, in about 60 seconds.', 48, 728);
   x.fillStyle = '#f1f1f1'; x.font = '600 34px Inter'; x.fillText('In the Shorts feed and comments', 48, 850); x.drawImage(small(96), 48, 890); x.drawImage(small(56), 48, 1020);
-  x.font = '600 36px Inter'; x.fillText('@madbutbrilliant', 168, 950); x.font = '500 27px Inter'; x.fillStyle = '#aaa'; x.fillText('@madbutbrilliant  ·  Would you have driven it that close?', 124, 1058); return c;
+  x.font = '600 36px Inter'; x.fillText('@storynotheard', 168, 950); x.font = '500 27px Inter'; x.fillStyle = '#aaa'; x.fillText('@storynotheard  ·  Would you have driven it that close?', 124, 1058); return c;
 }
