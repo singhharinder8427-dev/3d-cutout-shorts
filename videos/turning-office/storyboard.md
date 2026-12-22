@@ -73,7 +73,7 @@ One narrow side is blank brick with an old painted advert: a giant ear and **WE'
 ## Checks planned before the board
 - **Opening (§8):** stills at 0, 1, 2, 3 and 4 s: mug and turning building; architect waving; corner overhead; whole block turning; crooked block and ball.
 - **Lip sync:** boss only, words 35-44 and 89-94. Everyone else may shout or laugh, but never mouths the narrator's words.
-- **Feelings (§13):** name each visible face in every still. Faces needed: `scream` and `cry` (the Jet Tank Short plans them too: check `main` first so they are built once).
+- **Feelings (§13):** name each visible face in every still. The kit has `scream` and `cry` since 22 Dec 2026 (built for Empty Crossroads); check them at close range before the last beat relies on them.
 - **Joins:** building position, ball, banner, trees, stains and sign run on film time, so nothing pops between beats.
 - **Contacts:** pole on roller, hands on levers, boss's soles on the ball, hand on the cable, bowl in both hands, rollers turning at the building's real speed.
 - **Stillness:** the coffee macro is measured: no change in the cup's surface while the reflection moves.
