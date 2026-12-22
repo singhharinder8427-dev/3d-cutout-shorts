@@ -148,6 +148,7 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **QA in three jobs side by side** (`RENDER_PORT=...`, `--beats`) takes about 50 s for the whole film.
 - **One shadow area for the whole film** (`lightAt(w, [3, 1], 25)` in every beat): a shadow camera fitted to each beat makes distant shadows appear and vanish at the joins. At 4096 px it stays sharp enough close up.
 - **Render a draft first** (`--blur off --crf 22`, about 7 minutes for 71 s): it showed six motion problems before the 25-minute final render.
+- **Measure turns frame by frame:** `render-sw.mjs --qa --step 0.0334`, then read `cam.peakAng` and `cam.peakSpeed` in `out/qa_raw.json`. Over 400 degrees or 70 metres a second reads as a cut; the usual 0.1 s step hides it.
 - **The story's big move must happen while the camera is still:** the tower first tipped back during the camera's travel and nobody would have seen it.
 - **Kit fixes (audit only, pictures unchanged):** props in a hidden group no longer count as covering a face; small people (`group.scale`) and people lying down (`card.bodyPoint`) are measured at their real size.
 
@@ -214,3 +215,8 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **An effect must not give the word away:** the split in the ice showed before "cracks"; keep one whole shell until the word.
 - **GLSL names must not start with `gl_`:** the material silently draws nothing.
 - **Push next time:** an ending that returns to frame 0, and a longer look at the payoff.
+
+## Channel rebrand (22 Dec 2026)
+- **Chosen by the user:** the name "Story Not Heard" (their own idea) and the listening-book logo (number 4 of six). Files in `brand/`.
+- **Rejected:** a flaming-hair mascot ("we dont have a channel mascot"), a burning light bulb with the name "Mad But Brilliant", a speech bubble with a keyhole.
+- **Learned:** for taste decisions show several clearly different pictures side by side with numbers. Rounds of single designs and long name lists took much longer.
