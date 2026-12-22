@@ -327,7 +327,13 @@ function drawHair(ctx, cfg, singed) {
     return;
   }
   const hc = cfg.hairColor || PALETTE.hair;
-  if (cfg.hair === 'spiky') {
+  if (cfg.hair === 'quiff') {         // a tall swept-up golden quiff; marks.hair 'none' leaves it to a prop (blown back, combed)
+    ctx.beginPath(); ctx.moveTo(CX - R * 0.9, CY - R * 0.34); ctx.bezierCurveTo(CX - R * 1.12, CY - R * 1.0, CX - R * 0.7, CY - R * 1.5, CX - R * 0.1, CY - R * 1.62);
+    ctx.bezierCurveTo(CX + R * 0.6, CY - R * 1.95, CX + R * 1.2, CY - R * 1.5, CX + R * 0.86, CY - R * 1.12); ctx.bezierCurveTo(CX + R * 1.02, CY - R * 0.9, CX + R * 0.96, CY - R * 0.6, CX + R * 0.88, CY - R * 0.36);
+    ctx.quadraticCurveTo(CX + R * 0.5, CY - R * 0.74, CX, CY - R * 0.66); ctx.quadraticCurveTo(CX - R * 0.5, CY - R * 0.7, CX - R * 0.9, CY - R * 0.34); ctx.closePath(); inkFill(ctx, hc, 7);
+    for (const [a, b, c, d, e2, f] of [[-0.62, -0.74, -0.5, -1.3, 0.2, -1.42], [-0.2, -0.78, 0.0, -1.2, 0.62, -1.36], [0.3, -0.8, 0.45, -1.0, 0.8, -1.08]]) { ctx.beginPath(); ctx.moveTo(CX + R * a, CY + R * b); ctx.quadraticCurveTo(CX + R * c, CY + R * d, CX + R * e2, CY + R * f); stroke(ctx, 6, 'rgba(90,50,10,0.55)'); }
+    ctx.beginPath(); ctx.moveTo(CX - R * 0.3, CY - R * 1.42); ctx.quadraticCurveTo(CX + R * 0.2, CY - R * 1.62, CX + R * 0.62, CY - R * 1.52); stroke(ctx, 9, 'rgba(255,255,255,0.6)');
+  } else if (cfg.hair === 'spiky') {
     ctx.beginPath(); ctx.moveTo(CX - R * 0.92, CY - R * 0.3);
     for (let i = 0; i <= 9; i++) { const a = Math.PI * (1.06 + (i / 9) * 0.88), rr = i % 2 ? R * 1.02 : R * 1.38; ctx.lineTo(CX + Math.cos(a) * rr, CY + Math.sin(a) * rr); }
     ctx.lineTo(CX + R * 0.92, CY - R * 0.3); ctx.quadraticCurveTo(CX, CY - R * 0.62, CX - R * 0.92, CY - R * 0.3); ctx.closePath(); inkFill(ctx, hc, 6);
@@ -372,6 +378,16 @@ function drawHat(ctx, cfg) {
   }
 }
 
+/** marks.soot 2: the whole face and body black with soot, so only the white eyes and teeth show. */
+function drawBlack(ctx) {
+  for (const path of [() => bodyPath(ctx), () => headPath(ctx)]) { ctx.save(); path(); ctx.clip(); ctx.fillStyle = 'rgba(34,30,36,0.86)'; ctx.fillRect(0, 0, CARD_W, CARD_H); ctx.restore(); }
+  ctx.save(); headPath(ctx); ctx.clip(); ctx.fillStyle = 'rgba(120,110,116,0.3)'; for (const [x, y, r] of [[-0.45, -0.2, 0.3], [0.5, 0.35, 0.24], [-0.1, 0.7, 0.3]]) { ctx.beginPath(); ctx.ellipse(CX + R * x, CY + R * y, R * r * 1.3, R * r, 0.5, 0, Math.PI * 2); ctx.fill(); } ctx.restore();
+}
+/** marks.coffee: brown splashes over the face and chest with drips. */
+function drawCoffee(ctx) {
+  ctx.fillStyle = '#6b3d1c';
+  for (const [clip, list] of [[() => headPath(ctx), [[-0.5, -0.32, 0.24], [0.42, -0.42, 0.2], [0.62, 0.2, 0.17], [-0.62, 0.34, 0.2], [0.05, 0.78, 0.18]]], [() => bodyPath(ctx), [[-0.2, 1.1, 0.24], [0.24, 1.35, 0.18], [-0.05, 1.7, 0.13]]]]) { ctx.save(); clip(); ctx.clip(); for (const [x, y, r] of list) { ctx.beginPath(); ctx.ellipse(CX + R * x, CY + R * y, R * r * 1.2, R * r * 0.85, 0.3, 0, Math.PI * 2); ctx.fill(); ctx.beginPath(); ctx.roundRect(CX + R * x - 7, CY + R * y, 14, R * r * 2.1, 7); ctx.fill(); } ctx.restore(); }
+}
 function drawSoot(ctx) {
   ctx.save(); headPath(ctx); ctx.clip();
   for (const [x, y, r] of [[CX - R * 0.55, CY + R * 0.25, R * 0.26], [CX + R * 0.45, CY - R * 0.48, R * 0.22], [CX + R * 0.6, CY + R * 0.5, R * 0.16]]) {
@@ -560,7 +576,8 @@ export function drawCard(ctx, cfg, pose = 'stand', expr = 'neutral', marks = {},
     for (const s of [-1, 1]) { ctx.beginPath(); ctx.ellipse(fx + s * R * 0.48, CY + R * 0.28, R * 0.13, R * 0.08, 0, 0, Math.PI * 2); ctx.fill(); }
     ctx.globalAlpha = 1;
   }
-  if (marks.soot) drawSoot(ctx);
+  if (marks.soot === 2) { drawBlack(ctx); SKIN = '#3e3333'; /* eyelids match the soot */ } else if (marks.soot) drawSoot(ctx);
+  if (marks.coffee) drawCoffee(ctx);
   drawEyes(ctx, e.eyes, fx, ey, turn);
   drawBrows(ctx, e, fx, ey, cfg);
   if (cfg.glasses) drawGlasses(ctx, cfg.glasses, fx, ey);
@@ -572,7 +589,7 @@ export function drawCard(ctx, cfg, pose = 'stand', expr = 'neutral', marks = {},
   if (e.dazed) {                       // little dizzy swirl beside the head
     ctx.beginPath(); for (let i = 0; i < 40; i++) { const t = i / 39, an = t * Math.PI * 4, rr = 4 + t * 18; const x = CX + R * 0.88 + Math.cos(an) * rr, y = CY - R * 0.9 + Math.sin(an) * rr * 0.6; i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); } stroke(ctx, 4);
   }
-  if (cfg.hair !== 'part' || marks.singed) drawHair(ctx, cfg, marks.singed);
+  if ((cfg.hair !== 'part' || marks.singed) && marks.hair !== 'none') drawHair(ctx, cfg, marks.singed);
   if (!marks.singed) { drawHat(ctx, cfg); if (TALL_HATS.includes(cfg.hat)) drawTallHat(ctx, cfg); }
   if (a.over && !cfg.articulated) for (const [h, s] of [[a.L[2], -1], [r[2], 1]]) {        // palms over the cheeks, fingers up the face
     ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(h[0], h[1], 17, 0, Math.PI * 2); ctx.fill();
@@ -642,7 +659,7 @@ function normalFromAlpha(alpha, w, h, radius = LIT.card.dome, strength = LIT.car
 // ---------------------------------------------------------------- textures (cached)
 const texCache = new Map();
 export function cardTextures(cfg, pose, expr, marks = {}) {
-  const key = `${cfg.id}|${pose}|${expr}|${marks.soot ? 1 : 0}${marks.singed ? 1 : 0}${marks.sweat || 0}${marks.flush || 0}${marks.tears ? 't' + marks.tears : ''}|${marks.turn ?? cfg.turn ?? 0.4}|${cfg.articulated ? 'rig' : 'card'}`;
+  const key = `${cfg.id}|${pose}|${expr}|${marks.soot === 2 ? 2 : marks.soot ? 1 : 0}${marks.singed ? 1 : 0}${marks.coffee ? 'c' : ''}${marks.hair || ''}${marks.sweat || 0}${marks.flush || 0}${marks.tears ? 't' + marks.tears : ''}|${marks.turn ?? cfg.turn ?? 0.4}|${cfg.articulated ? 'rig' : 'card'}`;
   if (texCache.has(key)) return texCache.get(key);
   const c = document.createElement('canvas'); c.width = CARD_W; c.height = CARD_H;
   const ctx = c.getContext('2d', { willReadFrequently: true });

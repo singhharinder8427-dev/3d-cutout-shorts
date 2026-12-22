@@ -1,0 +1,7 @@
+# Approvals: Why Farmers Freeze Their Own Fruit
+
+- 22 Dec 2026, STOP 1: the user picked idea 1 (frozen fruit) from seven researched ideas. Script and title drafted, awaiting approval (STOP 2).
+- Not picked, still free to use: Rjukan's sun mirrors, the parmesan bank, avalanche cannons, Japan's pointing train drivers, the fake bus stop, Idaho's parachuted beavers.
+- 22 Dec 2026, STOP 2: the user sent the voice take in answer to the script question, taken as approval of the script (script.txt, 226 words, 16 lines) and the title. Use it word for word from now on.
+- 22 Dec 2026: the user sent the take twice, calling the second "the correct voice"; both files are byte-for-byte identical (76.56 s, matches the script). The user has been told. vo.wav = 30 pauses cut
+  (nothing louder than -37 dB removed), no speed-up, -15.6 LUFS, peak -1.2 dB: 68.3 s of speech, film about 69.3 s. Storyboard v1 written, awaiting approval (STOP 3).

@@ -145,3 +145,13 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Shared debris:** `glass()` puts the same pieces in six beats, so nothing appears or vanishes.
 - **Seen only in motion:** a one-second hold in the opening, a flat laugh, a "scan" that did not scan, and an ending that left the joke too early.
 - **Fast runs past repeating objects** (the fence) show ghost copies at standard blur: render those stretches with `--blur best`.
+
+## Jet tank build notes (22 Dec 2026)
+- **Fire that reads as real:** one camera-facing sheet with a noise shader (`wellFire` in `videos/jet-tank/base.js`): narrow at the pipe, ragged and sooty at the top, with
+  controls for `lift`, `tear` and `bend`, so a blast can rip it off. Reuse it for any big fire. Smoke is `smoke` there (solid billows sorted back to front, never soft dots).
+- **Look past the subject:** a far burning well lined up behind the pipe and made the fire look as if it had never gone out. Check what stands behind the subject at the story moment.
+- **Joins:** compare the last frame before and the first after every join side by side. Numbers alone missed six people popping in. A person visible at a join gets a
+  stand-in card in both beats (`smallWellMen`, `endPair`).
+- **Turns near 180 degrees go through the ground or the sky.** Split them: end the beat about half-way round and let the next beat finish the turn.
+- **Run checks in parallel:** three copies of the video folder (links to the same files, their own `out/`) on different ports measure all beats in about 30 seconds.
+- **Two chats, one kit:** the Crossroads chat built `cry` and `scream` on the same day. Fetch `main` before changing `kit/`, and keep the version a locked Short uses.
