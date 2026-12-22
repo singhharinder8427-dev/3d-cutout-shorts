@@ -20,6 +20,13 @@ Your first reply in a chat starts with three short lines before anything else:
 If you cannot list them, you have not read the files: go back to step 1.
 
 ## 3. The last Short
+**"Why Cars Keep Crashing at an Empty Crossroads"** (`videos/empty-crossroads/`, 22 Dec 2026): 59 s, 16 beats, one continuous camera over one flat
+crossroads (hubcap fence, pumpkin field, tractor, truck cab, bent road), rendered on the cloud (25 min + 7 min of corrected stretches). Music and effects added on request (`audio.json`).
+- **The user's verdict:** "Finished as it is" (22 Dec 2026), with music and sound effects, no changes asked for.
+- **What was new:** first Short under §12 and §13; the kit got `cry`, `scream`, `clutch` and `carry`; morning returns at the end so the last frame meets frame 0.
+- **What is still soft:** both cars are partly cropped for about half a second (1.5-2.1 s) as the camera climbs over the first crash.
+
+## 3-. The Short before it
 **"Why Iceland Hosed Down a Volcano"** (`videos/iceland-lava/`, 22 Dec 2026): 68 s, 14 beats, one continuous camera over one harbour town
 (lava wall, boats, stall, burning street, pumps, pipe over the crust, sea wall), rendered on the cloud (39 min + 17 min of corrected stretches).
 - **The user's verdict:** "a danger mind blowing master piece", "99.99 perfect" (22 Dec 2026), with music and sound effects, no changes asked for.
@@ -55,6 +62,9 @@ Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon
 - **§1–2 Consent and QA:** never render anything without the user's OK; full QA before showing anything.
 
 ## 5. Don't repeat (mistakes already made and flagged)
+- **Trusting passing QA numbers at the joins** (Empty Crossroads): every beat passed while a thumb, broken glass and a car popped in or out. Render the last
+  frame before and the first after every join and look at them. Turns above about 400 degrees per second read as cuts.
+- **Leaving the last joke too soon:** hold the final picture about 0.4 s after the last word before swinging back to frame 0.
 - **Eyeballing instead of measuring.** Camera teleports, a camera inside a tree, hooves under the ground and neon horses all slipped past looking.
 - **Editing shared props after beats are locked.** Make it a beat-local option (see `polder(w, { clear })`); the lock catches the rest.
 - **Static openings.** A posed first frame or a slow drift in the first 4 seconds (Cow Eyes and the Short before it).

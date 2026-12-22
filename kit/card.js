@@ -74,6 +74,8 @@ Object.assign(ARMS, {
   peek: { L: [[CX - 74, BODY_TOP + 78], [CX - 40, BODY_TOP + 10], [CX - 96, CY + R * 0.5]], R: [[CX + 74, BODY_TOP + 78], [CX + 40, BODY_TOP + 10], [CX + 96, CY + R * 0.5]], legs: 'knees' },
   // QA round (20 Dec 2026): both arms straight up past the head, open palms above it (lifting something overhead: a tank, a log)
   heave: { L: [[CX - 70, BODY_TOP + 64], [CX - 232, CY - 90], [CX - 150, CY - R - 110]], R: [[CX + 70, BODY_TOP + 64], [CX + 232, CY - 90], [CX + 150, CY - R - 110]], open: 'both' },
+  // hanging on to a rope or a pole beside the head with the left fist, the right hand free for a mug at chest height (Turning Office, 22 Dec 2026)
+  hang: { L: [[CX - 70, BODY_TOP + 64], [CX - 236, CY + 90], [CX - 222, CY - 40]], R: [[CX + 74, BODY_TOP + 80], [CX + 184, BODY_TOP + 146], [CX + 214, BODY_TOP + 56]] },
   // one open palm up above the head (balancing something on it), the other arm down
   balance: { L: [[CX - 74, BODY_TOP + 78], [CX - 134, BODY_TOP + 160], [CX - 112, BODY_TOP + 250]], R: [[CX + 70, BODY_TOP + 64], [CX + 232, CY - 90], [CX + 150, CY - R - 110]], open: true },
   // the point arm with a closed hand (holding a pointer stick, a torch, a flag) instead of a pointing finger
