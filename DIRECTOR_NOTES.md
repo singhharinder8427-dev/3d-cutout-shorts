@@ -138,3 +138,11 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
   2. The merchant's hat fire goes out by itself: he should pat it out with his hand, and smoke should rise from the hat afterwards.
 - **Added later the same day:** "make the character shout, cry, this way they look more alive rather than just side characters" (`STANDING_ORDERS.md` §13). In Iceland the crew
   and townspeople mostly held one worried or straining face; next time they shout, cry over the lost houses and argue.
+
+## Ice trucker build notes (22 Dec 2026)
+- **One world, one timeline, one camera list** (`videos/ice-trucker/motion.js`, `camera.js`): reuse for any story with moving vehicles. Camera keys take a frame (truck, person, world).
+- **Found only by numbers:** faces behind wing mirrors, a person standing still while the ice wave passed under them. **Found only in motion:** a camera that drifts past a face and back,
+  an effect whose landing happens off screen, dark hair vanishing against a dark cab. Give dark-haired people a lighter background.
+- **Passing through water works** when it goes through an open hole with clear edges and lasts under 0.3 s.
+- **No glowing eyes on ordinary people:** use `angry` with a flush, not `furious`.
+- **Push next time:** a stronger picture for "bends"; more people reacting in the background of the wide shots.

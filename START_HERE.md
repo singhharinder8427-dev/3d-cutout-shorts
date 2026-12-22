@@ -20,6 +20,14 @@ Your first reply in a chat starts with three short lines before anything else:
 If you cannot list them, you have not read the files: go back to step 1.
 
 ## 3. The last Short
+**"Why Ice Truckers Never Speed"** (`videos/ice-trucker/`, 22 Dec 2026): 70 s, 15 beats, one camera over one frozen road, with music and 81 sound effects.
+Rendered on the cloud (32 min + 8 min of corrected stretches). Made on the branch `claude/gallant-hamilton-11w32l`.
+- **The user's verdict:** not given yet. Record it here and in `DIRECTOR_NOTES.md`.
+- **What was new:** one timeline (`motion.js`: both trucks' real speeds and the ice wave) and one camera list for the whole film (`camera.js`, keys that ride with a truck),
+  so every beat builds the same world and nothing can pop at a join. Bending ice, three passes through water, crying and screaming faces, wordless voices in the sound library.
+- **What is still soft:** the sound was checked with numbers and speech recognition, not by ear; "bends" is subtler than the other ice shots.
+
+## 3a. The Short before it
 **"Why Iceland Hosed Down a Volcano"** (`videos/iceland-lava/`, 22 Dec 2026): 68 s, 14 beats, one continuous camera over one harbour town
 (lava wall, boats, stall, burning street, pumps, pipe over the crust, sea wall), rendered on the cloud (39 min + 17 min of corrected stretches).
 - **The user's verdict:** "a danger mind blowing master piece", "99.99 perfect" (22 Dec 2026), with music and sound effects, no changes asked for.
@@ -28,7 +36,7 @@ If you cannot list them, you have not read the files: go back to step 1.
 - **Sound:** the user asked for music and effects after seeing the finished video; first Short to use the audio engine (`audio.json`, score style, 79 cues).
 - **What is still soft:** the crew-on-the-pipe shot (39.4-42.5 s) moves little; the sound was checked with numbers and speech recognition, not by ear.
 
-## 3a. The Short before it
+## 3b. The one before that
 **"Why the Dutch Flooded Their Own Country"** (`videos/dutch-waterline/`, 20-21 Dec 2026): 58 s, 13 beats, one continuous camera over one
 Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon, boats, code-built horses), rendered on the cloud (28 min).
 - **The user's verdict:** "amazing", "this is what one camera carrying the story means": the camera angles, shots and details "on point".
@@ -38,7 +46,7 @@ Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon
 - **Method that worked (reuse it):** `node tools/qa.mjs` (Standing Orders §10) measures framing, camera clearance and speed, feet, brightness,
   empty frames and story assertions; `lock` freezes passing beats; `story(w, s, {...})` in `scene.js` declares key words, focus objects and assertions.
 
-## 3b. The one before that
+## 3c. Older
 **"Why Farmers Paint Eyes on Cow Butts"** (`videos/cow-eyes/`): the animals (lions especially) looked like dummies; the first ~4 s felt static.
 
 ## 4. The latest rules (newest first; full text in `STANDING_ORDERS.md`)
