@@ -100,7 +100,7 @@ if (has('anatomy')) {
   for (const [k, [lo, hi]] of Object.entries(RULES.anatomy)) { const ok = a[k] >= lo && a[k] <= hi; if (!ok) bad++; console.log(`${ok ? 'PASS' : 'FAIL'}  horse ${k} = ${a[k]}  (real horse ${lo}..${hi})`); }
   process.exit(bad ? 1 : 0);
 }
-const metrics = (beats) => { renderer(['--qa', '--beats', beats.join(','), '--step', arg('step', '0.1')]); return JSON.parse(fs.readFileSync(path.join(OUT, 'qa_raw.json'), 'utf8')); };
+const metrics = (beats) => { if (!beats.length) return []; renderer(['--qa', '--beats', beats.join(','), '--step', arg('step', '0.1')]); return JSON.parse(fs.readFileSync(path.join(OUT, 'qa_raw.json'), 'utf8')); };
 function report(data, allData) {
   const lines = ['# QA report (numbers, 20 Dec 2026)', '', `Rules: tools/qa.mjs RULES. Locked beats: ${Object.keys(lock.beats).join(', ') || 'none'}.`, ''];
   let nFail = 0; const byBeat = new Map(allData.map((m) => [m.beat, m]));
