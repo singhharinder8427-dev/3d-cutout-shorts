@@ -18,7 +18,7 @@ export const vis = (o, v) => { if (o.userData.vis === v) return; o.userData.vis 
 export const JT = W(107) + 0.1;
 /** Tank pose [x, z, yaw]. Jumps happen only while the lens looks the other way. */
 export function tankPose(T) {
-  if (T < W(88) + 0.35) return MAP.tank0;
+  if (T < W(88) - 0.08) return MAP.tank0;
   if (T < JT) return MAP.tank2;
   if (T < 39) return [lerp(19.0, 27, 1 - (1 - clamp01((T - JT - 0.1) / 1.6)) ** 2), 3.1, 0];
   const u = clamp01((T - (W(139) - 0.4)) / (W(149) - W(139) + 0.4)); return [lerp(29.6, MAP.tank4[0], u), MAP.tank4[1], MAP.tank4[2]];
@@ -35,6 +35,7 @@ export function dozerPose(T) {
 const mix3 = (a, b, k) => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k];
 const fold = (a) => Math.abs(2 * a - 1);   // folded coordinates tile without a seam
 const sandTex = () => colorTex('jt-sand', 1024, 1024, (u0, v0, x, y) => { const u = fold(u0), v = fold(v0); const n = fbm(u * 8, v * 8, 601, 4), w = fbm(u * 4, v * 4, 603, 3), rp = 0.5 + 0.5 * Math.sin((v * 26 + 2.4 * fbm(u * 8, v * 8, 605, 2)) * TAU); let c = mix3([190, 156, 118], [224, 194, 152], n); c = mix3(c, [160, 128, 96], 0.24 * Math.pow(rp, 5) * sm(0.35, 0.6, w)); c = mix3(c, [96, 66, 50], 0.5 * sm(0.6, 0.78, fbm(u * 6, v * 6, 607, 3))); if (hash(x, y) > 0.985) c = mix3(c, [90, 66, 52], 0.7); return c; });
+const duneTex = () => colorTex('jt-dune', 512, 512, (u0, v0) => { const u = fold(u0), v = fold(v0), n = fbm(u * 6, v * 6, 641, 4); return mix3(mix3([186, 152, 114], [226, 196, 154], n), [162, 128, 96], 0.35 * sm(0.55, 0.75, fbm(u * 4, v * 10, 643, 3))); });
 const sandN = () => normalTex('jt-sand-n', 512, (u0, v0) => { const u = fold(u0), v = fold(v0); return 0.55 * fbm(u * 16, v * 16, 611, 4) + 0.45 * (0.5 + 0.5 * Math.sin((v * 13 + 1.2 * fbm(u * 8, v * 8, 605, 2)) * TAU)); }, 5);
 const steelTex = () => colorTex('jt-steel', 256, 256, (u, v, x, y) => { const n = fbm(u * 6, v * 6, 621, 4), s = fbm(u * 30, v * 3, 623, 2); let k = 0.82 + 0.18 * n - 0.1 * sm(0.6, 0.8, s); let c = [255 * k, 255 * k, 255 * k]; c = mix3(c, [120, 84, 60], 0.45 * sm(0.66, 0.82, fbm(u * 9, v * 9, 625, 3))); return hash(x, y) > 0.99 ? mix3(c, [70, 60, 56], 0.6) : c; });
 const heatTex = () => colorTex('jt-heat', 256, 64, (u, v) => { const n = fbm(u * 5, v * 8, 631, 3); return mix3(mix3([150, 156, 168], [120, 84, 62], sm(0.25, 0.7, u + 0.2 * (n - 0.5))), [58, 44, 52], sm(0.7, 1, u + 0.2 * (n - 0.5))); });
@@ -156,7 +157,7 @@ export function desert(w, T0, { r = 12, at = [0, 0] } = {}) {
   const pall = cloudSprites(ring(30, 0, 460, 110, 210, 11), { opacity: 0.85, tint: '#4a4046' }), white = cloudSprites(ring(18, 0, 620, 70, 170, 31), { opacity: 0, tint: '#ffffff' }); s.add(pall, white); for (const g of [pall, white]) g.children.forEach((m) => steps.push((t, ww) => { m.userData.update(t, ww); m.material.opacity = g === pall ? 0.85 * (1 - sm(0.2, 0.95, clear(t))) : 0.95 * sm(0.3, 1, clear(t)); m.visible = m.material.opacity > 0.01; }));
   // ground
   const gt = sandTex().clone(), gn = sandN().clone(); gt.needsUpdate = gn.needsUpdate = true; gt.repeat.set(34, 34); gn.repeat.set(60, 60); const ground = M(new THREE.PlaneGeometry(640, 640).rotateX(-Math.PI / 2).translate(40, 0, 0), new THREE.MeshStandardMaterial({ map: gt, normalMap: gn, normalScale: new THREE.Vector2(0.7, 0.7), roughness: 0.96 }), false, true); s.add(ground);
-  const dune = (cx, cz, rx, rz, h, sd) => { const g = new THREE.PlaneGeometry(2 * rx, 2 * rz, 40, 26).rotateX(-Math.PI / 2), p = g.attributes.position; for (let i = 0; i < p.count; i++) { const x = p.getX(i) / rx, z = p.getZ(i) / rz, k = sm(1, 0.15, Math.hypot(x, z)); p.setY(i, -0.6 + (h + 0.6) * k * (0.7 + 0.5 * ridged(x * 1.4 + sd, z * 1.8, 640, 3))); } g.computeVertexNormals(); const t = gt.clone(); t.needsUpdate = true; t.repeat.set(rx / 24, rz / 24); const m = M(g, SD('#ffffff', { map: t, roughness: 1 }), false, true); m.position.set(cx, 0, cz); m.userData.terrain = true; s.add(m); };
+  const dune = (cx, cz, rx, rz, h, sd) => { const g = new THREE.PlaneGeometry(2 * rx, 2 * rz, 40, 26).rotateX(-Math.PI / 2), p = g.attributes.position; for (let i = 0; i < p.count; i++) { const x = p.getX(i) / rx, z = p.getZ(i) / rz, k = sm(1, 0.15, Math.hypot(x, z)); p.setY(i, -0.6 + (h + 0.6) * k * (0.7 + 0.5 * ridged(x * 1.4 + sd, z * 1.8, 640, 3))); } g.computeVertexNormals(); const t = duneTex().clone(); t.needsUpdate = true; t.repeat.set(rx / 16, rz / 16); const m = M(g, SD('#ffffff', { map: t, roughness: 1 }), false, true); m.position.set(cx, 0, cz); m.userData.terrain = true; s.add(m); };
   dune(-40, 60, 60, 26, 9, 1); dune(70, 130, 90, 34, 14, 2); dune(-90, -30, 40, 60, 11, 3); dune(20, -150, 110, 36, 15, 4); dune(230, -90, 60, 70, 17, 5); dune(240, 80, 60, 60, 14, 6);
   // decals: scorched sand, oil puddles, ruts
   const soft = softSprite(), scorch = (x, z, a, b, o = 0.85, c = '#1c1210') => { const m = new THREE.Mesh(new THREE.PlaneGeometry(a, b).rotateX(-Math.PI / 2), blendKeepAlpha(new THREE.MeshBasicMaterial({ map: soft, color: c, transparent: true, opacity: o }))); m.position.set(x, 0.012, z); m.renderOrder = 1; s.add(m); return m; }; api.scorch = scorch;
