@@ -16,7 +16,7 @@ export const CABIN = { driver: [0, 0.8, -0.5], roof: 2.96, side: 1.12 };
 /** hero: old round-nosed truck, green and cream, a flatbed of roped crates. rival: tall square red truck, chrome, too many lamps, a freight box. */
 export function truck(kind) {
   const H = kind === 'hero', g = new THREE.Group(), body = new THREE.Group(), k = new Kit(); g.add(body);
-  const main = paint(H ? '#2f7d5b' : '#d3201f'), second = paint(H ? '#f3e6c4' : '#ffffff'), dark = SD('#23252d', { roughness: 0.6 }), chrome = SD('#dfe6ee', { roughness: 0.18, metalness: 0.65, emissive: '#6b7480', emissiveIntensity: 0.35 }), inside = SD(H ? '#7d5b3c' : '#4a2a30', { roughness: 0.9, emissive: H ? '#3a2818' : '#2a1418', emissiveIntensity: 0.7, side: THREE.DoubleSide }), snow = SD('#f1f6fd', { roughness: 1 }), rubber = SD('#1c1c21', { roughness: 0.95 });
+  const main = paint(H ? '#2f7d5b' : '#d3201f'), second = paint(H ? '#f3e6c4' : '#ffffff'), dark = SD('#23252d', { roughness: 0.6 }), chrome = SD('#dfe6ee', { roughness: 0.18, metalness: 0.65, emissive: '#6b7480', emissiveIntensity: 0.35 }), inside = SD(H ? '#7d5b3c' : '#a8706a', { roughness: 0.9, emissive: H ? '#3a2818' : '#7a4a46', emissiveIntensity: 0.7, side: THREE.DoubleSide }), snow = SD('#f1f6fd', { roughness: 1 }), rubber = SD('#1c1c21', { roughness: 0.95 });
   const S = 1.12, bell = SD('#e8b23a', { roughness: 0.2, metalness: 0.5, emissive: '#8a5a10', emissiveIntensity: 0.45, side: THREE.DoubleSide });
   // cab: floor, doors, pillars, roof, back wall; open windows 1.12 x 0.92 m
   k.add(inside, box(1.72, 0.06, 2.1, 0.1, 0.77, 0), box(0.05, 2.1, 2.1, -0.73, 1.85, 0), box(1.6, 0.04, 2.1, 0.1, 2.68, 0), box(0.42, 0.34, 2.02, 0.74, 1.5, 0), box(0.5, 0.5, 0.75, -0.42, 1.02, -0.5), box(0.12, 0.9, 0.7, -0.62, 1.6, -0.5));

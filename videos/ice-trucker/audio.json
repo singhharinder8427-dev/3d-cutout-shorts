@@ -13,7 +13,7 @@
 {"t":6.1,"kind":"whoosh","dur":0.5,"duck":true,"gain_db":-15},
 {"word":26,"dt":-0.02,"kind":"truckhorn","dur":0.95,"duck":true,"gain_db":-12},
 {"t":8.42,"kind":"whoosh","dur":0.4,"duck":true},
-{"t":9.44,"kind":"tinkle","dur":0.8,"n":22,"pan":-0.2},
+{"t":9.54,"kind":"tinkle","dur":0.8,"n":22,"pan":-0.2},
 {"t":10.05,"kind":"whoosh","dur":0.45,"duck":true,"gain_db":-15},
 {"t":12.7,"kind":"whoosh","dur":0.45,"duck":true,"gain_db":-15},
 {"word":43,"dt":0.05,"kind":"bell","pitch":2700,"gain_db":-22},
