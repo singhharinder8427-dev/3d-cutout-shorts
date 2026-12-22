@@ -8,7 +8,7 @@ export * from './base.js';
 export const MAP = { pit: { x0: -8.6, x1: -1.2, z0: 2.6, z1: 6.4, z2: 10.6, d: 2 }, stall: [9.7, 4.5], rack: [6.6, 6.6], table: [14.6, 8.6], booth: [[17.2, 3.6], [20.6, 3.6]], pile: [-12.8, 5.2] };
 export const TIMES = { leans: 20.6, further: 21.4, sinks: 43, tips: 44.5, up: 45.2, shut: 42, boom: 66, dig: 64 };
 /** The tower's lean in radians (staging: bigger than life). */
-export const lean = (T) => { const k = Math.PI / 180, j = Math.exp(-Math.max(0, T - TIMES.leans) * 3) * (T > TIMES.leans ? 1 : 0); return k * (8 + 1.0 * sm(TIMES.leans - 0.05, TIMES.leans + 0.4, T) + 0.25 * j * Math.sin((T - TIMES.leans) * 22) - 0.7 * sm(TIMES.sinks, TIMES.sinks + 0.45, T) - 3.5 * sm(TIMES.tips, TIMES.up + 0.4, T) + 0.12 * (T > TIMES.up + 0.4 ? Math.exp(-(T - TIMES.up - 0.4) * 3) * Math.sin((T - TIMES.up - 0.4) * 14) : 0)); };
+export const lean = (T) => { const k = Math.PI / 180, j = Math.exp(-Math.max(0, T - TIMES.leans) * 3) * (T > TIMES.leans ? 1 : 0); return k * (8 + 1.0 * sm(TIMES.leans - 0.05, TIMES.leans + 0.4, T) + 0.25 * j * Math.sin((T - TIMES.leans) * 22) - 0.7 * sm(TIMES.sinks, TIMES.sinks + 0.45, T) - 3.5 * sm(TIMES.tips, TIMES.up + 0.15, T) + 0.12 * (T > TIMES.up + 0.15 ? Math.exp(-(T - TIMES.up - 0.15) * 3) * Math.sin((T - TIMES.up - 0.15) * 14) : 0)); };
 export const pitY = (x, z) => { const p = MAP.pit; if (x < p.x0 || x > p.x1 || z < p.z0 || z > p.z2) return 0; return z <= p.z1 ? -p.d : lerp(-p.d, 0, (z - p.z1) / (p.z2 - p.z1)); };
 
 const rgb = (h) => { const c = new THREE.Color(h).convertLinearToSRGB(); return [c.r * 255, c.g * 255, c.b * 255]; };
