@@ -5,3 +5,7 @@
   "The Toll Booth That Didn't Exist". Use script.txt word for word from now on. Next: voice take, then storyboard (STOP 3).
 - 22 Dec 2026: voice take received (take_original.wav, 74.2 s, every word matches the script). vo.wav = 14 pauses cut, no speed-up, -15.9 LUFS, peak -1.3 dB:
   71.7 s, film length about 72.4 s. Storyboard v1 written, awaiting approval (STOP 3).
+- 22 Dec 2026, STOP 3: the user approved storyboard v1, including rendering small test stills. No sound asked for. Next: build, numeric QA, board (STOP 4).
+- 22 Dec 2026: all 15 scenes built; numeric QA passes on every scene and all are locked (lock.json). Joins compared frame by frame, faces checked at full size.
+  Not yet checked: movement in playback (only possible on rendered video). Board shown, awaiting approval (STOP 4), then ask cloud or PC.
+- 22 Dec 2026, STOP 4: the user approved the picture board and chose the cloud for the video render. Voice only.

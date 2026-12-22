@@ -20,6 +20,15 @@ Your first reply in a chat starts with three short lines before anything else:
 If you cannot list them, you have not read the files: go back to step 1.
 
 ## 3. The last Short
+**"Why Hungary Put Jet Engines on a Tank"** (`videos/jet-tank/`, 22 Dec 2026): 73 s, 15 beats, one continuous camera over one burning desert (jet tank, crane, camp, two wells,
+a ring of 20 burning wells, bulldozer), rendered on the cloud (21 min + 8 min of corrected stretches), with music and 84 sound effects asked for during the render.
+- **The user's verdict:** "Video is finished" (22 Dec 2026), with music and sound effects, no changes asked for.
+- **What was new:** shader fire that can be bent, torn and lifted off its pipe (`wellFire`), solid rolling smoke (`smoke`), a water-loaded jet blast (`blast`), all in
+  `videos/jet-tank/base.js`; kit marks `soot: 2`, `coffee` and hair `quiff`; people and machine sounds in `sfxlib.py`.
+- **What is still soft:** the wide shot of the tank (52.3-54.5 s) and the last gag (70-72 s) move little; the last frame has a blue sky and frame 0 a smoky one, so the loop
+  matches in shape, not colour; the sound was checked with numbers and speech recognition, not by ear.
+
+## 3-- The Short before it
 **"Why Cars Keep Crashing at an Empty Crossroads"** (`videos/empty-crossroads/`, 22 Dec 2026): 59 s, 16 beats, one continuous camera over one flat
 crossroads (hubcap fence, pumpkin field, tractor, truck cab, bent road), rendered on the cloud (25 min + 7 min of corrected stretches). Music and effects added on request (`audio.json`).
 - **The user's verdict:** "Finished as it is" (22 Dec 2026), with music and sound effects, no changes asked for.
@@ -77,6 +86,8 @@ Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon
 - **Floating feet, pendulum swing, gliding walks** (Ghost Army): `motion.rock = 0`, `motion.bob = 0`, real step cycles.
 - **Pops at the joins between beats** (Iceland): flames, steam, spray, people and props that exist in one beat and not in the next vanish in one frame.
   Put anything visible at a join in both beats, on film time (`s.from + t`), and compare the last frame before and the first after every join.
+- **Snap pushes** (jet tank): a push squeezed into 4-5 frames reads as a jump. Give a push 0.3 s or more and a whip 0.2 s or more; never shorten a move to get past a QA sample.
+- **Something behind the subject that undoes the story** (jet tank): a far fire lined up behind the pipe made the fire look as if it had never gone out.
 - **Double swings:** a whip that lands on someone, then whips past them. Give a move one direction: speed up into one via point, slow down out of it.
 - **The lens through water, roofs or flying debris.** Check transit paths too, not only the held shots.
 - **Half-grey faces and shadows detached from the feet:** keep the approved face lighting and shadow settings.

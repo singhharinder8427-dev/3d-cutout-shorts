@@ -1,5 +1,7 @@
 # Storyboard v1: Why Engineers Dug Under the Leaning Tower (75.0 s, one camera, 15 beats)
 
+**Approved as the 70-second cut (22 Dec 2026): beat 9 below is removed, later beats move up by one and start about 4.4 s earlier. Times in this table are for the 75 s version. See approved.md for what changed in the build.**
+
 Voice: `vo.wav` (the user's take of 22 Dec 2026, 79.9 s; 25 pauses cut to about 0.2 s between sentences and 0.1 s inside them, **no speed-up**, -16.1 LUFS,
 peak -1.7 dB). The words match `script.txt` ("round" in line 8 sounds between "round" and "around"; the caption keeps "round"). Times from `words.json`.
 Last word ends 74.14 s + 0.9 s tail = 75.0 s.
