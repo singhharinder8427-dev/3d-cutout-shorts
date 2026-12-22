@@ -21,11 +21,11 @@ If you cannot list them, you have not read the files: go back to step 1.
 
 ## 3. The last Short
 **"Why Engineers Dug Under the Leaning Tower"** (`videos/pisa-tower/`, 22 Dec 2026): 70.9 s, 14 beats, one camera over one Italian square (marble tower that really tilts, open pit with a drill, souvenir
-stall, 1934 paper theatre in a postcard rack, ticket booths). Rendered on the cloud (about 27 min + 6 min of corrected stretches). Voice only so far.
+stall, 1934 paper theatre in a postcard rack, ticket booths). Rendered on the cloud (about 27 min + 6 min of corrected stretches). Music and 82 sound effects added on request.
 - **The user's verdict:** not given yet. Ask, and record it here.
 - **What was new:** one timeline per person in film time (`ACT` in `scene.js`), one shadow area for the whole film, a draft render without blur checked in motion before the final one,
   every beat's peak turn and speed measured frame by frame, `glide()` for one unbroken move through a via point.
-- **What is still soft:** the 1934 opening hold and the wobbly-table shot (52-55 s) move little; no sound yet.
+- **What is still soft:** the 1934 opening hold and the wobbly-table shot (52-55 s) move little; the sound was checked with numbers and speech recognition, not by ear.
 
 ## 3.0 The Short before it
 **"Why Farmers Freeze Their Own Fruit"** (`videos/frozen-fruit/`, 22 Dec 2026): 69 s, 16 beats, one camera over two strawberry farms in one night (blue midnight, green 3 a.m., gold sunrise).

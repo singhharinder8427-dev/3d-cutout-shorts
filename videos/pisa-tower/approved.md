@@ -18,3 +18,5 @@
   "steals the dirt", the shovel stays in his hand while he walks, the closed hole disappears. All 14 beats pass and are locked again.
 - 22 Dec 2026: final render checked in motion; three camera moves that were too fast to follow were slowed (13.6, 33.6 and 45.5 s), the swing home made one unbroken move, those stretches re-rendered and
   joined. Finished video delivered: pisa-tower.mp4, 70.9 s, 1080x1920, 30 fps, -15.0 LUFS, voice only. Waiting for the user's verdict and whether to add music and sound effects.
+- 22 Dec 2026: the user asked for music and sound effects. Added from audio.json (score music, 82 effects, -14.0 LUFS, voice 14.7 dB over the bed); picture unchanged.
+  Delivered as pisa-tower_sound.mp4. Waiting for the user's verdict.
