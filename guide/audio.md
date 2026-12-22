@@ -32,7 +32,7 @@ sting_win, wind ...). Add a sound = one function in `sfxlib.py` + one line in `S
 On a finished, locked Short put everything in `videos/<slug>/audio.json` (`tail`, `lufs`, `music`, `tension`, `sfx`), so no beat's code changes. Model:
 `videos/iceland-lava/audio.json`. Set `tail` so voice + tail = the film's length. Needs numpy (`python3 -m venv`, `pip install numpy`).
 Added 22 Dec 2026: jet, lava, fire, ignite, sizzle, engine, rock_crack, rocks, timber, grind, wave (`rise`), sea, gulls, squeak, pop, flop, clicks, counter;
-`pan` per cue; the mix is stereo.
+`pan` per cue; the mix is stereo. Ice trucker (22 Dec 2026): truckhorn, rumble (`rate`), ice_groan, ice_ping, tinkle, boing, slurp, and wordless voices shout, scream, sob, laugh (`pitch` 230 man, 380 child).
 
 ## The music, style "score" (preferred, 22 Dec 2026)
 `"music": {"style": "score", "loop": <film seconds>, "gain_db": -9.5, "chords": [one per bar], "hits": [s], "breaks": [[from, to, level]], "lead": [bar, bar]}`.
