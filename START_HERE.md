@@ -19,6 +19,10 @@ Your first reply in a chat starts with three short lines before anything else:
 - **Won't repeat:** the items from the list below that matter for this task.
 If you cannot list them, you have not read the files: go back to step 1.
 
+## 2b. The channel (rebranded 22 Dec 2026)
+**Story Not Heard**, @storynotheard, "True stories you missed." (was "Blob the Brilliant"). Logo: a blue mystery book wearing headphones on coral.
+The channel has **no mascot: never put a character in the branding.** Files, colours and the about text are in `brand/README.md`. Use this name in publish notes and end cards.
+
 ## 3. The last Short
 **"Why Engineers Dug Under the Leaning Tower"** (`videos/pisa-tower/`, 22 Dec 2026): 70.9 s, 14 beats, one camera over one Italian square (marble tower that really tilts, open pit with a drill, souvenir
 stall, 1934 paper theatre in a postcard rack, ticket booths). Rendered on the cloud (about 27 min + 6 min of corrected stretches). Music and 82 sound effects added on request.
@@ -29,11 +33,11 @@ stall, 1934 paper theatre in a postcard rack, ticket booths). Rendered on the cl
 
 ## 3.0 The Short before it
 **"Why Farmers Freeze Their Own Fruit"** (`videos/frozen-fruit/`, 22 Dec 2026): 69 s, 16 beats, one camera over two strawberry farms in one night (blue midnight, green 3 a.m., gold sunrise).
-Rendered on the cloud (about 35 min + 11 s of corrected stretches). Voice only so far.
+Rendered on the cloud (about 35 min + 11 s of corrected stretches), with music and 74 sound effects added on request (`audio.json`).
 - **The user's verdict:** not given yet.
 - **What was new:** clear ice that goes milky, cracks and slides (`iceMaterial`), thousands of water streaks computed on the graphics side (`sprinklers`), dawn on film time, 1,000 falling jugs, all in
   `videos/frozen-fruit/props.js`; every time cue in one file (`schedule.js`); `guest()` puts people from the next beat on screen before a join.
-- **What is still soft:** the last frame does not meet frame 0 (dawn, not night); the ending two-shot is held about 2 s; no sound yet.
+- **What is still soft:** the last frame does not meet frame 0 (dawn, not night); the ending two-shot is held about 2 s; the sound was checked with numbers and speech recognition, not by ear.
 
 ## 3.1 The Short before it
 **"Why Ice Truckers Never Speed"** (`videos/ice-trucker/`, 22 Dec 2026): 70 s, 15 beats, one camera over one frozen road, with music and 81 sound effects.
