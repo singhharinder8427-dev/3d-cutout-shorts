@@ -363,7 +363,7 @@ export function framing(world) {
   const cam = world.camera, out = [], heads = [];
   world.scene.updateMatrixWorld();
   for (const c of world.cards) {
-    if (!c.group.visible) continue;
+    if (!c.group.visible || c.extra) continue;      // extra (22 Dec 2026): a background figure the beat is not about
     const hc = c.headCenter(_a.clone()), r = c.headRadius();
     const right = new THREE.Vector3().setFromMatrixColumn(cam.matrixWorld, 0).setY(0).normalize();
     const t = toScreen(hc.clone().add(new THREE.Vector3(0, r, 0)), cam), b = toScreen(hc.clone().add(new THREE.Vector3(0, -r, 0)), cam);

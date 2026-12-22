@@ -160,6 +160,6 @@ The user: "make the character shout, cry, this way they look more alive rather t
 - **Sound, when the user has asked for sound on that Short:** give the big reactions a voice (a shout, a sob, a gasp), kept under the narration.
 - **Faces the kit has:** shout, laugh, happy, angry, furious, surprised, stunned, worried, sad, smug, sleepy, and since the Empty Crossroads Short `cry` / `cry2` (swap ~8 times
   a second, `marks.tears` 1-3 runs the tears) and `scream`; poses `clutch` (head in hands) and `carry`. `act()` and `tearDrops()` in `videos/empty-crossroads/scene.js` shake the body and
-  throw the tears. **Still missing:** shout, sob and gasp sounds in `sfxlib.py`.
+  throw the tears. Sounds since the jet tank Short: `yell`, `scream`, `gasp`, `sob`, `laugh`, `cheer`, `cough` in `sfxlib.py`.
   `furious` paints glowing red eyes; use `angry` with a flush for ordinary people.
 - **Check in QA:** in every beat's still, point at each visible face and name its feeling. If two people in a row are neutral, fix it.

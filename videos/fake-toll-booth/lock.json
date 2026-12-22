@@ -1,0 +1,230 @@
+{
+ "version": 1,
+ "beats": {
+  "1": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    1.72,
+    3.78,
+    5.85
+   ],
+   "frames": [
+    "789c144543e1df8f",
+    "6923d9241efc4fa2",
+    "bb8667686f4f4968"
+   ],
+   "srcHash": "5eb937547b1c4e20",
+   "sharedHash": "d571ebc9951f8c7d"
+  },
+  "2": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    8.17,
+    9.72,
+    11.27
+   ],
+   "frames": [
+    "018e1b7b4c31eee6",
+    "ae15a91cb6f81c51",
+    "bb27779c7a536e9c"
+   ],
+   "srcHash": "3d229f4efd01e152",
+   "sharedHash": "d571ebc9951f8c7d"
+  },
+  "3": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    13.18,
+    14.56,
+    15.93
+   ],
+   "frames": [
+    "b950b7bc66439b40",
+    "1b8f8fc004f7315f",
+    "33fae7a96101ca4f"
+   ],
+   "srcHash": "7746b6e48af6f2cd",
+   "sharedHash": "d571ebc9951f8c7d"
+  },
+  "4": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    17.46,
+    18.48,
+    19.49
+   ],
+   "frames": [
+    "5ee47ba09f636fd3",
+    "0d176aa940b30e6a",
+    "df1a34a97836e639"
+   ],
+   "srcHash": "00c6ff003f278c2c",
+   "sharedHash": "d571ebc9951f8c7d"
+  },
+  "5": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    20.95,
+    22.1,
+    23.25
+   ],
+   "frames": [
+    "b600675fe271f9a3",
+    "4463427911912223",
+    "649afff74cc56554"
+   ],
+   "srcHash": "22d97f6624bea16a",
+   "sharedHash": "d571ebc9951f8c7d"
+  },
+  "6": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    25.05,
+    26.54,
+    28.02
+   ],
+   "frames": [
+    "c1b8b29b02aed7bf",
+    "22cbd0a43f251265",
+    "53972b01e79b5726"
+   ],
+   "srcHash": "fff632e06ad5a078",
+   "sharedHash": "d571ebc9951f8c7d"
+  },
+  "7": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    29.94,
+    31.35,
+    32.76
+   ],
+   "frames": [
+    "40bafa99790c6f82",
+    "1d9fb6150a293504",
+    "6341f399bb1c2af2"
+   ],
+   "srcHash": "72bcb14da14a8820",
+   "sharedHash": "d571ebc9951f8c7d"
+  },
+  "8": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    34.23,
+    35.16,
+    36.09
+   ],
+   "frames": [
+    "e0166ed5b62d9433",
+    "a1da3681dbbc9326",
+    "f9357c55b7af924e"
+   ],
+   "srcHash": "c7b210275c5028ca",
+   "sharedHash": "d571ebc9951f8c7d"
+  },
+  "9": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    37.52,
+    38.67,
+    39.82
+   ],
+   "frames": [
+    "cf6b94fc8169ee30",
+    "31ed97b03e991a1b",
+    "54ce90c0fb1cf807"
+   ],
+   "srcHash": "a78f821f7b5b33bd",
+   "sharedHash": "d571ebc9951f8c7d"
+  },
+  "10": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    41.57,
+    42.97,
+    44.38
+   ],
+   "frames": [
+    "ffdb83a5334d86f6",
+    "234eb4690b151436",
+    "59815a90e30f7816"
+   ],
+   "srcHash": "cc8262cf1f080669",
+   "sharedHash": "d571ebc9951f8c7d"
+  },
+  "11": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    46.48,
+    48.15,
+    49.82
+   ],
+   "frames": [
+    "4c5e288661f8d3b6",
+    "76ed28a2ec1f30a9",
+    "d1b93436d50d90f4"
+   ],
+   "srcHash": "199b475c942c9163",
+   "sharedHash": "d571ebc9951f8c7d"
+  },
+  "12": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    52.4,
+    54.5,
+    56.59
+   ],
+   "frames": [
+    "77ee6895aeac4943",
+    "0948a901ee02677e",
+    "4e8c7ec85dd73afa"
+   ],
+   "srcHash": "789667d43f4dbd9e",
+   "sharedHash": "d571ebc9951f8c7d"
+  },
+  "13": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    59.2,
+    61.08,
+    62.96
+   ],
+   "frames": [
+    "1e11f4f387494fd9",
+    "69a248edfc3ddb24",
+    "37d24c5c0d428ed3"
+   ],
+   "srcHash": "b888915b7e8fd6e7",
+   "sharedHash": "d571ebc9951f8c7d"
+  },
+  "14": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    64.94,
+    66.18,
+    67.42
+   ],
+   "frames": [
+    "c78cead4dfe2b1b7",
+    "c0f61f2e9c6a6357",
+    "2489d0286e718c84"
+   ],
+   "srcHash": "99d8157707d7c16c",
+   "sharedHash": "d571ebc9951f8c7d"
+  },
+  "15": {
+   "lockedAt": "2026-12-22",
+   "times": [
+    69.12,
+    70.42,
+    71.71
+   ],
+   "frames": [
+    "7363d1a939fc0007",
+    "d1ee87e4e7e4ff16",
+    "ed977cc47c230dda"
+   ],
+   "srcHash": "28eb3bc8186e63ea",
+   "sharedHash": "d571ebc9951f8c7d"
+  }
+ }
+}

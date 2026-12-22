@@ -147,3 +147,26 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **A past event inside a prop:** the paper theatre in the postcard rack plays 1934 without a cut.
 - **QA in three jobs side by side** (`RENDER_PORT=...`, `--beats`) takes about 50 s for the whole film.
 - **Kit fixes (audit only, pictures unchanged):** props in a hidden group no longer count as covering a face; small people (`group.scale`) and people lying down (`card.bodyPoint`) are measured at their real size.
+
+## Empty crossroads build notes (22 Dec 2026)
+- **Emotions as an arc:** sad, cross, startled, sobbing, angry, proud, screaming. Each change lands on a word or an action.
+- **Moves that cross a join:** give both beats the same two keys on film time (`SPAN12`, `SPAN67` in `scene.js`) and use one hand-held sway on film time.
+- **Shared debris:** `glass()` puts the same pieces in six beats, so nothing appears or vanishes.
+- **Seen only in motion:** a one-second hold in the opening, a flat laugh, a "scan" that did not scan, and an ending that left the joke too early.
+- **Fast runs past repeating objects** (the fence) show ghost copies at standard blur: render those stretches with `--blur best`.
+
+## Jet tank build notes (22 Dec 2026)
+- **Fire that reads as real:** one camera-facing sheet with a noise shader (`wellFire` in `videos/jet-tank/base.js`): narrow at the pipe, ragged and sooty at the top, with
+  controls for `lift`, `tear` and `bend`, so a blast can rip it off. Reuse it for any big fire. Smoke is `smoke` there (solid billows sorted back to front, never soft dots).
+- **Look past the subject:** a far burning well lined up behind the pipe and made the fire look as if it had never gone out. Check what stands behind the subject at the story moment.
+- **Joins:** compare the last frame before and the first after every join side by side. Numbers alone missed six people popping in. A person visible at a join gets a
+  stand-in card in both beats (`smallWellMen`, `endPair`).
+- **Turns near 180 degrees go through the ground or the sky.** Split them: end the beat about half-way round and let the next beat finish the turn.
+- **Run checks in parallel:** three copies of the video folder (links to the same files, their own `out/`) on different ports measure all beats in about 30 seconds.
+- **Full-rate pop test:** compare every rendered frame with its neighbours in blocks. It found snap pushes and one-frame costume changes that a 6-per-second strip hides.
+- **Costume changes need a cover:** someone who turns black with soot is swallowed by the cloud first, then the white eyes appear.
+- **Patches start where the camera drift starts,** not where the visible change starts: moving a key also changes the slow drift before it.
+- **Two chats, one kit:** the Crossroads chat built `cry` and `scream` on the same day. Fetch `main` before changing `kit/`, and keep the version a locked Short uses.
+
+## Empty crossroads feedback (22 Dec 2026)
+- **The user:** "Finished as it is", said about the version with music and sound effects. No changes asked for, nothing singled out.

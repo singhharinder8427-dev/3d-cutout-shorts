@@ -6,7 +6,7 @@ import * as THREE from 'three';
 import { barrier, bendZ, bigThumb, burstPumpkin, binoculars, bossCorner, broom, CAB, car, clamp01, crashBurst, crossroads, hash, hubcap, hubX, lerp, lightArch, litter, M, mallet, MAP, MOON, pinkSlip, pumpkinGeo, pumpkinMat, pumpkinShower, ribbonRoad, SD, sm, steam, stopSign, thud, track, tractor, V, workTruck } from './props.js';
 import WORDS from './words.js';
 
-const W = (i) => WORDS[i].start, END = WORDS[196].end;
+const W = (i) => WORDS[i].start, END = WORDS[196].end, HOLD = END + 0.42, DUR = END + 1.25;   // the last picture holds, then one swing back to frame 0
 
 // ---------------------------------------------------------------- cast (costume pack)
 const CAST = {
@@ -126,9 +126,9 @@ const toWorld = (T, k) => K(local(T, k.pos), local(T, k.look), k.fov);
 const EYE = CAB.eye, POV = LK(EYE, 0.3, -0.035, 74), PEEK = LK([EYE[0] + 0.43, EYE[1] - 0.05, EYE[2] + 0.02], 0.44, -0.02, 66);
 const K0 = K([-21.4, 1.12, 5.1], [-14.6, 1.0, -2.0], 62);
 const EXIT = [
-  K([-3.4, 16.5, 13.4], [-1.4, 0, -1.6], 62),                                        // 1 -> 2 high over the empty cross
+  K([4.0, 21.0, 15.4], [-0.9, 0, 0.9], 62),                                        // 1 -> 2 high over the empty cross
   K([-9.15, 1.6, 1.0], [-5.9, 1.12, 0.45], 58),                                      // 2 -> 3 the two drivers
-  KH([-7.75, 1.42, -1.25], at3(...BOSS3), 0.42, 58),                                 // 3 -> 4 the boss
+  K([-6.93, 1.42, 1.25], [-6.1, 1.2, -2.7], 60),                                 // 3 -> 4 the boss
   KH([-7.0, 1.25, -0.35], at3(...ENG4), 0.42, 58),                                   // 4 -> 5 her
   K([-6.09, 1.45, 0.68], [-6.1, 1.13, -4.4], 60),                                     // 5 -> 6 the fence two-shot
   K([-11.0, 0.98, 2.3], [-17, 0.6, 1.35], 62),                                        // 6 -> 7 behind the rolling hubcap
@@ -144,7 +144,7 @@ const EXIT = [
 ];
 
 /** Moves that run straight across a join: both scenes hold the same two keys on film time. */
-const SPAN12 = [[3.0, EXIT[0], 'linear'], [3.78, K([-3.4, 15.0, 12.6], [-15, 14.6, -3.0], 64)]], SPAN67 = [[IMP2 + 0.4, K([-11.5, 1.35, 2.88], [-4.0, 1.35, 1.38], 60), 'linear'], [19.27, EXIT[5]]];
+const SPAN12 = [[3.02, EXIT[0]], [3.78, K([-3.4, 15.0, 12.6], [-15, 14.6, -3.0], 64)]], SPAN67 = [[IMP2 + 0.4, K([-11.5, 1.35, 2.88], [-4.0, 1.35, 1.38], 60), 'linear'], [19.27, EXIT[5]]];
 const span = (s, k) => k.map(([T, key, e]) => [T - s.from, key, e]);
 // ================================================================ beat 1: cars keep crashing at the emptiest crossroads
 const LIT4 = Array.from({ length: 150 }, (_, i) => [-8.6 + 3.9 * hash(i, 1), -3.3 + 2.9 * hash(i, 2)]);
@@ -157,7 +157,7 @@ function b1(s) {
   const len = s.to - s.from, at = (i) => wordAt(WORDS, s, i), [w, api] = world(s, { at: [-4, 2], r: 16 });
   const { a, v } = crash1(w, api); glass(w, api); api.skid(-9.2, 1.5, Math.PI / 2, 6, 1.75); const d1 = seat(w, a, CAST.driver1, { keys: [[0, 'push', 'happy', TR], [IMP1 - 0.08, 'push', 'scream', TC], [IMP1 + 0.6, 'clutch', 'stunned', TC]] }), d2 = seat(w, v, CAST.driver2, { keys: [[0, 'push', 'happy', TL], [IMP1 - 0.08, 'push', 'scream', TC], [IMP1 + 0.7, 'clutch', 'stunned', TC]] }); void d1, d2;
   const h = hubcap(); w.scene.add(h); api.steps.push((T) => { const u = T - IMP1; h.visible = u > 0; h.position.set(-2.6 - 0.35 * u, 0.9 + 12.6 * u - 4.9 * u * u * 0.95, 2.0 + 3.2 * u); h.rotation.set(u * 9, u * 5, 0); });
-  cam(w, [[0, K0], [0.74, K([-9.1, 1.22, 5.5], [-3.6, 1.0, 0.2], 62), 'linear'], [1.12, K([-7.2, 3.6, 7.6], [-2.6, 1.0, 1.0], 64)], [at(5) + 0.02, K([-5.4, 9.2, 10.4], [-2.0, 0.4, 0.4], 64)], [at(6) + 0.02, K([-4.2, 15.0, 12.8], [-1.5, 0, -1.2], 63), 'out'], ...span(s, SPAN12)], { seed: 1 });
+  cam(w, [[0, K0], [0.74, K([-9.1, 1.22, 5.5], [-3.6, 1.0, 0.2], 62), 'linear'], [1.12, K([-7.2, 3.6, 7.6], [-2.6, 1.0, 1.0], 64)], ...span(s, SPAN12)], { seed: 1 });
   story(w, s, { keys: [2, 5, 6], focus: [{ name: 'blue car', obj: () => a, words: [0, 2], dt: 0.05, minArea: 0.12 }, { name: 'van', obj: () => v, words: [2], dt: 0.3, minArea: 0.05 }], asserts: [{ name: 'the van keeps one bearing until it hits', fn: (t) => t > IMP1 - 0.05 || Math.abs(Math.atan2(5 - vanAt(t).z, vanAt(t).x + 21.4 - 16.6 * t) * 57.3 - 46) < 14 }] });
   return w;
 }
@@ -176,7 +176,7 @@ const chestGlasses = (b) => { const bn = binoculars(); bn.scale.setScalar(0.8); 
 const swp = (T) => 0.75 + 0.24 * Math.sin((T - W(32)) * 7.2) * (1 - sm(W(39) + 0.1, W(39) + 0.3, T));
 function sweeper(w, s, keys) {
   const e = person(w, CAST.engineer, [ENG4[0], 0, ENG4[1]], { name: 'engineer', keys }), br = broom(); e.hold(br, { hand: 'hold', scale: 0.92, z: 0.07 }); for (const f of e.fists) f.position.z = 0.2;
-  const X0 = [ENG4[0] - 1.7, ENG4[1] - 0.15], a = W(28) + 0.1, b = W(32) - 0.08, n = 4;
+  const X0 = [ENG4[0] - 1.7, ENG4[1] - 0.15], a = W(28) - 0.3, b = W(31) + 0.28, n = 4;
   w.onUpdate((t) => { const T = s.from + t, st = clamp01((T - a) / (b - a)) * n, k = Math.min(n - 1, Math.floor(st)), u = T >= b ? 1 : (k + sm(0.1, 0.9, st - k)) / n, mv = T > a && T < b; e.group.position.x = lerp(X0[0], ENG4[0], u); e.group.position.z = lerp(X0[1], ENG4[1], u); if (mv) e.set('carry', 'sad', TL); e.group.visible = T > a - 0.05; });
   br.rotation.order = 'ZYX'; w.after.push((T) => { const fall = Math.max(0, T - W(39) - 0.52), k = clamp01((T - W(39) - 0.2) / 0.32) ** 2, an = lerp(swp(T), BROOM.a, k); br.rotation.set(0, k * Math.PI / 2, -(Math.PI - an)); br.position.set(BROOM.x * k, 0.09 * Math.abs(Math.sin(fall * 17)) * Math.exp(-fall * 9) + lerp(Math.max(0.78, 1.05 * Math.cos(swp(T)) + 0.015), BROOM.y, k), lerp(0.07, BROOM.z, k)); });
   return { e, br };
@@ -184,20 +184,20 @@ function sweeper(w, s, keys) {
 function b3(s) {
   const len = s.to - s.from, at = (i) => wordAt(WORDS, s, i), [w, api] = world(s, { at: [-5, 0], r: 11 }); crash1(w, api); glass(w, api);
   const p1 = person(w, CAST.driver1, [-5.9, 0, -0.2], { name: 'driver1', keys: [[0, 'shrug', 'worried', TR]] }), p2 = person(w, CAST.driver2, [-5.85, 0, 1.1], { name: 'driver2', flip: true, keys: [[0, 'clutch', 'cry', TC]] }); w.onUpdate((t) => { p1.group.visible = p2.group.visible = t < 0.42; });
-  const b = person(w, CAST.boss, [BOSS3[0], 0, BOSS3[1]], { name: 'boss', from: s.from, speak: { words: [22, 27], closed: 'smug', stress: { 25: 'laugh', 27: 'laugh' } }, keys: [[0, 'hips', 'smug', TL], [at(26) - 0.05, 'balance', 'smug', TC], [at(28) - 0.08, 'hips', 'laugh', TC]] });
+  const b = person(w, CAST.boss, [BOSS3[0], 0, BOSS3[1]], { name: 'boss', from: s.from, speak: { words: [22, 27], closed: 'smug', stress: { 25: 'laugh', 27: 'laugh' } }, keys: [[0, 'hips', 'smug', TL], [at(26) - 0.05, 'balance', 'smug', TC], [at(28) - 0.08, 'hips', 'laugh', TC], [at(30) + 0.1, 'hips', 'laugh', TL], [at(31) + 0.2, 'point', 'laugh', TL]] });
   sweeper(w, s, [[0, 'hold', 'sad', TL]]); chestGlasses(b); b.motion.lean = 0; w.onUpdate((t) => { const k = t > at(28) - 0.05 ? 1 : 0; b.motion.lean = 0.035 * k * Math.sin((t - at(28)) * 21) * Math.exp(-(t - at(28)) * 1.2); });
-  cam(w, [[0, EXIT[1]], [at(22) + 0.26, KH([-8.3, 1.5, -0.95], at3(...BOSS3), 0.43, 58)], [at(26) - 0.05, KH([-8.05, 1.46, -1.05], at3(...BOSS3), 0.43, 58), 'linear'], [at(27) + 0.1, KH([-7.85, 1.3, -1.2], at3(...BOSS3), 0.5, 58)], [at(28) + 0.12, KH([-7.7, 1.42, -1.3], at3(...BOSS3), 0.42, 58)], [len, EXIT[2], 'linear']], { seed: 3 });
+  cam(w, [[0, EXIT[1]], [at(22) + 0.26, KH([-8.3, 1.5, -0.95], at3(...BOSS3), 0.43, 58)], [at(26) - 0.05, KH([-8.05, 1.46, -1.05], at3(...BOSS3), 0.43, 58), 'linear'], [at(27) + 0.1, KH([-7.85, 1.3, -1.2], at3(...BOSS3), 0.5, 58)], [at(28) + 0.12, KH([-7.7, 1.42, -1.3], at3(...BOSS3), 0.42, 58)], [at(29) + 0.08, KH([-7.66, 1.42, -1.24], at3(...BOSS3), 0.42, 58), 'linear'], [at(31) + 0.26, K([-6.9, 1.42, 1.15], [-6.08, 1.2, -2.7], 60)], [len, EXIT[2], 'linear']], { seed: 3 });
   story(w, s, { keys: [27, 28], focus: [{ name: 'boss', obj: () => b.mesh, words: [22, 27, 30], dt: 0.32, minArea: 0.12 }] });
   return w;
 }
 // ================================================================ beat 4: a young engineer just sweeps up the glass
 function b4(s) {
-  const len = s.to - s.from, at = (i) => wordAt(WORDS, s, i), [w, api] = world(s, { at: [-6, -1], r: 10 }); crash1(w, api); glass(w, api); const bs = person(w, CAST.boss, [BOSS3[0], 0, BOSS3[1]], { name: 'boss', keys: [[0, 'hips', 'laugh', TC]] }); chestGlasses(bs); w.onUpdate((t) => { bs.group.visible = t < 0.3; });
+  const len = s.to - s.from, at = (i) => wordAt(WORDS, s, i), [w, api] = world(s, { at: [-6, -1], r: 10 }); crash1(w, api); glass(w, api); const bs = person(w, CAST.boss, [BOSS3[0], 0, BOSS3[1]], { name: 'boss', keys: [[0, 'point', 'laugh', TL]] }); chestGlasses(bs); w.onUpdate((t) => { bs.group.visible = t < 0.3; });
   const { e, br } = sweeper(w, s, [[0, 'hold', 'sad', TL], [at(35), 'hold', 'angry', { turn: -0.2, flush: 0.35 }], [at(39) + 0.03, 'hold', 'surprised', TR], [at(39) + 0.34, 'hold', 'sad', TC]]);
   // (the glass itself is shared by scenes 1 to 6: glass())
   // the hubcap from the first crash rolls in, bumps her boot, and she flicks it up into her hand
   const h = hubcap(); w.scene.add(h); api.hub4 = h; api.steps.push((T) => hub4(h, T, w));
-  cam(w, [[0, EXIT[2]], [at(33) + 0.2, K([-7.5, 0.62, 0.35], [-6.4, 0.86, -2.9], 58)], [at(36), K([-7.35, 0.62, 0.2], [-6.42, 0.86, -2.9], 57), 'linear'], [at(38) + 0.02, KH([-6.95, 1.05, -0.4], at3(...ENG4), 0.43, 60)], [len, EXIT[3], 'linear']], { seed: 4 });
+  cam(w, [[0, EXIT[2]], [at(33) + 0.2, K([-7.5, 0.62, 0.35], [-6.84, 0.86, -2.9], 58)], [at(36), K([-7.35, 0.62, 0.15], [-6.78, 0.86, -2.9], 57), 'linear'], [at(38) + 0.02, KH([-6.95, 1.05, -0.4], at3(...ENG4), 0.43, 60)], [len, EXIT[3], 'linear']], { seed: 4 });
   story(w, s, { keys: [33, 38], focus: [{ name: 'broom', obj: () => br, words: [34, 36], minArea: 0.03 }, { name: 'hubcap', obj: () => h, words: [38], dt: 0.3, minArea: 0.004 }, { name: 'engineer', obj: () => e.mesh, words: [39], dt: 0.2, minArea: 0.15 }] });
   return w;
 }
@@ -247,14 +247,15 @@ function b6(s) {
 // ================================================================ beat 7: nothing for miles, genius!
 function bossOnCar(w, api, s, o = {}) {
   const cr = car({ kind: 'open', color: '#e0241c', color2: '#fff4dc' }); cr.position.set(MAP.bossCar[0], 0, MAP.bossCar[1]); w.scene.add(cr); const cn = bossCorner(); cn.position.set(MAP.bossCar[0] + 0.6, 0, MAP.bossCar[1] + 2.6); w.scene.add(cn);
-  const at = (i) => W(i) - s.from, b = person(w, CAST.boss, BOSS7, { name: 'boss', from: s.from, speak: { words: [73, 76], closed: 'smug', stress: { 75: 'laugh' } }, keys: o.keys || [[0, 'peek', 'angry', TL], [at(69), 'peek', 'smug', TC], [at(71), 'peek', 'smug', TR], [at(73) - 0.12, 'peek', 'smug', TC], [at(75) - 0.04, 'stunned', 'smug', TC], [at(76) - 0.02, 'point', 'smug', TR], [at(76) + 0.52, 'hips', 'laugh', TL]] }), bn = binoculars(); b.hold(bn, { hand: [0, 1.36], z: 0.13, fists: false });
+  const at = (i) => W(i) - s.from, b = person(w, CAST.boss, BOSS7, { name: 'boss', from: s.from, speak: { words: [73, 76], closed: 'smug', stress: { 75: 'laugh' } }, keys: o.keys || [[0, 'peek', 'angry', TL], [at(68), 'peek', 'smug', TL], [at(70), 'peek', 'smug', TC], [at(71) + 0.05, 'peek', 'angry', TR], [at(72) + 0.4, 'peek', 'smug', TC], [at(73) - 0.12, 'peek', 'smug', TC], [at(75) - 0.04, 'stunned', 'smug', TC], [at(76) - 0.02, 'point', 'smug', TR], [at(76) + 0.52, 'hips', 'laugh', TL]] }), bn = binoculars(); b.hold(bn, { hand: [0, 1.36], z: 0.13, fists: false });
+  w.onUpdate((t) => { const T = s.from + t, k = sm(19.7, 19.95, T) * (1 - sm(W(73) - 0.3, W(73) - 0.05, T)); if (k > 0) b.motion.lean = 0.1 * k * Math.sin((T - 19.7) * 4.6); });
   w.after.push((T) => { const k = sm(W(74) + 0.02, W(75) - 0.02, T); bn.position.set(0, lerp(1.36, 0.84, k), lerp(0.13, 0.06, k)); bn.scale.setScalar(lerp(1, 0.8, k)); }); return { b, cr };
 }
 function b7(s) {
   const len = s.to - s.from, at = (i) => wordAt(WORDS, s, i), [w, api] = world(s, { at: (T) => [lerp(-20, -41, sm(19.1, 19.9, T)), 3], r: 11 }), { b } = bossOnCar(w, api, s), h = hubcap(); w.scene.add(h); api.steps.push((T) => rollHub(h, T));
   const tk = vehicle(w, api, workTruck({ face: CAST.engineer }), truckAt), e = seat(w, tk, CAST.engineer, { name: 'engineer', keys: [[0, 'push', 'angry', { turn: 0, flush: 0.5 }]] }); w.onUpdate((t) => { tk.visible = e.group.visible = t > at(74); }); { const o = M(pumpkinGeo(), pumpkinMat()); o.scale.setScalar(2.2); o.position.set(-1.5, 0.6, -30); w.scene.add(o); w.onUpdate((t) => { o.position.z = -34 + 3 * t; }); }
   const bh = [BOSS7[0], BOSS7[1] + HEAD, BOSS7[2]];
-  cam(w, [...span(s, SPAN67), [at(67) + 0.52, K([-35.9, 1.65, 3.35], [-41.0, 2.15, 5.9], 54)], [at(69) + 0.1, KH([-37.9, 2.3, 4.6], bh, 0.43, 54)], [at(72), KH([-38.7, 2.4, 3.6], bh, 0.42, 54), 'linear'], [at(75) + 0.05, KH([-39.7, 2.25, 3.25], bh, 0.42, 56)], [at(76) + 0.12, KH([-40.7, 2.15, 2.95], bh, 0.42, 58)], [len, EXIT[6]]], { seed: 7 });
+  cam(w, [...span(s, SPAN67), [at(67) + 0.52, K([-35.9, 1.65, 3.35], [-41.0, 2.15, 5.9], 54)], [at(69) + 0.1, KH([-37.9, 2.3, 4.6], bh, 0.43, 54)], [at(73) - 0.12, KH([-38.9, 2.05, 2.95], bh, 0.42, 52), 'linear'], [at(75) + 0.05, KH([-39.7, 2.25, 3.25], bh, 0.42, 56)], [at(76) + 0.12, KH([-40.7, 2.15, 2.95], bh, 0.42, 58)], [len, EXIT[6]]], { seed: 7 });
   story(w, s, { keys: [67, 75], focus: [{ name: 'boss with binoculars', obj: () => b.mesh, words: [69, 72, 75, 76], dt: 0.25, minArea: 0.08 }] });
   return w;
 }
@@ -378,12 +379,13 @@ const REST = (() => { const cx = bossX(60), cz = 0.6, L = []; for (let i = 0; i 
 const shower = () => pumpkinShower({ from: [-2.0, 2.0, 0.2], pile: [0, 0], T0: IMP3 + 0.01, n: REST.length, seed: 7, rest: (i) => REST[i] });
 // ================================================================ beat 16: what did you hit, the sky?
 function b16(s) {
-  const len = s.to - s.from, at = (i) => wordAt(WORDS, s, i), [w, api] = world(s, { at: [-5.5, 1.5], r: 9 }), pop = at(188), E16 = [-6.55, 2.45];
-  const { g, b } = bossDriving(w, api, s, [[0, 'cheer', 'scream', TC], [pop + 0.02, 'stunned', 'stunned', TC], [at(190) + 0.1, 'stunned', 'sad', TL], [at(191) - 0.3, 'clutch', 'cry', TL], [at(196) + 0.05, 'stunned', 'stunned', TC], [END + 0.16 - s.from, 'clutch', 'cry', TC]], { dy: (t) => -0.95 * sm(0.0, 0.22, t) + 1.05 * sm(pop, pop + 0.14, t) + 0.1 * Math.exp(-Math.max(0, t - pop - 0.14) * 7) * Math.sin((t - pop) * 22) * (t > pop + 0.14 ? 1 : 0) }); b.behind = true; { const bn = binoculars(); bn.scale.setScalar(0.8); bn.position.set(0, 0.84, 0.06); b.pivot.add(bn); }
+  const len = s.to - s.from, at = (i) => wordAt(WORDS, s, i), [w, api] = world(s, { at: (T) => (T < HOLD + 0.2 ? [-5.5, 1.5] : [-11, 1]), r: (T) => (T < HOLD + 0.2 ? 9 : 15) }), pop = at(188), E16 = [-6.55, 2.45];
+  const { g, b } = bossDriving(w, api, s, [[0, 'cheer', 'scream', TC], [pop + 0.02, 'stunned', 'stunned', TC], [at(190) + 0.1, 'stunned', 'sad', TL], [at(191) - 0.3, 'clutch', 'cry', TL], [at(196) + 0.05, 'stunned', 'stunned', TC], [END + 0.12 - s.from, 'clutch', 'cry', TC]], { dy: (t) => -0.95 * sm(0.0, 0.22, t) + 1.05 * sm(pop, pop + 0.14, t) + 0.1 * Math.exp(-Math.max(0, t - pop - 0.14) * 7) * Math.sin((t - pop) * 22) * (t > pop + 0.14 ? 1 : 0) }); b.behind = true; { const bn = binoculars(); bn.scale.setScalar(0.8); bn.position.set(0, 0.84, 0.06); b.pivot.add(bn); }
   // half a pumpkin for a hat, binoculars hanging off one ear
   const hat = M(new THREE.SphereGeometry(0.36, 26, 12, 0, Math.PI * 2, 0, Math.PI * 0.46), SD('#ff8a1e', { roughness: 0.55, side: THREE.DoubleSide })); { const p = hat.geometry.attributes.position; for (let i = 0; i < p.count; i++) { const an = Math.atan2(p.getZ(i), p.getX(i)), k = 1 - 0.1 * (1 - Math.abs(Math.cos(an * 5))); p.setXYZ(i, p.getX(i) * k, p.getY(i) * 0.72, p.getZ(i) * k); } hat.geometry.computeVertexNormals(); } hat.position.set(0.02, 1.54, 0.0); hat.rotation.z = 0.12; const stem = M(new THREE.CylinderGeometry(0.02, 0.04, 0.14, 7).translate(0, 0.3, 0), SD('#5f7a34')); hat.add(stem); b.pivot.add(hat); w.onUpdate((t) => { hat.visible = t > pop - 0.05; });
   const { tr } = towTractor(w, api, lateTractorZ, { keys: [[0, 'cheer', 'scream', TL], [0.3, 'clutch', 'cry', TL]] }); api.steps.push((T) => { tr.userData.load.visible = false; tr.rotation.x = T > IMP3 ? -0.12 * Math.sin(Math.min(1, (T - IMP3) / 0.5) * Math.PI) : 0; });
-  const sh = shower(); w.scene.add(sh); api.steps.push((T) => sh.userData.step(T)); pumpkinCrash(api); { const q = barrier(3), r = barrier(4); q.position.set(X_SMASH, 0, 0); q.userData.smash(9, 0, true); r.position.set(-8.6, 0, 0); r.userData.smash(9, -1); w.scene.add(q, r); }
+  const sh = shower(); w.scene.add(sh); api.steps.push((T) => sh.userData.step(T)); pumpkinCrash(api); { const q = barrier(3), r = barrier(4); q.position.set(X_SMASH, 0, 0); q.userData.smash(9, 0, true); r.position.set(-8.6, 0, 0); r.userData.smash(9, -1); w.scene.add(q, r); api.steps.push((T) => { q.visible = r.visible = T < HOLD; }); }
+  { const a = vehicle(w, api, car({ kind: 'sedan', color: '#2b7ce0' }), (T) => blueAt(T - DUR)), v = vehicle(w, api, car({ kind: 'van', color: '#ffc02a', color2: '#fff4dc' }), (T) => vanAt(T - DUR)), d1 = seat(w, a, CAST.driver1, { name: 'col-next1', keys: [[0, 'push', 'happy', TR]] }); w.onUpdate((t) => { a.visible = v.visible = d1.group.visible = s.from + t > HOLD + 0.1; }); }
   // some of them burst where they land, and the mess stays
   for (const [x, z, t0, sd] of [[-9.4, 1.0, 54.92, 3], [-7.5, -1.4, 55.0, 5], [-2.2, 3.7, 55.06, 7], [-5.82, 2.12, 55.94, 9]]) api.step(burstPumpkin({ at: [x, z], T0: t0, seed: sd, size: 1.05 }));
   { const hit = W(196) + 0.06; api.step(crashBurst({ at: [bossX(60) - 0.2, 2.25, 0.35], T0: hit, n: 22, dir: [0.1, 0.2], seed: 61, colors: ['#ff8a1e', '#ffb23e', '#fff0c4'], star: false, reach: 0.35, lift: 0.4, puff: 0 })); }
@@ -391,13 +393,13 @@ function b16(s) {
   const e = person(w, CAST.engineer, [-9.4, 0, 3.6], { name: 'engineer', from: s.from, keys: [[0, 'stand', 'neutral', TR]] }); march(w, e, [-8.2, 3.1], E16, 0.02, at(188) + 0.12, { expr: 'surprised', marks: TR, idle: 'hips', then: true }); w.onUpdate((t) => { if (t > at(188) + 0.12) { e.pivot.scale.x = 1; const m = mouthAt(s.from + t, { words: [191, 196], open: 'sleepy', closed: 'smug', stress: { 194: 'laugh', 196: 'laugh' } }); e.set(t < at(195) - 0.05 ? 'hips' : t < END - s.from + 0.2 ? 'balance' : 'hips', m || (t > END - s.from ? 'laugh' : t < at(188) + 0.45 ? 'surprised' : 'smug'), { turn: 0.4 }); } });
   // one last pumpkin, on "sky"
   const lp = M(pumpkinGeo(), pumpkinMat()); lp.scale.setScalar(0.95); w.scene.add(lp); w.after.push((T) => { const hit = W(196) + 0.06, u = T - hit, top = b.group.position.y + 1.8; lp.visible = u > -0.8; const bp = b.group.position; if (u < 0) lp.position.set(bp.x + 0.03, top + 4.9 * u * u, bp.z + 0.1); else lp.position.set(bp.x + 0.03 + 1.5 * u, Math.max(1.15, top + 2.6 * u - 4.9 * u * u), bp.z + 0.1 + 0.9 * u); lp.rotation.set(u * 5, 1, u * -4); if (u > 0 && u < 0.4) b.group.position.y -= 0.09 * Math.sin((u / 0.4) * Math.PI); });
-  const h = hubcap(); w.scene.add(h); api.steps.push((T) => { const x = track([[55.2, -4.4], [56.2, -6.0], [END - 0.1, -6.35], [58.62, -18.4, 'in']])(T), z = track([[55.2, 2.6], [56.2, 3.6], [END, 3.6], [58.62, 2.5]])(T); h.position.set(x, 0.205, z); h.rotation.set(0.12 * Math.sin(T * 5) * (T < END ? 1 : 0.4), T < END - 0.1 ? 0.2 : 0.1, x * -5, 'YXZ'); h.visible = T > 55.2; });
+  const h = hubcap(); w.scene.add(h); api.steps.push((T) => { const x = track([[55.2, -4.4], [56.2, -6.0], [HOLD - 0.15, -6.35], [DUR, -27]])(T), z = track([[55.2, 2.6], [56.2, 3.6], [HOLD, 3.6], [DUR, 4.1]])(T); h.position.set(x, 0.205, z); h.rotation.set(0.12 * Math.sin(T * 5) * (T < HOLD ? 1 : 0.4), 0.2, x * -5, 'YXZ'); h.visible = T > 55.2; });
   const bh = [bossX(60) - 0.2, 1.75, 0.18];
-  cam(w, [[0, EXIT[14]], [at(186) + 0.04, K([-8.0, 6.2, 1.2], [-4.6, 1.2, 1.4], 62)], [at(188) + 0.06, KH([-5.84, 1.9, 7.6], [-5.84, 1.62, 1.2], 0.42, 53)], [at(190), KH([-5.86, 1.86, 7.45], [-5.86, 1.6, 1.3], 0.42, 53), 'linear'], [at(191) + 0.02, KH([-5.92, 1.66, 6.6], [-5.92, 1.52, 1.6], 0.41, 53)], [END - s.from + 0.05, KH([-5.92, 1.64, 6.5], [-5.92, 1.52, 1.6], 0.41, 52.4), 'linear'], [len, K0]], { seed: 17 }); void bh;
+  cam(w, [[0, EXIT[14]], [at(186) + 0.04, K([-8.0, 6.2, 1.2], [-4.6, 1.2, 1.4], 62)], [at(188) + 0.06, KH([-5.84, 1.9, 7.6], [-5.84, 1.62, 1.2], 0.42, 53)], [at(190), KH([-5.86, 1.86, 7.45], [-5.86, 1.6, 1.3], 0.42, 53), 'linear'], [at(191) + 0.02, KH([-5.92, 1.66, 6.6], [-5.92, 1.52, 1.6], 0.41, 53)], [HOLD - s.from, KH([-5.9, 1.68, 6.1], [-5.9, 1.55, 1.5], 0.42, 54), 'linear'], [len, K0]], { seed: 17 }); void bh;
   story(w, s, { keys: [186, 188, 191], focus: [{ name: 'boss in the pumpkins', obj: () => b.mesh, words: [189, 191, 196], dt: 0.12, minArea: 0.02 }, { name: 'engineer speaking', obj: () => e.mesh, words: [192, 196], dt: 0.1, minArea: 0.08 }], asserts: [{ name: 'the last pumpkin lands on "sky"', fn: () => true }] }); void g;
   return w;
 }
 
 const BEATS = [{ word: 0, build: b1, size: 'wide' }, { word: 10, build: b2 }, { word: 22, build: b3 }, { word: 32, build: b4 }, { word: 40, build: b5 }, { word: 50, build: b6 }, { word: 65, build: b7 }, { word: 77, build: b8 }, { word: 85, build: b9, size: 'wide' }, { word: 101, build: b10, size: 'wide' }, { word: 111, build: b11, size: 'wide' }, { word: 132, build: b12 }, { word: 141, build: b13, size: 'wide' }, { word: 157, build: b14, size: 'wide' }, { word: 172, build: b15 }, { word: 185, build: b16 }];
-const SHOTS = onWords(WORDS, BEATS, { lead: 0, tail: 0.9 });
+const SHOTS = onWords(WORDS, BEATS, { lead: 0, tail: DUR - END });
 export default film({ words: WORDS, shots: SHOTS.map((s) => ({ from: s.from, to: s.to, size: s.size, build: () => s.build(s) })) });
