@@ -7,7 +7,7 @@ Checked on 22 Dec 2026. The two truckers, the race, the winter's contract, the s
 - S3: University of Alaska Geophysical Institute, "Ice Travelers Beware" (opened): https://www.gi.alaska.edu/alaska-science-forum/ice-travelers-beware
 - S4: Wikipedia, Ice road (opened): https://en.wikipedia.org/wiki/Ice_road
 - S5: Wikipedia, Tibbitt to Contwoyto Winter Road (opened): https://en.wikipedia.org/wiki/Tibbitt_to_Contwoyto_Winter_Road
-- S6: Bates & Shapiro 1981, J. Geophys. Res. 86(C7) (abstract seen in search results only): https://earthref.org/ERR/45813
+- S6: Bates & Shapiro 1981, J. Geophys. Res. 86(C7) (abstract read in search results only): https://earthref.org/ERR/45813
 
 | Fact (script line) | Sources |
 |---|---|
