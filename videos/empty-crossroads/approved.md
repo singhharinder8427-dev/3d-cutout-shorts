@@ -6,3 +6,4 @@
 - 22 Dec 2026: voice take received (take_original.wav, 65.8 s, every word matches the script). vo.wav = pauses cut to about 0.2 s between sentences and
   0.1 s inside them (30 cuts, nothing louder than -35 dB removed), no speed-up, -15.5 LUFS, peak -1.4 dB: 57.7 s of speech, film length about 58.6 s.
   Storyboard v1 written, awaiting approval (STOP 3).
+- 22 Dec 2026, STOP 3: the user approved storyboard v1, including rendering small test stills. No sound asked for. Next: build, numeric QA, board (STOP 4).
