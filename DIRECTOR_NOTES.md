@@ -182,3 +182,15 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **A camera arc round a person keeps them in frame only with a middle key aimed at their head;** two keys swing past them.
 - The renderer serves only the Short's own folder: copy shared helpers in (`ce-base.js`).
 
+
+## Turning office build notes (22 Dec 2026)
+- **Background people:** set `extra: true` on a card the beat is not about; the framing audit skips it. Keep it off everyone the line is about.
+- **Walls with real windows:** `userData.openings` lets the lens fly through; its clearance to the frame is still measured.
+- **Shared scenery at joins goes in one function on film time** (`puddle`, `rollerCrew`, `toys`, `callers`, `left` in `scene.js`), called from both beats.
+- **Readable signs need about half a second at rest:** a board that flipped as the camera left could not be read.
+- **Length:** scripts run 188-205 words a minute on the user's takes, not 210. About 215 words fill 67 s.
+- **Other chats' jokes:** two scripts written on the same day had the same spit-take. Read the newest scripts in `videos/` before writing one.
+
+## Turning office feedback (22 Dec 2026)
+- **The user's words:** "Video is finished", about the version with music and sound effects. No changes asked for, nothing singled out.
+- **Push next time:** crowds that follow the action with their eyes; a last frame that matches frame 0 in more than one object.

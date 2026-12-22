@@ -266,8 +266,14 @@ def hubcap_roll(p):
     d = p.get('dur', 0.9); t = T(d); w = 0.6 + 0.4 * np.sin(2 * np.pi * (7 + 5 * t / d) * t); return norm((0.5 * np.sin(2 * np.pi * 1240 * t) + 0.35 * np.sin(2 * np.pi * 2090 * t) + 0.6 * norm(band(noise(d), 700, 3800))) * w * fade(d, 0.05, 0.25))
 WIDE = ('turbine', 'cheer', 'jet', 'lava', 'fire', 'sea', 'wave', 'water_rush', 'wind', 'crowd', 'engine', 'rocks', 'timber', 'grind')   # mixed wide: a second take fills the sides
 
+def phone(p):
+    """An old telephone bell: two gongs hit 22 times a second by one clapper."""
+    d = p.get('dur', 0.8); t = T(d); f = p.get('pitch', 1380); out = np.zeros(len(t))
+    for k in range(int(d * 22)):
+        j = int(k * SR / 22); u = t[: len(t) - j]; q = f * (1 if k % 2 else 1.19); out[j:] += (np.sin(2 * np.pi * q * u) + 0.45 * np.sin(2 * np.pi * q * 2.41 * u)) * np.exp(-u / 0.09)
+    return norm(out * np.clip((d - t) / 0.06, 0, 1))
 SFX = {k: v for k, v in globals().items() if callable(v) and k in (
-    'splash', 'water_rush', 'drip', 'squelch', 'whoosh', 'thud', 'impact', 'boom', 'clank', 'wood_scrape', 'creak', 'winch', 'gulp', 'hooves', 'snort',
+    'phone', 'splash', 'water_rush', 'drip', 'squelch', 'whoosh', 'thud', 'impact', 'boom', 'clank', 'wood_scrape', 'creak', 'winch', 'gulp', 'hooves', 'snort',
     'whinny', 'footsteps', 'crowd', 'drum_hit', 'drum_roll', 'horn', 'bugle', 'bell', 'chime', 'tick', 'riser', 'downer', 'sting_dark', 'sting_win', 'wind',
     'jet', 'lava', 'fire', 'ignite', 'sizzle', 'engine', 'rock_crack', 'rocks', 'timber', 'grind', 'wave', 'sea', 'gulls', 'squeak', 'pop', 'flop', 'clicks', 'counter',
     'yell', 'scream', 'gasp', 'sob', 'laugh', 'cheer', 'cough', 'turbine', 'backfire', 'slam', 'ratchet', 'tracks', 'hairdryer', 'paper', 'rip', 'boing', 'snuffs', 'spit',
