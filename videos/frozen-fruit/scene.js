@@ -91,22 +91,24 @@ const EXIT = [
   K([-1.0, 1.9, 9.6], [0.9, 1.4, 4.9], 60),                  // 11 -> 12: over the fence end
   K([-1.3, 1.35, 7.7], [-3.0, 0.8, 2.4], 58),                // 12 -> 13: back to her field
   K([-3.85, 0.5, 2.05], [-4.05, 0.27, 1.35], 46),            // 13 -> 14: on the bright red berry
-  K([-7.2, 2.5, 12.2], [-7.9, 1.25, 7.7], 58),               // 14 -> 15: down to the fire
+  K([-8.0, 1.95, 11.2], [-8.1, 0.1, 9.15], 44),               // 14 -> 15: down to the fire
   KH([-8.0, 1.45, 11.05], [-8.1, HEAD, 7.45], 0.4, 58),      // 15 -> 16: to the fence
 ];
 
+/** Someone from the neighbouring beat who is on screen at the join: shown only while show(t). */
+function guest(w, look, pos, key, show, o = {}) { const c = person(w, look, pos, { name: `col-${look.id}-join`, keys: [[0, ...key]], ...o }); w.onUpdate((t) => { c.group.visible = !!show(t); }); return c; }
 // ================================================================ beat 1: water on the coldest night
 function b1(s) {
   const [w, api, at] = world(s, { r: 3.6 }), len = w.len;
   const f = person(w, CAST.farmer, F, { name: 'farmer', keys: [[0, 'push', 'neutral', TR], [1.55, 'push', 'angry', TR], [at(9), 'push', 'shout', RED]], lean: (t) => 0.1 * sm(1.5, 1.9, t) - 0.24 * sm(at(9) - 0.08, at(9) + 0.04, t) + 0.14 * sm(at(9) + 0.2, at(9) + 0.5, t) });
   const f2 = person(w, CAST.farmer, FIELD, { name: 'farmer-field', keys: [[0, 'shrug', 'worried', TR], [at(20) + 0.1, 'shrug', 'angry', TR], [at(21), 'peek', 'worried', TC], [at(23), 'shrug', 'shout', RED]], lean: (t) => -0.07 * sm(at(20), at(21), t) });
   const run2 = person(w, CAST.weeper, [-4.0, -3.3], { name: 'weeper', keys: [[0, 'cheer', 'scream', TL]] });
-  const r3 = person(w, CAST.weeper, [-3.925, -1.6], { name: 'weeper-run', keys: [[0, 'run', 'scream', TL]] }), r4 = person(w, CAST.biter, [-3.925, -3.0], { name: 'biter-run', keys: [[0, 'cheer', 'shout', TR]] }); march(w, r3, [-3.925, -0.9], [-3.925, 1.9], 0, 1.6, { stepL: 0.47, pose: 'run' }); march(w, r4, [-6.225, -1.2], [-6.225, 1.2], 0, 1.6, { stepL: 0.52 }); w.onUpdate((t) => { r3.group.visible = r4.group.visible = t < 2.2; });
+  const r3 = person(w, CAST.weeper, [-3.925, -1.6], { name: 'weeper-run', keys: [[0, 'run', 'scream', TL]] }), r4 = person(w, CAST.biter, [-3.925, -3.0], { name: 'biter-run', keys: [[0, 'cheer', 'shout', TR]] }); march(w, r3, [-3.925, -0.9], [-3.925, 1.9], 0, 1.6, { stepL: 0.47, pose: 'run' }); march(w, r4, [-6.225, -2.2], [-6.225, -0.8], 0, 1.6, { stepL: 0.52 }); w.onUpdate((t) => { r3.group.visible = t < 2.2; r4.group.visible = t < 1.28; });
 
   w.onUpdate((t) => { f.group.visible = t < 3.0; f2.group.visible = run2.group.visible = t > at(14) + 0.05; run2.motion.lean += 0.25 * Math.sin((t - at(21)) * 9) * Math.exp(-Math.max(0, t - at(21)) * 2) * (t > at(21) ? 1 : 0); });
   breath(w, f2, (t) => t > at(20), 5); lit(w, [0, [-4, 3], 8], [1.3, [-2, 5], 6], [2.7, [-4.6, 0], 7]);
   w.dof = { focus: 5 }; w.onUpdate((t) => { w.dof.focus = t < 1.3 ? 4 : t < 2.7 ? 3.1 : lerp(9, 1.25, sm(3.3, 3.95, t)) + (t > at(20) - 0.1 ? 2.2 * sm(at(20) - 0.1, at(21), t) : 0); });
-  cam(w, [[0, K0], [1.02, K([-4.5, 1.45, 4.85], [-5.0, 1.08, 0], 62), 'linear'], [at(8) + 0.05, KH([-1.75, 1.5, 8.8], H(F), 0.42, 57)], [at(9) + 0.12, KH([-1.5, 1.45, 8.2], H(F), 0.42, 55)], [at(9) + 0.56, KH([-1.6, 1.5, 8.2], H(F), 0.42, 55), 'linear'], [at(11) + 0.25, K([-3.9, 3.5, 4.2], [-5.2, 0.3, -8], 64)], [at(14) + 0.04, K([-3.84, 0.98, 2.62], [-4.1, 0.3, 1.35], 48)], [at(16), K([-3.84, 0.92, 2.5], [-4.1, 0.3, 1.35], 48), 'linear'], [at(21) + 0.02, KH([-4.55, 1.5, 3.65], H(FIELD), 0.42, 60)], [at(24), KH([-4.5, 1.45, 3.45], H(FIELD), 0.42, 60), 'linear'], [len, EXIT[0]]], [[at(9) + 0.02, 0.02]]);
+  cam(w, [[0, K0], [1.02, K([-4.5, 1.45, 4.85], [-5.0, 1.08, 0], 62), 'linear'], [at(8) + 0.05, KH([-1.75, 1.5, 8.8], H(F), 0.42, 57)], [at(9) + 0.12, KH([-1.5, 1.45, 8.2], H(F), 0.42, 55)], [at(9) + 0.56, KH([-1.6, 1.5, 8.2], H(F), 0.42, 55), 'linear'], [at(11) + 0.25, K([-3.9, 3.5, 4.2], [-5.2, 0.3, -8], 64)], [at(14) + 0.04, K([-3.84, 0.98, 2.62], [-4.1, 0.3, 1.35], 48)], [at(20) - 0.2, K([-3.84, 0.92, 2.5], [-4.1, 0.3, 1.35], 48), 'linear'], [at(21) + 0.02, KH([-4.55, 1.5, 3.65], H(FIELD), 0.42, 60)], [at(24), KH([-4.5, 1.45, 3.45], H(FIELD), 0.42, 60), 'linear'], [len, EXIT[0]]], [[at(9) + 0.02, 0.02]]);
   story(w, s, { keys: [9, 14, 21], focus: [{ name: 'red berry', obj: () => api.hero, words: [14], dt: 0.2, minArea: 0.015 }, { name: 'farmer', obj: () => f.mesh, words: [9], minArea: 0.06 }], asserts: [{ name: 'sprinkler on from frame 0', fn: (t) => S.power(0, s.from + t) > 0.15 }] });
   return w;
 }
@@ -122,6 +124,7 @@ function b2(s) {
   w.dof = { focus: 2 }; w.onUpdate((t) => { w.dof.focus = lerp(1.6, 3.8, sm(at(33), at(36), t)) + (t > len - 0.6 ? 6 * sm(len - 0.6, len - 0.35, t) * (1 - sm(len - 0.3, len, t)) - 1.2 * sm(len - 0.3, len, t) : 0); });
   const mid = [-3.95, HEAD, -5.35];
   cam(w, [[0, EXIT[0]], [at(26) + 0.1, K([-3.925, 1.0, 2.5], [-4.2, 0.26, 1.35], 48)], [at(28) + 0.05, K([-3.925, 1.0, 1.6], [-4.22, 0.26, 0.45], 48)], [at(30) + 0.03, K([-3.925, 0.98, 0.3], [-4.24, 0.26, -0.85], 46)], [at(33), K([-3.925, 1.0, 0.05], [-4.24, 0.26, -1.1], 46), 'linear'], [at(36) + 0.05, KH([-3.95, 1.5, -1.1], mid, 0.43, 58)], [at(37), KH([-3.95, 1.5, -1.2], mid, 0.43, 58), 'linear'], [at(39) + 0.02, KH([-3.95, 1.45, -1.55], mid, 0.43, 58)], [len - 0.62, KH([-3.95, 1.5, -1.5], mid, 0.43, 58), 'linear'], [len, EXIT[1]]]);
+  guest(w, CAST.neighbour, N, ['point', 'shout', TR], (t) => t > len - 0.6, { flip: true }); guest(w, CAST.farmer, F, ['push', 'neutral', TR], (t) => t > len - 0.6); guest(w, CAST.farmer, FIELD, ['shrug', 'shout', RED], (t) => t < 0.45);
   story(w, s, { keys: [28, 30, 37, 39], focus: [{ name: 'crying picker', obj: () => c.mesh, words: [37, 39], minArea: 0.03 }], asserts: [{ name: 'row is iced on "locked"', fn: (t) => t < at(31) || api.ice.userData.u.op.value > 0 }] });
   return w;
 }
@@ -139,12 +142,12 @@ function b3(s) {
 // ================================================================ beat 4: she just opens the valve wider
 function b4(s) {
   const [w, api, at] = world(s, { focus: [-2.5, 1], r: 3 }), len = w.len, soak = at(56);
-  const f = person(w, CAST.farmer, F, { name: 'farmer', keys: [[0, 'push', 'neutral', TR], [at(51), 'push', 'smug', TR], [at(55), 'push', 'smug', { turn: 0.6 }]], lean: (t) => -0.05 * sm(at(51), at(51) + 0.2, t) + 0.03 * Math.sin((t - at(51)) * 9) * (t > at(51) && t < at(56) ? 1 : 0) });
+  const f = person(w, CAST.farmer, F, { name: 'farmer', keys: [[0, 'push', 'smug', TR], [at(51), 'push', 'smug', TR], [at(55), 'push', 'smug', { turn: 0.6 }]], lean: (t) => -0.05 * sm(at(51), at(51) + 0.2, t) + 0.03 * Math.sin((t - at(51)) * 9) * (t > at(51) && t < at(56) ? 1 : 0) });
   const c = neighbourAt(w, { keys: [[0, 'hold', 'laugh', TR], [soak - 0.05, 'stunned', 'scream', TC], [soak + 0.42, 'shrug', 'stunned', TC]], lean: (t) => -0.13 * sm(soak - 0.04, soak + 0.08, t) });
   person(w, CAST.shouter, [-3.4, 4.9], { name: 'shouter', keys: [[0, 'cheer', 'shout', TR], [soak, 'cheer', 'laugh', TR]] });
-  const j = jet({ from: () => [HEADS[1][0] + 0.18, 1.42, HEADS[1][1]], to: () => [N[0] - 0.02, 1.66, N[1] + 0.02], power: (T) => 0.8 * sm(W(56) - 0.24, W(56) - 0.02, T) * (1 - sm(W(56) + 0.38, W(56) + 0.62, T)), sag: 0.75, seed: 6, r: 0.034 }); w.scene.add(noRay(j)); w.after.push((t) => j.userData.step(s.from + t, w));
+  const j = jet({ from: () => [HEADS[1][0] + 0.18, 1.42, HEADS[1][1]], to: () => [N[0] - 0.02, 1.66, N[1] + 0.02], power: (T) => 0.8 * sm(W(56) - 0.24, W(56) - 0.02, T) * (1 - sm(W(56) + 0.28, W(56) + 0.5, T)), sag: 0.75, seed: 6, r: 0.034 }); w.scene.add(noRay(j)); w.after.push((t) => j.userData.step(s.from + t, w));
   burst(w, { at: [N[0], 1.7, N[1] + 0.12], t0: soak, n: 60, v: 1.9, up: 2.6, size: 0.022, life: 0.62, color: '#d8ecff', seed: 9 }); breath(w, c, () => true, 4); lit(w, [0, [-0.4, 5.4], 6]);
-  cam(w, [[0, EXIT[2]], [at(51) + 0.1, K([-1.3, 1.42, 7.95], [-1.3, 1.14, 5.75], 55)], [at(53), K([-1.31, 1.42, 7.9], [-1.3, 1.14, 5.75], 55), 'linear'], [at(54) + 0.05, KH([-1.35, 1.5, 7.9], H(F), 0.42, 54)], [soak - 0.3, KH([-1.33, 1.5, 7.85], H(F), 0.42, 54), 'linear'], [soak + 0.03, KH([0.3, 1.55, 8.35], H(N), 0.44, 56)], [soak + 0.4, KH([0.32, 1.55, 8.4], H(N), 0.44, 56), 'linear'], [len, EXIT[3], 'in']]);
+  cam(w, [[0, EXIT[2]], [at(51) + 0.1, K([-1.3, 1.42, 7.95], [-1.3, 1.14, 5.75], 55)], [at(53), K([-1.31, 1.42, 7.9], [-1.3, 1.14, 5.75], 55), 'linear'], [at(54) + 0.05, KH([-1.35, 1.5, 7.9], H(F), 0.42, 54)], [soak - 0.3, KH([-1.33, 1.5, 7.85], H(F), 0.42, 54), 'linear'], [soak + 0.03, KH([0.3, 1.55, 8.35], H(N), 0.44, 56), 'linear'], [soak + 0.4, KH([0.32, 1.55, 8.4], H(N), 0.44, 56), 'linear'], [len, EXIT[3], 'in']]);
   story(w, s, { keys: [51, 56], focus: [{ name: 'valve wheel', obj: () => api.wheel, words: [51, 53], dt: 0.12, minArea: 0.012 }, { name: 'neighbour soaked', obj: () => c.mesh, words: [56], minArea: 0.06 }] });
   return w;
 }
@@ -154,7 +157,7 @@ function b5(s) {
   const box2 = M(new THREE.BoxGeometry(0.9, 0.3, 0.6).translate(ks[0], 0.15, ks[1]), SD('#8a6a48')); w.scene.add(box2);
   const k = person(w, CAST.keeper, ks, { y: 0.3, name: 'keeper', keys: [[0, 'hold', 'happy', TC], [at(67) + 0.1, 'stunned', 'worried', TC], [at(70), 'raise', 'shout', TC], [at(72), 'clutch', 'cry', TC]] });
   for (const [look, x, z, e] of [['weeper', -3.6, 5.9, 'cry'], ['shouter', -4.5, 5.9, 'shout'], ['biter', -2.7, 6.0, 'worried']]) person(w, CAST[look], [x, z], { name: `col-${look}`, keys: [[0, e === 'shout' ? 'cheer' : 'clutch', e, TC]] });
-  person(w, CAST.farmer, F, { name: 'col-farmer', keys: [[0, 'push', 'smug', TR]] }); const n = neighbourAt(w, { name: 'col-neighbour', keys: [[0, 'cheer', 'angry', RED]] }); void n;
+  person(w, CAST.farmer, F, { name: 'col-farmer', keys: [[0, 'push', 'smug', TR]] }); const n = neighbourAt(w, { name: 'col-neighbour', keys: [[0, 'shrug', 'stunned', TC], [0.45, 'cheer', 'angry', RED], [at(68), 'hips', 'smug', TR]] }); void n;
   // frost runs over the stall
   const fr = noRay(new THREE.Mesh(new THREE.PlaneGeometry(2.5, 0.8).rotateX(-Math.PI / 2).translate(MAP.stall[0], 0.965, MAP.stall[1]), blendKeepAlpha(new THREE.MeshBasicMaterial({ map: softSprite(), color: '#e4f0ff', transparent: true, opacity: 0 })))); fr.renderOrder = 2; w.scene.add(fr); w.onUpdate((t) => { fr.material.opacity = 0.85 * S.stallFreeze(s.from + t); fr.scale.x = 0.3 + 1.4 * S.stallFreeze(s.from + t); });
   { const wind = steam({ at: (T, i) => [MAP.stall[0] - 3 + 5 * hash(i, 4), 0.9 + hash(i, 5), MAP.stall[1] + 0.9 * hash(i, 6)], n: 26, rise: 0.2, spread: 0.5, size: 0.7, life: 0.9, color: '#d6e6ff', opacity: 0.22, wind: [2.2, 0.1], seed: 14, on: (T) => S.stallFreeze(T) * (1 - S.stallSlump(T)) }); w.scene.add(noRay(wind)); w.after.push((t) => wind.userData.step(s.from + t, w)); }
@@ -179,15 +182,16 @@ function b6(s) {
 }
 // ================================================================ beat 7: he goes to bed laughing
 function b7(s) {
-  const [w, api, at] = world(s, { focus: [4.5, 2], r: 5, hisNear: true }), len = w.len, A = [0.85, 5.85], Z = [4.15, 6.1], t0 = 0.1, t1 = at(100) + 0.1;
-  const c = neighbourAt(w, { pos: A, flip: false, keys: [[0, 'stand', 'laugh', TR], [at(97), 'stand', 'smug', TR], [at(99), 'stand', 'happy', TR]] }); march(w, c, A, Z, t0, t1, {}); const co = cone(); holds(w, c, [[co, { hand: [0.294, 0.71], rot: [0, 0, -0.2] }, () => true]]); co.scale.setScalar(0.85);
+  const [w, api, at] = world(s, { focus: [4.5, 2], r: 5, hisNear: true }), len = w.len, A = [0.85, 5.85], Z = [4.15, 6.1], t0 = 0.16, t1 = at(100) + 0.1;
+  const c = neighbourAt(w, { pos: A, flip: true, keys: [[0, 'pointer', 'smug', TR], [0.12, 'stand', 'laugh', TR], [at(97), 'stand', 'smug', TR], [at(99), 'stand', 'happy', TR]] }); march(w, c, A, Z, t0, t1, {}); const co = cone(), co2 = cone(); holds(w, c, [[co, { hand: [0.294, 0.71], rot: [0, 0, -0.2], scale: 0.85 }, (t) => t >= 0.12], [co2, { hand: 'pointer', rot: [0.12, 0, -0.1] }, (t) => t < 0.12]]); w.onUpdate((t) => { c.flip = t < 0.12 ? -1 : 1; if (!c.stepping) c.pivot.scale.x = c.flip; });
   for (let i = 1; i <= 6; i++) burst(w, { at: [lerp(A[0], Z[0], i / 6), 0.06, 6.15], t0: t0 + (i * (t1 - t0)) / 6, n: 16, color: '#c9a47c', v: 0.9, up: 0.8, size: 0.022, life: 0.55, seed: i * 3 });
   const [wx, , wz] = MAP.win, bed = at(104), hatT = at(105) + 0.12; const z = person(w, CAST.sleeper, [wx - 0.12, wz - 1.0], { name: 'sleeper', behind: true, y: 0.5, keys: [[0, 'cheer', 'happy', TC], [bed + 0.02, 'hold', 'laugh', TC], [hatT + 0.1, 'cheer', 'laugh', TC]] });
   z.contact.visible = false; w.onUpdate((t) => { const u = clamp01((t - bed + 0.3) / 0.3), d = Math.max(0, t - bed); z.group.position.y = lerp(0.62, 0.3, u * u) + 0.08 * Math.abs(Math.sin(d * 12)) * Math.exp(-d * 5); api.quilt.scale.y = 1 - 0.25 * Math.exp(-d * 6) * (t > bed ? 1 : 0); c.group.visible = t < bed - 0.25; z.group.visible = t > at(101); });
   // the thought of her field: feathers jump out of the pillow
   burst(w, { at: [wx, 1.35, wz - 0.75], t0: bed, n: 26, color: '#fffaf0', v: 0.9, up: 1.5, size: 0.03, life: 0.95, seed: 31 });
   lit(w, [0, [2.6, 5.8], 6], [at(101), [13.4, 6], 7]); w.dof = {}; w.onUpdate((t) => { w.dof.focus = t < at(101) ? undefined : t < len - 0.4 ? 4.4 : 12; });
-  cam(w, [[0, EXIT[5]], [at(95), KH([1.9, 1.5, 9.25], [1.9, HEAD, 5.95], 0.42, 56)], [at(98), KH([3.2, 1.5, 9.3], [3.1, HEAD, 6.0], 0.42, 56), 'linear'], [at(99) + 0.1, KH([3.9, 1.35, 9.1], [3.75, HEAD, 6.05], 0.4, 58)], [at(101) + 0.22, KH([4.3, 1.4, 9.15], [4.15, HEAD, 6.1], 0.4, 58), 'linear'], [bed - 0.02, KH([wx - 0.2, 1.8, 10.0], [wx - 0.12, 1.72, wz - 1], 0.43, 50)], [at(105) + 0.05, KH([wx - 0.15, 1.78, 9.6], [wx - 0.12, 1.72, wz - 1], 0.43, 50)], [len - 0.42, KH([wx - 0.18, 1.78, 9.6], [wx - 0.12, 1.72, wz - 1], 0.43, 50), 'linear'], [len, EXIT[6], 'in']]);
+  cam(w, [[0, EXIT[5]], [at(95), KH([1.9, 1.5, 9.25], [1.9, HEAD, 5.95], 0.42, 56)], [at(98), KH([3.2, 1.5, 9.3], [3.1, HEAD, 6.0], 0.42, 56), 'linear'], [at(99) + 0.1, KH([3.9, 1.35, 9.1], [3.75, HEAD, 6.05], 0.4, 58)], [at(101) + 0.22, KH([4.3, 1.4, 9.15], [4.15, HEAD, 6.1], 0.4, 58), 'linear'], [bed - 0.02, KH([wx - 0.2, 1.8, 10.0], [wx - 0.12, 1.72, wz - 1], 0.43, 50), 'out'], [at(105) + 0.05, KH([wx - 0.15, 1.78, 9.6], [wx - 0.12, 1.72, wz - 1], 0.43, 50)], [len - 0.42, KH([wx - 0.18, 1.78, 9.6], [wx - 0.12, 1.72, wz - 1], 0.43, 50), 'linear'], [len, EXIT[6], 'in']]);
+  guest(w, CAST.farmer, [-12.72, 5.98], ['lean', 'blink', TL], (t) => t > len - 0.45); guest(w, CAST.biter, [-15.75, 6.0], ['stand', 'sleepy', TR], (t) => t > len - 0.45);
   story(w, s, { keys: [99, 104, 105], focus: [{ name: 'neighbour', obj: () => c.mesh, words: [96], minArea: 0.05 }, { name: 'neighbour in bed', obj: () => z.mesh, words: [105], dt: 0.1, minArea: 0.03 }] });
   return w;
 }
@@ -208,10 +212,10 @@ function b8(s) {
 // ================================================================ beat 9: the water stops and the ice goes milky
 function b9(s) {
   const [w, api, at] = world(s, { focus: [-6.2, 1.6], r: 3.6 }), len = w.len;
-  person(w, CAST.weeper, [-3.5, 6.2], { name: 'weeper', keys: [[0, 'clutch', 'cry', TL]] }); person(w, CAST.shouter, [-2.6, 6.4], { name: 'shouter', keys: [[0, 'cheer', 'scream', TL], [at(126), 'raise', 'shout', TR]] }); person(w, CAST.biter, [-1.75, 6.2], { name: 'biter', keys: [[0, 'hold', 'cry', TC]] });
-  const f = person(w, CAST.farmer, [-12.72, 5.98], { name: 'farmer', keys: [[0, 'clutch', 'scream', TL], [0.5, 'lift', 'angry', TR], [len - 0.3, 'run', 'shout', TR]] }); holds(w, f, [[wrench(), { hand: 'lift' }, (t) => t > 0.5 && t < len - 0.3], [wrench(), { hand: 'run', rot: [0, 0, -2.1] }, (t) => t >= len - 0.3]]);
+  person(w, CAST.weeper, [-3.5, 6.2], { name: 'col-weeper', keys: [[0, 'clutch', 'cry', TL]] }); person(w, CAST.shouter, [-2.6, 6.4], { name: 'col-shouter', keys: [[0, 'cheer', 'scream', TL], [at(126), 'raise', 'shout', TR]] }); person(w, CAST.biter, [-1.75, 6.2], { name: 'col-biter', keys: [[0, 'hold', 'cry', TC]] });
+  const f = person(w, CAST.farmer, [-12.72, 5.98], { name: 'farmer', keys: [[0, 'clutch', 'scream', TL], [0.5, 'lift', 'angry', TR], [len - 0.3, 'run', 'shout', RED]] }); holds(w, f, [[wrench(), { hand: 'lift' }, (t) => t > 0.5 && t < len - 0.3], [wrench(), { hand: 'run', rot: [0, 0, -2.1] }, (t) => t >= len - 0.3]]);
   lit(w, [0, [-6.4, 2], 7], [at(126), [-2, 1], 12]); w.dof = { focus: 8 }; w.onUpdate((t) => { w.dof.focus = lerp(8, 1.7, sm(at(122), at(125), t)) + 10 * sm(at(126), at(128), t); });
-  cam(w, [[0, EXIT[7]], [at(120) + 0.2, K([-8.0, 2.3, 8.2], [-6.3, 0.7, -2.6], 62)], [at(121) + 0.1, K([-7.6, 2.2, 7.9], [-6.2, 0.7, -2.6], 62), 'linear'], [at(125) + 0.03, K([-6.2, 0.74, 3.3], [-6.62, 0.34, 1.2], 52)], [at(125) + 0.36, K([-6.2, 0.7, 3.05], [-6.62, 0.34, 1.0], 52), 'linear'], [at(128) + 0.05, K([-0.9, 7.2, 12.9], [-0.7, 0.2, 1.2], 64)], [len - 0.42, K([-1.1, 7.0, 12.9], [-0.75, 0.2, 1.2], 64), 'linear'], [len, EXIT[8]]]);
+  cam(w, [[0, EXIT[7]], [at(120) + 0.2, K([-8.0, 2.3, 8.2], [-6.3, 0.7, -2.6], 62)], [at(121) + 0.1, K([-7.6, 2.2, 7.9], [-6.2, 0.7, -2.6], 62), 'linear'], [at(125) + 0.03, K([-6.2, 0.74, 3.3], [-6.62, 0.34, 1.2], 52)], [at(125) + 0.36, K([-6.2, 0.7, 3.05], [-6.62, 0.34, 1.0], 52), 'linear'], [at(128) + 0.05, K([-0.9, 7.2, 12.9], [-0.8, 0.2, 2.4], 64)], [len - 0.42, K([-1.1, 7.0, 12.9], [-0.85, 0.2, 2.4], 64), 'linear'], [len, EXIT[8]]]);
   story(w, s, { keys: [120, 125, 128], asserts: [{ name: 'jets are dying', fn: (t) => S.power(3, s.from + t) < (t < 0.3 ? 0.7 : 0.4) }, { name: 'ice is milky on "danger"', fn: (t) => t < at(125) + 0.2 || S.cloud(s.from + t) > 0.35 }] }); void api;
   return w;
 }
@@ -240,6 +244,7 @@ function b11(s) {
   const f0 = person(w, CAST.farmer, [EL[0], EL[1]], { name: 'farmer-pipe', keys: [[0, 'pointer', 'laugh', TR]] }); w.onUpdate((t) => { f0.group.visible = t < 1.0; f.group.visible = t >= 1.0; }); holds(w, f0, [[wrench(), { hand: 'pointer', rot: [0, 0, -1.42] }, () => true]]);
   lit(w, [0, [-12.8, 5], 6], [at(148) - 0.1, [-6, 2], 9], [at(150), [-5, 5.6], 7]); w.dof = {}; w.onUpdate((t) => { w.dof.focus = t < at(147) ? 4.2 : t < at(149) + 0.3 ? 9 : undefined; });
   cam(w, [[0, EXIT[9]], [at(146) + 0.04, K([-13.3, 1.45, 8.3], [-13.9, 1.1, 4.7], 56)], [at(147) - 0.05, K([-13.2, 1.5, 8.35], [-13.8, 1.15, 4.7], 56), 'linear'], [at(149) + 0.06, K([-9.4, 3.6, 8.6], [-6.8, 0.9, -4], 64)], [at(149) + 0.36, K([-9.2, 3.55, 8.7], [-6.8, 1.0, -4], 64), 'linear'], [at(151) + 0.1, KH([-5.2, 1.6, 11.3], [-5.15, HEAD, 6.25], 0.45, 60)], [at(152) + 0.3, KH([-5.1, 1.7, 11.1], [-5.15, HEAD, 6.25], 0.5, 60), 'linear'], [len, EXIT[10]]], [[at(146) + 0.03, 0.03, 4]]);
+  guest(w, CAST.neighbour, NM, ['cheer', 'sleepy', TR], (t) => t > len - 0.5);
   story(w, s, { keys: [146, 149, 151], focus: [{ name: 'pump restarts', obj: () => api.pump, words: [146], minArea: 0.04 }, { name: 'farmer', obj: () => f.mesh, words: [152], minArea: 0.03 }], asserts: [{ name: 'water back on "rains"', fn: (t) => t < at(149) + 0.4 || t > at(152) || S.power(3, s.from + t) > 0.5 }] });
   return w;
 }
@@ -256,6 +261,7 @@ function b12(s) {
   person(w, CAST.keeper, [3.15, 5.7], { name: 'keeper', keys: [[0, 'stand', 'worried', TL], [at(157), 'stunned', 'stunned', TL], [sq + 0.1, 'raise', 'scream', TL]] }); breath(w, c, () => true, 4);
   lit(w, [0, [2, 4.8], 6]); w.dof = {}; const NH = [NM[0] + 0.12, HEAD, NM[1]];
   cam(w, [[0, EXIT[10]], [at(154) + 0.12, KH([1.5, 1.5, 8.2], NH, 0.42, 56)], [at(156), KH([1.55, 1.5, 8.0], NH, 0.42, 56), 'linear'], [at(157) + 0.02, KH([1.7, 1.4, 7.25], [NM[0] + 0.2, HEAD, NM[1]], 0.36, 56)], [sq - 0.05, KH([1.7, 1.4, 7.2], [NM[0] + 0.2, HEAD, NM[1]], 0.36, 56), 'linear'], [sq + 0.2, KH([1.55, 1.5, 7.5], [NM[0], HEAD, NM[1]], 0.43, 54)], [len - 0.12, KH([1.5, 1.5, 7.45], [NM[0], HEAD, NM[1]], 0.43, 54), 'linear'], [len, EXIT[11]]]);
+  SHED.forEach(([n, x, z]) => guest(w, CAST[n], [x, z], ['stunned', 'worried', TC], (t) => t > len - 0.3));
   story(w, s, { keys: [154, 157, 159], focus: [{ name: 'neighbour', obj: () => c.mesh, words: [157, 159], minArea: 0.07 }], asserts: [{ name: 'his plants are dead', fn: () => api.his.uDead.value > 0.95 }] });
   return w;
 }
@@ -277,6 +283,7 @@ function b14(s) {
   w.onUpdate((t) => { for (const c of [...P, f]) c.group.visible = t > far; });
   lit(w, [0, [-4, 0.6], 4.5], [far + 0.1, [-6, 2], 9]); w.dof = { focus: 0.85 }; w.onUpdate((t) => { w.dof.focus = lerp(0.85, 9, sm(far, at(188) + 0.2, t)) - 4.2 * sm(at(192), at(194), t); });
   cam(w, [[0, EXIT[12]], [at(178) + 0.1, K([-3.9, 0.55, 1.86], [-4.05, 0.31, 1.35], 40)], [at(182) - 0.25, K([-3.91, 0.55, 1.87], [-4.05, 0.31, 1.35], 40), 'linear'], [at(182) + 0.08, K([-3.86, 0.42, 2.06], [-4.05, 0.26, 1.35], 50)], [far, K([-3.9, 0.42, 2.06], [-4.05, 0.26, 1.35], 50), 'linear'], [at(189) + 0.02, K([-5.6, 4.6, 9.6], [-6.7, 0.3, -0.4], 62)], [at(191) + 0.35, K([-5.8, 4.7, 9.8], [-6.75, 0.3, -0.4], 62), 'linear'], [at(194) + 0.02, KH([-6.83, 1.95, 8.6], [-6.83, HEAD, 3.1], 0.44, 57)], [len - 0.45, KH([-6.83, 1.9, 8.3], [-6.83, HEAD, 3.1], 0.44, 57), 'linear'], [len, EXIT[13]]]);
+  [['shouter', -0.72, 7.55, 'worried', TR], ['weeper', 0, 7.35, 'cry', TC], ['biter', 0.72, 7.55, 'scream', TL]].forEach(([n, dx, z, e, m]) => guest(w, CAST[n], [MAP.fire[0] + dx, z], ['hold', e, m], (t) => t > len - 0.2));
   story(w, s, { keys: [178, 182, 189, 194], focus: [{ name: 'hero berry', obj: () => api.hero, words: [179, 182], minArea: 0.06 }, { name: 'jugs', obj: () => api.jugs, words: [193], dt: 0.3, minArea: 0.08 }] });
   return w;
 }
@@ -299,9 +306,10 @@ function b16(s) {
   const hb = berry(0.15); holds(w, f, [[hb, { hand: 'pointer', z: 0.08, scale: 0.15 }, (t) => t < let0]]); hb.position.y -= 0.0;
   const fb = berry(0.15); w.scene.add(fb); const a = V(0, 0, 0), b = V(0, 0, 0); w.after.push((t) => { fb.visible = t >= let0; f.pivot.updateWorldMatrix(true, false); n.pivot.updateWorldMatrix(true, false); a.set(0.403, 0.977, 0.08).applyMatrix4(f.pivot.matrixWorld); b.set(0.403, 1.27, 0.07).applyMatrix4(n.pivot.matrixWorld); const u = clamp01((t - let0) / (plop - let0)), d = Math.max(0, t - plop); fb.position.lerpVectors(a, b, u); fb.position.y += 1.7 * u * (1 - u) + 0.035 * Math.abs(Math.sin(d * 16)) * Math.exp(-d * 6); fb.rotation.z = -1.1 * Math.sin(u * Math.PI) ; });
   burst(w, { at: [NP[0] - 0.4, 1.22, NP[1] + 0.15], t0: plop, n: 22, color: '#ff8a7a', v: 0.8, up: 1.4, size: 0.016, life: 0.5, seed: 3 });
-  lit(w, [0, [0, 7], 6]); w.dof = {}; w.onUpdate((t) => { const k = sm(at(213), at(215), t) * (1 - sm(at(217), at(219), t)), q = sm(at(219) + 0.1, at(221) - 0.05, t) * (1 - sm(at(221) + 0.3, at(222), t)); w.dof.focus = t < 0.7 ? 4 : k > 0.02 ? lerp(3.8, 1.9, k) : q > 0.02 ? lerp(3.8, 2.2, q) : undefined; });
+  lit(w, [0, [0, 7], 6]); w.dof = {}; w.onUpdate((t) => { const k = sm(at(213), at(215), t) * (1 - sm(at(217), at(219), t)); w.dof.focus = t < 0.7 ? 4 : k > 0.02 ? lerp(3.8, 1.9, k) : undefined; });
   const mid = [0.08, HEAD, 7.1];
-  cam(w, [[0, EXIT[14]], [at(214) + 0.12, KH([-0.1, 1.55, 11.5], mid, 0.42, 56)], [at(215) - 0.08, KH([-0.08, 1.55, 11.45], mid, 0.42, 56), 'linear'], [at(215) + 0.2, K([-0.42, 1.5, 9.25], [-0.4, 1.17, 7.1], 52)], [at(219) - 0.32, K([-0.36, 1.48, 9.15], [-0.38, 1.17, 7.1], 52), 'linear'], [at(219) + 0.02, KH([0.08, 1.52, 11.4], mid, 0.42, 56)], [at(221) - 0.28, KH([0.08, 1.52, 11.3], mid, 0.42, 56), 'linear'], [at(221) + 0.05, KH([0.42, 1.48, 9.6], [0.52, HEAD, 7.1], 0.4, 56)], [at(222) - 0.24, KH([0.42, 1.48, 9.55], [0.52, HEAD, 7.1], 0.4, 56), 'linear'], [at(222) + 0.08, KH([0.08, 1.5, 11.4], mid, 0.42, 56)], [len, KH([0.08, 1.48, 10.95], mid, 0.42, 56), 'linear']]);
+  cam(w, [[0, EXIT[14]], [at(214) + 0.12, KH([-0.1, 1.55, 11.5], mid, 0.42, 56)], [at(215) - 0.08, KH([-0.08, 1.55, 11.45], mid, 0.42, 56), 'linear'], [at(215) + 0.2, K([-0.42, 1.5, 9.25], [-0.4, 1.17, 7.1], 52)], [at(219) - 0.17, K([-0.36, 1.48, 9.15], [-0.38, 1.17, 7.1], 52), 'linear'], [at(219) + 0.02, KH([0.08, 1.52, 11.4], mid, 0.42, 56), 'linear'], [at(221) - 0.28, KH([0.08, 1.52, 11.3], mid, 0.42, 56), 'linear'], [at(221) + 0.05, KH([0.12, 1.45, 10.95], mid, 0.41, 55)], [at(222) - 0.24, KH([0.12, 1.45, 10.93], mid, 0.41, 55), 'linear'], [at(222) + 0.08, KH([0.08, 1.5, 11.4], mid, 0.42, 56)], [len, KH([0.08, 1.48, 10.95], mid, 0.42, 56), 'linear']]);
+  [['shouter', -0.72, 7.55, 'cheer', 'laugh', TR], ['weeper', 0, 7.35, 'clutch', 'cry', TC], ['biter', 0.72, 7.55, 'cheer', 'laugh', TL]].forEach(([k, dx, z, p, e, m]) => guest(w, CAST[k], [MAP.fire[0] + dx, z], [p, e, m], (t) => t < 0.55));
   story(w, s, { keys: [213, 215, 219, 221], focus: [{ name: 'perfect berry', obj: () => hb, words: [215], minArea: 0.012 }, { name: 'both of them on the last word', obj: () => n.mesh, words: [225], dt: 0.1, minArea: 0.05 }] });
   return w;
 }
