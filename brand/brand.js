@@ -1,10 +1,10 @@
 // Channel branding (flat 2D canvas, no film render). No characters: the channel has no mascot (user, 22 Dec 2026).
 const INK = '#1a1a1f';
 await new FontFace('MB', 'url(/fonts/montserrat-latin-900-normal.woff2)', { weight: '900' }).load().then((f) => document.fonts.add(f));
-const mk = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; };
+export const mk = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; };
 
 /** Cartoon flame, base centre (x, y), width w. */
-function flame(x, cx, y, w, h) {
+export function flame(x, cx, y, w, h) {
   const P = (k, col, line) => {
     const W = w * k, H = h * k, b = y - (1 - k) * h * 0.08, p = (a, c) => [cx + a * W, b - c * H];
     x.beginPath(); x.moveTo(...p(-0.36, 0));
@@ -27,7 +27,7 @@ function bubble(x, X, Y, r) {
   key(); x.strokeStyle = INK; x.lineWidth = 0.17; x.stroke(); const n = x.createRadialGradient(0, 0.05, 0.05, 0, 0, 0.65); n.addColorStop(0, '#7a3fd0'); n.addColorStop(1, '#1b1250'); x.fillStyle = n; x.fill();
   x.save(); key(); x.clip(); volcano(x, 0, 0.62, 0.00145, 2.5); x.restore(); x.restore();
 }
-function rays(x, cx, cy, r, a, b, n = 14) {
+export function rays(x, cx, cy, r, a, b, n = 14) {
   x.fillStyle = a; x.fillRect(cx - r, cy - r, 2 * r, 2 * r); x.fillStyle = b;
   for (let i = 0; i < n; i++) { const t = (i / n) * Math.PI * 2 + 0.1; x.beginPath(); x.moveTo(cx, cy); x.arc(cx, cy, r * 1.5, t, t + Math.PI / n); x.fill(); }
 }
@@ -37,7 +37,7 @@ export function avatar(n = 1600) {
   bubble(x, 400, 375, 268);
   return c;
 }
-function text(x, s, X, Y, size, col, { align = 'left', tilt = 0, line = 0.16, drop = 0.07 } = {}) {
+export function text(x, s, X, Y, size, col, { align = 'left', tilt = 0, line = 0.16, drop = 0.07 } = {}) {
   x.save(); x.translate(X, Y); x.rotate(tilt); x.font = `900 ${size}px MB`; x.textAlign = align; x.textBaseline = 'alphabetic'; x.lineJoin = 'round'; x.letterSpacing = `${-size * 0.025}px`;
   x.strokeStyle = INK; x.lineWidth = size * line; x.strokeText(s, 0, size * drop); x.strokeText(s, 0, 0); x.fillStyle = col; x.fillText(s, 0, 0); const w = x.measureText(s).width; x.restore(); return w;
 }
@@ -49,19 +49,19 @@ export function wordmark(x, X, Y, s) {
   text(x, 'HEARD', X, Y + s * 1.13, s * 1.3, '#ffd23f');
 }
 const layer = (x, col, pts, blur = 26) => { x.save(); x.shadowColor = 'rgba(20,12,50,.45)'; x.shadowBlur = blur; x.shadowOffsetY = -6; x.fillStyle = col; x.beginPath(); x.moveTo(-60, 1500); pts.forEach((p, i) => { if (!i) x.lineTo(...p); else { const q = pts[i - 1], m = (q[0] + p[0]) / 2; x.bezierCurveTo(m, q[1], m, p[1], ...p); } }); x.lineTo(2620, 1500); x.closePath(); x.fill(); x.restore(); };
-function cloud(x, X, Y, s) { x.save(); x.shadowColor = 'rgba(20,20,80,.35)'; x.shadowBlur = 24; x.shadowOffsetY = 10; x.fillStyle = '#fff'; x.beginPath(); for (const [a, b, r] of [[-90, 0, 46], [-35, -34, 62], [38, -24, 54], [95, 4, 40], [0, 8, 50]]) { x.moveTo(X + (a + r) * s, Y + b * s); x.arc(X + a * s, Y + b * s, r * s, 0, 7); } x.fill(); x.restore(); }
+export function cloud(x, X, Y, s) { x.save(); x.shadowColor = 'rgba(20,20,80,.35)'; x.shadowBlur = 24; x.shadowOffsetY = 10; x.fillStyle = '#fff'; x.beginPath(); for (const [a, b, r] of [[-90, 0, 46], [-35, -34, 62], [38, -24, 54], [95, 4, 40], [0, 8, 50]]) { x.moveTo(X + (a + r) * s, Y + b * s); x.arc(X + a * s, Y + b * s, r * s, 0, 7); } x.fill(); x.restore(); }
 function paper(x, f) { x.save(); x.shadowColor = 'rgba(20,12,50,.45)'; x.shadowBlur = 20; x.shadowOffsetX = 8; x.shadowOffsetY = 4; x.lineJoin = 'round'; f(); x.restore(); }
-function volcano(x, X, Y, s, big = 1) {
+export function volcano(x, X, Y, s, big = 1) {
   paper(x, () => { x.fillStyle = '#6a4a78'; x.beginPath(); x.moveTo(X - 300 * s, Y); x.quadraticCurveTo(X - 110 * s, Y - 90 * s, X - 62 * s, Y - 290 * s); x.lineTo(X + 62 * s, Y - 290 * s); x.quadraticCurveTo(X + 110 * s, Y - 90 * s, X + 300 * s, Y); x.fill(); });
   x.fillStyle = '#ff6a1a'; x.beginPath(); x.moveTo(X - 62 * s, Y - 290 * s); x.lineTo(X + 62 * s, Y - 290 * s); x.lineTo(X + 78 * s, Y - 205 * s); x.quadraticCurveTo(X + 50 * s, Y - 150 * s, X + 36 * s, Y - 215 * s); x.quadraticCurveTo(X + 16 * s, Y - 50 * s, X - 8 * s, Y - 205 * s); x.quadraticCurveTo(X - 40 * s, Y - 120 * s, X - 74 * s, Y - 215 * s); x.fill();
   flame(x, X, Y - 282 * s, 120 * s * big, 150 * s * big);
 }
-function tower(x, X, Y, s) {
+export function tower(x, X, Y, s) {
   x.save(); x.translate(X, Y); x.rotate(0.1); x.scale(s, s);
   paper(x, () => { x.fillStyle = '#f3e8d6'; x.fillRect(-52, -330, 104, 330); x.fillRect(-38, -376, 76, 50); });
   for (let i = 0; i < 6; i++) { x.fillStyle = '#d8c4a6'; x.fillRect(-60, -330 + i * 55, 120, 9); x.fillStyle = '#8a7490'; for (let j = 0; j < 5; j++) { x.beginPath(); x.roundRect(-45 + j * 19, -312 + i * 55, 12, 32, [6, 6, 0, 0]); x.fill(); } } x.restore();
 }
-function jetTank(x, X, Y, s) {
+export function jetTank(x, X, Y, s) {
   x.save(); x.translate(X, Y); x.scale(s, s); x.strokeStyle = INK; x.lineWidth = 7;
   const b = (c, ...r) => { x.beginPath(); x.roundRect(...r); x.fillStyle = c; x.fill(); x.stroke(); };
   paper(x, () => b('#3a3a46', -170, -66, 340, 66, 33)); for (let i = 0; i < 5; i++) { x.beginPath(); x.arc(-124 + i * 62, -33, 21, 0, 7); x.fillStyle = '#8a8f7a'; x.fill(); x.stroke(); }
@@ -69,7 +69,7 @@ function jetTank(x, X, Y, s) {
   for (const y of [-200, -252]) { b('#cfd8e2', -120, y, 230, 50, 20); b('#55596a', 100, y + 5, 26, 40, 6); b('#e3262b', -84, y, 18, 50, 0); }
   x.restore();
 }
-function windmill(x, X, Y, s) {
+export function windmill(x, X, Y, s) {
   x.save(); x.translate(X, Y); x.scale(s, s);
   paper(x, () => { x.fillStyle = '#b8472e'; x.beginPath(); x.moveTo(-74, 0); x.lineTo(-44, -210); x.lineTo(44, -210); x.lineTo(74, 0); x.fill(); x.fillStyle = '#3a2f4a'; x.beginPath(); x.moveTo(-56, -206); x.quadraticCurveTo(0, -296, 56, -206); x.fill(); });
   x.fillStyle = '#ffe08a'; for (const y of [-150, -90]) { x.beginPath(); x.roundRect(-13, y, 26, 34, 5); x.fill(); } x.fillStyle = '#4a2a24'; x.beginPath(); x.roundRect(-18, -46, 36, 46, [18, 18, 0, 0]); x.fill();

@@ -1,6 +1,6 @@
 # Channel rebrand (22 Dec 2026): Story Not Heard
 
-The user chose the name on 22 Dec 2026. The artwork is waiting for the user's OK. Old brand: "Blob the Brilliant".
+The user chose the name on 22 Dec 2026. The user rejected the speech-bubble logo (and the light bulb and mascot before it); six new ideas are in `options.png` (`options.js`), waiting for a pick. Old brand: "Blob the Brilliant".
 
 - **Name:** Story Not Heard. **Handle:** @storynotheard (showed no channel on 22 Dec 2026; not claimed yet as far as we know).
 - **Tagline:** True stories you missed.
