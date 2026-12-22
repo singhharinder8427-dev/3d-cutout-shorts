@@ -24,7 +24,8 @@ If you cannot list them, you have not read the files: go back to step 1.
 (lava wall, boats, stall, burning street, pumps, pipe over the crust, sea wall), rendered on the cloud (39 min + 17 min of corrected stretches).
 - **The user's verdict:** not given yet. Ask, then write it here and in `DIRECTOR_NOTES.md`.
 - **What was new:** the finished film was checked in motion, part by part, and ten problems turned up that no still had shown (next section, "pops").
-- **What is still soft:** voice only (no sound effects or music); the crew-on-the-pipe shot (39.4-42.5 s) moves little.
+- **Sound:** the user asked for music and effects after seeing the finished video; first Short to use the audio engine (`audio.json`, score style, 79 cues).
+- **What is still soft:** the crew-on-the-pipe shot (39.4-42.5 s) moves little; the sound was checked with numbers and speech recognition, not by ear.
 
 ## 3a. The Short before it
 **"Why the Dutch Flooded Their Own Country"** (`videos/dutch-waterline/`, 20-21 Dec 2026): 58 s, 13 beats, one continuous camera over one
@@ -40,7 +41,7 @@ Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon
 **"Why Farmers Paint Eyes on Cow Butts"** (`videos/cow-eyes/`): the animals (lions especially) looked like dummies; the first ~4 s felt static.
 
 ## 4. The latest rules (newest first; full text in `STANDING_ORDERS.md`)
-- **§11 Sound engine:** music from a tension curve + sound effects on picture cues (`guide/audio.md`). Built, not used on any Short yet; use only when the user asks.
+- **§11 Sound engine:** music from a tension curve + sound effects on picture cues (`guide/audio.md`). First used on Iceland (22 Dec 2026); use only when the user asks.
 - **§10 QA by arithmetic + locks:** `node tools/qa.mjs`; measure with numbers, lock passing beats, never edit a locked beat.
 - **§9 Read the instructions first:** this file and everything it lists, before any work, every chat.
 - **§8 Action from frame 0:** the opening is already moving, with a clear action and no holds in the first 4 seconds.

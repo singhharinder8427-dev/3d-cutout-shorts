@@ -124,4 +124,6 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Frames must not depend on draw order:** anything that follows a held prop moves after the cards are posed (`after()` in `scene.js`). Test by drawing the
   same stills in two opposite orders.
 - **The voice file can end before the film:** the render tools now pad it with silence; before, the loop shot at the end was cut.
-- **Push next time:** sound effects and music from the picture cues; more camera movement in long held shots.
+- **Sound added on request:** score-style music that loops with the film, stops for the merchant's rant, the dying lights, the lava's stop and the flop;
+  79 effects tied to words and picture moments. Waiting for the user's verdict on it.
+- **Push next time:** more camera movement in long held shots.
