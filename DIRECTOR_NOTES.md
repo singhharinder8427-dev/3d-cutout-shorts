@@ -154,6 +154,9 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
   stand-in card in both beats (`smallWellMen`, `endPair`).
 - **Turns near 180 degrees go through the ground or the sky.** Split them: end the beat about half-way round and let the next beat finish the turn.
 - **Run checks in parallel:** three copies of the video folder (links to the same files, their own `out/`) on different ports measure all beats in about 30 seconds.
+- **Full-rate pop test:** compare every rendered frame with its neighbours in blocks. It found snap pushes and one-frame costume changes that a 6-per-second strip hides.
+- **Costume changes need a cover:** someone who turns black with soot is swallowed by the cloud first, then the white eyes appear.
+- **Patches start where the camera drift starts,** not where the visible change starts: moving a key also changes the slow drift before it.
 - **Two chats, one kit:** the Crossroads chat built `cry` and `scream` on the same day. Fetch `main` before changing `kit/`, and keep the version a locked Short uses.
 
 ## Empty crossroads feedback (22 Dec 2026)

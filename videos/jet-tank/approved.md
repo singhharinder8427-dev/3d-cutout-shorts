@@ -11,3 +11,5 @@
   day counter beside the tank, the bulldozer backs away after its blast. Picture board shown, awaiting approval (STOP 4) and the cloud or PC choice.
 - 22 Dec 2026, STOP 4: the user approved the picture board and chose the cloud for the video render. Voice only (no sound asked for).
 - 22 Dec 2026: during the render the user asked for music and sound effects: add them once the picture is done. audio.json written (score music, 84 effects, -14.0 LUFS, voice 13.3 dB over the bed; every word still recognised).
+- 22 Dec 2026: rendered on the cloud in eight parts (21 min), checked in motion; ten stretches corrected (snap pushes, soot clouds, the dive in beat 8) and joined by frame number.
+  Finished video delivered with voice, music and effects: 73.4 s, 1080x1920, 30 fps, -14.0 LUFS. Waiting for the user's verdict.
