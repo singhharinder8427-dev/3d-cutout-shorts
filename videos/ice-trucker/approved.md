@@ -1,0 +1,5 @@
+# Approvals: Why Ice Truckers Never Speed
+
+- 22 Dec 2026, STOP 1: the user picked the slow ice trucker (idea 1 of the second set) after turning down a first set of eight ideas.
+- 22 Dec 2026, STOP 2: the user approved the script (script.txt, 238 words, 15 lines, sha256 e54d4efcf753…, about 68 s) and the title
+  "Why Ice Truckers Never Speed". Use script.txt word for word from now on. Next: voice take, then storyboard (STOP 3).
