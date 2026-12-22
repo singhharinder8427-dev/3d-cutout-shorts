@@ -20,6 +20,13 @@ Your first reply in a chat starts with three short lines before anything else:
 If you cannot list them, you have not read the files: go back to step 1.
 
 ## 3. The last Short
+**"The Office That Turned With Everyone Inside"** (`videos/turning-office/`, 22 Dec 2026): 67 s, 14 beats, one continuous camera round one street corner of 1930 (an 8-floor office on
+rollers with a furnished third floor, crane, wrecking ball, truck), rendered on the cloud (24 min). Voice only so far.
+- **The user's verdict:** not given yet.
+- **What was new:** the lens flies in and out of real windows; a room that slides while its coffee stays still; painted crowds in 100 windows (`folkMat`); a truck that is crushed flat.
+- **What is still soft:** the storyboard's tram was left out; the staff do not turn their heads after the ball; the last frame meets frame 0 on the mug only.
+
+## 3--- The Short before it
 **"Why Hungary Put Jet Engines on a Tank"** (`videos/jet-tank/`, 22 Dec 2026): 73 s, 15 beats, one continuous camera over one burning desert (jet tank, crane, camp, two wells,
 a ring of 20 burning wells, bulldozer), rendered on the cloud (21 min + 8 min of corrected stretches), with music and 84 sound effects asked for during the render.
 - **The user's verdict:** "Video is finished" (22 Dec 2026), with music and sound effects, no changes asked for.

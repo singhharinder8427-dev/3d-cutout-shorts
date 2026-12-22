@@ -174,3 +174,11 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 ## Jet tank feedback (22 Dec 2026)
 - **The user's words:** "Video is finished". No changes asked for and nothing singled out, so do not read more into it than that.
 - **Push next time:** more camera movement in wide establishing shots and over the last gag; plan the sound with the storyboard when the user wants it, so big hits do not sit on key words.
+
+## Turning office build notes (22 Dec 2026)
+- **Background people:** set `extra: true` on a card the beat is not about; the framing audit skips it. Keep it off everyone the line is about.
+- **Walls with real windows:** `userData.openings` lets the lens fly through; its clearance to the frame is still measured.
+- **Shared scenery at joins goes in one function on film time** (`puddle`, `rollerCrew`, `toys`, `callers`, `left` in `scene.js`), called from both beats.
+- **Readable signs need about half a second at rest:** a board that flipped as the camera left could not be read.
+- **Length:** scripts run 188-205 words a minute on the user's takes, not 210. About 215 words fill 67 s.
+- **Other chats' jokes:** two scripts written on the same day had the same spit-take. Read the newest scripts in `videos/` before writing one.

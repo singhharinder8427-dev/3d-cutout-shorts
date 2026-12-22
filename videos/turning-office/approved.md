@@ -22,3 +22,5 @@
   (STOP 4) and the cloud-or-PC answer. Kit additions: pose `hang`, `card.extra` (background figures the framing audit skips), `userData.openings` (walls with real windows the lens may fly through).
   Not built from the storyboard: the tram (a street of parked cars instead).
 - 22 Dec 2026, STOP 4: the user approved the board and chose to render on the cloud.
+- 22 Dec 2026: rendered on the cloud in seven parts (24 min) and checked in motion: no jumps or frozen frames in 2,006 frames; the DAY 31 board flips earlier (beat 10, 1.4 s re-rendered and
+  joined). Captions against the finished sound: median 0.02 s apart. Delivered voice only as turning-office.mp4 (66.9 s, 1080x1920, 30 fps, -15.8 LUFS). Waiting for the user's verdict.
