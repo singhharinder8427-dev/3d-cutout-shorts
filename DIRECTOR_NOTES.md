@@ -170,3 +170,7 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 
 ## Empty crossroads feedback (22 Dec 2026)
 - **The user:** "Finished as it is", said about the version with music and sound effects. No changes asked for, nothing singled out.
+
+## Jet tank feedback (22 Dec 2026)
+- **The user's words:** "Video is finished". No changes asked for and nothing singled out, so do not read more into it than that.
+- **Push next time:** more camera movement in wide establishing shots and over the last gag; plan the sound with the storyboard when the user wants it, so big hits do not sit on key words.
