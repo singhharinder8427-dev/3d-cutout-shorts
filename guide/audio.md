@@ -28,7 +28,18 @@ gap. The cue's sound is chosen from the library (`tools/audio/sfxlib.py`: splash
 wood_scrape, creak, winch, hooves, snort, whinny, footsteps, crowd, drum_hit, drum_roll, horn, bugle, bell, chime, riser, downer, sting_dark,
 sting_win, wind ...). Add a sound = one function in `sfxlib.py` + one line in `SFX` (+ a default level in `mix.py` `DB`). Per-cue options: `dur`, `pitch`, `n`, `gap`, `gain_db`, `duck`.
 
-## The music (tools/audio/music.py)
+## Without touching locked scenes: `audio.json`
+On a finished, locked Short put everything in `videos/<slug>/audio.json` (`tail`, `lufs`, `music`, `tension`, `sfx`), so no beat's code changes. Model:
+`videos/iceland-lava/audio.json`. Set `tail` so voice + tail = the film's length. Needs numpy (`python3 -m venv`, `pip install numpy`).
+Added 22 Dec 2026: jet, lava, fire, ignite, sizzle, engine, rock_crack, rocks, timber, grind, wave (`rise`), sea, gulls, squeak, pop, flop, clicks, counter;
+`pan` per cue; the mix is stereo.
+
+## The music, style "score" (preferred, 22 Dec 2026)
+`"music": {"style": "score", "loop": <film seconds>, "gain_db": -9.5, "chords": [one per bar], "hits": [s], "breaks": [[from, to, level]], "lead": [bar, bar]}`.
+One steady beat, a chord per bar, bar length = loop / bars, so the music joins its own start when the Short loops. Tension decides how much plays. Use `breaks`
+to stop the band for a punch line or a hush, `hits` for story hits, major chords for the payoff. The older style below has drums and tune on separate clocks.
+
+## The music, older style (tools/audio/music.py)
 Procedural, deterministic, follows the tension curve: sub drone and pad (minor third bends to major as tension falls, harsher harmonics as it rises),
 heartbeat (60 to 132 bpm), arpeggio ostinato above 0.35, a riser into every steep climb, a boom on every sudden jump, a soft pluck melody when calm.
 `audio.json` -> `"music": {"key": "D2", "mode": "minor", "seed": 3, "gain_db": -23}`. Write the tension curve from the story: calm setup (0.2-0.35),
@@ -40,5 +51,7 @@ cue density ≤ 70 per minute, mix length matches the voice. The voice is always
 
 ## Rules of thumb
 - Sound supports the picture: at most one hero sound per beat plus ambience; leave the voice's key words free of loud effects (use `duck`).
+- Level guide (Iceland): music 16-20 dB under the voice (at -21 dB it vanished), long beds -15 to -25 dB with `duck`, whooshes on camera whips with `duck`.
+- Check clarity by running speech recognition on the full mix and comparing it with the script.
 - Impacts get a pre-hit riser or silence; releases get a downer or chime. No music bed in the first 0.3 s of a hard impact.
 - Never edit a locked beat's picture to fit a sound; change the cue instead.

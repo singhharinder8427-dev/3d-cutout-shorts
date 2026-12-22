@@ -76,3 +76,57 @@ def render(tension, dur, opt=None):
             b = boom({'dur': 1.8}) * 0.55 * min(1, jump * 2.5); out[i:i + len(b)] += b[: n - i]; lastb = i / SR
     out = np.tanh(out * 0.9)
     return norm(out[: int(SR * dur)]) * 0.9
+
+
+# ================================================================ style "score" (22 Dec 2026): one steady beat, a chord per bar, loops with the film
+PC = {'C': 0, 'Db': 1, 'D': 2, 'Eb': 3, 'E': 4, 'F': 5, 'F#': 6, 'G': 7, 'Ab': 8, 'A': 9, 'Bb': 10, 'B': 11}
+mhz = lambda m: 440.0 * 2 ** ((m - 69) / 12)
+def render_score(tension, dur, opt=None):
+    """audio.json "music": {"style": "score", "loop": film seconds, "chords": ["Dm", "Bb", ...] one per bar (the bar length is loop / bars, 4 beats),
+    "hits": [seconds] low brass, "breaks": [[from, to, level]] where the band stops, "lead": [first bar, last bar] a quiet tune}.
+    Returns (mid, side). Tension sets how much plays: calm = tiptoe plucks and a soft pad; high = bass eighths, drums, sixteenths."""
+    opt = opt or {}; rng = np.random.default_rng(opt.get('seed', 3)); loop = float(opt.get('loop', dur)); chords = opt.get('chords') or ['Dm', 'Bb', 'F', 'C'] * 8
+    n = int(round(SR * loop)); bar = loop / len(chords); beat = bar / 4; tn = curve(tension, n); lv = lambda t: float(tn[int(t * SR) % n])
+    def add(buf, t, x):                                                                              # wraps round the end: the last tail rings into the first bar
+        i = int(t * SR) % n; m = min(len(x), n - i); buf[i:i + m] += x[:m]
+        if m < len(x): buf[: len(x) - m] += x[m:]
+    def parse(c): r = c.rstrip('m7'); return PC[r], 'm' in c, '7' in c
+    dry, send = np.zeros(n), np.zeros(n)
+    def tone(f, d, harm, a, r, vib=0.0):
+        t = T(d); ph = 2 * np.pi * f * t + (vib * np.sin(2 * np.pi * 5.2 * t) if vib else 0); return sum(h * np.sin((k + 1) * ph) for k, h in enumerate(harm) if f * (k + 1) < 9000) * np.minimum(1, t / a) * np.clip((d - t) / r, 0, 1)
+    def pizz(f, d=0.42): t = T(d); return sum(np.sin(2 * np.pi * f * k * t) * np.exp(-t / (0.17 / k ** 0.6)) / k ** 0.75 for k in range(1, 9) if f * k < 10000) * np.minimum(1, t / 0.002)
+    def kick(): t = T(0.3); return np.sin(2 * np.pi * (48 * t + 5.5 * (1 - np.exp(-t / 0.03)))) * np.exp(-t / 0.09)
+    def brush(): t = T(0.18); return band(noise(0.18), 900, 6000) * np.exp(-t / 0.045) * 0.5 + 0.5 * np.sin(2 * np.pi * 185 * t) * np.exp(-t / 0.04)
+    def shake(): t = T(0.07); return band(noise(0.07), 5000, 11000) * np.sin(np.pi * t / 0.07) ** 2 * 0.5
+    for b, name in enumerate(chords):
+        r, minor, sev = parse(name); t0 = b * bar; L = lv(t0 + bar * 0.4); third = 3 if minor else 4
+        tones = [r, r + third, r + 7] + ([r + 10] if sev else []); voic = sorted(57 + (x - 57) % 12 for x in tones)       # close voicing around A3..G#4
+        for m in voic + [voic[0] - 12]:                                                                                  # strings
+            for det in (-0.0032, 0.0, 0.0035):
+                x = tone(mhz(m) * (1 + det), bar + 0.5, [1 / k ** (1.75 - 0.75 * L) for k in range(1, 11)], 0.22, 0.55) * 0.05 * (0.5 + 0.6 * L); add(send, t0 - 0.05 if b else t0, x)
+        low = 33 + (r - 33) % 12 if (r - 33) % 12 < 8 else 21 + (r - 33) % 12                                                 # bass, with overtones so a phone plays it
+        steps = 1 if L < 0.3 else 4 if L < 0.6 else 8
+        for k in range(steps): add(dry, t0 + k * bar / steps, tone(mhz(low if k % 4 != 3 or steps < 8 else low + 7), min(1.4, bar / steps * 0.92), [1, 0.55, 0.3, 0.16, 0.08], 0.012, 0.08) * np.exp(-T(min(1.4, bar / steps * 0.92)) / 0.6) * (0.2 + 0.13 * L))
+        hi = [voic[0] + 12, voic[1] + 12, voic[2] + 12, voic[0] + 24]                                                     # plucks
+        for k in range(16):
+            tt = t0 + k * beat / 4; l = lv(tt)
+            if l < 0.34: on, nt, g = k in (0, 4, 6, 8, 12, 14), [0, 2, 1, 0, 2, 1][(k // 2) % 6], 0.17
+            elif l < 0.72: on, nt, g = k % 2 == 0, [0, 2, 1, 2, 3, 2, 1, 2][k // 2], 0.13 + 0.05 * l
+            else: on, nt, g = True, [0, 2, 1, 2, 3, 2, 1, 2][k % 8], (0.17 if k % 4 == 0 else 0.11)
+            if on: x = pizz(mhz(hi[nt])) * g * (0.92 + 0.08 * rng.random()); add(dry, tt, x); add(send, tt, 0.35 * x)
+            if l > 0.42 and (k in (0, 8) or (l > 0.7 and k in (6, 14)) or (l > 0.88 and k % 4 == 0)): add(dry, tt, kick() * (0.24 + 0.2 * l))
+            if l > 0.55 and k in (4, 12): x = brush() * 0.2 * l; add(dry, tt, x); add(send, tt, 0.4 * x)
+            if l > 0.48 and k % 2 == 0: add(dry, tt, shake() * (0.2 if k % 4 else 0.11) * (0.5 + l))
+        a, z = opt.get('lead', [-1, -1])
+        if a <= b <= z:                                                                                                   # the quiet tune
+            for k, (at, ln, i) in enumerate([(0, 1.4, 1), (1.5, 0.45, 2), (2, 1.8, 3)] if b % 2 == 0 else [(0, 0.9, 2), (1, 0.9, 1), (2, 1.8, 0)]): add(send, t0 + at * beat, tone(mhz(hi[i]), ln * beat, [1, 0.28, 0.12, 0.05], 0.05, 0.12, 0.03) * 0.16)
+    for h in opt.get('hits', []):                                                                                         # low brass and a drum under a story hit
+        r, _, _ = parse(chords[int(h / bar) % len(chords)]); t = T(1.5); m = 38 + (r - 38) % 12 - (12 if (r - 38) % 12 > 6 else 0)
+        x = sum(sum(np.sin(2 * np.pi * mhz(m) * mult * (1 + det) * k * t) / k ** (0.9 + 0.8 * t) for k in range(1, 10)) for mult, det in ((1, 0), (1, 0.004), (1.4983, 0))) * np.minimum(1, t / 0.03) * np.exp(-t / 0.5); add(dry, h, x * 0.075); add(send, h, x * 0.05); add(dry, h, kick() * 0.5)
+    gate = np.ones(n); t = np.arange(n) / SR
+    for a, z, g in opt.get('breaks', []): gate *= 1 - (1 - g) * np.clip((t - a) / 0.05, 0, 1) * np.clip((z - t) / 0.12, 0, 1)
+    swell = 0.78 + 0.22 * tn; dry *= gate * swell; send *= gate * swell
+    def room(seed): g = np.random.default_rng(seed); k = T(1.7); ir = np.zeros(n); ir[: len(k)] = band(g.standard_normal(len(k)), 250, 5200) * np.exp(-k / 0.42) * np.minimum(1, k / 0.01); return ir / np.sqrt(np.sum(ir ** 2))
+    src = np.fft.rfft(send + 0.12 * dry); wet = lambda seed: np.fft.irfft(src * np.fft.rfft(room(seed)), n)
+    mid = dry + 0.75 * send + 0.55 * wet(11); side = 0.5 * wet(12); k = 0.9 / np.max(np.abs(mid)); mid, side = np.tanh(mid * k * 1.3) / np.tanh(1.3), side * k * 1.3
+    reps = int(np.ceil(dur * SR / n)); return np.tile(mid, reps)[: int(SR * dur)], np.tile(side, reps)[: int(SR * dur)]

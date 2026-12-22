@@ -97,6 +97,82 @@ def sting_win(p): d = 1.4; t = T(d); return norm(sum(np.sin(2 * np.pi * f * t) *
 def wind(p):
     d = p.get('dur', 6.0); t = T(d); return norm(band(noise(d), 120, 1400) * (0.55 + 0.45 * np.sin(2 * np.pi * 0.23 * t) * np.sin(2 * np.pi * 0.11 * t + 1)) * np.minimum(1, t / 1.0) * np.clip((d - t) / 1.0, 0, 1))
 
+# ---- fire, lava, hoses, engines, sea (22 Dec 2026, Iceland Short)
+fade = lambda d, a=0.15, r=0.25: np.minimum(1, T(d) / a) * np.clip((d - T(d)) / r, 0, 1)
+def wander(d, rate, lo=0.0, hi=1.0):
+    """Slow random curve between lo and hi, about `rate` changes per second."""
+    k = max(4, int(d * rate) + 3); return np.interp(T(d) * rate, np.arange(k), lo + (hi - lo) * _rng.random(k))
+def grains(d, per_s, lo, hi, decay=0.004, amp=2.0):
+    """Random short clicks (crackle, pebbles): per_s a second, each band lo..hi."""
+    n = int(SR * d); x = np.zeros(n)
+    for _ in range(max(1, int(per_s * d))):
+        i = int(_rng.random() * n * 0.98); g = T(decay * 8); h = _rng.standard_normal(len(g)) * np.exp(-g / (decay * (0.5 + _rng.random()))) * _rng.random() ** amp; j = min(n, i + len(h)); x[i:j] += h[: j - i]
+    return band(x, lo, hi)
+def jet(p):
+    d = p.get('dur', 2.0); return norm((norm(band(noise(d), 700, 7000)) + 0.5 * norm(band(noise(d), 150, 700))) * wander(d, 14, 0.75, 1.0) * fade(d, p.get('a', 0.12), p.get('r', 0.3)))
+def lava(p):
+    d = p.get('dur', 4.0); low = norm(band(noise(d), 45, 170)) * wander(d, 3, 0.5, 1.0); return norm((low + 0.35 * norm(band(noise(d), 180, 600)) * wander(d, 5, 0.2, 1) + 0.45 * norm(grains(d, 14, 500, 4000))) * fade(d, 0.3, 0.5))
+def fire(p):
+    d = p.get('dur', 1.5); return norm((0.7 * norm(band(noise(d), 120, 900)) * wander(d, 11, 0.4, 1) + norm(grains(d, 38, 900, 7000, 0.003))) * fade(d, 0.08, 0.3))
+def ignite(p):
+    d = p.get('dur', 0.7); t = T(d); return norm(band(noise(d), 90, 1800) * np.minimum(1, t / 0.07) * np.exp(-np.maximum(0, t - 0.07) / 0.16) + 0.7 * np.sin(2 * np.pi * (110 - 60 * t / d) * t) * np.exp(-t / 0.13) * np.minimum(1, t / 0.03))
+def sizzle(p):
+    d = p.get('dur', 1.0); t = T(d); return norm(band(noise(d), 3200, 11000) * wander(d, 40, 0.45, 1) * np.minimum(1, t / 0.03) * np.exp(-t / (d * 0.45)) * np.clip((d - t) / 0.1, 0, 1) + 0.25 * grains(d, 30, 2500, 9000))
+def engine(p):
+    """Diesel pumps: two coughs, then a chug that speeds up and settles."""
+    d = p.get('dur', 2.0); n = int(SR * d); out = np.zeros(n); t0 = 0.0; k = 0
+    while t0 < d - 0.12:
+        r = 5.5 + 13 * min(1, t0 / 0.55); g = T(0.11); f = 62 + 5 * (k % 3); a = (1.0 if k < 2 else 0.75) * (0.85 + 0.15 * _rng.random())
+        h = (np.sin(2 * np.pi * f * g) * np.exp(-g / 0.035) + 0.55 * np.sin(2 * np.pi * 2.02 * f * g) * np.exp(-g / 0.025) + 0.5 * band(noise(0.11), 250, 2200) * np.exp(-g / 0.014)) * a
+        i = int(t0 * SR); j = min(n, i + len(h)); out[i:j] += h[: j - i]; t0 += 1 / r; k += 1
+    return norm(out * fade(d, 0.005, 0.35))
+def rock_crack(p):
+    d = p.get('dur', 0.9); t = T(d); x = 0.8 * np.sin(2 * np.pi * 58 * t) * np.exp(-t / 0.1)
+    for s0, a in ((0, 1.0), (0.055, 0.7), (0.13, 0.85), (0.24, 0.45), (0.38, 0.3)):
+        i = int(s0 * SR); g = T(min(0.2, d - s0)); h = band(_rng.standard_normal(len(g)), 500, 6500) * np.exp(-g / 0.013) * a; x[i:i + len(h)] += h
+    return norm(x)
+def rocks(p):
+    d = p.get('dur', 1.4); n = int(SR * d); x = np.zeros(n)
+    for _ in range(int(p.get('n', 11))):
+        i = int(_rng.random() * (d - 0.12) * SR); g = T(0.1); f = 140 + 420 * _rng.random(); h = (np.sin(2 * np.pi * f * g) * np.exp(-g / 0.018) + 0.7 * band(noise(0.1), 500, 3800) * np.exp(-g / 0.009)) * (0.35 + 0.65 * _rng.random()); j = min(n, i + len(h)); x[i:j] += h[: j - i]
+    return norm(x)
+def timber(p):
+    """A wooden house giving way: a groan, a run of splitting cracks, a heavy fall."""
+    d = p.get('dur', 1.2); x = 0.35 * norm(creak({'dur': d})) + norm(grains(d, 26, 350, 4200, 0.007, 1.3)) * np.linspace(0.6, 1, int(SR * d)); th = thud({'pitch': 55, 'dur': 0.4}); i = int(SR * max(0, d * 0.62)); j = min(len(x), i + len(th)); x[i:j] += 0.9 * th[: j - i]
+    return norm(x * fade(d, 0.01, 0.2))
+def grind(p):
+    d = p.get('dur', 1.4); return norm(norm(band(noise(d), 55, 420)) * wander(d, 24, 0.25, 1) * fade(d, 0.25, 0.4) + 0.3 * rocks({'dur': d, 'n': 9}))
+def wave(p):
+    """A storm wave: swells for `rise` seconds, breaks, then falls back as spray."""
+    r = p.get('rise', 1.6); d = p.get('dur', r + 2.2); t = T(d); up = np.clip(t / r, 0, 1) ** 2.4; dn = np.exp(-np.maximum(0, t - r) / 0.65); hit = (t > r) * np.exp(-np.maximum(0, t - r) / 0.22)
+    return norm(0.55 * norm(band(noise(d), 60, 500)) * up * dn + norm(band(noise(d), 350, 6500)) * (0.22 * up * dn + 0.75 * (t > r) * dn) + 0.8 * np.sin(2 * np.pi * 46 * t) * hit) * np.clip((d - t) / 0.4, 0, 1)
+def sea(p):
+    d = p.get('dur', 5.0); t = T(d); return norm(band(noise(d), 180, 2200) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.33 * t + 0.6)) * fade(d, 0.5, 0.7))
+def gulls(p):
+    n = p.get('n', 3); gap = p.get('gap', 0.3); out = np.zeros(int(SR * (n * gap + 0.35)))
+    for k in range(n):
+        d = 0.24 + 0.05 * _rng.random(); t = T(d); f = (1500 - 90 * k) * (1 + 0.35 * np.sin(np.pi * np.minimum(1, t / d * 1.4))) * (1 - 0.12 * t / d); ph = 2 * np.pi * np.cumsum(f) / SR
+        h = (np.sin(ph) + 0.55 * np.sin(2 * ph) + 0.25 * np.sin(3 * ph)) * np.sin(np.pi * t / d) ** 0.8 * (1 - 0.18 * k); i = int(SR * k * gap); out[i:i + len(h)] += h
+    return norm(out)
+def squeak(p):
+    d = p.get('dur', 0.5); n = p.get('n', 2); out = np.zeros(int(SR * d)); e = d / n
+    for k in range(n):
+        t = T(e * 0.8); f = (780 + 120 * k) + 260 * np.sin(np.pi * t / t[-1]) + 14 * np.sin(2 * np.pi * 31 * t); ph = 2 * np.pi * np.cumsum(f) / SR; h = (np.sin(ph) + 0.5 * np.sin(2 * ph) + 0.35 * np.sin(3 * ph)) * np.sin(np.pi * t / t[-1]); i = int(SR * k * e); out[i:i + len(h)] += h
+    return norm(out)
+def pop(p): t = T(0.12); return norm(np.sin(2 * np.pi * (380 + 900 * t / 0.12) * t) * np.exp(-t / 0.03) * np.minimum(1, t / 0.003))
+def flop(p): t = T(0.32); return norm(np.sin(2 * np.pi * (150 - 70 * t / 0.32) * t) * np.exp(-t / 0.05) + 0.8 * band(noise(0.32), 300, 2600) * np.exp(-t / 0.035) + 0.3 * band(noise(0.32), 900, 5000) * np.exp(-np.abs(t - 0.11) / 0.02))
+def clicks(p):
+    n = p.get('n', 6); gap = p.get('gap', 0.075); out = np.zeros(int(SR * (n * gap + 0.1)))
+    for k in range(n): t = T(0.05); h = (np.sin(2 * np.pi * (1150 - 60 * k) * t) * np.exp(-t / 0.006) + 0.6 * band(noise(0.05), 1500, 7000) * np.exp(-t / 0.004)); i = int(SR * k * gap); out[i:i + len(h)] += h
+    return norm(out)
+def counter(p):
+    """A drum counter spinning up: ticks that come faster and faster."""
+    d = p.get('dur', 0.9); out = np.zeros(int(SR * (d + 0.06))); t0 = 0.0
+    while t0 < d: h = tick({}) * (0.5 + 0.5 * t0 / d); i = int(t0 * SR); out[i:i + len(h)] += h[: len(out) - i]; t0 += 0.075 - 0.05 * t0 / d
+    return norm(out)
+WIDE = ('jet', 'lava', 'fire', 'sea', 'wave', 'water_rush', 'wind', 'crowd', 'engine', 'rocks', 'timber', 'grind')   # mixed wide: a second take fills the sides
+
 SFX = {k: v for k, v in globals().items() if callable(v) and k in (
     'splash', 'water_rush', 'drip', 'squelch', 'whoosh', 'thud', 'impact', 'boom', 'clank', 'wood_scrape', 'creak', 'winch', 'gulp', 'hooves', 'snort',
-    'whinny', 'footsteps', 'crowd', 'drum_hit', 'drum_roll', 'horn', 'bugle', 'bell', 'chime', 'tick', 'riser', 'downer', 'sting_dark', 'sting_win', 'wind')}
+    'whinny', 'footsteps', 'crowd', 'drum_hit', 'drum_roll', 'horn', 'bugle', 'bell', 'chime', 'tick', 'riser', 'downer', 'sting_dark', 'sting_win', 'wind',
+    'jet', 'lava', 'fire', 'ignite', 'sizzle', 'engine', 'rock_crack', 'rocks', 'timber', 'grind', 'wave', 'sea', 'gulls', 'squeak', 'pop', 'flop', 'clicks', 'counter')}

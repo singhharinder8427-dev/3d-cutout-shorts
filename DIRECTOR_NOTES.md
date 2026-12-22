@@ -114,3 +114,27 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Flagged / still soft:** horses are stylised; no SFX or music yet; the last line must show its picture (the camera left the general on the
   last words in the first render; fixed and covered by a focus rule). Add numeric checks for lip sync and caption timing next time.
 - **Push next time:** a sound-effects and music mix built from the picture cues; more natural animals; an action-packed opening again.
+
+## Iceland lava build notes (22 Dec 2026)
+- **Render in 10-second parts** (`--from/--to`) and look at each part while the rest renders: a strip at 6 frames per second shows the camera and the
+  story, and pairs of frames around each beat join show pops. Collect every problem, fix them in one batch, then re-render only the changed stretches
+  (compare old and new stills every 0.4 s to find them) and join by frame number. `--crf` sets the quality of the patches.
+- **Joins:** effects shared by two beats live in one function on film time (`stormWave`, `streetFire`, `herringSteam` in `scene.js`).
+- **Pull-backs work better than spins:** boat to merchant and merchant to professor both became clearer when the camera kept facing one way and backed off.
+- **Frames must not depend on draw order:** anything that follows a held prop moves after the cards are posed (`after()` in `scene.js`). Test by drawing the
+  same stills in two opposite orders.
+- **The voice file can end before the film:** the render tools now pad it with silence; before, the loop shot at the end was cut.
+- **Sound added on request:** score-style music that loops with the film, stops for the merchant's rant, the dying lights, the lava's stop and the flop;
+  79 effects tied to words and picture moments. The user accepted the version with sound as finished, without changes (22 Dec 2026).
+- **Push next time:** more camera movement in long held shots.
+
+## Iceland lava feedback (22 Dec 2026)
+- **The user's words:** "the video was a danger mind blowing master piece", "it is 99.99 perfect". Said about the version with music and sound effects.
+- **Keep (the method behind it, not singled out by the user):** a true story with a mocker and a running gag (the merchant, his burnt hat, his herring); action from
+  frame 0; one camera through one small world; the motion check on the rendered parts; the score-style music and effects tied to picture moments.
+- **Praised by name:** the camera movement, the detailing on the boats, the lava mountain.
+- **The missing 0.01 (the user):** "go an extra mile" on two effects.
+  1. Water has no splash: the crew's jets end in a few dots on the lava, and the big pour from the pipe is cut off in a straight edge where it meets the ground.
+  2. The merchant's hat fire goes out by itself: he should pat it out with his hand, and smoke should rise from the hat afterwards.
+- **Added later the same day:** "make the character shout, cry, this way they look more alive rather than just side characters" (`STANDING_ORDERS.md` §13). In Iceland the crew
+  and townspeople mostly held one worried or straining face; next time they shout, cry over the lost houses and argue.

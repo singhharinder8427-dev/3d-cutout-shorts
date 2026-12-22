@@ -11,12 +11,13 @@ Inputs (all optional except the voice):
   videos/<slug>/words.json          word times; a cue may say {"word": 7, "dt": -0.05} so a re-timed voice re-times its sound
   videos/<slug>/audio.json          hand-written cues and tension: {"music": {...}, "tension": [[t, 0..1]], "sfx": [{"t"|"word", "kind", "gain_db", ...}]}
   videos/<slug>/out/audio_cues.json cues the scene declared with kit/audio.js `sound()` (extracted by: node tools/render-sw.mjs videos/<slug> --audio-cues)
-Cue fields: kind (see sfxlib.SFX), t (chapter s) or word+dt, gain_db (default per kind), dur/pitch/n/gap (per-sound options), duck (true: dip under speech).
+Stereo since 22 Dec 2026: the voice sits in the middle, wide sounds and the score's room fill the sides (they cancel on a mono phone speaker).
+Cue fields: pan (-1 left .. 1 right), kind (see sfxlib.SFX), t (chapter s) or word+dt, gain_db (default per kind), dur/pitch/n/gap (per-sound options), duck (true: dip under speech).
 """
 import json, os, re, subprocess, sys
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from sfxlib import SR, SFX
+from sfxlib import SR, SFX, WIDE
 import music as MUSIC
 
 KIT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
@@ -30,7 +31,9 @@ OUT = os.path.join(V, 'out', 'audio'); os.makedirs(OUT, exist_ok=True)
 # per-kind default level in dB relative to the voice's loudness reference (peak 0 dB = the voice's own level)
 DB = {'splash': -9, 'water_rush': -16, 'drip': -18, 'squelch': -14, 'whoosh': -12, 'thud': -10, 'impact': -8, 'boom': -8, 'clank': -12, 'wood_scrape': -15, 'creak': -15, 'winch': -14,
       'gulp': -14, 'hooves': -12, 'snort': -14, 'whinny': -12, 'footsteps': -16, 'crowd': -22, 'drum_hit': -10, 'drum_roll': -12, 'horn': -14, 'bugle': -13, 'bell': -15, 'chime': -16,
-      'tick': -20, 'riser': -16, 'downer': -14, 'sting_dark': -10, 'sting_win': -12, 'wind': -24}
+      'tick': -20, 'riser': -16, 'downer': -14, 'sting_dark': -10, 'sting_win': -12, 'wind': -24,
+      'jet': -22, 'lava': -22, 'fire': -20, 'ignite': -12, 'sizzle': -20, 'engine': -13, 'rock_crack': -9, 'rocks': -17, 'timber': -12, 'grind': -16, 'wave': -11, 'sea': -27, 'gulls': -21,
+      'squeak': -19, 'pop': -15, 'flop': -11, 'clicks': -17, 'counter': -18}
 
 def decode(path):
     r = subprocess.run([FF, '-v', 'error', '-i', path, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True)
@@ -42,7 +45,7 @@ def voice_path():
 def write_wav(path, x):
     import wave
     with wave.open(path, 'wb') as w:
-        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
+        x = np.atleast_2d(x); w.setnchannels(len(x)); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x.T, -1, 1) * 32767).astype(np.int16).tobytes())
 def smooth_env(x, attack=0.04, release=0.35, win=0.05):
     """Voice activity envelope 0..1: RMS in 50 ms hops, then attack/release smoothing, upsampled to samples."""
     h = int(SR * win); n = len(x) // h; r = np.sqrt(np.mean(x[: n * h].reshape(n, h) ** 2, axis=1) + 1e-12)
@@ -65,29 +68,33 @@ cues = [dict(c) for c in (scene.get('sfx', []) + cfg.get('sfx', []))]
 if flag('check'):
     mix = decode(os.path.join(OUT, 'mix.wav'))
 else:
-    sfx = np.zeros(N + SR); unknown = []
+    sfx = np.zeros(N + SR); sfx_side = np.zeros(N + SR); unknown = []
     vo_env = smooth_env(np.pad(voice, (0, max(0, N - len(voice))))[:N])
     for c in sorted(cues, key=cue_time):
         k = c.get('kind')
         if k not in SFX: unknown.append(k); continue
-        sig = SFX[k](c); g = 10 ** (float(c.get('gain_db', DB.get(k, -14))) / 20); t0 = cue_time(c); i = int(max(0, t0) * SR)
-        if c.get('duck'): sig = sig * (1 - 0.5 * vo_env[i: i + len(sig)] if i + len(sig) <= N else 1)
-        j = min(len(sfx), i + len(sig)); sfx[i:j] += sig[: j - i] * g
-    sfx = sfx[:N]
+        sig = SFX[k](c); side = 0.6 * SFX[k](c) if k in WIDE else sig * 0; side = side[: len(sig)] - float(c.get('pan', 0)) * 0.7 * sig; g = 10 ** (float(c.get('gain_db', DB.get(k, -14))) / 20); t0 = cue_time(c); i = int(max(0, t0) * SR)
+        if c.get('duck'): dk = 1 - 0.5 * np.pad(vo_env, (0, len(sig)))[i: i + len(sig)]; sig = sig * dk; side = side * dk
+        j = min(len(sfx), i + len(sig)); sfx[i:j] += sig[: j - i] * g; sfx_side[i:j] += side[: j - i] * g
+    sfx, sfx_side = sfx[:N], sfx_side[:N]
     # music: tension curve = scene's + hand-written (hand-written wins when both give points); ducked under speech
     tension = cfg.get('tension') or scene.get('tension') or []
-    mus = np.zeros(N) if flag('no-music') or not tension and not cfg.get('music') else MUSIC.render(tension or [[0, 0.3], [DUR, 0.3]], DUR, cfg.get('music', {}))
-    mus = np.pad(mus, (0, max(0, N - len(mus))))[:N]
+    mc = cfg.get('music', {}); fn = MUSIC.render_score if mc.get('style') == 'score' else (lambda *a: (MUSIC.render(*a), None))
+    mus, mus_side = (np.zeros(N), None) if flag('no-music') or not tension and not mc else fn(tension or [[0, 0.3], [DUR, 0.3]], DUR, mc)
+    fit = lambda x: np.pad(x, (0, max(0, N - len(x))))[:N]; mus = fit(mus); mus_side = fit(mus_side) if mus_side is not None else mus * 0
     mdb = float(opt('music-db', cfg.get('music', {}).get('gain_db', -23)))
-    duck = 1 - 0.55 * vo_env; mus = mus * 10 ** (mdb / 20) * duck
-    if flag('no-sfx'): sfx = sfx * 0
+    duck = 1 - 0.55 * vo_env; mus = mus * 10 ** (mdb / 20) * duck; mus_side = mus_side * 10 ** (mdb / 20) * duck
+    if flag('no-sfx'): sfx = sfx * 0; sfx_side = sfx_side * 0
     vo = np.pad(voice, (0, max(0, N - len(voice))))[:N]
     peak = np.max(np.abs(vo)) + 1e-9; vo = vo / peak * 0.85                       # the voice leads: normalised to -1.4 dBFS before the master
     sfx_s, mus_s = sfx * 0.85, mus * 0.85
-    raw = np.tanh((vo + sfx_s + mus_s) * 0.95) / np.tanh(0.95)
+    sd = (sfx_side + mus_side) * 0.85; raw = np.stack([np.tanh((vo + sfx_s + mus_s + q * sd) * 0.95) / np.tanh(0.95) for q in (1, -1)])
     write_wav(os.path.join(OUT, 'sfx.wav'), sfx_s); write_wav(os.path.join(OUT, 'music.wav'), mus_s); write_wav(os.path.join(OUT, 'raw.wav'), raw)
     tgt = opt('target-lufs', cfg.get('lufs', '-14'))
-    subprocess.run([FF, '-v', 'error', '-y', '-i', os.path.join(OUT, 'raw.wav'), '-af', f'loudnorm=I={tgt}:TP=-1.2:LRA=9', '-ar', str(SR), '-ac', '1', os.path.join(OUT, 'mix.wav')], check=True)
+    # one fixed gain to the target, then a limiter that only touches stray peaks (loudnorm's riding gain pumped the bed up in every pause)
+    rr = subprocess.run([FF, '-hide_banner', '-i', os.path.join(OUT, 'raw.wav'), '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr; gain = float(tgt) - float(re.findall(r'I:\s+(-?[\d.]+) LUFS', rr)[-1])
+    subprocess.run([FF, '-v', 'error', '-y', '-i', os.path.join(OUT, 'raw.wav'), '-af', f'volume={gain:.2f}dB,alimiter=limit=0.84:attack=3:release=60:level=false:latency=1', '-ar', str(SR), '-ac', '2', os.path.join(OUT, 'mix.wav')], check=True)
+    print(f'gain to target: {gain:+.1f} dB')
     mix = decode(os.path.join(OUT, 'mix.wav'))
     if unknown: print('UNKNOWN SOUNDS (skipped):', sorted(set(map(str, unknown))), '; known:', ', '.join(sorted(SFX)))
 
