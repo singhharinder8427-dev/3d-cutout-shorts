@@ -127,3 +127,9 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Sound added on request:** score-style music that loops with the film, stops for the merchant's rant, the dying lights, the lava's stop and the flop;
   79 effects tied to words and picture moments. The user accepted the version with sound as finished, without changes (22 Dec 2026).
 - **Push next time:** more camera movement in long held shots.
+
+## Iceland lava feedback (22 Dec 2026)
+- **The user's words:** "the video was a danger mind blowing master piece", "it is 99.99 perfect". Said about the version with music and sound effects.
+- **Keep (the method behind it, not singled out by the user):** a true story with a mocker and a running gag (the merchant, his burnt hat, his herring); action from
+  frame 0; one camera through one small world; the motion check on the rendered parts; the score-style music and effects tied to picture moments.
+- **Not known:** what the missing 0.01 is. If the user says, write it here.
