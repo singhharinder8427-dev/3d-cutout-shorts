@@ -18,3 +18,6 @@
 - 22 Dec 2026, STOP 3: the user chose the **67-second cut** (lines 7 and 10 removed) and approved storyboard v1 for it, including small test stills. script.txt now has 14 lines, 220
   words (sha256 42dfed780074…); the full version is kept as script_75s_full.txt and tighten_cuts_75s_full.json. vo.wav 66.07 s, last word ends 65.94 s, film 66.9 s. No sound asked for.
   Beats renumbered 1-14 (old 7 and 10 are gone). Next: build, numeric QA, board (STOP 4).
+- 22 Dec 2026: all 14 beats built (props.js, scene.js), every beat passes the numeric QA and is locked (lock.json); joins compared frame by frame, pops fixed. Board shown, awaiting approval
+  (STOP 4) and the cloud-or-PC answer. Kit additions: pose `hang`, `card.extra` (background figures the framing audit skips), `userData.openings` (walls with real windows the lens may fly through).
+  Not built from the storyboard: the tram (a street of parked cars instead).

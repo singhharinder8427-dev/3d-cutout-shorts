@@ -155,3 +155,6 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Turns near 180 degrees go through the ground or the sky.** Split them: end the beat about half-way round and let the next beat finish the turn.
 - **Run checks in parallel:** three copies of the video folder (links to the same files, their own `out/`) on different ports measure all beats in about 30 seconds.
 - **Two chats, one kit:** the Crossroads chat built `cry` and `scream` on the same day. Fetch `main` before changing `kit/`, and keep the version a locked Short uses.
+
+## Empty crossroads feedback (22 Dec 2026)
+- **The user:** "Finished as it is", said about the version with music and sound effects. No changes asked for, nothing singled out.

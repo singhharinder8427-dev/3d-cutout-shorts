@@ -10,3 +10,6 @@
 
 - **STOP 4, board:** "Approve, render on cloud" (22 Dec 2026). Full video render on the cloud approved; no music or effects asked for.
 - **Video:** rendered on the cloud and delivered 22 Dec 2026 (59.0 s, 1080x1920, 30 fps). Waiting for the user's verdict.
+- **Sound:** "Add music and effects" (22 Dec 2026).
+- **Sound version:** delivered 22 Dec 2026 (score music, about 67 effects, picture unchanged). Waiting for the user's verdict.
+- **Final:** "Finished as it is" (22 Dec 2026), the version with music and effects.
