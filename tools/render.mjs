@@ -176,7 +176,7 @@ if (has('board') || has('stills')) {
   const vo = voice();
   const audio = vo ? ['-ss', String(from), '-t', String(nFrames / FPS), '-i', vo] : [];
   const enc = spawn(FFMPEG, ['-hide_banner', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', String(FPS), '-i', '-', ...audio,
-    '-vf', 'vflip', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', ...(vo ? ['-c:a', 'aac', '-b:a', '192k', '-shortest'] : []), '-movflags', '+faststart', out], { stdio: ['pipe', 'inherit', 'inherit'] });
+    '-vf', 'vflip', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', ...(vo ? ['-af', `apad=whole_dur=${(nFrames / FPS).toFixed(4)}`, '-c:a', 'aac', '-b:a', '192k'] : []), '-movflags', '+faststart', out], { stdio: ['pipe', 'inherit', 'inherit'] });
   const pending = new Map(); let next = f0, done = 0, last = Date.now();
   state.onFrame = (f, buf) => {
     pending.set(f, buf);
