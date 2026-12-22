@@ -138,3 +138,10 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
   2. The merchant's hat fire goes out by itself: he should pat it out with his hand, and smoke should rise from the hat afterwards.
 - **Added later the same day:** "make the character shout, cry, this way they look more alive rather than just side characters" (`STANDING_ORDERS.md` §13). In Iceland the crew
   and townspeople mostly held one worried or straining face; next time they shout, cry over the lost houses and argue.
+
+## Empty crossroads build notes (22 Dec 2026)
+- **Emotions as an arc:** sad, cross, startled, sobbing, angry, proud, screaming. Each change lands on a word or an action.
+- **Moves that cross a join:** give both beats the same two keys on film time (`SPAN12`, `SPAN67` in `scene.js`) and use one hand-held sway on film time.
+- **Shared debris:** `glass()` puts the same pieces in six beats, so nothing appears or vanishes.
+- **Seen only in motion:** a one-second hold in the opening, a flat laugh, a "scan" that did not scan, and an ending that left the joke too early.
+- **Fast runs past repeating objects** (the fence) show ghost copies at standard blur: render those stretches with `--blur best`.
