@@ -5,3 +5,4 @@
   "Why Hungary Put Jet Engines on a Tank". Use script.txt word for word from now on. Next: voice take, then storyboard (STOP 3).
 - 22 Dec 2026: voice take received (take_original.wav, 82.6 s, every word matches the script). vo.wav = 33 pauses cut to about 0.2 s between sentences and
   0.1 s inside them, no speed-up, -15.6 LUFS, peak -1.5 dB: 72.6 s, film length about 73.4 s. Storyboard v1 written, awaiting approval (STOP 3).
+- 22 Dec 2026, STOP 3: the user approved storyboard v1, including rendering small test stills. No sound asked for. Next: build, numeric QA, board (STOP 4).
