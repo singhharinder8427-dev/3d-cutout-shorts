@@ -114,3 +114,14 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Flagged / still soft:** horses are stylised; no SFX or music yet; the last line must show its picture (the camera left the general on the
   last words in the first render; fixed and covered by a focus rule). Add numeric checks for lip sync and caption timing next time.
 - **Push next time:** a sound-effects and music mix built from the picture cues; more natural animals; an action-packed opening again.
+
+## Iceland lava build notes (22 Dec 2026)
+- **Render in 10-second parts** (`--from/--to`) and look at each part while the rest renders: a strip at 6 frames per second shows the camera and the
+  story, and pairs of frames around each beat join show pops. Collect every problem, fix them in one batch, then re-render only the changed stretches
+  (compare old and new stills every 0.4 s to find them) and join by frame number. `--crf` sets the quality of the patches.
+- **Joins:** effects shared by two beats live in one function on film time (`stormWave`, `streetFire`, `herringSteam` in `scene.js`).
+- **Pull-backs work better than spins:** boat to merchant and merchant to professor both became clearer when the camera kept facing one way and backed off.
+- **Frames must not depend on draw order:** anything that follows a held prop moves after the cards are posed (`after()` in `scene.js`). Test by drawing the
+  same stills in two opposite orders.
+- **The voice file can end before the film:** the render tools now pad it with silence; before, the loop shot at the end was cut.
+- **Push next time:** sound effects and music from the picture cues; more camera movement in long held shots.

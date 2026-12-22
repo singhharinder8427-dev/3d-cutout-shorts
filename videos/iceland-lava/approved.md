@@ -7,3 +7,5 @@
   inside them, no speed-up, -15.3 LUFS, peak -1.4 dB: 67.6 s of speech, film length about 68.5 s. Storyboard v1 written, awaiting approval (STOP 3).
 - 22 Dec 2026, STOP 3: the user approved storyboard v1, including rendering small test stills. Next: build, numeric QA, board (STOP 4).
 - 22 Dec 2026, STOP 4: the user approved the picture board and chose the cloud for the video render. No sound or music asked for: voice only.
+- 22 Dec 2026: full render checked in motion, ten small motion problems fixed (camera moves and one-frame pops), 29 s re-rendered and joined; all 14 beats
+  pass and are locked. Finished video delivered (68.2 s, 1080x1920, 30 fps, -15.2 LUFS). Waiting for the user's verdict.

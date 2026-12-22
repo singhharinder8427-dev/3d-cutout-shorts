@@ -20,6 +20,13 @@ Your first reply in a chat starts with three short lines before anything else:
 If you cannot list them, you have not read the files: go back to step 1.
 
 ## 3. The last Short
+**"Why Iceland Hosed Down a Volcano"** (`videos/iceland-lava/`, 22 Dec 2026): 68 s, 14 beats, one continuous camera over one harbour town
+(lava wall, boats, stall, burning street, pumps, pipe over the crust, sea wall), rendered on the cloud (39 min + 17 min of corrected stretches).
+- **The user's verdict:** not given yet. Ask, then write it here and in `DIRECTOR_NOTES.md`.
+- **What was new:** the finished film was checked in motion, part by part, and ten problems turned up that no still had shown (next section, "pops").
+- **What is still soft:** voice only (no sound effects or music); the crew-on-the-pipe shot (39.4-42.5 s) moves little.
+
+## 3a. The Short before it
 **"Why the Dutch Flooded Their Own Country"** (`videos/dutch-waterline/`, 20-21 Dec 2026): 58 s, 13 beats, one continuous camera over one
 Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon, boats, code-built horses), rendered on the cloud (28 min).
 - **The user's verdict:** "amazing", "this is what one camera carrying the story means": the camera angles, shots and details "on point".
@@ -29,7 +36,7 @@ Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon
 - **Method that worked (reuse it):** `node tools/qa.mjs` (Standing Orders §10) measures framing, camera clearance and speed, feet, brightness,
   empty frames and story assertions; `lock` freezes passing beats; `story(w, s, {...})` in `scene.js` declares key words, focus objects and assertions.
 
-## 3b. The Short before it
+## 3b. The one before that
 **"Why Farmers Paint Eyes on Cow Butts"** (`videos/cow-eyes/`): the animals (lions especially) looked like dummies; the first ~4 s felt static.
 
 ## 4. The latest rules (newest first; full text in `STANDING_ORDERS.md`)
@@ -54,6 +61,10 @@ Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon
 - **Subjects out of frame.** Characters at the frame edge, heads cut, faces in the caption band, fence posts filling the lens.
 - **Navy-dark 3D subjects.** With the sun straight behind the subject, 3D animals and props read navy; light from side-front.
 - **Floating feet, pendulum swing, gliding walks** (Ghost Army): `motion.rock = 0`, `motion.bob = 0`, real step cycles.
+- **Pops at the joins between beats** (Iceland): flames, steam, spray, people and props that exist in one beat and not in the next vanish in one frame.
+  Put anything visible at a join in both beats, on film time (`s.from + t`), and compare the last frame before and the first after every join.
+- **Double swings:** a whip that lands on someone, then whips past them. Give a move one direction: speed up into one via point, slow down out of it.
+- **The lens through water, roofs or flying debris.** Check transit paths too, not only the held shots.
 - **Half-grey faces and shadows detached from the feet:** keep the approved face lighting and shadow settings.
 
 ## 6. After every Short (keep this file current)
