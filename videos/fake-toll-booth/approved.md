@@ -8,3 +8,4 @@
 - 22 Dec 2026, STOP 3: the user approved storyboard v1, including rendering small test stills. No sound asked for. Next: build, numeric QA, board (STOP 4).
 - 22 Dec 2026: all 15 scenes built; numeric QA passes on every scene and all are locked (lock.json). Joins compared frame by frame, faces checked at full size.
   Not yet checked: movement in playback (only possible on rendered video). Board shown, awaiting approval (STOP 4), then ask cloud or PC.
+- 22 Dec 2026, STOP 4: the user approved the picture board and chose the cloud for the video render. Voice only.
