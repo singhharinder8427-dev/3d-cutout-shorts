@@ -111,7 +111,7 @@ export function hubcapGeo() {
   parts.push(new THREE.CircleGeometry(0.2, 24).rotateY(Math.PI)); hubGeo = merge(parts.map((g) => { const n = g.index ? g.toNonIndexed() : g; return n; })); return hubGeo;
 }
 /** One hubcap, facing +z, centred on the origin. */
-export function hubcap(tint = '#ffffff') { const g = new THREE.Group(), m = steelMaterial(); m.color = new THREE.Color(tint); g.add(M(hubcapGeo(), m)); return g; }
+export function hubcap(tint = '#ffffff') { const g = new THREE.Group(), m = steelMaterial(); m.color = new THREE.Color(tint); const b = M(hubcapGeo(), m); b.rotation.y = Math.PI; b.scale.set(0.985, 0.985, 0.7); b.position.z = -0.004; g.add(M(hubcapGeo(), m), b); return g; }
 const plateTex = () => paintedTexture('ec-plates', 1024, 1024, (ctx, W) => { const s = W / 8; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; for (let n = 1; n <= 56; n++) { const x = ((n - 1) % 8) * s, y = Math.floor((n - 1) / 8) * s, old = 1 - n / 52; ctx.fillStyle = `rgb(${lerp(255, 206, old)},${lerp(248, 184, old)},${lerp(226, 146, old)})`; ctx.fillRect(x, y, s, s); ctx.strokeStyle = '#3a2c22'; ctx.lineWidth = 7; ctx.strokeRect(x + 5, y + 14, s - 10, s - 28); ctx.fillStyle = '#20181a'; ctx.font = '900 70px Montserrat, Arial, sans-serif'; ctx.fillText(String(n), x + s / 2, y + s / 2 + 4); } }, { repeat: false });
 function plateGeo(n, w = 0.3) { const g = new THREE.PlaneGeometry(w, w), uv = g.attributes.uv, c = (n - 1) % 8, r = Math.floor((n - 1) / 8); for (let i = 0; i < 4; i++) uv.setXY(i, (c + uv.getX(i)) / 8, 1 - (r + 1 - (0.12 + 0.76 * uv.getY(i))) / 8); const p = g.attributes.position; for (let i = 0; i < 4; i++) p.setY(i, p.getY(i) * 0.76); return g; }
 /** The fence on the north side of the old road with a hubcap and a number for every crash. api.show(n): hubcaps 1..n hang. */
@@ -359,7 +359,7 @@ export const MOON = V(-0.62, 0.36, -0.7).normalize();
 export function crossroads(w, T, { at = [0, 0], r = 14, crops = true, evening } = {}) {
   const s = w.scene, api = { steps: [] }, step = (o) => { s.add(o); api.steps.push((t, ww) => o.userData.step(t, ww)); return o; }; api.step = step; api.aim = { at, r };
   // ---- sky and light through one day
-  const mood = evening || track([[0, 0], [19, 0.06], [30, 0.24], [39.4, 0.5], [43, 0.8], [50, 0.95], [58, 1]]), C2 = (a, b, c) => [a, b, c].map((h) => new THREE.Color(h)), pick = (o, [a, b, c], m) => (m < 0.6 ? o.lerpColors(a, b, m / 0.6) : o.lerpColors(b, c, (m - 0.6) / 0.4));
+  const mood = evening || track([[0, 0], [19, 0.06], [30, 0.24], [39.4, 0.5], [43, 0.8], [50, 0.95], [58, 1], [58.2, 1], [58.86, 0]]), C2 = (a, b, c) => [a, b, c].map((h) => new THREE.Color(h)), pick = (o, [a, b, c], m) => (m < 0.6 ? o.lerpColors(a, b, m / 0.6) : o.lerpColors(b, c, (m - 0.6) / 0.4));
   const Z = C2('#2a78e4', '#3478d8', '#4a78cc'), Hz = C2('#dcf0fc', '#f8e6c8', '#ffd296'), Fg = C2('#cfe4f2', '#ecdcc4', '#f4d0a6'), Su = C2('#fff2d8', '#ffdfa8', '#ffcd8c'), Hm = C2('#c4dcff', '#ccd6f0', '#d6d0e8'), Ct = C2('#ffffff', '#fff2e2', '#ffe0c4');
   const sky = makeSky({ zenith: '#2a78e4', horizon: '#dcf0fc' }); s.add(sky); s.fog = new THREE.FogExp2('#cfe4f2', 0.0032);
   const dl = addDaylight(s, { dir: [0.4, 0.8, 0.45], sun: 2.75, hemi: 4.6, color: '#fff2d8' }), sun = dl.sun; w.sun = sun; w.grade = 'exterior'; dl.hemi.groundColor.set('#9a8450'); sun.userData.i0 = sun.intensity; dl.hemi.userData.i0 = dl.hemi.intensity;
