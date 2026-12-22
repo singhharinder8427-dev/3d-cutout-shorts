@@ -264,11 +264,72 @@ def sweep_broom(p):
 def hubcap_roll(p):
     """A thin steel plate rolling: a wobbling ring that ticks once a turn."""
     d = p.get('dur', 0.9); t = T(d); w = 0.6 + 0.4 * np.sin(2 * np.pi * (7 + 5 * t / d) * t); return norm((0.5 * np.sin(2 * np.pi * 1240 * t) + 0.35 * np.sin(2 * np.pi * 2090 * t) + 0.6 * norm(band(noise(d), 700, 3800))) * w * fade(d, 0.05, 0.25))
-WIDE = ('turbine', 'cheer', 'jet', 'lava', 'fire', 'sea', 'wave', 'water_rush', 'wind', 'crowd', 'engine', 'rocks', 'timber', 'grind')   # mixed wide: a second take fills the sides
+# ---- trucks, lake ice, glass and people's voices (22 Dec 2026, ice trucker Short)
+def truckhorn(p):
+    """A row of air horns: a rough major-sixth chord that jumps on and sags off."""
+    d = p.get('dur', 1.2); t = T(d); w = 1 + 0.012 * np.exp(-t / 0.05) - 0.03 * np.clip((t - d + 0.18) / 0.18, 0, 1); x = 0
+    for f, a in ((185, 1), (233, 0.9), (277, 0.8), (370, 0.5)):
+        ph = 2 * np.pi * np.cumsum(f * w) / SR; x = x + a * sum(np.sin(k * ph + 0.3 * k) / k ** 0.75 for k in range(1, 13))
+    return norm(np.tanh(norm(x) * 2.2) * np.minimum(1, t / 0.025) * np.clip((d - t) / 0.12, 0, 1) + 0.05 * band(noise(d), 1500, 7000) * fade(d, 0.02, 0.1))
+def rumble(p):
+    """A heavy truck rolling: low diesel pulse and tyre hum. rate = pulses a second."""
+    d = p.get('dur', 4.0); t = T(d); r = p.get('rate', 17) * wander(d, 2, 0.97, 1.03); ph = 2 * np.pi * np.cumsum(r) / SR; pulse = np.clip(np.sin(ph), 0, 1) ** 2
+    return norm((norm(band(noise(d), 60, 260)) * (0.35 + 0.65 * pulse) + 0.6 * np.sin(4 * ph) * pulse + 0.25 * norm(band(noise(d), 300, 1300)) * wander(d, 6, 0.5, 1)) * fade(d, p.get('a', 0.4), p.get('r', 0.5)))
+def ice_groan(p):
+    """Lake ice under load: a whale-like groan falling in pitch, with the pings that race through a frozen lake."""
+    d = p.get('dur', 1.8); t = T(d); f = 58 + 95 * np.exp(-t / 0.5) + 7 * np.sin(2 * np.pi * 3.1 * t); ph = 2 * np.pi * np.cumsum(f) / SR; x = (np.sin(ph) + 0.6 * np.sin(2.01 * ph) + 0.35 * np.sin(3.02 * ph)) * np.sin(np.pi * np.clip(t / d, 0, 1)) ** 0.7
+    for s0 in np.sort(_rng.random(p.get('n', 3))) * d * 0.7:
+        i = int(s0 * SR); h = ice_ping({}) * (0.3 + 0.35 * _rng.random()); j = min(len(x), i + len(h)); x[i:j] += h[: j - i]
+    return norm(x)
+def ice_ping(p):
+    d = p.get('dur', 0.5); t = T(d); f = 300 + 2900 * np.exp(-t / 0.05); return norm(np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.12) * np.minimum(1, t / 0.002))
+def tinkle(p):
+    """Icicles or glass breaking: many short high rings."""
+    d = p.get('dur', 0.8); x = 0.35 * np.pad(band(noise(0.05), 3000, 12000) * np.exp(-T(0.05) / 0.01), (0, int(SR * d)))[: int(SR * d)]
+    for _ in range(p.get('n', 16)):
+        i = int(_rng.random() ** 1.7 * d * 0.7 * SR); g = T(0.22); f = 2300 + 5200 * _rng.random(); h = (np.sin(2 * np.pi * f * g) + 0.5 * np.sin(2 * np.pi * 2.71 * f * g)) * np.exp(-g / 0.035) * (0.3 + 0.7 * _rng.random()); j = min(len(x), i + len(h)); x[i:j] += h[: j - i]
+    return norm(x)
+def wobble(p):
+    d = p.get('dur', 0.7); t = T(d); f = p.get('pitch', 190) * (1 + 0.28 * np.sin(2 * np.pi * 13 * t) * np.exp(-t / 0.25)); ph = 2 * np.pi * np.cumsum(f) / SR; return norm((np.sin(ph) + 0.4 * np.sin(2 * ph) + 0.25 * np.sin(3 * ph)) * np.exp(-t / 0.2) * np.minimum(1, t / 0.004))
+def _voice(f, formants, breath=0.06):
+    """A sung vowel: a buzzing voice at pitch curve f (Hz) through three mouth resonances."""
+    n = len(f); ph = 2 * np.pi * np.cumsum(f) / SR; x = sum(np.sin(k * ph) / k for k in range(1, 26)) + breath * _rng.standard_normal(n); return norm(sum(a * norm(band(x, c * 0.86, c * 1.16)) for c, a in formants))
+V_AH = ((760, 1.0), (1250, 0.6), (2700, 0.25)); V_OH = ((480, 1.0), (880, 0.55), (2500, 0.15)); V_EH = ((560, 1.0), (1750, 0.5), (2600, 0.25))
+def shout(p):
+    """One wordless yell (pitch about 230 man, 380 child)."""
+    d = p.get('dur', 0.5); t = T(d); f0 = p.get('pitch', 230); f = f0 * (0.85 + 0.35 * np.sin(np.pi * np.clip(t / d, 0, 1)) ** 0.6 + 0.012 * np.sin(2 * np.pi * 7 * t)); return norm(_voice(f, V_AH) * np.minimum(1, t / 0.03) * np.clip((d - t) / 0.12, 0, 1))
+def howl(p):
+    d = p.get('dur', 0.9); t = T(d); f = p.get('pitch', 330) * (0.8 + 0.5 * np.minimum(1, t / 0.12) - 0.2 * t / d + 0.03 * np.sin(2 * np.pi * 8.5 * t)); return norm(np.tanh(_voice(f, V_AH, 0.15) * 1.8) * np.minimum(1, t / 0.04) * np.clip((d - t) / 0.2, 0, 1))
+def weep(p):
+    """Crying: a run of falling 'uh-huh-huh' sobs."""
+    n = p.get('n', 4); gap = p.get('gap', 0.2); f0 = p.get('pitch', 290); out = np.zeros(int(SR * (n * gap + 0.3)))
+    for k in range(n): t = T(gap * 0.82); f = f0 * (1.12 - 0.05 * k - 0.22 * t / t[-1]); h = _voice(f, V_EH if k % 2 else V_AH, 0.2) * np.sin(np.pi * t / t[-1]) ** 0.7 * (1 - 0.1 * k); i = int(k * gap * SR); out[i:i + len(h)] += h
+    return norm(out)
+def chuckle(p):
+    n = p.get('n', 5); gap = p.get('gap', 0.15); f0 = p.get('pitch', 210); out = np.zeros(int(SR * (n * gap + 0.2)))
+    for k in range(n): t = T(gap * 0.7); f = f0 * (1.25 - 0.05 * k - 0.15 * t / t[-1]); h = _voice(f, V_AH, 0.25) * np.sin(np.pi * t / t[-1]) ** 0.6; i = int(k * gap * SR); out[i:i + len(h)] += h
+    return norm(out)
+def slurp(p):
+    d = p.get('dur', 0.5); t = T(d); c = 900 + 1700 * t / d; x = noise(d); y = sum(np.where((t >= a) & (t < a + d / 6), band(x, 700 + 280 * i, 1300 + 380 * i), 0) for i, a in enumerate(np.arange(6) * d / 6)); return norm(y * (0.55 + 0.45 * np.sin(2 * np.pi * 27 * t)) * np.sin(np.pi * t / d) + 0 * c)
+WIDE = ('rumble', 'ice_groan', 'turbine', 'cheer', 'jet', 'lava', 'fire', 'sea', 'wave', 'water_rush', 'wind', 'crowd', 'engine', 'rocks', 'timber', 'grind')   # mixed wide: a second take fills the sides
 
+def phone(p):
+    """An old telephone bell: two gongs hit 22 times a second by one clapper."""
+    d = p.get('dur', 0.8); t = T(d); f = p.get('pitch', 1380); out = np.zeros(len(t))
+    for k in range(int(d * 22)):
+        j = int(k * SR / 22); u = t[: len(t) - j]; q = f * (1 if k % 2 else 1.19); out[j:] += (np.sin(2 * np.pi * q * u) + 0.45 * np.sin(2 * np.pi * q * 2.41 * u)) * np.exp(-u / 0.09)
+    return norm(out * np.clip((d - t) / 0.06, 0, 1))
+def siren(p):
+    """A police wail: one tone that climbs and falls."""
+    d = p.get('dur', 1.6); t = T(d); r = p.get('rate', 1.1); f = p.get('pitch', 760) * (1 + 0.38 * np.sin(2 * np.pi * r * t - np.pi / 2)); ph = 2 * np.pi * np.cumsum(f) / SR
+    return norm((np.sin(ph) + 0.35 * np.sin(2 * ph) + 0.18 * np.sin(3 * ph)) * fade(d, p.get('a', 0.08), p.get('r', 0.3)))
+def dialtone(p):
+    """A dead telephone line: short beeps."""
+    d = p.get('dur', 1.2); t = T(d); g = p.get('gap', 0.3); return norm((np.sin(2 * np.pi * 425 * t) + 0.3 * np.sin(2 * np.pi * 850 * t)) * ((t % g) < g * 0.55) * fade(d, 0.005, 0.02))
 SFX = {k: v for k, v in globals().items() if callable(v) and k in (
-    'splash', 'water_rush', 'drip', 'squelch', 'whoosh', 'thud', 'impact', 'boom', 'clank', 'wood_scrape', 'creak', 'winch', 'gulp', 'hooves', 'snort',
+    'siren', 'dialtone', 'phone', 'splash', 'water_rush', 'drip', 'squelch', 'whoosh', 'thud', 'impact', 'boom', 'clank', 'wood_scrape', 'creak', 'winch', 'gulp', 'hooves', 'snort',
     'whinny', 'footsteps', 'crowd', 'drum_hit', 'drum_roll', 'horn', 'bugle', 'bell', 'chime', 'tick', 'riser', 'downer', 'sting_dark', 'sting_win', 'wind',
     'jet', 'lava', 'fire', 'ignite', 'sizzle', 'engine', 'rock_crack', 'rocks', 'timber', 'grind', 'wave', 'sea', 'gulls', 'squeak', 'pop', 'flop', 'clicks', 'counter',
     'yell', 'scream', 'gasp', 'sob', 'laugh', 'cheer', 'cough', 'turbine', 'backfire', 'slam', 'ratchet', 'tracks', 'hairdryer', 'paper', 'rip', 'boing', 'snuffs', 'spit',
-    'glass', 'crash', 'screech', 'car', 'honk', 'sweep_broom', 'hubcap_roll')}
+    'glass', 'crash', 'screech', 'car', 'honk', 'sweep_broom', 'hubcap_roll',
+    'truckhorn', 'rumble', 'ice_groan', 'ice_ping', 'tinkle', 'wobble', 'shout', 'howl', 'weep', 'chuckle', 'slurp')}

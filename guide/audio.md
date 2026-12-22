@@ -36,8 +36,12 @@ Added 22 Dec 2026: jet, lava, fire, ignite, sizzle, engine, rock_crack, rocks, t
 Added 22 Dec 2026 (jet tank): people: yell, scream, gasp, sob, laugh, cheer, cough (`pitch` = the voice, 150 deep .. 320 high; keep them near -20 dB, under the narration); machines: turbine
 (`up`/`down` seconds, `top` whine), backfire, slam, ratchet, tracks, hairdryer; paper, rip, boing, snuffs, spit. When the voice margin fails, measure it per 2 seconds: one or two booms are usually the cause.
 
+Added by Ice Trucker (22 Dec 2026): truckhorn, rumble (`rate`), ice_groan, ice_ping, tinkle, wobble, slurp; softer wordless voices shout, howl, weep, chuckle (`pitch` 230 man, 380 child).
+
 Added by Empty Crossroads (22 Dec 2026): crash, glass, screech, car (`up` false = drives away), honk, sweep_broom, hubcap_roll. `--mux` can drop the last video frame
 (`-shortest`): check the frame count, or join with ffmpeg without that flag. Keep gasps, engines and sobs off spoken words; compare speech recognition on the voice alone and on the mix.
+
+Added by Fake toll booth (22 Dec 2026): siren (`rate` wails a second), dialtone (`gap` between beeps).
 
 ## The music, style "score" (preferred, 22 Dec 2026)
 `"music": {"style": "score", "loop": <film seconds>, "gain_db": -9.5, "chords": [one per bar], "hits": [s], "breaks": [[from, to, level]], "lead": [bar, bar]}`.

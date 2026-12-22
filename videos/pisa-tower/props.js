@@ -6,9 +6,9 @@ import { box, burst, clamp01, cyl, hash, Kit, lerp, M, sandRing, SD, sm, steam, 
 export * from './base.js';
 
 export const MAP = { pit: { x0: -8.6, x1: -1.2, z0: 2.6, z1: 6.4, z2: 10.6, d: 2 }, stall: [9.7, 4.5], rack: [6.6, 6.6], table: [14.6, 8.6], booth: [[17.2, 3.6], [20.6, 3.6]], pile: [-12.8, 5.2] };
-export const TIMES = { leans: 20.6, further: 21.4, sinks: 43, up: 45.2, shut: 42, boom: 66, dig: 64 };
+export const TIMES = { leans: 20.6, further: 21.4, sinks: 43, tips: 44.5, up: 45.2, shut: 42, boom: 66, dig: 64 };
 /** The tower's lean in radians (staging: bigger than life). */
-export const lean = (T) => { const k = Math.PI / 180, j = Math.exp(-Math.max(0, T - TIMES.leans) * 3) * (T > TIMES.leans ? 1 : 0); return k * (8 + 0.6 * sm(TIMES.leans - 0.05, TIMES.leans + 0.3, T) + 0.25 * j * Math.sin((T - TIMES.leans) * 22) - 3.1 * sm(TIMES.sinks, TIMES.up + 0.35, T) + 0.12 * (T > TIMES.up + 0.3 ? Math.exp(-(T - TIMES.up - 0.3) * 3) * Math.sin((T - TIMES.up) * 14) : 0)); };
+export const lean = (T) => { const k = Math.PI / 180, j = Math.exp(-Math.max(0, T - TIMES.leans) * 3) * (T > TIMES.leans ? 1 : 0); return k * (8 + 1.0 * sm(TIMES.leans - 0.05, TIMES.leans + 0.4, T) + 0.25 * j * Math.sin((T - TIMES.leans) * 22) - 0.7 * sm(TIMES.sinks, TIMES.sinks + 0.45, T) - 3.5 * sm(TIMES.tips, TIMES.up + 0.15, T) + 0.12 * (T > TIMES.up + 0.15 ? Math.exp(-(T - TIMES.up - 0.15) * 3) * Math.sin((T - TIMES.up - 0.15) * 14) : 0)); };
 export const pitY = (x, z) => { const p = MAP.pit; if (x < p.x0 || x > p.x1 || z < p.z0 || z > p.z2) return 0; return z <= p.z1 ? -p.d : lerp(-p.d, 0, (z - p.z1) / (p.z2 - p.z1)); };
 
 const rgb = (h) => { const c = new THREE.Color(h).convertLinearToSRGB(); return [c.r * 255, c.g * 255, c.b * 255]; };
@@ -135,7 +135,8 @@ export const lightAt = (w, [x, z], r = 12, y = 0) => fitSun(w.sun, [x, z], r, y)
 export function piazza(w, T, { at = [0, 4], r = 13, y = 0 } = {}) {
   const s = w.scene, m = mats(), P = MAP.pit, steps = [], late = []; const api = { steps, late, T };
   s.add(makeSky({ zenith: '#2f74cf', horizon: '#d8ecfb' })); s.fog = new THREE.FogExp2('#cfe2f2', 0.0042); s.background = null;
-  const L = addDaylight(s, { dir: [-0.3, 0.7, 0.66], sun: 3.5, hemi: 0.75, color: '#fff0d2', sky: '#bcd8ff', ground: '#8a7a5a' }); w.sun = L.sun; s.add(new THREE.AmbientLight('#d6dcf0', 0.62)); lightAt(w, at, r, y);
+  const L = addDaylight(s, { dir: [-0.3, 0.7, 0.66], sun: 3.5, hemi: 0.75, color: '#fff0d2', sky: '#bcd8ff', ground: '#8a7a5a' }); w.sun = L.sun; s.add(new THREE.AmbientLight('#d6dcf0', 0.62)); void at; void r; void y; lightAt(w, [3, 1], 25);   // one shadow area for the whole film: a fitted one per beat makes far shadows pop at the joins
+  
   const cl = cloudSprites([[-70, 58, -150, 60, 0], [40, 74, -170, 80, 1], [120, 50, -120, 56, 2], [-150, 82, -120, 70, 1], [5, 110, -150, 64, 2], [90, 120, -90, 50, 0], [-60, 130, -60, 46, 1], [170, 90, 20, 60, 2]].map(([a, b, c, size, v]) => ({ pos: [a, b, c], size, v, drift: 1.2 }))); s.add(cl); steps.push((t) => cl.children.forEach((c) => c.userData.update(t, w)));
   // lawn with the pit cut out, paving, the sunk ring at the tower's foot
   const flat = (shape, tex, nrm, k, y0, o = {}) => { const g = new THREE.ShapeGeometry(shape, 24).rotateX(Math.PI / 2), q = g.attributes.position, uv = []; for (let i = 0; i < q.count; i++) uv.push(q.getX(i) / k, q.getZ(i) / k); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); const ix = g.index.array; for (let i = 0; i < ix.length; i += 3) { const a = ix[i]; ix[i] = ix[i + 1]; ix[i + 1] = a; } g.computeVertexNormals(); if (g.attributes.normal.getY(0) < 0) { for (let i = 0; i < ix.length; i += 3) { const a = ix[i]; ix[i] = ix[i + 1]; ix[i + 1] = a; } g.computeVertexNormals(); } const mm = M(g, SD('#ffffff', { map: tex, ...(nrm ? { normalMap: nrm } : {}), roughness: 0.95, ...o }), false); mm.position.y = y0; s.add(mm); return mm; };
@@ -152,7 +153,7 @@ export function piazza(w, T, { at = [0, 4], r = 13, y = 0 } = {}) {
   // the soil the foundation stands on, bulging into the pit, with the drilled hole in it
   const soil = M(cyl(4.2, 4.3, 0.95, 0, -1.62, 0, 64), SD('#ffffff', { map: (() => { const t = rep(earthTex(), 8, 0.36); t.offset.y = 0.02; return t; })(), roughness: 1 })); s.add(soil);
   const an = MAP.holeA = Math.atan2(-2.55, 3.4), HP = MAP.hole = [Math.sin(an) * 4.27, -1.55, Math.cos(an) * 4.27]; const hole = new THREE.Group(), hd = M(new THREE.CircleGeometry(0.3, 28), new THREE.MeshBasicMaterial({ color: '#1a0f08' }), false, false), hr = M(new THREE.TorusGeometry(0.3, 0.075, 8, 28), m.dirt); hole.add(hd, hr); hole.position.set(...HP); hole.rotation.y = an; hole.position.x += Math.sin(an) * 0.03; hole.position.z += Math.cos(an) * 0.03; s.add(hole); api.hole = hole;
-  steps.push((t) => { const q = sm(TIMES.shut - 0.75, TIMES.shut + 0.08, t); hole.scale.set(1 + 0.35 * q, Math.max(0.02, 1 - 0.98 * q), 1); hole.visible = t < TIMES.shut + 3; });
+  steps.push((t) => { const q = sm(TIMES.shut - 0.75, TIMES.shut + 0.08, t); hole.scale.set((1 + 0.35 * q) * (1 - 0.98 * sm(TIMES.shut, TIMES.shut + 0.28, t)), Math.max(0.02, 1 - 0.98 * q), 1); hole.visible = t < TIMES.shut + 0.28; });
   // the tower
   const tw = tower(); s.add(tw); api.tower = tw; steps.push((t) => { tw.rotation.z = -lean(t); const sw = 0.5 * Math.exp(-Math.max(0, t - TIMES.leans) * 0.8) * (t > TIMES.leans ? 1 : 0) + 0.45 * sm(TIMES.sinks, TIMES.up, t) * Math.exp(-Math.max(0, t - TIMES.up) * 0.5); tw.userData.bells.forEach((b, i) => { b.rotation.z = sw * Math.sin(t * 6 + i); }); const f = tw.userData.flag.geometry.attributes.position; for (let i = 0; i < f.count; i++) f.setZ(i, 0.13 * f.getX(i) * Math.sin(f.getX(i) * 4 - t * 8)); f.needsUpdate = true; });
   // steel safety cables to the west

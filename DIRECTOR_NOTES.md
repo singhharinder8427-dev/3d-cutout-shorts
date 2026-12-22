@@ -146,6 +146,10 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Marble and other pale stone** went navy on the shaded side: a sun closer to the front (`dir [-0.3, 0.7, 0.66]`) plus a soft ambient light keeps it stone-coloured.
 - **A past event inside a prop:** the paper theatre in the postcard rack plays 1934 without a cut.
 - **QA in three jobs side by side** (`RENDER_PORT=...`, `--beats`) takes about 50 s for the whole film.
+- **One shadow area for the whole film** (`lightAt(w, [3, 1], 25)` in every beat): a shadow camera fitted to each beat makes distant shadows appear and vanish at the joins. At 4096 px it stays sharp enough close up.
+- **Render a draft first** (`--blur off --crf 22`, about 7 minutes for 71 s): it showed six motion problems before the 25-minute final render.
+- **Measure turns frame by frame:** `render-sw.mjs --qa --step 0.0334`, then read `cam.peakAng` and `cam.peakSpeed` in `out/qa_raw.json`. Over 400 degrees or 70 metres a second reads as a cut; the usual 0.1 s step hides it.
+- **The story's big move must happen while the camera is still:** the tower first tipped back during the camera's travel and nobody would have seen it.
 - **Kit fixes (audit only, pictures unchanged):** props in a hidden group no longer count as covering a face; small people (`group.scale`) and people lying down (`card.bodyPoint`) are measured at their real size.
 
 ## Empty crossroads build notes (22 Dec 2026)
@@ -174,3 +178,40 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 ## Jet tank feedback (22 Dec 2026)
 - **The user's words:** "Video is finished". No changes asked for and nothing singled out, so do not read more into it than that.
 - **Push next time:** more camera movement in wide establishing shots and over the last gag; plan the sound with the storyboard when the user wants it, so big hits do not sit on key words.
+
+## Fake toll booth build notes (22 Dec 2026)
+- **Never rename a character to `col-` to silence a framing fail** when their face matters: a gate pole really crossed the guard's face. Move the person or the camera. Only true background people get `col-`.
+- **Check fast camera moves at 5 frames a second before the full render** (`--stills` through each move): stills at the held shots missed a lens passing through a wall edge, a truck's load and over a blank roof.
+- **Merged meshes:** wires, poles, canopies and trusses go in as separate meshes, or the QA thinks the lens is inside them.
+- **A camera arc round a person keeps them in frame only with a middle key aimed at their head;** two keys swing past them.
+- The renderer serves only the Short's own folder: copy shared helpers in (`ce-base.js`).
+
+
+## Turning office build notes (22 Dec 2026)
+- **Background people:** set `extra: true` on a card the beat is not about; the framing audit skips it. Keep it off everyone the line is about.
+- **Walls with real windows:** `userData.openings` lets the lens fly through; its clearance to the frame is still measured.
+- **Shared scenery at joins goes in one function on film time** (`puddle`, `rollerCrew`, `toys`, `callers`, `left` in `scene.js`), called from both beats.
+- **Readable signs need about half a second at rest:** a board that flipped as the camera left could not be read.
+- **Length:** scripts run 188-205 words a minute on the user's takes, not 210. About 215 words fill 67 s.
+- **Other chats' jokes:** two scripts written on the same day had the same spit-take. Read the newest scripts in `videos/` before writing one.
+
+## Turning office feedback (22 Dec 2026)
+- **The user's words:** "Video is finished", about the version with music and sound effects. No changes asked for, nothing singled out.
+- **Push next time:** crowds that follow the action with their eyes; a last frame that matches frame 0 in more than one object.
+
+## Ice trucker build notes (22 Dec 2026)
+- **One world, one timeline, one camera list** (`videos/ice-trucker/motion.js`, `camera.js`): reuse for any story with moving vehicles. Camera keys take a frame (truck, person, world).
+- **Found only by numbers:** faces behind wing mirrors, a person standing still while the ice wave passed under them. **Found only in motion:** a camera that drifts past a face and back,
+  an effect whose landing happens off screen, dark hair vanishing against a dark cab. Give dark-haired people a lighter background.
+- **Passing through water works** when it goes through an open hole with clear edges and lasts under 0.3 s.
+- **No glowing eyes on ordinary people:** use `angry` with a flush, not `furious`.
+- **Push next time:** a stronger picture for "bends"; more people reacting in the background of the wide shots.
+
+## Frozen fruit build notes (22 Dec 2026)
+- **Look at the last and first frame of every join on one sheet before the board:** people popped in or out at seven of fifteen joins although every beat passed the numeric QA. `guest()` in
+  `videos/frozen-fruit/scene.js` fixes it: the next beat's people stand in the last half second of this one.
+- **QA at the full 0.1 s step before calling a beat done:** a coarser step passed four beats that the lock then refused.
+- **A held prop is mirrored with the card on every other step:** counter-mirror it, or it jumps from hand to hand.
+- **An effect must not give the word away:** the split in the ice showed before "cracks"; keep one whole shell until the word.
+- **GLSL names must not start with `gl_`:** the material silently draws nothing.
+- **Push next time:** an ending that returns to frame 0, and a longer look at the payoff.
