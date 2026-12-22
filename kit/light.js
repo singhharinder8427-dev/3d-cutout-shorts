@@ -150,7 +150,8 @@ export function shadeCard(card, sunDir, sunColor, grade, shadowCam) {
     const d = (sunDir || new THREE.Vector3(-0.55, 0.72, 0.42)).clone().normalize();
     card.pivot.updateMatrixWorld();
     card.proxy.position.copy(card.pivot.worldToLocal(card.pivot.getWorldPosition(new THREE.Vector3()).addScaledVector(d, -LIT.card.proxyOffset)));
-    card.pivot.getWorldQuaternion(_q).invert();
-    card.proxy.quaternion.setFromAxisAngle(_up, Math.atan2(d.x, d.z)).premultiply(_q);
+    const l = d.applyQuaternion(card.pivot.getWorldQuaternion(_q).invert());
+    let a = Math.atan2(l.x, l.z); if (a > Math.PI / 2) a -= Math.PI; else if (a < -Math.PI / 2) a += Math.PI;   // the short way round: left foot stays left
+    card.proxyTwist.value = a;
   }
 }

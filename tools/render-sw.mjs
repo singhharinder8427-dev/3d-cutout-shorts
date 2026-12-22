@@ -45,7 +45,7 @@ export function findFfmpeg() {
 }
 const CHROME = findChrome(), FFMPEG = findFfmpeg();
 const THREE_DIR = path.join(KIT, 'node_modules', 'three');
-const PORT = parseInt(arg('port', '8961'));
+const PORT = parseInt(arg('port', process.env.RENDER_PORT || '8961'));
 const LOOK = arg('look', 'lit');   // 'lit' (default) or 'flat' (the older paper look, for comparisons)
 
 // ---------------------------------------------------------------- server

@@ -5,3 +5,4 @@
   "Why Iceland Hosed Down a Volcano". Use script.txt word for word from now on. Next: voice take, then storyboard (STOP 3).
 - 22 Dec 2026: voice take received (take_original.wav, 73.75 s, every word matches the script). vo.wav = pauses cut to about 0.2 s between sentences and 0.1 s
   inside them, no speed-up, -15.3 LUFS, peak -1.4 dB: 67.6 s of speech, film length about 68.5 s. Storyboard v1 written, awaiting approval (STOP 3).
+- 22 Dec 2026, STOP 3: the user approved storyboard v1, including rendering small test stills. Next: build, numeric QA, board (STOP 4).

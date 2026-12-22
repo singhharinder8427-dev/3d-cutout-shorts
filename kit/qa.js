@@ -46,6 +46,8 @@ function projectBox(b, cam) {
   return { area, inside: full > 0 ? area / full : 0, cx: (x0 + x1) / 2, cy: (y0 + y1) / 2 };
 }
 
+/** A height field or a long bent pipe fills only part of its box (userData.terrain): the lens is inside it only when its surface is above the lens. */
+function underSurface(pos, o) { const h = firstHit(V3(pos.x, pos.y + 80, pos.z), V3(0, -1, 0), [o], 200); return !!h && h.point.y > pos.y - 0.05; }
 /** Geometry metrics for shot i. */
 export function qaBeat(sc, i, opts = {}) {
   const step = opts.step ?? 0.1;
@@ -80,7 +82,7 @@ export function qaBeat(sc, i, opts = {}) {
     for (const { r } of rects) { const h = (r.y1 - r.y0) / 2; m.headMin = Math.min(m.headMin, h); m.headMax = Math.max(m.headMax, h); }
     for (let a = 0; a < rects.length; a++) for (let b = a + 1; b < rects.length; b++) m.overlapMax = Math.max(m.overlapMax, overlapFrac(rects[a].r, rects[b].r));
     // camera clearance and being inside solid geometry
-    for (const o of solids) { const b = boxOf(o); if (isVolume(b) && b.containsPoint(pos)) { m.clip.inside++; const c = b.getCenter(V3()), z = b.getSize(V3()); const kk = `${o.geometry.type}@${c.x.toFixed(0)},${c.y.toFixed(0)},${c.z.toFixed(0)} size ${z.x.toFixed(1)}x${z.y.toFixed(1)}x${z.z.toFixed(1)}`; (m.clipWho ||= {})[kk] = (m.clipWho[kk] || 0) + 1; break; } }
+    for (const o of solids) { const b = boxOf(o); if (isVolume(b) && b.containsPoint(pos) && (!o.userData.terrain || underSurface(pos, o))) { m.clip.inside++; const c = b.getCenter(V3()), z = b.getSize(V3()); const kk = `${o.geometry.type}@${c.x.toFixed(0)},${c.y.toFixed(0)},${c.z.toFixed(0)} size ${z.x.toFixed(1)}x${z.y.toFixed(1)}x${z.z.toFixed(1)}`; (m.clipWho ||= {})[kk] = (m.clipWho[kk] || 0) + 1; break; } }
     for (const o of inst) { const gb = o.geometry.boundingBox, mx = new THREE.Matrix4(), bx = new THREE.Box3(); let hit = false; for (let k = 0; k < o.count && !hit; k++) { o.getMatrixAt(k, mx); bx.copy(gb).applyMatrix4(mx.premultiply(o.matrixWorld)); if (bx.containsPoint(pos)) hit = true; } if (hit) { m.clip.inside++; const kk = `instanced ${o.geometry.type} (tree/hay)`; (m.clipWho ||= {})[kk] = (m.clipWho[kk] || 0) + 1; break; } }
     let clear = 99; let near = null; for (const d of [V3(1, 0, 0), V3(-1, 0, 0), V3(0, 1, 0), V3(0, -1, 0), V3(0, 0, 1), V3(0, 0, -1), dir]) { const h = firstHit(pos, d, solids, 3); if (h && h.distance < clear) { clear = h.distance; near = h.object; } }
     if (near && clear < 0.22) { const c = boxOf(near).getCenter(V3()); const kk = `${near.geometry.type}@${c.x.toFixed(0)},${c.y.toFixed(0)},${c.z.toFixed(0)} d=${clear.toFixed(2)}`; (m.clipWho ||= {})[kk] = (m.clipWho[kk] || 0) + 1; }

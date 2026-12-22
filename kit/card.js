@@ -674,7 +674,12 @@ export class Card {
       // three.js copies map, alphaTest and side from this material onto the depth material in the shadow pass, so it
       // carries the card's picture, the alpha cut and both sides (never drawn on screen: no colour, no depth)
       this.proxyMat = new THREE.MeshBasicMaterial({ colorWrite: false, depthWrite: false, alphaTest: 0.5, side: THREE.DoubleSide });
-      this.proxy = new THREE.Mesh(geo, this.proxyMat);
+      // 22 Dec 2026: the caster keeps its feet on the card's own feet and twists toward the sun above the ankles, so the
+      // shadow always starts at the feet, also when the light comes from the side
+      const twist = this.proxyTwist = { value: 0 };
+      this.depthMat.onBeforeCompile = (sh) => { sh.uniforms.uTwist = twist; sh.vertexShader = 'uniform float uTwist;\n' + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n  { float tw = uTwist * smoothstep(0.03, 0.34, position.y); transformed = vec3(position.x * cos(tw), position.y, -position.x * sin(tw)); }'); };
+      this.depthMat.customProgramCacheKey = () => 'card-shadow-twist';
+      this.proxy = new THREE.Mesh(new THREE.PlaneGeometry(CARD_W * PX_M, CARD_H * PX_M, 1, 60).translate(0, (CARD_H * PX_M) / 2, 0), this.proxyMat);
       this.proxy.castShadow = true; this.proxy.customDepthMaterial = this.depthMat; this.proxy.name = 'card-shadow';
       this.pivot.add(this.proxy);
       // part 3: a soft dark patch where the feet meet the ground (the cheap stand-in for ambient occlusion)
