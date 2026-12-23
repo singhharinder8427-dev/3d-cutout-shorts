@@ -285,3 +285,9 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - After merging the storm Short into `main`, `qa.mjs verify --workers 2` was run on every locked Short. The merge changed no other Short: frames of those that report LOCK BROKEN are byte-identical on `main` before the merge
   (dutch-waterline most beats; elevator-fall 2, empty-crossroads 4, fake-toll-booth 11, sea-hand 3). Those breaks were already there.
 - **Storm fall beats 1, 3, 4, 5, 11 also report LOCK BROKEN** (before and after the merge). Locked with 4 workers, checked with 2: most likely frames depend on draw order. Not fixed; if a change to that Short is asked for, check this first.
+
+## Indian channel: Small Tales (23 Dec 2026)
+- **The user noticed** most viewers are from India while the voice is English, and wants a new channel with the same niche and
+  topics Indians relate to, for a Hindi-speaking audience. Channel name chosen: **Small Tales** (`brand/small-tales/`).
+- **Told the user:** write to them in English, not Devanagari; channel names in English or Hinglish.
+- **Open:** logo mark A, B or C; video voice and caption script (Devanagari needs a font in the kit; Hinglish does not).
