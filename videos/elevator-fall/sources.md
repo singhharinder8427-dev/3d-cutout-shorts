@@ -10,9 +10,12 @@ Read 23 Dec 2026 through a page-reading helper. "Snippet" = seen only in search 
 - S7 US Naval Institute (snippet): https://www.usni.org/magazines/naval-history/2025/august/coast-guardsmans-heroism-empire-state-building
 - S8 Elevator World (snippet; its 1995 report is quoted in a reader comment on S5): https://elevatorworld.com/article/75-years-75-floors/
 
+Line numbers below refer to script v1 (18 lines); every fact in v2 is in this table or the row for her age.
+
 | Fact (script line) | Sources |
 |---|---|
 | Last day at work (2) | S3 (her daughter), S4 |
+| Age 20, name, date (v2) | S1, S3 |
 | 80th floor (2) | S1, S2 |
 | Fog, too low (3) | S1 (913 ft), S2 (fog) |
 | Thrown out of her car, badly burned (4, 5) | S1, S2, S4 |
