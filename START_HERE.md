@@ -58,7 +58,8 @@ Rendered on the cloud (32 min + 8 min of corrected stretches). Made on the branc
 ## 3.2 The Short before it
 **"The Office That Turned With Everyone Inside"** (`videos/turning-office/`, 22 Dec 2026): 67 s, 14 beats, one continuous camera round one street corner of 1930 (an 8-floor office on
 rollers with a furnished third floor, crane, wrecking ball, truck), rendered on the cloud (24 min). Music and 78 sound effects added on request.
-- **The user's verdict:** "Video is finished" (22 Dec 2026), with music and sound effects, no changes asked for.
+- **The user's verdict:** "Video is finished", then "Fantastic animation and details and the storyboard i loved it and the camera movement everything on point". No changes asked for.
+  **Keep this method:** a camera route planned and measured before building, key words tied to moves, joins compared frame by frame.
 - **What was new:** the lens flies in and out of real windows; a room that slides while its coffee stays still; painted crowds in 100 windows (`folkMat`); a truck that is crushed flat.
 - **What is still soft:** the storyboard's tram was left out; the staff do not turn their heads after the ball; the last frame meets frame 0 on the mug only.
 

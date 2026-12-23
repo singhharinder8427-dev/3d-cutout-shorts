@@ -27,3 +27,4 @@
 - 22 Dec 2026: the user asked for music and sound effects. Added from audio.json (score music, 78 effects, -14.0 LUFS, voice 13.4 dB over the bed, every word still recognised); picture unchanged.
   Delivered as turning-office_sound.mp4. New sound in the library: `phone` (an old telephone bell).
 - 22 Dec 2026: the user confirmed: "Video is finished". Final version: turning-office_sound.mp4, with music and sound effects.
+- The user's verdict after finishing: "Fantastic animation and details and the storyboard i loved it and the camera movement everything on point".

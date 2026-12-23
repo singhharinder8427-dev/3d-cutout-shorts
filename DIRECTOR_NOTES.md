@@ -196,7 +196,8 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Other chats' jokes:** two scripts written on the same day had the same spit-take. Read the newest scripts in `videos/` before writing one.
 
 ## Turning office feedback (22 Dec 2026)
-- **The user's words:** "Video is finished", about the version with music and sound effects. No changes asked for, nothing singled out.
+- **The user's words:** "Video is finished" (22 Dec 2026, with music and sound effects), then: "Fantastic animation and details and the storyboard i loved it and the camera movement everything on point".
+- **Praised, keep in every Short:** the animation, the details, the storyboard, the camera movement.
 - **Push next time:** crowds that follow the action with their eyes; a last frame that matches frame 0 in more than one object.
 
 ## Ice trucker build notes (22 Dec 2026)
