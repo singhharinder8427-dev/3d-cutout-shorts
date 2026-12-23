@@ -24,6 +24,14 @@ If you cannot list them, you have not read the files: go back to step 1.
 The channel has **no mascot: never put a character in the branding.** Files, colours and the about text are in `brand/README.md`. Use this name in publish notes and end cards.
 
 ## 3. The last Short
+**"The Hand at the Bottom of the Sea"** (`videos/sea-hand/`, 23 Dec 2026): 50.3 s, 14 beats, Harrison Okene in the sunken tug. One camera: his eyes and hand for 20 s, then his face, up to the surface, in with the diver,
+the grab, "He's alive!", flowers, the quay, the diploma. Rendered on the cloud (draft about 6 min, final about 15 min). Voice only.
+- **The user's verdict:** not given yet. Ask, and record it here.
+- **What was new:** the lens as the victim's eyes with a 3D hand (`hand()` in `props.js`, keys in camera, ship or prop space), a room that turns over and sinks, pocket water, a diver's POV that becomes third person,
+  turn speeds checked from the camera curve itself before the final render.
+- **What is still soft:** the loop ends on the handshake, not on the door handle of frame 0; the underwater corridor is dim and fairly empty; the mattress shot is mostly mattress; fish and splashes are simple shapes; no sound yet.
+
+## 3.0b The Short before it
 **"The Couple Who Beat a Graveyard Wall"** (`videos/clasped-graves/`, 23 Dec 2026): 59.2 s, 15 beats, the first **love story** (the Grave with the Hands, Roermond). One camera from a divided cemetery to a town square of
 1842, through her bedroom and back to today. Quiet telling, no mocker, the reveal at 47 s. Rendered on the cloud (about 50 min, no corrections). Voice only so far.
 - **The user's verdict:** not given yet. Ask, and record it here.

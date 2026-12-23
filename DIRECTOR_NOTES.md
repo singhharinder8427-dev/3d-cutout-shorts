@@ -236,3 +236,8 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Board from stills:** take the newest file for each time; older frames with the same time stay in the folder.
 - **Render in parts** (`tools/render-parts.sh`): one long render of a big world ran out of memory at frame 994 and hung for the rest of its time limit. Six-second parts, each in a fresh browser, finished without trouble.
 - **Leaves and blossom:** `dissolve()` in `videos/clasped-graves/props.js` lets them go cluster by cluster; raising `alphaTest` leaves them whole and then drops them in one frame.
+
+## Sea hand build notes (23 Dec 2026)
+- **You as the camera:** a code-built 3D hand carries a POV opening. Keep hands riding in camera space while a prop is being swung, or the arm crosses the lens.
+- **Seen only in motion:** turns over 400 degrees a second at five places, an arm across the lens and a floating hat that looked like a cloud. Every beat had passed the numbers. Compute turn speed from the camera curve before the draft render.
+- **Underwater:** fog density 0.3 and above swallows everything on a phone; 0.1 reads. Flat shapes (fish, loose boxes) near the lens look like blocks.

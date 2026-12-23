@@ -13,3 +13,4 @@
   Not yet checked: motion (no draft video), so turns, pops inside a beat and lip sync have only been checked on stills and numbers.
 - 23 Dec 2026, STOP 4: the user approved the picture board and chose the cloud for the video render. No sound asked for: voice only.
 - 23 Dec 2026: draft of the whole film checked in motion. Fixed: camera turns slowed below 400 degrees a second (porthole exits, diver to hatch, the turn to the quay), the hands stay clear of the lens in the mattress move, the cook's hat moved and shrunk. Re-locked. Final render started on the cloud.
+- 23 Dec 2026: final render checked in motion (1,508 frames, no blanks or freezes, voice -16.4 LUFS, peak -1.5 dB). Finished video delivered: sea-hand.mp4, 50.3 s, 1080x1920, 30 fps, voice only. Waiting for the user's verdict and whether to add music and sound effects.
