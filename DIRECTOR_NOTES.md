@@ -236,3 +236,10 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Board from stills:** take the newest file for each time; older frames with the same time stay in the folder.
 - **Render in parts** (`tools/render-parts.sh`): one long render of a big world ran out of memory at frame 994 and hung for the rest of its time limit. Six-second parts, each in a fresh browser, finished without trouble.
 - **Leaves and blossom:** `dissolve()` in `videos/clasped-graves/props.js` lets them go cluster by cluster; raising `alphaTest` leaves them whole and then drops them in one frame.
+
+## Elevator fall build notes (23 Dec 2026)
+- **First-person opening:** the lens is the heroine's eyes (3D gloves from `hand()` in `videos/elevator-fall/props.js`); her face is held back until the story names her.
+- **Falling without falling far:** shaft modules repeat and scroll past the car (`scroll()` in `time.js`); stopped and backward time come from one event clock `E(T)`.
+- **Order dependence:** a step that skips its work while its group is hidden (`if (!g.visible) return`) draws stale on the next frame. A lock that fails right after locking means this: compare the same stills drawn in two opposite orders.
+- **QA and big enclosures:** instanced shaft walls, smoke and the player's own hands read as "camera inside solid"; set `userData.openings` on them (`kit/qa.js` now skips instanced meshes that carry it).
+
