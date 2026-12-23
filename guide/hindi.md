@@ -23,6 +23,8 @@ Write it in spoken Hindi from the start; do not translate an English script line
 - Stakes and fact lines start with **"असल में, …"**; the fact line says **"सच में"** or has a number. The simple picture: **"ये ऐसा है जैसे …"**.
 - Titles are in English. Never give the answer away.
 - Invented stories are allowed on Small Tales; never present one as true. Anything stated as fact still needs two sources.
+- **Logic pass before showing any script** (the user caught four holes in one story, 23 Dec 2026): for every line ask who knows what, where they are, what time it is, and
+  whether a clue would give the twist away or make people act sooner than the story lets them.
 - Before showing it, read every line as a person on the street would say it, and swap any word they would not use.
 
 Check: `node tools/script-check.mjs videos/<slug> --max 60`. It fails English letters and a list of heavy words (the list is not complete). The length

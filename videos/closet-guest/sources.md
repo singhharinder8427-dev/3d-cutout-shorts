@@ -7,7 +7,6 @@ True: Kasuya town, Japan, May 2008; the man lived alone; food disappeared over s
 after he left, one showed someone moving inside; police found the door locked and windows closed, searched, and found a homeless woman of 58 curled up
 in the top part of a closet; she had moved a mattress in; she said she first got in about a year earlier when the door was unlocked; arrested for trespassing.
 
-Invented staging (script v7, not in any source): the washed dishes and cleaned floor, the fridge, the friend and his words, counting rotis, going to work, midday, room by room, and her daily routine (line 10).
-Sources only say that food disappeared, that she had a mattress there and apparently took showers, and that the camera caught her after he had left.
-Line 11 states only the reported facts ("something like this really happened"). Police said she was there about a year, by some reports not all the time.
+Invented staging (script v8, not in any source): the fridge, nothing else out of place, the friend and his words, counting rotis, going to work, midday, the top part that never opens, her daily routine (line 10).
+Line 11 states only reported facts: Japan; she said she first got in about a year earlier when the door was left unlocked. By some reports she was not there all the time.
 The man and the woman are not named. Description: "based on a real case".
