@@ -173,7 +173,9 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Two chats, one kit:** the Crossroads chat built `cry` and `scream` on the same day. Fetch `main` before changing `kit/`, and keep the version a locked Short uses.
 
 ## Empty crossroads feedback (22 Dec 2026)
-- **The user:** "Finished as it is", said about the version with music and sound effects. No changes asked for, nothing singled out.
+- **The user:** "Finished as it is", said about the version with music and sound effects. No changes asked for.
+- **Later, in the user's words:** "mindblowing animation the detailing the character the expressions everything on point i loved the camera movements and all of the things that are present in this".
+- **Praised by name:** the animation, the detailing, the characters, the expressions, the camera movements.
 
 ## Jet tank feedback (22 Dec 2026)
 - **The user's words:** "Video is finished". No changes asked for and nothing singled out, so do not read more into it than that.
@@ -196,7 +198,8 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Other chats' jokes:** two scripts written on the same day had the same spit-take. Read the newest scripts in `videos/` before writing one.
 
 ## Turning office feedback (22 Dec 2026)
-- **The user's words:** "Video is finished", about the version with music and sound effects. No changes asked for, nothing singled out.
+- **The user's words:** "Video is finished" (22 Dec 2026, with music and sound effects), then: "Fantastic animation and details and the storyboard i loved it and the camera movement everything on point".
+- **Praised, keep in every Short:** the animation, the details, the storyboard, the camera movement.
 - **Push next time:** crowds that follow the action with their eyes; a last frame that matches frame 0 in more than one object.
 
 ## Ice trucker build notes (22 Dec 2026)
@@ -236,3 +239,66 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Render in parts** (`tools/render-parts.sh`): one long render of a big world ran out of memory at frame 994 and hung for the rest of its time limit. Six-second parts, each in a fresh browser, finished without trouble.
 - **Leaves and blossom:** `dissolve()` in `videos/clasped-graves/props.js` lets them go cluster by cluster; raising `alphaTest` leaves them whole and then drops them in one frame.
 - **Sound for a love story:** the driving "score" style did not fit, so the engine got "tender" (piano, strings, a two-part tune). Effects stay small; nothing plays under the reveal but the two tunes.
+
+## Airship rope build notes (23 Dec 2026)
+- **A story that goes up:** keep the hero and camera still and move the ground (`alt(T)`, `over(T)` in `videos/airship-rope/motion.js`). Real height without impossible camera speeds.
+- **Hands that hold things:** 3D sleeves and fists on a flat card (`armSet` in `videos/airship-rope/props.js`), with card poses that leave the drawn arms out.
+- **QA in three folders:** link a Short's files into three scratch folders and run `qa.mjs` on five beats each, on separate ports: the whole film in under a minute.
+- **A prop that appears on a word pops:** show it loose first, then tighten it.
+
+## Airship rope feedback (23 Dec 2026)
+- **The user's words:** "Video is finished". No changes asked for and nothing singled out, so do not read more into it than that.
+- **Push next time:** an ending that loops back to frame 0 in the background too; nothing that appears on screen in one frame.
+
+## Elevator fall build notes (23 Dec 2026)
+- **First-person opening:** the lens is the heroine's eyes (3D gloves from `hand()` in `videos/elevator-fall/props.js`); her face is held back until the story names her.
+- **Falling without falling far:** shaft modules repeat and scroll past the car (`scroll()` in `time.js`); stopped and backward time come from one event clock `E(T)`.
+- **Order dependence:** a step that skips its work while its group is hidden (`if (!g.visible) return`) draws stale on the next frame. A lock that fails right after locking means this: compare the same stills drawn in two opposite orders.
+- **QA and big enclosures:** instanced shaft walls, smoke and the player's own hands read as "camera inside solid"; set `userData.openings` on them (`kit/qa.js` now skips instanced meshes that carry it).
+
+## Sea hand build notes (23 Dec 2026)
+- **You as the camera:** a code-built 3D hand carries a POV opening. Keep hands riding in camera space while a prop is being swung, or the arm crosses the lens.
+- **Seen only in motion:** turns over 400 degrees a second at five places, an arm across the lens and a floating hat that looked like a cloud. Every beat had passed the numbers. Compute turn speed from the camera curve before the draft render.
+- **Order dependence again:** bubbles read a diver's `group.visible` from the frame drawn before, so they flickered between render workers. Effects must take people from the `ACT` table, and `qa.mjs verify` is worth running after the lock.
+- **Underwater:** fog density 0.3 and above swallows everything on a phone; 0.1 reads. Flat shapes (fish, loose boxes) near the lens look like blocks.
+- **Sound:** "Sound is good" (score-style music hushed to wind for the two deaths, 51 effects). No changes asked for.
+
+## Sea hand feedback (23 Dec 2026)
+- **The user's words:** "Video is finished", said about the version with music and sound effects. No changes asked for and nothing singled out, so do not read more into it than that.
+- **Push next time:** a loop that really returns to frame 0, and more to see in dim underwater stretches.
+- **Praised, keep in every Short:** "awesome animations and details" (23 Dec 2026, on the finished film). The user asked for the video itself in the repository: `videos/airship-rope/final/`.
+
+## "You" stories (23 Dec 2026)
+- **The user noticed** that many similar viral videos put the viewer inside the story ("you do this, you fall") and asked for ideas in that style.
+- **Our version:** true stories only, told to "you", with the real person named near the end. First one: `videos/storm-fall/`.
+- **Ideas not used yet:** elevator fall (Betty Lou Oliver), airship rope (Bud Cowart), fall without a parachute (Nicholas Alkemade), air pocket in a sunken tug (Harrison Okene), whale's mouth (Michael Packard), quicksand.
+
+## Storm fall build notes (23 Dec 2026)
+- **A draft without blur found what 16 passing beats and frame pairs did not:** a cloud billow drawn over the pilot for half a second, then gone in one frame. Fade big translucent scenery out under haze; never switch it off with a visibility flag.
+- **`render-sw.mjs --half`** draws 540x960 stills, about three times faster: use it for motion strips. Numeric QA in four jobs side by side takes about 75 s.
+- **A falling or flying character:** one film-time position for the chest, camera keys relative to it (`he(T)` in `videos/storm-fall/scene.js`).
+
+## Storm fall feedback (23 Dec 2026)
+- **The user's words:** "Video is finished", about the version with music and sound effects. No changes asked for and nothing singled out, so do not read more into it than that.
+- **Added later the same day, the user:** "it is a dangger mindblowing with the details all the scenes it feels alive to see this kind of work our engine is very refined now". Praised: the details, every scene feeling alive. Keep for every Short.
+
+## Merge check (23 Dec 2026)
+- After merging the storm Short into `main`, `qa.mjs verify --workers 2` was run on every locked Short. The merge changed no other Short: frames of those that report LOCK BROKEN are byte-identical on `main` before the merge
+  (dutch-waterline most beats; elevator-fall 2, empty-crossroads 4, fake-toll-booth 11, sea-hand 3). Those breaks were already there.
+- **Storm fall beats 1, 3, 4, 5, 11 also report LOCK BROKEN** (before and after the merge). Locked with 4 workers, checked with 2: most likely frames depend on draw order. Not fixed; if a change to that Short is asked for, check this first.
+
+## Indian channel: Small Tales (23 Dec 2026)
+- **The user noticed** most viewers are from India while the voice is English, and wants a new channel with the same niche and
+  topics Indians relate to, for a Hindi-speaking audience. Channel name chosen: **Small Tales** (`brand/small-tales/`).
+- **Told the user:** write to them in English, not Devanagari; channel names in English or Hinglish.
+- **Logo chosen:** A, the open book with a "!".
+- **Open:** video voice and caption script (Devanagari needs a font in the kit; Hinglish does not).
+- **No tagline, no "true" claim** (user, 23 Dec 2026): Small Tales may tell invented stories. Never present an invented story
+  as real (in title, script or description). The two-source rule still applies to anything stated as fact.
+- **Tagline:** "Stories, mystery & more." The user liked the three sample invented scripts' style and progression.
+
+## Hindi Shorts (23 Dec 2026)
+- **The user wants** a Hindi pipeline in this engine, and to be asked "Hindi or English?" before every video (`STANDING_ORDERS.md` §14).
+- **Still open:** Devanagari or Hinglish captions (asked, not answered yet).
+- **Needed, found by running a Hindi sample through the tools:** a Devanagari font (Montserrat has no Hindi letters or rupee sign), Hindi caption grouping in `kit/index.js`, a multilingual model and Hindi
+  matching in `tools/asr_words.py`, Hindi syllables and "।" in `tools/words.mjs`, "।" in `tools/tighten_pauses.py`, Hindi rules in `tools/script-check.mjs`, a Hindi style guide, shared lip sync, Hindi signs.

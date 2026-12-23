@@ -17,8 +17,9 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const KIT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const W = 1080, H = 1920, FPS = 30;
 const argv = process.argv.slice(2);
+const HALF = argv.includes('--half');      // --half draws at 540x960: about 3 times faster, for motion checks only
+const W = HALF ? 540 : 1080, H = HALF ? 960 : 1920, FPS = 30;
 const has = (k) => argv.includes(`--${k}`);
 const arg = (k, d) => { const i = argv.indexOf(`--${k}`); return i >= 0 && argv[i + 1] && !argv[i + 1].startsWith('--') ? argv[i + 1] : d; };
 const VIDEO = path.resolve(argv.find((a) => !a.startsWith('--') && fs.existsSync(path.join(path.resolve(a), 'scene.js'))) || '');
@@ -85,7 +86,7 @@ const FLAGS = [`--use-angle=${ANGLE}`, '--use-gl=angle', '--enable-gpu', '--igno
 const procs = [];
 const profRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'cutout-prof-'));
 let launches = 0;
-const launch = (i) => { procs[i] = spawn(CHROME, [...FLAGS, `--user-data-dir=${path.join(profRoot, `w${i}-${launches++}`)}`, ...(process.env.CHROME_LOG ? ['--enable-logging=stderr', '--v=0'] : []), `${BASE}/page.html?server=${encodeURIComponent(BASE)}&w=${i}&look=${LOOK}`], { stdio: process.env.CHROME_LOG ? ['ignore', 'inherit', 'inherit'] : 'ignore' }); };
+const launch = (i) => { procs[i] = spawn(CHROME, [...FLAGS, `--user-data-dir=${path.join(profRoot, `w${i}-${launches++}`)}`, ...(process.env.CHROME_LOG ? ['--enable-logging=stderr', '--v=0'] : []), `${BASE}/page.html?server=${encodeURIComponent(BASE)}&w=${i}&look=${LOOK}${HALF ? '&width=540&height=960' : ''}`], { stdio: process.env.CHROME_LOG ? ['ignore', 'inherit', 'inherit'] : 'ignore' }); };
 const cleanup = () => { for (const p of procs) { try { p?.kill('SIGKILL'); } catch {} } procs.length = 0; };
 process.on('exit', () => { cleanup(); try { fs.rmSync(profRoot, { recursive: true, force: true }); } catch {} });
 process.on('SIGINT', () => process.exit(130));
@@ -129,6 +130,7 @@ function sheet(files, out, cols = 6) {
   const tile = 360, rows = Math.ceil(files.length / cols), ins = [], fc = [];
   files.forEach((f) => ins.push('-i', f));
   files.forEach((_, i) => fc.push(`[${i}:v]scale=${tile}:${tile * 16 / 9}:flags=lanczos[s${i}]`));
+  if (files.length === 1) { ff(['-i', files[0], '-vf', `scale=${tile}:-2:flags=lanczos`, '-frames:v', '1', '-q:v', '3', out]); return; }
   const lay = files.map((_, i) => `${(i % cols) * tile}_${Math.floor(i / cols) * tile * 16 / 9}`).join('|');
   fc.push(`${files.map((_, i) => `[s${i}]`).join('')}xstack=inputs=${files.length}:layout=${lay}:fill=black[o]`);
   ff([...ins, '-filter_complex', fc.join(';'), '-map', '[o]', '-frames:v', '1', '-q:v', '3', out]);
