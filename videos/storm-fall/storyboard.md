@@ -15,7 +15,7 @@ A tower: jet and dark blue sky on top (95 m), storm cloud (80 down to 22 m) with
 he shoots past the lens, going up → up, down, up with him → round him through hail and lightning → under the chute with him → out of the cloud's floor → down to the tree → his watch → back to the road, the car, his name tag →
 up over the pines to a jet flying past → in to its cockpit (frame 0's framing).
 
-**No hard cuts, fades or flashes over a change of place** (lightning lights the cloud but never hides a move). Tested with `route_check.py`: 58 landings, 217 m, no problems: slowest-to-fastest moves all under 30 m/s and 200 degrees a second, never nearer than 1.05 m to him.
+**No hard cuts, fades or flashes over a change of place** (lightning lights the cloud but never hides a move). Tested with `route_check.py`: 58 landings, 218 m, no problems: fastest move 27.5 m/s, fastest turn 80 degrees a second, never nearer than 1.29 m to him.
 
 ## Cast (nobody speaks, so no lip sync)
 - **You:** the pilot, 39. His oxygen mask hangs from one side, so the mouth always shows. **Wingman:** in a second jet, beats 1-3, yelling and banging on his canopy.
