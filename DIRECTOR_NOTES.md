@@ -236,3 +236,8 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Board from stills:** take the newest file for each time; older frames with the same time stay in the folder.
 - **Render in parts** (`tools/render-parts.sh`): one long render of a big world ran out of memory at frame 994 and hung for the rest of its time limit. Six-second parts, each in a fresh browser, finished without trouble.
 - **Leaves and blossom:** `dissolve()` in `videos/clasped-graves/props.js` lets them go cluster by cluster; raising `alphaTest` leaves them whole and then drops them in one frame.
+
+## "You" stories (23 Dec 2026)
+- **The user noticed** that many similar viral videos put the viewer inside the story ("you do this, you fall") and asked for ideas in that style.
+- **Our version:** true stories only, told to "you", with the real person named near the end. First one: `videos/storm-fall/`.
+- **Ideas not used yet:** elevator fall (Betty Lou Oliver), airship rope (Bud Cowart), fall without a parachute (Nicholas Alkemade), air pocket in a sunken tug (Harrison Okene), whale's mouth (Michael Packard), quicksand.
