@@ -169,5 +169,6 @@ The user: "before making any video you need to ask me hindi one or english one".
 - Before anything else on a new video (idea search, script, voice, storyboard, build), ask one question: **Hindi or English?** Wait for the answer. Never assume it, not even from
   the language of the chat or of the last Short.
 - Skip the question only when the user already named the language for this video in this conversation.
+- The channels: Hindi is for **Small Tales** (`brand/small-tales/`), English for **Story Not Heard** (`brand/`). If a video seems to belong elsewhere, ask.
 - Write the answer in the Short's `approved.md`; script, title, voice, captions, signs and publish notes all follow it.
 - **The Hindi pipeline is not built yet** (23 Dec 2026): captions, word timing, script check and lip sync only handle English. If the user picks Hindi, say so and build that first.
