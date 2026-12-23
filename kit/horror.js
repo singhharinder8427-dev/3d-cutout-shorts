@@ -250,12 +250,13 @@ EXTRA.over.push((ctx, cfg, marks, pose) => {
     for (let i = 0; i < 19; i++) { const a = Math.PI * (1.08 + (i / 18) * 0.84), r0 = R * 1.02, r1 = R * (1.42 + 0.3 * rnd(i + 5)); ctx.beginPath(); ctx.moveTo(CX + Math.cos(a - 0.04) * r0, CY + Math.sin(a - 0.04) * r0); ctx.lineTo(CX + Math.cos(a) * r1, CY + Math.sin(a) * r1); ctx.lineTo(CX + Math.cos(a + 0.04) * r0, CY + Math.sin(a + 0.04) * r0); ctx.closePath(); ctx.fillStyle = hc; ctx.fill(); }
     for (const [x, y, k] of [[-1.16, -0.5, 1], [1.18, -0.62, 1.2], [-1.2, 0.05, 0.8], [1.2, 0.08, 0.9]]) { const px = CX + R * x, py = CY + R * y, r = R * 0.075 * k; ctx.beginPath(); ctx.moveTo(px, py - r * 2.2); ctx.quadraticCurveTo(px + r * 1.5, py, px, py + r); ctx.quadraticCurveTo(px - r * 1.5, py, px, py - r * 2.2); ctx.closePath(); ctx.fillStyle = '#bfe9ff'; ctx.fill(); stroke(ctx, 3.5, 'rgba(40,110,170,0.9)'); }
   }
-  const a = EXTRA.arms[pose]; if (!a?.palms) return;   // big open hands, fingers splayed
-  const r = a.R || a.L.map(mirror), skin = cfg.skin || '#f2c6a2';
+  const a = EXTRA.arms[pose]; if (!a?.palms) return;   // big open hands, fingers splayed: the cards' own black hand and line fingers (Standing Order 15)
+  const r = a.R || a.L.map(mirror);
   for (const [arm, side] of [[a.L, -1], [r, 1]]) {
     const [, , H] = arm, up = a.palms === 'cheek' ? -Math.PI / 2 - side * 0.12 : -Math.PI / 2 + side * 0.16;
-    for (const [w, col] of [[31, INK], [19, skin]]) { for (let i = 0; i < 4; i++) { const an = up + (i - 1.5) * (a.palms === 'cheek' ? 0.24 : 0.4); ctx.beginPath(); ctx.moveTo(H[0], H[1]); ctx.lineTo(H[0] + Math.cos(an) * 66, H[1] + Math.sin(an) * 66); stroke(ctx, w, col); } ctx.beginPath(); ctx.moveTo(H[0], H[1]); ctx.lineTo(H[0] - side * 46, H[1] - 8); stroke(ctx, w, col); }
-    ell(ctx, H[0], H[1] + 3, 29, 31, skin); ctx.beginPath(); ctx.arc(H[0], H[1] + 3, 30, 0.1, Math.PI - 0.1); stroke(ctx, 6);
+    for (let i = 0; i < 4; i++) { const an = up + (i - 1.5) * (a.palms === 'cheek' ? 0.3 : 0.44); ctx.beginPath(); ctx.moveTo(H[0], H[1]); ctx.lineTo(H[0] + Math.cos(an) * 62, H[1] + Math.sin(an) * 62); stroke(ctx, 11); }
+    ctx.beginPath(); ctx.moveTo(H[0], H[1]); ctx.lineTo(H[0] - side * 44, H[1] - 8); stroke(ctx, 11);
+    ell(ctx, H[0], H[1] + 3, 23, 23, INK);
   }
 });
 Object.assign(EXTRA.arms, {
