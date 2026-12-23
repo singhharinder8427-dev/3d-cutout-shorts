@@ -246,3 +246,6 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **A draft without blur found what 16 passing beats and frame pairs did not:** a cloud billow drawn over the pilot for half a second, then gone in one frame. Fade big translucent scenery out under haze; never switch it off with a visibility flag.
 - **`render-sw.mjs --half`** draws 540x960 stills, about three times faster: use it for motion strips. Numeric QA in four jobs side by side takes about 75 s.
 - **A falling or flying character:** one film-time position for the chest, camera keys relative to it (`he(T)` in `videos/storm-fall/scene.js`).
+
+## Storm fall feedback (23 Dec 2026)
+- **The user's words:** "Video is finished", about the version with music and sound effects. No changes asked for and nothing singled out, so do not read more into it than that.
