@@ -291,13 +291,12 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
   topics Indians relate to, for a Hindi-speaking audience. Channel name chosen: **Small Tales** (`brand/small-tales/`).
 - **Told the user:** write to them in English, not Devanagari; channel names in English or Hinglish.
 - **Logo chosen:** A, the open book with a "!".
-- **Open:** video voice and caption script (Devanagari needs a font in the kit; Hinglish does not).
+- **Captions:** Hinglish (23 Dec 2026, `guide/hindi.md`).
 - **No tagline, no "true" claim** (user, 23 Dec 2026): Small Tales may tell invented stories. Never present an invented story
   as real (in title, script or description). The two-source rule still applies to anything stated as fact.
 - **Tagline:** "Stories, mystery & more." The user liked the three sample invented scripts' style and progression.
 
 ## Hindi Shorts (23 Dec 2026)
 - **The user wants** a Hindi pipeline in this engine, and to be asked "Hindi or English?" before every video (`STANDING_ORDERS.md` §14).
-- **Still open:** Devanagari or Hinglish captions (asked, not answered yet).
-- **Needed, found by running a Hindi sample through the tools:** a Devanagari font (Montserrat has no Hindi letters or rupee sign), Hindi caption grouping in `kit/index.js`, a multilingual model and Hindi
-  matching in `tools/asr_words.py`, Hindi syllables and "।" in `tools/words.mjs`, "।" in `tools/tighten_pauses.py`, Hindi rules in `tools/script-check.mjs`, a Hindi style guide, shared lip sync, Hindi signs.
+- **Chosen by the user:** Hinglish captions. **Built the same day:** `guide/hindi.md`, `kit/lang.js`, `tools/hindi.py`; English is unchanged by default.
+- **Learned:** on a whole Hindi take Whisper silently skipped about a third of the words with one of two test voices (large-v3 and turbo both skipped); short pieces cut at pauses fixed it.

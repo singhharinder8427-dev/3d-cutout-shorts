@@ -95,3 +95,6 @@ export default film({ words: WORDS, shots: [{ from: 0, to: 2.2, build: truckShot
 - **Fill the frame with the person, not the ground.** `frameShot` puts heads 40–44 % down by default; only override `headAt` upward for a reason.
 - **Put the story beat on screen as a thing.** A missing truck is a MISSING poster or an empty pad with an oil stain; "the town copied him" is a street of pink trucks; "ran out" is a SOLD OUT sign over empty shelves; a sheriff's car has a star on the door. `makePoster({ lines: [[text, colour, px]], w, h, post, star })`.
 - **One colour story for the hero prop.** Track its state across shots (red → half pink → pink) and never show the finished state before the action.
+
+## Lip sync and Hindi
+A quoted line's mouth: `lipKeys(WORDS, first, last, { open, shut, special })` gives `[film s, face]` keys, one opening per syllable, English or Hindi. Hindi Shorts: `guide/hindi.md`.

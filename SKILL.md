@@ -47,6 +47,7 @@ as `title.txt`; save the sources as `sources.md`. Run `node tools/script-check.m
 their own version as approved), save that text to `script.txt` exactly as given and use it word for word from then on.
 
 ## 3. Voice
+**Hindi Short:** follow [guide/hindi.md](guide/hindi.md) for this step.
 - **Free:** open Google AI Studio's speech page (aistudio.google.com, "Generate speech"), paste the script, pick a voice,
   set the style line to "excited storyteller, fast, no pauses", generate, and download the WAV. Save it as
   `videos/<slug>/vo.wav`.
