@@ -7,6 +7,8 @@ is the same as for English. Only the words differ.
 - **Always give the script in Devanagari** (देवनागरी). The voice generator reads it far better. Captions are Devanagari too.
 - **Only easy Hindi** that any Indian understands at once. **No Sanskrit or bookish words** (लेकिन, not परंतु; मदद, not सहायता; कोशिश, not प्रयास).
   Where people say the English word, write that word in Devanagari (डॉक्टर, रॉकेट, बॉस).
+- **Indian units, never US ones:** लीटर (not गैलन), पेट्रोल (not गैस, for fuel), किलोमीटर (not मील), मीटर (not फ़ुट), किलो (not पाउंड), डिग्री सेल्सियस.
+  Convert the number as well and round it: 1 US gallon = 3.8 litres, 1 mile = 1.6 km, 1 foot = 0.3 m, 1 pound = 0.45 kg. Signs in the picture too.
 - Replies to the user stay in English.
 
 ## The files of a Hindi Short (`videos/<slug>/`)

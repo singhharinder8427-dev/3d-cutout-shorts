@@ -31,6 +31,7 @@ const RX = HI ? {
 };
 // heavy or Sanskrit words a viewer would not say aloud (user, 23 Dec 2026) -> the everyday word
 const HARD = Object.fromEntries('परंतु:लेकिन परन्तु:लेकिन किंतु:लेकिन किन्तु:लेकिन यद्यपि:हालाँकि अत्यंत:बहुत अत्यधिक:बहुत अधिक:ज़्यादा केवल:सिर्फ़ एवं:और तथा:और अथवा:या तत्पश्चात:फिर पश्चात:बाद वास्तव:असल आश्चर्य:हैरानी आश्चर्यचकित:हैरान अद्भुत:कमाल प्रयास:कोशिश सहायता:मदद प्रतीक्षा:इंतज़ार क्रोध:गुस्सा क्रोधित:गुस्सा भयभीत:डरा निर्णय:फ़ैसला प्रारंभ:शुरू आरंभ:शुरू समाप्त:ख़त्म आवश्यक:ज़रूरी कठिन:मुश्किल नेत्र:आँख वृक्ष:पेड़ गृह:घर मित्र:दोस्त शत्रु:दुश्मन पुस्तक:किताब उपयोग:इस्तेमाल व्यक्ति:आदमी वर्ष:साल चिकित्सक:डॉक्टर विमान:जहाज़ अग्नि:आग वायु:हवा प्रकाश:रोशनी ध्वनि:आवाज़ भूमि:ज़मीन आकाश:आसमान मृत्यु:मौत जीवित:ज़िंदा प्रतिदिन:रोज़ शीघ्र:जल्दी विश्वास:भरोसा स्थान:जगह दृश्य:नज़ारा ज्ञात:पता प्राप्त:मिला प्रश्न:सवाल उत्तर:जवाब विशाल:बड़ा'.normalize('NFC').split(' ').map((p) => p.split(':')));
+const US_UNITS = Object.fromEntries('गैलन:लीटर मील:किलोमीटर माइल:किलोमीटर फ़ुट:मीटर फुट:मीटर फ़ीट:मीटर फीट:मीटर इंच:सेंटीमीटर यार्ड:मीटर पाउंड:किलो औंस:ग्राम फ़ैरनहाइट:सेल्सियस फारेनहाइट:सेल्सियस'.normalize('NFC').split(' ').map((p) => p.split(':')));
 const WPM = parseFloat(arg('wpm', '210'));
 const SPS = 4.8;                                                  // Hindi: syllables a second of a fast narrator (estimate; the English takes run 4.1-4.8). Set it from the first real Hindi take.
 const MAX = arg('max') ? parseFloat(arg('max')) : null;          // --max 60: the Short must run under this many seconds
@@ -53,6 +54,10 @@ const lo = MAX ? MAX * 0.75 : 55, hi = MAX ? MAX : 70, aim = MAX ? `under ${MAX}
 if (HI) {
   const latin = [...new Set((`${text} ${title}`.match(/[A-Za-z]+/g) || []))];
   if (latin.length) add('FAIL', 'letters', `write Hindi in Devanagari, English words too: ${latin.slice(0, 8).join(' ')}`); else add('PASS', 'letters', 'all Devanagari');
+  const tokens = `${text} ${title}`.split(/[^\p{L}\p{M}]+/u);
+  const us = [...new Set(tokens.filter((w) => Object.hasOwn(US_UNITS, w)))];
+  if (us.length) add('FAIL', 'units', `US units: ${us.map((w) => `${w} -> ${US_UNITS[w]}`).join(', ')} (convert the number too)`); else add('PASS', 'units', 'no US units');
+  if (tokens.includes('गैस')) add('WARN', 'petrol', 'गैस: if it means vehicle fuel, write पेट्रोल');
   const hard = [...new Set(`${text} ${title}`.split(/[^\p{L}\p{M}]+/u).filter((w) => Object.hasOwn(HARD, w)))];
   if (hard.length) add('FAIL', 'easy words', hard.map((w) => `${w} -> ${HARD[w]}`).join(', ')); else add('PASS', 'easy words', 'no heavy words from the list (still read it aloud yourself)');
 }
