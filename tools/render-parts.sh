@@ -5,7 +5,7 @@
 set -u; V=$1; NAME=$2; shift 2; BLUR=standard; CRF=17; STEP=6; WK=4
 while [ $# -gt 0 ]; do case $1 in --blur) BLUR=$2;; --crf) CRF=$2;; --step) STEP=$2;; --workers) WK=$2;; esac; shift 2; done
 cd "$(dirname "$0")/.."; O=$PWD/$V/out; P=$O/parts_$NAME; mkdir -p "$P"
-DUR=$(node -e "const w=require('fs').readFileSync('$V/scene.js','utf8').match(/END = ([\d.]+)/);console.log(w?w[1]:'')"); [ -n "$DUR" ] || { echo "no END in scene.js"; exit 1; }
+DUR=$(node -e "const f=require('fs'),w=['scene.js','motion.js'].map(n=>'$V/'+n).filter(p=>f.existsSync(p)).map(p=>f.readFileSync(p,'utf8')).join('').match(/END = ([\d.]+)/);console.log(w?w[1]:'')"); [ -n "$DUR" ] || { echo "no END in scene.js"; exit 1; }
 : > "$P/list.txt"; a=0
 while [ "$(echo "$a < $DUR" | bc)" = 1 ]; do
   b=$(echo "x=$a+$STEP; if (x>$DUR-1) x=$DUR; x" | bc); f=$P/$(printf %03d $a).mp4; want=$(python3 -c "import math;print(math.ceil(round($b*30,3))-round($a*30))")
