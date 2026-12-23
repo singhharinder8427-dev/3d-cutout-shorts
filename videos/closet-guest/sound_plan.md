@@ -2,17 +2,19 @@
 Effects are added after the picture is locked (`guide/audio.md`); they are not read by the voice. Names are from `tools/audio/sfxlib.py`.
 Music: one low drone that grows with the tension, a heartbeat from line 7, **total silence for half a second before the closet opens** (line 15), then a hit.
 
+**The lens is the viewer's eyes** until the reveal: their hands, their fridge, their phone. No name tag or "YOU" label on anything.
+
 | Line | Moment | Sound | Picture detail for the storyboard |
 |---|---|---|---|
 | 1 | two o'clock, steps in the kitchen | clock, slow footsteps, creak | dark house, clock 2:00, a shadow line under the kitchen door |
 | 2 | light on, fridge open | switch tick, drip, low hum | fridge light on the floor, a chair slightly pulled out |
-| 3 | the friend laughs | laugh, then it cuts dead | friend on the phone; behind the man the closet is in frame, unremarked |
-| 4 | counting the food | ticks, paper | he marks the bottle's level with a pen |
+| 3 | the friend laughs | laugh, then it cuts dead | phone in hand; behind, the closet is in frame, unremarked |
+| 4 | counting the food | ticks, paper | a hand marks the bottle's level with a pen |
 | 5 | one thing missing | downer, one heartbeat | the empty place on the shelf |
 | 6 | months of this | clock, wind | calendar pages; windows latched |
 | 7 | watched in the dark | heartbeat, whisper, creak | the closet door open by a finger's width behind him |
-| 8 | camera, he leaves | click, door slam, key | camera's red dot; his shadow leaves the floor |
-| 9 | picture on the phone | phone buzz, sharp chime | his face lit by the screen |
+| 8 | camera, leaving | click, door slam, key | camera's red dot; the door shuts from outside |
+| 9 | picture on the phone | phone buzz, sharp chime | the screen lights up in the hand |
 | 10 | someone inside | sting_dark, soft footsteps | grainy picture: a bent figure, face not seen |
 | 11 | police, all locked | footsteps, rattled handle (ratchet) | torch beam on each latch |
 | 12 | still inside | riser, heartbeat faster | officers freeze and look back into the house |

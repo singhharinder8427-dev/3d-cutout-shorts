@@ -8,5 +8,5 @@ after he left, one showed someone moving inside; police found the door locked an
 in the top part of a closet; she had moved a mattress in; she said she first got in about a year earlier when the door was unlocked; arrested for trespassing.
 
 Invented staging (script v2, not in any source): two o'clock, the sounds, the light, the fridge door, the friend and his words, counting the food, no sign of anyone,
-feeling watched, he locks up, the grainy figure, room by room, the last closet, the closing warning. Line 17 states only what the sources say (she lived there about a year, not all the time).
+feeling watched, he locks up, the grainy figure, room by room, the last closet, the closing warning. The script puts the viewer in the man's place (v3). Line 17 ("something like this really happened") states only what the sources say (she lived there about a year, not all the time).
 The man and the woman are not named in the video. Do not call the whole story true in the description: "based on a real case".
