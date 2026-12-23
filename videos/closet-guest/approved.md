@@ -7,3 +7,4 @@
 - 23 Dec 2026: the user caught a logic hole (a friend laughing on the phone at 2 a.m. just after waking). Script v4: the call is next morning, waking is stated, the police are called. Check every line follows from the one before.
 - 23 Dec 2026: the user: under 55 s, the voice with no pauses, one continuous shot, and the viewer must not notice where the video ends. Script v5 (loops: the last line runs into line 1). Never speed a take past 1.05x. Awaiting approval.
 - 23 Dec 2026: the user found the last line faulty (no subject, broken on its own). Script v6 ends on "और ये सब शुरू होता है", which reads into line 1.
+- 23 Dec 2026: the user: she should come out while the person is at work (eats, washes dishes, cleans) and hide before they return. Script v7. Awaiting approval.
