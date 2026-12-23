@@ -7,3 +7,6 @@
 - 23 Dec 2026, STOP 2: the user answered script v2 (165 words) with a finished voice take of it: script and title taken as approved, word for word.
 - 23 Dec 2026: voice take 57.38 s, all 165 words match. vo.wav 53.48 s (22 pauses shortened, no speed-up). Film 54.2 s, under the 55 s limit. Storyboard v1 written, camera route tested with numbers, awaiting approval (STOP 3). No sound asked for. Nothing rendered.
 - 23 Dec 2026, STOP 3: the user approved storyboard v1, including small test stills on the cloud while building.
+- 23 Dec 2026: built (props.js, places.js, scene.js, car.js, base.js). All 16 beats pass the numeric QA at 0.1 s steps; all 15 joins compared frame by frame. Board of 30 key moments made (out/board.jpg), awaiting approval (STOP 4), then ask: cloud or PC?
+  Changed from the storyboard: his name strip reads YOU until frost covers it, then RANKIN under the mud. The dial and watch close-ups and the car shot (4 windows, INSERT in scene.js) are left out of the head-framing check on purpose.
+  Not checked yet: the whole film in motion at full rate (needs a video render). Loop: same framing as frame 0, evening sky instead of blue.

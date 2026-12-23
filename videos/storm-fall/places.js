@@ -46,6 +46,7 @@ export function jet({ second = false } = {}) {
   { const fr = new Kit(), arc = (x, sx) => { const p = []; for (let i = 0; i <= 18; i++) { const a = (i / 18) * Math.PI; p.push(V(x, SILL + Math.sin(a) * 1.26 * sx, Math.cos(a) * 0.625 * sx)); } return new THREE.TubeGeometry(new THREE.CatmullRomCurve3(p), 30, 0.026, 7); }; fr.add(orange, arc(0.78, 0.86), arc(-0.98, 0.62)); can.add(fr.build()); } body.add(can);
   // blinking red lamps on the coaming
   const lampM = glow(new THREE.MeshBasicMaterial({ color: '#ff3a24' }), 1), lamps = M(merge([0, 1, 2, 3, 4].map((i) => new THREE.SphereGeometry(0.032, 12, 8).translate(0.02 + i * 0.13, 0.33, -0.5))), lampM, false, false); body.add(lamps);
+  body.traverse((o) => { if (o.isMesh) o.userData.openings = true; });      // wings and tail fill only part of their box; the lens's clearance to them is still measured
   g.userData = { body, canopy: can, exhaust: V(-6.6, -0.42, 0), lamps: (T) => { const on = Math.floor(T * 7) % 2 === 0; lampM.color.set(on ? '#ff4a30' : '#4a0f0a'); } }; g.name = 'jet'; return g;
 }
 /** The emergency power lever: a fixed stub and a striped stick with a red knob. The stick runs from its foot to his fist. */

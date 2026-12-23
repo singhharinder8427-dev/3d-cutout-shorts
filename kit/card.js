@@ -772,7 +772,8 @@ export function drawCard(ctx, cfg, pose = 'stand', expr = 'neutral', marks = {},
   if ((cfg.hair !== 'part' || marks.singed) && marks.hair !== 'none') drawHair(ctx, cfg, marks.singed);
   if (!marks.singed) { drawHat(ctx, cfg); if (cfg.hat === 'flight') drawFlightHelmet(ctx, cfg, marks); else if (TALL_HATS.includes(cfg.hat)) drawTallHat(ctx, cfg); }
   if (a.overR && !cfg.articulated) { hose(ctx, r[1], [(r[1][0] + r[2][0]) / 2 + 8, (r[1][1] + r[2][1]) / 2 + 8], r[2]); if (cfg.gloves) drawColourHand(ctx, r[1], r[2], marks.handR || 'glove', cfg, false); }
-  if (a.over && !cfg.articulated) for (const [h, s] of [[a.L[2], -1], [r[2], 1]]) {        // palms over the cheeks, fingers up the face
+  if (a.over && cfg.gloves) for (const [arm, side] of [[a.L, 'L'], [r, 'R']]) drawColourHand(ctx, [arm[2][0] + (side === 'L' ? -14 : 14), arm[2][1] + 60], arm[2], (side === 'R' && marks.handR) || 'glove', cfg, true);
+  else if (a.over && !cfg.articulated) for (const [h, s] of [[a.L[2], -1], [r[2], 1]]) {        // palms over the cheeks, fingers up the face
     ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(h[0], h[1], 17, 0, Math.PI * 2); ctx.fill();
     ctx.beginPath(); for (let i = 0; i < 4; i++) { const an = -Math.PI / 2 - s * (0.1 + i * 0.32); ctx.moveTo(h[0], h[1]); ctx.lineTo(h[0] + Math.cos(an) * 40, h[1] + Math.sin(an) * 40); } stroke(ctx, LIMB * 0.95);
   }

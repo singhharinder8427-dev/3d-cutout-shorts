@@ -24,7 +24,7 @@ If you cannot list them, you have not read the files: go back to step 1.
 The channel has **no mascot: never put a character in the branding.** Files, colours and the about text are in `brand/README.md`. Use this name in publish notes and end cards.
 
 ## 2c. In progress
-**"The Storm That Wouldn't Let You Fall"** (`videos/storm-fall/`, 23 Dec 2026): first "you" story, must stay **under 55 s**. Script and voice done, storyboard v1 waiting for the user (see its `approved.md`).
+**"The Storm That Wouldn't Let You Fall"** (`videos/storm-fall/`, 23 Dec 2026): first "you" story, must stay **under 55 s**. Built, all beats pass QA, picture board waiting for the user (see its `approved.md`).
 
 ## 3. The last Short
 **"The Couple Who Beat a Graveyard Wall"** (`videos/clasped-graves/`, 23 Dec 2026): 59.2 s, 15 beats, the first **love story** (the Grave with the Hands, Roermond). One camera from a divided cemetery to a town square of
