@@ -236,3 +236,9 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Board from stills:** take the newest file for each time; older frames with the same time stay in the folder.
 - **Render in parts** (`tools/render-parts.sh`): one long render of a big world ran out of memory at frame 994 and hung for the rest of its time limit. Six-second parts, each in a fresh browser, finished without trouble.
 - **Leaves and blossom:** `dissolve()` in `videos/clasped-graves/props.js` lets them go cluster by cluster; raising `alphaTest` leaves them whole and then drops them in one frame.
+
+## Airship rope build notes (23 Dec 2026)
+- **A story that goes up:** keep the hero and camera still and move the ground (`alt(T)`, `over(T)` in `videos/airship-rope/motion.js`). Real height without impossible camera speeds.
+- **Hands that hold things:** 3D sleeves and fists on a flat card (`armSet` in `videos/airship-rope/props.js`), with card poses that leave the drawn arms out.
+- **QA in three folders:** link a Short's files into three scratch folders and run `qa.mjs` on five beats each, on separate ports: the whole film in under a minute.
+- **A prop that appears on a word pops:** show it loose first, then tighten it.

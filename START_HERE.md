@@ -24,6 +24,14 @@ If you cannot list them, you have not read the files: go back to step 1.
 The channel has **no mascot: never put a character in the branding.** Files, colours and the about text are in `brand/README.md`. Use this name in publish notes and end cards.
 
 ## 3. The last Short
+**"The Rope You Should Have Dropped"** (`videos/airship-rope/`, 23 Dec 2026): 49.8 s, 15 beats, you are Bud Cowart hanging from the airship Akron's rope (San Diego, 1932). One camera beside one rope; the ground falls away
+while the ship stays put; two real deaths told with drifting caps, nobody shown falling. Rendered on the cloud (about 17 min, 1,494 frames). Voice only.
+- **The user's verdict:** not given yet. Ask, and record it here.
+- **What was new:** the ship's frame (the world drops and slides instead of the camera climbing), 3D sleeves and fists on card people (`armSet`), rope poses, sailor cap and collar, back-of-head view, talking faces for lip sync.
+- **What is still soft:** the knot round his waist appears in one frame on "ties"; no heads in the hatch on "me", no blanket; a plain control-room wall passes near "May 11"; `qa.mjs verify` flags beat 10 (7 pixels, depends on draw order);
+  the 3D arms look rounder than the flat bodies (ask what the user thinks).
+
+## 3.0b The Short before it
 **"The Couple Who Beat a Graveyard Wall"** (`videos/clasped-graves/`, 23 Dec 2026): 59.2 s, 15 beats, the first **love story** (the Grave with the Hands, Roermond). One camera from a divided cemetery to a town square of
 1842, through her bedroom and back to today. Quiet telling, no mocker, the reveal at 47 s. Rendered on the cloud (about 50 min, no corrections). Voice only so far.
 - **The user's verdict:** not given yet. Ask, and record it here.
