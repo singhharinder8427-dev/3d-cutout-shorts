@@ -16,3 +16,4 @@
 - 23 Dec 2026: the user: "Video is finished". Voice only, no changes asked for.
 - 23 Dec 2026: after finishing, the user asked for background music and sound effects. audio.json (score, 51 cues); report all PASS (-14 LUFS, voice 13.7 dB over the bed). Delivered airship-rope_sound.mp4 (picture unchanged, 1,494 frames). Not checked by ear.
 - 23 Dec 2026: the user on the version with music and effects: "Sound is good". No changes asked for.
+- 23 Dec 2026: the user: "video is finished awesome animations and details save to repo". The film with sound saved to final/airship-rope.mp4 (an exception to "no render outputs", on the user's request).
