@@ -1,7 +1,7 @@
 // The camera route tested by numbers, without drawing: speed, turn, stillness, walls, people in the way, heads in the 9:16 picture and clear of the captions.
 //   node videos/milk-packet/route_check.mjs
 import { CAM, R, shot } from './route.js';
-import { AT, BED, DOOR, DOOR2, doorA, END, EV, FR, fridgeA, HER, inEyes, PILLOW, W, whereAt, WIN } from './time.js';
+import { AT, BED, DOOR, DOOR2, doorA, during, END, EV, FR, fridgeA, HER, HIDE, inEyes, PASSING, PILLOW, W, whereAt, WIN } from './time.js';
 
 const T = -0.12, H = 2.75, box = (n, x0, x1, y0, y1, z0, z1) => ({ n, x0, x1, y0, y1, z0, z1 });
 const SOLID = [box('front wall left', -9, DOOR2.x0, 0, 4, T, 0), box('front wall', DOOR2.x1, DOOR.x0, 0, 4, T, 0), box("neighbour's door", DOOR2.x0, DOOR2.x1, 0, DOOR2.h, T, 0), box('front wall', DOOR.x1, WIN.x0, 0, 4, T, 0), box('under the window', WIN.x0, WIN.x1, 0, WIN.y0, T, 0.1), box('window bars', WIN.x0, WIN.x1, WIN.y0, WIN.y1, -0.08, 0), box('front wall', WIN.x1, 9, 0, 4, T, 0), box('over the door', DOOR.x0, DOOR.x1, DOOR.h, 4, T, 0),
@@ -20,6 +20,18 @@ for (let i = 0; i <= N; i++) {
   if (p[1] < 2.2) for (const [n, L] of [['front door', leaf(DOOR.x1, -0.1, 0.9, doorA(t) * 1.68, 'x')], ['fridge door', leaf(FR.x0 - 0.03, FR.z0, 0.62, fridgeA(t) * 1.75, 'z')]]) for (const [x, z] of L) { const g = Math.hypot(p[0] - x, p[2] - z); if (n === 'fridge door' && p[0] > 2.4) continue; if (g < 0.2) say(t, `${g.toFixed(2)} m from the ${n}`); }
   for (const who of ['you', 'milk', 'she']) { if (who === 'you' && (inEyes(t) || (t > W(60) - 0.7 && t < W(67)) || (t > EV.click + 0.35 && t < W(115) + 0.2))) continue; if (who === 'milk' && t > W(62) && t < EV.bell2) continue; if (who === 'she' && !(t > EV.eyes && t < EV.lunge)) continue; const q = whereAt(who, t), g = Math.hypot(p[0] - q.x, p[2] - q.z); if (g < near[0]) near = [g, t, who]; if (g < 0.6) say(t, `${g.toFixed(2)} m from ${who}`); }
 }
+// every 0.1 s, outside fast moves: is a head partly out of the picture? (not in bed, and not while the lens only passes someone)
+{ const open = {}, out = []; let pc = null;
+  for (let i = 0; i <= N; i += 3) {
+    const t = i / 30, c = CAM(t), pan = pc && ((Math.acos(Math.min(1, c.f.reduce((s, v, k) => s + v * pc.f[k], 0))) * 180 / Math.PI) * 10 > 25 || Math.hypot(...c.p.map((v, k) => v - pc.p[k])) * 10 > 8); pc = c;
+    for (const who of ['you', 'milk', 'she']) {
+      let cut = null, mx = 0;
+      if (!pan && !during(HIDE[who], t) && !during(PASSING[who], t) && !(who === 'you' && inEyes(t)) && !(who === 'you' && t > EV.click + 0.2 && t < W(115))) { const k = who === 'she' ? HER : 1, q = whereAt(who, t), a = shot(t, [q.x, 1.35 * k, q.z]); if (a) { const r = a.r(0.345 * k), x0 = a.x - r / 0.5625, x1 = a.x + r / 0.5625, y0 = a.y - r, y1 = a.y + r; mx = Math.max(-1 - x0, x1 - 1, y1 - 1); const outside = x1 < -1 || x0 > 1 || y1 < -1 || y0 > 1; if (!outside && (x0 < -1.04 || x1 > 1.04 || y1 > 1.0)) cut = x0 < -1.04 ? 'left' : x1 > 1.04 ? 'right' : 'top'; } }
+      const o = open[who]; if (cut) { if (o && o.side === cut) { o.t1 = t; o.m = Math.max(o.m, mx); } else open[who] = { side: cut, t0: t, t1: t, m: mx }; if (!o || o.side !== cut) out.push([who, open[who]]); } else delete open[who];
+    }
+  }
+  for (const [who, o] of out) if (o.t1 - o.t0 >= 0.15) console.log(`cut: ${who} ${o.side} ${o.t0.toFixed(1)}-${o.t1.toFixed(1)} by ${o.m.toFixed(2)}`);
+  let p0 = CAM(0); const sec = [0, 0, 0, 0]; for (let i = 1; i <= 40; i++) { const c = CAM(i / 10); sec[Math.floor((i - 1) / 10)] += (Math.acos(Math.min(1, c.f.reduce((s, v, k) => s + v * p0.f[k], 0))) * 180) / Math.PI; p0 = c; } console.log('opening, degrees turned in each of the first 4 s (8 needed):', sec.map((v) => v.toFixed(1)).join(' ')); }
 // the held pictures: is everything named there, whole, and clear of the caption band (0.64 .. 0.77 of the height)?
 // a head is 0.67 m across; hair and hats stand about 0.12 m above it
 const HEAD = 1.35, RAD = 0.345, rows = [];

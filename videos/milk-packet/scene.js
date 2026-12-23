@@ -9,7 +9,7 @@ import { air, fronts, lane, mats } from './outside.js';
 import { inMats, late, rooms } from './rooms.js';
 import { CAM, R, shot } from './route.js';
 import { claw, curtain, cycle, drips, hand, mitt, PH, pose, pouch, wetRing } from './things.js';
-import { AT, BED, bulb, byHour, clamp01, curtainA, END, EV, FR, fridgeA, HEADB, HER, inEyes, INLOCK, lerp, LOCK, MILK0, PILLOW, sm, track, W, WE, whereAt, WIN, YOU2 } from './time.js';
+import { AT, BED, during, HIDE, PASSING, bulb, byHour, clamp01, curtainA, END, EV, FR, fridgeA, HEADB, HER, inEyes, INLOCK, lerp, LOCK, MILK0, PILLOW, sm, track, W, WE, whereAt, WIN, YOU2 } from './time.js';
 import WORDS from './words.js';
 
 const HEAD = 1.36, L_ = { turn: -0.42 }, R_ = { turn: 0.42 }, C_ = { turn: 0 }, F1 = (t) => ({ turn: t, fear: 1 }), F2 = (t) => ({ turn: t, fear: 2 });
@@ -18,7 +18,7 @@ const loop = (T) => (T > END / 2 ? T - END : T);
 
 // ================================================================ who does what: [T, pose, face, marks], one line of life per person
 const ACT = {
-  you: { hide: [[0, EV.off], [W(60) - 0.75, W(66)], [EV.shut1 + 0.32, EV.gap1 + 0.05], [WE(110) + 0.1, W(115) + 0.2], [EV.spin + 0.12, 99]], keys: [
+  you: { hide: HIDE.you, keys: [
     [0, 'tray', 'puzzled', R_], [W(24), 'tray', 'puzzled', R_], [W(25) + 0.06, 'tray', 'worried', { turn: 0.45 }], [W(27) + 0.1, 'tray', 'puzzled', L_], [W(30) + 0.02, 'tray', 'idea', C_], [W(31) + 0.02, 'pointer', 'happy', R_], [W(35), 'pointer', 'happy', R_], [W(36) + 0.1, 'tray', 'happy', L_],
     [W(41) + 0.05, 'knock', 'happy', L_], [EV.knock + 0.16, 'knock', 'surprised', L_], [W(46), 'knock', 'worried', L_], [W(53) - 0.1, 'rusty', 'worried', L_], [EV.back + 0.1, 'rusty', 'dread', { turn: -0.4 }], [WE(56) + 0.12, 'rusty', 'worried', { turn: -0.2 }],
     [W(66), 'shutBag', 'worried', { turn: 0.1, sweat: 1 }], [W(69) - 0.1, 'shutBag', 'neutral', { turn: -0.3 }], [EV.gap1, 'linkL', 'tea', { turn: 0.1 }], [W(79) + 0.02, 'linkL', 'surprised', { turn: 0.1 }], [W(80) + 0.06, 'linkL', 'dread', { turn: -0.1 }], [WE(82) - 0.05, 'linkL', 'dread', F1(-0.3)],
@@ -26,10 +26,10 @@ const ACT = {
     [EV.click + 0.2, 'grip', 'worried', { turn: 0.2 }], [W(99), 'grip', 'frozen', { turn: 0 }], [W(99) + 0.34, 'grip', 'frozen', { turn: 0.45 }], [W(100) + 0.1, 'grip', 'frozen', { turn: -0.45 }], [W(101) + 0.12, 'grip', 'dread', { turn: 0.4 }], [W(102) + 0.05, 'grip', 'dread', F1(0)], [W(105), 'grip', 'glance', F1(-0.42)], [W(107) + 0.1, 'grip', 'breathless', F2(-0.1)], [W(108) + 0.05, 'grip', 'glance', F2(-0.45)], [EV.gone + 0.04, 'shieldInk', 'horror', F2(-0.45)],
     [W(115), 'run', 'dread', F1(-0.3)], [W(117) + 0.2, 'pointHip', 'askM', { turn: -0.35, sweat: 1 }], [WE(121) + 0.14, 'pointHip', 'askM', { turn: -0.35, sweat: 1 }], [W(123) + 0.1, 'stand', 'brave', { turn: -0.35, sweat: 1 }], [W(129) + 0.1, 'stand', 'surprised', { turn: 0.1 }], [W(131) - 0.05, 'stunned', 'dread', F1(-0.1)], [W(133) + 0.05, 'stunned', 'breathless', F2(0)],
     [W(136) - 0.02, 'run', 'back', C_], [EV.stare1 + 0.3, 'peek', 'back', C_], [W(148), 'walk', 'dread', F1(-0.3)], [W(152), 'stand', 'dread', F1(-0.3)], [W(154) - 0.05, 'stunned', 'breathless', F1(-0.1)], [W(155) + 0.16, 'stunned', 'glance', F2(0.45)], [W(158) + 0.1, 'stunned', 'glance', F2(0.45)], [W(161), 'hushInk', 'glance', F2(0.45)], [W(165), 'hushInk', 'glance', F2(0.45)], [W(168) - 0.05, 'clutch', 'horror', F2(0.3)], [EV.lunge + 0.05, 'clutch', 'shriek', F2(0)]] },
-  milk: { hide: [[W(63), EV.bell2]], keys: [
+  milk: { hide: HIDE.milk, keys: [
     [0, 'linkR', 'jolly', L_], [W(5) + 0.05, 'linkR', 'laugh', L_], [W(7), 'linkR', 'jolly', L_], [W(10), 'hips', 'jolly', L_], [W(14) - 0.1, 'pointS', 'jolly', { turn: -0.45 }], [W(18) - 0.12, 'oneUp', 'jolly', { turn: -0.2 }], [W(21) + 0.2, 'oneUp', 'jwink', { turn: -0.2 }], [EV.leave0 - 0.02, 'push', 'jolly', R_], [W(29), 'push', 'back', C_],
     [EV.bell2, 'wave', 'jolly', R_], [W(116), 'hips', 'jolly', R_], [W(119) + 0.1, 'hips', 'surprised', R_], [W(121), 'shrug', 'surprised', R_], [W(122), 'slap', 'laugh', R_], [W(125) - 0.05, 'thumb', 'jolly', R_], [W(129) - 0.12, 'pointHip', 'jolly', R_], [WE(135) + 0.05, 'pointHip', 'laugh', R_], [W(148), 'hips', 'jolly', { turn: 0.3 }], [EV.look, 'hips', 'surprised', { turn: 0.45 }], [W(153) + 0.2, 'salute', 'jolly', { turn: 0.45 }], [W(172), 'linkR', 'happy', L_], [END - 0.75, 'linkR', 'jolly', L_]] },
-  she: { hide: [[0, W(128)], [EV.stare1, EV.eyes - 0.02], [EV.spin + 0.12, 99]], keys: [[0, 'deadHang', 'ghost', { turn: -0.05 }], [W(134) + 0.1, 'deadHang', 'ghost', { turn: -0.05, headTilt: 0.12 }], [W(135) - 0.02, 'deadHang', 'ghost', { turn: -0.05, headTilt: 0.26 }], [W(135) + 0.12, 'deadHang', 'ghost', { turn: -0.05, headTilt: 0.42 }], [EV.eyes - 0.05, 'deadHang', 'ghost', { turn: -0.1 }], [W(160), 'deadHang', 'ghost', { turn: -0.15, headTilt: 0.1 }], [W(162), 'deadHang', 'ghostStare', { turn: -0.2, headTilt: 0.2 }], [EV.finger + 0.3, 'deadHang', 'ghostStare', { turn: -0.25, headTilt: 0.3 }], [EV.face, 'deadHang', 'ghostGrin', { turn: -0.2, headTilt: 0.34 }], [EV.lunge, 'ghostReach', 'ghostGrin', { turn: 0, headTilt: 0.16 }], [EV.lunge + 0.2, 'ghostReach', 'ghostMaw', { turn: 0, headTilt: -0.12 }]] },
+  she: { hide: HIDE.she, keys: [[0, 'deadHang', 'ghost', { turn: -0.05 }], [W(134) + 0.1, 'deadHang', 'ghost', { turn: -0.05, headTilt: 0.12 }], [W(135) - 0.02, 'deadHang', 'ghost', { turn: -0.05, headTilt: 0.26 }], [W(135) + 0.12, 'deadHang', 'ghost', { turn: -0.05, headTilt: 0.42 }], [EV.eyes - 0.05, 'deadHang', 'ghost', { turn: -0.1 }], [W(160), 'deadHang', 'ghost', { turn: -0.15, headTilt: 0.1 }], [W(162), 'deadHang', 'ghostStare', { turn: -0.2, headTilt: 0.2 }], [EV.finger + 0.3, 'deadHang', 'ghostStare', { turn: -0.25, headTilt: 0.3 }], [EV.face, 'deadHang', 'ghostGrin', { turn: -0.2, headTilt: 0.34 }], [EV.lunge, 'ghostReach', 'ghostGrin', { turn: 0, headTilt: 0.16 }], [EV.lunge + 0.2, 'ghostReach', 'ghostMaw', { turn: 0, headTilt: -0.12 }]] },
   hair: { look: 'she', hide: [[0, EV.grip - 0.12], [EV.gone + 0.12, 99]], keys: [[0, 'deadHang', 'ghostStare', { turn: 0.3, veil: 2, headTilt: -0.12 }]] },
 };
 /** Who says which words: the lips open on them. */
@@ -40,7 +40,7 @@ function lips(who, T) { for (const [a, b] of SAYS[who] || []) for (let i = a; i 
 const TINT = { dawn: '#f0e4d8', morning: '#fff0d8', evening: '#fbeadb', night: '#c4d0ff' }, lvl = byHour({ dawn: 0.92, morning: 1, evening: 0.98, night: 1.14 });
 function lightOf(name, T) {
   const H = T < W(60) || T > EV.fly ? 'dawn' : T < EV.gap1 ? 'morning' : T < EV.click ? 'evening' : 'night';
-  if (name === 'she' || name === 'hair') { if (name === 'hair') return { level: 0.1, tint: '#7f96d8', side: 0.4 }; if (T < EV.eyes - 0.1) return { level: 0.13, tint: '#7f96d8', side: -0.5 }; const k = sm(W(160), EV.finger + 0.2, T), q = sm(EV.face - 0.06, EV.face + 0.08, T); return { under: true, level: 0.16 + 0.6 * k + 0.34 * q, tint: '#cfe0d6', side: -0.2 }; }
+  if (name === 'she' || name === 'hair') { if (name === 'hair') return { level: 0.1, tint: '#7f96d8', side: 0.4 }; if (T < EV.eyes - 0.1) return { level: 0.13, tint: '#7f96d8', side: -0.5 }; const k = sm(W(160), EV.finger + 0.2, T), q = sm(EV.face - 0.06, EV.face + 0.08, T); return { under: true, level: 0.26 + 0.55 * k + 0.34 * q, tint: '#cfe0d6', side: -0.2 }; }
   const dim = T > EV.eyes && T < EV.spin + 0.2 && name === 'you' ? 0.72 + 0.28 * bulb(T) : 1;
   if (name === 'you') return { cast: T > W(61) && T < W(117) ? 9 : 1.3, level: lvl(T) * dim, tint: TINT[H], side: H === 'night' ? 0.55 : H === 'evening' && T > W(84) ? -0.4 : 0.35, shade: H === 'evening' ? '#7a6f96' : '#5f78bc', rim: H === 'dawn' ? 0.35 : 0 };
   return { level: 0.95, tint: '#ffe6c8', side: 0.3, shade: '#5f78bc', rim: 0.15 };
@@ -51,9 +51,9 @@ function folk(w, from, api) {
   const C = {};
   for (const name of Object.keys(ACT)) {
     const a = ACT[name], s = name === 'she' ? HER : name === 'hair' ? 1.05 : 1, c = w.addCard(new Card(CAST[a.look || name], { pose: a.keys[0][1], expr: a.keys[0][2], marks: a.keys[0][3], name })); C[name] = c; c.motion.rock = c.motion.bob = 0; c.behind = true; c.group.scale.setScalar(s); cardLight(c); if (name === 'hair') c.extra = true;
-    c.headCenter = (v = V(0, 0, 0)) => { const L = c.motion.lean, ry = c.group.rotation.y; return v.copy(c.group.position).add(V(-Math.sin(L) * HEAD * s * Math.cos(ry), Math.cos(L) * HEAD * s, Math.sin(L) * HEAD * s * Math.sin(ry))); }; const hr = c.headRadius.bind(c); c.headRadius = () => hr() * s; c.bodyPoint = (v) => c.headCenter(v).lerp(c.group.position, 0.45);
+    c.headCenter = (v = V(0, 0, 0)) => { const L = c.motion.lean, ry = c.group.rotation.y; return v.copy(c.group.position).add(V(-Math.sin(L) * HEAD * s * Math.cos(ry), Math.cos(L) * HEAD * s, Math.sin(L) * HEAD * s * Math.sin(ry))); }; const hr = c.headRadius.bind(c); c.headRadius = () => hr() * s; c.bodyPoint = (v) => { const T = from + w.T; return name === 'you' && T > EV.click + 0.2 && T < W(115) ? c.headCenter(v) : c.headCenter(v).lerp(c.group.position, 0.45); };
     w.onUpdate((t) => {
-      const T = from + t; c.group.visible = !(a.hide || []).some(([x, y]) => T >= x && T < y); c.lightNow = lightOf(name, T); if (!c.group.visible) return;
+      w.T = t; const T = from + t; c.group.visible = !(a.hide || []).some(([x, y]) => T >= x && T < y); c.lightNow = lightOf(name, T); if (!c.group.visible) return;
       let k = a.keys[0]; for (const q of a.keys) if (q[0] <= T) k = q; let [, ps, expr, marks] = k, flip = 1; const p = name === 'hair' ? { x: -1.03, z: -5.52, step: null } : whereAt(name, T); c.motion.lean = 0; let y = 0;
       const say = lips(name, T); if (say) expr = say;
       if (p.step !== null && name !== 'she') { const run = p.speed > 2.0, n = Math.max(1, Math.round(p.d / (run ? 0.8 : 0.5))), st = Math.floor(p.u * n); if (name === 'milk') { marks = { ...marks, legs: st % 2 ? 'walkL' : 'walk' }; } else { ps = run ? (st % 2 ? 'runL' : 'run') : T < W(42) ? 'trayWalk' : 'walk'; flip = run ? (p.left ? -1 : 1) : st % 2 ? -1 : 1; } y += 0.03 * Math.abs(Math.sin(p.u * n * Math.PI)); }
@@ -63,6 +63,7 @@ function folk(w, from, api) {
       if (name === 'hair') { y = lerp(-0.75, -0.2, sm(EV.grip - 0.12, EV.grip + 0.5, T)) - 0.7 * sm(EV.gone - 0.02, EV.gone + 0.12, T); }
       c.pivot.scale.x = flip; c.crying = false; c.set(ps, expr, marks); c.group.position.set(p.x, name === 'you' && T > EV.click + 0.2 && T < W(115) ? c.group.position.y : y, p.z);
       if (name === 'milk' && T > W(37)) c.group.visible = c.group.visible && (T < W(62) || T > EV.bell2);
+      c.extra = name === 'hair' || during(PASSING[name], T);
     });
   }
   void api; return C;
