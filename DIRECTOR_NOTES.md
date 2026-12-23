@@ -290,4 +290,5 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **The user noticed** most viewers are from India while the voice is English, and wants a new channel with the same niche and
   topics Indians relate to, for a Hindi-speaking audience. Channel name chosen: **Small Tales** (`brand/small-tales/`).
 - **Told the user:** write to them in English, not Devanagari; channel names in English or Hinglish.
-- **Open:** logo mark A, B or C; video voice and caption script (Devanagari needs a font in the kit; Hinglish does not).
+- **Logo chosen:** A, the open book with a "!".
+- **Open:** video voice and caption script (Devanagari needs a font in the kit; Hinglish does not).
