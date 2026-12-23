@@ -13,3 +13,4 @@
 - 23 Dec 2026, STOP 4: the user approved the picture board and asked for the full-quality video. Asked: cloud or PC? (waiting for the answer).
 - 23 Dec 2026: the user chose the cloud for the video render (standard blur, voice only). Render started.
 - 23 Dec 2026: final video rendered on the cloud (airship-rope.mp4, 49.8 s, 1080x1920, 30 fps, 1,494 frames, voice -16.4 LUFS, peak -1.4 dB), checked in motion and delivered. Waiting for the verdict.
+- 23 Dec 2026: the user: "Video is finished". Voice only, no changes asked for.

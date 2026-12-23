@@ -242,3 +242,7 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Hands that hold things:** 3D sleeves and fists on a flat card (`armSet` in `videos/airship-rope/props.js`), with card poses that leave the drawn arms out.
 - **QA in three folders:** link a Short's files into three scratch folders and run `qa.mjs` on five beats each, on separate ports: the whole film in under a minute.
 - **A prop that appears on a word pops:** show it loose first, then tighten it.
+
+## Airship rope feedback (23 Dec 2026)
+- **The user's words:** "Video is finished". No changes asked for and nothing singled out, so do not read more into it than that.
+- **Push next time:** an ending that loops back to frame 0 in the background too; nothing that appears on screen in one frame.
