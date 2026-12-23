@@ -8,3 +8,6 @@
 - 23 Dec 2026: voice take received (take_original.wav, 59.6 s). Complete, every word matches; the speaker says "26th", so script.txt line 7 now reads "May 26th, 2013" (captions = spoken words). 25 pause cuts, no speed-up: vo.wav 49.5 s, film 50.26 s.
   tighten_cuts.json holds both passes; re-running tighten_pauses.py alone would lose the second. Storyboard v1 written, camera route tested with numbers, awaiting approval (STOP 3). No sound asked for. Nothing rendered.
 - 23 Dec 2026, STOP 3: the user approved storyboard v1, including small test stills on the cloud.
+- 23 Dec 2026: built (props.js, scene.js, base.js). All 14 beats pass the numeric QA at 0.1 s steps and are locked (lock.json). Stills only: no video rendered. Board made (out/board.jpg), awaiting approval (STOP 4), then ask: cloud or PC?
+  Differences from storyboard v1: the loop does not turn the handshake into the door handle (the film ends on the handshake); no tide marks on the crates; the last scenes are on a quay, not a pontoon; one crane man, captain and deck hand mourn, without caps off.
+  Not yet checked: motion (no draft video), so turns, pops inside a beat and lip sync have only been checked on stills and numbers.
