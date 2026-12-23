@@ -29,7 +29,7 @@ Built 23 Dec 2026 from `guide/horror_research.md` and the user's corrections on 
 1. **Ideas:** 3-6 new premises, each with English title, premise, hook type, clue, twist and why the person does not leave. **STOP 1:** the user picks.
 2. **Logic table first,** then the script (about 150-165 words, 10-14 lines).
 3. `node tools/script-check.mjs videos/<slug>`: fix every FAIL.
-4. **Read it once as a stranger,** line after line. **STOP 2:** show the script. Then voice (slow enough to be scary, but it must still fit), storyboard and the rest as in `SKILL.md`.
+4. **Read it once as a stranger,** line after line. Say each line aloud as if telling a friend: if a person would not say it that way, rewrite the sentence, not the word. Check which way everyone faces ("behind" changes when they turn). **STOP 2:** show the script. Then voice (slow enough to be scary, but it must still fit), storyboard and the rest as in `SKILL.md`.
 
 ## Files (`videos/<slug>/`)
 `lang.txt` (`hi`), `genre.txt` (`horror`), `title.txt` (English, 2-8 words, one picture, never the twist; the Why/How patterns are not needed), `script.txt`, `logic.md`, `sound_plan.md`, `approved.md`.

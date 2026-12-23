@@ -1,22 +1,22 @@
-# Logic: The Second Packet of Milk
+# Logic: The Second Packet of Milk (script v2)
 Clue: line 2
-First scare: line 4
-Twist: line 12
+First scare: line 5
+Twist: line 13
 Invented or real: invented (no "made up" note in the video, and never claimed as true)
 
 | Line | When and where | Who is there, and how they got there | What the person believes now | Why they do not leave or act yet |
 |---|---|---|---|---|
-| 1 | morning, own front door | the person; the milkman on his round | the milkman has made a mistake | nothing is wrong yet |
-| 2 | same, at the door | same two; he is answering the surprised look | a woman at some window asked for more | it sounds like a mix-up |
-| 3 | same morning | the person; the milkman has moved on | the woman next door ordered it (the windows are side by side) | a simple explanation |
-| 4 | same morning, next door | the person alone with the extra packet | odd: that house has been locked for a month | no one to ask until the milkman returns tomorrow |
-| 5 | morning, own kitchen, then leaving | the person alone | to be sorted out with the milkman tomorrow | work; nothing has been taken |
-| 6 | evening, own kitchen | the person, back from work | one packet is missing | looks for a reason first |
-| 7 | evening | the person alone | the lock is fine; they must have used it in the morning tea | the reason sounds believable |
-| 8 | night, in bed | the person; she is hidden, not moving about | only a feeling of being watched | a feeling is not a reason to call anyone; the milkman comes at dawn |
-| 9 | next morning, front door | the person, waiting on purpose | the milkman will explain | they want the answer |
-| 10 | same | the milkman arrives, sees someone at the person's own kitchen window | he is greeting someone inside | it happens in a second |
-| 11 | same | the person turns to look | the window is empty, the curtain moves | frozen |
-| 12 | same | the milkman looks just past the person's shoulder: she is right behind them and has signalled "one" | she is here | no time: this is the end |
-| 13 | same | two in the house: the person and her | from tomorrow milk for only one | left open |
+| 1 | morning, own front door | the person; the milkman on his round | he has made a mistake | nothing is wrong yet |
+| 2 | same | same two; he answers the question | some madam ordered it | a mix-up |
+| 3 | same | same | there is no madam: they live alone | puzzled, not afraid |
+| 4 | same, after he has gone on | the person alone | the madam next door ordered it | a simple explanation |
+| 5 | same morning, next door | the person, with the extra packet | odd: locked for months | nobody there to ask |
+| 6 | own kitchen, then leaving | the person alone | will ask tomorrow, he has already left | work |
+| 7 | evening, own kitchen | the person, back from work | one packet is missing | looks for a reason first |
+| 8 | evening | the person alone | the lock is fine; must have put only one in | believable, nothing else is missing |
+| 9 | night, bedroom | the person; she stays hidden | only a feeling | no proof; the milkman comes in the morning |
+| 10 | next morning, front door | the milkman, on his round | he will explain | they want the answer |
+| 11 | same | same two; the kitchen window faces his lane | he means THEIR kitchen window | it takes a second to sink in |
+| 12 | same | the person turns round to look into the house | nobody, but the curtain moves | frozen |
+| 13 | same | the person turns back to the milkman, so the house is behind them; she is there | she is right behind me, and from tomorrow only one of us is left | no time: this is the end |
 | 14 | loop | narrator | leads back into line 1 | - |
