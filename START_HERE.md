@@ -24,7 +24,7 @@ If you cannot list them, you have not read the files: go back to step 1.
 The channel has **no mascot: never put a character in the branding.** Files, colours and the about text are in `brand/README.md`. Use this name in publish notes and end cards.
 
 ## 2c. In progress
-**"The Elevator That Fell 75 Floors"** (`videos/elevator-fall/`, 23 Dec 2026): 51.8 s, 13 beats, built and locked, picture board waiting for the user's approval (STOP 4). Not rendered. See its `approved.md`.
+**"The Elevator That Fell 75 Floors"** (`videos/elevator-fall/`, 23 Dec 2026): 51.8 s, 13 beats, final video rendered on the cloud and delivered (voice only). **Verdict not given yet: ask.** See its `approved.md`.
 
 ## 3. The last Short
 **"The Rope You Should Have Dropped"** (`videos/airship-rope/`, 23 Dec 2026): 49.8 s, 15 beats, you are Bud Cowart hanging from the airship Akron's rope (San Diego, 1932). One camera beside one rope; the ground falls away

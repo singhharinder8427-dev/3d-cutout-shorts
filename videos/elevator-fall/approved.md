@@ -12,3 +12,5 @@
   Changed from the storyboard: the man with the coffee and the typist come back as the people seen at the top; she is found already at the lever after a taxi hides her (not seen walking in); rescuers run in from off screen.
   Not yet checked: the film in motion (needs a draft render, which needs the user's OK), crutch steps, sound.
 - 23 Dec 2026, STOP 4: the user approved the picture board and chose the cloud for the video render. No sound asked for: voice only.
+- 23 Dec 2026: draft checked in motion. Fixed: gloves and sleeve flame popping in at 6.7 s, the lens passing through a girder at 35.6 s, a blank ramp at 45 s, and a flame that depended on draw order. All 13 beats locked again.
+- 23 Dec 2026: final cloud render delivered (elevator-fall.mp4, 51.9 s, 1080x1920, 30 fps, voice only, -16.0 LUFS, no frame spikes). Still soft: about 0.3 s of nearly blank surface near 35.5 s and empty fog near 22.3 s. Waiting for the verdict.
