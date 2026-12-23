@@ -15,3 +15,4 @@
 - 23 Dec 2026: final video rendered on the cloud (airship-rope.mp4, 49.8 s, 1080x1920, 30 fps, 1,494 frames, voice -16.4 LUFS, peak -1.4 dB), checked in motion and delivered. Waiting for the verdict.
 - 23 Dec 2026: the user: "Video is finished". Voice only, no changes asked for.
 - 23 Dec 2026: after finishing, the user asked for background music and sound effects. audio.json (score, 51 cues); report all PASS (-14 LUFS, voice 13.7 dB over the bed). Delivered airship-rope_sound.mp4 (picture unchanged, 1,494 frames). Not checked by ear.
+- 23 Dec 2026: the user on the version with music and effects: "Sound is good". No changes asked for.
