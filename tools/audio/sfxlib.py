@@ -332,10 +332,41 @@ def siren(p):
 def dialtone(p):
     """A dead telephone line: short beeps."""
     d = p.get('dur', 1.2); t = T(d); g = p.get('gap', 0.3); return norm((np.sin(2 * np.pi * 425 * t) + 0.3 * np.sin(2 * np.pi * 850 * t)) * ((t % g) < g * 0.55) * fade(d, 0.005, 0.02))
+# ---- a quiet village (23 Dec 2026, Clasped graves)
+def birds(p):
+    d = p.get('dur', 3.0); g = np.random.default_rng(p.get('seed', 4)); x = np.zeros(int(SR * d)); at = 0.05
+    while at < d - 0.4:
+        f0 = 2600 + 1900 * g.random(); m = g.integers(2, 6); a = 0.35 + 0.65 * g.random()
+        for q in range(m):
+            t = T(0.055 + 0.05 * g.random()); f = f0 * (1 + 0.16 * np.sin(np.pi * t / t[-1] * (1 + q % 2)) + 0.05 * q); c = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.clip(np.sin(np.pi * t / t[-1]), 0, 1) ** 1.5 * a; i = int((at + q * 0.1) * SR); j = min(len(x), i + len(c)); x[i:j] += c[: j - i]
+        at += 0.35 + 0.75 * g.random()
+    return norm(x) * fade(d, 0.3, 0.5)
+def snow_steps(p):
+    n = int(p.get('n', 4)); gap = p.get('gap', 0.5); x = np.zeros(int(SR * (n * gap + 0.4)))
+    for q in range(n):
+        d = 0.26; c = grains(d, 420, 900, 6500, 0.0025, 1.2) * np.clip(np.sin(np.pi * T(d) / d), 0, 1) ** 0.7 + 0.5 * band(noise(d), 90, 320) * np.exp(-T(d) / 0.05); i = int(q * gap * SR); x[i:i + len(c)] += norm(c) * (0.85 + 0.15 * (q % 2))
+    return norm(x)
+def rustle(p): d = p.get('dur', 2.0); return norm(band(noise(d), 1400, 7000) * wander(d, 5, 0.1, 1.0) ** 1.6 + 0.35 * grains(d, 60, 2000, 8000, 0.003)) * fade(d, 0.4, 0.6)
+def church_bell(p):
+    d = p.get('dur', 2.8); f = p.get('pitch', 392); t = T(d); return norm(sum(a * np.sin(2 * np.pi * f * k * t + k) * np.exp(-t / tau) for k, a, tau in [(0.5, 0.5, 1.9), (1, 1, 1.3), (1.19, 0.7, 1.0), (1.5, 0.45, 0.8), (2, 0.8, 0.7), (2.61, 0.35, 0.4), (3.0, 0.3, 0.35), (4.1, 0.2, 0.2)]) * np.minimum(1, t / 0.003) * np.clip((d - t) / 0.4, 0, 1))
+def whisper(p):
+    d = p.get('dur', 1.4); t = T(d); syl = np.clip(np.sin(2 * np.pi * 5.6 * t + 1.3 * np.sin(2 * np.pi * 1.1 * t)), 0, 1) ** 0.7; return norm((band(noise(d), 900, 2600) * wander(d, 9, 0.2, 1) + 0.8 * band(noise(d), 3500, 8000) * wander(d, 8, 0, 1) ** 2) * syl) * fade(d, 0.08, 0.15)
+def clock(p):
+    d = p.get('dur', 4.0); x = np.zeros(int(SR * d))
+    for q in range(int(d / 0.5)):
+        t = T(0.09); c = (np.sin(2 * np.pi * (1500 if q % 2 else 1900) * t) + 0.6 * np.sin(2 * np.pi * 3400 * t)) * np.exp(-t / 0.011) + 0.6 * np.sin(2 * np.pi * 260 * t) * np.exp(-t / 0.02); i = int(q * 0.5 * SR); j = min(len(x), i + len(c)); x[i:j] += c[: j - i]
+    return norm(x)
+def stone_doors(p): d = p.get('dur', 1.0); return norm(band(noise(d), 45, 420) * wander(d, 14, 0.4, 1) + 0.3 * grains(d, 160, 500, 2600, 0.004)) * fade(d, 0.12, 0.2)
+def key_drop(p):
+    x = np.zeros(int(SR * 1.3))
+    for at, a, f in [(0, 1, 2350), (0.17, 0.55, 2620), (0.29, 0.34, 2480), (0.38, 0.2, 2700), (0.45, 0.12, 2550)]:
+        t = T(0.7); c = sum(b * np.sin(2 * np.pi * f * k * t) * np.exp(-t / (0.16 / k)) for k, b in [(1, 1), (1.52, 0.7), (2.3, 0.5), (3.4, 0.35)]) + 0.8 * np.sin(2 * np.pi * 190 * t) * np.exp(-t / 0.03); i = int(at * SR); j = min(len(x), i + len(c)); x[i:j] += a * c[: j - i]
+    return norm(x)
+def earth(p): d = p.get('dur', 0.6); t = T(d); return norm(np.sin(2 * np.pi * (95 - 30 * t / d) * t) * np.exp(-t / 0.06) + 0.9 * grains(d, 240, 200, 2400, 0.005) * np.exp(-t / 0.2))
 SFX = {k: v for k, v in globals().items() if callable(v) and k in (
     'sprinkler', 'siren', 'dialtone', 'phone', 'splash', 'water_rush', 'drip', 'squelch', 'whoosh', 'thud', 'impact', 'boom', 'clank', 'wood_scrape', 'creak', 'winch', 'gulp', 'hooves', 'snort',
     'whinny', 'footsteps', 'crowd', 'drum_hit', 'drum_roll', 'horn', 'bugle', 'bell', 'chime', 'tick', 'riser', 'downer', 'sting_dark', 'sting_win', 'wind',
     'jet', 'lava', 'fire', 'ignite', 'sizzle', 'engine', 'rock_crack', 'rocks', 'timber', 'grind', 'wave', 'sea', 'gulls', 'squeak', 'pop', 'flop', 'clicks', 'counter',
     'yell', 'scream', 'gasp', 'sob', 'laugh', 'cheer', 'cough', 'turbine', 'backfire', 'slam', 'ratchet', 'tracks', 'hairdryer', 'paper', 'rip', 'boing', 'snuffs', 'spit',
     'glass', 'crash', 'screech', 'car', 'honk', 'sweep_broom', 'hubcap_roll',
-    'truckhorn', 'rumble', 'ice_groan', 'ice_ping', 'tinkle', 'wobble', 'shout', 'howl', 'weep', 'chuckle', 'slurp')}
+    'truckhorn', 'rumble', 'ice_groan', 'ice_ping', 'tinkle', 'wobble', 'shout', 'howl', 'weep', 'chuckle', 'slurp', 'birds', 'snow_steps', 'rustle', 'church_bell', 'whisper', 'clock', 'stone_doors', 'key_drop', 'earth')}

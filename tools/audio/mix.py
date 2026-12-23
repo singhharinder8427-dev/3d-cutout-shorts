@@ -37,7 +37,7 @@ DB = {'splash': -9, 'water_rush': -16, 'drip': -18, 'squelch': -14, 'whoosh': -1
       'yell': -20, 'scream': -18, 'gasp': -18, 'sob': -20, 'laugh': -20, 'cheer': -19, 'cough': -17, 'turbine': -20, 'backfire': -11, 'slam': -8, 'ratchet': -17, 'tracks': -19, 'hairdryer': -25, 'paper': -18, 'rip': -15, 'boing': -12,
       'snuffs': -14, 'spit': -10,
       'glass': -18, 'crash': -10, 'screech': -19, 'car': -20, 'honk': -20, 'sweep_broom': -22, 'hubcap_roll': -21, 'phone': -22, 'siren': -22, 'dialtone': -24, 'sprinkler': -20,
-      'truckhorn': -11, 'rumble': -23, 'ice_groan': -13, 'ice_ping': -17, 'tinkle': -14, 'wobble': -15, 'shout': -17, 'howl': -16, 'weep': -18, 'chuckle': -17, 'slurp': -14}
+      'truckhorn': -11, 'rumble': -23, 'ice_groan': -13, 'ice_ping': -17, 'tinkle': -14, 'wobble': -15, 'shout': -17, 'howl': -16, 'weep': -18, 'chuckle': -17, 'slurp': -14, 'birds': -26, 'snow_steps': -21, 'rustle': -24, 'church_bell': -20, 'whisper': -22, 'clock': -28, 'stone_doors': -18, 'key_drop': -14, 'earth': -17}
 
 def decode(path):
     r = subprocess.run([FF, '-v', 'error', '-i', path, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True)
@@ -83,11 +83,13 @@ else:
     sfx, sfx_side = sfx[:N], sfx_side[:N]
     # music: tension curve = scene's + hand-written (hand-written wins when both give points); ducked under speech
     tension = cfg.get('tension') or scene.get('tension') or []
-    mc = cfg.get('music', {}); fn = MUSIC.render_score if mc.get('style') == 'score' else (lambda *a: (MUSIC.render(*a), None))
+    mc = cfg.get('music', {}); fn = MUSIC.render_score if mc.get('style') == 'score' else MUSIC.render_tender if mc.get('style') == 'tender' else (lambda *a: (MUSIC.render(*a), None))
     mus, mus_side = (np.zeros(N), None) if flag('no-music') or not tension and not mc else fn(tension or [[0, 0.3], [DUR, 0.3]], DUR, mc)
     fit = lambda x: np.pad(x, (0, max(0, N - len(x))))[:N]; mus = fit(mus); mus_side = fit(mus_side) if mus_side is not None else mus * 0
     mdb = float(opt('music-db', cfg.get('music', {}).get('gain_db', -23)))
-    duck = 1 - 0.55 * vo_env; mus = mus * 10 ** (mdb / 20) * duck; mus_side = mus_side * 10 ** (mdb / 20) * duck
+    duck = 1 - 0.55 * vo_env
+    if mc.get('seam'): w_ = int(0.25 * SR); duck[-w_:] += (duck[0] - duck[-w_:]) * np.linspace(0, 1, w_)      # a looping film: the dip at the end meets the dip at the start
+    mus = mus * 10 ** (mdb / 20) * duck; mus_side = mus_side * 10 ** (mdb / 20) * duck
     if flag('no-sfx'): sfx = sfx * 0; sfx_side = sfx_side * 0
     vo = np.pad(voice, (0, max(0, N - len(voice))))[:N]
     peak = np.max(np.abs(vo)) + 1e-9; vo = vo / peak * 0.85                       # the voice leads: normalised to -1.4 dBFS before the master

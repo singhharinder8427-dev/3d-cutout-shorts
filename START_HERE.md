@@ -24,6 +24,8 @@ If you cannot list them, you have not read the files: go back to step 1.
 The channel has **no mascot: never put a character in the branding.** Files, colours and the about text are in `brand/README.md`. Use this name in publish notes and end cards.
 
 ## 2c. In progress
+**"The Couple Who Beat a Graveyard Wall"** (`videos/clasped-graves/`, 23 Dec 2026): delivered last, with music and sound effects (its notes are in section 3.0b). **Verdict not given yet: ask.**
+
 **"The Elevator That Fell 75 Floors"** (`videos/elevator-fall/`, 23 Dec 2026): 51.8 s, 13 beats, final video rendered on the cloud; music and effects added on request (`audio.json`). **Verdict not given yet: ask.** See its `approved.md`.
 
 ## 3. The last Short
@@ -51,11 +53,11 @@ while the ship stays put; two real deaths told with drifting caps, nobody shown 
 
 ## 3.0b The Short before it
 **"The Couple Who Beat a Graveyard Wall"** (`videos/clasped-graves/`, 23 Dec 2026): 59.2 s, 15 beats, the first **love story** (the Grave with the Hands, Roermond). One camera from a divided cemetery to a town square of
-1842, through her bedroom and back to today. Quiet telling, no mocker, the reveal at 47 s. Rendered on the cloud (about 50 min, no corrections). Voice only so far.
+1842, through her bedroom and back to today. Quiet telling, no mocker, the reveal at 47 s. Rendered on the cloud (about 50 min, no corrections). Music and 66 sound effects added on request (new "tender" style: piano and strings, `guide/audio.md`).
 - **The user's verdict:** not given yet. Ask, and record it here.
 - **What was new:** one smooth camera curve for the whole film (`CURVE`), `pops()` (arithmetic check for people who appear or jump in the picture), ageing behind pillars (`passT`), one hand model as cloth and as stone,
   leaves that go cluster by cluster (`dissolve`), gowns and 19th-century costumes in the kit, `tools/render-parts.sh` (a long render ran out of memory and hung).
-- **What is still soft:** her palms come close to the bricks but do not press on them; the camera is quick from 22.2 to 22.5 s and from 39.3 to 39.7 s; no sound yet.
+- **What is still soft:** her palms come close to the bricks but do not press on them; the camera is quick from 22.2 to 22.5 s and from 39.3 to 39.7 s; the sound was checked with numbers and speech recognition, not by ear.
 
 ## 3.0a The Short before it
 **"Why Engineers Dug Under the Leaning Tower"** (`videos/pisa-tower/`, 22 Dec 2026): 70.9 s, 14 beats, one camera over one Italian square (marble tower that really tilts, open pit with a drill, souvenir
