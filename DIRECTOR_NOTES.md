@@ -311,3 +311,4 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **The user wants** research on Indian horror channels first, then a horror script generator for the Hindi channel. Built: `guide/horror.md`, `guide/horror_research.md`, horror mode in `tools/script-check.mjs`.
 - **Corrections on the closet story, in order:** more horror and sound; start as if it happens to the viewer, no "you" tags; under 55 s, no pauses, one shot, the end not noticeable; a friend cannot laugh
   before being brought in; she must move while the person is at work; washed dishes would give her away, the only clue is the food; a broken last line.
+- **Asked (23 Dec 2026):** horror needs its own character acting style, "nasty and scary", and English videos must keep working as before. Plan: opt-in horror faces, poses, movement and light; test sheet first. Not built yet.
