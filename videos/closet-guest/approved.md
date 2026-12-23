@@ -11,3 +11,4 @@
 - 23 Dec 2026: the user: nobody could hide a year by walking about at night; she comes out when the person is at work, eats, washes dishes, cleans, and hides before they return. Script v7. Awaiting approval.
 - 23 Dec 2026: the user: washed dishes would give her away at once; she washes only what she used, and the ONLY clue is the food getting less. Script v8, read through line by line for logic. Awaiting approval.
 - 23 Dec 2026: the user: the friend laughed out of nowhere. Script v9: the friend is phoned, and the viewer comes home with the police. Every person must be brought in before they act. Awaiting approval.
+- 23 Dec 2026: PARKED by the user (script v9 not approved). First: research on Indian Hindi horror channels, then a better Hindi horror script generator.
