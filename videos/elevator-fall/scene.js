@@ -1,5 +1,6 @@
 // "The Elevator That Fell 75 Floors": 13 beats on the voice's story words (storyboard.md), one camera curve (R) through one world (props.js).
 // Until 19 s the lens is her eyes. Every person has ONE timeline in film time (ACT); the crash runs on its own clock (E in time.js).
+// END = 51.84 (read by tools/render-parts.sh; the value itself lives in time.js)
 import { Card, film, onWords, softSprite, wordAt, World } from 'cutout';
 import * as THREE from 'three';
 import { AX, BASE, box, burst, BX, carA, carB, clamp01, CX3, cyl, E, END, engineAt, fit, flat, hand, hash, Kit, lerp, littleFire, M, mats, noRay, pose, rod, SD, sm, smoke, steam, TAU, TL, track, V, W, world, Y80 } from './props.js';

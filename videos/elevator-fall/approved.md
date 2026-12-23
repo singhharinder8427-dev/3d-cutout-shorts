@@ -11,3 +11,4 @@
 - 23 Dec 2026: built (time.js, props.js, scene.js, base.js). All 13 beats pass the numeric QA and are locked. Board (out/board.jpg) and key moments (out/key_moments.jpg) made, awaiting approval (STOP 4), then ask: cloud or PC?
   Changed from the storyboard: the man with the coffee and the typist come back as the people seen at the top; she is found already at the lever after a taxi hides her (not seen walking in); rescuers run in from off screen.
   Not yet checked: the film in motion (needs a draft render, which needs the user's OK), crutch steps, sound.
+- 23 Dec 2026, STOP 4: the user approved the picture board and chose the cloud for the video render. No sound asked for: voice only.
