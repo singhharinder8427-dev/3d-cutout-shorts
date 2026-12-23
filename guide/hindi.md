@@ -29,12 +29,13 @@ Write it in spoken Hindi from the start; do not translate an English script line
 - Before showing it, read every line as a person on the street would say it, and swap any word they would not use.
 
 Check: `node tools/script-check.mjs videos/<slug> --max 60`. It fails English letters and a list of heavy words (the list is not complete). The length
-is estimated at 4.8 syllables a second (`SPS`); **set it from the first real take.**
+is estimated at 4.6 syllables a second (`SPS`, from the first real take, milk packet, with its pauses trimmed; as recorded it ran 3.9).
 
 ## Voice and word timing
 1. The user makes the take with a Hindi voice from `script.txt`; save it as `vo.wav`.
 2. `pip install faster-whisper` (venv), then `python3 tools/asr_words.py videos/<slug>`. The first run downloads large-v3-turbo (about 1.6 GB);
-   a one-minute take then takes 1–3 minutes on 4 cores. It writes `words.json` / `words.js` with the script's spelling.
+   a one-minute take then takes about 1–2 minutes on 4 cores, and a second run (after correcting `script.txt`) a few seconds: what was heard is kept in `out/`. It cuts the take only at real pauses,
+   hears skipped stretches and doubtful places again by itself, moves word starts out of the pauses, and writes `words.json` / `words.js` with the script's spelling.
 3. Read every "differ" line and listen at that word: a mispronunciation (new take or fix) or only the recogniser's spelling.
 4. No recogniser: `node tools/words.mjs videos/<slug> --align` guesses from the pauses (rougher).
 5. `tools/tighten_pauses.py` as usual (it knows "।"). The limits on speeding up a take are the same.
@@ -45,5 +46,4 @@ is estimated at 4.8 syllables a second (`SPS`); **set it from the first real tak
 - Lip sync for a quoted line: `lipKeys(WORDS, first, last, { open: 'talk', shut: 'talkM', special: { 12: 'shout' } })` from `cutout`.
 
 ## Not proven yet (check on the first Hindi Short)
-Tested with two synthetic voices on a 180-word sample. **Not tested: a real take from the user, how close the captions follow by eye and ear,
-and a full rendered frame of a Short.**
+Tested with two synthetic voices on a 180-word sample. The user's first real take (milk packet) matched on all 178 words. **Not tested: how close the captions follow by eye and ear, and a full rendered frame of a Short.**

@@ -6,4 +6,5 @@
 - 23 Dec 2026, STOP 2: the user approved script v2 (script.txt, 171 words, 14 lines, sha256 b5dd0ce5e228…). Use it word for word. Next: the user's voice take (fast, hushed, no pauses, under 55 s, last line left hanging), then the storyboard (STOP 3). Sound effects and music are wanted.
 - 23 Dec 2026: voice take received (take_original.wav, 69.38 s, sha256 524434655b66...). The user: "i have added and deleted some thing ... i want you to take this audio as the final audio". **The take is final;
   script.txt now follows it word for word** (178 words, sha256 49962255ea9d...): new "आज", "एक पैकेट एक्स्ट्रा देना", "पर तुम तो घर पर अकेले रहते हो", "पता चलता है कि ... जंग लगा ताला लगा हुआ है", "था", "लिया".
-  All 178 words heard and timed. vo.wav is the untouched take. Trimming only its silent gaps would make it 58.6 s (24 cuts, no speed-up): offered, not decided.
+  All 178 words heard and timed. vo.wav is the untouched take. Trimming only its silent gaps (`tools/tighten_pauses.py`, 24 cuts, no speed-up) makes it 58.6 s with all 178 words still heard: offered, not decided.
+- 23 Dec 2026: storyboard v1 written, camera route tested with numbers for both lengths, awaiting approval (STOP 3) together with the choice of 69 s or 58.6 s. Nothing rendered.

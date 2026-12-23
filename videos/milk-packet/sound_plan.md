@@ -1,19 +1,16 @@
-# Sound plan (added after the picture is locked; the voice never stops)
-Music: a low drone that grows; a heartbeat from line 9; it drops away under the voice on line 13, then one hit. **She is never fully seen before line 13.**
+# Sound plan (added after the picture is locked; the voice never changes)
+What is heard in each beat is in `storyboard.md`. **Lines 1 and 14 share the same lane sounds, so the loop has no join.**
 
-| Line | Sound | Picture, acting and the ghost |
+Tension curve (0-1), by first word of the beat: 1 0.15 · 3 0.25 · 5 0.35, at "लगा हुआ" 0.55 · 6 0.35 · 7 0.65 · 8 0.4 · 9 0.5, at "कोई और" 0.8 · 10 0.4 · 11 0.45, at "खड़ी" 0.85 · 12 0.7 · 13 0.85, at "जी मैडम" music out · "दूध" 1.0, one hit · 14 back to 0.15 by "उस सुबह".
+
+| Needed | In `tools/audio/sfxlib.py` | To be made |
 |---|---|---|
-| 1 | doorbell, packet crinkle (**same as under line 14, so the loop joins**) | two wet packets pushed into your hands |
-| 2 | cycle bell | the milkman, cheerful, points past you to the kitchen |
-| 3 | bell fades, one low note | one chair, one plate, one toothbrush |
-| 4 | street birds | the neighbour's door |
-| 5 | lock rattle | rusty lock, dust, old newspapers; person `dread` |
-| 6 | fridge door, front door slam | two packets on the shelf; as the front door shuts, the kitchen curtain moves once |
-| 7 | key, fridge hum stops | one packet, a ring of water where the other was |
-| 8 | lock click | checks the lock, shrugs, not sure |
-| 9 | clock, slow creak, heartbeat | dark doorway; far back, two pin points of light (`veil: 2`); person `glance` |
-| 10 | doorbell, cycle bell | the person asks, tired, `sweat` |
-| 11 | his laugh, cut dead | he points at your own kitchen window; person `dread` |
-| 12 | curtain, sharp breath | the curtain swings; nobody; person `breathless` |
-| 13 | silence, then a hit | back to the milkman, still smiling; behind the shoulder her face, one long finger raised (`ghostGrin`); then in your face |
-| 14 | doorbell | back at the door, two packets, frame 0's framing |
+| cycle bell, doorbell | `bell` (higher pitch) | cycle freewheel tick |
+| packet slapped into hands, drops | `flop`, `drip` | thin wet plastic |
+| lock, bolt, fridge and front door | `ratchet`, `clank`, `slam`, `creak` | fridge rubber seal |
+| fridge and tube light | - | hum that can stop dead; tube light start-up buzz |
+| slippers, running | `footsteps` | - |
+| curtain, curtain ring | `rustle`, `tick` | - |
+| night | `clock`, `drip`, `creak` | slow ceiling fan |
+| his laugh | the take itself; `chuckle` very low | - |
+| her | `whisper`, `sting_dark` (once), `boom` (once, on "दूध") | one wet breath |

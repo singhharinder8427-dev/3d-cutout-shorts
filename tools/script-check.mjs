@@ -36,7 +36,7 @@ const RX = HI ? {
 const HARD = Object.fromEntries('परंतु:लेकिन परन्तु:लेकिन किंतु:लेकिन किन्तु:लेकिन यद्यपि:हालाँकि अत्यंत:बहुत अत्यधिक:बहुत अधिक:ज़्यादा केवल:सिर्फ़ एवं:और तथा:और अथवा:या तत्पश्चात:फिर पश्चात:बाद वास्तव:असल आश्चर्य:हैरानी आश्चर्यचकित:हैरान अद्भुत:कमाल प्रयास:कोशिश सहायता:मदद प्रतीक्षा:इंतज़ार क्रोध:गुस्सा क्रोधित:गुस्सा भयभीत:डरा निर्णय:फ़ैसला प्रारंभ:शुरू आरंभ:शुरू समाप्त:ख़त्म आवश्यक:ज़रूरी कठिन:मुश्किल नेत्र:आँख वृक्ष:पेड़ गृह:घर मित्र:दोस्त शत्रु:दुश्मन पुस्तक:किताब उपयोग:इस्तेमाल व्यक्ति:आदमी वर्ष:साल चिकित्सक:डॉक्टर विमान:जहाज़ अग्नि:आग वायु:हवा प्रकाश:रोशनी ध्वनि:आवाज़ भूमि:ज़मीन आकाश:आसमान मृत्यु:मौत जीवित:ज़िंदा प्रतिदिन:रोज़ शीघ्र:जल्दी विश्वास:भरोसा स्थान:जगह दृश्य:नज़ारा ज्ञात:पता प्राप्त:मिला प्रश्न:सवाल उत्तर:जवाब विशाल:बड़ा'.normalize('NFC').split(' ').map((p) => p.split(':')));
 const US_UNITS = Object.fromEntries('गैलन:लीटर मील:किलोमीटर माइल:किलोमीटर फ़ुट:मीटर फुट:मीटर फ़ीट:मीटर फीट:मीटर इंच:सेंटीमीटर यार्ड:मीटर पाउंड:किलो औंस:ग्राम फ़ैरनहाइट:सेल्सियस फारेनहाइट:सेल्सियस'.normalize('NFC').split(' ').map((p) => p.split(':')));
 const WPM = parseFloat(arg('wpm', '210'));
-const SPS = 4.8;                                                  // Hindi: syllables a second of a fast narrator (estimate; the English takes run 4.1-4.8). Set it from the first real Hindi take.
+const SPS = 4.6;                                                  // Hindi: syllables a second, from the first real take with its pauses trimmed (milk packet, 23 Dec 2026: 271 in 58.6 s; as recorded 3.9)
 const MAX = arg('max') ? parseFloat(arg('max')) : HORROR ? 55 : null;          // --max 60: the Short must run under this many seconds
 
 const lines = fs.readFileSync(scriptPath, 'utf8').normalize('NFC').split('\n').map((l) => l.trim()).filter(Boolean);
@@ -130,10 +130,12 @@ else {
 
 report();
 
-// horror Shorts (guide/horror.md): no explainer rules; length, hook, no "you" words, a loop and a checked logic table
+// horror Shorts (guide/horror.md): no explainer rules; length, hook, few "you" words, a loop and a checked logic table
 function horror() {
   const secs = (l) => (HI && !arg('wpm') ? words(l).reduce((b, w) => b + syllables(w, 'hi'), 0) / SPS : (words(l).length / WPM) * 60);
-  add(seconds > MAX ? 'FAIL' : seconds < 30 ? 'WARN' : 'PASS', 'length', `${nWords} words ≈ ${seconds.toFixed(0)} s at ${pace} (under ${MAX} s)`);
+  const wf = isDir ? path.join(target, 'words.json') : '', rec = wf && fs.existsSync(wf) ? JSON.parse(fs.readFileSync(wf, 'utf8')) : null, took = rec && rec.length === nWords ? rec[rec.length - 1].end : null;
+  if (took) add(took > MAX ? 'WARN' : 'PASS', 'length', `recorded: ${took.toFixed(1)} s${took > MAX ? `, over ${MAX} s (the take decides)` : ''}`);
+  else add(seconds > MAX ? 'FAIL' : seconds < 30 ? 'WARN' : 'PASS', 'length', `${nWords} words ≈ ${seconds.toFixed(0)} s at ${pace} (under ${MAX} s)`);
   add(lines.length < 8 || lines.length > 16 ? 'WARN' : 'PASS', 'lines', `${lines.length} lines (aim 10–14)`);
   const long = lines.map((l, i) => [i + 1, words(l).length]).filter(([, n]) => n > 24);
   add(long.length ? 'WARN' : 'PASS', 'line length', long.length ? `long to say: ${long.map(([i, n]) => `line ${i} (${n} words)`).join(', ')}` : 'all 24 words or fewer');
@@ -142,7 +144,7 @@ function horror() {
   if (HI) {
     const you = new Set('आप आपको आपका आपकी आपके तुम तुम्हें तुमको तुम्हारा तुम्हारी तुम्हारे तू तुझे तुझको तेरा तेरी तेरे'.normalize('NFC').split(' '));
     const found = lines.map((l, i) => [i + 1, l.replace(/["“][^"”]*["”]/g, ' ').replace(/अपने[ -]आप/g, ' ').split(/[^\p{L}\p{M}]+/u).filter((w) => you.has(w))]).filter(([, w]) => w.length);
-    add(found.length ? 'FAIL' : 'PASS', 'no "you" words', found.length ? found.map(([i, w]) => `line ${i}: ${w.join(' ')}`).join(', ') : 'none outside quotes');
+    add(found.length > 3 ? 'WARN' : 'PASS', '"you" words', found.length ? `${found.map(([i, w]) => `line ${i}: ${w.join(' ')}`).join(', ')}${found.length > 3 ? ' (a few are enough)' : ''}; no label on screen` : 'none outside quotes');
   }
   const end = lines[lines.length - 1] || '';
   add(/[.!?।…]["”’)]*$/.test(end) ? 'WARN' : 'PASS', 'loop', /[.!?।…]["”’)]*$/.test(end) ? 'the last line stops: it should run on into line 1' : 'the last line is left open (read it together with line 1)');

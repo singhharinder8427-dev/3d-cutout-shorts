@@ -316,3 +316,8 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
   drew pixel for pixel as before the Hindi and horror changes.
 - **The user, on the first ghosts: "Push further more scary."** Done: starved face, weeping black sockets, jagged teeth, torn hair, knuckled claws, peek / ceiling / towering / in-your-face set-ups. Verdict on these not given yet.
 - **The user (23 Dec 2026): "Ghost is great, the character needs more scary expression."** Keep the ghost. Done for the person: six much stronger faces, big hands, hair on end, drained face. Verdict not given yet.
+
+## Milk packet notes (23 Dec 2026)
+- **The user changes lines while making the take, on purpose.** "Take this audio as the final audio": correct the script to the take at once; do not report the differences as faults. Their own take says तुम, so "no tags like you" meant labels on screen.
+- **Hindi speech recognition needs care:** pieces of up to 22 s made it skip eight words on an older test voice, and the edge of a piece made up words. `tools/asr_words.py` now cuts at real pauses, re-hears stretched words and doubtful places, and keeps what it heard.
+- **Horror storyboard idea to reuse:** a ladder of glimpses (cloth, fingers, shape, face), seen by the viewer and not by the person; one gesture that means something harmless first and terrible later (one raised finger).
