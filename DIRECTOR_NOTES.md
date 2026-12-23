@@ -237,6 +237,22 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Render in parts** (`tools/render-parts.sh`): one long render of a big world ran out of memory at frame 994 and hung for the rest of its time limit. Six-second parts, each in a fresh browser, finished without trouble.
 - **Leaves and blossom:** `dissolve()` in `videos/clasped-graves/props.js` lets them go cluster by cluster; raising `alphaTest` leaves them whole and then drops them in one frame.
 
+## Airship rope build notes (23 Dec 2026)
+- **A story that goes up:** keep the hero and camera still and move the ground (`alt(T)`, `over(T)` in `videos/airship-rope/motion.js`). Real height without impossible camera speeds.
+- **Hands that hold things:** 3D sleeves and fists on a flat card (`armSet` in `videos/airship-rope/props.js`), with card poses that leave the drawn arms out.
+- **QA in three folders:** link a Short's files into three scratch folders and run `qa.mjs` on five beats each, on separate ports: the whole film in under a minute.
+- **A prop that appears on a word pops:** show it loose first, then tighten it.
+
+## Airship rope feedback (23 Dec 2026)
+- **The user's words:** "Video is finished". No changes asked for and nothing singled out, so do not read more into it than that.
+- **Push next time:** an ending that loops back to frame 0 in the background too; nothing that appears on screen in one frame.
+
+## Elevator fall build notes (23 Dec 2026)
+- **First-person opening:** the lens is the heroine's eyes (3D gloves from `hand()` in `videos/elevator-fall/props.js`); her face is held back until the story names her.
+- **Falling without falling far:** shaft modules repeat and scroll past the car (`scroll()` in `time.js`); stopped and backward time come from one event clock `E(T)`.
+- **Order dependence:** a step that skips its work while its group is hidden (`if (!g.visible) return`) draws stale on the next frame. A lock that fails right after locking means this: compare the same stills drawn in two opposite orders.
+- **QA and big enclosures:** instanced shaft walls, smoke and the player's own hands read as "camera inside solid"; set `userData.openings` on them (`kit/qa.js` now skips instanced meshes that carry it).
+
 ## Sea hand build notes (23 Dec 2026)
 - **You as the camera:** a code-built 3D hand carries a POV opening. Keep hands riding in camera space while a prop is being swung, or the arm crosses the lens.
 - **Seen only in motion:** turns over 400 degrees a second at five places, an arm across the lens and a floating hat that looked like a cloud. Every beat had passed the numbers. Compute turn speed from the camera curve before the draft render.
