@@ -314,3 +314,4 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Asked (23 Dec 2026):** horror needs its own character acting style, "nasty and scary", and English videos must keep working as before. Plan: opt-in horror faces, poses, movement and light; test sheet first.
 - **Built (23 Dec 2026):** `kit/horror.js`, test scene `videos/horror-test/`; test sheet and four dark-room stills shown to the user, **verdict not given yet**. An English Short (airship rope, 3 frames)
   drew pixel for pixel as before the Hindi and horror changes.
+- **The user, on the first ghosts: "Push further more scary."** Done: starved face, weeping black sockets, jagged teeth, torn hair, knuckled claws, peek / ceiling / towering / in-your-face set-ups. Verdict on these not given yet.

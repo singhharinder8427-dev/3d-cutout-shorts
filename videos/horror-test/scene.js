@@ -22,26 +22,33 @@ function room(bulbAt) {
   w.onUpdate((t) => { lamp.intensity = 6 * flicker(t); });
   return w;
 }
-const card = (w, look, pos, pose, expr, marks, light) => { const c = w.addCard(new Card(look, { pose, expr, marks, name: look.id + pos[0] })).at(...pos); c.motion.rock = 0; c.motion.bob = 0; horrorLight(c, light); return c; };
-const shoot = (w, from, to, fov, focus) => { w.cameraFn = (t, c) => { c.position.set(...from); c.lookAt(...to); c.fov = fov; c.updateProjectionMatrix(); }; w.dof = { focus, amount: 0.55 }; vignette(w, 0.92); return w; };
+const card = (w, look, pos, pose, expr, marks, light, tall = 1) => { const c = w.addCard(new Card(look, { pose, expr, marks, name: look.id + pos[0], contact: !marks.hang })).at(...pos); c.motion.rock = 0; c.motion.bob = 0; c.group.scale.setScalar(tall); horrorLight(c, light); return c; };
+const shoot = (w, from, to, fov, focus, dark = 0.95) => { w.cameraFn = (t, c) => { c.position.set(...from); c.lookAt(...to); c.fov = fov; c.updateProjectionMatrix(); }; w.dof = { focus, amount: 0.5 }; vignette(w, dark); return w; };
+const finger = (w, x, y, z, len) => {          // a long, thin, knuckled finger curled round an edge, with a black nail
+  const skin = '#717b80', ex = { emissive: '#141b24', emissiveIntensity: 0.5 }, V = (a) => new THREE.Vector3(...a);
+  const pts = [[x + 0.07, y + 0.015, z - 0.05], [x + 0.008, y + 0.004, z + 0.028], [x - len * 0.55, y - 0.006, z + 0.05], [x - len * 0.92, y - 0.034, z + 0.03]];
+  for (let i = 0; i < 3; i++) { const a = V(pts[i]), b = V(pts[i + 1]), r = 0.0125 - i * 0.0032, m = M(new THREE.CapsuleGeometry(r, a.distanceTo(b), 4, 8), skin, 0, 0, 0, ex); m.position.copy(a).add(b).multiplyScalar(0.5); m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), b.clone().sub(a).normalize()); w.scene.add(m); w.scene.add(M(new THREE.SphereGeometry(r * 1.45, 10, 8), skin, ...pts[i + 1], ex)); }
+  const tip = V(pts[3]), d = tip.clone().sub(V(pts[2])).normalize(), nail = M(new THREE.ConeGeometry(0.008, 0.055, 8), '#0b0608', 0, 0, 0); nail.position.copy(tip).addScaledVector(d, 0.028); nail.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d); w.scene.add(nail);
+};
 
 export default film({ words: [], shots: [
-  { from: 0, to: 1, size: 'wide', build() {       // she is in the doorway behind them
-    const w = room([-0.55, 2.35, 0.3]);
-    card(w, VIC, [-0.2, 0, 1.15], 'hush', 'sideEye', { turn: 0.45, sweat: 2, fear: 1 }, { level: 0.95, tint: '#efe2da', side: 0.6 });
-    card(w, GHOSTS.sari, [0.62, 0, -1.7], 'deadHang', 'ghost', { turn: 0, veil: 1 }, { level: 0.62 });
-    return shoot(w, [0, 1.45, 3.7], [0.02, 1.1, 0], 44, 2.6); } },
-  { from: 1, to: 2, build() {                     // face close, lit from below
-    const w = room([-0.8, 2.2, 0.2]);
-    card(w, { ...GHOSTS.sari, id: 'ht-close' }, [0, 0, 0], 'deadHang', 'ghostGrin', { turn: 0, headTilt: 0.2 }, { under: true, level: 0.95, tint: '#cfe0ff', side: 0.1 });
-    return shoot(w, [0, 1.16, 1.75], [0, 1.27, 0], 42, 1.75); } },
-  { from: 2, to: 3, size: 'wide', build() {       // chudail, whole figure, feet the wrong way
+  { from: 0, to: 1, size: 'wide', build() {       // peeking round the almirah, fingers over its edge
+    const w = room([0.9, 2.35, 0.5]);
+    card(w, GHOSTS.sari, [-0.62, 0, -1.68], 'deadHang', 'ghostGrin', { turn: 0, headTilt: 0.34 }, { under: true, level: 0.8, tint: '#c4d8d0', side: 0.2 }, 1.12);
+    w.scene.add(M(box(0.62, 2.3, 0.3), '#3f271c', -1.13, 1.15, -1.45));
+    for (const [i, y] of [1.3, 1.22, 1.14, 1.065].entries()) finger(w, -0.83, y, -1.3, [0.15, 0.19, 0.18, 0.13][i]);
+    return shoot(w, [-0.55, 1.4, 1.0], [-0.68, 1.34, -1.6], 40, 2.7); } },
+  { from: 1, to: 2, size: 'wide', build() {       // she hangs from the ceiling behind them
+    const w = room([-0.7, 2.5, 0.9]);
+    card(w, VIC, [-0.3, 0, 0.9], 'stand', 'sideEye', { turn: 0.5, sweat: 2, fear: 1 }, { level: 0.9, tint: '#efe2da', side: 0.6 });
+    const g = card(w, { ...GHOSTS.sari, id: 'ht-hang' }, [0.3, 3.05, -0.1], 'deadHang', 'ghostGrin', { turn: 0, hang: 1 }, { level: 0.72, side: -0.3 }, 1.08); g.motion.lean = Math.PI;
+    return shoot(w, [0, 1.35, 3.5], [0.02, 1.38, 0], 44, 3.4); } },
+  { from: 2, to: 3, size: 'wide', build() {       // chudail, tall, broken, feet the wrong way
     const w = room([0.9, 2.3, 0.1]);
-    card(w, GHOSTS.churail, [0, 0, -0.2], 'broken', 'ghostMaw', { turn: 0.55, veil: 0, legs: 'turned' }, { level: 0.85, side: 0.6 });
-    return shoot(w, [0, 1.0, 3.4], [0, 0.92, -0.2], 42, 3.6); } },
-  { from: 3, to: 4, build() {                     // the person, and what is over their shoulder
-    const w = room([-0.9, 2.3, 0.9]);
-    card(w, VIC, [-0.12, 0, 0.55], 'stand', 'terror', { turn: -0.25, fear: 1, sweat: 2 }, { level: 0.95, tint: '#efe2da', side: -0.6 });
-    card(w, GHOSTS.sari, [0.47, 0.2, -0.25], 'ghostReach', 'ghostGrin', { turn: -0.3, veil: 1, headTilt: -0.25 }, { under: true, level: 0.7 });
-    return shoot(w, [0, 1.42, 3.0], [0.06, 1.2, 0], 40, 2.45); } },
+    card(w, GHOSTS.churail, [0, 0, -0.2], 'broken', 'ghostMaw', { turn: 0.55, veil: 0, legs: 'turned', headTilt: -0.3 }, { under: true, level: 0.85, tint: '#c4d8d0', side: 0.5 }, 1.2);
+    return shoot(w, [0, 0.7, 3.4], [0, 1.08, -0.2], 46, 3.6); } },
+  { from: 3, to: 4, build() {                     // right in your face
+    const w = room([-0.8, 2.2, 0.2]);
+    card(w, { ...GHOSTS.sari, id: 'ht-close' }, [0, 0, 0], 'ghostReach', 'ghostGrin', { turn: 0, headTilt: 0.24 }, { under: true, level: 1, tint: '#d4e4da', side: 0.12 });
+    return shoot(w, [0, 1.17, 1.22], [0.01, 1.3, 0], 44, 1.22, 0.98); } },
 ] });

@@ -52,10 +52,11 @@ Would this clue give the twist away? Could the thing really behave like this wit
 A horror scene imports `'/kit/horror.js'`; ordinary Shorts never load it. Example: `videos/horror-test/scene.js`.
 | What | Names |
 |---|---|
-| Ghost looks | `GHOSTS.sari` (white gown), `GHOSTS.churail` (feet turned backwards), `GHOSTS.pale` (almost normal). Give each changed look its own `id` |
+| Ghost looks | `GHOSTS.sari` (white gown), `GHOSTS.churail` (feet turned backwards), `GHOSTS.pale` (almost normal). Give each changed look its own `id`. `headShape: gaunt` + `ghost.rot` = starved face, veins, cracks |
 | Ghost faces | `ghost`, `ghostGrin`, `ghostMaw` (jaw hanging), `ghostStare` (stitched mouth) |
 | Ghost poses and marks | `deadHang`, `ghostReach`, `broken`; `marks.veil` 0 face clear, 1 one eye, 2 covered; `marks.headTilt` (about ±0.4); `marks.legs: 'turned'` |
 | The person | faces `terror`, `frozen`, `sideEye`, `terrorScream`; `marks.fear: 1` (cold face, shivers), `sweat`; poses `hush`, `cower`, `clutch`, `stunned` |
+| Staging that frightens | **peek** round a door or almirah with fingers over its edge; **hang** from the ceiling (`marks.hang: 1`, `card.motion.lean = Math.PI`, feet at about 3 m); **tower** over the person (`card.group.scale` 1.1-1.2); **in your face** (lens 1.2 m away, under-lit). All four are in the test scene |
 | Over time | `jerk(t)` (holds, then snaps), `tremble(t)`, `flicker(t)` |
 | Light and lens | `horrorLight(card, { under, level, tint, side })` (under = lit from below the chin), `vignette(world)` |
 
