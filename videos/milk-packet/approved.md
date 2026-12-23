@@ -8,3 +8,4 @@
   script.txt now follows it word for word** (178 words, sha256 49962255ea9d...): new "आज", "एक पैकेट एक्स्ट्रा देना", "पर तुम तो घर पर अकेले रहते हो", "पता चलता है कि ... जंग लगा ताला लगा हुआ है", "था", "लिया".
   All 178 words heard and timed. vo.wav is the untouched take. Trimming only its silent gaps (`tools/tighten_pauses.py`, 24 cuts, no speed-up) makes it 58.6 s with all 178 words still heard: offered, not decided.
 - 23 Dec 2026: storyboard v1 written, camera route tested with numbers for both lengths, awaiting approval (STOP 3) together with the choice of 69 s or 58.6 s. Nothing rendered.
+- 23 Dec 2026, STOP 3: the user: "Build with trimmed voice". Approved: storyboard v1, the trimmed voice (vo.wav, 58.60 s, 24 pauses cut, no speed-up; words.js holds its times), and small test pictures on the cloud while building. Film 58.6 s.

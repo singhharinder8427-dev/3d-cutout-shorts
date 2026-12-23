@@ -1,7 +1,7 @@
 # Storyboard v1: The Second Packet of Milk (one camera, 14 beats)
 
-Voice: the user's final take of 23 Dec 2026, untouched (69.38 s, 178 words, every word matches `script.txt`). Film **69.4 s**.
-Alternative, not decided: the same take with only its silent gaps trimmed (24 cuts, no speed-up), film **58.6 s**. Every beat below hangs on words, so the storyboard is the same for both.
+Voice (approved 23 Dec 2026): the user's final take with only its silent gaps trimmed, 58.60 s, 178 words, every word matches `script.txt`, no speed-up. Film **58.6 s**.
+The untrimmed take is `take_original.wav` (69.38 s). Every beat below hangs on words; the second time in each pair is the one the film uses.
 Sound effects and music are wanted for this Short.
 
 ## The ideas that carry it
