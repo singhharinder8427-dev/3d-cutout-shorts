@@ -674,7 +674,7 @@ export function drawCard(ctx, cfg, pose = 'stand', expr = 'neutral', marks = {},
         ctx.beginPath();
         if (a.thumb) { ctx.moveTo(h[0] - 3, h[1] - 8); ctx.lineTo(h[0] - 5, h[1] - 40); }
         else for (let i = 0; i < 4; i++) { const an = -Math.PI / 2 + (i - 1.5) * 0.45; ctx.moveTo(h[0] + Math.cos(an) * 8, h[1] + Math.sin(an) * 8); ctx.lineTo(h[0] + Math.cos(an) * 30, h[1] + Math.sin(an) * 30); }
-        stroke(ctx, LIMB * 1.3);
+        stroke(ctx, LIMB * 1.3); if (!a.thumb && (cfg.pattern || []).includes('gloves')) { stroke(ctx, LIMB * 2.6); stroke(ctx, LIMB * 1.3, cfg.glove || '#fffdf6'); ctx.beginPath(); ctx.arc(h[0], h[1], 15, 0, Math.PI * 2); ctx.fillStyle = cfg.glove || '#fffdf6'; ctx.fill(); }
       }
     }
   }
