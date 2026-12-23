@@ -3,3 +3,5 @@
 - 23 Dec 2026, STOP 1: the user picked this idea (scored 23) from an earlier list.
 - 23 Dec 2026: script v1 written and fact-checked, awaiting approval (STOP 2). True story of a real person: no mocker and no invented quotes, so script-check's mockery rule fails on purpose.
 - 23 Dec 2026: the user asked for under 55 seconds, no pauses, and an opening full of action: either the date first, or "you" first and the date later. Script v2 written ("you" first), awaiting approval.
+- 23 Dec 2026, STOP 2: the user approved script v2 with the "you" opening (script.txt, 168 words, 13 lines, sha256 42c48096651d…) and the title. Use it word for word.
+- Next: the user's voice take (fast, energetic, under 55 s, no long pauses; never speed it up past 1.05x), then the storyboard (STOP 3).
