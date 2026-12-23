@@ -16,6 +16,6 @@ Music: one low drone that grows with the tension, a heartbeat from line 7, the m
 | 8 | one closet left | heartbeat faster, riser | the closet fills the frame |
 | 9 | the woman | wood_scrape, hit + gasp | torch on frightened eyes, not a monster |
 | 10 | the true fact | drone falls away | she is small and tired; Japan on screen |
-| 11 | check the clock | clock, creak | the lens drifts to the bedside clock turning 2:00, in frame 0's framing |
+| 11 | "and it all starts" | clock, creak | the lens drifts to the bedside clock turning 2:00, in frame 0's framing |
 
 **Loop:** the last picture and sound run straight into the first; no end card, no fade, no held last frame.
