@@ -19,3 +19,4 @@
 - 23 Dec 2026: final render checked in motion (1,776 frames, no blanks, no pops, voice -16.5 LUFS, peak -1.2 dB). Finished video delivered: clasped-graves.mp4, 59.2 s, 1080x1920, 30 fps, voice only.
   Waiting for the user's verdict and whether to add music and sound effects.
 - 23 Dec 2026: the user asked for music and sound effects. New "tender" score and 66 effects (audio.json), picture stream unchanged: clasped-graves_sound.mp4, 59.2 s, -14.1 LUFS, voice 17 dB over the bed.
+- 23 Dec 2026: the user's verdict: "Video is finished" (version with music and sound effects).

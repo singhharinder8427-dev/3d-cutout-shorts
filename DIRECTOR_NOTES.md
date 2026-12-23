@@ -301,3 +301,7 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **The user wants** a Hindi pipeline in this engine, and to be asked "Hindi or English?" before every video (`STANDING_ORDERS.md` §14).
 - **Chosen by the user:** Hinglish captions. **Built the same day:** `guide/hindi.md`, `kit/lang.js`, `tools/hindi.py`; English is unchanged by default.
 - **Learned:** on a whole Hindi take Whisper silently skipped about a third of the words with one of two test voices (large-v3 and turbo both skipped); short pieces cut at pauses fixed it.
+
+## Clasped graves feedback (23 Dec 2026)
+- **The user's words:** "Video is finished", about the version with music and sound effects. No changes asked for and nothing singled out, so do not read more into it than that.
+- **Push next time:** her palms pressing on the bricks; two camera turns (22 s, 39 s) a little calmer.
