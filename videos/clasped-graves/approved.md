@@ -13,3 +13,4 @@
 - 23 Dec 2026: built (props.js, scene.js, base.js). All 15 beats pass the numeric QA at 0.1 s steps and are locked. New check: `pops()` in scene.js lists every person who appears, vanishes or jumps inside the picture (now none).
   Changed from the storyboard: three arcade pillars instead of four; the bored tourist is at his grave and the children at hers, so the boy who looks up stands on her side; no stray cane, ring barely visible;
   the coffin is carried at the waist; a headstone "1880" on his first grave; the masons' stones stand under linen sheets. Board made (out/board.jpg), awaiting approval (STOP 4), then ask: cloud or PC?
+- 23 Dec 2026, STOP 4: the user approved the picture board and chose the cloud for the video render. No sound asked for: voice only.
