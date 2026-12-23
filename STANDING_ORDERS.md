@@ -163,3 +163,11 @@ The user: "make the character shout, cry, this way they look more alive rather t
   throw the tears. Sounds since the jet tank Short: `yell`, `scream`, `gasp`, `sob`, `laugh`, `cheer`, `cough` in `sfxlib.py`.
   `furious` paints glowing red eyes; use `angry` with a flush for ordinary people.
 - **Check in QA:** in every beat's still, point at each visible face and name its feeling. If two people in a row are neutral, fix it.
+
+## 14. Ask "Hindi or English?" before any video (user, 23 Dec 2026)
+The user: "before making any video you need to ask me hindi one or english one".
+- Before anything else on a new video (idea search, script, voice, storyboard, build), ask one question: **Hindi or English?** Wait for the answer. Never assume it, not even from
+  the language of the chat or of the last Short.
+- Skip the question only when the user already named the language for this video in this conversation.
+- Write the answer in the Short's `approved.md`; script, title, voice, captions, signs and publish notes all follow it.
+- **The Hindi pipeline is not built yet** (23 Dec 2026): captions, word timing, script check and lip sync only handle English. If the user picks Hindi, say so and build that first.
