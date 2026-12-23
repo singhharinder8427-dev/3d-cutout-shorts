@@ -376,6 +376,13 @@ function drawHair(ctx, cfg, singed) {
     for (const sd of [-1, 1]) for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.ellipse(CX + sd * R * (1.0 - i * 0.03), CY + R * (0.12 + i * 0.24), R * (0.17 - i * 0.02), R * 0.15, sd * 0.35, 0, Math.PI * 2); inkFill(ctx, hc, 5); }
     ctx.beginPath(); ctx.moveTo(CX, CY - R * 0.76); ctx.lineTo(CX, CY - R * 0.98); stroke(ctx, 4, 'rgba(0,0,0,0.35)');
     for (const sd of [-1, 1]) { ctx.beginPath(); ctx.moveTo(CX + sd * R * 0.2, CY - R * 0.86); ctx.quadraticCurveTo(CX + sd * R * 0.66, CY - R * 0.72, CX + sd * R * 0.86, CY - R * 0.24); stroke(ctx, 4, 'rgba(255,255,255,0.2)'); }
+  } else if (cfg.hair === 'waves' || cfg.hair === 'wavesUp') {       // 1940s shoulder curls; wavesUp: the same hair streaming upward (falling)
+    const up = cfg.hair === 'wavesUp', shine = 'rgba(255,255,255,0.22)';
+    if (up) { ctx.beginPath(); ctx.moveTo(CX - R * 0.98, CY - R * 0.05); const n = 7; for (let i = 0; i <= n; i++) { const u = i / n, x = CX + (u * 2 - 1) * R * 1.02, h = R * (1.42 + 0.34 * Math.sin(i * 2.3 + 0.6)); ctx.quadraticCurveTo(x - R * 0.2, CY - h * 0.9, x + R * 0.05 * Math.sin(i * 1.9), CY - h * (0.72 + 0.3 * Math.sin(u * Math.PI))); if (i < n) ctx.quadraticCurveTo(x + R * 0.16, CY - R * 1.05, x + R * 0.13, CY - R * 0.98); } ctx.lineTo(CX + R * 0.98, CY - R * 0.05); ctx.quadraticCurveTo(CX + R * 0.62, CY - R * 0.66, CX, CY - R * 0.6); ctx.quadraticCurveTo(CX - R * 0.62, CY - R * 0.66, CX - R * 0.98, CY - R * 0.05); ctx.closePath(); inkFill(ctx, hc, 6); }
+    else {
+      for (const sd of [-1, 1]) for (const [x, y, q] of [[1.0, -0.2, 0.27], [1.09, 0.18, 0.28], [1.04, 0.55, 0.27], [0.84, 0.83, 0.23]]) { ctx.beginPath(); ctx.arc(CX + sd * R * x, CY + R * y, R * q, 0, TAU2); inkFill(ctx, hc, 6); ctx.beginPath(); ctx.arc(CX + sd * R * x, CY + R * y, R * q * 0.5, 0.4, 3.6); stroke(ctx, 4, shine); }
+      ctx.beginPath(); ctx.moveTo(CX - R * 1.02, CY + R * 0.12); ctx.bezierCurveTo(CX - R * 1.2, CY - R * 1.42, CX + R * 1.2, CY - R * 1.42, CX + R * 1.02, CY + R * 0.12); ctx.quadraticCurveTo(CX + R * 0.86, CY - R * 0.5, CX + R * 0.2, CY - R * 0.64); ctx.quadraticCurveTo(CX - R * 0.6, CY - R * 0.62, CX - R * 1.02, CY + R * 0.12); ctx.closePath(); inkFill(ctx, hc, 6);
+      ctx.beginPath(); ctx.moveTo(CX - R * 0.7, CY - R * 0.72); ctx.quadraticCurveTo(CX - R * 0.2, CY - R * 1.02, CX + R * 0.5, CY - R * 0.86); stroke(ctx, 6, shine); }
   } else if (cfg.hair === 'bald') {
     ctx.beginPath(); ctx.arc(CX - R * 0.3, CY - R * 0.62, R * 0.2, Math.PI * 1.1, Math.PI * 1.6); stroke(ctx, 7, 'rgba(255,255,255,0.7)');
   } else if (cfg.hair === 'tuft') {
@@ -438,7 +445,7 @@ function drawSoot(ctx) {
 // Tall hats sit on the head and rise into the card's headroom (PAD); mustaches, beards and glasses go on the face; sweat drops,
 // a red flush and glowing furious eyes are marks/expressions. Colours: cfg.hatColor, cfg.hatBand, cfg.hairColor, cfg.skin, cfg.accent.
 const TAU2 = Math.PI * 2;
-export const TALL_HATS = ['tophat', 'bowler', 'fedora', 'police', 'captain', 'cowboy', 'helmet', 'samurai', 'pirate', 'chef', 'beanie', 'crown', 'beret', 'ushanka', 'bonnet'];
+export const TALL_HATS = ['tophat', 'bowler', 'fedora', 'police', 'captain', 'cowboy', 'helmet', 'samurai', 'pirate', 'chef', 'beanie', 'crown', 'beret', 'ushanka', 'bonnet', 'pillbox', 'nurse'];
 let SKIN = PALETTE.head, EMIT = null;
 const inkFill = (ctx, fill, w = 7) => { ctx.fillStyle = fill; ctx.fill(); stroke(ctx, w); };
 const star = (ctx, x, y, r, fill) => { ctx.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + (i * Math.PI) / 5, rr = i % 2 ? r * 0.45 : r; ctx.lineTo(x + Math.cos(a) * rr, y + Math.sin(a) * rr); } ctx.closePath(); inkFill(ctx, fill, 3); };
@@ -506,6 +513,14 @@ function drawTallHat(ctx, cfg) {
   } else if (k === 'bonnet') {       // a frilled cap or widow's bonnet tied over the back of the head
     const c = cfg.hatColor || '#22202a'; ctx.beginPath(); ctx.moveTo(CX - R * 1.06, CY + R * 0.1); ctx.bezierCurveTo(CX - R * 1.2, CY - R * 1.45, CX + R * 1.2, CY - R * 1.45, CX + R * 1.06, CY + R * 0.1); ctx.quadraticCurveTo(CX + R * 0.8, CY - R * 0.62, CX, CY - R * 0.72); ctx.quadraticCurveTo(CX - R * 0.8, CY - R * 0.62, CX - R * 1.06, CY + R * 0.1); ctx.closePath(); inkFill(ctx, c, 6);
     for (let i = 0; i <= 10; i++) { const u = i / 10, x = CX - R * 1.0 + u * R * 2.0, y = CY - R * (0.02 + 0.68 * Math.sin(u * Math.PI) ** 0.62); ctx.beginPath(); ctx.arc(x, y, R * 0.1, 0, TAU2); inkFill(ctx, band || '#4a4656', 4); }
+  } else if (k === 'pillbox') {      // an elevator operator's round cap, worn a little to one side (elevator fall, 23 Dec 2026)
+    const c = cfg.hatColor || '#8a1f38'; ctx.save(); ctx.translate(CX + R * 0.14, CY - R * 0.78); ctx.rotate(0.1);
+    ctx.beginPath(); ctx.moveTo(-R * 0.52, R * 0.02); ctx.lineTo(-R * 0.47, -R * 0.42); ctx.quadraticCurveTo(0, -R * 0.58, R * 0.47, -R * 0.42); ctx.lineTo(R * 0.52, R * 0.02); ctx.quadraticCurveTo(0, R * 0.16, -R * 0.52, R * 0.02); ctx.closePath(); inkFill(ctx, c);
+    ctx.beginPath(); ctx.moveTo(-R * 0.5, -R * 0.1); ctx.quadraticCurveTo(0, R * 0.05, R * 0.5, -R * 0.1); stroke(ctx, 11, band || '#f0c040'); ctx.beginPath(); ctx.arc(0, -R * 0.2, R * 0.08, 0, TAU2); inkFill(ctx, '#f0c040', 4);
+    ctx.beginPath(); ctx.moveTo(-R * 0.36, -R * 0.2); ctx.lineTo(-R * 0.34, -R * 0.38); stroke(ctx, 6, 'rgba(255,255,255,0.25)'); ctx.restore();
+  } else if (k === 'nurse') {        // a folded white cap with a red cross
+    const by = CY - R * 0.74; ctx.beginPath(); ctx.moveTo(CX - R * 0.56, by + R * 0.06); ctx.lineTo(CX - R * 0.74, by - R * 0.36); ctx.quadraticCurveTo(CX, by - R * 0.66, CX + R * 0.74, by - R * 0.36); ctx.lineTo(CX + R * 0.56, by + R * 0.06); ctx.quadraticCurveTo(CX, by - R * 0.14, CX - R * 0.56, by + R * 0.06); ctx.closePath(); inkFill(ctx, '#fdfdf8', 6);
+    ctx.fillStyle = '#d8282c'; ctx.fillRect(CX - R * 0.045, by - R * 0.42, R * 0.09, R * 0.27); ctx.fillRect(CX - R * 0.135, by - R * 0.33, R * 0.27, R * 0.09);
   } else if (k === 'crown') {
     const by = CY - R * 0.62, c = cfg.hatColor || '#f2c230';
     ctx.beginPath(); ctx.moveTo(CX - R * 0.7, by); for (let i = 0; i <= 8; i++) { const x = CX - R * 0.7 + (i / 8) * R * 1.4; ctx.lineTo(x, by - (i % 2 ? R * 0.28 : R * 0.62)); } ctx.lineTo(CX + R * 0.7, by); ctx.closePath(); inkFill(ctx, c);
@@ -587,7 +602,9 @@ function drawSkirt(ctx, cfg) {
 }
 /** patterns 'lace' (frilled white cuffs) and 'braid' (gold-braided cuffs) at both wrists. */
 function drawCuffs(ctx, cfg, a, r) {
-  const p = cfg.pattern || [], lace = p.includes('lace'), braid = p.includes('braid'); if (!lace && !braid) return;
+  const p = cfg.pattern || [], lace = p.includes('lace'), braid = p.includes('braid');
+  if (p.includes('gloves')) for (const [arm, side] of [[a.L, 'L'], [r, 'R']]) { if (a.omit === side) continue; const H = arm[2]; ctx.beginPath(); ctx.arc(H[0], H[1], 19, 0, TAU2); inkFill(ctx, cfg.glove || '#fffdf6', 5); }      // white gloves (23 Dec 2026)
+  if (!lace && !braid) return;
   for (const [arm, side] of [[a.L, 'L'], [r, 'R']]) {
     if (a.omit === side) continue; const [, E, H] = arm, an = Math.atan2(H[1] - E[1], H[0] - E[0]); ctx.save(); ctx.translate(H[0] - Math.cos(an) * 24, H[1] - Math.sin(an) * 24); ctx.rotate(an);
     if (lace) { ctx.beginPath(); ctx.moveTo(-14, -11); for (let i = 0; i < 4; i++) ctx.quadraticCurveTo(20, -26 + (i + 0.5) * 13, 8, -26 + (i + 1) * 13); ctx.lineTo(-14, 11); ctx.closePath(); inkFill(ctx, '#fffdf6', 4); }
@@ -613,6 +630,9 @@ function drawPatternsInside(ctx, cfg) {
   if (p.includes('armor')) { for (let i = 0; i < 6; i++) { const y = BODY_TOP + 40 + i * 44; ctx.beginPath(); ctx.roundRect(0, y, CARD_W, 40, 10); ctx.fillStyle = i % 2 ? '#8a8e98' : '#a4a8b2'; ctx.fill(); stroke(ctx, 4); for (let k = -2; k <= 2; k++) { ctx.beginPath(); ctx.arc(CX + k * 48, y + 20, 4, 0, TAU2); ctx.fillStyle = '#d8dce4'; ctx.fill(); } } }
   if (p.includes('sash')) { ctx.beginPath(); ctx.moveTo(CX - 120, BODY_TOP + 10); ctx.lineTo(CX - 70, BODY_TOP - 10); ctx.lineTo(CX + 130, BODY_TOP + 250); ctx.lineTo(CX + 80, BODY_TOP + 270); ctx.closePath(); inkFill(ctx, acc, 5); }
   if (p.includes('badge')) star(ctx, CX - 52, BODY_TOP + 92, 20, '#f2c230');
+  if (p.includes('brass')) for (const s of [-1, 1]) for (let i = 0; i < 4; i++) { ctx.beginPath(); ctx.arc(CX + s * 38, BODY_TOP + 74 + i * 48, 10, 0, TAU2); inkFill(ctx, '#f0c040', 4); }      // double-breasted brass buttons
+  if (p.includes('cross')) { ctx.beginPath(); ctx.arc(CX - 50, BODY_TOP + 100, 27, 0, TAU2); inkFill(ctx, '#ffffff', 4); ctx.fillStyle = '#d8282c'; ctx.fillRect(CX - 56, BODY_TOP + 82, 12, 36); ctx.fillRect(CX - 68, BODY_TOP + 94, 36, 12); }
+  if (p.includes('reflect')) { for (const y of [BODY_TOP + 120, BODY_BOT - 60]) { ctx.fillStyle = '#f2c230'; ctx.fillRect(0, y, CARD_W, 24); ctx.fillStyle = '#f7f7f0'; ctx.fillRect(0, y + 8, CARD_W, 8); } }
   if (p.includes('medals')) for (let i = 0; i < 3; i++) { const x = CX - 78 + i * 26, y = BODY_TOP + 80; ctx.beginPath(); ctx.rect(x - 9, y - 14, 18, 22); inkFill(ctx, ['#c8302a', '#2a6ae0', '#2fae5a'][i], 3); ctx.beginPath(); ctx.arc(x, y + 20, 10, 0, TAU2); inkFill(ctx, '#e8b840', 3); }
 }
 
