@@ -253,3 +253,13 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Order dependence:** a step that skips its work while its group is hidden (`if (!g.visible) return`) draws stale on the next frame. A lock that fails right after locking means this: compare the same stills drawn in two opposite orders.
 - **QA and big enclosures:** instanced shaft walls, smoke and the player's own hands read as "camera inside solid"; set `userData.openings` on them (`kit/qa.js` now skips instanced meshes that carry it).
 
+## Sea hand build notes (23 Dec 2026)
+- **You as the camera:** a code-built 3D hand carries a POV opening. Keep hands riding in camera space while a prop is being swung, or the arm crosses the lens.
+- **Seen only in motion:** turns over 400 degrees a second at five places, an arm across the lens and a floating hat that looked like a cloud. Every beat had passed the numbers. Compute turn speed from the camera curve before the draft render.
+- **Order dependence again:** bubbles read a diver's `group.visible` from the frame drawn before, so they flickered between render workers. Effects must take people from the `ACT` table, and `qa.mjs verify` is worth running after the lock.
+- **Underwater:** fog density 0.3 and above swallows everything on a phone; 0.1 reads. Flat shapes (fish, loose boxes) near the lens look like blocks.
+- **Sound:** "Sound is good" (score-style music hushed to wind for the two deaths, 51 effects). No changes asked for.
+
+## Sea hand feedback (23 Dec 2026)
+- **The user's words:** "Video is finished", said about the version with music and sound effects. No changes asked for and nothing singled out, so do not read more into it than that.
+- **Push next time:** a loop that really returns to frame 0, and more to see in dim underwater stretches.

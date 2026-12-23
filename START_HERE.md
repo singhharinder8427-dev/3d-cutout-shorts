@@ -27,9 +27,17 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 **"The Elevator That Fell 75 Floors"** (`videos/elevator-fall/`, 23 Dec 2026): 51.8 s, 13 beats, final video rendered on the cloud and delivered (voice only). **Verdict not given yet: ask.** See its `approved.md`.
 
 ## 3. The last Short
+**"The Hand at the Bottom of the Sea"** (`videos/sea-hand/`, 23 Dec 2026): 50.3 s, 14 beats, Harrison Okene in the sunken tug. One camera: his eyes and hand for 20 s, then his face, up to the surface, in with the diver,
+the grab, "He's alive!", flowers, the quay, the diploma. Rendered on the cloud (draft about 6 min, final about 15 min). Music and 58 sound effects added on request (`audio.json`).
+- **The user's verdict:** "Video is finished" (23 Dec 2026), with music and sound effects, no changes asked for.
+- **What was new:** the lens as the victim's eyes with a 3D hand (`hand()` in `props.js`, keys in camera, ship or prop space), a room that turns over and sinks, pocket water, a diver's POV that becomes third person,
+  turn speeds checked from the camera curve itself before the final render.
+- **What is still soft:** the loop ends on the handshake, not on the door handle of frame 0; the underwater corridor is dim and fairly empty; the mattress shot is mostly mattress; fish and splashes are simple shapes; the sound was checked with numbers and speech recognition, not by ear.
+
+## 3.0c The Short before it
 **"The Rope You Should Have Dropped"** (`videos/airship-rope/`, 23 Dec 2026): 49.8 s, 15 beats, you are Bud Cowart hanging from the airship Akron's rope (San Diego, 1932). One camera beside one rope; the ground falls away
 while the ship stays put; two real deaths told with drifting caps, nobody shown falling. Rendered on the cloud (about 17 min, 1,494 frames). Music and 51 sound effects added on request (`audio.json`), with the music hushed for the two deaths.
-- **The user's verdict:** "Video is finished" (23 Dec 2026). No changes asked for (the knot that appears in one frame was offered and left as it is), nothing singled out.
+- **The user's verdict:** "Video is finished" (23 Dec 2026). No changes asked for (the knot that appears in one frame was offered and left as it is), nothing singled out. Then, on the version with music and effects: "Sound is good".
 - **What was new:** the ship's frame (the world drops and slides instead of the camera climbing), 3D sleeves and fists on card people (`armSet`), rope poses, sailor cap and collar, back-of-head view, talking faces for lip sync.
 - **What is still soft:** the knot round his waist appears in one frame on "ties"; no heads in the hatch on "me", no blanket; a plain control-room wall passes near "May 11"; `qa.mjs verify` flags beat 10 (7 pixels, depends on draw order);
   the 3D arms look rounder than the flat bodies (ask what the user thinks).
