@@ -235,3 +235,4 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Board from stills:** take the newest file for each time; older frames with the same time stay in the folder.
 - **Render in parts** (`tools/render-parts.sh`): one long render of a big world ran out of memory at frame 994 and hung for the rest of its time limit. Six-second parts, each in a fresh browser, finished without trouble.
 - **Leaves and blossom:** `dissolve()` in `videos/clasped-graves/props.js` lets them go cluster by cluster; raising `alphaTest` leaves them whole and then drops them in one frame.
+- **Sound for a love story:** the driving "score" style did not fit, so the engine got "tender" (piano, strings, a two-part tune). Effects stay small; nothing plays under the reveal but the two tunes.

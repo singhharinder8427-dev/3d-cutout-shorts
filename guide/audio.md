@@ -50,6 +50,14 @@ Added by Fake toll booth (22 Dec 2026): siren (`rate` wails a second), dialtone 
 One steady beat, a chord per bar, bar length = loop / bars, so the music joins its own start when the Short loops. Tension decides how much plays. Use `breaks`
 to stop the band for a punch line or a hush, `hits` for story hits, major chords for the payoff. The older style below has drums and tune on separate clocks.
 
+## The music, style "tender" (23 Dec 2026): quiet and love stories
+Felt piano, warm strings, a solo cello and violin, no drums. `"music": {"style": "tender", "seam": true, "loop": <film seconds>, "gain_db": -12.5, "chords": [[t, "Am"], ...],
+"solo": [[t, "G4", seconds, "cello"|"violin"|"piano"|"glass", loudness]], "quiet": [[from, to]] (no piano pattern), "breaks": [[from, to, level]]}`. Chords start on the story's own seconds.
+Give the two people one half of a tune each: together at the wedding, one half alone after the death, both again at the reveal (`videos/clasped-graves/audio.json`).
+`seam` makes the dip under the voice meet across the loop. Set `tail` so voice + tail is exactly the film's length, and join sound to picture with `ffmpeg -t <seconds>`:
+`--mux` uses `-shortest` and cut 3 frames here.
+Village sounds added with it: birds, snow_steps, rustle, church_bell (`pitch`), whisper, clock, stone_doors, key_drop, earth.
+
 ## The music, older style (tools/audio/music.py)
 Procedural, deterministic, follows the tension curve: sub drone and pad (minor third bends to major as tension falls, harsher harmonics as it rises),
 heartbeat (60 to 132 bpm), arpeggio ostinato above 0.35, a riser into every steep climb, a boom on every sudden jump, a soft pluck melody when calm.
