@@ -9,18 +9,19 @@ is the same as for English. Only the words differ.
   Where people say the English word, write that word in Devanagari (डॉक्टर, रॉकेट, बॉस).
 - **Indian units, never US ones:** लीटर (not गैलन), पेट्रोल (not गैस, for fuel), किलोमीटर (not मील), मीटर (not फ़ुट), किलो (not पाउंड), डिग्री सेल्सियस.
   Convert the number as well and round it: 1 US gallon = 3.8 litres, 1 mile = 1.6 km, 1 foot = 0.3 m, 1 pound = 0.45 kg. Signs in the picture too.
+- **The title stays in English** (`title.txt`, house patterns: Why / How / The … That/Who, 4–8 words).
 - Replies to the user stay in English.
 
 ## The files of a Hindi Short (`videos/<slug>/`)
 `lang.txt` holding `hi` (make it first: it switches the tools), `script.txt` (Devanagari, one sentence per line; **the captions show exactly this**
-and the user pastes it into the voice generator) and `title.txt` (Devanagari). Write numbers as words the way they are said (दो सौ नब्बे) so the
+and the user pastes it into the voice generator) and `title.txt` (**English**). Write numbers as words the way they are said (दो सौ नब्बे) so the
 voice does not read them in English; digits also work for the timing.
 
 ## Writing the script
 Write it in spoken Hindi from the start; do not translate an English script line by line. The beats of `SCRIPT_GENERATOR.md` stay.
 - Present tense ("भरने लगता है", "गिरता है"). The mocker's line is quoted, with "तू" or "आप" to match the character.
 - Stakes and fact lines start with **"असल में, …"**; the fact line says **"सच में"** or has a number. The simple picture: **"ये ऐसा है जैसे …"**.
-- Titles, 4–9 words: "… क्यों …?", "… कैसे …", "वो … जो / जिसने …". Never give the answer away.
+- Titles are in English. Never give the answer away.
 - Invented stories are allowed on Small Tales; never present one as true. Anything stated as fact still needs two sources.
 - Before showing it, read every line as a person on the street would say it, and swap any word they would not use.
 

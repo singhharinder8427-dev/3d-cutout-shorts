@@ -173,4 +173,5 @@ The user: "before making any video you need to ask me hindi one or english one".
 - Write the answer in the Short's `approved.md`; script, title, voice, captions, signs and publish notes all follow it.
 - **Hindi: follow `guide/hindi.md`** (built 23 Dec 2026). It has not yet been used on a real Short.
 - **The Hindi script is always given in Devanagari, captions too, in easy everyday Hindi: never Sanskrit or complicated words** (user, 23 Dec 2026; this replaces the earlier Hinglish choice).
+- **The title stays in English** for Hindi Shorts too (user, 23 Dec 2026); only the script and captions are Devanagari.
 - **Indian units in Hindi scripts, never US ones** (user, 23 Dec 2026): लीटर not गैलन, पेट्रोल not गैस (for fuel), किलोमीटर not मील, मीटर not फ़ुट, किलो not पाउंड, डिग्री सेल्सियस. **Convert the number too** (3 लाख US gallons is about 11 लाख लीटर).

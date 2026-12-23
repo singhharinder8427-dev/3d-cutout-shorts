@@ -23,11 +23,11 @@ const HI = (arg('lang') || (fs.existsSync(langFile) ? fs.readFileSync(langFile, 
 const RX = HI ? {
   contrast: /नहीं.*बल्कि|—|–| - |क्यों|लेकिन|मगर|ताकि|बचाने|रोकने/, see: /असल में|दरअसल|देखो|देखिए/, seeName: '"असल में"',
   real: /सच में|सचमुच|\d|सौ|हज़ार|लाख|करोड़/, like: /(ऐसा|वैसा|बिल्कुल|मानो).*(जैसे|जैसा|जैसी)|की तरह/, likeName: '"ये ऐसा है जैसे …"',
-  number: /\d|सौ|हज़ार|लाख|करोड़|दुगना|दुगने|आधा|आधे|दर्जन/, title: /क्यों|कैसे|कौन|किसने|क्या|^(वो|वह|एक) .+ (जो|जिसने|जिसे|जिसका|जिसकी)( |$)/, titleName: '"… क्यों …" / "… कैसे …" / "वो … जो / जिसने …"',
+  number: /\d|सौ|हज़ार|लाख|करोड़|दुगना|दुगने|आधा|आधे|दर्जन/,
 } : {
   contrast: /\bnot\b[^.]*\bbut\b|—|–| - |\binstead\b|\bjust to\b|\bto stop\b|\bto save\b|\bwhy\b/i, see: /\byou see\b/i, seeName: '"You see"',
   real: /\breally\b|\bactually\b|\d|\bin \d{4}\b/i, like: /\bit'?s like\b|\bit is like\b|\bit'?s just like\b/i, likeName: '"It\'s like …"',
-  number: /\d|\b(hundred|thousand|million|billion|dozen|twice|half)\b/i, titleName: 'Why ___ / How ___ / The ___ That/Who ___',
+  number: /\d|\b(hundred|thousand|million|billion|dozen|twice|half)\b/i,
 };
 // heavy or Sanskrit words a viewer would not say aloud (user, 23 Dec 2026) -> the everyday word
 const HARD = Object.fromEntries('परंतु:लेकिन परन्तु:लेकिन किंतु:लेकिन किन्तु:लेकिन यद्यपि:हालाँकि अत्यंत:बहुत अत्यधिक:बहुत अधिक:ज़्यादा केवल:सिर्फ़ एवं:और तथा:और अथवा:या तत्पश्चात:फिर पश्चात:बाद वास्तव:असल आश्चर्य:हैरानी आश्चर्यचकित:हैरान अद्भुत:कमाल प्रयास:कोशिश सहायता:मदद प्रतीक्षा:इंतज़ार क्रोध:गुस्सा क्रोधित:गुस्सा भयभीत:डरा निर्णय:फ़ैसला प्रारंभ:शुरू आरंभ:शुरू समाप्त:ख़त्म आवश्यक:ज़रूरी कठिन:मुश्किल नेत्र:आँख वृक्ष:पेड़ गृह:घर मित्र:दोस्त शत्रु:दुश्मन पुस्तक:किताब उपयोग:इस्तेमाल व्यक्ति:आदमी वर्ष:साल चिकित्सक:डॉक्टर विमान:जहाज़ अग्नि:आग वायु:हवा प्रकाश:रोशनी ध्वनि:आवाज़ भूमि:ज़मीन आकाश:आसमान मृत्यु:मौत जीवित:ज़िंदा प्रतिदिन:रोज़ शीघ्र:जल्दी विश्वास:भरोसा स्थान:जगह दृश्य:नज़ारा ज्ञात:पता प्राप्त:मिला प्रश्न:सवाल उत्तर:जवाब विशाल:बड़ा'.normalize('NFC').split(' ').map((p) => p.split(':')));
@@ -52,7 +52,7 @@ const add = (level, rule, detail) => out.push({ level, rule, detail });
 // length
 const lo = MAX ? MAX * 0.75 : 55, hi = MAX ? MAX : 70, aim = MAX ? `under ${MAX} s (about ${Math.round(MAX * 0.75 * WPM / 60)}–${Math.round(MAX * 0.95 * WPM / 60)} words)` : HI ? '55–70 s' : '190–245 words, 55–70 s';
 if (HI) {
-  const latin = [...new Set((`${text} ${title}`.match(/[A-Za-z]+/g) || []))];
+  const latin = [...new Set((text.match(/[A-Za-z]+/g) || []))];
   if (latin.length) add('FAIL', 'letters', `write Hindi in Devanagari, English words too: ${latin.slice(0, 8).join(' ')}`); else add('PASS', 'letters', 'all Devanagari');
   const tokens = `${text} ${title}`.split(/[^\p{L}\p{M}]+/u);
   const us = [...new Set(tokens.filter((w) => Object.hasOwn(US_UNITS, w)))];
@@ -111,9 +111,9 @@ if (ex === 0) add('WARN', 'energy', 'no exclamation: the mockery or the "literal
 // title
 if (!title) add('WARN', 'title', 'no title.txt (write five titles, save the chosen one)');
 else {
-  const tw = words(title).length, pattern = HI ? RX.title.test(title) : /^(why|how)\b/i.test(title) || /^the\b.+\b(that|who|which)\b/i.test(title);
-  if (!pattern) add('WARN', 'title', `"${title}" is not a house pattern (${RX.titleName})`);
-  else if (tw < 4 || tw > (HI ? 9 : 8)) add('WARN', 'title', `"${title}" is ${tw} words (aim 4–${HI ? 9 : 8})`);
+  const tw = words(title).length, pattern = /^(why|how)\b/i.test(title) || /^the\b.+\b(that|who|which)\b/i.test(title);
+  if (!pattern) add('WARN', 'title', `"${title}" is not a house pattern (Why ___ / How ___ / The ___ That/Who ___)`);
+  else if (tw < 4 || tw > 8) add('WARN', 'title', `"${title}" is ${tw} words (aim 4–8)`);
   else add('PASS', 'title', `"${title}"`);
 }
 
