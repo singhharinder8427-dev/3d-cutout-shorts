@@ -263,3 +263,4 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 ## Sea hand feedback (23 Dec 2026)
 - **The user's words:** "Video is finished", said about the version with music and sound effects. No changes asked for and nothing singled out, so do not read more into it than that.
 - **Push next time:** a loop that really returns to frame 0, and more to see in dim underwater stretches.
+- **Praised, keep in every Short:** "awesome animations and details" (23 Dec 2026, on the finished film). The user asked for the video itself in the repository: `videos/airship-rope/final/`.

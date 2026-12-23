@@ -37,7 +37,7 @@ the grab, "He's alive!", flowers, the quay, the diploma. Rendered on the cloud (
 ## 3.0c The Short before it
 **"The Rope You Should Have Dropped"** (`videos/airship-rope/`, 23 Dec 2026): 49.8 s, 15 beats, you are Bud Cowart hanging from the airship Akron's rope (San Diego, 1932). One camera beside one rope; the ground falls away
 while the ship stays put; two real deaths told with drifting caps, nobody shown falling. Rendered on the cloud (about 17 min, 1,494 frames). Music and 51 sound effects added on request (`audio.json`), with the music hushed for the two deaths.
-- **The user's verdict:** "Video is finished" (23 Dec 2026). No changes asked for (the knot that appears in one frame was offered and left as it is), nothing singled out. Then, on the version with music and effects: "Sound is good".
+- **The user's verdict:** "Video is finished" (23 Dec 2026). No changes asked for (the knot that appears in one frame was offered and left as it is), nothing singled out. Then, on the version with music and effects: "Sound is good". Last words: "video is finished awesome animations and details". **Keep this method.** The finished film is in the repository at `videos/airship-rope/final/airship-rope.mp4` (the user asked).
 - **What was new:** the ship's frame (the world drops and slides instead of the camera climbing), 3D sleeves and fists on card people (`armSet`), rope poses, sailor cap and collar, back-of-head view, talking faces for lip sync.
 - **What is still soft:** the knot round his waist appears in one frame on "ties"; no heads in the hatch on "me", no blanket; a plain control-room wall passes near "May 11"; `qa.mjs verify` flags beat 10 (7 pixels, depends on draw order);
   the 3D arms look rounder than the flat bodies (ask what the user thinks).
