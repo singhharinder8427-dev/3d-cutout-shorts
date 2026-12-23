@@ -233,3 +233,5 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **A picture that comes back:** the living clasp and the stone clasp are one model in two materials with one framing.
 - **Kit additions, opt-in:** patterns `gown`, `lace`, `braid`; hair `updo`; hat `bonnet`; poses `linkR`, `linkL`, `heaveWalk`. The Pisa Short's locks still match.
 - **Board from stills:** take the newest file for each time; older frames with the same time stay in the folder.
+- **Render in parts** (`tools/render-parts.sh`): one long render of a big world ran out of memory at frame 994 and hung for the rest of its time limit. Six-second parts, each in a fresh browser, finished without trouble.
+- **Leaves and blossom:** `dissolve()` in `videos/clasped-graves/props.js` lets them go cluster by cluster; raising `alphaTest` leaves them whole and then drops them in one frame.

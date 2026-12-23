@@ -14,3 +14,5 @@
   Changed from the storyboard: three arcade pillars instead of four; the bored tourist is at his grave and the children at hers, so the boy who looks up stands on her side; no stray cane, ring barely visible;
   the coffin is carried at the waist; a headstone "1880" on his first grave; the masons' stones stand under linen sheets. Board made (out/board.jpg), awaiting approval (STOP 4), then ask: cloud or PC?
 - 23 Dec 2026, STOP 4: the user approved the picture board and chose the cloud for the video render. No sound asked for: voice only.
+- 23 Dec 2026: draft of the whole film checked in motion. Fixed: her palms reach the wall, the rose flies behind her head, the wedding hands are held 0.5 s, no smile in black, the CATHOLICS sign clear of her face, gateposts out of the
+  lens, no stone arm in view before "look up", leaves fall and return cluster by cluster, the 39.5 s turn slowed (238 degrees a second at most). All 15 beats pass and are locked again. Final render started on the cloud.
