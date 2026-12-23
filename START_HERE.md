@@ -130,7 +130,7 @@ Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon
 **"Why Farmers Paint Eyes on Cow Butts"** (`videos/cow-eyes/`): the animals (lions especially) looked like dummies; the first ~4 s felt static.
 
 ## 4. The latest rules (newest first; full text in `STANDING_ORDERS.md`)
-- **§14 Ask "Hindi or English?" before making any video:** the first question of every new Short, before ideas or a script. Never assume. Hindi: `guide/hindi.md` (Hinglish captions), not yet used on a real Short.
+- **§14 Ask "Hindi or English?" before making any video:** the first question of every new Short, before ideas or a script. Never assume. Hindi: `guide/hindi.md` (script and captions in Devanagari, easy everyday words, never Sanskrit), not yet used on a real Short.
 - **§13 Characters feel things:** everyone on screen, background people too, shouts, cries, laughs or panics for a reason. No one just stands and watches.
 - **§12 Finish every effect:** contact, reaction, aftermath. Water splashes, foams and runs off; fire is put out by someone and leaves smoke.
 - **§11 Sound engine:** music from a tension curve + sound effects on picture cues (`guide/audio.md`). First used on Iceland (22 Dec 2026); use only when the user asks.

@@ -22,7 +22,7 @@ export function captionLayer({ font = 'Montserrat' } = {}) {
     ctx.clearRect(0, 0, FW, BAND);
     if (!text) return;
     ctx.font = `${CAPTION.weight} ${CAPTION.size}px "${font}"`;
-    ctx.letterSpacing = `${CAPTION.tracking}px`;
+    ctx.letterSpacing = `${/[\u0900-\u097F]/.test(text) ? 0 : CAPTION.tracking}px`;     // tracking breaks the line joining Hindi letters
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     ctx.lineJoin = 'round'; ctx.miterLimit = 2;
     const x = FW / 2, y = BAND / 2 + 2;

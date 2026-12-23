@@ -1,4 +1,4 @@
-"""Match a Hindi voice take (heard in Devanagari) to a Hinglish script (English letters) by sound. Used by asr_words.py; see guide/hindi.md."""
+"""Match the words heard in a Hindi voice take to the Devanagari script by sound (numbers may be digits on either side). Used by asr_words.py; see guide/hindi.md."""
 import re, unicodedata
 
 CONS = {'क': 'k', 'ख': 'k', 'ग': 'g', 'घ': 'g', 'ङ': 'n', 'च': 'C', 'छ': 'C', 'ज': 'j', 'झ': 'j', 'ञ': 'n', 'ट': 't', 'ठ': 't', 'ड': 'd', 'ढ': 'd', 'ण': 'n', 'त': 't', 'थ': 't', 'द': 'd', 'ध': 'd', 'न': 'n',

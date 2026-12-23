@@ -1,27 +1,35 @@
-// Languages: what the captions, the word timer, the script check and the lip sync need to know about a language.
-// English is the default. A Hindi Short has `videos/<slug>/lang.txt` holding `hi`; its script.txt is Hinglish (Hindi in English
-// letters). tools/asr_words.py and tools/words.mjs then mark words.js (`WORDS.lang = 'hi'`), so scenes need no setting.
+// Languages: what the captions, the word timer and the lip sync need to know about a language.
+// English is the default. A Hindi Short has `videos/<slug>/lang.txt` holding `hi`; its script.txt is in Devanagari.
+// tools/asr_words.py and tools/words.mjs then mark words.js (`WORDS.lang = 'hi'`), so scenes need no setting.
 // No imports: Node tools load this file too. Guide: guide/hindi.md.
+const set = (s) => new Set(s.normalize('NFC').split(' '));
 
-/** Hinglish small words. Captions never leave these alone: postpositions and verb endings ride with the word before, the rest with the word after. */
+/** Hindi small words. Captions never leave these alone: postpositions and verb endings ride with the word before, the rest with the word after. */
 export const HI = {
-  back: new Set('ka ke ki ko se mein par pe ne tak hi bhi to na hai hain ho hoon tha thi the ji wala wali wale raha rahi rahe gaya gayi gaye diya di diye liya li liye'.split(' ')),
-  compound: new Set('neeche upar andar bahar paas saath liye baad pehle saamne peeche beech baare bina'.split(' ')),   // after ke / ki / se: "rocket ke neeche"
-  forward: new Set('ek ye yeh wo woh is us in un iska iski iske uska uski uske apna apni apne mera meri mere tera teri tere hamara hamari tumhara aapka har koi kisi jo jab aur ya lekin magar phir bas itna itni itne'.split(' ')),
+  back: set('का के की को से में पर पे ने तक ही भी तो ना है हैं हूँ हो था थी थे जी वाला वाली वाले रहा रही रहे गया गयी गई गए गये दिया दी दिए लिया ली लिए'),
+  compound: set('नीचे ऊपर अंदर बाहर पास साथ लिए बाद पहले सामने पीछे बीच बारे बिना'),   // after के / की / से: "रॉकेट के नीचे"
+  forward: set('एक ये यह वो वह उस इस उन इन इसका इसकी इसके उसका उसकी उसके अपना अपनी अपने मेरा मेरी मेरे तेरा तेरी तेरे हमारा हमारी तुम्हारा आपका हर कोई किसी जो जब और या लेकिन मगर फिर बस इतना इतनी इतने'),
 };
+const bare = (w) => String(w).normalize('NFC').replace(/[^\p{L}\p{M}\p{N}]/gu, '');
 
-/** Syllables of a word as it is said. lang 'hi' = Hinglish spelling: every vowel group counts, also a final e ("neeche" = 2). */
+/** Syllables of a word as it is said. lang 'hi' = a Devanagari word (or digits). */
 export function syllables(word, lang = 'en') {
   if (lang !== 'hi') return english(word);
-  const t = String(word).toLowerCase().replace(/[^a-z0-9]/g, ''), v = t.match(/aa|ai|au|ee|ei|oo|ou|[aeiou]/g) || [];
+  const t = bare(word).normalize('NFD');
   if (/^\d+$/.test(t)) return hindiNumber(+t);
-  return Math.max(1, v.length + (t.match(/\d+/g) || []).reduce((a, d) => a + hindiNumber(+d), 0));
+  // one unit per vowel: [true when it is the unwritten "a" after a consonant]
+  const u = [];
+  for (const m of t.matchAll(/([क-ह])़?(्|[ा-ौॅॉ])?|[अ-औऑऍ]/g)) if (m[2] !== '्') u.push(Boolean(m[1]) && !m[2]);
+  let n = u.length;
+  if (n > 1 && u[n - 1]) { n--; u.pop(); }                                  // the last "a" is silent: घर = ghar
+  for (let i = 1; i < u.length - 1; i++) if (u[i] && !u[i + 1]) { n--; i++; }   // and often one in the middle: करता = kar-taa
+  return Math.max(1, n);
 }
-function hindiNumber(x) {                        // teen = 1, pachaas = 2, teen sau = 2, teen lakh = 2
+function hindiNumber(x) {                        // तीन = 1, पचास = 2, तीन सौ = 2, तीन लाख = 2
   if (x < 11) return 1;
   if (x < 100) return x % 10 === 0 ? 2 : 2.5;
   for (const [n, s] of [[1e7, 2], [1e5, 1], [1e3, 2], [100, 1]]) if (x >= n) {
-    if (n === 1e3 && x >= 1100 && x < 2000) return hindiNumber(Math.floor(x / 100)) + 1 + (x % 100 ? hindiNumber(x % 100) : 0);   // 1945 = unnees sau paintalees
+    if (n === 1e3 && x >= 1100 && x < 2000) return hindiNumber(Math.floor(x / 100)) + 1 + (x % 100 ? hindiNumber(x % 100) : 0);   // 1945 = उन्नीस सौ पैंतालीस
     return hindiNumber(Math.floor(x / n)) + s + (x % n ? hindiNumber(x % n) : 0);
   }
   return 1;
@@ -57,14 +65,14 @@ export function lipKeys(words, a, b, { open = 'talk', shut = 'talkM', special = 
   return out;
 }
 
-/** Caption groups for Hinglish: at most 3 words and 16 letters, never across punctuation. `words`: [{ w, start, end }]. */
-export function hinglishGroups(words, { maxWords = 3, maxChars = 16 } = {}) {
-  const norm = (i) => words[i].w.toLowerCase().replace(/[^a-z0-9]/g, ''), ends = (i) => /[.,!?;:।—–][)"'”’]*$/.test(words[i].w);
+/** Caption groups for Hindi: at most 3 words and 16 characters, never across punctuation. `words`: [{ w, start, end }]. */
+export function hindiGroups(words, { maxWords = 3, maxChars = 16 } = {}) {
+  const norm = (i) => bare(words[i].w), ends = (i) => /[.,!?;:।—–][)"'”’]*$/.test(words[i].w);
   const len = (g) => g.map((k) => words[k].w).join(' ').length, dur = (i) => (words[i].end ?? words[i].start + 0.3) - words[i].start;
   const groups = []; let pending = [];
   words.forEach((x, i) => {
     const n = norm(i), prev = groups[groups.length - 1], tail = prev && prev[prev.length - 1];
-    const rides = (HI.back.has(n) && dur(i) < 0.45) || (HI.compound.has(n) && prev && ['ke', 'ki', 'se'].includes(norm(tail)));
+    const rides = (HI.back.has(n) && dur(i) < 0.45) || (HI.compound.has(n) && prev && ['के', 'की', 'से'].includes(norm(tail)));
     if (!pending.length && prev && rides && !ends(tail) && prev.length < maxWords && len([...prev, i]) <= maxChars) { prev.push(i); return; }
     let cur = [...pending, i];
     if (pending.length && len(cur) > maxChars) { groups.push(pending); pending = []; cur = [i]; }

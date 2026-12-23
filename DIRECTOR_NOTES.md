@@ -292,7 +292,7 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
   topics Indians relate to, for a Hindi-speaking audience. Channel name chosen: **Small Tales** (`brand/small-tales/`).
 - **Told the user:** write to them in English, not Devanagari; channel names in English or Hinglish.
 - **Logo chosen:** A, the open book with a "!".
-- **Captions:** Hinglish (23 Dec 2026, `guide/hindi.md`).
+- **Captions:** Devanagari (23 Dec 2026, `guide/hindi.md`).
 - **No tagline, no "true" claim** (user, 23 Dec 2026): Small Tales may tell invented stories. Never present an invented story
   as real (in title, script or description). The two-source rule still applies to anything stated as fact.
 - **Tagline:** "Stories, mystery & more." The user liked the three sample invented scripts' style and progression.
@@ -305,3 +305,4 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 ## Clasped graves feedback (23 Dec 2026)
 - **The user's words:** "Video is finished", about the version with music and sound effects. No changes asked for and nothing singled out, so do not read more into it than that.
 - **Push next time:** her palms pressing on the bricks; two camera turns (22 s, 39 s) a little calmer.
+- **The user, later the same day:** "for hindi script always give the script in devnagri you have to install the font anyway because the tts can read it more easily ... never use any sanskrit words ... always a word that is easily understandable to indian natives". This replaces Hinglish.

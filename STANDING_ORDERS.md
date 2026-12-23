@@ -171,4 +171,5 @@ The user: "before making any video you need to ask me hindi one or english one".
 - Skip the question only when the user already named the language for this video in this conversation.
 - The channels: Hindi is for **Small Tales** (`brand/small-tales/`), English for **Story Not Heard** (`brand/`). If a video seems to belong elsewhere, ask.
 - Write the answer in the Short's `approved.md`; script, title, voice, captions, signs and publish notes all follow it.
-- **Hindi: follow `guide/hindi.md`** (built 23 Dec 2026, captions in Hinglish, the user's choice). It has not yet been used on a real Short.
+- **Hindi: follow `guide/hindi.md`** (built 23 Dec 2026). It has not yet been used on a real Short.
+- **The Hindi script is always given in Devanagari, captions too, in easy everyday Hindi: never Sanskrit or complicated words** (user, 23 Dec 2026; this replaces the earlier Hinglish choice).

@@ -8,9 +8,8 @@ Reads vo.wav (or vo.mp3 / vo.m4a) and script.txt, transcribes the voice with wor
 script's words, and writes words.json and words.js with the script's spelling. Prints any place where the take and the
 script differ: fix script.txt (or the take) until it reports none.
 
-Hindi (videos/<slug>/lang.txt holds `hi`): script.txt is Hinglish; the take is heard in Devanagari with a larger model (large-v3-turbo, about 1.6 GB), in short
-pieces cut at its pauses (on a whole take the model can silently skip sentences),
-and matched by sound (tools/hindi.py). When script_voice.txt (the same words in Devanagari) is there, it is what the take is checked against.
+Hindi (videos/<slug>/lang.txt holds `hi`): script.txt is in Devanagari; the take is heard with a larger model (large-v3-turbo, about 1.6 GB), in short
+pieces cut at its pauses (on a whole take the model can silently skip sentences), and matched by sound (tools/hindi.py).
 """
 import json, os, re, subprocess, sys, difflib
 import numpy as np
@@ -42,20 +41,12 @@ for a, b in (pieces(audio) if LANG == 'hi' else [(0, len(audio))]):
         else: heard.append({'w': t, 'start': start, 'end': end})
 def hindi():
     import hindi as H
-    word = lambda t: re.search(r'[^\W_]', t)
-    lines = lambda f: [[t for t in l.split() if word(t)] for l in open(os.path.join(V, f), encoding='utf-8').read().splitlines() if l.strip()]
-    S, vf = lines('script.txt'), os.path.join(V, 'script_voice.txt'); script = [t for l in S for t in l]; say = script
-    if os.path.exists(vf):
-        D = lines('script_voice.txt')
-        for k in range(max(len(S), len(D))):
-            a, b = (S[k] if k < len(S) else []), (D[k] if k < len(D) else [])
-            if len(a) != len(b): sys.exit(f'line {k + 1}: script.txt has {len(a)} words, script_voice.txt has {len(b)}. They must match word for word (join a number read as several words with hyphens).\n  {" ".join(a)}\n  {" ".join(b)}')
-        say = [t for l in D for t in l]
-    out, diffs, last = [None] * len(script), [], 0.0
-    for i1, i2, j1, j2, c in H.align(say, [h['w'] for h in heard]):
+    script = [t for t in open(os.path.join(V, 'script.txt'), encoding='utf-8').read().split() if re.search(r'[^\W_]', t)]
+    out, diffs = [None] * len(script), []
+    for i1, i2, j1, j2, c in H.align(script, [h['w'] for h in heard]):
         if i1 == i2 or j1 == j2 or c > 0.42: diffs.append(f"script: {' '.join(script[i1:i2]) or '—'}  |  heard: {' '.join(h['w'] for h in heard[j1:j2]) or '—'}")
         if i1 == i2 or j1 == j2: continue
-        s0, e0 = heard[j1]['start'], heard[j2 - 1]['end']; w = [max(1, len(re.findall(r'[aeiou]+', t.lower()))) for t in script[i1:i2]]; at = 0
+        s0, e0 = heard[j1]['start'], heard[j2 - 1]['end']; w = [max(1, len(H.keys(t)[0])) for t in script[i1:i2]]; at = 0
         for k in range(i2 - i1): out[i1 + k] = (s0 + (e0 - s0) * at / sum(w), s0 + (e0 - s0) * (at + w[k]) / sum(w)); at += w[k]
     return script, out, diffs
 NUM = {'zero': '0', 'one': '1', 'two': '2', 'three': '3', 'four': '4', 'five': '5', 'six': '6', 'seven': '7', 'eight': '8', 'nine': '9', 'ten': '10'}

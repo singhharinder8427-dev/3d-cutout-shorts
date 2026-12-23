@@ -7,7 +7,7 @@ story or characters of any existing video.
 
 ## Step 0a: ask the language
 
-First ask **"Hindi or English?"** and wait for the answer ([Standing Orders §14](STANDING_ORDERS.md)). Then ask the route below; both questions may go in one message. **Hindi:** also follow [guide/hindi.md](guide/hindi.md) (`lang.txt`, Hinglish `script.txt`, Devanagari `script_voice.txt`, Hindi beats and timing).
+First ask **"Hindi or English?"** and wait for the answer ([Standing Orders §14](STANDING_ORDERS.md)). Then ask the route below; both questions may go in one message. **Hindi:** also follow [guide/hindi.md](guide/hindi.md) (`lang.txt`, Devanagari `script.txt` in easy everyday words, Hindi beats and timing).
 
 ## Step 0: ask which route
 

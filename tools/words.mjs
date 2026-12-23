@@ -20,7 +20,7 @@ const V = path.resolve(argv[0] || '');
 if (!fs.existsSync(V)) { console.error('usage: node tools/words.mjs videos/<slug> --align | --whisper file.json'); process.exit(1); }
 const FF = process.env.FFMPEG || [path.join(KIT, 'node_modules', 'ffmpeg-static', process.platform === 'win32' ? 'ffmpeg.exe' : 'ffmpeg')].find(fs.existsSync) || 'ffmpeg';
 
-const LANG = fs.existsSync(path.join(V, 'lang.txt')) ? fs.readFileSync(path.join(V, 'lang.txt'), 'utf8').trim().toLowerCase() : 'en';   // 'hi' = Hindi, script.txt in Hinglish
+const LANG = fs.existsSync(path.join(V, 'lang.txt')) ? fs.readFileSync(path.join(V, 'lang.txt'), 'utf8').trim().toLowerCase() : 'en';   // 'hi' = Hindi, script.txt in Devanagari
 const syl = (w) => syllables(w, LANG);
 
 function write(words) {
@@ -32,7 +32,7 @@ function write(words) {
 }
 
 if (arg('whisper')) {
-  if (LANG === 'hi') { console.error('a Hindi take is heard in Devanagari: use python3 tools/asr_words.py, which keeps the Hinglish spelling of script.txt'); process.exit(1); }
+  if (LANG === 'hi') { console.error('for a Hindi take use python3 tools/asr_words.py'); process.exit(1); }
   const j = JSON.parse(fs.readFileSync(arg('whisper'), 'utf8')), out = [];
   for (const seg of j.transcription) for (const t of seg.tokens) {
     if (t.text.startsWith('[_')) continue;
