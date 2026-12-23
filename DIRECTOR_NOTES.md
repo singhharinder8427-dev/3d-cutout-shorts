@@ -294,3 +294,4 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Open:** video voice and caption script (Devanagari needs a font in the kit; Hinglish does not).
 - **No tagline, no "true" claim** (user, 23 Dec 2026): Small Tales may tell invented stories. Never present an invented story
   as real (in title, script or description). The two-source rule still applies to anything stated as fact.
+- **Tagline:** "Stories, mystery & more." The user liked the three sample invented scripts' style and progression.

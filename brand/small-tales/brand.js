@@ -51,7 +51,8 @@ export function banner(kind = 'book') {
   const c = mk(2560, 1440), x = c.getContext('2d'); bg(x, '#1f9a86', '#0c3f4a', 2560, 1440, 760, 720); rays(x, 760, 720, 230, 2200, 22, 'rgba(255,230,140,.08)');
   for (const [X, Y, r] of [[240, 330, 46], [2300, 420, 60], [2130, 1090, 38], [380, 1120, 34], [1500, 280, 30]]) star(x, X, Y, r, CREAM);
   round(x, avatar(kind, 900), 540, 540, 360);
-  const w = words(x, 'SMALL ', 950, 782, 165, CREAM); words(x, 'TALES', 950 + w, 782, 165, GOLD);
+  const w = words(x, 'SMALL ', 950, 735, 165, CREAM); words(x, 'TALES', 950 + w, 735, 165, GOLD);
+  words(x, 'Stories, mystery & more.', 958, 850, 74, '#ffffff');
   return c;
 }
 export function watermark(kind = 'book') { const c = mk(150, 150); round(c.getContext('2d'), avatar(kind, 600), 0, 0, 150); return c; }
