@@ -11,3 +11,4 @@
   Not built from storyboard v1: the heads peering out of the hatch on "me" (13) and the blanket (14b); the coffee spill (10) is barely visible; no hats-off close-up of the crowd (5).
   Open: `qa.mjs verify` reports beat 10 as changed when earlier frames are drawn first (7 pixels of far ground at quarter size, t = 30.75; cause not found). Board made (out/board.jpg), awaiting approval (STOP 4), then ask: cloud or PC?
 - 23 Dec 2026, STOP 4: the user approved the picture board and asked for the full-quality video. Asked: cloud or PC? (waiting for the answer).
+- 23 Dec 2026: the user chose the cloud for the video render (standard blur, voice only). Render started.
