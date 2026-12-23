@@ -25,10 +25,10 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 
 ## 3. The last Short
 **"The Storm That Wouldn't Let You Fall"** (`videos/storm-fall/`, 23 Dec 2026): 54.2 s, 16 beats, the first **"you" story** (William Rankin, 1959), kept under 55 s as asked. One camera from a jet at the top of the sky
-down through a storm to a pine wood and a road. Rendered on the cloud (draft about 21 min, then final about 50 min). Voice only so far. It is on the branch `claude/gracious-meitner-ell30g`, not yet on `main`.
+down through a storm to a pine wood and a road. Rendered on the cloud (draft about 21 min, then final about 50 min). Music and 61 sound effects added on request (`audio.json`). It is on the branch `claude/gracious-meitner-ell30g`, not yet on `main`.
 - **The user's verdict:** not given yet. Ask, and record it here.
 - **What was new:** one pilot followed for the whole film, a parachute that opens, folds over him and catches in a tree, shader storm clouds, `--half` renders for quick motion checks.
-- **What is still soft:** the blue lightning sheet can look like a waterfall; he is small in a few wide shots; no sound yet.
+- **What is still soft:** the blue lightning sheet can look like a waterfall; he is small in a few wide shots; the sound was checked with numbers and speech recognition, not by ear.
 
 ## 3.0b The Short before it
 **"The Couple Who Beat a Graveyard Wall"** (`videos/clasped-graves/`, 23 Dec 2026): 59.2 s, 15 beats, the first **love story** (the Grave with the Hands, Roermond). One camera from a divided cemetery to a town square of
