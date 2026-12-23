@@ -26,7 +26,7 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 ## 3. The last Short
 **"The Storm That Wouldn't Let You Fall"** (`videos/storm-fall/`, 23 Dec 2026): 54.2 s, 16 beats, the first **"you" story** (William Rankin, 1959), kept under 55 s as asked. One camera from a jet at the top of the sky
 down through a storm to a pine wood and a road. Rendered on the cloud (draft about 21 min, then final about 50 min). Music and 61 sound effects added on request (`audio.json`). It is on the branch `claude/gracious-meitner-ell30g`, not yet on `main`.
-- **The user's verdict:** "Video is finished" (23 Dec 2026), with music and sound effects, no changes asked for.
+- **The user's verdict:** "Video is finished" (23 Dec 2026), with music and sound effects, no changes asked for. Later the same day: "a dangger mindblowing with the details all the scenes it feels alive", "our engine is very refined now". **Keep this whole method.**
 - **What was new:** one pilot followed for the whole film, a parachute that opens, folds over him and catches in a tree, shader storm clouds, `--half` renders for quick motion checks.
 - **What is still soft:** the blue lightning sheet can look like a waterfall; he is small in a few wide shots; the sound was checked with numbers and speech recognition, not by ear.
 

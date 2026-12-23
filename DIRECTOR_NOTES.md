@@ -249,3 +249,4 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 
 ## Storm fall feedback (23 Dec 2026)
 - **The user's words:** "Video is finished", about the version with music and sound effects. No changes asked for and nothing singled out, so do not read more into it than that.
+- **Added later the same day, the user:** "it is a dangger mindblowing with the details all the scenes it feels alive to see this kind of work our engine is very refined now". Praised: the details, every scene feeling alive. Keep for every Short.
