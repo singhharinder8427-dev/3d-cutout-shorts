@@ -10,3 +10,4 @@
 - 23 Dec 2026: built (props.js, places.js, scene.js, car.js, base.js). All 16 beats pass the numeric QA at 0.1 s steps; all 15 joins compared frame by frame. Board of 30 key moments made (out/board.jpg), awaiting approval (STOP 4), then ask: cloud or PC?
   Changed from the storyboard: his name strip reads YOU until frost covers it, then RANKIN under the mud. The dial and watch close-ups and the car shot (4 windows, INSERT in scene.js) are left out of the head-framing check on purpose.
   Not checked yet: the whole film in motion at full rate (needs a video render). Loop: same framing as frame 0, evening sky instead of blue.
+- 23 Dec 2026, STOP 4: the user approved the board and chose the cloud for the video render. No sound asked for: voice only. Draft (no blur) first, then the final.
