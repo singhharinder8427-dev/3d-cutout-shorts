@@ -24,7 +24,7 @@ If you cannot list them, you have not read the files: go back to step 1.
 The channel has **no mascot: never put a character in the branding.** Files, colours and the about text are in `brand/README.md`. Use this name in publish notes and end cards.
 
 ## 2c. In progress
-**"The Elevator That Fell 75 Floors"** (`videos/elevator-fall/`, 23 Dec 2026): 51.8 s, 13 beats, final video rendered on the cloud and delivered (voice only). **Verdict not given yet: ask.** See its `approved.md`.
+**"The Elevator That Fell 75 Floors"** (`videos/elevator-fall/`, 23 Dec 2026): 51.8 s, 13 beats, final video rendered on the cloud; music and effects added on request (`audio.json`). **Verdict not given yet: ask.** See its `approved.md`.
 
 ## 3. The last Short
 **"The Hand at the Bottom of the Sea"** (`videos/sea-hand/`, 23 Dec 2026): 50.3 s, 14 beats, Harrison Okene in the sunken tug. One camera: his eyes and hand for 20 s, then his face, up to the surface, in with the diver,
