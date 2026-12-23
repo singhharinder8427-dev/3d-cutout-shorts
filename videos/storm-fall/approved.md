@@ -11,3 +11,4 @@
   Changed from the storyboard: his name strip reads YOU until frost covers it, then RANKIN under the mud. The dial and watch close-ups and the car shot (4 windows, INSERT in scene.js) are left out of the head-framing check on purpose.
   Not checked yet: the whole film in motion at full rate (needs a video render). Loop: same framing as frame 0, evening sky instead of blue.
 - 23 Dec 2026, STOP 4: the user approved the board and chose the cloud for the video render. No sound asked for: voice only. Draft (no blur) first, then the final.
+- 23 Dec 2026: draft (no blur) checked in motion. One fault: a cloud covered him at 19.9-20.4 s and vanished in one frame; faded out under the haze instead (beat 6 re-checked and re-locked). Final render started on the cloud.
