@@ -14,3 +14,4 @@
 - 23 Dec 2026, STOP 4: the user approved the picture board and chose the cloud for the video render. No sound asked for: voice only.
 - 23 Dec 2026: draft checked in motion. Fixed: gloves and sleeve flame popping in at 6.7 s, the lens passing through a girder at 35.6 s, a blank ramp at 45 s, and a flame that depended on draw order. All 13 beats locked again.
 - 23 Dec 2026: final cloud render delivered (elevator-fall.mp4, 51.9 s, 1080x1920, 30 fps, voice only, -16.0 LUFS, no frame spikes). Still soft: about 0.3 s of nearly blank surface near 35.5 s and empty fog near 22.3 s. Waiting for the verdict.
+- 23 Dec 2026: the user asked for music and effects. audio.json (58 cues, score-style music, hushed for "You're safe", the frozen moment and her name); no picture re-render. Numbers all pass (-14.0 LUFS, voice 15.8 dB over the bed); speech recognition hears the script on the mix. Not checked by ear. Delivered as elevator-fall_sound.mp4, waiting for the verdict.

@@ -24,7 +24,7 @@ If you cannot list them, you have not read the files: go back to step 1.
 The channel has **no mascot: never put a character in the branding.** Files, colours and the about text are in `brand/README.md`. Use this name in publish notes and end cards.
 
 ## 2c. In progress
-**"The Elevator That Fell 75 Floors"** (`videos/elevator-fall/`, 23 Dec 2026): 51.8 s, 13 beats, final video rendered on the cloud and delivered (voice only). **Verdict not given yet: ask.** See its `approved.md`.
+**"The Elevator That Fell 75 Floors"** (`videos/elevator-fall/`, 23 Dec 2026): 51.8 s, 13 beats, final video rendered on the cloud; music and effects added on request (`audio.json`). **Verdict not given yet: ask.** See its `approved.md`.
 
 ## 3. The last Short
 **"The Storm That Wouldn't Let You Fall"** (`videos/storm-fall/`, 23 Dec 2026): 54.2 s, 16 beats, the first **"you" story** (William Rankin, 1959), kept under 55 s as asked. One camera from a jet at the top of the sky
