@@ -7,3 +7,6 @@
 - 23 Dec 2026: voice take received (take_original.wav, 52.2 s). Matches the script except "going to", spoken "gonna" (two recognisers agree): captions show "gonna", script.txt stays as approved.
   vo.wav 49.1 s, 12 pauses trimmed, no speed-up. words.json was hand-edited for "gonna" (165 words): re-running asr_words.py would undo it. Storyboard v1 written, camera route tested with numbers, awaiting approval (STOP 3). No sound asked for.
 - 23 Dec 2026, STOP 3: the user approved storyboard v1, including small test stills on the cloud. Next: build, QA by arithmetic, lock, picture board (STOP 4), then ask cloud or PC.
+- 23 Dec 2026: built (motion.js, props.js, scene.js). All 15 beats pass the numeric QA at 0.1 s steps and are locked; clasped-graves' locks still match after the kit additions (sailor cap and collar, rope poses, back-of-head view, talking faces).
+  Not built from storyboard v1: the heads peering out of the hatch on "me" (13) and the blanket (14b); the coffee spill (10) is barely visible; no hats-off close-up of the crowd (5).
+  Open: `qa.mjs verify` reports beat 10 as changed when earlier frames are drawn first (7 pixels of far ground at quarter size, t = 30.75; cause not found). Board made (out/board.jpg), awaiting approval (STOP 4), then ask: cloud or PC?

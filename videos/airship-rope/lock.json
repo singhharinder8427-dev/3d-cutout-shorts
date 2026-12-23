@@ -1,0 +1,230 @@
+{
+ "version": 1,
+ "beats": {
+  "1": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    1.18,
+    2.59,
+    4
+   ],
+   "frames": [
+    "0cf8132b43f00029",
+    "4194d6d4fd9a50df",
+    "369847371e9eaada"
+   ],
+   "srcHash": "62c9c2cf6146d141",
+   "sharedHash": "0b3be40ca3a47311"
+  },
+  "2": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    5.16,
+    5.71,
+    6.26
+   ],
+   "frames": [
+    "2155dcc8c7bcc3e7",
+    "1d5cd58bd4a74cc2",
+    "e4fc5faed15a45b0"
+   ],
+   "srcHash": "bfb3fde9e078c27e",
+   "sharedHash": "0b3be40ca3a47311"
+  },
+  "3": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    7.27,
+    8.15,
+    9.02
+   ],
+   "frames": [
+    "c1f23c6f5bf6929e",
+    "61a2cd9ada99f20d",
+    "210ffa93a22e94c0"
+   ],
+   "srcHash": "83fb60f065abc980",
+   "sharedHash": "0b3be40ca3a47311"
+  },
+  "4": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    10.43,
+    11.58,
+    12.74
+   ],
+   "frames": [
+    "4637a2fe24d1da11",
+    "346d0de90a654532",
+    "19e3accc695537b9"
+   ],
+   "srcHash": "6e888d90d04cccb4",
+   "sharedHash": "0b3be40ca3a47311"
+  },
+  "5": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    14.06,
+    14.95,
+    15.84
+   ],
+   "frames": [
+    "a8f301361383d462",
+    "37079d3e2388e09c",
+    "4dbb446769d9156f"
+   ],
+   "srcHash": "3d9b4b8217369c09",
+   "sharedHash": "0b3be40ca3a47311"
+  },
+  "6": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    16.58,
+    16.94,
+    17.3
+   ],
+   "frames": [
+    "d40e0ec71cbbc5aa",
+    "49fdd80d19e0060b",
+    "5d90279afb578a4f"
+   ],
+   "srcHash": "42856661d2b4b45c",
+   "sharedHash": "0b3be40ca3a47311"
+  },
+  "7": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    18.27,
+    19.21,
+    20.15
+   ],
+   "frames": [
+    "1de542b83e1b2ec3",
+    "97c85cb8d0376c66",
+    "f5f58787b04b3d11"
+   ],
+   "srcHash": "97b6b9e2dc3e1ad4",
+   "sharedHash": "0b3be40ca3a47311"
+  },
+  "8": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    21.63,
+    22.83,
+    24.04
+   ],
+   "frames": [
+    "a7dfef8e45795a69",
+    "53682e7f6f517027",
+    "5ec7513ade6c00f8"
+   ],
+   "srcHash": "3ae0b3518ee356e5",
+   "sharedHash": "0b3be40ca3a47311"
+  },
+  "9": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    25.23,
+    25.93,
+    26.63
+   ],
+   "frames": [
+    "e8319563e3ff1d19",
+    "8b7611a7a2e31471",
+    "031a4ea4034db738"
+   ],
+   "srcHash": "abfb6f62432705b5",
+   "sharedHash": "0b3be40ca3a47311"
+  },
+  "10": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    28.09,
+    29.42,
+    30.75
+   ],
+   "frames": [
+    "65db1be183331bfc",
+    "5379f7ff076a62fe",
+    "eab6c70adaa8bdc9"
+   ],
+   "srcHash": "c0af39575a7e081d",
+   "sharedHash": "0b3be40ca3a47311"
+  },
+  "11": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    32.71,
+    34.26,
+    35.81
+   ],
+   "frames": [
+    "20a8f9a8384583df",
+    "113513083997b05e",
+    "0ff46a7b1bbecc8f"
+   ],
+   "srcHash": "0bf4e24a39c709e8",
+   "sharedHash": "0b3be40ca3a47311"
+  },
+  "12": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    37.09,
+    37.7,
+    38.31
+   ],
+   "frames": [
+    "b1e546cbb7a8fb39",
+    "c2e61f6ac82c8a09",
+    "357ddad9be741927"
+   ],
+   "srcHash": "373b482a137fe044",
+   "sharedHash": "0b3be40ca3a47311"
+  },
+  "13": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    39.24,
+    39.99,
+    40.74
+   ],
+   "frames": [
+    "cf2ca3e7436f6f42",
+    "175fd3dccfa3e75d",
+    "8bf58cbebd2e46a7"
+   ],
+   "srcHash": "5102f09b953d0343",
+   "sharedHash": "0b3be40ca3a47311"
+  },
+  "14": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    42.15,
+    43.4,
+    44.64
+   ],
+   "frames": [
+    "bc18c92dac6ee875",
+    "2b58a71d9202bd07",
+    "499c7538416d9d56"
+   ],
+   "srcHash": "66e90e56ea195383",
+   "sharedHash": "0b3be40ca3a47311"
+  },
+  "15": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    46.39,
+    47.76,
+    49.12
+   ],
+   "frames": [
+    "2df103ce4f15d16e",
+    "e3b2fe53a2dd7010",
+    "f4be046476cf7fdf"
+   ],
+   "srcHash": "dc908249d0bc0f9a",
+   "sharedHash": "0b3be40ca3a47311"
+  }
+ }
+}
