@@ -173,7 +173,9 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Two chats, one kit:** the Crossroads chat built `cry` and `scream` on the same day. Fetch `main` before changing `kit/`, and keep the version a locked Short uses.
 
 ## Empty crossroads feedback (22 Dec 2026)
-- **The user:** "Finished as it is", said about the version with music and sound effects. No changes asked for, nothing singled out.
+- **The user:** "Finished as it is", said about the version with music and sound effects. No changes asked for.
+- **Later, in the user's words:** "mindblowing animation the detailing the character the expressions everything on point i loved the camera movements and all of the things that are present in this".
+- **Praised by name:** the animation, the detailing, the characters, the expressions, the camera movements.
 
 ## Jet tank feedback (22 Dec 2026)
 - **The user's words:** "Video is finished". No changes asked for and nothing singled out, so do not read more into it than that.
