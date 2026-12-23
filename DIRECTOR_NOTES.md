@@ -321,3 +321,7 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **The user changes lines while making the take, on purpose.** "Take this audio as the final audio": correct the script to the take at once; do not report the differences as faults. Their own take says तुम, so "no tags like you" meant labels on screen.
 - **Hindi speech recognition needs care:** pieces of up to 22 s made it skip eight words on an older test voice, and the edge of a piece made up words. `tools/asr_words.py` now cuts at real pauses, re-hears stretched words and doubtful places, and keeps what it heard.
 - **Horror storyboard idea to reuse:** a ladder of glimpses (cloth, fingers, shape, face), seen by the viewer and not by the person; one gesture that means something harmless first and terrible later (one raised finger).
+
+## Hands (user, 23 Dec 2026, during the milk packet build)
+- I had built skin-coloured 3D hands with sleeves for first person and for close contact, then pouches covered them. The user stopped the render. Rule: Standing Order 15.
+  Kit for this look: `hand()`, `mitt()` and `pose(..., shoulder, bend)` in `videos/milk-packet/things.js`.

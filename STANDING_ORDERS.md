@@ -175,3 +175,10 @@ The user: "before making any video you need to ask me hindi one or english one".
 - **The Hindi script is always given in Devanagari, captions too, in easy everyday Hindi: never Sanskrit or complicated words** (user, 23 Dec 2026; this replaces the earlier Hinglish choice).
 - **The title stays in English** for Hindi Shorts too (user, 23 Dec 2026); only the script and captions are Devanagari.
 - **Indian units in Hindi scripts, never US ones** (user, 23 Dec 2026): लीटर not गैलन, पेट्रोल not गैस (for fuel), किलोमीटर not मील, मीटर not फ़ुट, किलो not पाउंड, डिग्री सेल्सियस. **Convert the number too** (3 लाख US gallons is about 11 लाख लीटर).
+
+## 15. Hands: the character's own design, and always seen (user, 23 Dec 2026)
+"Keep in mind what is the design of hands of our character. Sometimes you build the hand and then make it invisible: don't do this."
+- A person's hand is the one on their card: a thin black line arm, a round black hand, short black line fingers. **No skin-coloured hands, gloves or sleeves** on people, not even in first person.
+  A ghost or creature may have its own designed hands.
+- An arm always reaches the shoulder it belongs to. A hand never appears, vanishes or goes missing while its owner is in the picture.
+- Every held thing has the hand **in front of it**, fingers visible. An arm that a big prop would cover bends out to the side. Check held props in stills before showing anything.
