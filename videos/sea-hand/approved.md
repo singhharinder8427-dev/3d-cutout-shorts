@@ -11,3 +11,4 @@
 - 23 Dec 2026: built (props.js, scene.js, base.js). All 14 beats pass the numeric QA at 0.1 s steps and are locked (lock.json). Stills only: no video rendered. Board made (out/board.jpg), awaiting approval (STOP 4), then ask: cloud or PC?
   Differences from storyboard v1: the loop does not turn the handshake into the door handle (the film ends on the handshake); no tide marks on the crates; the last scenes are on a quay, not a pontoon; one crane man, captain and deck hand mourn, without caps off.
   Not yet checked: motion (no draft video), so turns, pops inside a beat and lip sync have only been checked on stills and numbers.
+- 23 Dec 2026, STOP 4: the user approved the picture board and chose the cloud for the video render. No sound asked for: voice only.
