@@ -55,7 +55,7 @@ export function bulb(T) { const v = byHour({ dawn: 1 })(T); if (T < EV.eyes || T
 export const AT = {
   you: [[0, ...YOU0], [W(37) - 0.5, ...YOU0], [W(41) + 0.1, ...YOU2, 'go'], [W(60), 1.72, -1.86], [EV.gap1, 1.66, -1.93], [W(82) - 0.12, 1.66, -1.93], [W(83) + 0.05, 1.3, -2.12, 'go'], [W(84), -0.58, -0.6], [EV.click + 0.35, 1.02, -5.4], [EV.fly - 0.1, 0.0, -0.6], [W(115) + 0.2, 0.0, -0.6], [W(117) + 0.18, ...YOU0, 'go'], [W(136) - 0.02, ...YOU0], [EV.stare1, 0.8, 1.0, 'go'], [W(138) + 0.1, 0.38, 0.72, 'go'], [W(148) + 0.1, 0.38, 0.72], [W(150) + 0.2, ...YOU0, 'go'], [END, ...YOU0]],
   milk: [[0, ...MILK0], [EV.leave0, ...MILK0], [EV.leave1, 1.75, 3.0, 'go'], [W(30), 4.2, 3.0, 'go'], [W(58) + 0.1, 17, 3.0, 'go'], [W(62), 24, 3.0, 'go'], [EV.bell2, ...MILK0], [END, ...MILK0]],
-  she: [[0, 1.27, -0.34], [EV.stare1 + 0.3, 0.16, -0.32], [EV.eyes, 0.33, -0.32], [EV.finger, 0.34, 0.42, 'go'], [EV.lunge, 0.26, 0.5, 'go'], [EV.spin, 0.06, 1.55, 'go'], [END, 1.27, -0.34]],
+  she: [[0, 1.27, -0.34], [EV.stare1 + 0.3, 0.16, -0.32], [EV.eyes, 0.4, -0.32], [EV.finger, 0.43, 0.42, 'go'], [EV.lunge, 0.3, 0.5, 'go'], [EV.spin, 0.06, 1.55, 'go'], [END, 1.27, -0.34]],
 };
 export function whereAt(who, T) { const a = AT[who]; let i = 0; while (i + 1 < a.length && a[i + 1][0] <= T) i++; const p = a[i], n = a[i + 1]; if (!(n && n[3])) return { x: p[1], z: p[2], step: null, u: 0 }; const u = (T - p[0]) / (n[0] - p[0]), d = Math.hypot(n[1] - p[1], n[2] - p[2]); return { x: lerp(p[1], n[1], u), z: lerp(p[2], n[2], u), step: 1, u, d, speed: d / (n[0] - p[0]), left: n[1] < p[1] }; }
 
@@ -63,7 +63,7 @@ export function whereAt(who, T) { const a = AT[who]; let i = 0; while (i + 1 < a
 export const HIDE = { you: [[0, EV.off], [W(60) - 0.75, W(66)], [EV.shut1 + 0.32, EV.gap1 + 0.05], [WE(110) + 0.1, W(115) + 0.2], [EV.spin + 0.12, 99]], milk: [[W(63), EV.bell2]], she: [[0, W(128)], [EV.stare1, EV.eyes - 0.02], [EV.spin + 0.12, 99]] };
 /** Times when the lens only passes a person, or hides them on purpose (the QA does not judge their framing or brightness then). */
 export const PASSING = {
-  milk: [[WE(21) - 0.05, W(26) + 0.1]],                                                     // he wipes the picture to reveal you
+  milk: [[0.3, 0.9], [1.75, 2.1], [WE(21) - 0.05, W(26) + 0.1]],                                                     // he wipes the picture to reveal you
   you: [[W(46) - 0.9, W(55) + 0.2], [EV.shut1 - 0.05, EV.shut1 + 0.45], [EV.open2 - 0.05, EV.open2 + 0.4], [W(83), W(86) + 0.65], [W(136) - 0.05, EV.stare1 + 0.55], [EV.face - 0.1, EV.spin + 0.2]],
   she: [[W(128), EV.stare1 + 0.05], [EV.eyes - 0.05, W(158) + 0.45], [W(136) - 0.05, EV.stare1 + 0.55], [EV.lunge, EV.spin + 0.2]],   // a dark shape first, on purpose
 };
