@@ -241,3 +241,8 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **The user noticed** that many similar viral videos put the viewer inside the story ("you do this, you fall") and asked for ideas in that style.
 - **Our version:** true stories only, told to "you", with the real person named near the end. First one: `videos/storm-fall/`.
 - **Ideas not used yet:** elevator fall (Betty Lou Oliver), airship rope (Bud Cowart), fall without a parachute (Nicholas Alkemade), air pocket in a sunken tug (Harrison Okene), whale's mouth (Michael Packard), quicksand.
+
+## Storm fall build notes (23 Dec 2026)
+- **A draft without blur found what 16 passing beats and frame pairs did not:** a cloud billow drawn over the pilot for half a second, then gone in one frame. Fade big translucent scenery out under haze; never switch it off with a visibility flag.
+- **`render-sw.mjs --half`** draws 540x960 stills, about three times faster: use it for motion strips. Numeric QA in four jobs side by side takes about 75 s.
+- **A falling or flying character:** one film-time position for the chest, camera keys relative to it (`he(T)` in `videos/storm-fall/scene.js`).

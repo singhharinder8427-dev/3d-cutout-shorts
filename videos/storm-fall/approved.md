@@ -12,3 +12,4 @@
   Not checked yet: the whole film in motion at full rate (needs a video render). Loop: same framing as frame 0, evening sky instead of blue.
 - 23 Dec 2026, STOP 4: the user approved the board and chose the cloud for the video render. No sound asked for: voice only. Draft (no blur) first, then the final.
 - 23 Dec 2026: draft (no blur) checked in motion. One fault: a cloud covered him at 19.9-20.4 s and vanished in one frame; faded out under the haze instead (beat 6 re-checked and re-locked). Final render started on the cloud.
+- 23 Dec 2026: final render checked (1,626 frames, parts join cleanly, no black or frozen stretches, voice -16.4 LUFS, peak -1.6 dB). storm-fall.mp4 sent to the user. Waiting for the verdict.
