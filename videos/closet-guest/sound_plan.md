@@ -6,16 +6,17 @@ Music: one low drone that grows with the tension, a heartbeat from line 6, the m
 
 | Line | Moment | Sound | Picture detail for the storyboard |
 |---|---|---|---|
-| 1 | evening, dishes washed | key, door, clock (**same sounds under line 11, so the loop joins**) | evening light; clean plates drying |
-| 2 | clean room, food gone | fridge hum, drip | swept floor, empty shelf; the closet behind, unremarked |
-| 3 | the friend laughs | laugh, cut dead | friend on a phone call |
-| 4 | counting, wet bathroom | ticks, drip | a hand counts; wet footprint fading |
-| 5 | months, camera, leaving | click, door slam | calendar pages; red dot; **after the door shuts the closet door slides a finger's width** |
-| 6 | two in the afternoon | phone buzz, sting_dark, heartbeat starts | grainy bent figure at the sink, face not seen |
-| 7 | police, all locked | footsteps, ratchet | torch on latches |
+| 1 | evening, dishes washed | key, door creak, drip (**same sounds under line 12, so the loop joins**) | front door in evening light, then clean plates still dripping |
+| 2 | clean floor, food gone | fridge hum, downer | shining floor, empty shelf; the closet behind, unremarked |
+| 3 | the friend laughs | laugh, cut dead | friend at work or on the phone |
+| 4 | counting | ticks, one low note | a hand counts rotis; evening, one short |
+| 5 | months, camera, leaving | clock, click, door slam | calendar pages; red dot; **the front door shuts and the closet door slides open a finger's width** |
+| 6 | the picture | phone buzz, sting_dark, heartbeat starts | midday at work; grainy bent figure, face not seen |
+| 7 | police, all locked | footsteps, ratchet | hands on latches, torch |
 | 8 | one closet left | heartbeat faster, riser | the closet fills the frame |
 | 9 | the woman | wood_scrape, hit + gasp | torch on frightened eyes, not a monster |
-| 10 | the true fact | drone falls away | she is small and tired; Japan on screen |
-| 11 | "and it all starts" | key in the door | the lens is back at the front door in evening light, frame 0's framing |
+| 10 | her day | the sounds of lines 1-4 again, quick and soft | same rooms, now with her in them: out, eats, washes, hides |
+| 11 | the true fact | drone falls away | she is small and tired; Japan outside the window |
+| 12 | "and it all starts, when" | key in the lock | back at the front door in evening light, frame 0's framing |
 
 **Loop:** the last picture and sound run straight into the first; no end card, no fade, no held last frame.
