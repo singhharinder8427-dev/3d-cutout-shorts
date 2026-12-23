@@ -10,3 +10,6 @@
 - 22 Dec 2026: the user said "Leave that line": line 16 is dropped, the film ends on "they still haven't let go". script.txt has 15 lines, 175 words (full version: script_16_lines_full.txt).
   vo.wav 58.5 s, no speed-up, film 59.2 s. Storyboard v1 written, camera route tested with numbers, awaiting approval (STOP 3). No sound asked for.
 - 22 Dec 2026, STOP 3: the user approved storyboard v1, including small test stills on the cloud.
+- 23 Dec 2026: built (props.js, scene.js, base.js). All 15 beats pass the numeric QA at 0.1 s steps and are locked. New check: `pops()` in scene.js lists every person who appears, vanishes or jumps inside the picture (now none).
+  Changed from the storyboard: three arcade pillars instead of four; the bored tourist is at his grave and the children at hers, so the boy who looks up stands on her side; no stray cane, ring barely visible;
+  the coffin is carried at the waist; a headstone "1880" on his first grave; the masons' stones stand under linen sheets. Board made (out/board.jpg), awaiting approval (STOP 4), then ask: cloud or PC?

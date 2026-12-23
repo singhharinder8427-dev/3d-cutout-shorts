@@ -225,3 +225,11 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **The user asked for** Shorts like an Instagram reel about Winston Howes' heart-shaped meadow (about 35 lakh views): true stories of love between husband and wife, under 60 seconds.
 - **Approved script style for these** (`videos/clasped-graves/script.txt`): a mystery object in line 1, quiet telling, the reveal near the end. The user dropped the closing question. No mocker or running gag.
 - **Ideas not used yet**, from the same list: guitar forest (Argentina), rotating house (Bosnia), blind wife's flower garden (Japan), stranger in her old photo (China), the tsunami diver (Japan), Stan's lost voicemail (England), 39 roses (Auschwitz).
+
+## Clasped graves build notes (23 Dec 2026)
+- **One smooth camera curve for the whole film** (`CURVE` in `videos/clasped-graves/scene.js`: monotone cubic through position, heading, tilt and lens): no stop at every key, no overshoot, no joins to match. 15 of 15 beats passed within a day.
+- **Pops by arithmetic:** `pops()` checks every appearance, exit and place change against the camera's view and fails the beat. Use it in every Short.
+- **Ageing without a cut:** a walk behind pillars; each person changes when their own head is behind the stone (`passT`, computed from the camera).
+- **A picture that comes back:** the living clasp and the stone clasp are one model in two materials with one framing.
+- **Kit additions, opt-in:** patterns `gown`, `lace`, `braid`; hair `updo`; hat `bonnet`; poses `linkR`, `linkL`, `heaveWalk`. The Pisa Short's locks still match.
+- **Board from stills:** take the newest file for each time; older frames with the same time stay in the folder.
