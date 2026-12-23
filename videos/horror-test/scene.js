@@ -1,4 +1,4 @@
-// Horror style test (23 Dec 2026): four still set-ups in one dark room. Not a Short. `--stills 0.5,1.5,2.5,3.5`
+// Horror style test (23 Dec 2026): seven still set-ups in one dark room. Not a Short. `--stills 0.5,1.5,2.5,3.5,4.5,5.5,6.5`
 import { Card, film, World } from 'cutout';
 import * as THREE from 'three';
 import { flicker, GHOSTS, horrorLight, vignette } from '/kit/horror.js';
@@ -51,4 +51,18 @@ export default film({ words: [], shots: [
     const w = room([-0.8, 2.2, 0.2]);
     card(w, { ...GHOSTS.sari, id: 'ht-close' }, [0, 0, 0], 'ghostReach', 'ghostGrin', { turn: 0, headTilt: 0.24 }, { under: true, level: 1, tint: '#d4e4da', side: 0.12 });
     return shoot(w, [0, 1.17, 1.22], [0.01, 1.3, 0], 44, 1.22, 0.98); } },
+  { from: 4, to: 5, build() {                     // the person: the scream, close
+    const w = room([-0.8, 2.2, 0.6]);
+    card(w, VIC, [0, 0, 0], 'cheeks', 'shriek', { turn: 0.1, fear: 2 }, { level: 1, tint: '#f1e2dc', side: -0.5 });
+    return shoot(w, [0, 1.3, 2.0], [0, 1.28, 0], 40, 2.0); } },
+  { from: 5, to: 6, size: 'wide', build() {       // thrown back, hands up, she comes on
+    const w = room([-0.6, 2.35, 0.9]);
+    const v = card(w, VIC, [-0.04, 0, 0.9], 'shield', 'horror', { turn: 0.5, fear: 2 }, { level: 0.98, tint: '#f1e2dc', side: 0.6 }); v.motion.lean = 0.14;
+    card(w, GHOSTS.sari, [0.76, 0, -0.5], 'ghostReach', 'ghostMaw', { turn: -0.3, veil: 0, headTilt: -0.28 }, { under: true, level: 0.75, tint: '#c4d8d0' }, 1.2);
+    return shoot(w, [0, 1.25, 3.4], [0.03, 1.1, 0], 44, 2.6); } },
+  { from: 6, to: 7, build() {                     // she is right beside them, and they cannot turn their head
+    const w = room([-0.9, 2.3, 0.9]);
+    card(w, VIC, [-0.11, 0, 0.55], 'stunned', 'glance', { turn: 0.45, fear: 2 }, { level: 0.95, tint: '#f1e2dc', side: -0.5 });
+    card(w, GHOSTS.sari, [0.54, 0.12, 0.05], 'deadHang', 'ghostGrin', { turn: -0.4, headTilt: -0.4 }, { under: true, level: 0.8, tint: '#c4d8d0', side: -0.2 }, 1.08);
+    return shoot(w, [0.04, 1.36, 3.4], [0.1, 1.2, 0], 40, 2.9); } },
 ] });

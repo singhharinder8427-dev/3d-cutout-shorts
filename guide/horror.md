@@ -55,7 +55,8 @@ A horror scene imports `'/kit/horror.js'`; ordinary Shorts never load it. Exampl
 | Ghost looks | `GHOSTS.sari` (white gown), `GHOSTS.churail` (feet turned backwards), `GHOSTS.pale` (almost normal). Give each changed look its own `id`. `headShape: gaunt` + `ghost.rot` = starved face, veins, cracks |
 | Ghost faces | `ghost`, `ghostGrin`, `ghostMaw` (jaw hanging), `ghostStare` (stitched mouth) |
 | Ghost poses and marks | `deadHang`, `ghostReach`, `broken`; `marks.veil` 0 face clear, 1 one eye, 2 covered; `marks.headTilt` (about ±0.4); `marks.legs: 'turned'` |
-| The person | faces `terror`, `frozen`, `sideEye`, `terrorScream`; `marks.fear: 1` (cold face, shivers), `sweat`; poses `hush`, `cower`, `clutch`, `stunned` |
+| The person, turned right up (use these) | faces `dread` (just understood), `horror` (clenched teeth), `shriek`, `sobbing`, `breathless` (no sound), `glance` (it is beside them); `marks.fear: 2` (drained face, hair on end, drops); big hands: poses `mouthed`, `shield`, `cheeks`; knees knock. Build it up over a film: dread, then breathless or glance, then shriek once |
+| The person, milder | faces `terror`, `frozen`, `sideEye`, `terrorScream`; `marks.fear: 1` (cold face, shivers), `sweat`; poses `hush`, `cower`, `clutch`, `stunned` |
 | Staging that frightens | **peek** round a door or almirah with fingers over its edge; **hang** from the ceiling (`marks.hang: 1`, `card.motion.lean = Math.PI`, feet at about 3 m); **tower** over the person (`card.group.scale` 1.1-1.2); **in your face** (lens 1.2 m away, under-lit). All four are in the test scene |
 | Over time | `jerk(t)` (holds, then snaps), `tremble(t)`, `flicker(t)` |
 | Light and lens | `horrorLight(card, { under, level, tint, side })` (under = lit from below the chin), `vignette(world)` |

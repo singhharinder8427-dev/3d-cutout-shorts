@@ -184,9 +184,86 @@ EXTRA.over.push((ctx, cfg, marks, pose, emit) => {
 
 EXTRA.over.push((ctx, cfg, marks) => {          // marks.fear: the blood has left their face, and they shake
   if (!marks.fear) return;
-  ctx.save(); headPath(ctx); ctx.clip(); ctx.beginPath(); for (let i = 0; i < 11; i++) { const x = CX - R * 0.72 + i * R * 0.144; ctx.moveTo(x, CY - R * 0.66); ctx.lineTo(x, CY - R * (0.36 - 0.1 * rnd(i))); } stroke(ctx, 6, 'rgba(70,80,190,0.75)'); ctx.restore();
+  ctx.save(); headPath(ctx); ctx.clip(); ctx.beginPath(); for (let i = 0; i < 11; i++) { const x = CX - R * 0.72 + i * R * 0.144; ctx.moveTo(x, CY - R * 0.72); ctx.lineTo(x, CY - R * (0.5 - 0.08 * rnd(i))); } stroke(ctx, 6, 'rgba(70,80,190,0.75)'); ctx.restore();
   ctx.beginPath(); for (const s of [-1, 1]) for (let i = 0; i < 3; i++) { const x = CX + s * (R * 1.12 + i * 9), y = CY + R * (0.1 + i * 0.34); ctx.moveTo(x, y - 22); ctx.quadraticCurveTo(x + s * 14, y, x, y + 22); } stroke(ctx, 5);
 });
+
+// ---------------------------------------------------------------- the frightened person, turned right up (user, 23 Dec 2026)
+Object.assign(EXPRESSIONS, {
+  dread: { eyes: 'bulge', brow: [-0.95, 10], mouth: 'dread', noNose: false },        // they have just understood
+  horror: { eyes: 'bulge', brow: [-1.1, 8], mouth: 'clench' },                     // teeth clenched, shaking
+  shriek: { eyes: 'burst', brow: [-0.95, 16], mouth: 'shriek' },                      // the scream
+  sobbing: { eyes: 'wet', brow: [-1.2, 6], mouth: 'sobscream', flush: 0.3 },       // crying and screaming
+  breathless: { eyes: 'blank', brow: [-0.75, 18], mouth: 'gasp' },                    // the blood has gone, not a sound comes out
+  glance: { eyes: 'corner', brow: [-1.05, 8], mouth: 'clench' },                     // it is right beside them
+});
+const EYE_DROP = R * 0.08;                             // the big eyes sit a little low, so the raised brows show under the hair
+const wrinkles = (ctx, ex, ey) => { for (const s of [-1, 1]) { ctx.beginPath(); ctx.moveTo(ex + s * R * 0.14, ey + R * 0.27); ctx.quadraticCurveTo(ex + s * R * 0.34, ey + R * 0.4, ex + s * R * 0.55, ey + R * 0.22); stroke(ctx, 5, 'rgba(90,40,90,0.65)'); } };     // dark bags
+const eyeball = (ctx, x, y, rx, ry, px, py, pr, veins, seed) => {
+  ell(ctx, x, y, rx, ry, '#fff');
+  if (veins) { ctx.save(); ctx.beginPath(); ctx.ellipse(x, y, rx, ry, 0, 0, TAU); ctx.clip(); for (let i = 0; i < 7; i++) { const a = rnd(seed + i) * TAU; ctx.beginPath(); ctx.moveTo(x + Math.cos(a) * rx, y + Math.sin(a) * ry); ctx.lineTo(x + Math.cos(a + 0.2) * rx * 0.72, y + Math.sin(a + 0.2) * ry * 0.72); ctx.lineTo(x + Math.cos(a - 0.05) * rx * 0.52, y + Math.sin(a - 0.05) * ry * 0.52); stroke(ctx, 2.2, 'rgba(210,50,60,0.7)'); } ctx.restore(); }
+  ctx.beginPath(); ctx.ellipse(x, y, rx, ry, 0, 0, TAU); stroke(ctx, 8);
+  for (const [dx, dy] of [[-7, 2], [6, -3]]) ell(ctx, px + dx, py + dy, pr, pr, 'rgba(27,22,32,0.28)');       // the pupil shakes
+  ell(ctx, px, py, pr, pr, INK); ell(ctx, px - pr * 0.3, py - pr * 0.35, pr * 0.3, pr * 0.3, '#fff');
+};
+Object.assign(EXTRA.eyes, {
+  bulge(ctx, ex, ey, turn) { ey += EYE_DROP; wrinkles(ctx, ex, ey); for (const s of [-1, 1]) { const x = ex + s * R * 0.335; eyeball(ctx, x, ey, R * 0.25, R * 0.27, x + turn * R * 0.05, ey + R * 0.02, R * 0.05, true, 20 + s); } },
+  burst(ctx, ex, ey, turn) { ey += EYE_DROP; wrinkles(ctx, ex, ey - R * 0.04); for (const s of [-1, 1]) { const x = ex + s * R * 0.35, k = s < 0 ? 1.08 : 0.96; eyeball(ctx, x, ey, R * 0.27 * k, R * 0.3 * k, x - s * R * 0.015, ey, R * 0.032, true, 40 + s); } },
+  blank(ctx, ex, ey) { ey += EYE_DROP; wrinkles(ctx, ex, ey); for (const s of [-1, 1]) { const x = ex + s * R * 0.335; eyeball(ctx, x, ey, R * 0.23, R * 0.28, x, ey, R * 0.022, false, 0); } },
+  corner(ctx, ex, ey, turn) { ey += EYE_DROP; wrinkles(ctx, ex, ey); const d = turn >= 0 ? 1 : -1; for (const s of [-1, 1]) { const x = ex + s * R * 0.335; eyeball(ctx, x, ey, R * 0.25, R * 0.27, x + d * R * 0.17, ey + R * 0.01, R * 0.05, true, 60 + s); } },
+  wet(ctx, ex, ey, turn) {
+    ey += EYE_DROP; wrinkles(ctx, ex, ey);
+    for (const s of [-1, 1]) {
+      const x = ex + s * R * 0.335; eyeball(ctx, x, ey, R * 0.23, R * 0.26, x + turn * R * 0.04, ey - R * 0.02, R * 0.075, true, 80 + s);
+      ell(ctx, x - R * 0.06, ey - R * 0.08, R * 0.045, R * 0.045, '#fff'); ctx.beginPath(); ctx.ellipse(x, ey + R * 0.15, R * 0.19, R * 0.085, 0, 0, TAU); ctx.fillStyle = 'rgba(150,215,255,0.75)'; ctx.fill();
+      ctx.beginPath(); ctx.moveTo(x - R * 0.12, ey + R * 0.2); ctx.bezierCurveTo(x + s * R * 0.04, ey + R * 0.55, x + s * R * 0.24, ey + R * 0.62, x + s * R * 0.2, ey + R * 0.95); ctx.lineTo(x + s * R * 0.32, ey + R * 0.9); ctx.bezierCurveTo(x + s * R * 0.34, ey + R * 0.6, x + s * R * 0.16, ey + R * 0.46, x + R * 0.12, ey + R * 0.2); ctx.closePath(); ctx.fillStyle = 'rgba(150,215,255,0.88)'; ctx.fill(); stroke(ctx, 3, 'rgba(40,110,170,0.8)');
+    }
+  },
+});
+const teeth = (ctx, mx, y, w, h, n) => { ctx.fillStyle = '#fff'; ctx.fillRect(mx - w, y, w * 2, h); ctx.beginPath(); for (let i = 1; i < n; i++) { const x = mx - w + (2 * w * i) / n; ctx.moveTo(x, y); ctx.lineTo(x, y + h); } stroke(ctx, 3.5); };
+const mouthShape = (ctx, P, draw) => { P(); ctx.fillStyle = '#2a0810'; ctx.fill(); ctx.save(); ctx.clip(); draw(); ctx.restore(); P(); stroke(ctx, 8); };
+Object.assign(EXTRA.mouths, {
+  dread(ctx, mx, my) { const w = R * 0.34, P = () => { ctx.beginPath(); ctx.moveTo(mx - w, my + R * 0.2); ctx.bezierCurveTo(mx - w * 0.6, my - R * 0.1, mx + w * 0.6, my - R * 0.1, mx + w, my + R * 0.2); ctx.quadraticCurveTo(mx + w * 0.5, my + R * 0.13, mx + w * 0.2, my + R * 0.22); ctx.quadraticCurveTo(mx - w * 0.3, my + R * 0.12, mx - w, my + R * 0.2); ctx.closePath(); }; mouthShape(ctx, P, () => teeth(ctx, mx, my - R * 0.08, w, R * 0.11, 7)); },
+  clench(ctx, mx, my) {
+    const w = R * 0.52, h = R * 0.24, P = () => { ctx.beginPath(); ctx.moveTo(mx - w, my + h * 0.7); ctx.quadraticCurveTo(mx - w * 0.8, my - h * 0.55, mx - w * 0.3, my - h * 0.3); ctx.quadraticCurveTo(mx, my - h * 0.6, mx + w * 0.3, my - h * 0.3); ctx.quadraticCurveTo(mx + w * 0.8, my - h * 0.55, mx + w, my + h * 0.7); ctx.quadraticCurveTo(mx + w * 0.5, my + h * 1.15, mx, my + h * 0.85); ctx.quadraticCurveTo(mx - w * 0.5, my + h * 1.15, mx - w, my + h * 0.7); ctx.closePath(); };
+    mouthShape(ctx, P, () => { teeth(ctx, mx, my - h, w, h * 1.12, 9); teeth(ctx, mx, my + h * 0.3, w, h * 1.2, 8); ctx.beginPath(); ctx.moveTo(mx - w, my + h * 0.22); for (let i = 1; i <= 10; i++) ctx.lineTo(mx - w + (2 * w * i) / 10, my + h * (0.22 + (i % 2 ? 0.16 : -0.02))); stroke(ctx, 7); });
+  },
+  shriek(ctx, mx, my) {
+    const w = R * 0.42, top = my - R * 0.17, bot = my + R * 0.5, P = () => { ctx.beginPath(); ctx.moveTo(mx - w * 0.6, top); ctx.quadraticCurveTo(mx, top - R * 0.08, mx + w * 0.6, top); ctx.bezierCurveTo(mx + w * 1.25, top + R * 0.16, mx + w * 1.05, bot, mx, bot + R * 0.02); ctx.bezierCurveTo(mx - w * 1.05, bot, mx - w * 1.25, top + R * 0.16, mx - w * 0.6, top); ctx.closePath(); };
+    mouthShape(ctx, P, () => { teeth(ctx, mx, top - R * 0.1, w * 1.2, R * 0.18, 9); ell(ctx, mx, bot - R * 0.02, w * 0.66, R * 0.2, '#ff5f6d'); ctx.beginPath(); ctx.moveTo(mx, bot - R * 0.18); ctx.lineTo(mx, bot); stroke(ctx, 4, 'rgba(120,20,40,0.7)'); teeth(ctx, mx, bot - R * 0.09, w * 0.6, R * 0.09, 5); ell(ctx, mx, top + R * 0.14, R * 0.045, R * 0.075, '#ff5f6d'); });
+  },
+  sobscream(ctx, mx, my) {
+    const w = R * 0.46, P = () => { ctx.beginPath(); ctx.moveTo(mx - w, my + R * 0.36); ctx.bezierCurveTo(mx - w * 0.75, my - R * 0.22, mx + w * 0.75, my - R * 0.22, mx + w, my + R * 0.36); ctx.quadraticCurveTo(mx + w * 0.6, my + R * 0.52, mx + w * 0.2, my + R * 0.4); ctx.quadraticCurveTo(mx - w * 0.2, my + R * 0.56, mx - w * 0.55, my + R * 0.4); ctx.quadraticCurveTo(mx - w * 0.85, my + R * 0.5, mx - w, my + R * 0.36); ctx.closePath(); };
+    mouthShape(ctx, P, () => { teeth(ctx, mx, my - R * 0.17, w, R * 0.16, 9); ell(ctx, mx, my + R * 0.48, w * 0.6, R * 0.16, '#ff5f6d'); });
+    ctx.beginPath(); ctx.moveTo(mx - w * 0.55, my + R * 0.56); ctx.quadraticCurveTo(mx, my + R * 0.66, mx + w * 0.55, my + R * 0.56); stroke(ctx, 5, 'rgba(60,20,30,0.55)');       // the chin trembles
+  },
+  gasp(ctx, mx, my) { const P = () => { ctx.beginPath(); ctx.ellipse(mx, my + R * 0.1, R * 0.15, R * 0.22, 0, 0, TAU); }; mouthShape(ctx, P, () => teeth(ctx, mx, my - R * 0.14, R * 0.15, R * 0.07, 4)); },
+});
+EXTRA.skin.push((ctx, cfg, marks) => {                 // marks.fear 2: drained of blood
+  if (!(marks.fear >= 2) || cfg.ghost) return;
+  ctx.save(); headPath(ctx); ctx.clip(); const g = ctx.createLinearGradient(0, CY - R, 0, CY + R); g.addColorStop(0, 'rgba(95,105,200,0.8)'); g.addColorStop(0.45, 'rgba(200,214,240,0.62)'); g.addColorStop(1, 'rgba(236,240,246,0.35)'); ctx.fillStyle = g; ctx.fillRect(0, 0, CARD_W, BODY_BOT); ctx.restore();
+});
+EXTRA.over.push((ctx, cfg, marks, pose) => {
+  if (cfg.ghost) return;
+  if (marks.fear >= 2) {                               // hair standing on end, cold drops flying off
+    const hc = cfg.hairColor || '#2a1c14';
+    for (let i = 0; i < 19; i++) { const a = Math.PI * (1.08 + (i / 18) * 0.84), r0 = R * 1.02, r1 = R * (1.42 + 0.3 * rnd(i + 5)); ctx.beginPath(); ctx.moveTo(CX + Math.cos(a - 0.04) * r0, CY + Math.sin(a - 0.04) * r0); ctx.lineTo(CX + Math.cos(a) * r1, CY + Math.sin(a) * r1); ctx.lineTo(CX + Math.cos(a + 0.04) * r0, CY + Math.sin(a + 0.04) * r0); ctx.closePath(); ctx.fillStyle = hc; ctx.fill(); }
+    for (const [x, y, k] of [[-1.16, -0.5, 1], [1.18, -0.62, 1.2], [-1.2, 0.05, 0.8], [1.2, 0.08, 0.9]]) { const px = CX + R * x, py = CY + R * y, r = R * 0.075 * k; ctx.beginPath(); ctx.moveTo(px, py - r * 2.2); ctx.quadraticCurveTo(px + r * 1.5, py, px, py + r); ctx.quadraticCurveTo(px - r * 1.5, py, px, py - r * 2.2); ctx.closePath(); ctx.fillStyle = '#bfe9ff'; ctx.fill(); stroke(ctx, 3.5, 'rgba(40,110,170,0.9)'); }
+  }
+  const a = EXTRA.arms[pose]; if (!a?.palms) return;   // big open hands, fingers splayed
+  const r = a.R || a.L.map(mirror), skin = cfg.skin || '#f2c6a2';
+  for (const [arm, side] of [[a.L, -1], [r, 1]]) {
+    const [, , H] = arm, up = a.palms === 'cheek' ? -Math.PI / 2 - side * 0.12 : -Math.PI / 2 + side * 0.16;
+    for (const [w, col] of [[31, INK], [19, skin]]) { for (let i = 0; i < 4; i++) { const an = up + (i - 1.5) * (a.palms === 'cheek' ? 0.24 : 0.4); ctx.beginPath(); ctx.moveTo(H[0], H[1]); ctx.lineTo(H[0] + Math.cos(an) * 66, H[1] + Math.sin(an) * 66); stroke(ctx, w, col); } ctx.beginPath(); ctx.moveTo(H[0], H[1]); ctx.lineTo(H[0] - side * 46, H[1] - 8); stroke(ctx, w, col); }
+    ell(ctx, H[0], H[1] + 3, 29, 31, skin); ctx.beginPath(); ctx.arc(H[0], H[1] + 3, 30, 0.1, Math.PI - 0.1); stroke(ctx, 6);
+  }
+});
+Object.assign(EXTRA.arms, {
+  shield: { L: [[CX - 72, BT + 70], [CX - 232, BT + 120], [CX - 176, CY + R * 0.62]], palms: 'open', legs: 'knock' },      // hands thrown up in front of them
+  mouthed: { L: [[CX - 72, BT + 70], [CX - 196, BT + 140], [CX - R * 0.36, CY + R * 0.78]], palms: 'cheek', legs: 'knock' },      // both hands clapped over the mouth
+  cheeks: { L: [[CX - 72, BT + 70], [CX - 226, BT + 96], [CX - R * 0.82, CY + R * 0.52]], palms: 'cheek', legs: 'knock' },  // hands dragging the cheeks down
+});
+EXTRA.legs.knock = (s) => [[CX + s * 42, BODY_BOT - 14], [CX + s * 6, (BODY_BOT + FOOT_Y) / 2 + 12], [CX + s * 92, FOOT_Y - 10], s];   // knees knocking
 
 /** Ready-made looks. Spread and change: { ...GHOSTS.sari, id: 'x-ghost' } (every look needs its own id). */
 export const GHOSTS = {
