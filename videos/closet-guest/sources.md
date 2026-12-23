@@ -7,5 +7,6 @@ True: Kasuya town, Japan, May 2008; the man lived alone; food disappeared over s
 after he left, one showed someone moving inside; police found the door locked and windows closed, searched, and found a homeless woman of 58 curled up
 in the top part of a closet; she had moved a mattress in; she said she first got in about a year earlier when the door was unlocked; arrested for trespassing.
 
-Invented staging (not in any source): the friend and the friend's words; the man's fear; "not one room has anyone"; the closing advice.
-The man and the woman are not named in the video.
+Invented staging (script v2, not in any source): two o'clock, the sounds, the light, the fridge door, the friend and his words, counting the food, no sign of anyone,
+feeling watched, he locks up, the grainy figure, room by room, the last closet, the closing warning. Line 17 states only what the sources say (she lived there about a year, not all the time).
+The man and the woman are not named in the video. Do not call the whole story true in the description: "based on a real case".
