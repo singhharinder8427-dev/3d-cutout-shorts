@@ -105,6 +105,7 @@ a ring of 20 burning wells, bulldozer), rendered on the cloud (21 min + 8 min of
 crossroads (hubcap fence, pumpkin field, tractor, truck cab, bent road), rendered on the cloud (25 min + 7 min of corrected stretches). Music and effects added on request (`audio.json`).
 - **The user's verdict:** "Finished as it is" (22 Dec 2026), with music and sound effects, no changes asked for.
   Then: "mindblowing animation", the detailing, the characters and the expressions "everything on point", "i loved the camera movements".
+  Closing words: "the perfect example of detailing, the acting, the color, the land, road, the crash, perfect camera movement and angles". **Use `videos/empty-crossroads/` as the reference for these.**
   **Keep for the next Short:** feelings that change on words (§13), finished effects (§12), one flowing camera, joins checked frame by frame, parts watched in motion.
 - **What was new:** first Short under §12 and §13; the kit got `cry`, `scream`, `clutch` and `carry`; morning returns at the end so the last frame meets frame 0.
 - **What is still soft:** both cars are partly cropped for about half a second (1.5-2.1 s) as the camera climbs over the first crash.

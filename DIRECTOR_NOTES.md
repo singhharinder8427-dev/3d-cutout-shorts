@@ -176,6 +176,7 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **The user:** "Finished as it is", said about the version with music and sound effects. No changes asked for.
 - **Later, in the user's words:** "mindblowing animation the detailing the character the expressions everything on point i loved the camera movements and all of the things that are present in this".
 - **Praised by name:** the animation, the detailing, the characters, the expressions, the camera movements.
+- **On closing the project:** "This is the perfect example of detailing the acting the color the land road the crash perfect camera movement and angles ...just mind blowing". Reference Short for acting, colour, landscape, crashes and camera angles.
 
 ## Jet tank feedback (22 Dec 2026)
 - **The user's words:** "Video is finished". No changes asked for and nothing singled out, so do not read more into it than that.
