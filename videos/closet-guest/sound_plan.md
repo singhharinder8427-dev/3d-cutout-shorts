@@ -1,27 +1,21 @@
 # Sound plan: horror (user asked for sound effects and more tension, 23 Dec 2026)
 Effects are added after the picture is locked (`guide/audio.md`); they are not read by the voice. Names are from `tools/audio/sfxlib.py`.
-Music: one low drone that grows with the tension, a heartbeat from line 7, **total silence for half a second before the closet opens** (line 16), then a hit.
+Music: one low drone that grows with the tension, a heartbeat from line 7, the music drops away under the voice as the closet opens (line 9; the voice never stops), then a hit.
 
 **The lens is the viewer's eyes** until the reveal: their hands, their fridge, their phone. No name tag or "YOU" label on anything.
 
 | Line | Moment | Sound | Picture detail for the storyboard |
 |---|---|---|---|
-| 1 | two o'clock, steps in the kitchen | clock, slow footsteps, creak | dark house, clock 2:00, a shadow line under the kitchen door |
-| 2 | light on, fridge open | switch tick, drip, low hum | fridge light on the floor, a chair slightly pulled out |
-| 3 | next morning, the friend laughs | birds, laugh on the phone, then it cuts dead | daylight, phone in hand; behind, the closet is in frame, unremarked |
-| 4 | counting the food | ticks, paper | a hand marks the bottle's level with a pen |
-| 5 | one thing missing | downer, one heartbeat | the empty place on the shelf |
-| 6 | months of this | clock, wind | calendar pages; windows latched |
-| 7 | watched in the dark | heartbeat, whisper, creak | the closet door open by a finger's width behind him |
-| 8 | camera, leaving | click, door slam, key | camera's red dot; the door shuts from outside |
-| 9 | picture on the phone | phone buzz, sharp chime | the screen lights up in the hand |
-| 10 | someone inside | sting_dark, soft footsteps | grainy picture: a bent figure, face not seen |
-| 11 | calling the police | dialtone, fast breathing under a heartbeat | a shaking hand dials; the picture still open on the screen |
-| 12 | police, all locked | footsteps, rattled handle (ratchet) | torch beam on each latch |
-| 13 | still inside | riser, heartbeat faster | officers freeze and look back into the house |
-| 14 | room by room | creaks, footsteps | torch sweeps; nothing |
-| 15 | one closet left | everything drops to the heartbeat | the closet fills more of the frame with each word |
-| 16 | sliding the door | wood_scrape, then silence | gloved fingers, the gap widening |
-| 17 | the woman | hit + gasp | eyes catch the torch; she is frightened, not a monster |
-| 18 | the true fact | drone falls away, rain | morning light; she is small and tired |
-| 19 | warning | creak, clock, one knock-like thud at the very end | the viewer's own closet door moves a little |
+| 1 | two o'clock, steps | clock, slow footsteps, creak (**same sounds under line 11, so the loop joins**) | dark room, clock 2:00 |
+| 2 | light on, fridge open | switch tick, low hum | fridge light on the floor; behind, the closet, unremarked |
+| 3 | next morning, the friend laughs | birds, laugh, cut dead | daylight, friend beside a cup |
+| 4 | counting, one missing | ticks, downer | a hand counts; the empty place |
+| 5 | months, camera, leaving | heartbeat starts, click, door slam | calendar pages; closet door open a finger's width; red dot |
+| 6 | picture on the phone | phone buzz, sting_dark | grainy bent figure, face not seen |
+| 7 | police, all locked | dialtone, footsteps, ratchet | shaking hand, torch on latches |
+| 8 | one closet left | heartbeat faster, riser | the closet fills the frame |
+| 9 | the woman | wood_scrape, hit + gasp | torch on frightened eyes, not a monster |
+| 10 | the true fact | drone falls away | she is small and tired; Japan on screen |
+| 11 | check the clock | clock, creak | the lens drifts to the bedside clock turning 2:00, in frame 0's framing |
+
+**Loop:** the last picture and sound run straight into the first; no end card, no fade, no held last frame.
