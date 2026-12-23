@@ -150,6 +150,10 @@ LEGS.tuck = (s) => (s < 0 ? [[CX - 40, BODY_BOT - 16], [CX - 138, BODY_BOT - 40]
 LEGS.runL = (s) => { const [h, k, f, d] = LEGS.run(-s); return [mirror(h), mirror(k), mirror(f), -d]; };
 LEGS.walkL = (s) => { const [h, k, f, d] = LEGS.walk(-s); return [mirror(h), mirror(k), mirror(f), -d]; };
 
+// ---------------------------------------------------------------- extension points (kit/horror.js): empty unless a style module fills them
+export const EXTRA = { eyes: {}, mouths: {}, under: [], over: [], arms: ARMS, legs: LEGS };
+export const GEO = { R, CX, CY, BODY_TOP, BODY_BOT, FOOT_Y, INK, LIMB, stroke, hose, headPath, bodyPath, mirror };
+
 // ---------------------------------------------------------------- faces
 export const EXPRESSIONS = {
   neutral: { eyes: 'oval', brow: [0, 0], mouth: 'smirk' },
@@ -187,6 +191,7 @@ export const EXPRESSIONS = {
 };
 
 function drawEyes(ctx, type, ex, ey, turn) {
+  if (EXTRA.eyes[type]) { EXTRA.eyes[type](ctx, ex, ey, turn, EMIT); return; }
   const dx = R * 0.3, w = R * 0.115, h = R * 0.19;
   for (const s of [-1, 1]) {
     const x = ex + s * dx;
@@ -260,6 +265,7 @@ function drawGoldTeeth(ctx, x, y, width, height) {
 }
 
 function drawMouth(ctx, type, mx, my, goldTeeth) {
+  if (EXTRA.mouths[type]) { EXTRA.mouths[type](ctx, mx, my); return; }
   ctx.save();
   const w = R * 0.3;
   if (type === 'smirk') {
@@ -750,6 +756,7 @@ export function drawCard(ctx, cfg, pose = 'stand', expr = 'neutral', marks = {},
   SKIN = cfg.skin || PALETTE.head; EMIT = emit;
   BACKVIEW = !!(EXPRESSIONS[expr] || {}).back;
   const e = EXPRESSIONS[expr] || EXPRESSIONS.neutral, turn = marks.turn ?? cfg.turn ?? 0.4;
+  for (const f of EXTRA.under) f(ctx, cfg, marks, pose);
   // legs with hook feet
   const legs = LEGS[marks.legs || (ARMS[pose] || ARMS.stand).legs || 'stand'];
   for (const s of cfg.articulated ? [] : [-1, 1]) {
@@ -789,6 +796,8 @@ export function drawCard(ctx, cfg, pose = 'stand', expr = 'neutral', marks = {},
       }
     }
   }
+  const headTilt = marks.headTilt || 0;              // the head (with its face, hair and hat) bent over at the neck
+  if (headTilt) for (const c of EMIT ? [ctx, EMIT] : [ctx]) { c.save(); c.translate(CX, BODY_TOP); c.rotate(headTilt); c.translate(-CX, -BODY_TOP); }
   // head: ink first (heavier toward lower right, away from the sun), then the white face
   headPath(ctx, (ang) => OUTLINE * (1 + 0.75 * Math.max(0, Math.cos(ang - Math.PI / 4))));
   ctx.fillStyle = INK; ctx.fill();
@@ -808,9 +817,9 @@ export function drawCard(ctx, cfg, pose = 'stand', expr = 'neutral', marks = {},
   if (marks.spill) drawSpill(ctx, marks.spill);
   if (e.back) drawNape(ctx, cfg); else {
   drawEyes(ctx, e.eyes, fx, ey, turn);
-  drawBrows(ctx, e, fx, ey, cfg);
+  if (!e.noBrow) drawBrows(ctx, e, fx, ey, cfg);
   if (cfg.glasses) drawGlasses(ctx, cfg.glasses, fx, ey);
-  drawNose(ctx, fx + turn * R * 0.08, CY + R * 0.2, turn);
+  if (!e.noNose) drawNose(ctx, fx + turn * R * 0.08, CY + R * 0.2, turn);
   if (cfg.beard) drawBeard(ctx, cfg.beard, cfg.hairColor || PALETTE.hair);
   if (e.tears) drawTears(ctx, fx, ey, marks.tears || 1);
   drawMouth(ctx, e.mouth, fx + turn * R * 0.05, CY + R * 0.46, cfg.goldTeeth);
@@ -821,6 +830,7 @@ export function drawCard(ctx, cfg, pose = 'stand', expr = 'neutral', marks = {},
   }
   if ((cfg.hair !== 'part' || marks.singed) && marks.hair !== 'none') drawHair(ctx, cfg, marks.singed);
   if (!marks.singed) { drawHat(ctx, cfg); if (cfg.hat === 'flight') drawFlightHelmet(ctx, cfg, marks); else if (TALL_HATS.includes(cfg.hat)) drawTallHat(ctx, cfg); }
+  if (headTilt) { ctx.restore(); EMIT?.restore(); }
   if (a.overR && !cfg.articulated) { hose(ctx, r[1], [(r[1][0] + r[2][0]) / 2 + 8, (r[1][1] + r[2][1]) / 2 + 8], r[2]); if (cfg.gloves) drawColourHand(ctx, r[1], r[2], marks.handR || 'glove', cfg, false); }
   if (a.over && cfg.gloves) for (const [arm, side] of [[a.L, 'L'], [r, 'R']]) drawColourHand(ctx, [arm[2][0] + (side === 'L' ? -14 : 14), arm[2][1] + 60], arm[2], (side === 'R' && marks.handR) || 'glove', cfg, true);
   else if (a.over && !cfg.articulated) for (const [h, s] of [[a.L[2], -1], [r[2], 1]]) {        // palms over the cheeks, fingers up the face
@@ -831,6 +841,7 @@ export function drawCard(ctx, cfg, pose = 'stand', expr = 'neutral', marks = {},
   if (marks.frost) drawFrost(ctx, cfg, fx, turn, marks.frost);
   if (e.streams) drawStreams(ctx, fx, ey, e.streams);
   if (marks.sweat) drawSweat(ctx, marks.sweat === 2 ? 2 : 1);
+  for (const f of EXTRA.over) f(ctx, cfg, marks, pose, EMIT);
   EMIT = null;
 }
 
@@ -838,7 +849,7 @@ export function drawCard(ctx, cfg, pose = 'stand', expr = 'neutral', marks = {},
 // Head sphere for the face shading: radius covers the head and its ink outline; K < 1 keeps the rim from turning fully sideways.
 const HEAD_SHADE_R = R + OUTLINE * 1.8, HEAD_SHADE_K = 0.78;
 const smoothstepJS = (a, b, x) => { const u = Math.min(1, Math.max(0, (x - a) / (b - a))); return u * u * (3 - 2 * u); };
-function normalFromAlpha(alpha, w, h, radius = LIT.card.dome, strength = LIT.card.domeK) {
+function normalFromAlpha(alpha, w, h, radius = LIT.card.dome, strength = LIT.card.domeK, HX = CX, HY = CY) {
   // two-pass chamfer distance to the nearest transparent pixel
   const INF = 1e9, d = new Float32Array(w * h);
   for (let i = 0; i < w * h; i++) d[i] = alpha[i] > 127 ? INF : 0;
@@ -879,9 +890,9 @@ function normalFromAlpha(alpha, w, h, radius = LIT.card.dome, strength = LIT.car
     let nx = -hx * 0.5 * strength, ny = hy * 0.5 * strength, nz = 1;
     // the head (and the hat on it) is shaded as its own sphere: the outline-distance dome joins the head to the body at the
     // neck, which left a bright crease up from the chin and a flat plateau in the middle of the face
-    const hr = Math.hypot(x - CX, y - CY) / HEAD_SHADE_R;
+    const hr = Math.hypot(x - HX, y - HY) / HEAD_SHADE_R;
     if (hr <= 1 && alpha[i] > 127) {
-      const sx = ((x - CX) / HEAD_SHADE_R) * HEAD_SHADE_K, sy = (-(y - CY) / HEAD_SHADE_R) * HEAD_SHADE_K;
+      const sx = ((x - HX) / HEAD_SHADE_R) * HEAD_SHADE_K, sy = (-(y - HY) / HEAD_SHADE_R) * HEAD_SHADE_K;
       const a = smoothstepJS(0.9, 1.0, hr);            // blend into the outline dome at the very rim
       const ol = Math.hypot(nx, ny, 1), ox = nx / ol, oy = ny / ol; nx = sx * (1 - a) + ox * a; ny = sy * (1 - a) + oy * a; nz = Math.sqrt(Math.max(0.06, 1 - nx * nx - ny * ny));
     }
@@ -894,18 +905,19 @@ function normalFromAlpha(alpha, w, h, radius = LIT.card.dome, strength = LIT.car
 // ---------------------------------------------------------------- textures (cached)
 const texCache = new Map();
 export function cardTextures(cfg, pose, expr, marks = {}) {
-  const key = `${cfg.id}|${pose}|${expr}|${marks.soot === 2 ? 2 : marks.soot ? 1 : 0}${marks.singed ? 1 : 0}${marks.coffee ? 'c' : ''}${marks.hair || ''}${marks.sweat || 0}${marks.flush || 0}${marks.tears ? 't' + marks.tears : ''}${marks.frost ? (marks.frost === 2 ? '|fr2' : '|fr') : ''}${marks.spill ? '|sp' + marks.spill : ''}${cfg.gloves ? `|h${marks.handR || ''}${marks.noHand || ''}${marks.helm || 0}${marks.dent ? 'd' : ''}${marks.mask || ''}${marks.green || 0}${marks.plaster ? 'p' : ''}` : ''}${marks.legs ? '|l' + marks.legs : ''}|${marks.turn ?? cfg.turn ?? 0.4}|${cfg.articulated ? 'rig' : 'card'}`;
+  const key = `${marks.headTilt ? `ht${marks.headTilt}|` : ''}${marks.veil !== undefined ? `v${marks.veil}|` : ''}${marks.fear ? 'fear|' : ''}${cfg.id}|${pose}|${expr}|${marks.soot === 2 ? 2 : marks.soot ? 1 : 0}${marks.singed ? 1 : 0}${marks.coffee ? 'c' : ''}${marks.hair || ''}${marks.sweat || 0}${marks.flush || 0}${marks.tears ? 't' + marks.tears : ''}${marks.frost ? (marks.frost === 2 ? '|fr2' : '|fr') : ''}${marks.spill ? '|sp' + marks.spill : ''}${cfg.gloves ? `|h${marks.handR || ''}${marks.noHand || ''}${marks.helm || 0}${marks.dent ? 'd' : ''}${marks.mask || ''}${marks.green || 0}${marks.plaster ? 'p' : ''}` : ''}${marks.legs ? '|l' + marks.legs : ''}|${marks.turn ?? cfg.turn ?? 0.4}|${cfg.articulated ? 'rig' : 'card'}`;
   if (texCache.has(key)) return texCache.get(key);
   const c = document.createElement('canvas'); c.width = CARD_W; c.height = CARD_H;
   const ctx = c.getContext('2d', { willReadFrequently: true });
-  const glowy = (EXPRESSIONS[expr] || {}).eyes === 'glow';
+  const glowy = (EXPRESSIONS[expr] || {}).eyes === 'glow' || !!(EXPRESSIONS[expr] || {}).glow;
   let ec = null; if (glowy) { ec = document.createElement('canvas'); ec.width = CARD_W; ec.height = CARD_H; }
   drawCard(ctx, cfg, pose, expr, marks, ec ? ec.getContext('2d') : null);
   const map = new THREE.CanvasTexture(c); map.colorSpace = THREE.SRGBColorSpace; map.anisotropy = 8;
   const img = ctx.getImageData(0, 0, CARD_W, CARD_H).data, alpha = new Uint8Array(CARD_W * CARD_H);
   for (let i = 0; i < alpha.length; i++) alpha[i] = img[i * 4 + 3];
   const nc = document.createElement('canvas'); nc.width = CARD_W; nc.height = CARD_H;
-  nc.getContext('2d').putImageData(new ImageData(normalFromAlpha(alpha, CARD_W, CARD_H), CARD_W, CARD_H), 0, 0);
+  const ht = marks.headTilt || 0, neck = CY - BODY_TOP;                                        // where the tilted head's centre is
+  nc.getContext('2d').putImageData(new ImageData(normalFromAlpha(alpha, CARD_W, CARD_H, undefined, undefined, CX - neck * Math.sin(ht), BODY_TOP + neck * Math.cos(ht)), CARD_W, CARD_H), 0, 0);
   const normalMap = new THREE.CanvasTexture(nc); normalMap.colorSpace = THREE.NoColorSpace;
   // shadow silhouette (20 Dec 2026): the picture's alpha grown by LIT.card.shadowDilate px and kept without mipmaps, so the
   // 1 cm ink legs and arms survive the shadow pass (mipmapped alpha faded them out and the shadow floated off the feet)

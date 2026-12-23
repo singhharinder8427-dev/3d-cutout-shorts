@@ -48,6 +48,22 @@ Invented or real: invented
 Ask for every row: does it follow from the line before? Does anyone speak or act before the script brings them in? Is the time of day right? Would a sensible person have acted sooner?
 Would this clue give the twist away? Could the thing really behave like this without being noticed? Does the last line stand as a full thought and lead into line 1?
 
+## Acting and look (`kit/horror.js`, opt-in)
+A horror scene imports `'/kit/horror.js'`; ordinary Shorts never load it. Example: `videos/horror-test/scene.js`.
+| What | Names |
+|---|---|
+| Ghost looks | `GHOSTS.sari` (white gown), `GHOSTS.churail` (feet turned backwards), `GHOSTS.pale` (almost normal). Give each changed look its own `id` |
+| Ghost faces | `ghost`, `ghostGrin`, `ghostMaw` (jaw hanging), `ghostStare` (stitched mouth) |
+| Ghost poses and marks | `deadHang`, `ghostReach`, `broken`; `marks.veil` 0 face clear, 1 one eye, 2 covered; `marks.headTilt` (about ±0.4); `marks.legs: 'turned'` |
+| The person | faces `terror`, `frozen`, `sideEye`, `terrorScream`; `marks.fear: 1` (cold face, shivers), `sweat`; poses `hush`, `cower`, `clutch`, `stunned` |
+| Over time | `jerk(t)` (holds, then snaps), `tremble(t)`, `flicker(t)` |
+| Light and lens | `horrorLight(card, { under, level, tint, side })` (under = lit from below the chin), `vignette(world)` |
+
+Rules: **creepy, never gory** (no blood or wounds). Show her in steps: shadow or shape, then a part (hand, one eye), then the face. A still ghost with one small wrong thing is
+scarier than a busy one. Keep her dim until the reveal; keep the person warm and readable. The close grin is the peak: use it once.
+
+**Not yet tested:** these in motion (jerks, turns, flicker), in a full Short, and the backward feet at phone size (they read weakly in wide shots; show them close).
+
 ## True or invented
 Invented stories are fine; never say "सच में हुआ था" about one. For a real case, say as fact only what two sources say, and write "based on a real case" in the description.
 

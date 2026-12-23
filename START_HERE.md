@@ -130,7 +130,7 @@ Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon
 **"Why Farmers Paint Eyes on Cow Butts"** (`videos/cow-eyes/`): the animals (lions especially) looked like dummies; the first ~4 s felt static.
 
 ## 4. The latest rules (newest first; full text in `STANDING_ORDERS.md`)
-- **Hindi horror (23 Dec 2026):** `guide/horror.md` (generator, logic table, script check) and `guide/horror_research.md`. The closet story (`videos/closet-guest/`) is parked.
+- **Hindi horror (23 Dec 2026):** `guide/horror.md` (generator, logic table, script check, `kit/horror.js` acting and look) and `guide/horror_research.md`. The closet story (`videos/closet-guest/`) is parked.
 - **§14 Ask "Hindi or English?" before making any video:** the first question of every new Short, before ideas or a script. Never assume. Hindi: `guide/hindi.md` (script and captions in Devanagari, easy everyday words, never Sanskrit), not yet used on a real Short.
 - **§13 Characters feel things:** everyone on screen, background people too, shouts, cries, laughs or panics for a reason. No one just stands and watches.
 - **§12 Finish every effect:** contact, reaction, aftermath. Water splashes, foams and runs off; fire is put out by someone and leaves smoke.
