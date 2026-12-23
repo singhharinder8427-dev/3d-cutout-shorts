@@ -95,6 +95,12 @@ Object.assign(ARMS, {
 });
 ARMS.ride = { L: ARMS.drive.L, legs: 'run' }; ARMS.rideL = { L: ARMS.drive.L, legs: 'runL' };
 ARMS.trayWalk = { L: ARMS.tray.L, legs: 'walk' }; ARMS.trayRun = { L: ARMS.tray.L, legs: 'run' };
+// hand in hand (clasped graves, 22 Dec 2026): one arm is left out (`omit`), a 3D arm takes its place; heaveWalk carries something overhead
+Object.assign(ARMS, {
+  linkR: { L: ARMS.stand.L, omit: 'R' }, linkL: { L: ARMS.stand.L, omit: 'L' },
+  linkRWalk: { L: ARMS.walk.L, omit: 'R', legs: 'walk' }, linkLWalk: { L: ARMS.walk.L, R: ARMS.walk.R, omit: 'L', legs: 'walk' },
+  heaveWalk: { ...ARMS.heave, legs: 'walk' },
+});
 export const POSES = Object.keys(ARMS);
 const toM = (h) => [+((h[0] - CX) * PX_M).toFixed(3), +((CARD_H - h[1]) * PX_M).toFixed(3)];
 /** Where each pose's prop hand is, in card metres from the card's foot centre ([x right, y up]). */
@@ -363,6 +369,13 @@ function drawHair(ctx, cfg, singed) {
   } else if (cfg.hair === 'bob') {
     ctx.beginPath(); ctx.moveTo(CX - R * 0.84, CY + R * 0.3); ctx.lineTo(CX - R * 0.74, CY - R * 0.36); ctx.quadraticCurveTo(CX, CY - R * 0.56, CX + R * 0.74, CY - R * 0.36); ctx.lineTo(CX + R * 0.84, CY + R * 0.3);
     ctx.arc(CX, CY, R * 1.05, Math.atan2(0.3, 0.84), Math.PI - Math.atan2(0.3, 0.84), true); ctx.closePath(); inkFill(ctx, hc, 6);
+  } else if (cfg.hair === 'updo') {       // centre parting, a bun on top, ringlets over the ears (19th century)
+    ctx.beginPath(); ctx.arc(CX, CY - R * 1.12, R * 0.34, 0, Math.PI * 2); inkFill(ctx, hc, 6);
+    ctx.beginPath(); ctx.moveTo(CX - R * 1.0, CY + R * 0.16); ctx.quadraticCurveTo(CX - R * 0.86, CY - R * 0.46, CX, CY - R * 0.74); ctx.quadraticCurveTo(CX + R * 0.86, CY - R * 0.46, CX + R * 1.0, CY + R * 0.16);
+    ctx.arc(CX, CY, R * 1.05, 0.12, Math.PI - 0.12, true); ctx.closePath(); inkFill(ctx, hc, 6);
+    for (const sd of [-1, 1]) for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.ellipse(CX + sd * R * (1.0 - i * 0.03), CY + R * (0.12 + i * 0.24), R * (0.17 - i * 0.02), R * 0.15, sd * 0.35, 0, Math.PI * 2); inkFill(ctx, hc, 5); }
+    ctx.beginPath(); ctx.moveTo(CX, CY - R * 0.76); ctx.lineTo(CX, CY - R * 0.98); stroke(ctx, 4, 'rgba(0,0,0,0.35)');
+    for (const sd of [-1, 1]) { ctx.beginPath(); ctx.moveTo(CX + sd * R * 0.2, CY - R * 0.86); ctx.quadraticCurveTo(CX + sd * R * 0.66, CY - R * 0.72, CX + sd * R * 0.86, CY - R * 0.24); stroke(ctx, 4, 'rgba(255,255,255,0.2)'); }
   } else if (cfg.hair === 'bald') {
     ctx.beginPath(); ctx.arc(CX - R * 0.3, CY - R * 0.62, R * 0.2, Math.PI * 1.1, Math.PI * 1.6); stroke(ctx, 7, 'rgba(255,255,255,0.7)');
   } else if (cfg.hair === 'tuft') {
@@ -425,7 +438,7 @@ function drawSoot(ctx) {
 // Tall hats sit on the head and rise into the card's headroom (PAD); mustaches, beards and glasses go on the face; sweat drops,
 // a red flush and glowing furious eyes are marks/expressions. Colours: cfg.hatColor, cfg.hatBand, cfg.hairColor, cfg.skin, cfg.accent.
 const TAU2 = Math.PI * 2;
-export const TALL_HATS = ['tophat', 'bowler', 'fedora', 'police', 'captain', 'cowboy', 'helmet', 'samurai', 'pirate', 'chef', 'beanie', 'crown', 'beret', 'ushanka'];
+export const TALL_HATS = ['tophat', 'bowler', 'fedora', 'police', 'captain', 'cowboy', 'helmet', 'samurai', 'pirate', 'chef', 'beanie', 'crown', 'beret', 'ushanka', 'bonnet'];
 let SKIN = PALETTE.head, EMIT = null;
 const inkFill = (ctx, fill, w = 7) => { ctx.fillStyle = fill; ctx.fill(); stroke(ctx, w); };
 const star = (ctx, x, y, r, fill) => { ctx.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + (i * Math.PI) / 5, rr = i % 2 ? r * 0.45 : r; ctx.lineTo(x + Math.cos(a) * rr, y + Math.sin(a) * rr); } ctx.closePath(); inkFill(ctx, fill, 3); };
@@ -490,6 +503,9 @@ function drawTallHat(ctx, cfg) {
     ctx.beginPath(); ctx.moveTo(-R * 0.6, -R * 0.12); ctx.quadraticCurveTo(-R * 0.1, -R * 0.38, R * 0.45, -R * 0.3); stroke(ctx, 5, 'rgba(255,255,255,0.16)');
     ctx.beginPath(); ctx.moveTo(R * 0.02, -R * 0.42); ctx.lineTo(R * 0.06, -R * 0.56); stroke(ctx, 9, INK);
     ctx.restore();
+  } else if (k === 'bonnet') {       // a frilled cap or widow's bonnet tied over the back of the head
+    const c = cfg.hatColor || '#22202a'; ctx.beginPath(); ctx.moveTo(CX - R * 1.06, CY + R * 0.1); ctx.bezierCurveTo(CX - R * 1.2, CY - R * 1.45, CX + R * 1.2, CY - R * 1.45, CX + R * 1.06, CY + R * 0.1); ctx.quadraticCurveTo(CX + R * 0.8, CY - R * 0.62, CX, CY - R * 0.72); ctx.quadraticCurveTo(CX - R * 0.8, CY - R * 0.62, CX - R * 1.06, CY + R * 0.1); ctx.closePath(); inkFill(ctx, c, 6);
+    for (let i = 0; i <= 10; i++) { const u = i / 10, x = CX - R * 1.0 + u * R * 2.0, y = CY - R * (0.02 + 0.68 * Math.sin(u * Math.PI) ** 0.62); ctx.beginPath(); ctx.arc(x, y, R * 0.1, 0, TAU2); inkFill(ctx, band || '#4a4656', 4); }
   } else if (k === 'crown') {
     const by = CY - R * 0.62, c = cfg.hatColor || '#f2c230';
     ctx.beginPath(); ctx.moveTo(CX - R * 0.7, by); for (let i = 0; i <= 8; i++) { const x = CX - R * 0.7 + (i / 8) * R * 1.4; ctx.lineTo(x, by - (i % 2 ? R * 0.28 : R * 0.62)); } ctx.lineTo(CX + R * 0.7, by); ctx.closePath(); inkFill(ctx, c);
@@ -561,6 +577,24 @@ function drawFlush(ctx, k) {
   const g = ctx.createRadialGradient(CX, CY + R * 0.2, R * 0.1, CX, CY + R * 0.1, R * 1.05); g.addColorStop(0, `rgba(235,40,30,${0.5 * k})`); g.addColorStop(0.75, `rgba(235,40,30,${0.38 * k})`); g.addColorStop(1, `rgba(200,20,20,${0.15 * k})`);
   ctx.fillStyle = g; ctx.fillRect(0, 0, CARD_W, CARD_H); ctx.restore();
 }
+/** pattern 'gown': a bell skirt to the ground, two flounces, the shoes peeping out; cfg.trim colours the flounce edge. */
+function drawSkirt(ctx, cfg) {
+  const y0 = BODY_BOT - 128, y1 = FOOT_Y - 12, P = () => { ctx.beginPath(); ctx.moveTo(CX - 88, y0); ctx.bezierCurveTo(CX - 126, y0 + 90, CX - 176, y1 - 150, CX - 190, y1 - 16); for (let i = 0; i < 6; i++) ctx.quadraticCurveTo(CX - 190 + (i + 0.5) * 63.3, y1 + 16, CX - 190 + (i + 1) * 63.3, y1 - 12); ctx.bezierCurveTo(CX + 176, y1 - 150, CX + 126, y0 + 90, CX + 88, y0); ctx.closePath(); };
+  P(); inkFill(ctx, cfg.skirt || cfg.body, 9); ctx.save(); P(); ctx.clip();
+  for (const dx of [-120, -62, 0, 62, 120]) { ctx.beginPath(); ctx.moveTo(CX + dx * 0.45, y0 + 40); ctx.quadraticCurveTo(CX + dx * 0.85, (y0 + y1) / 2, CX + dx * 1.25, y1); stroke(ctx, 5, 'rgba(0,0,0,0.16)'); }
+  for (const f of [0.62, 0.97]) { const y = y0 + (y1 - y0) * f; ctx.beginPath(); ctx.moveTo(CX - 210, y - 14); for (let i = 0; i < 9; i++) ctx.quadraticCurveTo(CX - 210 + (i + 0.5) * 46.7, y + 14, CX - 210 + (i + 1) * 46.7, y - 14); stroke(ctx, 11, cfg.trim || 'rgba(255,255,255,0.55)'); }
+  ctx.restore();
+}
+/** patterns 'lace' (frilled white cuffs) and 'braid' (gold-braided cuffs) at both wrists. */
+function drawCuffs(ctx, cfg, a, r) {
+  const p = cfg.pattern || [], lace = p.includes('lace'), braid = p.includes('braid'); if (!lace && !braid) return;
+  for (const [arm, side] of [[a.L, 'L'], [r, 'R']]) {
+    if (a.omit === side) continue; const [, E, H] = arm, an = Math.atan2(H[1] - E[1], H[0] - E[0]); ctx.save(); ctx.translate(H[0] - Math.cos(an) * 24, H[1] - Math.sin(an) * 24); ctx.rotate(an);
+    if (lace) { ctx.beginPath(); ctx.moveTo(-14, -11); for (let i = 0; i < 4; i++) ctx.quadraticCurveTo(20, -26 + (i + 0.5) * 13, 8, -26 + (i + 1) * 13); ctx.lineTo(-14, 11); ctx.closePath(); inkFill(ctx, '#fffdf6', 4); }
+    else { ctx.beginPath(); ctx.roundRect(-24, -17, 34, 34, 5); inkFill(ctx, cfg.body, 4); for (const x of [-15, -4]) { ctx.beginPath(); ctx.moveTo(x, -15); ctx.lineTo(x, 15); stroke(ctx, 6, '#f0c040'); } }
+    ctx.restore();
+  }
+}
 function drawPatternsOutside(ctx, cfg) {
   const p = cfg.pattern || [], acc = cfg.accent || '#c8302a';
   if (p.includes('scarf')) {
@@ -595,6 +629,7 @@ export function drawCard(ctx, cfg, pose = 'stand', expr = 'neutral', marks = {},
     // fix round 4: a filled ink shoe, toe pointing `d` (a thin hook read as "no feet")
     ctx.fillStyle = INK; ctx.beginPath(); ctx.ellipse(foot[0] + d * 14, foot[1] + 4, 25, 12, d * 0.12, 0, Math.PI * 2); ctx.fill();
   }
+  if ((cfg.pattern || []).includes('gown')) drawSkirt(ctx, cfg);
   // body
   bodyPath(ctx, 8); ctx.fillStyle = INK; ctx.fill();
   bodyPath(ctx); ctx.fillStyle = cfg.body; ctx.fill();
@@ -605,12 +640,14 @@ export function drawCard(ctx, cfg, pose = 'stand', expr = 'neutral', marks = {},
   const a = ARMS[pose] || ARMS.stand;
   const r = a.R || a.L.map(mirror);
   if (!cfg.articulated) {
-    hose(ctx, ...a.L);
-    hose(ctx, ...r);
+    if (a.omit !== 'L') hose(ctx, ...a.L);
+    if (a.omit !== 'R') hose(ctx, ...r);
     if (a.finger) { const h = r[2]; ctx.beginPath(); ctx.moveTo(...h); ctx.lineTo(h[0] + 18, h[1] - 8); stroke(ctx, LIMB * 0.9); }
     // fix round 4: every arm ends in a round ink hand (bare line ends read as "no hands"); drawn hands below add fingers
     ctx.fillStyle = INK;
-    for (const h of [a.L[2], r[2]]) { ctx.beginPath(); ctx.arc(h[0], h[1], 12, 0, Math.PI * 2); ctx.fill(); }
+    for (const [h, side] of [[a.L[2], 'L'], [r[2], 'R']]) { if (a.omit === side) continue; ctx.beginPath(); ctx.arc(h[0], h[1], 12, 0, Math.PI * 2); ctx.fill(); }
+    drawCuffs(ctx, cfg, a, r);
+    ctx.fillStyle = INK;
     if (a.thumb || a.open) {          // a drawn hand: an ink fist with a thumb up, or an open hand with four fingers
       for (const h of a.open === 'both' ? [a.L[2], r[2]] : [r[2]]) {
         ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(h[0], h[1], 13, 0, Math.PI * 2); ctx.fill();
