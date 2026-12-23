@@ -256,4 +256,5 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 ## Sea hand build notes (23 Dec 2026)
 - **You as the camera:** a code-built 3D hand carries a POV opening. Keep hands riding in camera space while a prop is being swung, or the arm crosses the lens.
 - **Seen only in motion:** turns over 400 degrees a second at five places, an arm across the lens and a floating hat that looked like a cloud. Every beat had passed the numbers. Compute turn speed from the camera curve before the draft render.
+- **Order dependence again:** bubbles read a diver's `group.visible` from the frame drawn before, so they flickered between render workers. Effects must take people from the `ACT` table, and `qa.mjs verify` is worth running after the lock.
 - **Underwater:** fog density 0.3 and above swallows everything on a phone; 0.1 reads. Flat shapes (fish, loose boxes) near the lens look like blocks.
