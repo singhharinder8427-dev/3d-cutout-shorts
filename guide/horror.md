@@ -67,7 +67,7 @@ scarier than a busy one. Keep her dim until the reveal; keep the person warm and
 **Not yet tested:** these in motion (jerks, turns, flicker), in a full Short, and the backward feet at phone size (they read weakly in wide shots; show them close).
 
 ## True or invented
-Invented stories are fine; never say "सच में हुआ था" about one. For a real case, say as fact only what two sources say, and write "based on a real case" in the description.
+Invented stories are fine; never say "सच में हुआ था" about one. They need no "made up" note in the video (user, 23 Dec 2026). For a real case, say as fact only what two sources say, and write "based on a real case" in the description.
 
 ## Improve it from results
 After each upload, ask the user for YouTube Studio's "viewed against swiped away" and "average percentage viewed", and write what changed here.
