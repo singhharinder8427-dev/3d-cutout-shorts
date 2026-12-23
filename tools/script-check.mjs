@@ -3,6 +3,7 @@
 //   node tools/script-check.mjs videos/<slug>            reads script.txt (and title.txt if present)
 //   node tools/script-check.mjs path/to/script.txt [--title "Why Sailors Carried Storm Oil"] [--wpm 210] [--max 60]
 // Hindi: a folder with lang.txt = hi (or --lang hi) is checked as Devanagari Hindi (guide/hindi.md).
+// Horror: a folder with genre.txt = horror (or --genre horror) is checked against guide/horror.md instead of the explainer rules.
 // Prints PASS / WARN / FAIL per rule and a one-line summary. Exit code 1 when anything FAILs.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -10,7 +11,7 @@ import { syllables } from '../kit/lang.js';
 
 const argv = process.argv.slice(2);
 const arg = (k, d) => { const i = argv.indexOf(`--${k}`); return i >= 0 && argv[i + 1] ? argv[i + 1] : d; };
-const target = argv.find((a) => !a.startsWith('--') && argv[argv.indexOf(a) - 1] !== '--title' && argv[argv.indexOf(a) - 1] !== '--wpm' && argv[argv.indexOf(a) - 1] !== '--lang' && argv[argv.indexOf(a) - 1] !== '--max');
+const target = argv.find((a) => !a.startsWith('--') && argv[argv.indexOf(a) - 1] !== '--title' && argv[argv.indexOf(a) - 1] !== '--wpm' && argv[argv.indexOf(a) - 1] !== '--lang' && argv[argv.indexOf(a) - 1] !== '--max' && argv[argv.indexOf(a) - 1] !== '--genre');
 if (!target) { console.error('usage: node tools/script-check.mjs videos/<slug> | script.txt [--title "..."] [--wpm 210]'); process.exit(2); }
 const isDir = fs.existsSync(target) && fs.statSync(target).isDirectory();
 const scriptPath = isDir ? path.join(target, 'script.txt') : target;
@@ -19,6 +20,8 @@ const titlePath = isDir ? path.join(target, 'title.txt') : null;
 const title = (arg('title') || (titlePath && fs.existsSync(titlePath) ? fs.readFileSync(titlePath, 'utf8') : '')).trim().split('\n')[0].normalize('NFC');
 const langFile = path.join(isDir ? target : path.dirname(target), 'lang.txt');
 const HI = (arg('lang') || (fs.existsSync(langFile) ? fs.readFileSync(langFile, 'utf8') : 'en')).trim().toLowerCase() === 'hi';
+const genreFile = path.join(isDir ? target : path.dirname(target), 'genre.txt');
+const HORROR = (arg('genre') || (fs.existsSync(genreFile) ? fs.readFileSync(genreFile, 'utf8') : '')).trim().toLowerCase() === 'horror';
 // what each house rule looks for, per language
 const RX = HI ? {
   contrast: /नहीं.*बल्कि|—|–| - |क्यों|लेकिन|मगर|ताकि|बचाने|रोकने/, see: /असल में|दरअसल|देखो|देखिए/, seeName: '"असल में"',
@@ -34,7 +37,7 @@ const HARD = Object.fromEntries('परंतु:लेकिन परन्त
 const US_UNITS = Object.fromEntries('गैलन:लीटर मील:किलोमीटर माइल:किलोमीटर फ़ुट:मीटर फुट:मीटर फ़ीट:मीटर फीट:मीटर इंच:सेंटीमीटर यार्ड:मीटर पाउंड:किलो औंस:ग्राम फ़ैरनहाइट:सेल्सियस फारेनहाइट:सेल्सियस'.normalize('NFC').split(' ').map((p) => p.split(':')));
 const WPM = parseFloat(arg('wpm', '210'));
 const SPS = 4.8;                                                  // Hindi: syllables a second of a fast narrator (estimate; the English takes run 4.1-4.8). Set it from the first real Hindi take.
-const MAX = arg('max') ? parseFloat(arg('max')) : null;          // --max 60: the Short must run under this many seconds
+const MAX = arg('max') ? parseFloat(arg('max')) : HORROR ? 55 : null;          // --max 60: the Short must run under this many seconds
 
 const lines = fs.readFileSync(scriptPath, 'utf8').normalize('NFC').split('\n').map((l) => l.trim()).filter(Boolean);
 const words = (s) => s.split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w));
@@ -61,6 +64,14 @@ if (HI) {
   const hard = [...new Set(`${text} ${title}`.split(/[^\p{L}\p{M}]+/u).filter((w) => Object.hasOwn(HARD, w)))];
   if (hard.length) add('FAIL', 'easy words', hard.map((w) => `${w} -> ${HARD[w]}`).join(', ')); else add('PASS', 'easy words', 'no heavy words from the list (still read it aloud yourself)');
 }
+const report = () => {
+  for (const r of out) console.log(`${r.level.padEnd(4)}  ${r.rule.padEnd(15)} ${r.detail}`);
+  const f = out.filter((r) => r.level === 'FAIL').length, w = out.filter((r) => r.level === 'WARN').length;
+  console.log(`\n${f ? 'FAIL' : w ? 'OK with warnings' : 'PASS'}: ${out.length - f - w} pass, ${w} warn, ${f} fail · ${nWords} words · ≈${seconds.toFixed(0)} s`);
+  process.exit(f ? 1 : 0);
+};
+if (HORROR) horror();
+
 if (seconds > hi + (MAX ? 0 : 5) || seconds < lo - 5) add('FAIL', 'length', `${nWords} words ≈ ${seconds.toFixed(0)} s at ${pace} (aim ${aim})`);
 else if (seconds < lo || seconds > hi) add('WARN', 'length', `${nWords} words ≈ ${seconds.toFixed(0)} s (aim ${aim})`);
 else add('PASS', 'length', `${nWords} words ≈ ${seconds.toFixed(0)} s at ${pace}`);
@@ -117,8 +128,39 @@ else {
   else add('PASS', 'title', `"${title}"`);
 }
 
-const icon = { PASS: 'PASS', WARN: 'WARN', FAIL: 'FAIL' };
-for (const r of out) console.log(`${icon[r.level].padEnd(4)}  ${r.rule.padEnd(15)} ${r.detail}`);
-const f = out.filter((r) => r.level === 'FAIL').length, w = out.filter((r) => r.level === 'WARN').length;
-console.log(`\n${f ? 'FAIL' : w ? 'OK with warnings' : 'PASS'}: ${out.length - f - w} pass, ${w} warn, ${f} fail · ${nWords} words · ≈${seconds.toFixed(0)} s`);
-process.exit(f ? 1 : 0);
+report();
+
+// horror Shorts (guide/horror.md): no explainer rules; length, hook, no "you" words, a loop and a checked logic table
+function horror() {
+  const secs = (l) => (HI && !arg('wpm') ? words(l).reduce((b, w) => b + syllables(w, 'hi'), 0) / SPS : (words(l).length / WPM) * 60);
+  add(seconds > MAX ? 'FAIL' : seconds < 30 ? 'WARN' : 'PASS', 'length', `${nWords} words ≈ ${seconds.toFixed(0)} s at ${pace} (under ${MAX} s)`);
+  add(lines.length < 8 || lines.length > 16 ? 'WARN' : 'PASS', 'lines', `${lines.length} lines (aim 10–14)`);
+  const long = lines.map((l, i) => [i + 1, words(l).length]).filter(([, n]) => n > 24);
+  add(long.length ? 'WARN' : 'PASS', 'line length', long.length ? `long to say: ${long.map(([i, n]) => `line ${i} (${n} words)`).join(', ')}` : 'all 24 words or fewer');
+  const h = secs(lines[0] || '');
+  add(h > 7 ? 'FAIL' : h > 4.5 ? 'WARN' : 'PASS', 'hook', `line 1 ≈ ${h.toFixed(1)} s (the wrong thing must be clear in the first 3 s)`);
+  if (HI) {
+    const you = new Set('आप आपको आपका आपकी आपके तुम तुम्हें तुमको तुम्हारा तुम्हारी तुम्हारे तू तुझे तुझको तेरा तेरी तेरे'.normalize('NFC').split(' '));
+    const found = lines.map((l, i) => [i + 1, l.replace(/["“][^"”]*["”]/g, ' ').replace(/अपने[ -]आप/g, ' ').split(/[^\p{L}\p{M}]+/u).filter((w) => you.has(w))]).filter(([, w]) => w.length);
+    add(found.length ? 'FAIL' : 'PASS', 'no "you" words', found.length ? found.map(([i, w]) => `line ${i}: ${w.join(' ')}`).join(', ') : 'none outside quotes');
+  }
+  const end = lines[lines.length - 1] || '';
+  add(/[.!?।…]["”’)]*$/.test(end) ? 'WARN' : 'PASS', 'loop', /[.!?।…]["”’)]*$/.test(end) ? 'the last line stops: it should run on into line 1' : 'the last line is left open (read it together with line 1)');
+  if (!title) add('WARN', 'title', 'no title.txt'); else add(/[\u0900-\u097F]/.test(title) || words(title).length < 2 || words(title).length > 8 ? 'FAIL' : 'PASS', 'title', `"${title}" (English, 2–8 words)`);
+  const lf = path.join(isDir ? target : path.dirname(target), 'logic.md');
+  if (!fs.existsSync(lf)) { add('FAIL', 'logic table', 'no logic.md: write one row for every line before showing the script'); report(); }
+  const logic = fs.readFileSync(lf, 'utf8'), rows = logic.split('\n').filter((l) => /^\|\s*\d+\s*\|/.test(l)).map((l) => l.split('|').slice(1, -1).map((c) => c.trim()));
+  const bad = lines.map((_, i) => i + 1).filter((n) => { const r = rows.find((c) => +c[0] === n); return !r || r.length < 5 || r.some((c) => !c || c === '...'); });
+  add(bad.length || rows.length !== lines.length ? 'FAIL' : 'PASS', 'logic table', bad.length || rows.length !== lines.length ? `${rows.length} rows for ${lines.length} lines; missing or unfinished: ${bad.join(', ') || 'extra rows'}` : `every line has a row (whether it is true is for the reader)`);
+  const at = (name) => { const m = logic.match(new RegExp(`^${name}:\\s*line\\s*(\\d+)`, 'im')); return m && +m[1] >= 1 && +m[1] <= lines.length ? +m[1] : null; };
+  const start = (n) => lines.slice(0, n - 1).reduce((a, l) => a + secs(l), 0);
+  const scare = at('First scare'), clue = at('Clue'), twist = at('Twist');
+  if (!scare) add('FAIL', 'first scare', 'logic.md needs "First scare: line N"'); else add(start(scare) > 15 ? 'WARN' : 'PASS', 'first scare', `line ${scare}, at ≈ ${start(scare).toFixed(0)} s (by 15 s)`);
+  if (!clue || !twist) add('FAIL', 'clue and twist', 'logic.md needs "Clue: line N" and "Twist: line N"');
+  else {
+    const p = start(twist) / seconds;
+    add(clue < twist ? 'PASS' : 'FAIL', 'clue', `line ${clue}, before the twist on line ${twist}`);
+    add(p < 0.6 || p > 0.9 ? 'WARN' : 'PASS', 'twist', `line ${twist}, ${Math.round(p * 100)}% of the way (aim 75–85%)`);
+  }
+  report();
+}

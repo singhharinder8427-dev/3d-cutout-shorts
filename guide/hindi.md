@@ -2,6 +2,7 @@
 
 For the Hindi channel, **Small Tales** (`brand/small-tales/`). Everything about the picture (worlds, characters, camera, QA, render, sound)
 is the same as for English. Only the words differ.
+**Horror stories:** follow `guide/horror.md` (its own shape, rules and script check) instead of the explainer beats and titles below.
 
 ## The user's rules (23 Dec 2026)
 - **Always give the script in Devanagari** (देवनागरी). The voice generator reads it far better. Captions are Devanagari too.

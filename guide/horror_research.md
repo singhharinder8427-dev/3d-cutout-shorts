@@ -30,3 +30,15 @@ Older giants: This Lady Is Pure EVIL 29M, Kya Tumne Kuch Notice Kiya 16M, Highwa
 ## What the numbers warn about
 - **The topic alone does nothing.** Of 25 recent titles in the search results with a mother or father, half had under about 1,000 views; of 22 "don't do this" titles too. The hits have one odd, exact detail.
 - "True story" titles: 45 found, half above 188K, 14 above a million; but among those of the last 60 days half are under 18K. Partly age, so do not lean on the word.
+
+## Part 2: what the videos do (the user's Claude in Chrome report, 23 Dec 2026)
+8 hits and 3 flops. It read YouTube's transcripts (they contain errors), looked at only a few frames and **heard no audio**; scare and twist timings are its judgement. Not re-checked by me
+(its view counts match part 1). In our words; no transcript is stored.
+- **First 3 s:** the strong hits open on a person with something already wrong (a filled parting, two mothers, a tied mother). Flops opened on scenery and a legend, or on a general saying.
+  A rule alone is not enough: one flop opened with a rule and a face.
+- **Timing (8 videos):** length 34-119 s, average 74; first scare about 19 s; twist about 85% of the way through, with a small clue planted earlier. Two big hits are 34 s and 41 s (the 41 s one has 2.6M views).
+- **Endings:** open question, direct question to the viewer, or a loop into the first line. Comments per view favour open endings; weak evidence.
+- **Telling:** easy Hindi, few characters, narrator with a little dialogue. Picture fills the whole vertical frame.
+- **Holes viewers pick at:** a child going to school at night, a "class 13", why a mother blocked the door, who the fifth roti was for.
+- **Niche:** one channel's five weakest Shorts were all history; its hits were family horror.
+- **Weakest part:** one flop per channel; age and channel growth may explain much of the gap. Better evidence: our own uploads (viewed against swiped away, average percentage viewed).

@@ -1,0 +1,55 @@
+# Horror script generator (Hindi, Small Tales)
+
+Built 23 Dec 2026 from `guide/horror_research.md` and the user's corrections on the closet story. **Not yet proven by one of our uploads.** Read with `guide/hindi.md`.
+
+## The user's rules
+- **It is happening to the viewer** from the first word. Never say आप / तुम / तू in the narration and put no "YOU" label on screen. A real place or case is revealed late.
+- **Under 55 seconds,** the voice with no pauses, **one continuous shot,** and **the viewer must not notice the end:** the last line runs into the first.
+- More horror: tension, suspicion, small details, sound effects and music (planned with the script, added after the picture is locked).
+- **Every line must make sense** (the logic table below). Devanagari, easy Hindi, Indian units, English title.
+
+## What a story needs
+1. **One odd, exact detail.** The topic alone (mother, ghost, "don't do this") gets no views.
+2. **An Indian home thing:** milk packet, roti, slippers, ration card, water tank, quilt, tuition, lift of a society.
+3. **One hook type:** a rule with no reason · a count wrong by one · a loved one who is not who they seem · a forbidden act · a safe everyday place gone wrong.
+4. **A reason the person does not just leave or call for help** (a sensible explanation they believe for a while). If there is none, the story is not ready.
+5. **A clue** early that pays off at the twist and does not give it away.
+6. **A new story.** Never retell a hit (village sindoor, two mothers, fifth roti, class 13, mother's rope, salt at night).
+
+## Shape
+| Part | When | What |
+|---|---|---|
+| Hook | line 1, 0-3 s | something already wrong, happening to a person. Not scenery, not a legend, not a saying |
+| First scare | by 15 s | one sound or sight |
+| Check | 15-35 s | the person tries an explanation or a test; each step leaves it worse |
+| Twist | 75-85% | changes what the clue meant |
+| End | last 5 s | an open threat or question that reads straight into line 1; no explaining, no "part 2" |
+
+## Route
+1. **Ideas:** 3-6 new premises, each with English title, premise, hook type, clue, twist and why the person does not leave. **STOP 1:** the user picks.
+2. **Logic table first,** then the script (about 150-165 words, 10-14 lines).
+3. `node tools/script-check.mjs videos/<slug>`: fix every FAIL.
+4. **Read it once as a stranger,** line after line. **STOP 2:** show the script. Then voice (slow enough to be scary, but it must still fit), storyboard and the rest as in `SKILL.md`.
+
+## Files (`videos/<slug>/`)
+`lang.txt` (`hi`), `genre.txt` (`horror`), `title.txt` (English, 2-8 words, one picture, never the twist; the Why/How patterns are not needed), `script.txt`, `logic.md`, `sound_plan.md`, `approved.md`.
+
+`logic.md`: these lines, then one table row for **every** script line, in order:
+```
+Clue: line 3
+First scare: line 2
+Twist: line 10
+Invented or real: invented
+
+| Line | When and where | Who is there, and how they got there | What the person believes now | Why they do not leave or act yet |
+|---|---|---|---|---|
+| 1 | morning, front door | the person alone | ... | ... |
+```
+Ask for every row: does it follow from the line before? Does anyone speak or act before the script brings them in? Is the time of day right? Would a sensible person have acted sooner?
+Would this clue give the twist away? Could the thing really behave like this without being noticed? Does the last line stand as a full thought and lead into line 1?
+
+## True or invented
+Invented stories are fine; never say "सच में हुआ था" about one. For a real case, say as fact only what two sources say, and write "based on a real case" in the description.
+
+## Improve it from results
+After each upload, ask the user for YouTube Studio's "viewed against swiped away" and "average percentage viewed", and write what changed here.

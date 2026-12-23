@@ -306,3 +306,8 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **The user's words:** "Video is finished", about the version with music and sound effects. No changes asked for and nothing singled out, so do not read more into it than that.
 - **Push next time:** her palms pressing on the bricks; two camera turns (22 s, 39 s) a little calmer.
 - **The user, later the same day:** "for hindi script always give the script in devnagri you have to install the font anyway because the tts can read it more easily ... never use any sanskrit words ... always a word that is easily understandable to indian natives". This replaces Hinglish.
+
+## Hindi horror (23 Dec 2026)
+- **The user wants** research on Indian horror channels first, then a horror script generator for the Hindi channel. Built: `guide/horror.md`, `guide/horror_research.md`, horror mode in `tools/script-check.mjs`.
+- **Corrections on the closet story, in order:** more horror and sound; start as if it happens to the viewer, no "you" tags; under 55 s, no pauses, one shot, the end not noticeable; a friend cannot laugh
+  before being brought in; she must move while the person is at work; washed dishes would give her away, the only clue is the food; a broken last line.
