@@ -1,0 +1,57 @@
+# Storyboard v1: The Storm That Wouldn't Let You Fall (54.2 s, one camera, 16 beats)
+
+Voice: `vo.wav` (the user's take of 23 Dec 2026, 57.38 s; 22 pauses shortened, **no speed-up**, -16.4 LUFS, peak -1.7 dB). All 165 words match `script.txt`. Last word ends 53.20 s + 1.0 s = **54.2 s, under 55**.
+
+## The idea that carries it
+- **"You" is one pilot we never leave.** Orange flight suit, white helmet, round scared face. His chest tag is frosted over from beat 4 and muddy later: **nobody can read the name until he wipes it on "Rankin".**
+- **The glove.** Blown off in beat 4, it keeps turning up: it shoots past him in the updraft (9), sticks to the parachute (12), and lands on a boy's head at the roadside (15).
+- **The lever.** It snaps off in frame-0's cockpit (2). In the last shot he reaches for a new one, with a bandaged hand, very gently (16).
+- **Up and down must be felt.** Hail, rain and the glove show which way he is going: in beat 8 the falling rain stops, hangs, then runs upwards.
+
+## One world, one camera (Standing Orders §4b)
+A tower: jet and dark blue sky on top (95 m), storm cloud (80 down to 22 m) with a hollow, lit heart, then pine trees, a road and a parked car at the bottom.
+
+**Camera route (one line):** along the dying jet → over its nose to the storm → back to the cockpit, his hand, the lever → up with the seat → down beside him → through the cloud top → below him as the chute opens →
+he shoots past the lens, going up → up, down, up with him → round him through hail and lightning → under the chute with him → out of the cloud's floor → down to the tree → his watch → back to the road, the car, his name tag →
+up over the pines to a jet flying past → in to its cockpit (frame 0's framing).
+
+**No hard cuts, fades or flashes over a change of place** (lightning lights the cloud but never hides a move). Tested with `route_check.py`: 58 landings, 217 m, no problems: slowest-to-fastest moves all under 30 m/s and 200 degrees a second, never nearer than 1.05 m to him.
+
+## Cast (nobody speaks, so no lip sync)
+- **You:** the pilot, 39. His oxygen mask hangs from one side, so the mouth always shows. **Wingman:** in a second jet, beats 1-3, yelling and banging on his canopy.
+- **Roadside:** father (hat, at the wheel, jaw open), boy (thrilled), little sister (screams, then waves). **In the tree:** an owl, furious at being hit.
+
+## Beats
+
+| # | Lands on (time) | Line | Prompt → action → result (what each person feels) | Camera and move into the next beat | Possible sound |
+|---|---|---|---|---|---|
+| 1 | "Your" (0.00) | Your jet just died nine miles up, and the only way out is through a thunderstorm. | **Frame 0: cockpit already shaking, red lights, him shouting.** We race back along the jet; the engine coughs a ball of fire and goes black on "died" (0.64), trailing smoke. Out wide on "nine miles" (1.02): curved horizon, tiny coast. He looks down on "way out" (3.08); a huge anvil cloud lights up from inside on "thunderstorm" (3.92) (him: panic, then dread; wingman: yelling, pointing down) | back along the jet, wide, **over the nose, down to the storm** | bang, engine whine dying, thunder |
+| 2 | "You" (5.02) | You grab the emergency power lever, and it snaps off in your hand. | Fist closes on a striped lever on "grab" (5.14); he heaves with both arms on "power" (5.88). **Crack, sparks, on "snaps" (7.02).** He lifts the broken stick to his face on "hand" (8.08) and tries to push it back on. It falls (him: hope, strain, disbelief) | in tight to the lever, **up with the stick** to his face | grunt, snap, sparks |
+| 3 | "So" (8.80) | So you eject. | He throws the stick away, grabs the two handles over his head and pulls on "eject" (9.20). Canopy flies off, the seat goes up on a rocket flame past the lens; the empty jet tips away smoking (him: howling; wingman: hands on his head) | **rides up with the seat** | blast, wind |
+| 4 | "It's" (9.92) | It's about 60 below zero, and the blast rips off your glove. | The seat drops away. Frost crackles over his visor, eyebrows and **name tag** on "60 below" (10.26-10.70); teeth chatter. Wind stretches the left glove finger by finger, and it is gone on "rips" (12.46). It hangs near the lens, waving, on "glove" (13.28), then drops. He stares at his bare, reddening fingers (shivering, then outraged) | close on the frost, **slides to the hand, after the glove** | ice crackle, rip, pop |
+| 5 | "Your" (14.20) | Your parachute opens by itself at 10,000 feet, so you just have to fall. | The dial on his pack: a needle far above a green mark that says 10,000 FT, reached on "10,000" (15.86). His thumb creeps to the ripcord; he slaps it away with the other hand on "just" (17.54) and spreads his arms on "fall" (18.02), pretending to be calm (nervous grin that keeps slipping) | in to the dial, **backs off below him** | ticking, wind |
+| 6 | "You" (18.68) | You drop into the dark cloud. | He looks down between his boots. The white cloud top opens under him; he screams and goes in on "drop" (18.76). By "dark" (19.66) it is blue-grey, wisps tearing past, only the frost and a red pack light glint (terror) | **falls with him** through the cloud top | muffled whoosh, low rumble |
+| 7 | "Then" (20.68) | Then your parachute opens, way too high, because the storm fooled it. | The pack bursts on "opens" (21.46): lines whip out, white-and-orange cloth cracks open, he is jerked upright, boots over head. Relief for half a second. On "high" (22.60) a gap in the cloud shows farms the size of stamps far below. On "fooled" (23.84) we see the dial: the needle is swinging wildly and has hit the green mark (relief, then horror) | swings over him to look down, **back in to the dial** | crack of cloth, creaking ropes |
+| 8 | "And" (24.68) | And now you're going up. | Quiet: raindrops slow, **hang still round his face** on "now" (24.84). His eyes follow one drop as it starts to rise. On "up" (25.56) the chute fills with a thump and he shoots out of the top of the picture, boots last (puzzled, then: oh no) | waits below him, **he leaves the frame, we chase** | silence, then a rising roar |
+| 9 | "The" (25.84) | The wind throws you up thousands of feet, drops you, and does it again. | The storm's hollow heart, lit violet and gold. Up past towers of cloud on "throws" (26.42), arms and legs flailing; he floats weightless for a blink on "feet" (27.80), glove drifting by; the bottom falls out on "drops" (28.44); up again on "again" (29.50), now green in the face, cheeks puffed (howl, silence, howl, seasick) | wide, **up, down, up with him** | roar up, hush, falling scream |
+| 10 | "Hail" (30.44) | Hail punches you, and lightning cuts past in giant blue sheets. | Hailstones ping off his helmet on "punches" (30.46); one knocks it sideways, one he bats away with his fist, shards fly. Lightning on "lightning" (31.44); on "blue sheets" (33.12-33.44) **a wall of blue light, metres thick, slides down between two cloud towers behind him** and his hair stands on end, smoking after it (angry, then frozen in awe) | round him, **opens wide for the sheet** | pings, crackle, thunder you feel |
+| 11 | "The" (34.24) | The rain is so heavy, you could drown in the sky. | A solid curtain of water hits on "heavy" (35.02). He pinches his nose, cheeks full, bubbles leaving his lips on "drown" (35.84), and **swims, breaststroke, in mid-air** on "sky" (36.52); bursts out gasping, water running off him (choking, desperate) | into the rain, close, **rises with him** | downpour, bubbles, gasp |
+| 12 | "Your" (37.32) | Your own parachute lands on you like a wet bedsheet. | He shoots up past his own sagging chute. It folds over him on "lands" (38.02): **a dripping ghost shape kicking in the sky, glove stuck on top,** on "wet bedsheet" (39.10-39.32). Two hands push, an eye finds a gap. The wind snatches it off and it fills again (blind panic, then relief) | round the lump, close, **drops with him** | wet slap, muffled yell, whump |
+| 13 | "Then" (40.56) | Then the air turns warm, you see trees, and you hit one headfirst. | Out through the cloud's floor into gold evening light on "warm" (41.32): ice slides off, he sighs, smiling, eyes shut. Opens one eye on "trees" (42.22). A gust swings him sideways. **Helmet meets pine trunk on "hit" (43.16):** the tree shakes, bark, needles and cones rain down, the owl is knocked off its branch on "headfirst" (43.70) (bliss, alarm, dazed; owl: furious) | out of the cloud, **down past him to the pines, stops with the trunk** | birdsong, gust, bonk, hoot |
+| 14 | "That" (44.94) | That fall took 40 minutes! | Hanging by his lines, swaying to a stop. He turns his wrist: cracked watch, **6:40**, a scratch mark at 6:00, on "40" (45.76). Counts on his fingers, screams at it on "minutes" (46.30); a cone drops on his helmet (dazed, then outraged; owl glares) | in to the watch, back to his face, **down to the road** | ticking, yell, tok |
+| 15 | "This" (47.08) | This really happened in 1959, to Marine pilot William Rankin. | He staggers out from behind the pine onto the road, soaked, trailing a line. A car has stopped, **1959 on its number plate** on "1959" (48.14); children hang out of the window; the glove floats down onto the boy's head. On "Marine" (49.38) he straightens and tries to salute; on "Rankin" (50.62) he **wipes the mud off his tag: RANKIN** (shaky, proud; father: jaw drops; boy: thrilled; sister: screams, then waves) | plate, **across the bonnet to his chest** | brakes, steps, squeak |
+| 16 | "And" (51.38) | And when he got better, he went back to work. | We rise over the pines into clear evening sky; a silver-and-orange jet comes past on "better" (51.94) and it is him: clean suit, plaster on his nose. **His bandaged hand goes to the new lever, stops, and pats it very gently** on "work" (53.06). It rattles. His smile drops: frame 0 (proud, careful, uh-oh) | up over the trees, alongside, **in to frame 0's framing** | jet fly-by, tiny clink |
+
+## Every effect finished (§12)
+Engine: fire → bang → black smoke still trailing in 3. Lever: strain → crack, sparks → stick falls. Frost: creeps → cracks when he moves → melts and drips in 13. Chute: burst → jerk → sways. Hail: hit → shatters → helmet stays crooked. Lightning: sheet → thunder shakes him → smoking hair.
+Rain: curtain → splashes and runs off him → still dripping on the road. Tree: contact → trunk shakes → bark, needles, cones, a dent in the helmet.
+
+## Checks planned before the board
+- Stills at 0, 1, 2, 3 and 4 s, each with something moving. Every join in pairs of frames; one film-time table for him, the chute, the glove and the weather, so nothing pops.
+- The cloud must never be an empty grey frame: lit towers, wisps and depth in every still. Up and down must read with the sound off.
+- The name tag must not be readable before 50.62. The 1959 plate must stay sharp for half a second.
+- **Build and test first:** the inside of the storm, then the parachute (packed, open, draped over him). They carry the film.
+
+## What is true and what is staging
+True (`sources.md`): engine failure at 47,000 feet, the lever, ejecting, the cold, the lost left glove, 10,000 feet, the early opening, up and down, hail, blue sheets, fear of drowning, the chute draping over him, the tree, 6:40 on his watch, 1959, back to duty.
+The wingman was real too. Staging: the glove's journey, the mask hanging loose, swimming, the owl, the roadside family (TIME says a boy in a passing car spotted him), the muddy tag, the hair, the plaster, and flying the same kind of jet again.
