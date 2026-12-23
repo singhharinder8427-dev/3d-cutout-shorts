@@ -16,3 +16,5 @@
 - 23 Dec 2026, STOP 4: the user approved the picture board and chose the cloud for the video render. No sound asked for: voice only.
 - 23 Dec 2026: draft of the whole film checked in motion. Fixed: her palms reach the wall, the rose flies behind her head, the wedding hands are held 0.5 s, no smile in black, the CATHOLICS sign clear of her face, gateposts out of the
   lens, no stone arm in view before "look up", leaves fall and return cluster by cluster, the 39.5 s turn slowed (238 degrees a second at most). All 15 beats pass and are locked again. Final render started on the cloud.
+- 23 Dec 2026: final render checked in motion (1,776 frames, no blanks, no pops, voice -16.5 LUFS, peak -1.2 dB). Finished video delivered: clasped-graves.mp4, 59.2 s, 1080x1920, 30 fps, voice only.
+  Waiting for the user's verdict and whether to add music and sound effects.
