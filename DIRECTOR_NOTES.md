@@ -292,3 +292,5 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Told the user:** write to them in English, not Devanagari; channel names in English or Hinglish.
 - **Logo chosen:** A, the open book with a "!".
 - **Open:** video voice and caption script (Devanagari needs a font in the kit; Hinglish does not).
+- **No tagline, no "true" claim** (user, 23 Dec 2026): Small Tales may tell invented stories. Never present an invented story
+  as real (in title, script or description). The two-source rule still applies to anything stated as fact.

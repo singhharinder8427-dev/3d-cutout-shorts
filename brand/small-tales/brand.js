@@ -51,8 +51,7 @@ export function banner(kind = 'book') {
   const c = mk(2560, 1440), x = c.getContext('2d'); bg(x, '#1f9a86', '#0c3f4a', 2560, 1440, 760, 720); rays(x, 760, 720, 230, 2200, 22, 'rgba(255,230,140,.08)');
   for (const [X, Y, r] of [[240, 330, 46], [2300, 420, 60], [2130, 1090, 38], [380, 1120, 34], [1500, 280, 30]]) star(x, X, Y, r, CREAM);
   round(x, avatar(kind, 900), 540, 540, 360);
-  const w = words(x, 'SMALL ', 950, 735, 165, CREAM); words(x, 'TALES', 950 + w, 735, 165, GOLD);
-  words(x, 'Big true stories.', 958, 850, 74, '#ffffff');
+  const w = words(x, 'SMALL ', 950, 782, 165, CREAM); words(x, 'TALES', 950 + w, 782, 165, GOLD);
   return c;
 }
 export function watermark(kind = 'book') { const c = mk(150, 150); round(c.getContext('2d'), avatar(kind, 600), 0, 0, 150); return c; }
@@ -62,6 +61,6 @@ export function preview(kind = 'book') {
   x.save(); x.beginPath(); x.roundRect(48, 60, 984, 269, 24); x.clip(); x.drawImage(banner(kind), 507, 508, 1546, 423, 48, 60, 984, 269); x.restore();
   round(x, avatar(kind, 600), 48, 375, 230); x.textBaseline = 'alphabetic'; x.textAlign = 'left'; x.fillStyle = '#f1f1f1'; x.font = '800 72px B'; x.fillText('Small Tales', 312, 450);
   x.fillStyle = '#aaa'; x.font = '400 34px Inter, sans-serif'; x.fillText('@smalltales (not yet claimed)', 314, 512); x.fillText('Shorts', 314, 564);
-  x.fillText('Big true stories in small videos. Strange events,', 48, 680); x.fillText('clever people and unbelievable feats.', 48, 728);
+  x.fillText('Small stories with big twists. Strange events,', 48, 680); x.fillText('clever people and unbelievable feats.', 48, 728);
   return c;
 }
