@@ -259,3 +259,7 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Order dependence again:** bubbles read a diver's `group.visible` from the frame drawn before, so they flickered between render workers. Effects must take people from the `ACT` table, and `qa.mjs verify` is worth running after the lock.
 - **Underwater:** fog density 0.3 and above swallows everything on a phone; 0.1 reads. Flat shapes (fish, loose boxes) near the lens look like blocks.
 - **Sound:** "Sound is good" (score-style music hushed to wind for the two deaths, 51 effects). No changes asked for.
+
+## Sea hand feedback (23 Dec 2026)
+- **The user's words:** "Video is finished", said about the version with music and sound effects. No changes asked for and nothing singled out, so do not read more into it than that.
+- **Push next time:** a loop that really returns to frame 0, and more to see in dim underwater stretches.

@@ -15,3 +15,4 @@
 - 23 Dec 2026: draft of the whole film checked in motion. Fixed: camera turns slowed below 400 degrees a second (porthole exits, diver to hatch, the turn to the quay), the hands stay clear of the lens in the mattress move, the cook's hat moved and shrunk. Re-locked. Final render started on the cloud.
 - 23 Dec 2026: final render checked in motion (1,508 frames, no blanks or freezes, voice -16.4 LUFS, peak -1.5 dB). Finished video delivered: sea-hand.mp4, 50.3 s, 1080x1920, 30 fps, voice only. Waiting for the user's verdict and whether to add music and sound effects.
 - 23 Dec 2026: the user asked for music and sound effects. audio.json (score style, 58 cues, picture untouched): all audio numbers pass, -14.0 LUFS, peak -2.6 dB, voice 14.8 dB over the bed, speech recognition on the mix matches the voice. Delivered sea-hand_sound.mp4; not checked by ear.
+- 23 Dec 2026: the user: "Video is finished" (version with music and sound effects). No changes asked for.
