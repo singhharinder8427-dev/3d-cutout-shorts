@@ -201,7 +201,7 @@ side-parted hair, cool blue night against warm door light, jointed legs, recorde
 "We need to make our character little 3D when they fall down, so it doesn't look 2D: only on the occasions when we are going to get exposed for the 2D look."
 Falling, fainting, lying down, spinning, or a camera that sees a person from the side, above or below: the person must have real depth there (a rounded head and body with the same
 face, hair and clothes), and the change from card to solid must not be visible. Facing shots stay as they are. Test with a short moving clip.
-**Not built yet (user, 24 Dec 2026): "from the next horror video remind me this rule, we will build then, not now."** At the start of the next horror video, remind the user of this rule and build it then.
+**Built 24 Dec 2026 for people lying down (`videos/manali-tent-1/people3d.js`); a fall itself is still to do. (user, 24 Dec 2026): "from the next horror video remind me this rule, we will build then, not now."** At the start of the next horror video, remind the user of this rule and build it then.
 
 ## 21. Shorts need a fast voice (user, 24 Dec 2026)
 "The audio is very slow, suitable for long videos. For our Short we need audio that is fast, so that we can cover most under 60 seconds." (Milk packet: 271 syllables in 58.6 s, 4.6 a second.)
@@ -213,4 +213,4 @@ Long stories are told in parts. The last line of each part asks the viewer to fo
 First series: Indian states, starting with Himachal. Plan the whole story before writing Part 1, so every cliffhanger is paid off.
 
 ## 23. Horror captions change colour with the situation (user, 24 Dec 2026)
-"I want to use the horror captions in red or some color and use the color during different situation for making fear feel." Plan per state: `videos/manali-tent-1/caption_plan.md` (approved 24 Dec 2026, not built yet). Other Shorts keep white captions.
+"I want to use the horror captions in red or some color and use the color during different situation for making fear feel." Plan per state: `videos/manali-tent-1/caption_plan.md` (approved and built 24 Dec 2026: `captions.js` in that folder, `drawStyled` in `kit/caption.js`). Other Shorts keep white captions.

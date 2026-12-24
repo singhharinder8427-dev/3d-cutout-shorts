@@ -1,4 +1,4 @@
-# Caption colours (approved 24 Dec 2026, not built; opt-in so older Shorts stay white)
+# Caption colours (approved 24 Dec 2026, built in `captions.js`; opt-in so older Shorts stay white)
 Red belongs to her. If every word is red, red stops frightening.
 | State | Look | Lines |
 |---|---|---|
