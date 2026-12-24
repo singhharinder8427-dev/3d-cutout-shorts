@@ -32,7 +32,7 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 
 **"The Elevator That Fell 75 Floors"** (`videos/elevator-fall/`, 23 Dec 2026): 51.8 s, 13 beats, final video rendered on the cloud; music and effects added on request (`audio.json`). **Verdict not given yet: ask.** See its `approved.md`.
 
-**Manali tent series, 3 parts** (`videos/manali-tent-1/`, 24 Dec 2026, Hindi horror): Part 1 script v1 written, awaiting the user's approval. Outline of all parts in its `logic.md`. The 3D fall (Standing Order 20) is built in this video. New: Standing Orders 22 (parts) and 23 (coloured captions).
+**Manali tent series, 3 parts** (`videos/manali-tent-1/`, 24 Dec 2026, Hindi horror): Part 1 script v1 and caption colours approved; next is a fast voice sample. Outline of all parts in its `logic.md`. The 3D fall (Standing Order 20) is built in this video. New: Standing Orders 22 (parts) and 23 (coloured captions).
 
 ## 3. The last Short
 **"The Storm That Wouldn't Let You Fall"** (`videos/storm-fall/`, 23 Dec 2026): 54.2 s, 16 beats, the first **"you" story** (William Rankin, 1959), kept under 55 s as asked. One camera from a jet at the top of the sky

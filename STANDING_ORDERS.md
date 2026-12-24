@@ -213,4 +213,4 @@ Long stories are told in parts. The last line of each part asks the viewer to fo
 First series: Indian states, starting with Himachal. Plan the whole story before writing Part 1, so every cliffhanger is paid off.
 
 ## 23. Horror captions change colour with the situation (user, 24 Dec 2026)
-"I want to use the horror captions in red or some color and use the color during different situation for making fear feel." Plan per state: `videos/manali-tent-1/caption_plan.md` (not built, not yet approved). Other Shorts keep white captions.
+"I want to use the horror captions in red or some color and use the color during different situation for making fear feel." Plan per state: `videos/manali-tent-1/caption_plan.md` (approved 24 Dec 2026, not built yet). Other Shorts keep white captions.
