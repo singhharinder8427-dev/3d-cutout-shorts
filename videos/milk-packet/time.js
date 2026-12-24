@@ -65,7 +65,7 @@ export function whereAt(who, T) { const a = AT[who]; let i = 0; while (i + 1 < a
 export const HIDE = { you: [[0, EV.off], [W(60) - 0.75, W(66)], [EV.shut1 + 0.32, EV.gap1 + 0.05], [WE(110) + 0.1, W(115) + 0.2], [EV.mine, 99]], milk: [[W(63), EV.bell2]], she: [[0, W(128)], [EV.stare1, EV.eyes - 0.02], [EV.spin + 0.12, 99]] };
 /** Times when the lens only passes a person, or hides them on purpose (the QA does not judge their framing or brightness then). */
 export const PASSING = {
-  milk: [[0.3, 0.9], [1.75, 2.1], [EV.bell2 - 0.1, EV.fly + 0.25], [WE(21) - 0.55, W(26) + 0.1]],                                                     // he wipes the picture to reveal you
+  milk: [[0.3, 0.9], [1.75, 2.1], [57.9, 58.6], [EV.bell2 - 0.1, EV.fly + 0.25], [WE(21) - 0.55, W(26) + 0.1]],                                                     // he wipes the picture to reveal you
   you: [[W(46) - 0.9, W(55) + 0.2], [EV.shut1 - 0.05, EV.shut1 + 0.45], [EV.open2 - 0.05, EV.open2 + 0.4], [W(83), W(86) + 0.65], [W(136) - 0.05, EV.stare1 + 0.55], [EV.face - 0.1, 58.6]],
   she: [[W(128), EV.stare1 + 0.05], [EV.eyes - 0.05, W(158) + 0.45], [W(136) - 0.05, EV.stare1 + 0.55], [EV.lunge, 58.6]],   // a dark shape first, on purpose
 };
