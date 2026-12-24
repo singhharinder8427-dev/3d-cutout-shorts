@@ -326,3 +326,8 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 ## Hands (user, 23 Dec 2026, during the milk packet build)
 - I had built skin-coloured 3D hands with sleeves for first person and for close contact, then pouches covered them. The user stopped the render. Rule: Standing Order 15.
   Kit for this look: `hand()`, `mitt()` and `pose(..., shoulder, bend)` in `videos/milk-packet/things.js`.
+
+## Milk packet verdict, first video (24 Dec 2026): "We need to fix a lot of things"
+- **Indian look:** "we need the characters that give Indian vibe, like the boy you make, change it to Indian hairstyle". For Hindi Shorts people, clothes and places must read as Indian at a glance.
+- **No gliding:** "plz stop making them glide, we need to make them feel like they are walking, running or whatever". Use jointed legs with planted feet (`legs()` and `gait.js` in `videos/milk-packet/`), never a card moved while two leg drawings swap.
+- **No horror vibe:** "we need heart beat sound, shouting, gasping, fainting, and a continuous bg horror music". Recorded sounds (Epidemic Sound through Higgsfield) instead of code-made ones; the person faints on screen.

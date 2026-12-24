@@ -182,3 +182,12 @@ The user: "before making any video you need to ask me hindi one or english one".
   A ghost or creature may have its own designed hands.
 - An arm always reaches the shoulder it belongs to. A hand never appears, vanishes or goes missing while its owner is in the picture.
 - Every held thing has the hand **in front of it**, fingers visible. An arm that a big prop would cover bends out to the side. Check held props in stills before showing anything.
+
+## 16. Real steps, never a glide (user, 24 Dec 2026)
+"Stop making them glide: we need to feel they are walking, running." Anyone who changes place in the picture moves on jointed legs: each foot stays planted on the ground while the body passes over it, the other lifts and swings, about 0.3 s a step walking and 0.2 s running. A footstep sound lands on every plant. Check it in a short moving clip before showing anything.
+
+## 17. Horror Shorts must sound like horror (user, 24 Dec 2026)
+Continuous horror music from first frame to last, an audible heartbeat that speeds up, screams, gasps, panicked breathing, a body falling when someone faints, a hit on every scare. Use recorded sounds, not code-made ones. The voice stays clear.
+
+## 18. Hindi Shorts look Indian (user, 24 Dec 2026)
+Hairstyles, clothes (kurta, dhoti, saree, gamchha, turban), skin tones and props must read as Indian at a glance.
