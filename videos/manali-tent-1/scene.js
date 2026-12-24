@@ -63,7 +63,7 @@ const FACE = {
   aman: [[0, 'asleep2'], [EV.n2 + 0.02, 'about'], [EV.n2 + 0.3, 'dread', { fear: 1 }], [EV.n2 + 0.45, 'weep', { fear: 1 }], [HUD - 0.1, 'weep', { fear: 1 }], [EV.answer + 0.36, 'quietSide', { turn: -0.45, fear: 2 }]],
   vicky: [[0, 'asleep'], [EV.n3 + 0.02, 'about'], [W(138) - 0.05, 'talk'], [EV.clap + 0.02, 'quiet', { fear: 1 }], [EV.answer + 0.25, 'quietSide', { turn: -0.45, fear: 2 }]],
 };
-const PASS3 = { rohit: [[INSIDE, EV.n1 - 0.3], [EV.n1 + 0.8, 46.7], [EV.zip0 - 0.2, 99]], aman: [[INSIDE, EV.n2 - 0.25], [EV.n2 + 0.75, 46.1], [EV.zip0 - 0.2, 99]], vicky: [[INSIDE, EV.n3 - 0.2], [EV.n3 + 0.95, 46.1], [EV.zip0 - 0.2, 99]], you: [[INSIDE, EV.wake - 0.1], [28.4, W(119)], [38.0, W(140)], [W(141), 46.4], [W(173), 99]] };
+const PASS3 = { rohit: [[INSIDE, EV.n1 - 0.3], [EV.n1 + 0.8, 46.7], [EV.zip0 - 0.2, 99]], aman: [[INSIDE, EV.n2 - 0.25], [EV.n2 + 0.75, 46.1], [EV.zip0 - 0.2, 99]], vicky: [[INSIDE, EV.n3 - 0.2], [EV.n3 + 0.95, 46.1], [EV.zip0 - 0.2, 99]], you: [[INSIDE, EV.wake - 0.1], [28.4, W(119)], [38.0, W(140)], [W(141), 46.4], [EV.zip0 - 0.35, 99]] };
 function sleepers(w, from, api) {
   const S = {}, BAG = { rohit: ['#2f6a4a', '#e0a030'], aman: ['#2c4a8a', '#d86a3a'], vicky: ['#a8402a', '#e8d0a0'], you: ['#7a5a2c', '#3a6a8a'] };
   for (const n of NAMES) { const s = new Solid(CAST[n], n, { bag: BAG[n][0], bag2: BAG[n][1] }); S[n] = s; w.addCard(s); s.group.traverse((o) => { o.raycast = () => {}; if (o.isMesh) o.userData.openings = true; }); }
@@ -77,7 +77,7 @@ function sleepers(w, from, api) {
     // your left hand shuts Vicky's mouth just in time, then your own
     const c0 = sm(EV.clap - 0.22, EV.clap, T), c1 = sm(EV.press + 0.1, EV.press + 0.6, T); if (c0 * (1 - c1) > 0.001) S.you.cover(0, S.vicky, c0 * (1 - c1)); S.you.cover(1, S.you, k(EV.let_ - 0.12));
   });
-  for (const [i, n] of NAMES.entries()) api.step(steam({ at: (T) => { const h = headAt(n, T), p = h[3] * Math.PI / 180; return [h[0], h[1] + Math.sin(p) * HR * 1.05 - 0.06 * Math.cos(p), h[2] + Math.cos(p) * HR * 1.1 + 0.05]; }, n: 10, rise: 0.26, spread: 0.035, size: 0.085, life: 1.3, color: '#cfe0ff', opacity: 0.13, wind: [0.01, 0.05], on: (T) => (T > INSIDE && T < EV.still - 0.1 && Math.sin(T * (T < EV.n1 ? 2.1 : 5.2) + i * 2) > -0.1 ? (T > EV.let_ ? 0.6 : 1) : 0), seed: 81 + i })); return S;
+  for (const [i, n] of NAMES.entries()) api.step(steam({ at: (T) => { const h = headAt(n, T), p = h[3] * Math.PI / 180; return [h[0], h[1] + Math.sin(p) * HR * 1.05 - 0.06 * Math.cos(p), h[2] + Math.cos(p) * HR * 1.1 + 0.05]; }, n: 10, rise: 0.26, spread: 0.035, size: 0.085, life: 1.3, color: '#cfe0ff', opacity: 0.085, wind: [0.01, 0.05], on: (T) => (T > INSIDE && T < EV.still - 0.1 && Math.sin(T * (T < EV.n1 ? 2.1 : 5.2) + i * 2) > -0.1 ? (T > EV.let_ ? 0.6 : 1) : 0), seed: 81 + i })); return S;
 }
 // ================================================================ the lens
 const kick = (T, t0, a, d = 8) => (T > t0 ? a * Math.exp(-(T - t0) * d) : 0);

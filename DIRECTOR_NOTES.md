@@ -347,3 +347,7 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 ### Series in parts (user, 24 Dec 2026)
 - Tell long horror stories in parts, each ending with "follow for the next part" and a comment question; start with Himachal. Standing Orders 22 and 23.
 - Source site the user likes: mysterioushimachal.wordpress.com. Use it for ideas only, in our own words; its fiction belongs to its author.
+
+### Manali tent Part 1, first board (user, 24 Dec 2026)
+- **Night must look like night:** people asleep means dark outside and only a little light inside. "It will give more scary vibe."
+- **Never let the camera rest on an empty sleeping bag, coat or chair that can be taken for a person:** it read as someone without a head.

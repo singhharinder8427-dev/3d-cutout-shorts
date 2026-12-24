@@ -24,12 +24,15 @@ function hairGeo(kind) {
   g.computeVertexNormals(); return g;
 }
 /** cloth, bag and hair share soft paper-like shading: a floor of their own colour keeps them readable at night */
-const soft = (color, o = {}) => SD(color, { roughness: 0.95, emissive: color, emissiveIntensity: 0.13, ...o });
+const SOFT = [], FACES = [];
+const soft = (color, o = {}) => { const m = SD(color, { roughness: 0.95, emissive: color, emissiveIntensity: 0.13, ...o }); m.userData.e = m.emissiveIntensity; m.userData.c = m.color.clone(); SOFT.push(m); return m; };
+/** Night: how much of their own colour cloth and faces keep when no lamp reaches them. */
+export const dim = (cloth, face, col = 1) => { for (const m of SOFT) { m.emissiveIntensity = m.userData.e * cloth; m.color.copy(m.userData.c).multiplyScalar(col); } for (const m of FACES) m.emissiveIntensity = face; };
 export class Solid {
   constructor(cfg, who, { bag = '#2c4a7a', bag2 = '#e0a030' } = {}) {
     this.name = who; this.cfg = cfg; this.group = new THREE.Group(); this.motion = { lean: 0 }; this.solid = true; this.behind = true; this.pos = V(0, 0, 0); this.bagX = 0;
     const face = this.faceMat = SD('#ffffff', { roughness: 0.95, emissive: '#ffffff', emissiveIntensity: 0.32 });
-    const h = this.head = new THREE.Group(); h.add(outlined(headGeo(), face)); const hm = soft(cfg.hairColor, { emissive: '#30242c', emissiveIntensity: 0.5, roughness: 0.6 });
+    FACES.push(face); const h = this.head = new THREE.Group(); h.add(outlined(headGeo(), face)); const hm = soft(cfg.hairColor, { emissive: '#30242c', emissiveIntensity: 0.5, roughness: 0.6 });
     if (cfg.topi) { const top = SD('#ffffff', { map: paintedTexture('mt-topi', 1024, 256, (c, w, hh) => { c.fillStyle = '#8b8378'; c.fillRect(0, 0, w, hh); topiBand(c, 0, hh * 0.36, w / 2, hh * 0.6); topiBand(c, w / 2, hh * 0.36, w / 2, hh * 0.6); }), roughness: 0.95, emissive: '#ffffff', emissiveIntensity: 0.1 }); top.emissiveMap = top.map; const w = new THREE.CylinderGeometry(HR * 0.84, HR * 0.98, HR * 0.8, 48, 6, true).translate(0, HR * 0.82, -HR * 0.06), lid = new THREE.SphereGeometry(HR * 0.84, 40, 10, 0, TAU, 0, Math.PI / 2).scale(1, 0.18, 1).translate(0, HR * 1.215, -HR * 0.06); h.add(outlined(w, top), outlined(lid, soft('#8b8378')), outlined(hairGeo('short'), hm, 0.003)); }
     else if (cfg.hair === 'curls2') { const gs = []; for (let i = 0; i < 74; i++) { const y = 1 - 1.55 * ((i + 0.5) / 74), r = Math.sqrt(1 - y * y), a = i * 2.39996, x = Math.cos(a) * r, z = Math.sin(a) * r; if (z > 0.1 && y < 0.5 + 0.1 * Math.abs(x)) continue; if (Math.abs(x) > 0.8 && y < -0.15 && z > -0.3) continue; gs.push(new THREE.SphereGeometry(HR * (0.21 + 0.06 * hash(i, 3)), 12, 9).translate(x * HR * 1.0, y * HR * 1.02, z * HR * 0.95)); } h.add(outlined(merge(gs), hm, 0.004)); }
     else h.add(outlined(hairGeo(cfg.hair), hm));
