@@ -54,6 +54,25 @@ export function pose(hd, at, fingers, palm, elbow, bend = null) {
   let p = P(0); u.pts = [p]; for (let i = 0; i < u.N; i++) { const n = P((i + 1) / u.N), v = n.clone().sub(p), l = Math.max(1e-4, v.length()); q.setFromUnitVectors(up, v.divideScalar(l)); u.arm.setMatrixAt(i, _m.compose(p.clone().add(n).multiplyScalar(0.5), q, V(1, l, 1))); p = n; u.pts.push(n); } u.arm.instanceMatrix.needsUpdate = true;
 }
 
+// ================================================================ jointed legs (Standing Order 16): the cards' own thin ink legs, standing in the world so a foot can stay planted
+const UP = V(0, 1, 0);
+/** legs.update(hips[2], feet[2], forward): world points; knees bend towards `forward`. A foot is its sole on the ground. */
+export function legs({ r = 0.0054, len = 0.66, color = '#1c1a22', shoe = null } = {}) {
+  const k = SD(color, { roughness: 0.75 }), sk = shoe ? SD(shoe, { roughness: 0.6 }) : k, g = new THREE.Group(), seg = new THREE.CylinderGeometry(r, r, 1, 8), ball = new THREE.SphereGeometry(r * 1.25, 10, 8), sh = new THREE.SphereGeometry(1, 16, 10).scale(0.026, 0.021, 0.05).translate(0, 0.018, 0.018);
+  const L = [0, 1].map(() => { const o = { a: M(seg, k), b: M(seg, k), n: M(ball, k), f: M(sh, sk) }; for (const m of Object.values(o)) { m.frustumCulled = false; g.add(m); } return o; }), q = new THREE.Quaternion();
+  const span = (m, p, t) => { const d = t.clone().sub(p), l = Math.max(1e-4, d.length()); m.position.copy(p).addScaledVector(d, 0.5); m.quaternion.copy(q.setFromUnitVectors(UP, d.divideScalar(l))); m.scale.set(1, l, 1); };
+  g.userData.update = (hips, feet, forward, size = 1, reach = len) => {
+    const half = (reach * size) / 2;
+    for (let i = 0; i < 2; i++) {
+      const h = hips[i], ankle = feet[i].clone().add(V(0, 0.024 * size, 0)), d = ankle.clone().sub(h), dist = Math.min(d.length(), half * 1.998), u = d.normalize(), out = Math.sqrt(Math.max(0, half * half - (dist / 2) ** 2));
+      const bend = forward.clone().addScaledVector(u, -forward.dot(u)); if (bend.lengthSq() < 1e-6) bend.set(0, 0, 1); bend.normalize();
+      const knee = h.clone().addScaledVector(u, dist / 2).addScaledVector(bend, out);
+      span(L[i].a, h, knee); span(L[i].b, knee, ankle); L[i].n.position.copy(knee); L[i].f.position.copy(feet[i]); L[i].f.rotation.set(0, Math.atan2(forward.x, forward.z), 0); L[i].f.scale.setScalar(size);
+    }
+  };
+  return noRay(g);
+}
+
 // ================================================================ the milkman's cycle: crate of pouches, two cans, a lamp in front, a red light behind
 export function cycle() {
   const m = mats(), g = new THREE.Group(), k = new Kit(), r = 0.34, X0 = -0.56, X1 = 0.56, paint = SD('#1f4a3a', { roughness: 0.35 }), alu = SD('#b9c2ca', { roughness: 0.34, metalness: 0.65, emissive: '#3a4048', emissiveIntensity: 0.35 }), pl = SD('#2f6fb4', { roughness: 0.5 }), wheels = [X0, X1].map((x) => { const w = new THREE.Group(), q = new Kit(); q.add(m.rubber, new THREE.TorusGeometry(r - 0.02, 0.021, 9, 40)); q.add(m.steel, new THREE.TorusGeometry(r - 0.045, 0.009, 6, 40), cyl(0.024, 0.024, 0.09, 0, 0, 0, 12).rotateX(Math.PI / 2), ...Array.from({ length: 16 }, (_, i) => { const a = (i / 16) * TAU; return rod([Math.cos(a + 0.5) * 0.02, Math.sin(a + 0.5) * 0.02, i % 2 ? 0.03 : -0.03], [Math.cos(a) * (r - 0.045), Math.sin(a) * (r - 0.045), 0], 0.0022, 4); })); w.add(q.build()); w.position.set(x, r, 0); g.add(w); return w; });

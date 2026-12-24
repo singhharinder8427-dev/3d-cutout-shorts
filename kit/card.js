@@ -407,7 +407,15 @@ function drawHair(ctx, cfg, singed) {
     return;
   }
   const hc = cfg.hairColor || PALETTE.hair;
-  if (cfg.hair === 'quiff') {         // a tall swept-up golden quiff; marks.hair 'none' leaves it to a prop (blown back, combed)
+  if (cfg.hair === 'sidepart') {      // an Indian side parting: thick, combed over, short sideburns (milk packet, 24 Dec 2026)
+    ctx.beginPath(); ctx.moveTo(CX - R * 0.99, CY - R * 0.14); ctx.bezierCurveTo(CX - R * 1.05, CY - R * 0.66, CX - R * 0.9, CY - R * 1.02, CX - R * 0.46, CY - R * 1.1);
+    ctx.bezierCurveTo(CX - R * 0.22, CY - R * 1.42, CX + R * 0.56, CY - R * 1.46, CX + R * 0.9, CY - R * 1.02); ctx.bezierCurveTo(CX + R * 1.04, CY - R * 0.74, CX + R * 1.05, CY - R * 0.42, CX + R * 0.99, CY - R * 0.14);
+    ctx.lineTo(CX + R * 0.92, CY + R * 0.1); ctx.lineTo(CX + R * 0.83, CY - R * 0.08); ctx.quadraticCurveTo(CX + R * 0.84, CY - R * 0.36, CX + R * 0.68, CY - R * 0.54); ctx.bezierCurveTo(CX + R * 0.34, CY - R * 0.6, CX - R * 0.1, CY - R * 0.68, CX - R * 0.42, CY - R * 0.96);
+    ctx.bezierCurveTo(CX - R * 0.5, CY - R * 0.74, CX - R * 0.64, CY - R * 0.6, CX - R * 0.8, CY - R * 0.52); ctx.quadraticCurveTo(CX - R * 0.88, CY - R * 0.32, CX - R * 0.83, CY - R * 0.08); ctx.lineTo(CX - R * 0.92, CY + R * 0.1); ctx.closePath(); inkFill(ctx, hc, 7);
+    ctx.beginPath(); ctx.moveTo(CX - R * 0.44, CY - R * 1.1); ctx.quadraticCurveTo(CX - R * 0.46, CY - R * 1.0, CX - R * 0.42, CY - R * 0.96); stroke(ctx, 5, 'rgba(255,224,196,0.85)');
+    for (const [x0, y0, x1, y1, x2, y2] of [[-0.32, -1.04, 0.24, -1.34, 0.82, -1.08], [-0.26, -0.92, 0.3, -1.14, 0.9, -0.84], [-0.04, -0.78, 0.36, -0.9, 0.84, -0.66]]) { ctx.beginPath(); ctx.moveTo(CX + R * x0, CY + R * y0); ctx.quadraticCurveTo(CX + R * x1, CY + R * y1, CX + R * x2, CY + R * y2); stroke(ctx, 5, 'rgba(150,130,150,0.55)'); }
+    ctx.beginPath(); ctx.moveTo(CX - R * 0.62, CY - R * 0.98); ctx.quadraticCurveTo(CX - R * 0.92, CY - R * 0.74, CX - R * 0.98, CY - R * 0.34); stroke(ctx, 5, 'rgba(150,130,150,0.45)');
+  } else if (cfg.hair === 'quiff') {         // a tall swept-up golden quiff; marks.hair 'none' leaves it to a prop (blown back, combed)
     ctx.beginPath(); ctx.moveTo(CX - R * 0.9, CY - R * 0.34); ctx.bezierCurveTo(CX - R * 1.12, CY - R * 1.0, CX - R * 0.7, CY - R * 1.5, CX - R * 0.1, CY - R * 1.62);
     ctx.bezierCurveTo(CX + R * 0.6, CY - R * 1.95, CX + R * 1.2, CY - R * 1.5, CX + R * 0.86, CY - R * 1.12); ctx.bezierCurveTo(CX + R * 1.02, CY - R * 0.9, CX + R * 0.96, CY - R * 0.6, CX + R * 0.88, CY - R * 0.36);
     ctx.quadraticCurveTo(CX + R * 0.5, CY - R * 0.74, CX, CY - R * 0.66); ctx.quadraticCurveTo(CX - R * 0.5, CY - R * 0.7, CX - R * 0.9, CY - R * 0.34); ctx.closePath(); inkFill(ctx, hc, 7);
@@ -496,7 +504,7 @@ function drawSoot(ctx) {
 // Tall hats sit on the head and rise into the card's headroom (PAD); mustaches, beards and glasses go on the face; sweat drops,
 // a red flush and glowing furious eyes are marks/expressions. Colours: cfg.hatColor, cfg.hatBand, cfg.hairColor, cfg.skin, cfg.accent.
 const TAU2 = Math.PI * 2;
-export const TALL_HATS = ['tophat', 'bowler', 'fedora', 'police', 'captain', 'cowboy', 'helmet', 'samurai', 'pirate', 'chef', 'beanie', 'crown', 'beret', 'ushanka', 'bonnet', 'pillbox', 'nurse', 'dixie', 'flight'];
+export const TALL_HATS = ['tophat', 'bowler', 'fedora', 'police', 'captain', 'cowboy', 'helmet', 'samurai', 'pirate', 'chef', 'beanie', 'crown', 'beret', 'ushanka', 'bonnet', 'pillbox', 'nurse', 'dixie', 'flight', 'pagdi'];
 let SKIN = PALETTE.head, EMIT = null, BACKVIEW = false;
 const inkFill = (ctx, fill, w = 7) => { ctx.fillStyle = fill; ctx.fill(); stroke(ctx, w); };
 const star = (ctx, x, y, r, fill) => { ctx.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + (i * Math.PI) / 5, rr = i % 2 ? r * 0.45 : r; ctx.lineTo(x + Math.cos(a) * rr, y + Math.sin(a) * rr); } ctx.closePath(); inkFill(ctx, fill, 3); };
@@ -570,6 +578,12 @@ function drawTallHat(ctx, cfg) {
   } else if (k === 'bonnet') {       // a frilled cap or widow's bonnet tied over the back of the head
     const c = cfg.hatColor || '#22202a'; ctx.beginPath(); ctx.moveTo(CX - R * 1.06, CY + R * 0.1); ctx.bezierCurveTo(CX - R * 1.2, CY - R * 1.45, CX + R * 1.2, CY - R * 1.45, CX + R * 1.06, CY + R * 0.1); ctx.quadraticCurveTo(CX + R * 0.8, CY - R * 0.62, CX, CY - R * 0.72); ctx.quadraticCurveTo(CX - R * 0.8, CY - R * 0.62, CX - R * 1.06, CY + R * 0.1); ctx.closePath(); inkFill(ctx, c, 6);
     for (let i = 0; i <= 10; i++) { const u = i / 10, x = CX - R * 1.0 + u * R * 2.0, y = CY - R * (0.02 + 0.68 * Math.sin(u * Math.PI) ** 0.62); ctx.beginPath(); ctx.arc(x, y, R * 0.1, 0, TAU2); inkFill(ctx, band || '#4a4656', 4); }
+  } else if (k === 'pagdi') {      // a wrapped Indian turban with a loose tail (milk packet, 24 Dec 2026)
+    const c = cfg.hatColor || '#d8501e', by = CY - R * 0.5, dark = 'rgba(70,18,8,0.55)', light = 'rgba(255,214,140,0.75)';
+    ctx.beginPath(); ctx.moveTo(CX + R * 0.86, by - R * 0.1); ctx.bezierCurveTo(CX + R * 1.32, by + R * 0.12, CX + R * 1.3, by + R * 0.62, CX + R * 1.12, by + R * 0.92); ctx.lineTo(CX + R * 0.9, by + R * 0.74); ctx.quadraticCurveTo(CX + R * 1.06, by + R * 0.4, CX + R * 0.78, by + R * 0.04); ctx.closePath(); inkFill(ctx, c, 6);
+    ctx.beginPath(); ctx.moveTo(CX - R * 1.02, by + R * 0.04); ctx.bezierCurveTo(CX - R * 1.3, by - R * 0.55, CX - R * 0.72, by - R * 1.12, CX - R * 0.04, by - R * 1.1); ctx.bezierCurveTo(CX + R * 0.74, by - R * 1.14, CX + R * 1.3, by - R * 0.6, CX + R * 1.0, by + R * 0.04); ctx.bezierCurveTo(CX + R * 0.55, by - R * 0.2, CX - R * 0.55, by - R * 0.2, CX - R * 1.02, by + R * 0.04); ctx.closePath(); inkFill(ctx, c, 7);
+    for (const [x0, y0, x1, y1, x2, y2] of [[-1.0, -0.2, -0.3, -0.62, 0.72, -0.9], [-0.86, -0.56, -0.25, -0.95, 0.35, -1.04], [-0.55, -0.1, 0.25, -0.38, 1.04, -0.5], [0.15, -0.06, 0.6, -0.16, 1.08, -0.2]]) { ctx.beginPath(); ctx.moveTo(CX + R * x0, by + R * y0); ctx.quadraticCurveTo(CX + R * x1, by + R * y1, CX + R * x2, by + R * y2); stroke(ctx, 6, dark); ctx.beginPath(); ctx.moveTo(CX + R * x0, by + R * y0 + 11); ctx.quadraticCurveTo(CX + R * x1, by + R * y1 + 11, CX + R * x2, by + R * y2 + 11); stroke(ctx, 5, light); }
+    ctx.beginPath(); ctx.ellipse(CX - R * 0.06, by - R * 0.3, R * 0.13, R * 0.16, 0, 0, TAU2); inkFill(ctx, '#f2c230', 5);
   } else if (k === 'pillbox') {      // an elevator operator's round cap, worn a little to one side (elevator fall, 23 Dec 2026)
     const c = cfg.hatColor || '#8a1f38'; ctx.save(); ctx.translate(CX + R * 0.14, CY - R * 0.78); ctx.rotate(0.1);
     ctx.beginPath(); ctx.moveTo(-R * 0.52, R * 0.02); ctx.lineTo(-R * 0.47, -R * 0.42); ctx.quadraticCurveTo(0, -R * 0.58, R * 0.47, -R * 0.42); ctx.lineTo(R * 0.52, R * 0.02); ctx.quadraticCurveTo(0, R * 0.16, -R * 0.52, R * 0.02); ctx.closePath(); inkFill(ctx, c);
@@ -704,6 +718,36 @@ function drawSkirt(ctx, cfg) {
   ctx.restore();
 }
 /** patterns 'lace' (frilled white cuffs) and 'braid' (gold-braided cuffs) at both wrists. */
+/** Indian clothes (milk packet, 24 Dec 2026): a white dhoti over the thighs, and the kurta's hem hanging below the body. */
+function drawHem(ctx, cfg) {
+  const p = cfg.pattern || [];
+  if (p.includes('dhoti')) {
+    ctx.beginPath(); ctx.moveTo(CX - 62, BODY_BOT - 46); ctx.lineTo(CX + 62, BODY_BOT - 46); ctx.quadraticCurveTo(CX + 96, BODY_BOT + 60, CX + 70, BODY_BOT + 128); ctx.lineTo(CX + 20, BODY_BOT + 108); ctx.lineTo(CX + 2, BODY_BOT + 58); ctx.lineTo(CX - 24, BODY_BOT + 112); ctx.lineTo(CX - 72, BODY_BOT + 126); ctx.quadraticCurveTo(CX - 96, BODY_BOT + 58, CX - 62, BODY_BOT - 46); ctx.closePath(); inkFill(ctx, cfg.dhoti || '#f4efe2', 6);
+    for (const [x0, x1] of [[-30, -52], [-6, -14], [34, 54]]) { ctx.beginPath(); ctx.moveTo(CX + x0, BODY_BOT - 6); ctx.quadraticCurveTo(CX + (x0 + x1) / 2 + 8, BODY_BOT + 50, CX + x1, BODY_BOT + 104); stroke(ctx, 4, 'rgba(120,108,92,0.65)'); }
+    ctx.beginPath(); ctx.moveTo(CX - 66, BODY_BOT + 122); ctx.lineTo(CX - 26, BODY_BOT + 108); ctx.moveTo(CX + 24, BODY_BOT + 104); ctx.lineTo(CX + 64, BODY_BOT + 121); stroke(ctx, 7, cfg.border || '#b8402c');
+  }
+  if (p.includes('kurta')) {
+    const long = p.includes('dhoti') ? 40 : 82;      // over a dhoti the kurta is shorter; on its own it falls towards the knee
+    ctx.beginPath(); ctx.moveTo(CX - 80, BODY_BOT - 68); ctx.lineTo(CX + 80, BODY_BOT - 68); ctx.lineTo(CX + 92, BODY_BOT + long); ctx.quadraticCurveTo(CX, BODY_BOT + long + 20, CX - 92, BODY_BOT + long); ctx.closePath(); inkFill(ctx, cfg.body, 6);
+    ctx.beginPath(); ctx.moveTo(CX - 84, BODY_BOT + long - 11); ctx.quadraticCurveTo(CX, BODY_BOT + long + 8, CX + 84, BODY_BOT + long - 11); stroke(ctx, 5, cfg.trim || 'rgba(255,236,190,0.85)');
+    for (const sd of [-1, 1]) { ctx.beginPath(); ctx.moveTo(CX + sd * 74, BODY_BOT + long + 6); ctx.lineTo(CX + sd * 70, BODY_BOT + long - 34); stroke(ctx, 4); }
+  }
+}
+/** Over the kurta: a band collar and button placket; a checked gamchha thrown over one shoulder. */
+function drawFront(ctx, cfg) {
+  const p = cfg.pattern || [], trim = cfg.trim || 'rgba(255,236,190,0.95)';
+  if (p.includes('kurta')) {
+    ctx.beginPath(); ctx.moveTo(CX - 44, BODY_TOP + 2); ctx.quadraticCurveTo(CX, BODY_TOP + 30, CX + 44, BODY_TOP + 2); stroke(ctx, 17); ctx.beginPath(); ctx.moveTo(CX - 42, BODY_TOP + 2); ctx.quadraticCurveTo(CX, BODY_TOP + 29, CX + 42, BODY_TOP + 2); stroke(ctx, 9, trim);
+    ctx.beginPath(); ctx.roundRect(CX - 14, BODY_TOP + 22, 28, 132, 8); ctx.fillStyle = 'rgba(0,0,0,0.14)'; ctx.fill(); stroke(ctx, 4, trim);
+    for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.arc(CX, BODY_TOP + 52 + i * 38, 7, 0, TAU2); inkFill(ctx, '#f6e7bc', 3); }
+  }
+  if (p.includes('gamchha')) {
+    const g = () => { ctx.beginPath(); ctx.moveTo(CX - 88, BODY_TOP - 6); ctx.lineTo(CX - 36, BODY_TOP - 14); ctx.lineTo(CX - 34, BODY_TOP + 214); ctx.lineTo(CX - 92, BODY_TOP + 222); ctx.closePath(); };
+    g(); ctx.fillStyle = cfg.accent || '#c8342c'; ctx.fill(); ctx.save(); g(); ctx.clip(); ctx.strokeStyle = 'rgba(255,246,228,0.85)'; ctx.lineWidth = 5; for (let i = 0; i < 16; i++) { ctx.beginPath(); ctx.moveTo(CX - 100, BODY_TOP - 10 + i * 17); ctx.lineTo(CX - 24, BODY_TOP - 14 + i * 17); ctx.stroke(); } for (let i = 0; i < 5; i++) { ctx.beginPath(); ctx.moveTo(CX - 84 + i * 14, BODY_TOP - 20); ctx.lineTo(CX - 86 + i * 14, BODY_TOP + 226); ctx.stroke(); } ctx.restore(); g(); stroke(ctx, 6);
+    for (let i = 0; i < 6; i++) { ctx.beginPath(); ctx.moveTo(CX - 88 + i * 10, BODY_TOP + 220); ctx.lineTo(CX - 89 + i * 10, BODY_TOP + 244); stroke(ctx, 4, cfg.accent || '#c8342c'); }
+  }
+}
+
 function drawCuffs(ctx, cfg, a, r) {
   const p = cfg.pattern || [], lace = p.includes('lace'), braid = p.includes('braid');
   if (p.includes('gloves')) for (const [arm, side] of [[a.L, 'L'], [r, 'R']]) { if (a.omit === side) continue; const H = arm[2]; ctx.beginPath(); ctx.arc(H[0], H[1], 19, 0, TAU2); inkFill(ctx, cfg.glove || '#fffdf6', 5); }      // white gloves (23 Dec 2026)
@@ -760,19 +804,21 @@ export function drawCard(ctx, cfg, pose = 'stand', expr = 'neutral', marks = {},
   for (const f of EXTRA.under) f(ctx, cfg, marks, pose);
   // legs with hook feet
   const legs = LEGS[marks.legs || (ARMS[pose] || ARMS.stand).legs || 'stand'];
-  for (const s of cfg.articulated ? [] : [-1, 1]) {
+  for (const s of cfg.articulated || marks.noLegs ? [] : [-1, 1]) {        // noLegs: jointed legs in the world take their place
     const [hip, knee, foot, d] = legs(s);
     hose(ctx, hip, knee, foot);
     // fix round 4: a filled ink shoe, toe pointing `d` (a thin hook read as "no feet")
     ctx.fillStyle = INK; ctx.beginPath(); ctx.ellipse(foot[0] + d * 14, foot[1] + 4, 25, 12, d * 0.12, 0, Math.PI * 2); ctx.fill();
   }
   if ((cfg.pattern || []).includes('gown')) drawSkirt(ctx, cfg);
+  drawHem(ctx, cfg);
   // body
   bodyPath(ctx, 8); ctx.fillStyle = INK; ctx.fill();
   bodyPath(ctx); ctx.fillStyle = cfg.body; ctx.fill();
   drawBodyPattern(ctx, cfg);
   ctx.save(); bodyPath(ctx); ctx.clip(); drawPatternsInside(ctx, cfg); ctx.restore();
   drawPatternsOutside(ctx, cfg);
+  drawFront(ctx, cfg);
   // arms
   const a = ARMS[pose] || ARMS.stand;
   const r = a.R || a.L.map(mirror);
@@ -907,7 +953,7 @@ function normalFromAlpha(alpha, w, h, radius = LIT.card.dome, strength = LIT.car
 // ---------------------------------------------------------------- textures (cached)
 const texCache = new Map();
 export function cardTextures(cfg, pose, expr, marks = {}) {
-  const key = `${marks.headTilt ? `ht${marks.headTilt}|` : ''}${marks.veil !== undefined ? `v${marks.veil}|` : ''}${marks.fear ? `fear${marks.fear}|` : ''}${marks.hang ? 'hang|' : ''}${cfg.id}|${pose}|${expr}|${marks.soot === 2 ? 2 : marks.soot ? 1 : 0}${marks.singed ? 1 : 0}${marks.coffee ? 'c' : ''}${marks.hair || ''}${marks.sweat || 0}${marks.flush || 0}${marks.tears ? 't' + marks.tears : ''}${marks.frost ? (marks.frost === 2 ? '|fr2' : '|fr') : ''}${marks.spill ? '|sp' + marks.spill : ''}${cfg.gloves ? `|h${marks.handR || ''}${marks.noHand || ''}${marks.helm || 0}${marks.dent ? 'd' : ''}${marks.mask || ''}${marks.green || 0}${marks.plaster ? 'p' : ''}` : ''}${marks.legs ? '|l' + marks.legs : ''}|${marks.turn ?? cfg.turn ?? 0.4}|${cfg.articulated ? 'rig' : 'card'}`;
+  const key = `${marks.headTilt ? `ht${marks.headTilt}|` : ''}${marks.veil !== undefined ? `v${marks.veil}|` : ''}${marks.fear ? `fear${marks.fear}|` : ''}${marks.hang ? 'hang|' : ''}${marks.noLegs ? 'noLegs|' : ''}${cfg.id}|${pose}|${expr}|${marks.soot === 2 ? 2 : marks.soot ? 1 : 0}${marks.singed ? 1 : 0}${marks.coffee ? 'c' : ''}${marks.hair || ''}${marks.sweat || 0}${marks.flush || 0}${marks.tears ? 't' + marks.tears : ''}${marks.frost ? (marks.frost === 2 ? '|fr2' : '|fr') : ''}${marks.spill ? '|sp' + marks.spill : ''}${cfg.gloves ? `|h${marks.handR || ''}${marks.noHand || ''}${marks.helm || 0}${marks.dent ? 'd' : ''}${marks.mask || ''}${marks.green || 0}${marks.plaster ? 'p' : ''}` : ''}${marks.legs ? '|l' + marks.legs : ''}|${marks.turn ?? cfg.turn ?? 0.4}|${cfg.articulated ? 'rig' : 'card'}`;
   if (texCache.has(key)) return texCache.get(key);
   const c = document.createElement('canvas'); c.width = CARD_W; c.height = CARD_H;
   const ctx = c.getContext('2d', { willReadFrequently: true });

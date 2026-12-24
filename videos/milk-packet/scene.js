@@ -1,6 +1,6 @@
 // "The Second Packet of Milk" (Hindi, horror, Small Tales): 14 beats on the voice's story words (storyboard.md), one camera curve (route.js) through one house.
 // END = 58.6 (read by tools/render-parts.sh; the value itself lives in time.js)
-import { blendKeepAlpha, Card, film, glow, GRIPS, onWords, softSprite, wordAt, World } from 'cutout';
+import { blendKeepAlpha, CARD_H, Card, film, GEO, glow, GRIPS, onWords, PX_M, softSprite, wordAt, World } from 'cutout';
 import * as THREE from 'three';
 import { jerk, tremble, vignette } from '/kit/horror.js';
 import { burst, hash, Kit, M, noRay, rod, SD, steam, TAU, V } from './base.js';
@@ -8,7 +8,8 @@ import { CAST, cardLight } from './cast.js';
 import { air, fronts, lane, mats } from './outside.js';
 import { inMats, late, rooms } from './rooms.js';
 import { CAM, R, shot } from './route.js';
-import { claw, curtain, cycle, drips, hand, mitt, PH, pose, pouch, wetRing } from './things.js';
+import { claw, curtain, cycle, drips, hand, legs, mitt, PH, pose, pouch, wetRing } from './things.js';
+import { placeAt, stepping } from './gait.js';
 import { AT, BED, during, HIDE, PASSING, bulb, byHour, clamp01, curtainA, END, EV, FR, fridgeA, HEADB, HER, inEyes, INLOCK, lerp, LOCK, MILK0, PILLOW, sm, track, W, WE, whereAt, WIN, YOU2 } from './time.js';
 import WORDS from './words.js';
 
@@ -25,7 +26,7 @@ const ACT = {
     [W(84), 'linkL', 'worried', { turn: -0.35, sweat: 1 }], [W(89), 'peek', 'puzzled', { turn: 0.3, sweat: 1 }], [W(92) - 0.04, 'oneUp', 'puzzled', { turn: 0.2, sweat: 1 }], [W(93), 'oneUp', 'brave', { turn: 0.1, sweat: 1 }], [W(94) + 0.12, 'stand', 'worried', { turn: 0.3, sweat: 2 }],
     [EV.click + 0.2, 'grip', 'worried', { turn: 0.2 }], [W(99), 'grip', 'frozen', { turn: 0 }], [W(99) + 0.34, 'grip', 'frozen', { turn: 0.45 }], [W(100) + 0.1, 'grip', 'frozen', { turn: -0.45 }], [W(101) + 0.12, 'grip', 'dread', { turn: 0.4 }], [W(102) + 0.05, 'grip', 'dread', F1(0)], [W(105), 'grip', 'glance', F1(-0.42)], [W(107) + 0.1, 'grip', 'breathless', F2(-0.1)], [W(108) + 0.05, 'grip', 'glance', F2(-0.45)], [EV.gone + 0.04, 'shieldInk', 'horror', F2(-0.45)],
     [W(115), 'run', 'dread', F1(-0.3)], [W(117) + 0.2, 'pointHip', 'askM', { turn: -0.35, sweat: 1 }], [WE(121) + 0.14, 'pointHip', 'askM', { turn: -0.35, sweat: 1 }], [W(123) + 0.1, 'stand', 'brave', { turn: -0.35, sweat: 1 }], [W(129) + 0.1, 'stand', 'surprised', { turn: 0.1 }], [W(131) - 0.05, 'stunned', 'dread', F1(-0.1)], [W(133) + 0.05, 'stunned', 'breathless', F2(0)],
-    [W(136) - 0.02, 'run', 'back', C_], [EV.stare1 + 0.3, 'peek', 'back', C_], [W(148), 'walk', 'dread', F1(-0.3)], [W(152), 'stand', 'dread', F1(-0.3)], [W(154) - 0.05, 'stunned', 'breathless', F1(-0.1)], [W(155) + 0.16, 'stunned', 'glance', F2(0.45)], [W(158) + 0.1, 'stunned', 'glance', F2(0.45)], [W(161), 'mouthed', 'glance', F2(0.45)], [W(165), 'mouthed', 'glance', F2(0.45)], [W(168) - 0.05, 'clutch', 'horror', F2(0.3)], [EV.lunge + 0.05, 'clutch', 'shriek', F2(0)]] },
+    [W(136) - 0.02, 'run', 'back', C_], [EV.stare1 + 0.3, 'peek', 'back', C_], [W(148), 'walk', 'dread', F1(-0.3)], [W(152), 'stand', 'dread', F1(-0.3)], [W(154) - 0.05, 'stunned', 'breathless', F1(-0.1)], [W(155) + 0.16, 'stunned', 'glance', F2(0.45)], [W(158) + 0.1, 'stunned', 'glance', F2(0.45)], [W(161), 'mouthed', 'glance', F2(0.45)], [W(165), 'mouthed', 'glance', F2(0.45)], [W(168) - 0.05, 'clutch', 'horror', F2(0.3)], [EV.lunge + 0.05, 'cheeks', 'shriek', F2(0)], [EV.roll, 'stunned', 'faint', F2(0)]] },
   milk: { hide: HIDE.milk, keys: [
     [0, 'linkR', 'jolly', L_], [W(5) + 0.05, 'linkR', 'laugh', L_], [W(7), 'linkR', 'jolly', L_], [W(10), 'hips', 'jolly', L_], [W(14) - 0.1, 'pointS', 'jolly', { turn: -0.45 }], [W(18) - 0.12, 'oneUp', 'jolly', { turn: -0.2 }], [W(21) + 0.2, 'oneUp', 'jwink', { turn: -0.2 }], [EV.leave0 - 0.02, 'push', 'jolly', R_], [W(29), 'push', 'back', C_],
     [EV.bell2, 'wave', 'jolly', R_], [W(116), 'hips', 'jolly', R_], [W(119) + 0.1, 'hips', 'surprised', R_], [W(121), 'shrug', 'surprised', R_], [W(122), 'slap', 'laugh', R_], [W(125) - 0.05, 'thumb', 'jolly', R_], [W(129) - 0.12, 'pointHip', 'jolly', R_], [WE(135) + 0.05, 'pointHip', 'laugh', R_], [W(148), 'hips', 'jolly', { turn: 0.3 }], [EV.look, 'hips', 'surprised', { turn: 0.45 }], [W(153) + 0.2, 'salute', 'jolly', { turn: 0.45 }], [W(172), 'linkR', 'happy', L_], [END - 0.75, 'linkR', 'jolly', L_]] },
@@ -54,12 +55,20 @@ function folk(w, from, api) {
     c.headCenter = (v = V(0, 0, 0)) => { const L = c.motion.lean, ry = c.group.rotation.y; return v.copy(c.group.position).add(V(-Math.sin(L) * HEAD * s * Math.cos(ry), Math.cos(L) * HEAD * s, Math.sin(L) * HEAD * s * Math.sin(ry))); }; const hr = c.headRadius.bind(c); c.headRadius = () => hr() * s; c.bodyPoint = (v) => { const T = from + w.T; return name === 'you' && T > EV.click + 0.2 && T < W(115) ? c.headCenter(v) : c.headCenter(v).lerp(c.group.position, 0.45); };
     w.onUpdate((t) => {
       w.T = t; const T = from + t; c.group.visible = !(a.hide || []).some(([x, y]) => T >= x && T < y); c.lightNow = lightOf(name, T); if (!c.group.visible) return;
-      let k = a.keys[0]; for (const q of a.keys) if (q[0] <= T) k = q; let [, ps, expr, marks] = k, flip = 1; const p = name === 'hair' ? { x: -1.03, z: -5.52, step: null } : whereAt(name, T); c.motion.lean = 0; let y = 0;
+      let k = a.keys[0]; for (const q of a.keys) if (q[0] <= T) k = q; let [, ps, expr, marks] = k, flip = 1; const p = name === 'hair' ? { x: -1.03, z: -5.52, step: null } : whereAt(name, name === 'she' && T > EV.finger ? Math.floor(T * 9) / 9 : T); c.motion.lean = 0; let y = 0;
       const say = lips(name, T); if (say) expr = say;
-      if (p.step !== null && name !== 'she') { const run = p.speed > 2.0, n = Math.max(1, Math.round(p.d / (run ? 0.8 : 0.5))), st = Math.floor(p.u * n); if (name === 'milk') { marks = { ...marks, legs: st % 2 ? 'walkL' : 'walk' }; } else { ps = run ? (st % 2 ? 'runL' : 'run') : T < W(42) ? 'trayWalk' : 'walk'; flip = run ? (p.left ? -1 : 1) : st % 2 ? -1 : 1; } y += 0.03 * Math.abs(Math.sin(p.u * n * Math.PI)); }
-      if (name === 'you') { if (/pointer|knock|rusty/.test(ps)) flip = -1; if (T > EV.click + 0.2 && T < W(115)) inBed(c, T, p); if (/fear/.test(JSON.stringify(marks || 0))) { const q = tremble(T, marks.fear); c.motion.lean += q.lean; p.x += q.dx; } }
+      // real steps (gait.js): the body goes where the planted feet carry it; the card never flips to fake a stride
+      if (name === 'you') {
+        const at = placeAt('you', T); p.x = at.x; p.z = at.z; const g = at.g;
+        if (g) { const ry = c.group.rotation.y, sx = g.dir[0] * Math.cos(ry) - g.dir[1] * Math.sin(ry); if (!/link/.test(ps)) ps = /tray|pointer|knock|rusty/.test(ps) ? 'tray' : 'swing'; if (Math.abs(sx) > 0.3) marks = { ...marks, turn: sx > 0 ? 0.45 : -0.45 }; y += g.bob; c.motion.lean = -(g.run ? 0.15 : 0.04) * Math.max(-1, Math.min(1, sx * 1.6)); }
+      }
+      if (name === 'milk' && T > EV.leave0 && T < W(62) + 0.3) { const at = placeAt('milk', T); p.x = at.x; p.z = at.z; ps = 'swing'; marks = { turn: T < EV.leave0 + 0.35 ? -0.25 : 0.42 }; expr = expr === 'jwink' ? 'jolly' : expr; if (at.g) y += at.g.bob; }      // walking his cycle away
+      if (name === 'you' || name === 'milk') marks = { ...marks, noLegs: true };
+      if (name === 'you') { if (/pointer|knock|rusty/.test(ps)) flip = -1; if (T > EV.click + 0.2 && T < W(115)) inBed(c, T, p); if (marks.fear && T < EV.fall) { const q = tremble(T, marks.fear); c.motion.lean += q.lean; p.x += q.dx; }
+        if (T > EV.buckle) { const b = sm(EV.buckle, EV.fall + 0.05, T), f = clamp01((T - EV.fall) / (EV.floor - EV.fall)); c.motion.lean += 0.14 * b + 1.3 * f * f; y = -0.22 * b * (1 - f) + 0.12 * f + (T > EV.floor ? 0.05 * Math.exp(-(T - EV.floor) * 11) * Math.abs(Math.sin((T - EV.floor) * 30)) : 0); } }
       if (name === 'milk') { if (ps === 'pointS') flip = -1; if (T > W(122) && T < W(125)) c.motion.lean += 0.07 * Math.sin((T - W(122)) * 19); const L = loop(T); if (L > -2.4 && L < 3.4) c.motion.lean += reachLean(L); if (T > W(153) && T < W(160)) c.motion.lean -= 0.1 * sm(W(153) + 0.1, W(155), T); if (T > W(14) && T < W(21)) c.motion.lean += 0.05 * Math.sin((T - W(14)) * 7); }
-      if (name === 'she') { const near = T > EV.eyes && T < EV.lunge, j = jerk(T, { rate: 5, seed: 3, amount: near ? 0.5 : 0.25 }); c.motion.lean += j.lean; p.x += j.dx * 0.6; if (T > EV.face - 0.05) { c.motion.lean += 0.17 * sm(EV.face - 0.05, EV.face + 0.12, T) * (1 - sm(EV.lunge, EV.lunge + 0.15, T)); } }
+      if (name === 'she') { const near = T > EV.eyes && T < EV.lunge, j = jerk(T, { rate: 5, seed: 3, amount: near ? 0.5 : 0.25 }); c.motion.lean += j.lean; p.x += j.dx * 0.6; if (T > EV.face - 0.05) { c.motion.lean += 0.17 * sm(EV.face - 0.05, EV.face + 0.12, T) * (1 - sm(EV.lunge, EV.lunge + 0.15, T)); }
+        if (T > EV.fall) c.motion.lean += 0.46 * sm(EV.fall, EV.floor + 0.35, T); }
       if (name === 'hair') { y = lerp(-0.75, -0.2, sm(EV.grip - 0.12, EV.grip + 0.5, T)) - 0.7 * sm(EV.gone - 0.02, EV.gone + 0.12, T); }
       c.pivot.scale.x = flip; c.crying = false; c.set(ps, expr, marks); c.group.position.set(p.x, name === 'you' && T > EV.click + 0.2 && T < W(115) ? c.group.position.y : y, p.z);
       if (name === 'milk' && T > W(37)) c.group.visible = c.group.visible && (T < W(62) || T > EV.bell2);
@@ -164,11 +173,41 @@ function props(w, api, from, C) {
     k.add(lm, strip(0.007, 2.13, -0.437, 1.075), strip(0.007, 2.13, 0.437, 1.075), strip(0.88, 0.007, 0, 2.146), strip(0.88, 0.018, 0, 0.014)); const rim = noRay(k.build(false)); add(rim);
     const sm_ = new THREE.MeshBasicMaterial({ map: softSprite(), color: '#ffb060', transparent: true, opacity: 0, depthWrite: false, fog: false }), spill = noRay(M(new THREE.PlaneGeometry(1.5, 1.7).rotateX(-Math.PI / 2).translate(0, 0.006, -0.6), blendKeepAlpha(sm_, true), false, false)); spill.renderOrder = 3; add(spill);
     on((T) => { const on_ = T > EV.bell2 - 0.04 && T < EV.fly + 0.06; rim.visible = spill.visible = on_; if (!on_) return; const u = sm(EV.bell2 - 0.04, EV.bell2 + 0.14, T), ring = 1 + 0.35 * Math.exp(-((T - EV.bell2 - 0.2) ** 2) / 0.002) + 0.55 * sm(EV.fly - 0.2, EV.fly, T); lm.color.setRGB(1.05 * u * ring, 0.68 * u * ring, 0.36 * u * ring); sm_.opacity = 0.42 * u * ring; }); }
+  // ---- jointed legs for you and the milkman; arms that swing when they walk; his hands and feet on the cycle
+  { const HIP = (CARD_H - (GEO.BODY_BOT - 14)) * PX_M, LG = { you: add(legs()), milk: add(legs({ r: 0.0058 })) }, SW = { you: [add(hand({ left: true })), add(hand({}))], milk: [add(hand({ left: true })), add(hand({}))] };
+    api.on_legs = (T) => {
+      if (T > EV.floor - 0.2 && C.she.group.visible) { C.she.group.rotation.x += 0.56 * sm(EV.floor - 0.2, EV.floor + 0.42, T); }      // she bends down over you
+      for (const n of ['you', 'milk']) {
+        const c = C[n], lg = LG[n], arms = SW[n]; arms.forEach((h) => (h.visible = false)); lg.visible = c.group.visible && !(n === 'you' && T > EV.click + 0.2 && T < W(115)); if (!c.group.visible) continue;
+        const push = n === 'milk' && T > EV.leave0 && T < W(62) + 0.3;
+        c.group.updateMatrixWorld(true);
+        const toCam = w.camera.position.clone().sub(c.group.position).setY(0).normalize(), m = Math.sign(c.pivot.scale.x) || 1, shoulderW = (i) => c.pivot.localToWorld(V(m * (i ? 1 : -1) * 0.1265, 0.957, 0.012));      // m: a mirrored card keeps left and right
+        if (lg.visible) {
+          const hips = [-1, 1].map((sd) => c.pivot.localToWorld(V(m * sd * 0.07, HIP, -0.012)));
+          {
+            const g = stepping(n, T); let feet = [-1, 1].map((sd) => { const v = c.group.localToWorld(V(sd * 0.078, 0, 0)); v.y = 0.012; return v; }), fwd = toCam;
+            if (g) { const ry = c.group.rotation.y, swap = -g.dir[1] * Math.cos(ry) - g.dir[0] * Math.sin(ry) < 0, gf = g.feet.map((f) => V(f.x, 0.012 + f.y, f.z)); if (swap) gf.reverse(); feet = feet.map((v, i) => v.lerp(gf[i], g.blend)); fwd = V(g.dir[0], 0, g.dir[1]); }
+            lg.userData.update(hips, feet, fwd);
+          }
+        }
+        if (c.pose === 'swing') {
+          const g = stepping(n, T), ry = c.group.rotation.y, right = V(Math.cos(ry), 0, -Math.sin(ry));
+          arms.forEach((h, i) => {
+            const sh = shoulderW(i), sd = i ? 1 : -1; h.visible = true;
+            if (push) { const bar = api.cycle.localToWorld(V(0.3, 1.01, i ? 0.21 : -0.21)), rest = sh.clone().add(right.clone().multiplyScalar(sd * 0.08)).add(V(0, -0.3, 0)); pose(h, rest.lerp(bar, sm(EV.leave0, EV.leave0 + 0.25, T)), V(0.6, -0.6, 0), V(0, -1, 0), sh, V(0, -0.07, 0)); h.userData.curl(0.95, 0.9); return; }
+            const fwd = g ? V(g.dir[0], 0, g.dir[1]) : toCam, sw = g ? Math.cos(Math.PI * g.phase + i * Math.PI) * g.blend : 0, run = g && g.run;
+            const at = sh.clone().addScaledVector(right, sd * (run ? 0.11 : 0.09)).addScaledVector(fwd, (run ? 0.24 : 0.14) * sw).add(V(0, run ? -0.17 + 0.07 * sw : -0.31 + 0.03 * Math.abs(sw), 0));
+            pose(h, at, V(0, run ? 0.2 : -1, 0).addScaledVector(fwd, run ? 1 : 0.2), toCam, sh); h.userData.curl(run ? 0.95 : 0.55, 0.6);
+          });
+        }
+      }
+    };
+  }
   // ---- the empty pouch on the sill, a drop of milk still falling
   const torn = add(pouch({ torn: true, beads: 0, seed: 21 })); torn.rotation.set(-1.28, 0.0, 0.42); torn.position.set(1.27, WIN.y0 + 0.028, 0.055); torn.scale.setScalar(1.15); api.torn = torn; const milkM = SD('#f6f8fb', { roughness: 0.15, emissive: '#9aa6b8', emissiveIntensity: 0.25 }), spill = add(noRay(M(new THREE.SphereGeometry(1, 20, 10).scale(0.06, 0.004, 0.038).translate(1.36, WIN.y0 + 0.003, 0.085), milkM))), lip = add(noRay(M(new THREE.SphereGeometry(1, 16, 10).scale(0.0055, 0.012, 0.0055).translate(1.385, WIN.y0 - 0.008, 0.152), milkM))); on((T) => { torn.visible = spill.visible = lip.visible = T > EV.stare1 - 0.1 && T < EV.spin + 0.2; });
   api.step(drips({ at: () => [1.385, WIN.y0 - 0.1, 0.153], on: (T) => T > EV.stare1 && T < W(152), n: 5, period: 0.9, size: 0.008 }));
   // ---- the cycle
-  const cy = add(cycle()); api.cycle = cy; on((T) => { const p = whereAt('milk', T), gone = T > W(63) && T < EV.bell2, d = T < W(63) ? p.x - MILK0[0] : 0; cy.visible = !gone; const go = sm(EV.leave0, EV.leave0 + 0.3, T) * (T < W(63) ? 1 : 0); cy.position.set(MILK0[0] - 0.12 + d + 0.35 * go, 0, 3.02 - 0.45 * go); cy.userData.roll(d); cy.rotation.set(0.05 * (1 - go), 0, 0); cy.userData.tl.material.opacity = T > W(30) && T < W(63) ? 0.95 : 0.5; cy.userData.tl.scale.setScalar(T > W(40) && T < W(63) ? 1.5 : 0.4); });
+  const cy = add(cycle()); api.cycle = cy; on((T) => { const p = placeAt('milk', T), gone = T > W(63) && T < EV.bell2, d = T < W(63) ? p.x - MILK0[0] : 0; cy.visible = !gone; const go = sm(EV.leave0, EV.leave0 + 0.3, T) * (T < W(63) ? 1 : 0); cy.position.set(MILK0[0] - 0.12 + d + 0.34 * go, 0, 3.02 + 0.06 * go); cy.userData.roll(d); cy.rotation.set(0.05 * (1 - go), 0, 0); cy.userData.tl.material.opacity = T > W(30) && T < W(63) ? 0.95 : 0.5; cy.userData.tl.scale.setScalar(T > W(40) && T < W(63) ? 1.5 : 0.4); });
 }
 /** A little spring after a hit at t0: a size that dies away, optionally ringing. */
 function hit(L, t0, d, f) { return L > t0 ? Math.exp(-(L - t0) * d) * (f ? Math.cos((L - t0) * f) : 1) : 0; }
@@ -176,13 +215,13 @@ const blanketTex = () => { const c = document.createElement('canvas'); c.width =
 
 // ================================================================ the lens
 const kick = (T, t0, a, d = 8) => (T > t0 ? a * Math.exp(-(T - t0) * d) : 0);
-function shakeAt(T) { const L = loop(T); return kick(L, EV.one, 0.008) + kick(L, EV.two, 0.012) + kick(T, EV.take + 0.1, 0.004) + kick(T, EV.grip, 0.012) + kick(T, EV.fly + 0.18, 0.02) + kick(T, EV.face, 0.022, 6) + (T > EV.lunge && T < EV.spin + 0.3 ? 0.016 * sm(EV.lunge, EV.lunge + 0.3, T) * (1 - sm(EV.spin, EV.spin + 0.3, T)) : 0); }
+function shakeAt(T) { const L = loop(T); return kick(L, EV.one, 0.008) + kick(L, EV.two, 0.012) + kick(T, EV.take + 0.1, 0.004) + kick(T, EV.grip, 0.012) + kick(T, EV.fly + 0.18, 0.02) + kick(T, EV.face, 0.022, 6) + kick(T, EV.floor, 0.055, 7) + (T > EV.lunge && T < EV.spin + 0.3 ? 0.016 * sm(EV.lunge, EV.lunge + 0.3, T) * (1 - sm(EV.spin, EV.spin + 0.3, T)) : 0); }
 function lens(w, from) { w.cameraFn = (t, c) => { const T = from + t, k = CAM(T), a = shakeAt(T), wv = (n, p) => Math.sin((T * n * TAU) / END + p), g = 0.0026; c.near = 0.05; c.position.set(k.p[0] + a * 0.7 * Math.sin(T * 59), k.p[1] + a * Math.sin(T * 71), k.p[2]); c.up.set(0, 1, 0); c.lookAt(c.position.x + k.f[0], c.position.y + k.f[1], c.position.z + k.f[2]); c.rotateX(g * (0.6 * wv(18, 0.4) + 0.4 * wv(49, 2.1)) + a * 0.12 * Math.sin(T * 47)); c.rotateY(g * (0.6 * wv(16, 1.7) + 0.4 * wv(42, 0.2))); c.rotateZ(rollAt(T) + a * 0.2 * Math.sin(T * 53)); c.fov = k.fov; c.updateProjectionMatrix(); c.updateMatrixWorld(); }; }
 /** A slow lean of the picture where something is wrong. */
-const rollAt = track([[0, 0], [W(103), 0], [W(108), 0.05], [EV.gone + 0.2, 0], [W(132), 0], [WE(135), -0.035], [W(138), 0], [W(156), 0], [W(166), 0.045], [EV.lunge + 0.3, 0.02], [W(173), 0], [END, 0]]);
+const rollAt = track([[0, 0], [W(103), 0], [W(108), 0.05], [EV.gone + 0.2, 0], [W(132), 0], [WE(135), -0.035], [W(138), 0], [W(156), 0], [W(166), 0.045], [EV.lunge + 0.3, 0.02], [EV.fall, 0.11], [EV.floor, 0.26], [56.95, -0.14], [57.7, 0], [END, 0]]);
 /** Sharpness follows what each landing is about. */
 const FOCUS = track(R.map(([t, p, l, , , ...see]) => { const s = see[0], q = !s ? null : typeof s === 'string' ? (() => { const a = whereAt(s, t); return [a.x, 1.36, a.z]; })() : s, d = q ? shot(t, q)?.z : null; return [t, Math.max(0.45, d || Math.hypot(l[0] - p[0], l[1] - p[1], l[2] - p[2]))]; }));
-const DARK = track([[0, 0.5], [W(60), 0.5], [W(63), 0.45], [EV.shut1, 0.6], [EV.gap1, 0.75], [EV.open2 + 0.2, 0.55], [EV.click - 0.02, 0.55], [EV.click + 0.05, 0.72], [EV.fly - 0.1, 0.72], [W(114), 0.5], [W(131), 0.6], [W(155), 0.7], [EV.face, 0.9], [EV.spin, 0.9], [W(174), 0.5], [END, 0.5]]);
+const DARK = track([[0, 0.5], [W(60), 0.5], [W(63), 0.45], [EV.shut1, 0.6], [EV.gap1, 0.75], [EV.open2 + 0.2, 0.55], [EV.click - 0.02, 0.55], [EV.click + 0.05, 0.72], [EV.fly - 0.1, 0.72], [W(114), 0.5], [W(131), 0.6], [W(155), 0.7], [EV.face, 0.9], [EV.mine, 0.95], [57.0, 0.85], [57.8, 0.5], [END, 0.5]]);
 
 function build(s) {
   const w = new World({ grade: 'night' }), from = s.from, up = w.update.bind(w), api = { early: [], steps: [], late: [] }; lens(w, from); api.step = (o) => { w.scene.add(o); api.steps.push((T, ww) => o.userData.step(T, ww)); return o; };
@@ -193,7 +232,7 @@ function build(s) {
     for (const n of ['his', 'yl', 'yr', 'mine', 'touch']) { const h = api[n], now = h.visible && inPic(h), p = seen[n]; if (p && T - p.T < 0.08 && T > p.T && h.visible !== p.vis && (now || p.pic)) bad.push(`${n} ${h.visible ? 'appears' : 'vanishes'}`); seen[n] = { T, vis: h.visible, pic: now }; }
     for (const [n, h] of [['milk', api.his], ['you', api.mine]]) { const c = C[n], om = /^link/.test(c.pose); if (c.group.visible && om !== h.visible) bad.push(`${n}: ${om ? 'an arm is missing' : 'one arm too many'}`); }
     for (const b of bad) w.asserts.push({ name: `${b} at ${T.toFixed(2)} s`, fn: () => false }); return !bad.length; } }]; const seen = {};
-  w.update = (t) => { up(t); const T = from + t; w.scene.updateMatrixWorld(); for (const f of api.late) f(T, w); w.scene.updateMatrixWorld(); }; w.dof = { amount: 0.75, focus: 3 }; w.onUpdate((t) => { const T = from + t, L = loop(T), k = sm(-1.3, -0.7, L) * (1 - sm(W(7), W(9), L)); w.dof.focus = lerp(FOCUS(T), 0.82, k); w.dof.amount = lerp(0.75, 0.3, k); }); return w;
+  w.update = (t) => { up(t); const T = from + t; w.scene.updateMatrixWorld(); for (const f of api.late) f(T, w); w.scene.updateMatrixWorld(); api.on_legs(T); w.scene.updateMatrixWorld(); }; w.dof = { amount: 0.75, focus: 3 }; w.onUpdate((t) => { const T = from + t, L = loop(T), k = sm(-1.3, -0.7, L) * (1 - sm(W(7), W(9), L)); w.dof.focus = lerp(FOCUS(T), 0.82, k); w.dof.amount = lerp(0.75, 0.3, k); }); return w;
 }
 const BEATS = [0, 10, 22, 30, 37, 57, 72, 83, 96, 111, 122, 136, 148, 169].map((word) => ({ word, size: 'wide', build }));
 const SHOTS = onWords(WORDS, BEATS, { tail: END - WORDS[WORDS.length - 1].end });
