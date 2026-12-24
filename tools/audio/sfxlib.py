@@ -363,7 +363,26 @@ def key_drop(p):
         t = T(0.7); c = sum(b * np.sin(2 * np.pi * f * k * t) * np.exp(-t / (0.16 / k)) for k, b in [(1, 1), (1.52, 0.7), (2.3, 0.5), (3.4, 0.35)]) + 0.8 * np.sin(2 * np.pi * 190 * t) * np.exp(-t / 0.03); i = int(at * SR); j = min(len(x), i + len(c)); x[i:j] += a * c[: j - i]
     return norm(x)
 def earth(p): d = p.get('dur', 0.6); t = T(d); return norm(np.sin(2 * np.pi * (95 - 30 * t / d) * t) * np.exp(-t / 0.06) + 0.9 * grains(d, 240, 200, 2400, 0.005) * np.exp(-t / 0.2))
+# ---- a house at night (milk packet, 24 Dec 2026)
+def plastic(p): d = p.get('dur', 0.22); t = T(d); return norm(grains(d, 520, 2200, 9500, 0.002) * np.exp(-t / 0.09))
+def seal(p): d = 0.4; t = T(d); return norm(band(noise(d), 180, 1100) * np.sin(np.pi * np.clip(t / 0.22, 0, 1)) ** 2 * 0.7 + np.sin(2 * np.pi * (130 - 90 * t / d) * t) * np.exp(-np.maximum(0, t - 0.12) / 0.05) * (t > 0.12))
+def hum(p):
+    d = p.get('dur', 2.0); t = T(d); x = np.sin(2 * np.pi * 100 * t) + 0.55 * np.sin(2 * np.pi * 150 * t) + 0.25 * np.sin(2 * np.pi * 300 * t) + 0.6 * norm(band(noise(d), 60, 420)); return norm(x * np.minimum(1, t / 0.15) * np.clip((d - t) / 0.012, 0, 1))      # it stops dead
+def tube(p):
+    d = p.get('dur', 0.9); t = T(d); x = band(np.sign(np.sin(2 * np.pi * 100 * t)), 300, 5000) * (0.25 + 0.75 * (t > 0.34))
+    for at in (0.0, 0.13, 0.22, 0.34): x += 3.0 * band(noise(d), 2500, 9000) * np.exp(-np.maximum(0, t - at) / 0.006) * (t >= at)
+    return norm(x * np.clip((d - t) / 0.3, 0, 1))
+def fan(p):
+    d = p.get('dur', 4.0); t = T(d); return norm(band(noise(d), 120, 800) * (0.25 + 0.75 * np.sin(np.pi * 1.4 * t) ** 6) * fade(d, 0.6, 0.6))
+def breath(p):
+    d = p.get('dur', 1.1); t = T(d); e = np.sin(np.pi * np.clip(t / (d * 0.62), 0, 1)) ** 2 + 0.6 * np.sin(np.pi * np.clip((t - d * 0.66) / (d * 0.34), 0, 1)) ** 2; return norm(band(noise(d), 500, 2400) * e + 0.5 * grains(d, 45, 900, 4000, 0.003) * e)
+def dog(p):
+    d = 0.75; x = np.zeros(int(SR * d))
+    for at, f in ((0.0, (470, 380)), (0.27, (430, 340))):
+        v = vocal(0.16, f, ((650, 160, 1.0), (1150, 220, 0.8), (2400, 300, 0.3)), 0.55, 0.12); i = int(at * SR); j = min(len(x), i + len(v)); x[i:j] += v[: j - i]
+    return norm(band(x, 250, 2200))
 SFX = {k: v for k, v in globals().items() if callable(v) and k in (
+    'plastic', 'seal', 'hum', 'tube', 'fan', 'breath', 'dog',
     'sprinkler', 'siren', 'dialtone', 'phone', 'splash', 'water_rush', 'drip', 'squelch', 'whoosh', 'thud', 'impact', 'boom', 'clank', 'wood_scrape', 'creak', 'winch', 'gulp', 'hooves', 'snort',
     'whinny', 'footsteps', 'crowd', 'drum_hit', 'drum_roll', 'horn', 'bugle', 'bell', 'chime', 'tick', 'riser', 'downer', 'sting_dark', 'sting_win', 'wind',
     'jet', 'lava', 'fire', 'ignite', 'sizzle', 'engine', 'rock_crack', 'rocks', 'timber', 'grind', 'wave', 'sea', 'gulls', 'squeak', 'pop', 'flop', 'clicks', 'counter',

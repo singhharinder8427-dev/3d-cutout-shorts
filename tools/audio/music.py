@@ -190,3 +190,34 @@ def render_tender(tension, dur, opt=None):
     src = np.fft.rfft(send + 0.1 * dry); wet = lambda seed: np.fft.irfft(src * np.fft.rfft(room(seed)), n)
     mid = dry + 0.6 * send + 0.5 * wet(21); side = 0.5 * wet(22); k = 0.95 / np.percentile(np.abs(mid), 99.9); mid, side = np.tanh(mid * k * 0.9), side * k * 0.9
     reps = int(np.ceil(dur * SR / n)); return np.tile(mid, reps)[: int(SR * dur)], np.tile(side, reps)[: int(SR * dur)]
+
+
+# ================================================================ style "horror" (milk packet, 24 Dec 2026): a low drone and a heartbeat, silence where the story needs it; loops with the film
+def render_horror(tension, dur, opt=None):
+    """opt: heart [[from, to, bpm0, bpm1, level]], risers [[from, to, level]], breaks [[from, to, level]], seed. Returns (mono, side). Every held tone
+    fits the film length a whole number of times, so the end meets the start."""
+    opt = opt or {}; rng = np.random.default_rng(opt.get('seed', 3)); n = int(SR * dur) + SR; t = np.arange(n) / SR
+    snap = lambda f: round(f * dur) / dur; s = lambda f, ph=0.0: np.sin(2 * np.pi * snap(f) * t + ph)
+    tn = curve(tension, n)
+    drone = s(55) + 0.7 * s(55.35) + 0.45 * s(82.4) + 0.25 * s(110.2) + 0.55 * s(58.27) * sm(0.45, 0.9, tn)          # the sour note creeps in as fear rises
+    drone *= (0.22 + 0.78 * tn) * (0.82 + 0.18 * s(2.0 / dur))
+    air = norm(band(noise(n / SR)[:n], 250, 1100)) * 0.22 * (0.45 + 0.55 * tn)
+    wob = 0.004 * np.sin(2 * np.pi * snap(4.5) * t)
+    high = (np.sin(2 * np.pi * snap(932.3) * t + 9 * wob) + np.sin(2 * np.pi * snap(987.8) * t - 7 * wob)) * sm(0.6, 0.95, tn) * 0.07
+    out = 0.5 * drone + air + high
+    for a, b, bpm0, bpm1, lvl in opt.get('heart', []):
+        x = a
+        while x < b:
+            bpm = bpm0 + (bpm1 - bpm0) * (x - a) / max(1e-6, b - a)
+            for off, amp in ((0.0, 1.0), (0.19, 0.65)):
+                d = T(0.22); thump = np.sin(2 * np.pi * (62 - 90 * d) * d) * np.exp(-d / 0.05) * np.minimum(1, d / 0.004); i = int((x + off) * SR); j = min(n, i + len(thump)); out[i:j] += 1.5 * lvl * amp * thump[: j - i]
+            x += 60.0 / bpm
+    for a, b, lvl in opt.get('risers', []):
+        r = riser({'dur': b - a}) * lvl; i = int(a * SR); j = min(n, i + len(r)); out[i:j] += r[: j - i]
+    gate = np.ones(n)
+    for a, b, lvl in opt.get('breaks', []):
+        gate *= 1 - (1 - lvl) * sm(a - 0.25, a, t) * (1 - sm(b, b + 0.12, t))
+    side = (np.roll(air, int(0.013 * SR)) - air) * 0.8 + high * 0.6
+    k = np.max(np.abs(out[: int(SR * dur)])) + 1e-9
+    return (out * gate / k * 0.9)[: int(SR * dur)], (side * gate / k * 0.9)[: int(SR * dur)]
+

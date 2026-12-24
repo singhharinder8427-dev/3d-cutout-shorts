@@ -29,7 +29,7 @@ V = os.path.abspath(next((a for a in args if not a.startswith('--') and os.path.
 OUT = os.path.join(V, 'out', 'audio'); os.makedirs(OUT, exist_ok=True)
 
 # per-kind default level in dB relative to the voice's loudness reference (peak 0 dB = the voice's own level)
-DB = {'splash': -9, 'water_rush': -16, 'drip': -18, 'squelch': -14, 'whoosh': -12, 'thud': -10, 'impact': -8, 'boom': -8, 'clank': -12, 'wood_scrape': -15, 'creak': -15, 'winch': -14,
+DB = {'plastic': -19, 'seal': -15, 'hum': -27, 'tube': -23, 'fan': -27, 'breath': -19, 'dog': -27, 'splash': -9, 'water_rush': -16, 'drip': -18, 'squelch': -14, 'whoosh': -12, 'thud': -10, 'impact': -8, 'boom': -8, 'clank': -12, 'wood_scrape': -15, 'creak': -15, 'winch': -14,
       'gulp': -14, 'hooves': -12, 'snort': -14, 'whinny': -12, 'footsteps': -16, 'crowd': -22, 'drum_hit': -10, 'drum_roll': -12, 'horn': -14, 'bugle': -13, 'bell': -15, 'chime': -16,
       'tick': -20, 'riser': -16, 'downer': -14, 'sting_dark': -10, 'sting_win': -12, 'wind': -24,
       'jet': -22, 'lava': -22, 'fire': -20, 'ignite': -12, 'sizzle': -20, 'engine': -13, 'rock_crack': -9, 'rocks': -17, 'timber': -12, 'grind': -16, 'wave': -11, 'sea': -27, 'gulls': -21,
@@ -83,7 +83,7 @@ else:
     sfx, sfx_side = sfx[:N], sfx_side[:N]
     # music: tension curve = scene's + hand-written (hand-written wins when both give points); ducked under speech
     tension = cfg.get('tension') or scene.get('tension') or []
-    mc = cfg.get('music', {}); fn = MUSIC.render_score if mc.get('style') == 'score' else MUSIC.render_tender if mc.get('style') == 'tender' else (lambda *a: (MUSIC.render(*a), None))
+    mc = cfg.get('music', {}); fn = MUSIC.render_horror if mc.get('style') == 'horror' else MUSIC.render_score if mc.get('style') == 'score' else MUSIC.render_tender if mc.get('style') == 'tender' else (lambda *a: (MUSIC.render(*a), None))
     mus, mus_side = (np.zeros(N), None) if flag('no-music') or not tension and not mc else fn(tension or [[0, 0.3], [DUR, 0.3]], DUR, mc)
     fit = lambda x: np.pad(x, (0, max(0, N - len(x))))[:N]; mus = fit(mus); mus_side = fit(mus_side) if mus_side is not None else mus * 0
     mdb = float(opt('music-db', cfg.get('music', {}).get('gain_db', -23)))
@@ -99,7 +99,7 @@ else:
     tgt = opt('target-lufs', cfg.get('lufs', '-14'))
     # one fixed gain to the target, then a limiter that only touches stray peaks (loudnorm's riding gain pumped the bed up in every pause)
     rr = subprocess.run([FF, '-hide_banner', '-i', os.path.join(OUT, 'raw.wav'), '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr; gain = float(tgt) - float(re.findall(r'I:\s+(-?[\d.]+) LUFS', rr)[-1])
-    subprocess.run([FF, '-v', 'error', '-y', '-i', os.path.join(OUT, 'raw.wav'), '-af', f'volume={gain:.2f}dB,alimiter=limit=0.84:attack=3:release=60:level=false:latency=1', '-ar', str(SR), '-ac', '2', os.path.join(OUT, 'mix.wav')], check=True)
+    subprocess.run([FF, '-v', 'error', '-y', '-i', os.path.join(OUT, 'raw.wav'), '-af', f'volume={gain:.2f}dB,alimiter=limit={float(cfg.get('limit', 0.84))}:attack=3:release=60:level=false:latency=1', '-ar', str(SR), '-ac', '2', os.path.join(OUT, 'mix.wav')], check=True)
     print(f'gain to target: {gain:+.1f} dB')
     mix = decode(os.path.join(OUT, 'mix.wav'))
     if unknown: print('UNKNOWN SOUNDS (skipped):', sorted(set(map(str, unknown))), '; known:', ', '.join(sorted(SFX)))
@@ -116,7 +116,7 @@ voiced = vo_env_c > 0.6
 # how loud is the bed (everything but the voice) against the voice while someone speaks: scale the voice to its place in the mix by least squares
 k = float(np.dot(mix[voiced], vo_loud[voiced]) / (np.dot(vo_loud[voiced], vo_loud[voiced]) + 1e-12)) if voiced.any() else 1.0
 bed = mix - k * vo_loud; snr = 20 * np.log10(np.sqrt(np.mean((k * vo_loud[voiced]) ** 2) + 1e-12) / np.sqrt(np.mean(bed[voiced] ** 2) + 1e-12)) if voiced.any() else 99
-clip = float(np.mean(np.abs(mix) > 0.99))
+clip = float(np.mean(np.abs(np.frombuffer(subprocess.run([FF, '-v', 'error', '-i', os.path.join(OUT, 'mix.wav'), '-ac', '2', '-f', 'f32le', '-'], capture_output=True, check=True).stdout, dtype=np.float32)) > 0.99))      # counted on the two real channels
 times = [cue_time(c) for c in cues]; bad_t = [t for t in times if t < 0 or t > DUR]
 dens = (len(times) / DUR) * 60 if DUR else 0
 rows = [('loudness', I, f'{I} LUFS', I is not None and abs(I - float(cfg.get('lufs', -14))) <= 1.5, 'target ±1.5'),
