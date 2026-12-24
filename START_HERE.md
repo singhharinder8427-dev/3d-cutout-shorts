@@ -24,7 +24,7 @@ If you cannot list them, you have not read the files: go back to step 1.
 The channel has **no mascot: never put a character in the branding.** Files, colours and the about text are in `brand/README.md`. Use this name in publish notes and end cards.
 
 ## 2c. In progress
-**"The Second Packet of Milk"** (`videos/milk-packet/`, 23 Dec 2026): the first Hindi Short and the first horror Short (Small Tales). The user's voice take is final; first video (v2) rendered and sent; the user's verdict (24 Dec): needs an Indian look, real walking, and real horror sound. **The revision is built, locked and waiting for the user's go-ahead on the full render (ask: cloud or PC?). Not rendered yet.** 58.6 s, 14 beats, one camera, hands per Standing Order 15; `videos/milk-packet/` has the render notes. Read its `approved.md`, `guide/hindi.md` and `guide/horror.md`.
+**"The Second Packet of Milk"** (`videos/milk-packet/`, 23 Dec 2026): the first Hindi Short and the first horror Short (Small Tales). The user's voice take is final; first video (v2) rendered and sent; the user's verdict (24 Dec): needs an Indian look, real walking, and real horror sound. **The revision (v3) was rendered on the cloud and sent on 24 Dec 2026 with recorded horror sound; verdict not given yet: ask.** 58.6 s, 14 beats, one camera, hands per Standing Order 15; `videos/milk-packet/` has the render notes. Read its `approved.md`, `guide/hindi.md` and `guide/horror.md`.
 
 **"The Elevator That Fell 75 Floors"** (`videos/elevator-fall/`, 23 Dec 2026): 51.8 s, 13 beats, final video rendered on the cloud; music and effects added on request (`audio.json`). **Verdict not given yet: ask.** See its `approved.md`.
 
