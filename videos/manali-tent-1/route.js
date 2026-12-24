@@ -3,7 +3,7 @@ import { BANGLE, BOARD, END, EV, faceAt, HOOK, SPY, W, WE } from './time.js';
 const TAU = Math.PI * 2, on = (who, x = 0, y = 0.12) => ({ who, x, y }), WT = [HOOK[0], 1.06, HOOK[2]];
 export const R = [
   // 1: out over the valley with the shout, back with the echo
-  [0, [0.42, 1.42, 10.35], on('vicky', 0.02, 0.1), 62, '1 mid-shout', 'vicky'], [0.75, [0.36, 1.75, 12.6], [0.0, 1.5, 8.2], 60, '1 out with it'], [W(5), [0.1, 2.7, 17.2], [0.0, 1.95, 7.6], 58, '1 over the valley'], [W(8) + 0.15, [-0.2, 2.75, 17.9], [-0.05, 2.2, 6], 57, '1 the echo'], [W(11), [-0.55, 2.3, 15.2], [-0.35, 1.8, 7], 57, '1 comes back'],
+  [0, [0.42, 1.42, 10.35], on('vicky', 0.02, 0.1), 62, '1 mid-shout', 'vicky'], [0.75, [0.75, 1.7, 12.0], [0.05, 1.5, 8.2], 60, '1 out with it'], [W(5), [1.5, 2.3, 13.9], [0.0, 1.75, 7.8], 58, '1 over the valley'], [W(8) - 0.02, [0.7, 3.3, 16.6], [-0.05, 2.1, 6.6], 57, '1 the echo'], [W(10) + 0.1, [-0.7, 2.7, 15.6], [-0.2, 1.9, 7], 57, '1 comes back'], [W(12), [-1.05, 1.9, 12.6], [-0.7, 1.6, 7.6], 56, '1 to us'],
   // 2: four faces, then the trees behind you
   [W(14) + 0.12, [-1.18, 1.5, 10.25], on('rohit', -0.02, 0.12), 54, '2 rohit', 'rohit'], [W(15) + 0.14, [-0.42, 1.52, 10.25], on('aman', 0, 0.12), 54, '2 aman', 'aman'], [W(16) + 0.14, [0.44, 1.52, 10.35], on('vicky', 0, 0.12), 54, '2 vicky', 'vicky'], [W(17) + 0.16, [1.42, 1.54, 10.05], on('you', 0, 0.12), 53, '2 you', 'you'], [W(21), [1.95, 1.56, 9.95], on('you', -0.34, 0.12), 50, '2 past you', 'you'], [W(23) + 0.02, [2.2, 1.55, 9.6], [SPY[0] - 0.12, 0.8, SPY[1]], 33, '2 somebody is there', SPY], [9.0, [2.24, 1.52, 9.35], [SPY[0] - 0.05, 0.75, SPY[1]], 27, '2 gone', SPY],
   // 3: laughter, then every crow leaves
