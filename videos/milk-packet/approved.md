@@ -12,3 +12,4 @@
 - 23 Dec 2026, during the build the user: hands must be the characters' own design and never hidden (now Standing Order 15; every person's hand redone in black line style).
 - 23 Dec 2026: film built (scene.js, route.js, time.js), all 14 beats pass `tools/qa.mjs`, picture board ready (STOP 4), awaiting the user's verdict. Not yet checked in motion; no video rendered; sound and music not made.
 - Build notes: `route_check.mjs` tests the camera, cut heads and the first 4 seconds without rendering (run it after any route edit). `PASSING` and `HIDE` in `time.js` list the deliberate wipes and passes the QA skips.
+- 24 Dec 2026, STOP 4: the user: "Approve, render on cloud" (picture board approved; consent to render the video on the cloud). Render: tools/render-parts.sh, motion blur standard.
