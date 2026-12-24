@@ -201,3 +201,4 @@ side-parted hair, cool blue night against warm door light, jointed legs, recorde
 "We need to make our character little 3D when they fall down, so it doesn't look 2D: only on the occasions when we are going to get exposed for the 2D look."
 Falling, fainting, lying down, spinning, or a camera that sees a person from the side, above or below: the person must have real depth there (a rounded head and body with the same
 face, hair and clothes), and the change from card to solid must not be visible. Facing shots stay as they are. Test with a short moving clip.
+**Not built yet (user, 24 Dec 2026): "from the next horror video remind me this rule, we will build then, not now."** At the start of the next horror video, remind the user of this rule and build it then.
