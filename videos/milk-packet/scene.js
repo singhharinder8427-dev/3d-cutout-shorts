@@ -1,6 +1,6 @@
 // "The Second Packet of Milk" (Hindi, horror, Small Tales): 14 beats on the voice's story words (storyboard.md), one camera curve (route.js) through one house.
 // END = 58.6 (read by tools/render-parts.sh; the value itself lives in time.js)
-import { Card, film, GRIPS, onWords, wordAt, World } from 'cutout';
+import { blendKeepAlpha, Card, film, glow, GRIPS, onWords, softSprite, wordAt, World } from 'cutout';
 import * as THREE from 'three';
 import { jerk, tremble, vignette } from '/kit/horror.js';
 import { burst, hash, Kit, M, noRay, rod, SD, steam, TAU, V } from './base.js';
@@ -159,6 +159,11 @@ function props(w, api, from, C) {
     c2.visible = T > EV.grip - 0.12 && T < EV.gone + 0.12; if (c2.visible) { const k = sm(EV.grip - 0.12, EV.grip + 0.04, T) * (1 - sm(EV.gone, EV.gone + 0.09, T)), at = V(HEADB.x - 0.17 - 0.2 * (1 - k), 0.93, BED.z1 + 0.075); pose(c2, at, V(1, 0.08, 0.14), V(0.14, 0, -1), at.clone().add(V(-0.35, -0.25, -0.35))); c2.userData.each([0, 1, 2, 3].map((i) => 0.08 + 0.5 * sm(EV.grip + i * 0.075, EV.grip + 0.1 + i * 0.075, T)), 0.55); }
     c3.visible = T > EV.finger - 0.1 && T < EV.lunge + 0.06; if (c3.visible) { const k = sm(EV.finger - 0.12, EV.finger + 0.24, T), q = whereAt('you', T), at = V(q.x + 0.4, lerp(0.95, 1.3, k), q.z - 0.1); pose(c3, at, V(0.05 + 0.03 * Math.sin(T * 3), 1, 0.08), V(-0.25, 0.05, 1), shoulder(C.she, 1)); c3.userData.each([0.03 + 0.05 * Math.sin(T * 2.3), 0.95, 1, 1], 0.8); }
   });
+  // ---- the cycle bell at dawn: warm light rims the front door from outside, then it flies open
+  { const lm = glow(new THREE.MeshBasicMaterial({ color: '#000000', fog: false }), 0.7), k = new Kit(), strip = (w, h, x, y) => new THREE.PlaneGeometry(w, h).rotateY(Math.PI).translate(x, y, -0.142);
+    k.add(lm, strip(0.007, 2.13, -0.437, 1.075), strip(0.007, 2.13, 0.437, 1.075), strip(0.88, 0.007, 0, 2.146), strip(0.88, 0.018, 0, 0.014)); const rim = noRay(k.build(false)); add(rim);
+    const sm_ = new THREE.MeshBasicMaterial({ map: softSprite(), color: '#ffb060', transparent: true, opacity: 0, depthWrite: false, fog: false }), spill = noRay(M(new THREE.PlaneGeometry(1.5, 1.7).rotateX(-Math.PI / 2).translate(0, 0.006, -0.6), blendKeepAlpha(sm_, true), false, false)); spill.renderOrder = 3; add(spill);
+    on((T) => { const on_ = T > EV.bell2 - 0.04 && T < EV.fly + 0.06; rim.visible = spill.visible = on_; if (!on_) return; const u = sm(EV.bell2 - 0.04, EV.bell2 + 0.14, T), ring = 1 + 0.35 * Math.exp(-((T - EV.bell2 - 0.2) ** 2) / 0.002) + 0.55 * sm(EV.fly - 0.2, EV.fly, T); lm.color.setRGB(1.05 * u * ring, 0.68 * u * ring, 0.36 * u * ring); sm_.opacity = 0.42 * u * ring; }); }
   // ---- the empty pouch on the sill, a drop of milk still falling
   const torn = add(pouch({ torn: true, beads: 0, seed: 21 })); torn.rotation.set(-1.28, 0.0, 0.42); torn.position.set(1.27, WIN.y0 + 0.028, 0.055); torn.scale.setScalar(1.15); api.torn = torn; const milkM = SD('#f6f8fb', { roughness: 0.15, emissive: '#9aa6b8', emissiveIntensity: 0.25 }), spill = add(noRay(M(new THREE.SphereGeometry(1, 20, 10).scale(0.06, 0.004, 0.038).translate(1.36, WIN.y0 + 0.003, 0.085), milkM))), lip = add(noRay(M(new THREE.SphereGeometry(1, 16, 10).scale(0.0055, 0.012, 0.0055).translate(1.385, WIN.y0 - 0.008, 0.152), milkM))); on((T) => { torn.visible = spill.visible = lip.visible = T > EV.stare1 - 0.1 && T < EV.spin + 0.2; });
   api.step(drips({ at: () => [1.385, WIN.y0 - 0.1, 0.153], on: (T) => T > EV.stare1 && T < W(152), n: 5, period: 0.9, size: 0.008 }));
