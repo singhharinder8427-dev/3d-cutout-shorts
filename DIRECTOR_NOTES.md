@@ -333,3 +333,9 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **No horror vibe:** "we need heart beat sound, shouting, gasping, fainting, and a continuous bg horror music". Recorded sounds (Epidemic Sound through Higgsfield) instead of code-made ones; the person faints on screen.
 
 - **Recorded sound worked into the mix (24 Dec 2026, Milk packet revision):** code-made sound did not read as horror to the user. `tools/audio/mix.py` now takes recorded files as cues (`"file"`, `from`, `dur`, `loop`, `duck`); `videos/milk-packet/cues.mjs` places them from the film's own timings, footsteps from `gait.js`. Keep hits ducked under the voice (about 0.68) or they swallow words. The user has not judged this sound yet.
+
+### Verdict on Milk packet v3 (24 Dec 2026): approved, "this is the style"
+- "Mind blowing... awesome, now the Indian feel is coming: the rangoli on the door, the style of house, the lock, newspaper below, the milkman, everything perfect. I'll post this one as it is."
+  Do not change or re-render it. Style locked for Indian horror (Standing Order 19).
+- One weakness named: the falling character looks 2D. Next films give people depth wherever flatness would show (Standing Order 20). Not built yet: the cards are flat planes.
+- Next idea from the user: a long story told in parts, so the audience waits for the next one.

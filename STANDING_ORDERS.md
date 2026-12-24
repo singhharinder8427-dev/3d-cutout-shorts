@@ -191,3 +191,13 @@ Continuous horror music from first frame to last, an audible heartbeat that spee
 
 ## 18. Hindi Shorts look Indian (user, 24 Dec 2026)
 Hairstyles, clothes (kurta, dhoti, saree, gamchha, turban), skin tones and props must read as Indian at a glance.
+
+## 19. Indian horror keeps the Milk packet v3 look (user, 24 Dec 2026)
+"Mind blowing... the Indian feel is coming... for the horror films Indian, please lock this type of style." Every Indian horror film starts from `videos/milk-packet/`:
+rangoli, door garland and tulsi at the house, old painted walls, rusty lock and webs, newspapers on the ground, the milkman-style people (turban, kurta, towel, tilak),
+side-parted hair, cool blue night against warm door light, jointed legs, recorded horror sound (§17). New places and people are built to this level of detail.
+
+## 20. No flat card where the flatness would show (user, 24 Dec 2026)
+"We need to make our character little 3D when they fall down, so it doesn't look 2D: only on the occasions when we are going to get exposed for the 2D look."
+Falling, fainting, lying down, spinning, or a camera that sees a person from the side, above or below: the person must have real depth there (a rounded head and body with the same
+face, hair and clothes), and the change from card to solid must not be visible. Facing shots stay as they are. Test with a short moving clip.

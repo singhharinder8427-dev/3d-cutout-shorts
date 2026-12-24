@@ -50,6 +50,9 @@ Invented or real: invented
 Ask for every row: does it follow from the line before? Does anyone speak or act before the script brings them in? Is the time of day right? Would a sensible person have acted sooner?
 Would this clue give the twist away? Could the thing really behave like this without being noticed? Does the last line stand as a full thought and lead into line 1?
 
+## Locked look (user, 24 Dec 2026)
+Indian horror starts from `videos/milk-packet/` (v3): Standing Orders 19 and 20.
+
 ## Acting and look (`kit/horror.js`, opt-in)
 A horror scene imports `'/kit/horror.js'`; ordinary Shorts never load it. Example: `videos/horror-test/scene.js`.
 | What | Names |
