@@ -4,6 +4,7 @@ Built 23 Dec 2026 from `guide/horror_research.md` and the user's corrections on 
 
 ## The user's rules
 - **It is happening to the viewer** from the first word. No "YOU" label or name tag on screen. तुम in the narration is fine where it sounds natural (the user's own final take says "पर तुम तो घर पर अकेले रहते हो"). A real place or case is revealed late.
+- **Fast voice (Standing Order 21).** The syllable limit below and `tools/script-check.mjs` still assume the old slow pace (4.6 a second): measure the first fast take and update both.
 - **Under 55 seconds** (at most about 250 syllables; the milk packet's 271 took 58.6 s with its pauses trimmed, 69.4 s as recorded), the voice with no pauses, **one continuous shot,** and **the viewer must not notice the end:** the last line runs into the first.
 - More horror: tension, suspicion, small details, sound effects and music (planned with the script, added after the picture is locked).
 - **Every line must make sense** (the logic table below). Devanagari, easy Hindi, Indian units, English title.

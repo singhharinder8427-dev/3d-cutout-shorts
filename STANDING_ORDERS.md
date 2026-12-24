@@ -202,3 +202,8 @@ side-parted hair, cool blue night against warm door light, jointed legs, recorde
 Falling, fainting, lying down, spinning, or a camera that sees a person from the side, above or below: the person must have real depth there (a rounded head and body with the same
 face, hair and clothes), and the change from card to solid must not be visible. Facing shots stay as they are. Test with a short moving clip.
 **Not built yet (user, 24 Dec 2026): "from the next horror video remind me this rule, we will build then, not now."** At the start of the next horror video, remind the user of this rule and build it then.
+
+## 21. Shorts need a fast voice (user, 24 Dec 2026)
+"The audio is very slow, suitable for long videos. For our Short we need audio that is fast, so that we can cover most under 60 seconds." (Milk packet: 271 syllables in 58.6 s, 4.6 a second.)
+Before the full voice take, say this and ask for a fast read: generator speed 1.1-1.2 and a "fast, urgent" style line (proposed target about 5.5 syllables a second; the user has not set a number).
+Let the user hear a short sample and approve the pace before recording it all. Get the speed from the voice generator, never by stretching a finished take (SKILL.md: 1.19x sounded robotic).

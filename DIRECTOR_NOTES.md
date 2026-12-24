@@ -339,3 +339,7 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
   Do not change or re-render it. Style locked for Indian horror (Standing Order 19).
 - One weakness named: the falling character looks 2D. Next films give people depth wherever flatness would show (Standing Order 20). Not built yet: the cards are flat planes.
 - Next idea from the user: a long story told in parts, so the audience waits for the next one.
+
+### After Milk packet v3 (24 Dec 2026): voice too slow
+- "I loved the video... the audio is very slow and suitable for long form videos; for our Short we need fast audio so we can cover most under 60 seconds. Overall the video is really good and has that vibe of horror, but long way to go."
+  Standing Order 21. The approved video stays as it is.
