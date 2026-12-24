@@ -11,7 +11,7 @@ import { syllables } from '../kit/lang.js';
 
 const argv = process.argv.slice(2);
 const arg = (k, d) => { const i = argv.indexOf(`--${k}`); return i >= 0 && argv[i + 1] ? argv[i + 1] : d; };
-const target = argv.find((a) => !a.startsWith('--') && argv[argv.indexOf(a) - 1] !== '--title' && argv[argv.indexOf(a) - 1] !== '--wpm' && argv[argv.indexOf(a) - 1] !== '--lang' && argv[argv.indexOf(a) - 1] !== '--max' && argv[argv.indexOf(a) - 1] !== '--genre');
+const target = argv.find((a) => !a.startsWith('--') && argv[argv.indexOf(a) - 1] !== '--title' && argv[argv.indexOf(a) - 1] !== '--wpm' && argv[argv.indexOf(a) - 1] !== '--lang' && argv[argv.indexOf(a) - 1] !== '--max' && argv[argv.indexOf(a) - 1] !== '--genre' && argv[argv.indexOf(a) - 1] !== '--sps');
 if (!target) { console.error('usage: node tools/script-check.mjs videos/<slug> | script.txt [--title "..."] [--wpm 210]'); process.exit(2); }
 const isDir = fs.existsSync(target) && fs.statSync(target).isDirectory();
 const scriptPath = isDir ? path.join(target, 'script.txt') : target;
@@ -36,7 +36,7 @@ const RX = HI ? {
 const HARD = Object.fromEntries('परंतु:लेकिन परन्तु:लेकिन किंतु:लेकिन किन्तु:लेकिन यद्यपि:हालाँकि अत्यंत:बहुत अत्यधिक:बहुत अधिक:ज़्यादा केवल:सिर्फ़ एवं:और तथा:और अथवा:या तत्पश्चात:फिर पश्चात:बाद वास्तव:असल आश्चर्य:हैरानी आश्चर्यचकित:हैरान अद्भुत:कमाल प्रयास:कोशिश सहायता:मदद प्रतीक्षा:इंतज़ार क्रोध:गुस्सा क्रोधित:गुस्सा भयभीत:डरा निर्णय:फ़ैसला प्रारंभ:शुरू आरंभ:शुरू समाप्त:ख़त्म आवश्यक:ज़रूरी कठिन:मुश्किल नेत्र:आँख वृक्ष:पेड़ गृह:घर मित्र:दोस्त शत्रु:दुश्मन पुस्तक:किताब उपयोग:इस्तेमाल व्यक्ति:आदमी वर्ष:साल चिकित्सक:डॉक्टर विमान:जहाज़ अग्नि:आग वायु:हवा प्रकाश:रोशनी ध्वनि:आवाज़ भूमि:ज़मीन आकाश:आसमान मृत्यु:मौत जीवित:ज़िंदा प्रतिदिन:रोज़ शीघ्र:जल्दी विश्वास:भरोसा स्थान:जगह दृश्य:नज़ारा ज्ञात:पता प्राप्त:मिला प्रश्न:सवाल उत्तर:जवाब विशाल:बड़ा'.normalize('NFC').split(' ').map((p) => p.split(':')));
 const US_UNITS = Object.fromEntries('गैलन:लीटर मील:किलोमीटर माइल:किलोमीटर फ़ुट:मीटर फुट:मीटर फ़ीट:मीटर फीट:मीटर इंच:सेंटीमीटर यार्ड:मीटर पाउंड:किलो औंस:ग्राम फ़ैरनहाइट:सेल्सियस फारेनहाइट:सेल्सियस'.normalize('NFC').split(' ').map((p) => p.split(':')));
 const WPM = parseFloat(arg('wpm', '210'));
-const SPS = 4.6;                                                  // Hindi: syllables a second, from the first real take with its pauses trimmed (milk packet, 23 Dec 2026: 271 in 58.6 s; as recorded 3.9)
+const SPS = parseFloat(arg('sps', '4.6'));                                                  // Hindi: syllables a second, from the first real take with its pauses trimmed (milk packet, 23 Dec 2026: 271 in 58.6 s; as recorded 3.9)
 const MAX = arg('max') ? parseFloat(arg('max')) : HORROR ? 55 : null;          // --max 60: the Short must run under this many seconds
 
 const lines = fs.readFileSync(scriptPath, 'utf8').normalize('NFC').split('\n').map((l) => l.trim()).filter(Boolean);

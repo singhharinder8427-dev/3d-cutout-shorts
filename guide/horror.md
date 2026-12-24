@@ -26,6 +26,8 @@ Built 23 Dec 2026 from `guide/horror_research.md` and the user's corrections on 
 | Twist | 75-85% | changes what the clue meant |
 | End | last 5 s | an open threat or question that reads straight into line 1; no explaining, no "part 2" |
 
+**A story in parts:** Standing Order 22 replaces the End row (cliffhanger, then a comment question and "follow for the next part").
+
 ## Route
 1. **Ideas:** 3-6 new premises, each with English title, premise, hook type, clue, twist and why the person does not leave. **STOP 1:** the user picks.
 2. **Logic table first,** then the script (at most about 250 syllables, roughly 150-160 words, 10-14 lines).

@@ -207,3 +207,10 @@ face, hair and clothes), and the change from card to solid must not be visible. 
 "The audio is very slow, suitable for long videos. For our Short we need audio that is fast, so that we can cover most under 60 seconds." (Milk packet: 271 syllables in 58.6 s, 4.6 a second.)
 Before the full voice take, say this and ask for a fast read: generator speed 1.1-1.2 and a "fast, urgent" style line (proposed target about 5.5 syllables a second; the user has not set a number).
 Let the user hear a short sample and approve the pace before recording it all. Get the speed from the voice generator, never by stretching a finished take (SKILL.md: 1.19x sounded robotic).
+
+## 22. Horror series: every part ends on a cliffhanger and asks for the next one (user, 24 Dec 2026)
+Long stories are told in parts. The last line of each part asks the viewer to follow for the next part and to comment. This replaces "no part 2" and the seamless-loop ending in `guide/horror.md` for series only.
+First series: Indian states, starting with Himachal. Plan the whole story before writing Part 1, so every cliffhanger is paid off.
+
+## 23. Horror captions change colour with the situation (user, 24 Dec 2026)
+"I want to use the horror captions in red or some color and use the color during different situation for making fear feel." Plan per state: `videos/manali-tent-1/caption_plan.md` (not built, not yet approved). Other Shorts keep white captions.

@@ -343,3 +343,7 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 ### After Milk packet v3 (24 Dec 2026): voice too slow
 - "I loved the video... the audio is very slow and suitable for long form videos; for our Short we need fast audio so we can cover most under 60 seconds. Overall the video is really good and has that vibe of horror, but long way to go."
   Standing Order 21. The approved video stays as it is.
+
+### Series in parts (user, 24 Dec 2026)
+- Tell long horror stories in parts, each ending with "follow for the next part" and a comment question; start with Himachal. Standing Orders 22 and 23.
+- Source site the user likes: mysterioushimachal.wordpress.com. Use it for ideas only, in our own words; its fiction belongs to its author.
