@@ -34,19 +34,25 @@ export function house(s) {
   const mud = surface('vg-mud', HMUD, [120, 74, 48], [196, 138, 92], { repeat: [1.4, 1.2], disp: 0.05, k: 5, ao: true });
   const lime = std('#d9cfbb'), wood = std('#4a2f1d'), dark = std('#0d0807');
   const wall = (x0, x1) => { const w = x1 - x0, cx = (x0 + x1) / 2; s.add(mesh(sheet(w, 2.6, (x, y) => (0.5 + 0.5 * smooth(0, 0.5, y + 1.3)) * (0.42 + 0.58 * smooth(0, 0.55, 1.3 - y))), mud, cx, 1.3, 0)); };
-  wall(-2.4, -0.55); wall(0.55, 2.4);
+  wall(-2.4, -1.76); wall(-1.14, -0.55); wall(0.55, 2.4);
+  s.add(mesh(sheet(0.62, 1.2, (x, y) => 0.55 + 0.45 * smooth(0, 0.5, y + 0.6)), mud, -1.45, 0.6, 0)); s.add(mesh(sheet(0.62, 0.9, (x, y) => 0.45 + 0.55 * smooth(0, 0.5, 0.45 - y)), mud, -1.45, 2.15, 0));
   s.add(mesh(sheet(1.1, 0.55, (x, y) => 0.5 + 0.5 * smooth(0, 0.4, 0.27 - y)), mud, 0, 2.33, 0));
-  s.add(mesh(new THREE.BoxGeometry(4.8, 2.6, 0.2), std('#6d442c'), -0.0, 1.3, -1.9));
   // lime-washed band with painted red triangles (mandana)
   const art = colorTex('vg-art', 1024, 96, (u, v) => { const tri = Math.abs(((u * 40) % 1) - 0.5) * 2; return v > 0.25 && v < 0.85 && tri < (v - 0.25) / 0.6 ? [150, 46, 30] : [214, 202, 178]; });
   for (const [x, w] of [[-1.475, 1.85], [1.475, 1.85]]) s.add(mesh(new THREE.PlaneGeometry(w, 0.17), std('#ffffff', { map: art }), x, 0.42, 0.04, false));
   for (const x of [-0.6, 0.6]) s.add(mesh(new THREE.BoxGeometry(0.11, 2.14, 0.16), wood, x, 1.07, 0.02));
   s.add(mesh(new THREE.BoxGeometry(1.42, 0.13, 0.18), wood, 0, 2.11, 0.02)); s.add(mesh(new THREE.BoxGeometry(1.4, 0.09, 0.3), lime, 0, 0.045, 0.1));
-  s.add(mesh(new THREE.PlaneGeometry(1.1, 2.05), dark, 0, 1.03, -0.12, false));
   // small barred window
-  s.add(mesh(new THREE.PlaneGeometry(0.62, 0.5), glow(std('#1a0e06', { emissive: '#ff9a3c', emissiveIntensity: 0.35 }), 0.35), -1.5, 1.45, 0.045, false));
-  for (let i = -2; i <= 2; i++) s.add(mesh(new THREE.CylinderGeometry(0.014, 0.014, 0.52, 8), dark, -1.5 + i * 0.12, 1.45, 0.07));
-  for (const [w, h, y] of [[0.74, 0.07, 1.74], [0.74, 0.09, 1.16]]) s.add(mesh(new THREE.BoxGeometry(w, h, 0.14), wood, -1.5, y, 0.05));
+  for (let i = -1; i <= 1; i += 2) s.add(mesh(new THREE.CylinderGeometry(0.014, 0.014, 0.52, 8), dark, -1.45 + i * 0.2, 1.45, 0.02));
+  for (const [w, h, y] of [[0.74, 0.07, 1.74], [0.74, 0.09, 1.16]]) s.add(mesh(new THREE.BoxGeometry(w, h, 0.14), wood, -1.45, y, 0.02));
+  // neighbours' huts and a stick fence down the lane
+  for (const [hx, hz, ry, c] of [[5.2, 4.2, -0.9, '#8a5a3c'], [6.8, 0.6, -1.4, '#7c6a5a'], [-5.6, 5.0, 0.8, '#8f6444'], [3.2, 9.0, -0.2, '#6f5646']]) {
+    const h = new THREE.Group(); h.position.set(hx, 0, hz); h.rotation.y = ry; s.add(h);
+    h.add(mesh(new THREE.BoxGeometry(2.6, 1.7, 1.6), std(c), 0, 0.85, 0)); h.add(mesh(new THREE.ConeGeometry(2.0, 1.0, 4).rotateY(Math.PI / 4).scale(1.05, 1, 0.75), std('#5a4326'), 0, 2.2, 0));
+    h.add(mesh(new THREE.PlaneGeometry(0.34, 0.34), glow(std('#2a1608', { emissive: '#ff9a3c', emissiveIntensity: 0.8 }), 0.5), -0.6, 1.0, 0.81, false)); h.add(mesh(new THREE.PlaneGeometry(0.55, 1.1), std('#1a0f0a'), 0.5, 0.55, 0.81, false));
+  }
+  for (let i = 0; i < 26; i++) s.add(mesh(new THREE.CylinderGeometry(0.022, 0.03, 0.6 + 0.2 * hash2(i, 8), 6), wood, 3.1 + 0.02 * Math.sin(i), 0.32, 0.4 + i * 0.17));
+  for (const y of [0.25, 0.48]) s.add(mesh(new THREE.BoxGeometry(0.04, 0.04, 4.4), wood, 3.1, y, 2.5));
   // khaprail roof: rows of half-round clay tiles, one instance each
   const tile = new THREE.CylinderGeometry(0.075, 0.09, 0.3, 10, 1, true, -Math.PI / 2, Math.PI).rotateX(Math.PI / 2), tm = new THREE.InstancedMesh(tile, std('#ffffff', { side: THREE.DoubleSide }), 34 * 6), o = new THREE.Object3D(), col = new THREE.Color();
   let n = 0; for (let r = 0; r < 6; r++) for (let i = 0; i < 34; i++) { o.position.set(-2.55 + i * 0.155, 3.07 - r * 0.095 + 0.01 * hash2(i, r), -0.55 + r * 0.22); o.rotation.set(0.4, (hash2(r, i) - 0.5) * 0.1, 0); o.updateMatrix(); tm.setMatrixAt(n, o.matrix); tm.setColorAt(n, col.set('#8d4128').offsetHSL(0.02 * (hash2(i, r + 9) - 0.5), 0, 0.14 * (hash2(i + 3, r) - 0.5))); n++; }
@@ -77,7 +83,7 @@ export function peepal(s, at, seed = 5) {
 }
 
 /** The diya in its niche: emissive flame that blooms, its warm light, and rising embers and smoke. */
-export function diya(w, at, { strength = 1 } = {}) {
+export function diya(w, at, { strength = 1, lit = () => true, bend = () => 0 } = {}) {
   const s = w.scene, [x, y, z] = at;
   s.add(mesh(new THREE.BoxGeometry(0.3, 0.34, 0.03), std('#2a1710'), x, y + 0.1, z - 0.04, false));
   s.add(mesh(new THREE.BoxGeometry(0.34, 0.04, 0.18), std('#d9cfbb'), x, y - 0.07, z + 0.02));
@@ -86,7 +92,7 @@ export function diya(w, at, { strength = 1 } = {}) {
   const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: softSprite(), color: '#ff9a30', transparent: true, opacity: 0.22, depthWrite: false, blending: THREE.AdditiveBlending })); halo.scale.setScalar(0.55); halo.position.set(x, y + 0.08, z + 0.08); s.add(halo);
   const light = new THREE.PointLight('#ff9d45', 3.2 * strength, 6, 1.8); light.position.set(x + 0.05, y + 0.15, z + 0.35); s.add(light);
   particles(w, 26, '#ffb060', 0.006, (i, t) => { const u = (t * 0.45 + hash2(i, 3)) % 1; return [x + 0.09 * Math.sin(u * 9 + i) * u, y + 0.1 + u * 0.75, z + 0.06 + 0.06 * Math.cos(i), 1 - u]; });
-  w.onUpdate((t) => { const f = 0.88 + 0.12 * Math.sin(t * 23) * Math.sin(t * 7.3); flame.scale.set(1, f, 1); light.intensity = 3.2 * strength * f; });
+  w.onUpdate((t) => { const f = 0.88 + 0.12 * Math.sin(t * 23) * Math.sin(t * 7.3); const on = lit(t); flame.visible = halo.visible = on; flame.scale.set(1, f * (1 - 0.5 * bend(t)), 1); flame.rotation.z = bend(t) * (1.1 + 0.2 * Math.sin(t * 31)); light.intensity = on ? 3.2 * strength * f : 0; });
 }
 
 /** Glowing particles; where(i, t) -> [x, y, z, size 0..1]. Same time gives the same picture. */
@@ -114,4 +120,43 @@ export function feet(card, kind) {
     else { g.add(mesh(new THREE.CapsuleGeometry(0.036, 0.075, 6, 14).rotateX(Math.PI / 2).scale(1.1, 0.85, 1), std('#a4632a', { roughness: 0.55 }), sd * 0.08, 0.032, 0.035)); g.add(mesh(new THREE.TorusGeometry(0.024, 0.008, 8, 12, Math.PI * 1.1).rotateY(Math.PI / 2), std('#a4632a'), sd * 0.08, 0.055, 0.12)); }
   }
   card.pivot.add(g);
+}
+
+/** Inside: the room, the kitchen behind it, and what the story touches. z = 0 is the front wall, the kitchen starts at z = -3.6. */
+export function rooms(w) {
+  const s = w.scene, lime = surface('vg-lime', HMUD, [96, 108, 112], [150, 164, 164], { repeat: [1.5, 1.2], k: 3, ao: true }), floor = surface('vg-floor', HGND, [70, 50, 38], [126, 96, 72], { repeat: [3, 4], k: 3, ao: true });
+  const wood = std('#4a2f1d'), steel = std('#aab4bc', { metalness: 0.6, roughness: 0.35 }), clay = std('#8a4429'), dark = std('#120b09');
+  const wall = (x0, x1, y0, y1, z, ry = 0, x = null) => { const wd = x1 - x0, h = y1 - y0, m = mesh(sheet(wd, h, (px, py) => (0.5 + 0.5 * smooth(0, 0.6, py + h / 2 + y0)) * (0.6 + 0.4 * smooth(0, 0.6, h / 2 - py)), 14), lime, 0, (y0 + y1) / 2, 0, false); m.rotation.y = ry; if (x === null) m.position.set((x0 + x1) / 2, (y0 + y1) / 2, z); else m.position.set(x, (y0 + y1) / 2, (x0 + x1) / 2); s.add(m); };
+  const f = mesh(sheet(4.4, 6.2, (x, y) => 0.55 + 0.45 * smooth(0, 0.6, 2.2 - Math.abs(x)), 14), floor, 0, 0.012, -3.1, false); f.rotation.x = -Math.PI / 2; s.add(f);
+  // the front wall from inside (holes: door and window)
+  wall(-2.2, -1.76, 0, 2.6, -0.04, Math.PI); wall(-1.14, -0.55, 0, 2.6, -0.04, Math.PI); wall(0.55, 2.2, 0, 2.6, -0.04, Math.PI); wall(-0.55, 0.55, 2.11, 2.6, -0.04, Math.PI); wall(-1.76, -1.14, 0, 1.2, -0.04, Math.PI); wall(-1.76, -1.14, 1.7, 2.6, -0.04, Math.PI);
+  wall(-6, 0, 0, 2.6, 0, Math.PI / 2, -2.2);                                    // left side
+  wall(-4.3, 0, 0, 2.6, 0, -Math.PI / 2, 2.2); wall(-6, -5.3, 0, 2.6, 0, -Math.PI / 2, 2.2); wall(-5.3, -4.3, 0, 1.05, 0, -Math.PI / 2, 2.2); wall(-5.3, -4.3, 1.75, 2.6, 0, -Math.PI / 2, 2.2);   // right side, kitchen window
+  wall(-2.2, 2.2, 0, 2.6, -6);
+  for (const ry of [0, Math.PI]) { const z = -3.6 + (ry ? -0.03 : 0.03); wall(-2.2, 0.45, 0, 2.6, z, ry); wall(1.55, 2.2, 0, 2.6, z, ry); wall(0.45, 1.55, 2.1, 2.6, z, ry); }
+  for (const x of [0.45, 1.55]) s.add(mesh(new THREE.BoxGeometry(0.09, 2.14, 0.12), wood, x, 1.07, -3.6)); s.add(mesh(new THREE.BoxGeometry(1.2, 0.09, 0.12), wood, 1.0, 2.12, -3.6));
+  const roof = mesh(new THREE.PlaneGeometry(4.6, 6.4).rotateX(Math.PI / 2), std('#2b1c12'), 0, 2.62, -3.1, false); s.add(roof);
+  for (let z = -0.6; z > -6; z -= 0.8) s.add(mesh(new THREE.CylinderGeometry(0.05, 0.05, 4.4, 8).rotateZ(Math.PI / 2), wood, 0, 2.55, z));
+  // kitchen window frame and bars
+  for (const y of [1.05, 1.75]) s.add(mesh(new THREE.BoxGeometry(0.1, 0.07, 1.1), wood, 2.19, y, -4.8)); for (const z of [-5.05, -4.55]) s.add(mesh(new THREE.CylinderGeometry(0.012, 0.012, 0.7, 8), dark, 2.19, 1.4, z));
+  // mother's photo with a marigold garland
+  const photo = colorTex('vg-photo', 128, 160, (u, v) => { const face = Math.hypot((u - 0.5) * 1.5, (v - 0.4) * 1.3) < 0.27, hair = Math.hypot((u - 0.5) * 1.3, (v - 0.34) * 1.2) < 0.34, sari = v > 0.62 && Math.abs(u - 0.5) < (v - 0.45); return face ? [188, 124, 86] : hair ? [28, 18, 16] : sari ? [160, 40, 60] : [190, 176, 150]; });
+  s.add(mesh(new THREE.BoxGeometry(0.04, 0.5, 0.4), wood, -2.17, 1.55, -1.0)); const ph = mesh(new THREE.PlaneGeometry(0.34, 0.43), std('#ffffff', { map: photo, emissive: '#ffffff', emissiveMap: photo, emissiveIntensity: 0.25 }), -2.14, 1.55, -1.0, false); ph.rotation.y = Math.PI / 2; s.add(ph);
+  for (let i = 0; i <= 16; i++) { const a = Math.PI * (i / 16); s.add(mesh(new THREE.SphereGeometry(0.026, 8, 6), std(i % 2 ? '#f08a18' : '#f2c21c'), -2.11, 1.8 - 0.2 * Math.sin(a), -1.0 + 0.24 * Math.cos(a))); }
+  // charpai-style chair in the dark corner
+  for (const [x, z] of [[-1.75, -2.8], [-1.25, -2.8], [-1.75, -3.25], [-1.25, -3.25]]) s.add(mesh(new THREE.CylinderGeometry(0.03, 0.035, 0.46, 8), wood, x, 0.23, z));
+  s.add(mesh(new THREE.BoxGeometry(0.6, 0.05, 0.55), std('#a98a58'), -1.5, 0.46, -3.02)); for (const x of [-1.75, -1.25]) s.add(mesh(new THREE.CylinderGeometry(0.025, 0.025, 0.62, 8), wood, x, 0.76, -3.27)); s.add(mesh(new THREE.BoxGeometry(0.58, 0.14, 0.04), wood, -1.5, 0.95, -3.27));
+  // mud stove, iron tawa, flame, counter
+  s.add(mesh(new THREE.BoxGeometry(0.8, 0.72, 0.5), surface('vg-chulha', HMUD, [120, 74, 48], [180, 126, 84], { k: 4 }), 1.55, 0.36, -5.1)); s.add(mesh(new THREE.CylinderGeometry(0.19, 0.17, 0.03, 30), dark, 1.45, 0.745, -5.1));
+  const roti = mesh(new THREE.CylinderGeometry(0.11, 0.11, 0.012, 30), std('#d9a860'), 1.45, 0.77, -5.1); s.add(roti);
+  const flames = []; for (let i = 0; i < 5; i++) { const fl = mesh(new THREE.ConeGeometry(0.04, 0.16, 8), glow(std('#ff7a18', { emissive: '#ff8a20', emissiveIntensity: 2 }), 0.8), 1.3 + i * 0.075, 0.4, -4.83, false); flames.push(fl); s.add(fl); }
+  const fire = new THREE.PointLight('#ff8a30', 3, 4, 1.8); fire.position.set(1.4, 0.8, -4.6); s.add(fire);
+  w.onUpdate((t) => flames.forEach((o, i) => o.scale.setScalar(0.8 + 0.3 * Math.abs(Math.sin(t * 13 + i * 2)))));
+  // shelf of steel pots (they fall)
+  for (const y of [1.25, 1.62]) s.add(mesh(new THREE.BoxGeometry(1.2, 0.03, 0.24), wood, -0.3, y, -5.86));
+  const pots = []; for (let i = 0; i < 8; i++) { const o = mesh(new THREE.LatheGeometry([[0, 0], [0.07, 0.01], [0.09, 0.09], [0.06, 0.15], [0.075, 0.17]].map(([x, y]) => new THREE.Vector2(x, y)), 18), i % 3 ? steel : std('#b8862c', { metalness: 0.7, roughness: 0.35 }), -0.8 + (i % 4) * 0.33, i < 4 ? 1.265 : 1.635, -5.82); pots.push(o); s.add(o); }
+  const bulb = new THREE.PointLight('#ffc27a', 3.2, 5.5, 1.6); bulb.position.set(0.3, 2.2, -1.5); s.add(bulb);
+  s.add(mesh(new THREE.SphereGeometry(0.05, 12, 10), glow(new THREE.MeshBasicMaterial({ color: '#ffd9a0' }), 0.8), 0.3, 2.3, -1.5, false));
+  const kl = new THREE.PointLight('#8aa0ff', 2.0, 4.5, 1.6); kl.position.set(1.5, 1.8, -4.3); s.add(kl);
+  return { pots, roti };
 }
