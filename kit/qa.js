@@ -52,7 +52,7 @@ function underSurface(pos, o) { const h = firstHit(V3(pos.x, pos.y + 80, pos.z),
 export function qaBeat(sc, i, opts = {}) {
   const step = opts.step ?? 0.1;
   const shot = sc.shots[i], w = sc.world(i), len = shot.to - shot.from, wide = shot.size === 'wide';
-  const solids = solidsOf(w), inst = []; w.scene.traverse((o) => { if (o.isInstancedMesh && o.visible && o.count > 0 && o.count <= 80 && o.geometry) { o.geometry.computeBoundingBox(); inst.push(o); } });
+  const solids = solidsOf(w), inst = []; w.scene.traverse((o) => { if (o.isInstancedMesh && o.visible && !o.userData.openings && o.count > 0 && o.count <= 80 && o.geometry) { o.geometry.computeBoundingBox(); inst.push(o); } });
   const m = { beat: i + 1, from: +shot.from.toFixed(2), len: +len.toFixed(2), wide, samples: 0, framing: {}, cam: {}, clip: { inside: 0, minClear: 99 }, feet: { maxFloat: -9, minGap: 9, cards: {} }, overlapMax: 0, headMin: 9, headMax: 0, focus: [], asserts: {}, keyHits: [], speeds: [] };
   const edge = 0.4;                                   // framing, clearance and feet are judged away from the hidden moves at each end
   let prevPos = null, prevDir = null, staticRun = 0, staticMax = 0, peak = 0;

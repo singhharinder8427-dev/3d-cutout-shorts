@@ -16,7 +16,7 @@ db = 20 * np.log10(np.sqrt(np.mean(x[:nf * fr].reshape(nf, fr) ** 2, axis=1)) / 
 off = float(a[a.index('--thr') + 1]) if '--thr' in a else 8   # dB above the noise floor that still counts as pause/breath
 thr = max(np.percentile(db, 5) + off, -52)
 quiet = db < thr
-ends = [(w_['end'], w_['w']) for w_ in ws if w_['w'].rstrip('"\u201d\u2019)')[-1:] in '.!?']   # sentence ends from the script
+ends = [(w_['end'], w_['w']) for w_ in ws if w_['w'].rstrip('"\u201d\u2019)')[-1:] in '.!?।']   # sentence ends from the script
 cuts = []; i = 0
 while i < nf:
     if not quiet[i]: i += 1; continue

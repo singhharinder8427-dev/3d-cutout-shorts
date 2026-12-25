@@ -13,3 +13,5 @@
 - **Sound:** "Add music and effects" (22 Dec 2026).
 - **Sound version:** delivered 22 Dec 2026 (score music, about 67 effects, picture unchanged). Waiting for the user's verdict.
 - **Final:** "Finished as it is" (22 Dec 2026), the version with music and effects.
+- **Praise:** "mindblowing animation ... everything on point i loved the camera movements".
+- **Project closed by the user:** "the perfect example of detailing ... just mind blowing", "save and close the project".

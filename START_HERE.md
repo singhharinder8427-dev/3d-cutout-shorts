@@ -19,25 +19,84 @@ Your first reply in a chat starts with three short lines before anything else:
 - **Won't repeat:** the items from the list below that matter for this task.
 If you cannot list them, you have not read the files: go back to step 1.
 
+## 2a. Ask what to make next (user, 25 Dec 2026)
+When a chat starts without naming a video, ask one question with three choices, then wait:
+1. **Part 2 of the Manali tent story** (Hindi horror; start from `videos/manali-tent-2/CHECKPOINT.md`)
+2. **A new Hindi Short** (Small Tales); for horror, offer picks from `guide/story_bank_himachal.md`
+3. **A new English Short** (Story Not Heard)
+The choice also answers "Hindi or English?" (Standing Order 14).
+
 ## 2b. The channel (rebranded 22 Dec 2026)
 **Story Not Heard**, @storynotheard, "True stories you missed." (was "Blob the Brilliant"). Logo: a blue mystery book wearing headphones on coral.
 The channel has **no mascot: never put a character in the branding.** Files, colours and the about text are in `brand/README.md`. Use this name in publish notes and end cards.
 
+## 2c. In progress
+**"The Second Packet of Milk"** (`videos/milk-packet/`, 23 Dec 2026): the first Hindi Short and the first horror Short (Small Tales). The user's voice take is final; first video (v2) rendered and sent; the user's verdict (24 Dec): needs an Indian look, real walking, and real horror sound. **v3 APPROVED (24 Dec 2026): "mind blowing", the user posts it as it is. Its look is locked for Indian horror (Standing Order 19). Next: give people 3D depth when they fall (Standing Order 20, not built), and a long story told in parts.**
+
+**YouTube, first 22 hours (25 Dec):** 14.8K views and climbing, 85% stayed to watch, 0:47 average of 0:59, 108 likes, 0 shares. Retention graph still to come: ask for it. Details in `DIRECTOR_NOTES.md`.
+
+**Next video (user, 25 Dec):** not Manali Part 2 yet. A new, separate Hindi horror Short on a topic like the milk one, same style. Picked: **"The Second Lamp"** (`videos/second-lamp/`, forbidden act). Script and voice in (52.2 s); storyboard v2 approved. Film built (village.js, scene.js); picture board shown at STOP 4, awaiting the user. Not done: automatic QA still fails on 13 of 14 beats (see out/qa_report.md by re-running), sound, render. Standing Order 20 (3D fall): reminded; build it in this video.
+
+**Also from the user (24 Dec): the voice was too slow for a Short. Next time get a fast read and have a sample approved first (Standing Order 21). "Long way to go": keep raising the horror.**
+
+**REMIND THE USER when the next horror video starts** (their words: "from the next horror video remind me this rule, we will build then, not now"): Standing Order 20, the 3D fall. Say it in your first reply, then build it as part of that video. Do not build it before. 58.6 s, 14 beats, one camera, hands per Standing Order 15; `videos/milk-packet/` has the render notes. Read its `approved.md`, `guide/hindi.md` and `guide/horror.md`.
+
+**"The Elevator That Fell 75 Floors"** (`videos/elevator-fall/`, 23 Dec 2026): 51.8 s, 13 beats, final video rendered on the cloud; music and effects added on request (`audio.json`). **Verdict not given yet: ask.** See its `approved.md`.
+
+**Manali tent series, Part 2** (Hindi horror): not started. Everything needed is in `videos/manali-tent-2/CHECKPOINT.md`.
+
 ## 3. The last Short
+**"The Fifth Name in the Echo", Manali tent Part 1** (`videos/manali-tent-1/`, 24 Dec 2026): 56 s, 14 beats, Hindi horror, first part of a 3-part series for Small Tales. Rendered on the cloud with 93 sound cues.
+- **The user's verdict (25 Dec 2026):** "Great video part one". Finished: change nothing unless asked. The film is in the repository: `final/manali-tent-part-1.mp4`; title and description in `publish.md`.
+- **What was new:** solid people (`people3d.js`), captions that change colour with the fear (`captions.js`), dialogue voices made from the user's own take (`voices.py`), her shadow, fingers and face in one computed tent cloth (`tent.js`), real night with one lantern, near silence before the answer.
+- **What is still soft:** a head touches the picture's edge during a few quick turns; the sound was checked with numbers and speech recognition, not by ear.
+
+## 3.00 The Short before it
+**"The Storm That Wouldn't Let You Fall"** (`videos/storm-fall/`, 23 Dec 2026): 54.2 s, 16 beats, the first **"you" story** (William Rankin, 1959), kept under 55 s as asked. One camera from a jet at the top of the sky
+down through a storm to a pine wood and a road. Rendered on the cloud (draft about 21 min, then final about 50 min). Music and 61 sound effects added on request (`audio.json`). Made on the branch `claude/gracious-meitner-ell30g`, merged into `main` the same day.
+- **The user's verdict:** "Video is finished" (23 Dec 2026), with music and sound effects, no changes asked for. Later the same day: "a dangger mindblowing with the details all the scenes it feels alive", "our engine is very refined now". **Keep this whole method.**
+- **What was new:** one pilot followed for the whole film, a parachute that opens, folds over him and catches in a tree, shader storm clouds, `--half` renders for quick motion checks.
+- **What is still soft:** the blue lightning sheet can look like a waterfall; he is small in a few wide shots; the sound was checked with numbers and speech recognition, not by ear.
+
+## 3.0a1 The Short before it
+**"The Hand at the Bottom of the Sea"** (`videos/sea-hand/`, 23 Dec 2026): 50.3 s, 14 beats, Harrison Okene in the sunken tug. One camera: his eyes and hand for 20 s, then his face, up to the surface, in with the diver,
+the grab, "He's alive!", flowers, the quay, the diploma. Rendered on the cloud (draft about 6 min, final about 15 min). Music and 58 sound effects added on request (`audio.json`).
+- **The user's verdict:** "Video is finished" (23 Dec 2026), with music and sound effects, no changes asked for.
+- **What was new:** the lens as the victim's eyes with a 3D hand (`hand()` in `props.js`, keys in camera, ship or prop space), a room that turns over and sinks, pocket water, a diver's POV that becomes third person,
+  turn speeds checked from the camera curve itself before the final render.
+- **What is still soft:** the loop ends on the handshake, not on the door handle of frame 0; the underwater corridor is dim and fairly empty; the mattress shot is mostly mattress; fish and splashes are simple shapes; the sound was checked with numbers and speech recognition, not by ear.
+
+## 3.0c The Short before it
+**"The Rope You Should Have Dropped"** (`videos/airship-rope/`, 23 Dec 2026): 49.8 s, 15 beats, you are Bud Cowart hanging from the airship Akron's rope (San Diego, 1932). One camera beside one rope; the ground falls away
+while the ship stays put; two real deaths told with drifting caps, nobody shown falling. Rendered on the cloud (about 17 min, 1,494 frames). Music and 51 sound effects added on request (`audio.json`), with the music hushed for the two deaths.
+- **The user's verdict:** "Video is finished" (23 Dec 2026). No changes asked for (the knot that appears in one frame was offered and left as it is), nothing singled out. Then, on the version with music and effects: "Sound is good". Last words: "video is finished awesome animations and details". **Keep this method.** The finished film is in the repository at `videos/airship-rope/final/airship-rope.mp4` (the user asked).
+- **What was new:** the ship's frame (the world drops and slides instead of the camera climbing), 3D sleeves and fists on card people (`armSet`), rope poses, sailor cap and collar, back-of-head view, talking faces for lip sync.
+- **What is still soft:** the knot round his waist appears in one frame on "ties"; no heads in the hatch on "me", no blanket; a plain control-room wall passes near "May 11"; `qa.mjs verify` flags beat 10 (7 pixels, depends on draw order);
+  the 3D arms look rounder than the flat bodies (ask what the user thinks).
+
+## 3.0b The Short before it
+**"The Couple Who Beat a Graveyard Wall"** (`videos/clasped-graves/`, 23 Dec 2026): 59.2 s, 15 beats, the first **love story** (the Grave with the Hands, Roermond). One camera from a divided cemetery to a town square of
+1842, through her bedroom and back to today. Quiet telling, no mocker, the reveal at 47 s. Rendered on the cloud (about 50 min, no corrections). Music and 66 sound effects added on request (new "tender" style: piano and strings, `guide/audio.md`).
+- **The user's verdict:** "Video is finished" (23 Dec 2026), about the version with music and sound effects. No changes asked for, nothing singled out.
+- **What was new:** one smooth camera curve for the whole film (`CURVE`), `pops()` (arithmetic check for people who appear or jump in the picture), ageing behind pillars (`passT`), one hand model as cloth and as stone,
+  leaves that go cluster by cluster (`dissolve`), gowns and 19th-century costumes in the kit, `tools/render-parts.sh` (a long render ran out of memory and hung).
+- **What is still soft:** her palms come close to the bricks but do not press on them; the camera is quick from 22.2 to 22.5 s and from 39.3 to 39.7 s; the sound was checked with numbers and speech recognition, not by ear.
+
+## 3.0a The Short before it
 **"Why Engineers Dug Under the Leaning Tower"** (`videos/pisa-tower/`, 22 Dec 2026): 70.9 s, 14 beats, one camera over one Italian square (marble tower that really tilts, open pit with a drill, souvenir
-stall, 1934 paper theatre in a postcard rack, ticket booths). Rendered on the cloud (about 27 min + 6 min of corrected stretches). Voice only so far.
+stall, 1934 paper theatre in a postcard rack, ticket booths). Rendered on the cloud (about 27 min + 6 min of corrected stretches). Music and 82 sound effects added on request.
 - **The user's verdict:** not given yet. Ask, and record it here.
 - **What was new:** one timeline per person in film time (`ACT` in `scene.js`), one shadow area for the whole film, a draft render without blur checked in motion before the final one,
   every beat's peak turn and speed measured frame by frame, `glide()` for one unbroken move through a via point.
-- **What is still soft:** the 1934 opening hold and the wobbly-table shot (52-55 s) move little; no sound yet.
+- **What is still soft:** the 1934 opening hold and the wobbly-table shot (52-55 s) move little; the sound was checked with numbers and speech recognition, not by ear.
 
 ## 3.0 The Short before it
 **"Why Farmers Freeze Their Own Fruit"** (`videos/frozen-fruit/`, 22 Dec 2026): 69 s, 16 beats, one camera over two strawberry farms in one night (blue midnight, green 3 a.m., gold sunrise).
-Rendered on the cloud (about 35 min + 11 s of corrected stretches). Voice only so far.
+Rendered on the cloud (about 35 min + 11 s of corrected stretches), with music and 74 sound effects added on request (`audio.json`).
 - **The user's verdict:** not given yet.
 - **What was new:** clear ice that goes milky, cracks and slides (`iceMaterial`), thousands of water streaks computed on the graphics side (`sprinklers`), dawn on film time, 1,000 falling jugs, all in
   `videos/frozen-fruit/props.js`; every time cue in one file (`schedule.js`); `guest()` puts people from the next beat on screen before a join.
-- **What is still soft:** the last frame does not meet frame 0 (dawn, not night); the ending two-shot is held about 2 s; no sound yet.
+- **What is still soft:** the last frame does not meet frame 0 (dawn, not night); the ending two-shot is held about 2 s; the sound was checked with numbers and speech recognition, not by ear.
 
 ## 3.1 The Short before it
 **"Why Ice Truckers Never Speed"** (`videos/ice-trucker/`, 22 Dec 2026): 70 s, 15 beats, one camera over one frozen road, with music and 81 sound effects.
@@ -50,7 +109,8 @@ Rendered on the cloud (32 min + 8 min of corrected stretches). Made on the branc
 ## 3.2 The Short before it
 **"The Office That Turned With Everyone Inside"** (`videos/turning-office/`, 22 Dec 2026): 67 s, 14 beats, one continuous camera round one street corner of 1930 (an 8-floor office on
 rollers with a furnished third floor, crane, wrecking ball, truck), rendered on the cloud (24 min). Music and 78 sound effects added on request.
-- **The user's verdict:** "Video is finished" (22 Dec 2026), with music and sound effects, no changes asked for.
+- **The user's verdict:** "Video is finished", then "Fantastic animation and details and the storyboard i loved it and the camera movement everything on point". No changes asked for.
+  **Keep this method:** a camera route planned and measured before building, key words tied to moves, joins compared frame by frame.
 - **What was new:** the lens flies in and out of real windows; a room that slides while its coffee stays still; painted crowds in 100 windows (`folkMat`); a truck that is crushed flat.
 - **What is still soft:** the storyboard's tram was left out; the staff do not turn their heads after the ball; the last frame meets frame 0 on the mug only.
 
@@ -67,6 +127,9 @@ a ring of 20 burning wells, bulldozer), rendered on the cloud (21 min + 8 min of
 **"Why Cars Keep Crashing at an Empty Crossroads"** (`videos/empty-crossroads/`, 22 Dec 2026): 59 s, 16 beats, one continuous camera over one flat
 crossroads (hubcap fence, pumpkin field, tractor, truck cab, bent road), rendered on the cloud (25 min + 7 min of corrected stretches). Music and effects added on request (`audio.json`).
 - **The user's verdict:** "Finished as it is" (22 Dec 2026), with music and sound effects, no changes asked for.
+  Then: "mindblowing animation", the detailing, the characters and the expressions "everything on point", "i loved the camera movements".
+  Closing words: "the perfect example of detailing, the acting, the color, the land, road, the crash, perfect camera movement and angles". **Use `videos/empty-crossroads/` as the reference for these.**
+  **Keep for the next Short:** feelings that change on words (§13), finished effects (§12), one flowing camera, joins checked frame by frame, parts watched in motion.
 - **What was new:** first Short under §12 and §13; the kit got `cry`, `scream`, `clutch` and `carry`; morning returns at the end so the last frame meets frame 0.
 - **What is still soft:** both cars are partly cropped for about half a second (1.5-2.1 s) as the camera climbs over the first crash.
 
@@ -93,6 +156,8 @@ Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon
 **"Why Farmers Paint Eyes on Cow Butts"** (`videos/cow-eyes/`): the animals (lions especially) looked like dummies; the first ~4 s felt static.
 
 ## 4. The latest rules (newest first; full text in `STANDING_ORDERS.md`)
+- **Hindi horror (23 Dec 2026):** `guide/horror.md` (generator, logic table, script check, `kit/horror.js` acting and look) and `guide/horror_research.md`. The closet story (`videos/closet-guest/`) is parked.
+- **§14 Ask "Hindi or English?" before making any video:** the first question of every new Short, before ideas or a script. Never assume. Hindi: `guide/hindi.md` (script and captions in Devanagari, easy everyday words, never Sanskrit), not yet used on a real Short.
 - **§13 Characters feel things:** everyone on screen, background people too, shouts, cries, laughs or panics for a reason. No one just stands and watches.
 - **§12 Finish every effect:** contact, reaction, aftermath. Water splashes, foams and runs off; fire is put out by someone and leaves smoke.
 - **§11 Sound engine:** music from a tension curve + sound effects on picture cues (`guide/audio.md`). First used on Iceland (22 Dec 2026); use only when the user asks.

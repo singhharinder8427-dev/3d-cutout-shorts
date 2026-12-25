@@ -130,3 +130,94 @@ def render_score(tension, dur, opt=None):
     src = np.fft.rfft(send + 0.12 * dry); wet = lambda seed: np.fft.irfft(src * np.fft.rfft(room(seed)), n)
     mid = dry + 0.75 * send + 0.55 * wet(11); side = 0.5 * wet(12); k = 0.9 / np.max(np.abs(mid)); mid, side = np.tanh(mid * k * 1.3) / np.tanh(1.3), side * k * 1.3
     reps = int(np.ceil(dur * SR / n)); return np.tile(mid, reps)[: int(SR * dur)], np.tile(side, reps)[: int(SR * dur)]
+
+
+# ================================================================ style "tender" (23 Dec 2026): piano and warm strings, no drums, free bars that follow the story; loops with the film
+def _midi(n): return PC[n[:-1]] + 12 * (int(n[-1]) + 1)
+def render_tender(tension, dur, opt=None):
+    """audio.json "music": {"style": "tender", "loop": film seconds, "chords": [[t, "Am"], ...] each chord starts at its own second, "step": 0.41 (seconds per piano note),
+    "solo": [[t, "G4", seconds, "cello" | "violin" | "piano" | "glass", loudness 0..1], ...] the tune, "breaks": [[from, to, level]], "quiet": [[from, to]] no piano pattern}.
+    Tension 0..1: how many piano notes play and how full the strings are. Returns (mid, side)."""
+    opt = opt or {}; rng = np.random.default_rng(opt.get('seed', 5)); loop = float(opt.get('loop', dur)); n = int(round(SR * loop)); tn = curve(tension, n); lv = lambda t: float(tn[int(max(0, t) * SR) % n])
+    CH = opt.get('chords') or [[0, 'Am'], [loop / 2, 'F']]; step = float(opt.get('step', 0.41)); dry, send = np.zeros(n), np.zeros(n)
+    def add(buf, t, x):
+        i = int(round(t * SR)) % n; m = min(len(x), n - i); buf[i:i + m] += x[:m]
+        if m < len(x): r = x[m:]; buf[: min(n, len(r))] += r[:n]
+    def piano(m, v=0.6, d=3.2):                                                       # felt piano: two strings a hair apart, upper partials die first, a soft hammer
+        f = mhz(m); t = T(d); x = np.zeros(len(t))
+        for k in range(1, 15):
+            fk = f * k * np.sqrt(1 + 0.00035 * k * k)
+            if fk > 9500: break
+            a = np.exp(-(k - 1) * (0.62 - 0.3 * v)) * (0.35 if k % 7 == 0 else 1); tau = 1.9 * (220 / f) ** 0.45 / (1 + 0.32 * (k - 1))
+            x += a * (np.sin(2 * np.pi * fk * t) + 0.6 * np.sin(2 * np.pi * fk * 1.0009 * t + 0.7)) * (0.72 * np.exp(-t / tau) + 0.28 * np.exp(-t / (tau * 0.22)))
+        ham = band(rng.standard_normal(len(t)), 180, 1500) * np.exp(-t / 0.012) * 0.25
+        return (x + ham) * np.minimum(1, t / 0.0045) * np.clip((d - t) / 0.5, 0, 1) * (0.25 + 0.75 * v) * 0.3
+    def bow(m, d, v, kind):                                                           # one player: slow bow, vibrato that arrives late, body resonances
+        f = mhz(m); d2 = d + 0.35; t = T(d2); vib = np.clip((t - 0.18) / 0.45, 0, 1); ph = 2 * np.pi * f * t + (0.0045 * f / 5.4) * vib * np.sin(2 * np.pi * 5.4 * t); x = np.zeros(len(t))
+        res = [(210, 90, 1.0), (460, 160, 0.8), (1100, 500, 0.4)] if kind == 'cello' else [(480, 180, 1.0), (1000, 350, 0.8), (2600, 900, 0.45)]
+        for k in range(1, 18):
+            fk = f * k
+            if fk > 8000: break
+            x += sum(a * np.exp(-((fk - c) / (2 * w)) ** 2) for c, w, a in res) * 1.0 / k ** 0.75 * np.sin(k * ph) + 0.25 / k ** 1.5 * np.sin(k * ph)
+        air = band(rng.standard_normal(len(t)), 1500, 6000) * 0.012
+        return (x + air) * np.minimum(1, t / 0.13) ** 1.3 * np.clip((d2 - t) / 0.4, 0, 1) ** 1.3 * (0.8 + 0.2 * np.sin(np.pi * np.clip(t / d2, 0, 1))) * v * 0.22
+    def glass(m, d, v): f = mhz(m); t = T(d); return (np.sin(2 * np.pi * f * t) + 0.25 * np.sin(2 * np.pi * 2.0 * f * t + 0.3) + 0.5 * np.sin(2 * np.pi * f * 1.003 * t)) * np.minimum(1, t / 0.5) * np.clip((d - t) / 0.9, 0, 1) * (1 + 0.12 * np.sin(2 * np.pi * 4.3 * t)) * v * 0.16
+    def section(m, d, bright, v):                                                     # string section: seven detuned players
+        t = T(d); x = np.zeros(len(t))
+        for q in range(7):
+            det = 1 + (q - 3) * 0.0016 + 0.0009 * np.sin(2 * np.pi * (0.13 + 0.05 * q)); f = mhz(m) * det; ph = 2 * np.pi * f * t + 0.05 * np.sin(2 * np.pi * (4.6 + 0.17 * q) * t + q) + q * 1.7
+            for k in range(1, 9):
+                if f * k < 7000: x += np.sin(k * ph) / k ** (2.1 - 0.7 * bright)
+        return x / 7 * np.minimum(1, t / 0.55) * np.clip((d - t) / 0.7, 0, 1) * v
+    quiet = opt.get('quiet', [])
+    for i, (t0, name) in enumerate(CH):
+        t1 = CH[i + 1][0] if i + 1 < len(CH) else loop + CH[0][0]; L = lv((t0 + t1) / 2); r = name.rstrip('m7'); root = PC[r]; minor = 'm' in name; sev = '7' in name; tones = [root, root + (3 if minor else 4), root + 7] + ([root + 10] if sev else [])
+        voic = sorted(55 + (x - 55) % 12 for x in tones); bass = 36 + (root - 36) % 12
+        for m in voic + [bass + 12] + ([voic[0] + 12] if L > 0.55 else []): add(send, t0 - 0.12, section(m, t1 - t0 + 0.75, L, 0.03 + 0.085 * L))
+        if L > 0.3: add(send, t0 - 0.06, section(bass, t1 - t0 + 0.5, 0.4 * L, 0.05 + 0.07 * L))
+        if any(a <= t0 + 0.05 < z for a, z in quiet): continue
+        k = max(1, round((t1 - t0) / step)); hi = [voic[0], voic[1], voic[2], voic[0] + 12, voic[1] + 12, voic[2] + 12]; pat = [0, 2, 3, 4, 3, 2, 1, 2] if L < 0.55 else [0, 2, 3, 5, 4, 3, 2, 3]
+        x = piano(bass + 12, 0.32 + 0.25 * L); add(dry, t0, x); add(send, t0, 0.5 * x)
+        for q in range(k):
+            if L < 0.22 and q % 2: continue
+            tt = t0 + q * (t1 - t0) / k + (0.006 * rng.random() if q else 0); x = piano(hi[pat[q % 8]], (0.2 + 0.32 * L) * (1.12 if q % 4 == 0 else 0.86) * (0.92 + 0.16 * rng.random()), 2.4); add(dry, tt, 0.8 * x); add(send, tt, 0.55 * x)
+    for t0, note, d, kind, v in opt.get('solo', []):
+        m = _midi(note); x = piano(m, v, max(2.2, d + 1.2)) * 1.25 if kind == 'piano' else glass(m, d, v) if kind == 'glass' else bow(m, d, v, kind); add(dry, t0, 0.75 * x); add(send, t0, 0.8 * x)
+    gate = np.ones(n); t = np.arange(n) / SR
+    for a, z, g in opt.get('breaks', []): gate *= 1 - (1 - g) * np.clip((t - a) / 0.12, 0, 1) * np.clip((z - t) / 0.12, 0, 1)
+    dry *= gate; send *= gate
+    def room(seed): g = np.random.default_rng(seed); k = T(2.6); ir = np.zeros(n); ir[: len(k)] = band(g.standard_normal(len(k)), 200, 4200) * np.exp(-k / 0.62) * np.minimum(1, k / 0.015); return ir / np.sqrt(np.sum(ir ** 2))
+    src = np.fft.rfft(send + 0.1 * dry); wet = lambda seed: np.fft.irfft(src * np.fft.rfft(room(seed)), n)
+    mid = dry + 0.6 * send + 0.5 * wet(21); side = 0.5 * wet(22); k = 0.95 / np.percentile(np.abs(mid), 99.9); mid, side = np.tanh(mid * k * 0.9), side * k * 0.9
+    reps = int(np.ceil(dur * SR / n)); return np.tile(mid, reps)[: int(SR * dur)], np.tile(side, reps)[: int(SR * dur)]
+
+
+# ================================================================ style "horror" (milk packet, 24 Dec 2026): a low drone and a heartbeat, silence where the story needs it; loops with the film
+def render_horror(tension, dur, opt=None):
+    """opt: heart [[from, to, bpm0, bpm1, level]], risers [[from, to, level]], breaks [[from, to, level]], seed. Returns (mono, side). Every held tone
+    fits the film length a whole number of times, so the end meets the start."""
+    opt = opt or {}; rng = np.random.default_rng(opt.get('seed', 3)); n = int(SR * dur) + SR; t = np.arange(n) / SR
+    snap = lambda f: round(f * dur) / dur; s = lambda f, ph=0.0: np.sin(2 * np.pi * snap(f) * t + ph)
+    tn = curve(tension, n)
+    drone = s(55) + 0.7 * s(55.35) + 0.45 * s(82.4) + 0.25 * s(110.2) + 0.55 * s(58.27) * sm(0.45, 0.9, tn)          # the sour note creeps in as fear rises
+    drone *= (0.22 + 0.78 * tn) * (0.82 + 0.18 * s(2.0 / dur))
+    air = norm(band(noise(n / SR)[:n], 250, 1100)) * 0.22 * (0.45 + 0.55 * tn)
+    wob = 0.004 * np.sin(2 * np.pi * snap(4.5) * t)
+    high = (np.sin(2 * np.pi * snap(932.3) * t + 9 * wob) + np.sin(2 * np.pi * snap(987.8) * t - 7 * wob)) * sm(0.6, 0.95, tn) * 0.07
+    out = 0.5 * drone + air + high
+    for a, b, bpm0, bpm1, lvl in opt.get('heart', []):
+        x = a
+        while x < b:
+            bpm = bpm0 + (bpm1 - bpm0) * (x - a) / max(1e-6, b - a)
+            for off, amp in ((0.0, 1.0), (0.19, 0.65)):
+                d = T(0.22); thump = np.sin(2 * np.pi * (62 - 90 * d) * d) * np.exp(-d / 0.05) * np.minimum(1, d / 0.004); i = int((x + off) * SR); j = min(n, i + len(thump)); out[i:j] += 1.5 * lvl * amp * thump[: j - i]
+            x += 60.0 / bpm
+    for a, b, lvl in opt.get('risers', []):
+        r = riser({'dur': b - a}) * lvl; i = int(a * SR); j = min(n, i + len(r)); out[i:j] += r[: j - i]
+    gate = np.ones(n)
+    for a, b, lvl in opt.get('breaks', []):
+        gate *= 1 - (1 - lvl) * sm(a - 0.25, a, t) * (1 - sm(b, b + 0.12, t))
+    side = (np.roll(air, int(0.013 * SR)) - air) * 0.8 + high * 0.6
+    k = np.max(np.abs(out[: int(SR * dur)])) + 1e-9
+    return (out * gate / k * 0.9)[: int(SR * dur)], (side * gate / k * 0.9)[: int(SR * dur)]
+

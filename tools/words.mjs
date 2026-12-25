@@ -11,6 +11,7 @@ import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { syllables } from '../kit/lang.js';
 
 const KIT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const argv = process.argv.slice(2);
@@ -19,15 +20,19 @@ const V = path.resolve(argv[0] || '');
 if (!fs.existsSync(V)) { console.error('usage: node tools/words.mjs videos/<slug> --align | --whisper file.json'); process.exit(1); }
 const FF = process.env.FFMPEG || [path.join(KIT, 'node_modules', 'ffmpeg-static', process.platform === 'win32' ? 'ffmpeg.exe' : 'ffmpeg')].find(fs.existsSync) || 'ffmpeg';
 
+const LANG = fs.existsSync(path.join(V, 'lang.txt')) ? fs.readFileSync(path.join(V, 'lang.txt'), 'utf8').trim().toLowerCase() : 'en';   // 'hi' = Hindi, script.txt in Devanagari
+const syl = (w) => syllables(w, LANG);
+
 function write(words) {
   const list = words.map((w, i) => ({ i, w: w.w, start: +w.start.toFixed(3), end: +w.end.toFixed(3) }));
   fs.writeFileSync(path.join(V, 'words.json'), JSON.stringify(list, null, 0).replace(/},/g, '},\n'));
-  fs.writeFileSync(path.join(V, 'words.js'), `// Word timings of the voice (seconds). Made by tools/words.mjs.\nexport default ${JSON.stringify(list)};\n`);
+  fs.writeFileSync(path.join(V, 'words.js'), `// Word timings of the voice (seconds). Made by tools/words.mjs.\n${LANG === 'hi' ? `const WORDS = ${JSON.stringify(list)};\nWORDS.lang = 'hi';\nexport default WORDS;` : `export default ${JSON.stringify(list)};`}\n`);
   console.log(`${list.length} words, ${list[0].start.toFixed(2)}–${list[list.length - 1].end.toFixed(2)} s -> words.json, words.js`);
   console.log(list.map((x) => `${x.i}:${x.w}@${x.start.toFixed(2)}`).join(' '));
 }
 
 if (arg('whisper')) {
+  if (LANG === 'hi') { console.error('for a Hindi take use python3 tools/asr_words.py'); process.exit(1); }
   const j = JSON.parse(fs.readFileSync(arg('whisper'), 'utf8')), out = [];
   for (const seg of j.transcription) for (const t of seg.tokens) {
     if (t.text.startsWith('[_')) continue;
@@ -63,7 +68,7 @@ function align(vo, scriptText) {
   const toks = scriptText.replace(/\r/g, '').split(/\s+/).filter(Boolean), words = [];
   for (const t of toks) {
     if (!/[\p{L}\p{N}]/u.test(t)) { if (words.length) words[words.length - 1].p = Math.max(words[words.length - 1].p, 1); continue; }
-    words.push({ w: t, p: /[.!?…]["”’)]*$/.test(t) ? 2 : /[,;:—–"”)]["”’)]*$/.test(t) ? 1 : 0, s: syl(t) + 0.2 });
+    words.push({ w: t, p: /[.!?…।]["”’)]*$/.test(t) ? 2 : /[,;:—–"”)]["”’)]*$/.test(t) ? 1 : 0, s: syl(t) + 0.2 });
   }
   for (const w of words) w.s += 1.2 * w.p;                                        // phrase-final words are drawn out
   if (process.env.ALIGN_DEBUG) console.error(`floor ${floor.toFixed(1)} loud ${loud.toFixed(1)} quiet ${quiet.toFixed(1)}\n` + st.map(([a, b]) => `${T(a).toFixed(2)}-${T(b).toFixed(2)}`).join(' '));
@@ -104,22 +109,3 @@ function align(vo, scriptText) {
   }
   return out;
 }
-
-// syllables of a word as a narrator says it (numbers read out: 300,000 = three hundred thousand)
-function syl(w) {
-  const t = w.toLowerCase().replace(/[^a-z0-9]/g, '');
-  if (/^\d+$/.test(t)) return numSyl(+t);
-  let x = t.replace(/\d/g, '');
-  if (x.length > 3) x = x.replace(/([^aeiouy])e$/, '$1').replace(/es$/, (m, o, w) => (/(?:[csxzg]|[cs]h)es$/.test(w) ? 'es' : '')).replace(/([^td])ed$/, '$1');
-  const v = (x.replace(/^y/, '').match(/[aeiouy]+/g) || []).length + (/[^aeiouy]le$/.test(t) && t.length > 3 ? 1 : 0);
-  return Math.max(1, v) + (t.match(/\d+/g) || []).reduce((a, d) => a + numSyl(+d), 0);
-}
-function numSyl(x) {
-  const small = [1, 1, 1, 1, 1, 1, 2, 2, 1, 1, 1, 3, 1, 2, 2, 2, 2, 3, 2, 2];
-  if (x < 20) return small[x];
-  if (x < 100) return 2 + (x % 10 ? small[x % 10] : 0);
-  if (x < 1000) return small[Math.floor(x / 100)] + 2 + (x % 100 ? numSyl(x % 100) : 0);
-  if (x < 1e6) return numSyl(Math.floor(x / 1000)) + 2 + (x % 1000 ? numSyl(x % 1000) : 0);
-  return numSyl(Math.floor(x / 1e6)) + 2 + (x % 1e6 ? numSyl(x % 1e6) : 0);
-}
-

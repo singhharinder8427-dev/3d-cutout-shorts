@@ -3,6 +3,7 @@
 //   async (canvas, { width, height, fps, blur, probe }) => ({ render(t), timing(), probeFrame() })
 import * as THREE from 'three';
 import { createCore, disposeWorld, FPS, framing, H, W, World } from './core.js';
+import { hindiGroups } from './lang.js';
 import { setLook } from './light.js';
 
 export * from './camera.js';
@@ -11,6 +12,7 @@ export * from './card.js';
 export * from './core.js';
 export * from './geom.js';
 export * from './fx.js';
+export * from './lang.js';
 export * from './light.js';
 export * from './ground.js';
 export * from './model.js';
@@ -57,13 +59,13 @@ export function captionGroups(words, { maxWords = 3, maxChars = 16, minDur = 0.1
  * Captions from the chapter's word list (words.json: [{ i, w, start, end }] or { words: [...] }, seconds from the
  * chapter's start). Short words ride with their neighbour (captionGroups), lowercase, punctuation kept. Each caption
  * shows from its first word's start − 0.08 s until the next caption, the last one until 0.4 s after its word ends.
- * Returns caption(t) → text.
+ * A Hindi Short's words (words.lang === 'hi', written by the timing tools) are grouped by Hindi rules. Returns caption(t) → text.
  */
 export function captions(words, { sync = CAPTION_SYNC } = {}) {
   const list = (Array.isArray(words) ? words : words?.words || [])
     .filter((w) => w && typeof w.w === 'string' && w.w.trim() && Number.isFinite(w.start))
     .slice().sort((a, b) => a.start - b.start);
-  const caps = captionGroups(list).map((g) => ({ text: g.map((k) => list[k].w.trim()).join(' ').toLowerCase(), on: list[g[0]].start + sync }));
+  const caps = (words?.lang === 'hi' ? hindiGroups : captionGroups)(list).map((g) => ({ text: g.map((k) => list[k].w.trim()).join(' ').toLowerCase(), on: list[g[0]].start + sync }));
   const last = list[list.length - 1], off = last ? (Number.isFinite(last.end) ? last.end : last.start + 0.5) + CAPTION_TAIL : 0;
   return (t) => {
     let lo = 0, hi = caps.length - 1, k = -1;

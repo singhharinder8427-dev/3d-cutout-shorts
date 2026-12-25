@@ -16,6 +16,9 @@ const q = new URLSearchParams(location.search);
 const S = q.get('server'), WID = q.get('w') || '0';
 const font = new FontFace('Montserrat', 'url(/fonts/montserrat-latin-900-normal.woff2)', { weight: '900' });
 await font.load(); document.fonts.add(font);
+// Hindi letters: the same family name, so captions and signs written in "Montserrat" draw Devanagari with Baloo 2 ExtraBold
+const hindi = new FontFace('Montserrat', 'url(/fonts/baloo-2-devanagari-800-normal.woff2)', { weight: '900', unicodeRange: 'U+0900-097F, U+200C-200D, U+20B9, U+25CC, U+A8E0-A8FF' });
+await hindi.load(); document.fonts.add(hindi);
 const mod = await import('/video/scene.js');
 const cv = document.createElement('canvas');
 const width = cv.width = Number(q.get('width') || 1080), height = cv.height = Number(q.get('height') || 1920);

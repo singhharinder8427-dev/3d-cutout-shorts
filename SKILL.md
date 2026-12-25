@@ -32,7 +32,7 @@ prints "Setup done", tell the user in one line that the skill is ready and what 
 Short about a true story"). Needs Node.js 22.12 or later; if `node` is missing, point them to nodejs.org.
 
 ## 1. Story and script: the script generator
-Every new Short starts with [the script generator](SCRIPT_GENERATOR.md). First ask the user one question with two choices and wait:
+Every new Short starts with [the script generator](SCRIPT_GENERATOR.md). First ask **"Hindi or English?"** ([Standing Orders §14](STANDING_ORDERS.md)), then one question with two choices, and wait:
 1. **"I already have a script"**: they paste it; you check its facts (two independent sources each) and recreate it in the house
    storytelling style, keeping their facts and must-keep lines.
 2. **"Find an idea for me"**: you search for true, little-known "clever or odd act, mocked, proven right" stories, validate each (true
@@ -47,6 +47,7 @@ as `title.txt`; save the sources as `sources.md`. Run `node tools/script-check.m
 their own version as approved), save that text to `script.txt` exactly as given and use it word for word from then on.
 
 ## 3. Voice
+**Hindi Short:** follow [guide/hindi.md](guide/hindi.md) for this step.
 - **Free:** open Google AI Studio's speech page (aistudio.google.com, "Generate speech"), paste the script, pick a voice,
   set the style line to "excited storyteller, fast, no pauses", generate, and download the WAV. Save it as
   `videos/<slug>/vo.wav`.

@@ -1,0 +1,230 @@
+{
+ "version": 1,
+ "beats": {
+  "1": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    1.45,
+    3.18,
+    4.91
+   ],
+   "frames": [
+    "6f22f40e304bc3ba",
+    "eed74b6405fe2f6f",
+    "9a583ba6c7f2e0a1"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "a48aac89d4583838"
+  },
+  "2": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    7.01,
+    8.49,
+    9.96
+   ],
+   "frames": [
+    "4ad7ea3166e45410",
+    "9cde78b976da27bd",
+    "fa9cdfb9183f6bbb"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "a48aac89d4583838"
+  },
+  "3": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    11.64,
+    12.77,
+    13.9
+   ],
+   "frames": [
+    "b48bf2ed8734ccc5",
+    "8fd3e6502fa29953",
+    "168134dbdffeec6d"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "a48aac89d4583838"
+  },
+  "4": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    14.76,
+    15.12,
+    15.48
+   ],
+   "frames": [
+    "1d82f842e90a919d",
+    "11b3b2f6d885c9f6",
+    "3fa7d4278629d99b"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "a48aac89d4583838"
+  },
+  "5": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    16.78,
+    18.12,
+    19.47
+   ],
+   "frames": [
+    "673a05552c263e25",
+    "552161c321189c52",
+    "4e6d53fd3e995c14"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "a48aac89d4583838"
+  },
+  "6": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    21.34,
+    22.79,
+    24.24
+   ],
+   "frames": [
+    "353cd596d551c490",
+    "c39561f4645528c3",
+    "f9aa9fe02da4f1f3"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "a48aac89d4583838"
+  },
+  "7": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    26.1,
+    27.46,
+    28.82
+   ],
+   "frames": [
+    "f336eaa1f414153d",
+    "194ea873878fd318",
+    "5f23ba4bafa0ef3b"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "a48aac89d4583838"
+  },
+  "8": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    30.39,
+    31.47,
+    32.54
+   ],
+   "frames": [
+    "7a8b782af005c357",
+    "495036e2eea63c60",
+    "36e6875fcbc1a727"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "a48aac89d4583838"
+  },
+  "9": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    34.24,
+    35.63,
+    37.02
+   ],
+   "frames": [
+    "dec7ad65677c98d4",
+    "6ae3ab287ffa2862",
+    "a756f527498b6c62"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "a48aac89d4583838"
+  },
+  "10": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    38.02,
+    38.37,
+    38.72
+   ],
+   "frames": [
+    "352cc9ef93dad4bb",
+    "0c6656f4b899a4de",
+    "bd23d74266c57512"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "a48aac89d4583838"
+  },
+  "11": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    39.99,
+    41.31,
+    42.62
+   ],
+   "frames": [
+    "fcb909efe0f7c462",
+    "deb21673e61ebb08",
+    "b5d4a11b330db433"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "a48aac89d4583838"
+  },
+  "12": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    44.06,
+    45,
+    45.93
+   ],
+   "frames": [
+    "e34fc9e37d1e981e",
+    "88685020f7872bfe",
+    "1b93d1cd1999b025"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "a48aac89d4583838"
+  },
+  "13": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    46.66,
+    46.97,
+    47.28
+   ],
+   "frames": [
+    "7ee1d68860c341c9",
+    "c9c5e28db1c26aa6",
+    "27aaf6c238ade450"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "a48aac89d4583838"
+  },
+  "14": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    49.37,
+    51.69,
+    54
+   ],
+   "frames": [
+    "536529b4db19fdd8",
+    "5dba1e23cf2b33b2",
+    "fc95c9fa957b5404"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "a48aac89d4583838"
+  },
+  "15": {
+   "lockedAt": "2026-12-23",
+   "times": [
+    56.17,
+    57.38,
+    58.59
+   ],
+   "frames": [
+    "96ce2223eb8f514e",
+    "4b35e7af22087578",
+    "953c4e0be95e5b0c"
+   ],
+   "srcHash": "da39a3ee5e6b4b0d",
+   "sharedHash": "a48aac89d4583838"
+  }
+ }
+}

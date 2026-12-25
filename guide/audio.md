@@ -41,12 +41,22 @@ Added by Ice Trucker (22 Dec 2026): truckhorn, rumble (`rate`), ice_groan, ice_p
 Added by Empty Crossroads (22 Dec 2026): crash, glass, screech, car (`up` false = drives away), honk, sweep_broom, hubcap_roll. `--mux` can drop the last video frame
 (`-shortest`): check the frame count, or join with ffmpeg without that flag. Keep gasps, engines and sobs off spoken words; compare speech recognition on the voice alone and on the mix.
 
+Added by Frozen fruit (22 Dec 2026): sprinkler (`rate` ticks a second).
+
 Added by Fake toll booth (22 Dec 2026): siren (`rate` wails a second), dialtone (`gap` between beeps).
 
 ## The music, style "score" (preferred, 22 Dec 2026)
 `"music": {"style": "score", "loop": <film seconds>, "gain_db": -9.5, "chords": [one per bar], "hits": [s], "breaks": [[from, to, level]], "lead": [bar, bar]}`.
 One steady beat, a chord per bar, bar length = loop / bars, so the music joins its own start when the Short loops. Tension decides how much plays. Use `breaks`
 to stop the band for a punch line or a hush, `hits` for story hits, major chords for the payoff. The older style below has drums and tune on separate clocks.
+
+## The music, style "tender" (23 Dec 2026): quiet and love stories
+Felt piano, warm strings, a solo cello and violin, no drums. `"music": {"style": "tender", "seam": true, "loop": <film seconds>, "gain_db": -12.5, "chords": [[t, "Am"], ...],
+"solo": [[t, "G4", seconds, "cello"|"violin"|"piano"|"glass", loudness]], "quiet": [[from, to]] (no piano pattern), "breaks": [[from, to, level]]}`. Chords start on the story's own seconds.
+Give the two people one half of a tune each: together at the wedding, one half alone after the death, both again at the reveal (`videos/clasped-graves/audio.json`).
+`seam` makes the dip under the voice meet across the loop. Set `tail` so voice + tail is exactly the film's length, and join sound to picture with `ffmpeg -t <seconds>`:
+`--mux` uses `-shortest` and cut 3 frames here.
+Village sounds added with it: birds, snow_steps, rustle, church_bell (`pitch`), whisper, clock, stone_doors, key_drop, earth.
 
 ## The music, older style (tools/audio/music.py)
 Procedural, deterministic, follows the tension curve: sub drone and pad (minor third bends to major as tension falls, harsher harmonics as it rises),

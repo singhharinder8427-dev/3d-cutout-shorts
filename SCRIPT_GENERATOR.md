@@ -5,9 +5,13 @@ the style of the reference channel (Ricks Clips, see [Director Notes](DIRECTOR_N
 and of this kit's example, `videos/why-nasa-floods-every-shuttle/script.txt`. Copy the **way** the stories are told, never the words,
 story or characters of any existing video.
 
+## Step 0a: ask the language
+
+First ask **"Hindi or English?"** and wait for the answer ([Standing Orders §14](STANDING_ORDERS.md)). Then ask the route below; both questions may go in one message. **Horror:** use [guide/horror.md](guide/horror.md) instead of the rest of this file. **Hindi:** also follow [guide/hindi.md](guide/hindi.md) (`lang.txt`, Devanagari `script.txt` in easy everyday words, Hindi beats and timing).
+
 ## Step 0: ask which route
 
-Before anything else for a new Short, ask the user one question with two choices (use the question tool when you have one, else a
+Next, ask the user one question with two choices (use the question tool when you have one, else a
 numbered list) and wait for the answer:
 
 1. **"I already have a script"**: the user pastes it (or a rough idea, notes, a transcript of their own). You recreate it in the house style.

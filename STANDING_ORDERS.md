@@ -163,3 +163,61 @@ The user: "make the character shout, cry, this way they look more alive rather t
   throw the tears. Sounds since the jet tank Short: `yell`, `scream`, `gasp`, `sob`, `laugh`, `cheer`, `cough` in `sfxlib.py`.
   `furious` paints glowing red eyes; use `angry` with a flush for ordinary people.
 - **Check in QA:** in every beat's still, point at each visible face and name its feeling. If two people in a row are neutral, fix it.
+
+## 14. Ask "Hindi or English?" before any video (user, 23 Dec 2026)
+The user: "before making any video you need to ask me hindi one or english one".
+- Before anything else on a new video (idea search, script, voice, storyboard, build), ask one question: **Hindi or English?** Wait for the answer. Never assume it, not even from
+  the language of the chat or of the last Short.
+- Skip the question only when the user already named the language for this video in this conversation.
+- The channels: Hindi is for **Small Tales** (`brand/small-tales/`), English for **Story Not Heard** (`brand/`). If a video seems to belong elsewhere, ask.
+- Write the answer in the Short's `approved.md`; script, title, voice, captions, signs and publish notes all follow it.
+- **Hindi: follow `guide/hindi.md`** (built 23 Dec 2026). It has not yet been used on a real Short.
+- **The Hindi script is always given in Devanagari, captions too, in easy everyday Hindi: never Sanskrit or complicated words** (user, 23 Dec 2026; this replaces the earlier Hinglish choice).
+- **The title stays in English** for Hindi Shorts too (user, 23 Dec 2026); only the script and captions are Devanagari.
+- **Indian units in Hindi scripts, never US ones** (user, 23 Dec 2026): लीटर not गैलन, पेट्रोल not गैस (for fuel), किलोमीटर not मील, मीटर not फ़ुट, किलो not पाउंड, डिग्री सेल्सियस. **Convert the number too** (3 लाख US gallons is about 11 लाख लीटर).
+
+## 15. Hands: the character's own design, and always seen (user, 23 Dec 2026)
+"Keep in mind what is the design of hands of our character. Sometimes you build the hand and then make it invisible: don't do this."
+- A person's hand is the one on their card: a thin black line arm, a round black hand, short black line fingers. **No skin-coloured hands, gloves or sleeves** on people, not even in first person.
+  A ghost or creature may have its own designed hands.
+- An arm always reaches the shoulder it belongs to. A hand never appears, vanishes or goes missing while its owner is in the picture.
+- Every held thing has the hand **in front of it**, fingers visible. An arm that a big prop would cover bends out to the side. Check held props in stills before showing anything.
+
+## 16. Real steps, never a glide (user, 24 Dec 2026)
+"Stop making them glide: we need to feel they are walking, running." Anyone who changes place in the picture moves on jointed legs: each foot stays planted on the ground while the body passes over it, the other lifts and swings, about 0.3 s a step walking and 0.2 s running. A footstep sound lands on every plant. Check it in a short moving clip before showing anything.
+
+## 17. Horror Shorts must sound like horror (user, 24 Dec 2026)
+Continuous horror music from first frame to last, an audible heartbeat that speeds up, screams, gasps, panicked breathing, a body falling when someone faints, a hit on every scare. Use recorded sounds, not code-made ones. The voice stays clear.
+
+## 18. Hindi Shorts look Indian (user, 24 Dec 2026)
+Hairstyles, clothes (kurta, dhoti, saree, gamchha, turban), skin tones and props must read as Indian at a glance.
+
+## 19. Indian horror keeps the Milk packet v3 look (user, 24 Dec 2026)
+"Mind blowing... the Indian feel is coming... for the horror films Indian, please lock this type of style." Every Indian horror film starts from `videos/milk-packet/`:
+rangoli, door garland and tulsi at the house, old painted walls, rusty lock and webs, newspapers on the ground, the milkman-style people (turban, kurta, towel, tilak),
+side-parted hair, cool blue night against warm door light, jointed legs, recorded horror sound (§17). New places and people are built to this level of detail.
+
+## 20. No flat card where the flatness would show (user, 24 Dec 2026)
+"We need to make our character little 3D when they fall down, so it doesn't look 2D: only on the occasions when we are going to get exposed for the 2D look."
+Falling, fainting, lying down, spinning, or a camera that sees a person from the side, above or below: the person must have real depth there (a rounded head and body with the same
+face, hair and clothes), and the change from card to solid must not be visible. Facing shots stay as they are. Test with a short moving clip.
+**Built 24 Dec 2026 for people lying down (`videos/manali-tent-1/people3d.js`); a fall itself is still to do. (user, 24 Dec 2026): "from the next horror video remind me this rule, we will build then, not now."** At the start of the next horror video, remind the user of this rule and build it then.
+
+## 21. Shorts need a fast voice (user, 24 Dec 2026)
+"The audio is very slow, suitable for long videos. For our Short we need audio that is fast, so that we can cover most under 60 seconds." (Milk packet: 271 syllables in 58.6 s, 4.6 a second.)
+Before the full voice take, say this and ask for a fast read: generator speed 1.1-1.2 and a "fast, urgent" style line (proposed target about 5.5 syllables a second; the user has not set a number).
+Let the user hear a short sample and approve the pace before recording it all. Get the speed from the voice generator, never by stretching a finished take (SKILL.md: 1.19x sounded robotic).
+
+## 22. Horror series: every part ends on a cliffhanger and asks for the next one (user, 24 Dec 2026)
+Long stories are told in parts. The last line of each part asks the viewer to follow for the next part and to comment. This replaces "no part 2" and the seamless-loop ending in `guide/horror.md` for series only.
+First series: Indian states, starting with Himachal. Plan the whole story before writing Part 1, so every cliffhanger is paid off.
+
+## 23. Horror captions change colour with the situation (user, 24 Dec 2026)
+"I want to use the horror captions in red or some color and use the color during different situation for making fear feel." Plan per state: `videos/manali-tent-1/caption_plan.md` (approved and built 24 Dec 2026: `captions.js` in that folder, `drawStyled` in `kit/caption.js`). Other Shorts keep white captions.
+
+## 24. At the start of a chat, offer what to make next (user, 25 Dec 2026)
+Offer the open part of a series, a new Hindi Short or a new English Short (`START_HERE.md` section 2a). After each part of a series, save a `CHECKPOINT.md` in the next part's folder: what viewers know, what is open, what to reuse.
+
+## 25. New setting and new people for every Short (user, 25 Dec 2026)
+"Don't use the same house and setting again, don't make the same character again, change dress, hairstyle, shoes; make it unique rather than a copy." For **The Second Lamp**: a village setting, and these techniques:
+displacement mapping, fractal trees, procedural textures, ambient occlusion, particle systems, emissive plus bloom. This changes how Standing Order 19 is used: keep the quality and the Indian feel, not the same sets or people.
