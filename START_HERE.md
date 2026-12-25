@@ -35,7 +35,7 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 
 **YouTube, first 22 hours (25 Dec):** 14.8K views and climbing, 85% stayed to watch, 0:47 average of 0:59, 108 likes, 0 shares. Retention graph still to come: ask for it. Details in `DIRECTOR_NOTES.md`.
 
-**Next video (user, 25 Dec):** not Manali Part 2 yet. A new, separate Hindi horror Short on a topic like the milk one, same style. Picked: **"The Second Lamp"** (`videos/second-lamp/`, forbidden act). Script v1 written, waiting for approval (STOP 2). Standing Order 20 (3D fall): reminded; build it in this video.
+**Next video (user, 25 Dec):** not Manali Part 2 yet. A new, separate Hindi horror Short on a topic like the milk one, same style. Picked: **"The Second Lamp"** (`videos/second-lamp/`, forbidden act). Script approved (STOP 2); waiting for the user's fast voice sample. Standing Order 20 (3D fall): reminded; build it in this video.
 
 **Also from the user (24 Dec): the voice was too slow for a Short. Next time get a fast read and have a sample approved first (Standing Order 21). "Long way to go": keep raising the horror.**
 
