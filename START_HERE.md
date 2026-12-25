@@ -22,7 +22,7 @@ If you cannot list them, you have not read the files: go back to step 1.
 ## 2a. Ask what to make next (user, 25 Dec 2026)
 When a chat starts without naming a video, ask one question with three choices, then wait:
 1. **Part 2 of the Manali tent story** (Hindi horror; start from `videos/manali-tent-2/CHECKPOINT.md`)
-2. **A new Hindi Short** (Small Tales)
+2. **A new Hindi Short** (Small Tales); for horror, offer picks from `guide/story_bank_himachal.md`
 3. **A new English Short** (Story Not Heard)
 The choice also answers "Hindi or English?" (Standing Order 14).
 

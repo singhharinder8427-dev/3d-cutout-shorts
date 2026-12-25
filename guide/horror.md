@@ -28,6 +28,8 @@ Built 23 Dec 2026 from `guide/horror_research.md` and the user's corrections on 
 
 **A story in parts:** Standing Order 22 replaces the End row (cliffhanger, then a comment question and "follow for the next part").
 
+**Story ideas:** `guide/story_bank_himachal.md` (20 picked Himachal stories with our notes, plus links to the rest).
+
 ## Route
 1. **Ideas:** 3-6 new premises, each with English title, premise, hook type, clue, twist and why the person does not leave. **STOP 1:** the user picks.
 2. **Logic table first,** then the script (at most about 290 syllables, roughly 180-190 words, 10-14 lines).
