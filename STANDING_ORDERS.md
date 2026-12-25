@@ -217,3 +217,7 @@ First series: Indian states, starting with Himachal. Plan the whole story before
 
 ## 24. At the start of a chat, offer what to make next (user, 25 Dec 2026)
 Offer the open part of a series, a new Hindi Short or a new English Short (`START_HERE.md` section 2a). After each part of a series, save a `CHECKPOINT.md` in the next part's folder: what viewers know, what is open, what to reuse.
+
+## 25. New setting and new people for every Short (user, 25 Dec 2026)
+"Don't use the same house and setting again, don't make the same character again, change dress, hairstyle, shoes; make it unique rather than a copy." For **The Second Lamp**: a village setting, and these techniques:
+displacement mapping, fractal trees, procedural textures, ambient occlusion, particle systems, emissive plus bloom. This changes how Standing Order 19 is used: keep the quality and the Indian feel, not the same sets or people.

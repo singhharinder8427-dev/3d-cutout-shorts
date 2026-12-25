@@ -366,3 +366,7 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - **Reading (ours, not the user's):** the opening and the hold are working; likes and especially shares are the weak numbers. Why, we cannot tell without the graph and comments.
 - **The user's decision (25 Dec 2026):** no Part 2 for now (Manali Part 2 waits). First understand why the milk Short is being watched, then make a separate new Hindi video on a similar kind of topic, in the same style. They also asked whether the milk story feels finished or could have a Part 2. Ideas offered; none picked yet.
 
+
+### New setting and new people for every Short (user, 25 Dec 2026)
+"Don't use the same house and setting again, don't make the same character again, change dress, hairstyle, shoes; make it unique rather than a copy." For **The Second Lamp**: a village setting, and these techniques:
+displacement mapping, fractal trees, procedural textures, ambient occlusion, particle systems, emissive plus bloom. This changes how Standing Order 19 is used: keep the quality and the Indian feel, not the same sets or people.

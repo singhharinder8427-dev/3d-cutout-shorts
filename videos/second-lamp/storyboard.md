@@ -75,3 +75,8 @@ last frame beside frame 0, every hand in front of what it holds, lip sync on lin
 ## Proposals for the user
 - Captions in colour by fear: white, yellow from the knock, red from the phone call.
 - The phone filter on the real father's two lines.
+
+## Change after approval (user, 25 Dec 2026): village, all new
+Story and beats stay. New: a village mud house with a clay-tile roof and painted border, a peepal (fractal), matka and charpai. **You:** mustard checked shirt, quiff, teal rubber chappals.
+**He:** green kurta, side-parted hair, walrus moustache, cloth on the shoulder, tan leather juttis. (This replaces the Cast clothes and the floor plan's neem and bucket.)
+Techniques: displacement on mud and ground, recursive peepal, code-made textures, ambient occlusion baked into walls and ground, fireflies, embers and stars, emissive flame, window and moon with bloom. Code: `village.js`.

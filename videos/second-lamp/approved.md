@@ -6,3 +6,4 @@
 - 25 Dec 2026: voice take received (52.18 s, all 174 words match the script; a few recogniser differences). No speed-up or trimming.
 - 25 Dec 2026: storyboard v1 written; the user asked whether it was as deep as the milk one. It was not: v2 written with floor plan, tested route (route_check.py), feelings, clues, light, effects, sound. Awaiting approval (STOP 3). Nothing rendered.
 - 25 Dec 2026, STOP 3: the user: "Approve storyboard" (v2). Consent for small test pictures on the cloud while building. Full video render still needs its own OK.
+- 25 Dec 2026: the user: new village setting and new characters (no milk-packet house or people), with the six techniques. Look test built (scene.js is still the test, not the film); awaiting the user's view.
