@@ -3,8 +3,8 @@ import { Card, film, World } from 'cutout';
 import { horrorLight, vignette } from '/kit/horror.js';
 import { diya, feet, ground, house, night, peepal } from './village.js';
 
-const BOY = { id: 'sl-boy', body: '#e0a021', pattern: ['plaid', 'collar'], patternColor: 'rgba(120,40,20,0.45)', hair: 'quiff', hairColor: '#1a100c', skin: '#bd7c50' };
-const PAPA = { id: 'sl-papa', body: '#5f7a4a', pattern: ['kurta', 'scarf'], accent: '#d8c9a0', hair: 'part', hairColor: '#4a4644', mustache: 'walrus', skin: '#a86c46' };
+const BOY = { id: 'sl-boy', body: '#a8342f', trim: '#e3a92c', pattern: ['kurta'], hair: 'sidepart', hairColor: '#16100e', skin: '#c08255' };
+const PAPA = { id: 'sl-papa', body: '#b9c6d6', trim: '#6d4a2c', pattern: ['dhoti', 'kurta', 'gamchha'], accent: '#7a3b22', hair: 'part', hairColor: '#3b3533', beard: 'full', mustache: 'handlebar', skin: '#a56a43' };
 
 function village() { const w = new World({ grade: 'night' }); night(w); ground(w.scene); house(w.scene); peepal(w.scene, [-2.95, 0, 0.35]); diya(w, [-0.86, 1.12, 0.07]); vignette(w, 0.55); return w; }
 function who(w, look, pos, pose, expr, shoes, light, turn = 0) { const c = w.addCard(new Card(look, { pose, expr, marks: { noLegs: true, turn }, name: look.id, contact: true })).at(...pos); c.motion.rock = c.motion.bob = 0; feet(c, shoes); horrorLight(c, light); return c; }
