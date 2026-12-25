@@ -351,3 +351,8 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 ### Manali tent Part 1, first board (user, 24 Dec 2026)
 - **Night must look like night:** people asleep means dark outside and only a little light inside. "It will give more scary vibe."
 - **Never let the camera rest on an empty sleeping bag, coat or chair that can be taken for a person:** it read as someone without a head.
+
+### Manali tent Part 1 finished (user, 25 Dec 2026)
+- "Great video part one." Approved with music and effects. Nothing singled out, so do not read more into it. What the user steered on the way: girl voice A, dark night with a little light inside, no empty-bag shot, coloured captions.
+- **Keep for series:** plan all parts first, end on a question the picture has already made fair (all four mouths covered), leave clues nobody mentions.
+- **Push next time:** build the 3D fall; quicker forest scenes (they took most of the render time).

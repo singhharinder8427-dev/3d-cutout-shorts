@@ -16,3 +16,4 @@
 - 24 Dec 2026: the user: "Good, render on cloud" (night version approved; consent to render the full video on the cloud). Rendering as `manali-tent-1-v1`.
 - 24 Dec 2026: sound made while the picture rendered: `node videos/manali-tent-1/cues.mjs`, then `tools/audio/mix.py` (93 cues, -14.8 LUFS, voice 10.3 dB over the bed; words checked with speech recognition, not by ear).
 - 24 Dec 2026: full video rendered on the cloud (56.0 s, 1080x1920, motion blur standard) with sound: `out/manali-tent-part-1.mp4`, sent to the user. The forest takes about 2 s a frame, the tent about 0.6. **Verdict not given yet: ask.** Remake the file: `ffmpeg -i manali-tent-1-v1.mp4 -i audio/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -t 56 out.mp4`.
+- 25 Dec 2026: **APPROVED**, the user: "Great video part one". Saved in `final/`. Finished: change nothing unless asked.

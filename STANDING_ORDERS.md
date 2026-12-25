@@ -214,3 +214,6 @@ First series: Indian states, starting with Himachal. Plan the whole story before
 
 ## 23. Horror captions change colour with the situation (user, 24 Dec 2026)
 "I want to use the horror captions in red or some color and use the color during different situation for making fear feel." Plan per state: `videos/manali-tent-1/caption_plan.md` (approved and built 24 Dec 2026: `captions.js` in that folder, `drawStyled` in `kit/caption.js`). Other Shorts keep white captions.
+
+## 24. At the start of a chat, offer what to make next (user, 25 Dec 2026)
+Offer the open part of a series, a new Hindi Short or a new English Short (`START_HERE.md` section 2a). After each part of a series, save a `CHECKPOINT.md` in the next part's folder: what viewers know, what is open, what to reuse.

@@ -19,6 +19,13 @@ Your first reply in a chat starts with three short lines before anything else:
 - **Won't repeat:** the items from the list below that matter for this task.
 If you cannot list them, you have not read the files: go back to step 1.
 
+## 2a. Ask what to make next (user, 25 Dec 2026)
+When a chat starts without naming a video, ask one question with three choices, then wait:
+1. **Part 2 of the Manali tent story** (Hindi horror; start from `videos/manali-tent-2/CHECKPOINT.md`)
+2. **A new Hindi Short** (Small Tales)
+3. **A new English Short** (Story Not Heard)
+The choice also answers "Hindi or English?" (Standing Order 14).
+
 ## 2b. The channel (rebranded 22 Dec 2026)
 **Story Not Heard**, @storynotheard, "True stories you missed." (was "Blob the Brilliant"). Logo: a blue mystery book wearing headphones on coral.
 The channel has **no mascot: never put a character in the branding.** Files, colours and the about text are in `brand/README.md`. Use this name in publish notes and end cards.
@@ -32,9 +39,15 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 
 **"The Elevator That Fell 75 Floors"** (`videos/elevator-fall/`, 23 Dec 2026): 51.8 s, 13 beats, final video rendered on the cloud; music and effects added on request (`audio.json`). **Verdict not given yet: ask.** See its `approved.md`.
 
-**Manali tent series, 3 parts** (`videos/manali-tent-1/`, 24 Dec 2026, Hindi horror): Part 1 script, caption colours and voice (55.71 s, girl A) approved; storyboard approved, night version approved; Part 1 rendered with sound and sent (`out/manali-tent-part-1.mp4`), **verdict not given yet: ask**. Next: Part 2, where the 3D fall is built. Outline of all parts in its `logic.md`. The 3D fall (Standing Order 20) is built in this video. New: Standing Orders 22 (parts) and 23 (coloured captions).
+**Manali tent series, Part 2** (Hindi horror): not started. Everything needed is in `videos/manali-tent-2/CHECKPOINT.md`.
 
 ## 3. The last Short
+**"The Fifth Name in the Echo", Manali tent Part 1** (`videos/manali-tent-1/`, 24 Dec 2026): 56 s, 14 beats, Hindi horror, first part of a 3-part series for Small Tales. Rendered on the cloud with 93 sound cues.
+- **The user's verdict (25 Dec 2026):** "Great video part one". Finished: change nothing unless asked. The film is in the repository: `final/manali-tent-part-1.mp4`; title and description in `publish.md`.
+- **What was new:** solid people (`people3d.js`), captions that change colour with the fear (`captions.js`), dialogue voices made from the user's own take (`voices.py`), her shadow, fingers and face in one computed tent cloth (`tent.js`), real night with one lantern, near silence before the answer.
+- **What is still soft:** a head touches the picture's edge during a few quick turns; the sound was checked with numbers and speech recognition, not by ear.
+
+## 3.00 The Short before it
 **"The Storm That Wouldn't Let You Fall"** (`videos/storm-fall/`, 23 Dec 2026): 54.2 s, 16 beats, the first **"you" story** (William Rankin, 1959), kept under 55 s as asked. One camera from a jet at the top of the sky
 down through a storm to a pine wood and a road. Rendered on the cloud (draft about 21 min, then final about 50 min). Music and 61 sound effects added on request (`audio.json`). Made on the branch `claude/gracious-meitner-ell30g`, merged into `main` the same day.
 - **The user's verdict:** "Video is finished" (23 Dec 2026), with music and sound effects, no changes asked for. Later the same day: "a dangger mindblowing with the details all the scenes it feels alive", "our engine is very refined now". **Keep this whole method.**

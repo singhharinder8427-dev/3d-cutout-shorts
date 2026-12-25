@@ -4,8 +4,8 @@ Built 23 Dec 2026 from `guide/horror_research.md` and the user's corrections on 
 
 ## The user's rules
 - **It is happening to the viewer** from the first word. No "YOU" label or name tag on screen. तुम in the narration is fine where it sounds natural (the user's own final take says "पर तुम तो घर पर अकेले रहते हो"). A real place or case is revealed late.
-- **Fast voice (Standing Order 21).** The syllable limit below and `tools/script-check.mjs` still assume the old slow pace (4.6 a second): measure the first fast take and update both.
-- **Under 55 seconds** (at most about 250 syllables; the milk packet's 271 took 58.6 s with its pauses trimmed, 69.4 s as recorded), the voice with no pauses, **one continuous shot,** and **the viewer must not notice the end:** the last line runs into the first.
+- **Fast voice (Standing Order 21).** Measured on the first fast take (Manali tent Part 1): 5.4 syllables a second, which `tools/script-check.mjs` now uses for Hindi horror. About 290 syllables fill 54 s; series parts may run to 60 s (`--max 60`).
+- **Under 55 seconds** (at most about 290 syllables at the fast pace; the milk packet's 271 took 58.6 s with its pauses trimmed, 69.4 s as recorded), the voice with no pauses, **one continuous shot,** and **the viewer must not notice the end:** the last line runs into the first.
 - More horror: tension, suspicion, small details, sound effects and music (planned with the script, added after the picture is locked).
 - **Every line must make sense** (the logic table below). Devanagari, easy Hindi, Indian units, English title.
 
@@ -30,7 +30,7 @@ Built 23 Dec 2026 from `guide/horror_research.md` and the user's corrections on 
 
 ## Route
 1. **Ideas:** 3-6 new premises, each with English title, premise, hook type, clue, twist and why the person does not leave. **STOP 1:** the user picks.
-2. **Logic table first,** then the script (at most about 250 syllables, roughly 150-160 words, 10-14 lines).
+2. **Logic table first,** then the script (at most about 290 syllables, roughly 180-190 words, 10-14 lines).
 3. `node tools/script-check.mjs videos/<slug>`: fix every FAIL.
 4. **Read it once as a stranger,** line after line. Say each line aloud as if telling a friend: if a person would not say it that way, rewrite the sentence, not the word. Check which way everyone faces ("behind" changes when they turn). **STOP 2:** show the script. Then voice (slow enough to be scary, but it must still fit), storyboard and the rest as in `SKILL.md`.
 5. **The user may change lines while making the take. The take is then final:** correct `script.txt` to the spoken words, never the other way round, and read the new lines for logic.
