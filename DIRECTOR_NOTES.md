@@ -356,3 +356,12 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - "Great video part one." Approved with music and effects. Nothing singled out, so do not read more into it. What the user steered on the way: girl voice A, dark night with a little light inside, no empty-bag shot, coloured captions.
 - **Keep for series:** plan all parts first, end on a question the picture has already made fair (all four mouths covered), leave clues nobody mentions.
 - **Push next time:** build the 3D fall; quicker forest scenes (they took most of the render time).
+
+### Milk packet v3 on YouTube, first 22 hours (screenshots from the user, 25 Dec 2026)
+- The user: "it is really promising".
+- 14.8K views, 7.3K engaged views, 85.0% stayed to watch / 15.0% swiped away, average view duration 0:47 of 0:59 (about 80%), 108 likes, 0 shares.
+- 95.2% from the Shorts feed, 3.0% search, 1.7% other YouTube features, 0.1% channel pages.
+- Views sat near 5K for some hours, then climbed steeply to 14.8K and were still rising at the time of the screenshot.
+- Retention graph not ready yet (YouTube says up to two days): ask for it and match each drop to the line and picture.
+- **Reading (ours, not the user's):** the opening and the hold are working; likes and especially shares are the weak numbers. Why, we cannot tell without the graph and comments.
+

@@ -33,6 +33,8 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 ## 2c. In progress
 **"The Second Packet of Milk"** (`videos/milk-packet/`, 23 Dec 2026): the first Hindi Short and the first horror Short (Small Tales). The user's voice take is final; first video (v2) rendered and sent; the user's verdict (24 Dec): needs an Indian look, real walking, and real horror sound. **v3 APPROVED (24 Dec 2026): "mind blowing", the user posts it as it is. Its look is locked for Indian horror (Standing Order 19). Next: give people 3D depth when they fall (Standing Order 20, not built), and a long story told in parts.**
 
+**YouTube, first 22 hours (25 Dec):** 14.8K views and climbing, 85% stayed to watch, 0:47 average of 0:59, 108 likes, 0 shares. Retention graph still to come: ask for it. Details in `DIRECTOR_NOTES.md`.
+
 **Also from the user (24 Dec): the voice was too slow for a Short. Next time get a fast read and have a sample approved first (Standing Order 21). "Long way to go": keep raising the horror.**
 
 **REMIND THE USER when the next horror video starts** (their words: "from the next horror video remind me this rule, we will build then, not now"): Standing Order 20, the 3D fall. Say it in your first reply, then build it as part of that video. Do not build it before. 58.6 s, 14 beats, one camera, hands per Standing Order 15; `videos/milk-packet/` has the render notes. Read its `approved.md`, `guide/hindi.md` and `guide/horror.md`.
