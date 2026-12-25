@@ -14,3 +14,5 @@
   -15.9 LUFS, voice only. Delivered; waiting for the user's verdict.
 - 22 Dec 2026: the user asked for music and effects. audio.json: score music and 83 effects, -14.1 LUFS, voice 14.7 dB over the rest, every word recognised in the mix, picture unchanged.
   Delivered as fake-toll-booth_sound.mp4; waiting for the user's verdict.
+- 25 Dec 2026: the user asked again for music and effects after getting the sound version. Made a louder mix (music +4 dB, effects +3.5 dB): voice 11.1 dB over the rest, below the
+  engine's 13 dB limit on purpose; all 234 words still recognised. Delivered as fake-toll-booth_sound_louder.mp4; audio.json now holds this mix. Waiting for the user's verdict.
