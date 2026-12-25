@@ -35,6 +35,8 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 
 **YouTube, first 22 hours (25 Dec):** 14.8K views and climbing, 85% stayed to watch, 0:47 average of 0:59, 108 likes, 0 shares. Retention graph still to come: ask for it. Details in `DIRECTOR_NOTES.md`.
 
+**Next video (user, 25 Dec):** not Manali Part 2 yet. A new, separate Hindi horror Short on a topic like the milk one, same style. Waiting for the user to pick an idea (STOP 1); remind them of Standing Order 20 (3D fall).
+
 **Also from the user (24 Dec): the voice was too slow for a Short. Next time get a fast read and have a sample approved first (Standing Order 21). "Long way to go": keep raising the horror.**
 
 **REMIND THE USER when the next horror video starts** (their words: "from the next horror video remind me this rule, we will build then, not now"): Standing Order 20, the 3D fall. Say it in your first reply, then build it as part of that video. Do not build it before. 58.6 s, 14 beats, one camera, hands per Standing Order 15; `videos/milk-packet/` has the render notes. Read its `approved.md`, `guide/hindi.md` and `guide/horror.md`.

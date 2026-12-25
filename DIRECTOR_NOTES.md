@@ -364,4 +364,5 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 - Views sat near 5K for some hours, then climbed steeply to 14.8K and were still rising at the time of the screenshot.
 - Retention graph not ready yet (YouTube says up to two days): ask for it and match each drop to the line and picture.
 - **Reading (ours, not the user's):** the opening and the hold are working; likes and especially shares are the weak numbers. Why, we cannot tell without the graph and comments.
+- **The user's decision (25 Dec 2026):** no Part 2 for now (Manali Part 2 waits). First understand why the milk Short is being watched, then make a separate new Hindi video on a similar kind of topic, in the same style. They also asked whether the milk story feels finished or could have a Part 2. Ideas offered; none picked yet.
 
