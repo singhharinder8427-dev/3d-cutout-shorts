@@ -1,199 +1,159 @@
 {
  "gate": "picture",
- "round": 1,
- "passed": false,
- "time": "2026-12-26 22:34 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-26 23:28 UTC",
  "subject": "out/draft.mp4",
- "subject_sha": "889b9cd47486c8b149cce6bbca3755aec95aaea97c4344704b0ce14f08f54698",
- "sources": "c026886ba4d1790ea26fa25a1f76bbdca4a80a55d24dcaa37c792b74c97a24d1",
+ "subject_sha": "8f328fcec6e2a4dd81f077eac902904c1d69bea876337485e7cd4c1f530f7779",
+ "sources": "9afd745750541b25f4de8de8084806fa1a7ab756db5b940bce1a3cd82258aeaf",
  "items": {
   "P1": [
    "pass",
-   "Ran qa.mjs on beats 1-18 myself: all PASS (largest float 0.07 m, beat 12). qa.mjs camera: all 7 rows PASS. Note: with --all or no --beats the tool measures nothing on this film and prints 'every beat is locked' although there is no lock.json; only --beats works."
+   "Ran qa.mjs myself with --beats 1..18: all 18 PASS (largest float 0.07 m, beat 12); qa.mjs camera: 7 of 7 PASS. With --all the tool finds no beats in this scene.js and only prints 'every beat is locked': use --beats."
   ],
   "P2": [
    "pass",
-   "Trembling 0.07 deg, hardest change 20 m/s2 at 67.8 s, 1.2 stops per 10 s. Sheets 0-76 s show one glide; no bobbing in the held pictures at 8-12, 45-48, 69-71 s."
+   "Trembling 0.07 deg, hardest change 20 m/s2 at 67.8 s, 1.2 stops per 10 s; the held pictures at 8-12, 45-48 and 69-71 s glide without bobbing."
   ],
   "P3": [
    "pass",
-   "Full-size frames at 3.0, 5.0, 14.5, 20.65, 34.5, 46.9, 49.5, 59.6, 69.4, 73.5 s: faces sharp, no smear. film_check: no soft frame."
+   "Full-size frames at 7.5, 14.75, 20.6, 34.2, 41.4, 47.3, 49.5, 56.6, 69.4, 73.9 s: faces and hero things sharp. The draft has no motion blur, so smear must be looked at again in the final."
   ],
   "P4": [
-   "fail",
-   "Three props pop in one frame in the middle of the picture: orange flag at 13.93 s, sock in front of her face at 22.70 s, her pair jumping from in front of her to behind her at 70.70-70.73 s. Smaller: both worms and their tunnels vanish in one frame at 41.60 s."
+   "pass",
+   "Stepped through the old pops: flag stands in the basket until his hand takes it at 14.3 s; sock hangs on her shirt from the kneel and leaves with her hand at 22.9-23.3 s; her pair leaves with her hand on it at 70.8 s; worms sink away 41.2-43 s. film_check: no one-frame jumps."
   ],
   "P5": [
    "pass",
-   "Gold light arrives and leaves by glide (41-42 s, 52.7-54 s), dusk and sunrise at 62.0-63.3 s in small steps. No patch jumps."
+   "Gold light glides in at 41-42 s and out at 52.9-54 s; dusk, stars and sunrise at 62.0-63.4 s move in small steps, the step's shadow turns smoothly."
   ],
   "P6": [
-   "pass",
-   "Standing feet planted at 7-12, 24-26, 45-53, 69-72 s. He kneels down at 26.77-26.97 s without sliding. Nobody changes place in view; moves happen off screen."
+   "fail",
+   "Standing feet are planted (7-12, 24-26, 45-53, 69-72 s) and nobody glides, but the neighbor stands at the edge at 26.9 s and is about 3 m back beside the tractor when she returns at 28.3 s."
   ],
   "P7": [
-   "na",
-   "Nobody walks away in this film."
+   "pass",
+   "Nobody walks away in this film; all people stand or kneel facing the lens. The crow is seen from behind as it flies off at 9.2 and 75.2 s."
   ],
   "P8": [
    "pass",
-   "Crow at 8.8-10.1 s frame by frame, 14.5 s and 74.6-75.5 s: solid body, beak, feathered wings that fold, legs on their own sides, stands on the post. Worms ringed with a saddle (36-41 s)."
+   "Crow at 8.8-10.3, 14.75, 33.0, 68.0 and 74.6-75.4 s: feathered wings, two legs apart, grips the post; worms at 36-40 s have rings and saddle, no faces."
   ],
   "P9": [
-   "fail",
-   "22.70-22.9 s: she 'holds' the sock in front of her cheek while both her hands are down on the ground, no arm goes to it. Elsewhere hands sit on the cloth (3.0, 22.0, 48.9 s), flag (15.0 s), key (52.7 s)."
+   "pass",
+   "Crops of hands on the pair (22.2 s), flag (14.4 s), key (52.4-53.3 s), cuff (73.9 s), ring (50.2 s): black line arms joined to the shoulder, hand on the thing."
   ],
   "P10": [
    "fail",
-   "70.67-70.77 s: the pair tears itself out of her hands, passes through her neck and flies off behind her while her arms hardly move. 13.93 s: the flag puts itself in the basket. 22.70 s: the sock hangs in the air."
+   "Flag, sock, her pair, key and cuff all move with a hand on them, but the sock's hole opens by itself at 26.9 s while both his hands hold the sock beside it."
   ],
   "P11": [
    "na",
-   "Nobody sits; the farmer kneels, knees bent at the hole edge (3.0, 14.5 s)."
+   "Nobody sits; people kneel or stand."
   ],
   "P12": [
-   "na",
-   "Nobody lies, falls or is seen from above, below or the side."
+   "pass",
+   "Nobody lies or falls; her lean while laughing at 12.0-12.4 s and the kneeling at 26.8-27.0 s keep their volume."
   ],
   "P13": [
-   "fail",
-   "41.5-42.2 s: the landlady comes into the picture straight behind the farmer's hat, half her face hidden, one eye over the crown. 51.4-51.9 s: the key hangs over her mouth and chin. Otherwise faces are whole, clear of the caption and readable: curious, gasp, smug, furious, sorry, joyful, worried."
+   "pass",
+   "Faces whole and above the captions: 2.5 happy, 6.0 amazed, 9.7 angry, 14.3 deadpan, 20.3 in love, 44.0 straining, 47.3 sad beside cheering, 50.2 puzzled beside delighted, 69 worried. Crow's wing crosses her mouth for about 0.1 s at 9.1 s; key now stays below the chin."
   ],
   "P14": [
    "pass",
-   "Shadows fall the same way behind her at 22.0, 46.9 and 69.4 s, soft. Light brown shade on the landlady's left cheek at 49.5 s, not a grey half."
+   "Shadows start at the feet and fall the same way at 7.5, 28.7 and 53.5 s; shade under the ground is dark brown, faces stay light."
   ],
   "P15": [
    "pass",
-   "Double burst at 44.27 s: soil jumps, dust at 44.5, crumbs on the edge and dust gone at 46 s. Slump and puff at 6.0-6.7 s. Lettuce falls 9.2-9.5 s. Steam fades by 62.5 s."
+   "Earth burst at 44.3 s: contact, dust and clods at 44.5, crumbs falling past the hole at 45.0, hole stays open to 72 s. Lettuce falls and lies on the ground at 10.8 s. Steam fades 62.0-62.4 s."
   ],
   "P16": [
    "pass",
-   "Nearest surface 1.56 m (qa). Passes over the fence at 6.9, 12.6, 35.3, 65.3 s with the post beside or in front, never through it."
+   "Lens stays over the brook the whole film; fence post passed at 35.2-35.6 and 64.7 s in front of it, not through it. Nearest surface 1.56 m in qa."
   ],
   "P17": [
    "pass",
-   "FOR RENT / best field whole and still from 17.0 to 19.2 s, spelled right. It slides partly off the right edge only after it has been read."
+   "FOR RENT / best field: right spelling, inside its edges, whole and nearly still 17.0-18.3 s. The Swiss flag is right."
   ],
   "P18": [
    "pass",
-   "Backgrounds support the story. Crow perched exactly behind the landlady's head at 50-53.6 s (see also)."
+   "Crow is gone from behind the landlady at 41-54 s; washing line and tractor read as what they are; nothing looks like a headless person."
   ],
   "P19": [
    "pass",
-   "Fastest turn 31 deg/s at 12.7 s; shortest travel (21.2-21.9 s) is about 0.7 s."
+   "Fastest camera turn 31 deg/s at 12.7 s; the sock's spin at 23.4-24.7 s is a thrown thing; pushes last longer than 0.3 s."
   ],
   "P20": [
-   "fail",
-   "From 7.0 to 12.5 s a neat open pit already waits in front of the neighbor, 10 s before she decides to bury a pair (21.96 s). It gives the copy-cat gag away and has no reason to be there. The rest is on or after its word."
+   "pass",
+   "Her ground is closed at 7-12.5 s; holes in the cotton first show at 39.6-40.0 s with 'start eating'; key lands in his hand at 52.4-52.6 s with the word."
   ],
   "P21": [
    "pass",
-   "Bare clay fills the lower two thirds at 61.0-61.3 and 64.1-64.3 s, but house, tractor and trees stay above it."
+   "Between hers and his (35.0-35.5 s) and at 61.0-61.3 s the cracked wall is large, but her face, houses or the door are always in the picture."
   ],
   "P22": [
    "pass",
-   "Clover with flowers, plank houses with flower boxes, tractor, crumbly soil, roots, mycelium, thousands of microbes, wool-like cloth. Best pictures: 38-41 s and 56-60 s."
+   "Cracked clods, roots, fungus threads, clover heads with bees, flower boxes, straw hat weave, worn dirt on her pair: at the level of the channel's best."
   ],
   "P23": [
    "pass",
-   "10 fps strips: her mouth opens on Underwear, What, growing, pants (10.4-12.0 s) and on here, grow me, other one (25.3-26.4 s), shut in the gaps. Nobody else's mouth moves as speech."
+   "Neighbor's mouth opens and closes at 10.4-12.0 s and 25.0-26.3 s; farmer and landlady keep still smiles or an o while the narrator speaks."
   ],
   "P24": [
    "fail",
-   "Not there and not listed as changed: she does not lean on the rail or double up over it (7-12 s, stands a step away); she does not fan herself with her scarf (29-31 s, hands on hips); the grey powder running through the landlady's fingers at 47 s is a few specks half behind the fence post. Everything else in the beat table was found."
+   "Two changes are listed (no leaning on the rail, no scarf fan). Not there and not listed: the hammer (17-18 s she only touches the sign), his eye looking through the ring (49-51 s); the brow wipe named in answers.md cannot be seen at 29-31 s, she has her hands on her hips."
   ],
   "P25": [
    "pass",
-   "Last word 74.48 s, picture held to 74.9 s, crow takes the cuff, pair comes out of the basket, frame 76.10 meets frame 0 (difference 2)."
+   "Last word ends 74.48 s, cuff held up until the crow takes it at about 75.0 s; 76.1 s against frame 0: difference 2, same pose and place."
   ],
   "EN-P1": [
    "pass",
-   "Main tones all light and different (farmer pink, neighbor olive, landlady rosy); volunteers from fair to brown at 56.5 s, none muddy."
+   "Farmer, neighbor, landlady and five volunteers have light, different skin at 41.4 and 56.6 s; the man in the red cardigan is a warm tan, not brown-grey."
   ],
   "EN-P2": [
    "pass",
-   "Pulling faces at 44.0 s flush red but eyes stay black."
+   "Angry faces at 9.7 and 44.0 s have black eyes and a flush, no red glow."
   ],
   "EN-P3": [
    "pass",
-   "jolt 20/200, tremble 0.07/0.55, stops 1.2/3, turn 31/220."
+   "All camera numbers inside calm/english.json: jolt 20 of 200, trembling 0.07 of 0.55, stops 1.2 of 3, turn 31 of 220."
   ]
  },
  "faults": [
   {
-   "id": "P4",
-   "at": 13.93,
-   "what": "The orange flag appears in one frame, standing in the laundry basket, while both his hands are at the hole. It is the brightest thing in the picture. It needs to be there from frame 0 or be brought by his hand.",
-   "weight": "serious"
-  },
-  {
-   "id": "P9",
-   "at": 22.7,
-   "what": "The yellow and red sock appears in one frame in front of her cheek and hangs there about 0.25 s with no hand on it; her hands are still at the ground. Her hand reaches it only at about 22.95 s.",
-   "weight": "serious"
+   "id": "P6",
+   "at": 28.3,
+   "what": "The neighbor stands at the edge of her field at 26.9 s and is about 3 m further back beside the tractor at 28.3 s; the walk happens outside the frame in 1.4 s.",
+   "weight": "small"
   },
   {
    "id": "P10",
-   "at": 70.7,
-   "what": "Her underwear leaves her hands by itself, goes through her neck in one frame (a white scrap sticks out under her chin at 70.73 s) and flies off behind her; no arm throws it.",
-   "weight": "serious"
-  },
-  {
-   "id": "P13",
-   "at": 41.5,
-   "what": "Landlady half hidden behind the farmer's hat until 42.2 s, one eye looking over it. Move her about 0.5 m to the right.",
-   "weight": "small"
-  },
-  {
-   "id": "P13",
-   "at": 51.4,
-   "what": "The key hangs over the landlady's mouth and chin for half a second before she hands it over.",
-   "weight": "small"
-  },
-  {
-   "id": "P4",
-   "at": 41.6,
-   "what": "Both big worms and their tunnels vanish in one frame while the lens pulls back.",
-   "weight": "small"
-  },
-  {
-   "id": "P20",
-   "at": 7.0,
-   "what": "Open pit in front of the neighbor from 7 to 12.5 s, long before she buries anything at 21.96 s. Keep her ground closed until then.",
+   "at": 26.9,
+   "what": "The sock's hole opens by itself while both his hands hold the sock; nobody digs.",
    "weight": "small"
   },
   {
    "id": "P24",
-   "at": 29.0,
-   "what": "Leaning on the rail (7-12 s) and fanning with the scarf (29-31 s) are missing; grey powder at 47 s is hardly visible, although it is what tells the viewer that whole = losing.",
+   "at": 17.5,
+   "what": "The landlady does not hammer, she only touches the sign; the brow wipe at 29-31 s and his eye through the ring at 49-51 s are not to be seen. Missing sound partner if hammer taps are in the mix: check audio.json.",
    "weight": "small"
   },
   {
-   "at": 34.5,
-   "what": "A thin black rectangle, the edge of the filled hole, is drawn round both pairs in the close-ups (5.0, 33-35, 36-38 s), and a second one beside his pair marks the sock's hole before there is a sock. Looks like a box in a 3D program.",
+   "at": 35.5,
+   "what": "The right-hand worm lies across the grass and clover above the ground before it goes down into the soil (35.3-36.0 s); it looks pasted on.",
    "weight": "small"
   },
   {
-   "at": 0.0,
-   "what": "The brook fills the bottom fifth of the first picture as flat plain blue with no ripple or reflection, next to faceted stones; weakest surface in the film, in the most important second.",
+   "at": 66.5,
+   "what": "The microbes that feed the carrot have straight, grim mouths; this is the happy moment, they should smile.",
    "weight": "small"
   },
   {
-   "at": 8.0,
-   "what": "The green slope right of the tractor (7.5-12 s) is a stretched, streaky texture like a curtain.",
-   "weight": "small"
-  },
-  {
-   "at": 50.0,
-   "what": "The crow sits exactly behind the landlady's head until 53.6 s; its tail sticks out of her curls like a hair ornament.",
-   "weight": "small"
-  },
-  {
-   "at": 72.7,
-   "what": "The carrot that grew fat at 67 s is thin again five seconds later (about 30 percent smaller against the hole beside it).",
+   "at": 56.6,
+   "what": "Volunteers in the back rows have the white pair stuck on chest or hips, so some seem to wear it instead of holding it.",
    "weight": "small"
   }
  ],
- "summary": "A rich, colourful film with a calm camera, clear story and a clean loop, but three objects break the spell in the middle of the frame: a flag that pops up, a sock that hangs in the air, underwear that flies through her neck by itself. Fix those three and it passes; I cannot hear, so this verdict is on the picture only."
+ "summary": "The three serious faults of round 1 (flag, sock, her thrown pair) are gone, stepped through frame by frame, and nothing new breaks the spell: calm camera, clear feelings, rich ground, clean loop. Six small faults remain; I cannot hear, so sound was not judged beyond film_check's numbers."
 }

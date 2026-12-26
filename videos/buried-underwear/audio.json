@@ -407,15 +407,6 @@
 "duck": 0.4
 },
 {
-"t": 17.1,
-"kind": "knock",
-"n": 2,
-"gap": 0.3,
-"pitch": 300,
-"gain_db": -14,
-"duck": 0.6
-},
-{
 "t": 19.49,
 "kind": "snuffs",
 "gain_db": -16,

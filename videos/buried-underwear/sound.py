@@ -19,7 +19,7 @@ c(EV['caw'], 'caw', 8, 0.5, n=1, len=0.27); c(E(39, 0.02), 'chuckle', -16, pitch
 for i in range(2): c(W(41) + 0.24 * i, 'thud', -13, pitch=140)
 c(EV['snap'], 'boing', -10); c(EV['flag'], 'tick', -10); 
 # ---- 5: along the bank; two taps on the sign; a sniff; the worm
-c(W(57) + 0.1, 'knock', -14, n=2, gap=0.3, pitch=300); c(W(66, 0.05), 'snuffs', -16); 
+c(W(66, 0.05), 'snuffs', -16); 
 # ---- 6-7: she buries hers, throws the sock; it lands on his hat; he plants it
 c(EV['bury2'] + 0.35, 'flop', -13); c(W(77), 'thud', -10); c(EV['throw'], 'whoosh', -12, dur=0.4); c(EV['land'], 'flop', -7, 0.4); c(E(89, 0.0), 'chuckle', -16, pitch=275)
 c(W(91, 0.12), 'squelch', -14); c(W(93) + 0.18, 'thud', -12, pitch=150); 
