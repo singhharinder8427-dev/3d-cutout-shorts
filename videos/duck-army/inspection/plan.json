@@ -1,0 +1,153 @@
+{
+ "gate": "plan",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-26 20:36 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "e5da673f4a35326f61975f4349f12b9b0a15107d0eed42720f98f348fb0bbf6a",
+ "sources": "a6c65864622644f51275a1965fe4ebb02f023a27dbc515a7adabc78dc1a140ff",
+ "items": {
+  "T1": [
+   "pass",
+   "words.json equals script.txt word for word (242 of 242), last word 'sauce' ends 71.28 s; the saved recognition differs only in '2000' and one 'the' for 'a'"
+  ],
+  "T2": [
+   "pass",
+   "The only differences are recogniser spellings ('2000', 'hands,'); captions keep the script's words, nothing to follow"
+  ],
+  "T3": [
+   "pass",
+   "80.09 s take became 71.60 s by 42 listed pause cuts in tighten_cuts.json; no tempo change listed"
+  ],
+  "T4": [
+   "pass",
+   "Every cut in tighten_cuts.json lies in a pause and leaves 0.1 or 0.2 s; every word is still recognised after trimming. Clipped consonants cannot be judged by ear"
+  ],
+  "T5": [
+   "pass",
+   "Last two lines 62.18-71.28 s run at the film's own pace (about 3.6 words a second against 3.4 overall), '1,001' has 1.1 s"
+  ],
+  "B1": [
+   "fail",
+   "The arrows are real paths and there are no cuts, but at 29.4-31.3 s the lens rises into another day with the bet couple of the day before still in the middle of the picture; nothing says what becomes of them"
+  ],
+  "B2": [
+   "pass",
+   "Frame 0 ducks burst at the lens; route moves 0.9, 2.7, 6.4 and 5.9 m in seconds 0-3, with winemaker 0.96, river of ducks 2.3, vineyard 3.64"
+  ],
+  "B3": [
+   "fail",
+   "49.28-53.3 s: he lifts the giant bunch at 50.54 and takes off his hat, but his place in map.js (4.0, -2.7) is out of the picture except for about 0.2 s at 51.6-51.8 while the lens passes at 13 m/s"
+  ],
+  "B4": [
+   "pass",
+   "Each beat names feeling, cause and act for him, her, farm hand, boy and ducks (e.g. 2: sleepy, puzzled, outraged; 11: desperate, red). The gap in beat 8 is filed under B1"
+  ],
+  "B5": [
+   "pass",
+   "Vineyard near Cape Town, winemaker, rival, farm hand, boy and gags are none of those on the used list; only her dressing gown echoes the Frozen fruit neighbour (small, under also)"
+  ],
+  "B6": [
+   "pass",
+   "Lane with three flower colours, reeds, gabled house, cottage, milk can, picture wall, dam with parasols, roses at the row ends"
+  ],
+  "B7": [
+   "fail",
+   "Splash, rain and eaten buds are finished, but the ducks hunting in the alley at 48.56 have no exit before the grapes ripen in the same picture at 49.0-51 s"
+  ],
+  "B8": [
+   "pass",
+   "Three hero sounds named; measured quiet gap after 'charges' is 44.3-45.05 s (-39 to -55 dB), so about 0.75 s, not the 1 s written"
+  ],
+  "B9": [
+   "pass",
+   "route_check: 2.3 height turns per 10 s, no wobble; 1.40-1.45 m held from 7 to 15.5 s. The last 12 s go up and down most (0.8, 1.45, 0.75, 1.42, 0.62)"
+  ],
+  "B10": [
+   "pass",
+   "Ran route_check.mjs myself: jolt 64, turn 88 deg/s, loop gap 0, no problems found. It does not test him at 1, 10, 12 or 14, which is where the faults are"
+  ],
+  "B11": [
+   "pass",
+   "Checked line by line: buds 18.7, pond in frame from 37.8, vines 50.5, lonely bunch 52.2, wall of years 56.9, feet 61, bowl 62.9, board 68.2, her 69.3, jar 70.2: each word has its picture, last ten seconds included"
+  ],
+  "EN-T1": [
+   "pass",
+   "Longest silence below -38 dB is 0.33 s at 44.8-45.1; the others are 0.12 to 0.19 s"
+  ],
+  "EN-B1": [
+   "pass",
+   "Orange, white and purple flowers, blue mountains, grey rain, gold harvest, pond with sky, sun and house mirrored, reeds and wet stones"
+  ],
+  "EN-B2": [
+   "pass",
+   "No mascot or branding character anywhere in the storyboard"
+  ]
+ },
+ "faults": [
+  {
+   "id": "B3",
+   "at": 50.5,
+   "weight": "serious",
+   "what": "The hero is missing from his own harvest. At 50.54 the lens is at x -6.4 looking up the alley; he stands at x 4.0 (HIM_H), behind the lens until 50.6 and then outside the frame. He crosses it for about 0.2 s at 51.6-51.8 at 13 m/s, and from 52 to 53.3 s he is far off the left edge (x -58 to -84%). So the bunch as big as his head, his joy, and the hat taken off to her are never seen: the payoff of the bet. Put him in the alley view at 50-51 s, and in the frame with her for the hat, and add both to route_check"
+  },
+  {
+   "id": "B1",
+   "at": 30.2,
+   "weight": "serious",
+   "what": "'One wet morning' is another day, but the couple of the bet stay in the picture: his place is in frame 29.5-31.0 s (x 16-40%), hers 29.4-31.4 s (x 64-8%), coming to 1.8 m from the lens just before 'crawling', and the thirty ducks behind the fence are in frame too (29.4-31.0 s). The board only empties the lane. At 33.1 s she is 2.5 m away in a raincoat. As written they stand through a night in the rain in yesterday's clothes, or vanish in view. Say what they and the ducks do (run off under the jar and hat, in frame) or aim the climb clear of them"
+  },
+  {
+   "id": "B7",
+   "at": 49.5,
+   "weight": "serious",
+   "what": "The ducks do not leave before harvest. At 48.56 the row is full of ducks snapping snails; from 49.0 to 51 s the same row stays in frame (trunk foot x 58-78%, then 52%, 25%) while three months of growth run and purple grapes hang. The plan's own rule (the army changes only while no duck is in frame) cannot be kept here, and ducks among ripe grapes contradict line 17 (kept away because they would eat them). Plan their exit, e.g. they file out past the lens on 'By harvest', before the grapes colour"
+  },
+  {
+   "at": 56.9,
+   "weight": "small",
+   "what": "The wall says 1990, 2000, 2010, 2020 while the voice says 'over 35 years': the pictures add up to 30. End on 2025 or 2026 (true by the sources) or start at 1989"
+  },
+  {
+   "at": 36.5,
+   "weight": "small",
+   "what": "Bucket to pond: 15 m in about 0.6 s at up to 26 m/s, sideways and only 1.0 m high, across a lane full of ducks and people. 'But his' will be a smear, not 'over the marching army', and nothing in the picture pulls the lens there. Start earlier, go higher, or follow something. route_check does not test people or ducks near the lens"
+  },
+  {
+   "at": 69.5,
+   "weight": "small",
+   "what": "She 'marches, knees high' down the lane, but her place (RIV) and the lens are both fixed from 69.4 to 71.7 s. She would march on the spot while ducks stream past, which reads as gliding. Let the lens travel with her, or say she marks time. She must also get from the board (68.2) to there, 3 m, in 1 s"
+  },
+  {
+   "at": 38.0,
+   "weight": "small",
+   "what": "Beat 10: he 'leads', the ducks look at him, his hat flies off at 39.2; the only place given for him (BANK) is off the left edge until 39.8 s. Give him a place in the picture for the dive"
+  },
+  {
+   "at": 44.2,
+   "weight": "small",
+   "what": "Beat 12: him on his back with a duck returning the hat lands at 70-76% of the height, inside the caption band, for about 0.6 s and in the path of the charge. The joke will be missed"
+  },
+  {
+   "at": 45.3,
+   "weight": "small",
+   "what": "'Backwards as they charge' is not what the numbers do: from 45.0 to 45.9 s the lens runs forwards (north, looking north-west) into the alley at up to 12 m/s, away from ducks that need about 1.5 s to arrive. Check who is in the frame at 44.6-45.3 s, the loudest second"
+  },
+  {
+   "at": 65.0,
+   "weight": "small",
+   "what": "'Back at the bowl' on 'eat those too': at 64.4-65.4 s the bowl is off the left edge (x -20 to -79%). Only he and what he holds are in frame, so stalk and purple-billed duck must be with him"
+  },
+  {
+   "at": 26.8,
+   "weight": "small",
+   "what": "Cap torn off, thrown on the post and the jar out of her pocket and up between 26.6 and 27.44 s: three actions in 0.8 s, each needing a hand on it"
+  },
+  {
+   "at": 7.5,
+   "weight": "small",
+   "what": "A laughing neighbour in a dressing gown was already the mocker in Frozen fruit (purple). Curlers and teal help; a raincoat over pyjamas or the like would be new"
+  }
+ ],
+ "summary": "A rich, well-timed plan with a calm, tested route; three story moments break when the camera numbers are laid over the text: the hero is off camera at his harvest, the bet couple stay in frame into the wet morning, and the ducks are still in the row when the grapes ripen. Sound was judged only by numbers and saved speech recognition, not by ear."
+}

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Shorten this take's pauses (never stretches speech): sentences to 0.20 s, inside to 0.10 s, one held gap of 0.80 s after "the army charges!" for the hero sound.
+"""Shorten this take's pauses (never stretches speech): sentences to 0.20 s, inside to 0.10 s, one held gap of about 1 s after "the army charges!" for the hero sound.
 Silence is measured on the waveform (under -37 dBFS, soft breaths included; half the kept pause stays on each side)."""
 import json, wave, numpy as np, os
-V = os.path.dirname(os.path.abspath(__file__)); LINE, INNER, HERO, THR = 0.20, 0.10, 0.80, -37
+V = os.path.dirname(os.path.abspath(__file__)); LINE, INNER, HERO, THR = 0.20, 0.10, 1.05, -37
 w = wave.open(f'{V}/take_original.wav'); sr = w.getframerate(); x = np.frombuffer(w.readframes(w.getnframes()), '<i2').astype(np.float32)
 ws = json.load(open(f'{V}/words_take.json')); ws = ws['words'] if isinstance(ws, dict) else ws
 f = int(.005 * sr); n = len(x) // f; db = 20 * np.log10(np.sqrt((x[:n * f].reshape(n, f) ** 2).mean(1)) / 32768 + 1e-6)
