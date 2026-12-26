@@ -16,3 +16,4 @@
   Open question for the user: the channel rule E3 (lighter, less orange skin, from the Elephant fence Short) arrived on `main` after this board was approved; the vet and the woman in red are brown here, as on the approved board.
 - 26 Dec 2026: the user asked for music and effects ("Add music & effects"). Made in code: `sound.py` -> `audio.json` (83 cues, 69 a minute; one country band that loops with the film, stops for jokes and goes quiet inside the cow). Ten new sounds in `tools/audio/sfxlib.py`. All audio numbers pass
   (-14.0 LUFS, voice 13.3 dB over the rest); speech recognition hears the same words as in the voice alone; picture unchanged (same video data). File: `out/cow-magnets_sound.mp4`. Not judged by ear. Verdict awaited.
+- 26 Dec 2026, verdict: "Video is finished" (the version with music and sound effects). PROJECT CLOSED: do not re-render or change anything.

@@ -52,6 +52,8 @@ Added by Cow magnets (26 Dec 2026): moo (`pitch`, `strain` 0..1 = a groan, `open
 Measure hero sounds above 180 Hz (what a phone plays): the first heartbeat and mower were almost all below 150 Hz. Put a sound that has its own word ("groans", "clang") in the pause after the word, or let only its first hit sit on it. `duck` steps a sound back only while a word is spoken.
 `sound.py` in the video's folder writes `audio.json` from the words, so a changed voice re-times every sound.
 
+Added by Fish plane (26 Dec 2026): propplane (`vol`, `rpm`: [[s, value]], `air`), bray (`n`), bigyawn, fishflap, fishrain (`rate`, `vol`), slidewhistle.
+
 ## The music, style "score" (preferred, 22 Dec 2026)
 `"music": {"style": "score", "loop": <film seconds>, "gain_db": -9.5, "chords": [one per bar], "hits": [s], "breaks": [[from, to, level]], "lead": [bar, bar]}`.
 One steady beat, a chord per bar, bar length = loop / bars, so the music joins its own start when the Short loops. Tension decides how much plays. Use `breaks`
