@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Render this Short on the cloud in short parts (each in a fresh browser, so memory never fills), then join them and add the voice.
-    python3 videos/elephant-fence/render.py draft            -> out/draft.mp4   540x960, no motion blur: for checking the motion
+    python3 videos/elephant-fence/render.py draft            -> out/draft.mp4   720x1280, no motion blur: for checking the motion and the focus
     python3 videos/elephant-fence/render.py final            -> out/final.mp4   1080x1920, motion blur
     ... final --only 30,36    re-render just the parts that start at these seconds (after a fix), then join again
 Finished parts are kept, so a stopped job goes on where it was."""
@@ -9,8 +9,8 @@ here = os.path.dirname(os.path.abspath(__file__)); root = os.path.abspath(os.pat
 mode = sys.argv[1] if len(sys.argv) > 1 else 'draft'; only = [float(x) for x in sys.argv[sys.argv.index('--only') + 1].split(',')] if '--only' in sys.argv else None
 step = float(os.environ.get('STEP', 6)); workers = os.environ.get('WK', '4')
 env = dict(os.environ, CHROME=os.environ.get('CHROME', '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell'))
-w = json.load(open(os.path.join(here, 'words.json'))); w = w['words'] if isinstance(w, dict) else w; dur = round(w[-1]['end'] + 0.9, 3)
-opt = ['--half', '--blur', 'off', '--crf', '24'] if mode == 'draft' else ['--blur', 'standard', '--crf', '17']
+w = json.load(open(os.path.join(here, 'words.json'))); w = w['words'] if isinstance(w, dict) else w; dur = round(w[-1]['end'] + 1.5, 3)
+opt = ['--width', '720', '--blur', 'off', '--crf', '20'] if mode == 'draft' else ['--blur', 'standard', '--crf', '17']
 out = os.path.join(here, 'out'); parts = os.path.join(out, 'parts_' + mode); os.makedirs(parts, exist_ok=True)
 count = lambda f: int((subprocess.run(['ffprobe', '-v', 'error', '-count_packets', '-select_streams', 'v', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', f], capture_output=True, text=True).stdout.strip().strip(',') or 0)) if os.path.exists(f) else 0
 files = []; a = 0.0

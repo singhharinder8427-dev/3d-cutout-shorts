@@ -65,7 +65,8 @@ function judge(m, prevEnd, nextStart) {
   if (m.overlapMax > R.overlapMax) fails.push(`heads overlap by ${(m.overlapMax * 100).toFixed(0)}% (max ${R.overlapMax * 100}%)`);
   for (const [name, a] of Object.entries(m.asserts)) if (a.bad) fails.push(`story assertion "${name}" false in ${a.bad}/${a.ok + a.bad} samples`);
   for (const f of m.focus) { if (f.area < f.need) fails.push(`${f.name} fills ${(f.area * 100).toFixed(1)}% of the frame at t=${f.t} (needs ${(f.need * 100).toFixed(1)}%)`); else if (Math.abs(f.cx) > 0.95 || Math.abs(f.cy) > 0.95) notes.push(`${f.name} centred near the frame edge at t=${f.t}`); }
-  if (m.keyHits.length) { const hit = m.keyHits.filter((k) => k.event >= 0.6).length / m.keyHits.length; if (hit < R.keyHitMin) fails.push(`only ${(hit * 100).toFixed(0)}% of key words have a camera move on them (${m.keyHits.map((k) => `${k.t}s:${k.event.toFixed(1)}`).join(' ')})`); }
+  // a note, not a failure, since 26 Dec 2026: this rule asked for a push on every key word, and that made the Elephant fence film jerky. The people act on the word; the lens stays calm.
+  if (m.keyHits.length) { const hit = m.keyHits.filter((k) => k.event >= 0.6).length / m.keyHits.length; if (hit < R.keyHitMin) notes.push(`only ${(hit * 100).toFixed(0)}% of key words have a camera move on them (${m.keyHits.map((k) => `${k.t}s:${k.event.toFixed(1)}`).join(' ')})`); }
   for (const n of m.needs || []) if (n.px && n.water !== undefined && n.px.water < n.water) fails.push(`${n.name || 'water'} at t=${n.t}: water covers ${(n.px.water * 100).toFixed(0)}% of the frame (needs ${(n.water * 100).toFixed(0)}%)`);
   for (const p of m.pixels) {
     const dom = m.wide ? R.dominantMaxWide : R.dominantMax;
@@ -104,6 +105,21 @@ if (has('anatomy')) {
 // ---------------------------------------------------------------- bobbing (26 Dec 2026, user: "it should never happen again")
 // Measured on films the user liked: Milk packet 2.2 height turns and 6.7 tilt turns per 10 s, Manali 2.0 and 3.9. The Second Lamp, which bobbed: 7.1 and 9.4.
 export const BOB = { height: 3, tilt: 7, run: 4, runS: 3 };   // turns per 10 s; and never `run` height turns inside `runS` seconds (a steady wobble)
+// ---------------------------------------------------------------- calm (26 Dec 2026, user on the first Elephant fence draft: "too much jitter and shakes")
+// Every older rule passed that film. What it had: small shakes added on purpose, and 90 moves squeezed into 0.2-0.6 s. Its numbers: jolt 239, tremble 0.76, 4.7 stops per 10 s; after the fix: 27, 0.2, 1.8.
+export const CALM = { jolt: 60, tremble: 0.45, stops: 3, turn: 160 };   // m/s2 at the lens; degrees of motion faster than ~1.5 Hz; stop-and-go per 10 s; degrees per s. A film may set its own in calm.json (a chase, a crash).
+function calmRows(P0) {
+  // the samples restart at every beat, so they are not evenly spaced at the joins: put them on an even 1/30 s grid first (a real jump at a join still shows)
+  const P = [], end = P0[P0.length - 1][0]; for (let i = 0, k = 0; i / 30 <= end; i++) { const t = i / 30; while (k < P0.length - 2 && P0[k + 1][0] <= t) k++; const u = Math.min(1, Math.max(0, (t - P0[k][0]) / Math.max(1e-6, P0[k + 1][0] - P0[k][0]))); P.push(P0[k].map((v, d) => v + (P0[k + 1][d] - v) * u)); }
+  const own = path.join(OUT, '..', 'calm.json'), L = { ...CALM, ...(fs.existsSync(own) ? JSON.parse(fs.readFileSync(own, 'utf8')) : {}) }, n = P.length, deg = 180 / Math.PI, T = n / 30, at = (i) => P[i][0].toFixed(1);
+  const g = (a, sg = 3) => a.map((_, i) => { let s = 0, w = 0; for (let k = -9; k <= 9; k++) { const j = Math.min(n - 1, Math.max(0, i + k)), q = Math.exp(-0.5 * (k / sg) ** 2); s += q * (a[j] ?? a[a.length - 1]); w += q; } return s / w; });
+  let y0 = 0; const yaw = P.map((p, i) => { let y = Math.atan2(-p[4], -p[6]) * deg; if (i) { while (y - y0 > 180) y -= 360; while (y - y0 < -180) y += 360; } return (y0 = y); }), pit = P.map((p) => Math.asin(Math.max(-1, Math.min(1, p[5]))) * deg);
+  let jolt = 0, jt = 0; for (let i = 1; i < n - 1; i++) { const a = 900 * Math.hypot(...[1, 2, 3].map((k) => P[i + 1][k] - 2 * P[i][k] + P[i - 1][k])); if (a > jolt) { jolt = a; jt = i; } }
+  const gy = g(yaw), gp = g(pit), tr = Math.sqrt(yaw.reduce((s, v, i) => s + (v - gy[i]) ** 2 + (pit[i] - gp[i]) ** 2, 0) / n);
+  let turn = 0, tt = 0; const sp = []; for (let i = 1; i < n; i++) { const w = 30 * Math.hypot((yaw[i] - yaw[i - 1]) * Math.cos(pit[i] / deg), pit[i] - pit[i - 1]), v = 30 * Math.hypot(...[1, 2, 3].map((k) => P[i][k] - P[i - 1][k])); sp.push(w + 8 * v); if (w > turn) { turn = w; tt = i; } }
+  const s = g(sp); let stops = 0; for (let i = 3; i < s.length - 3; i++) if (s[i] === Math.min(...s.slice(i - 3, i + 4)) && s[i] < 0.5 * Math.min(Math.max(...s.slice(Math.max(0, i - 20), i + 1)), Math.max(...s.slice(i, i + 20)))) stops++;
+  return [['no jolts', jolt <= L.jolt, `hardest ${jolt.toFixed(0)} m/s2 at ${at(jt)} s (max ${L.jolt})`], ['no trembling', tr <= L.tremble, `${tr.toFixed(2)} deg (max ${L.tremble})`], ['no stop-and-go', (stops / T) * 10 <= L.stops, `${((stops / T) * 10).toFixed(1)} per 10 s (max ${L.stops})`], ['no whips', turn <= L.turn, `fastest turn ${turn.toFixed(0)} deg/s at ${at(tt)} s (max ${L.turn})`]];
+}
 function cameraCheck() {
   renderer(['--camera', '--half']); const P = JSON.parse(fs.readFileSync(path.join(OUT, 'camera_path.json'), 'utf8')), T = P.length / 30;
   const turns = (a, tol) => { let hi = a[0], lo = a[0], d = 0; const at = []; a.forEach((v, i) => { hi = Math.max(hi, v); lo = Math.min(lo, v); if (d >= 0 && v < hi - tol) { if (d) at.push(P[i][0]); d = -1; lo = v; } else if (d <= 0 && v > lo + tol) { if (d) at.push(P[i][0]); d = 1; hi = v; } }); return at; };
@@ -111,6 +127,7 @@ function cameraCheck() {
   const runs = h.filter((t, i) => i >= BOB.run - 1 && t - h[i - BOB.run + 1] <= BOB.runS), rows = [
     ['camera height changes direction', per(h) <= BOB.height, `${per(h).toFixed(1)} per 10 s (max ${BOB.height})`], ['camera tilt changes direction', per(tl) <= BOB.tilt, `${per(tl).toFixed(1)} per 10 s (max ${BOB.tilt})`],
     ['no steady up-and-down wobble', !runs.length, runs.length ? `wobbles near ${runs.slice(0, 12).map((t) => t.toFixed(1)).join(', ')} s` : 'none']];
+  rows.push(...calmRows(P));
   for (const [n, ok, v] of rows) console.log(`${ok ? 'PASS' : 'FAIL'}  ${n}: ${v}`); return rows.filter((r) => !r[1]).length;
 }
 if (cmd === 'camera') process.exit(cameraCheck() ? 1 : 0);

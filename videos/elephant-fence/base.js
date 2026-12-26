@@ -31,5 +31,5 @@ export class Kit {
 }
 
 // ---------------------------------------------------------------- the film's clock: every cue comes from the voice
-export const W = (i) => WORDS[i].start, E = (i) => WORDS[i].end, END = WORDS[WORDS.length - 1].end, LEN = END + 0.9;
+export const W = (i) => WORDS[i].start, E = (i) => WORDS[i].end, END = WORDS[WORDS.length - 1].end, LEN = END + 1.5;      // 0.4 s on the last picture, then an unhurried way back to frame 0
 

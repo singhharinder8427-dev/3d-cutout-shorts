@@ -22,3 +22,11 @@ Storyboard: `storyboard.md`. Everything is a pure function of film time T; metre
 - Trunk shapes were solved with arithmetic (tip place and direction), not by eye.
 - Hives stand 4 m apart here, 10 m in the study, so one picture shows several.
 - Differences from storyboard v1: the grandmother does not pray in 7 (the farmer watches the giants instead); the swatter is not on her belt later; the old neighbour is not shown hanging a hive at the end.
+
+## Why the first draft shook and blurred (26 Dec 2026, user: "too much jitter and shakes moreover abnormal blurs")
+- **Shakes added on purpose** (16 events, up to 3 cm at 10 swings a second) plus a constant hand wobble. Removed. Weight is shown by what is on the ground: the cup, the dust, the panels.
+- **130 camera landings in 72 s, 90 of them reached in 0.2-0.6 s** (a push on every boast, small re-aims inside a sentence). Now one or two per spoken line, only drifting in between, and the whole curve is averaged over half a second (`SMOOTH` in `map.js`), across the loop too. Nothing can jump.
+- **Focus racked and switched** between fixed distances and "nearest face" (which changes in one frame when somebody enters the picture), at full lens strength, so faces and elephants went soft. Now the distance glides with the lens and the softness behind the subject is small and constant (`strength: 0.2 * focus`).
+- **People and props vibrated** at 20-90 rad/s, faster than 30 frames a second can show. Nothing is above about 13 now. While the salesman talks only his mouth moves (`laugh` / `bliss`): before, the whole face flipped several times a second.
+- **Every rule had passed.** New rules in `node tools/qa.mjs camera`: no jolts, no trembling, no stop-and-go, no whips (`CALM`).
+- **Judge a preview at 720 wide or more** (`--width 720`): at half size everything looks a little soft and nobody can judge the focus.
