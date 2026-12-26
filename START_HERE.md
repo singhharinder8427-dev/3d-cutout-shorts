@@ -37,6 +37,8 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 
 **YouTube, "Why Farmers Freeze Their Own Fruit", first 16 hours (26 Dec):** 25.1K views (typical for the channel: about 1.7K), 79.6% stayed to watch, 666 likes, +13 subscribers. The user: "its mind blowing". Retention graph still to come: ask for it. Details in `DIRECTOR_NOTES.md`.
 
+**New English Short (user, 26 Dec):** "double down" on the frozen fruit style. Seven ideas researched; recommended: **"Why Farmers Blow-Dry Their Cherries"** (`videos/cherry-helicopter/`, draft script and sources). Waiting for the user's pick and script approval (STOP 1 and 2).
+
 **Next video (user, 25 Dec):** not Manali Part 2 yet. A new, separate Hindi horror Short on a topic like the milk one, same style. Picked: **"The Second Lamp"** (`videos/second-lamp/`, forbidden act). Script and voice in (52.2 s); storyboard v2 approved. Film built (village.js, scene.js); second picture board (furnished house, seated father) APPROVED at STOP 4; asked cloud or PC for the render, awaiting the answer. Check: 13 of 14 scenes pass; scene 7 has the father crossing in front of the boy. Not done: motion check, sound, render. Newest rule: Standing Order 26 (rooms lived in, people really sit). Standing Order 20 (3D fall): reminded; build it in this video.
 
 **Also from the user (24 Dec): the voice was too slow for a Short. Next time get a fast read and have a sample approved first (Standing Order 21). "Long way to go": keep raising the horror.**
