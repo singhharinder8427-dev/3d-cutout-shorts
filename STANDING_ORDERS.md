@@ -237,3 +237,12 @@ displacement mapping, fractal trees, procedural textures, ambient occlusion, par
 - **Must pass before any board is shown and before any render:** `node tools/qa.mjs camera videos/<slug>` (under a minute; every full QA run does it too). Limits come from films the user liked: height changes
   direction at most 3 times per 10 s, tilt at most 7, and no steady wobble. A FAIL here means no render.
 - Then watch the half-size draft as **motion** (consecutive frames), not only as separate stills: stills cannot show jitter.
+
+## 28. The loud thing on screen must be heard (user, 26 Dec 2026)
+"When the helicopter arrives and the wind blows I can't hear the helicopter sound and the air; the rest is perfect." (Why Farmers Blow-Dry Their Cherries.)
+- When the sound comes (only when the user asks for it), first name the film's **hero sounds**: the big machine, its wind, a storm, an engine. In that film: the helicopter and its rotor wind.
+- **The arrival is a sound event.** The machine is heard before it is seen, swells as it comes, and is at its loudest when it is over the lens or blows on people, trees and hair. Its wind is a second sound of its own
+  (air gusts, leaves thrashing, hats and cloth flapping), not part of the engine.
+- **Give it room:** place its loudest second in a gap between spoken words; between words let it rise close to the voice, under words let it duck. Do not hide it under a steady duck for the whole scene.
+- **Check it on its own.** In `out/audio/sfx.wav` measure each hero moment. That film's helicopter sat at -31 to -36 dBFS, 15 to 20 dB under the voice: every number passed and the user could not hear it.
+  Start about 8 dB louder, with peaks 6 to 10 dB under the voice in the gaps, then check that speech recognition still reads every word (proposed numbers, not yet judged by the user).

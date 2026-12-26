@@ -426,3 +426,8 @@ Engine: `kit/gfx.js`, off by default. Turn on per film with `film({ tech: { pcss
 ## Cow magnets build notes (26 Dec 2026)
 - **Animals are sculpted now, not assembled:** `videos/cow-magnets/cow.js` makes one smooth skin over real anatomy with a working mouth and fur. Use it instead of tubes and balls. The user has not judged it yet.
 - **Trips inside a body:** warm honey and rose colours, honeycomb walls, light and hay make it wondrous, not gory. See `videos/cow-magnets/BUILD.md`.
+
+## Cherry helicopter: final verdict (user, 26 Dec 2026). Project closed
+- **The user:** "very nice all the details everything was fine brilliant the sound effect were also on point i dont feel any flaw in camera motion". **Keep:** the detail level, the eleven render techniques, the one-height camera curve, code-made effects on picture cues.
+- **One flaw:** "when the helicopter arrives and the wind blow i cant hear the helicopter sound and the air rest is perfect". Now Standing Order 28. Do not re-render this film.
+- **Why it slipped through:** the voice-over-everything rule (13 dB) rewards quiet effects, and I judged by numbers without asking whether the loudest thing in the picture was heard. Its level was raised once, not enough.

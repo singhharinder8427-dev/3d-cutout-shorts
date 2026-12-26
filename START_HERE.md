@@ -37,7 +37,7 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 
 **YouTube, "Why Farmers Freeze Their Own Fruit", first 16 hours (26 Dec):** 25.1K views (typical for the channel: about 1.7K), 79.6% stayed to watch, average view 1:01 of 1:10, 677 likes, 1 share, +13 subscribers. The user: "its mind blowing". Retention graph still to come: ask for it. Details in `DIRECTOR_NOTES.md`.
 
-**New English Short (user, 26 Dec):** "double down" on the frozen fruit style. Seven ideas researched; recommended: **"Why Farmers Blow-Dry Their Cherries"** (`videos/cherry-helicopter/`, script and sources). **Length: like frozen fruit, about 69 s (user, 26 Dec).** Script APPROVED 26 Dec (STOP 2). Voice in (74.5 s film); storyboard v1 APPROVED (STOP 3, test pictures allowed). Board APPROVED (STOP 4, cloud); rendered in full (74.5 s, 77 MB) with sound effects and no music (`sound.py`); film in `videos/cherry-helicopter/final/`, title and description in `publish.md`. **Verdict (26 Dec): "Finished as it is". Change nothing.** Read its `BUILD.md`. Eleven render techniques asked for by the user (`DIRECTOR_NOTES.md`, `kit/gfx.js`). The user wants final files light: enough for YouTube, not heavy.
+**New English Short (user, 26 Dec):** "double down" on the frozen fruit style. Seven ideas researched; recommended: **"Why Farmers Blow-Dry Their Cherries"** (`videos/cherry-helicopter/`, script and sources). **Length: like frozen fruit, about 69 s (user, 26 Dec).** Script APPROVED 26 Dec (STOP 2). Voice in (74.5 s film); storyboard v1 APPROVED (STOP 3, test pictures allowed). Board APPROVED (STOP 4, cloud); rendered in full (74.5 s, 77 MB) with sound effects and no music (`sound.py`); film in `videos/cherry-helicopter/final/`, title and description in `publish.md`. **Final verdict (26 Dec): "all the details everything was fine brilliant, the sound effects were also on point, I don't feel any flaw in camera motion ... the rest is perfect". One flaw: the helicopter and its wind cannot be heard when it arrives (Standing Order 28). PROJECT CLOSED: do not re-render or change anything.** Read its `BUILD.md`. Eleven render techniques asked for by the user (`DIRECTOR_NOTES.md`, `kit/gfx.js`). The user wants final files light: enough for YouTube, not heavy.
 
 **"Why Ski Towns Fired Cannons at Mountains"** (`videos/avalanche-cannon/`, 26 Dec 2026): the user's own idea and title. Script APPROVED in English (STOP 2). Storyboard approved (79.5 s). Film built, all 17 beats pass QA, board APPROVED (STOP 4, cloud), draft checked, **full render running**. Verdict not given yet. Read its `BUILD.md`.
 
@@ -184,6 +184,7 @@ Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon
 **"Why Farmers Paint Eyes on Cow Butts"** (`videos/cow-eyes/`): the animals (lions especially) looked like dummies; the first ~4 s felt static.
 
 ## 4. The latest rules (newest first; full text in `STANDING_ORDERS.md`)
+- **28 (26 Dec 2026): the loud thing on screen must be heard.** A machine's arrival and its wind are sound events: heard first, swelling, loudest over the lens. Passing audio numbers do not prove it.
 - **27 (26 Dec 2026): the camera never bobs up and down.** One smooth continuous shot. `node tools/qa.mjs camera videos/<slug>` must pass before a board is shown and before any render.
 - **26 (26 Dec 2026): rooms are lived in, and people really sit** on their chairs.
 - **25 (25 Dec 2026): new setting and new people** for every Short.
@@ -202,6 +203,7 @@ Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon
 - **§1–2 Consent and QA:** never render anything without the user's OK; full QA before showing anything.
 
 ## 5. Don't repeat (mistakes already made and flagged)
+- **A hero sound nobody hears** (cherry helicopter, 26 Dec 2026): the helicopter and its wind were 15 to 20 dB under the voice as it arrived. The only flaw the user named in that film.
 - **Crossed animal legs** (Elephant fence, 26 Dec 2026): a walking elephant's feet were planted on the wrong side, so its legs crossed in every scene; the user saw it on the board. Look at every walking animal from the front and the back, and assert in QA that each foot is on its own side.
 - **Adding steps to the workflow** (Elephant fence, 26 Dec 2026): after the script is approved, hand the script over and wait for the user's voice take. No extra tests or renders in between; follow `SKILL.md` in order.
 - **Camera jitter** (The Second Lamp, 26 Dec 2026): an automatic camera placer changed height every 0.7 s. Few landings, placed by hand, one height through a scene. The user noticed it; the checks did not, because motion was judged from still pictures.
