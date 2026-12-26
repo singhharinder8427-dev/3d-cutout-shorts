@@ -39,6 +39,8 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 
 **New English Short (user, 26 Dec):** "double down" on the frozen fruit style. Seven ideas researched; recommended: **"Why Farmers Blow-Dry Their Cherries"** (`videos/cherry-helicopter/`, script and sources). **Length: like frozen fruit, about 69 s (user, 26 Dec).** Script APPROVED 26 Dec (STOP 2). Voice in (74.5 s film); storyboard v1 APPROVED (STOP 3, test pictures allowed). Board APPROVED (STOP 4, cloud); preview sent; sound effects added on request (`sound.py`, no music). **Verdict (26 Dec): "Finished as it is". Change nothing.** Read its `BUILD.md`. Eleven render techniques asked for by the user (`DIRECTOR_NOTES.md`, `kit/gfx.js`). The user wants final files light: enough for YouTube, not heavy.
 
+**New English Short (user, 26 Dec):** "Why Farmers Feed Their Cows Magnets" (`videos/cow-magnets/`, English). Script v1 and sources written, **waiting for approval (STOP 2)**. The user wants the camera to travel down inside the cow.
+
 **Hindi horror:** "The Second Lamp" is FINISHED (26 Dec 2026, see section 3). Not Manali Part 2 yet (user, 25 Dec): ask what to make next.
 
 **Also from the user (24 Dec): the voice was too slow for a Short. Next time get a fast read and have a sample approved first (Standing Order 21). "Long way to go": keep raising the horror.**
