@@ -38,16 +38,16 @@ export const ACT = {
   },
   pilot: { ride: true, keys: [[0, 'hold', 'happy', TC], [W(47), 'thumb', 'smug', TC], [W(50), 'hold', 'happy', TC], [W(119), 'hold', 'laugh', TC], [W(134), 'hold', 'happy', TC], [W(137) + 0.1, 'hold', 'surprised', TC], [EV.lamp, 'hold', 'worried', SW], [EV.drop, 'clutch', 'scream', SW], [EV.land + 0.5, 'hold', 'stunned', SW], [W(155), 'hold', 'happy', TC], [W(160), 'thumb', 'laugh', TC], [W(182), 'hold', 'sleepy', TC], [W(186) - 0.1, 'hold', 'smug', TC], [W(196), 'hold', 'happy', TC]] },
   shouter: {
-    hide: [[W(31) + 0.5, W(105)]], crawl: [W(28) - 0.03, W(29)], under: [-5.75, 6.55], at: [[0, -5.6, 8.35], [W(105), -4.66, -10.3], [W(168), -4.6, 5.0], [W(195), -4.55, 7.2]],
+    hide: [[W(31) + 0.5, W(105)]], crawl: [W(28) - 0.03, W(29)], under: [-5.75, 6.55], at: [[0, -5.6, 8.35], [W(105), -4.66, -10.3], [W(168), -6.3, 4.4], [W(195), -4.55, 7.2]],
     keys: [[0, 'cheer', 'shout', TR], [W(21), 'raise', 'shout', TL], [W(24), 'clutch', 'scream', TC], [W(28), 'stunned', 'scream', TC], [W(30), 'stunned', 'shout', RED], [W(105), 'raise', 'shout', TC], [W(121), 'cheer', 'scream', TC], [W(127), 'cheer', 'laugh', TC], [W(168), 'cheer', 'happy', TR], [W(210), 'stunned', 'surprised', TR], [W(212), 'cheer', 'laugh', TR]],
   },
   crier: {
-    hide: [[W(31) + 0.5, W(82)], [W(97), W(105)]], crawl: [W(28) + 0.04, W(29) + 0.1], under: [-6.45, 6.62], at: [[0, -6.6, 8.55], [W(82), -3.6, 5.3], [W(105), -3.98, -10.55], [W(168), -3.7, 5.35], [W(195), -1.45, 7.0]],
+    hide: [[W(31) + 0.5, W(82)], [W(97), W(105)]], crawl: [W(28) + 0.04, W(29) + 0.1], under: [-6.45, 6.62], at: [[0, -6.6, 8.55], [W(82), -3.6, 5.3], [W(105), -3.98, -10.55], [W(168), -5.4, 4.7], [W(195), -1.45, 7.0]],
     keys: [[0, 'stunned', 'worried', TR], [W(22), 'raise', 'scream', TC], [W(24), 'clutch', 'cry', TC], [W(28), 'stunned', 'cry', TC], [W(82), 'peek', 'happy', TR], [W(94), 'peek', 'laugh', TR], [W(105), 'clutch', 'worried', TC], [W(121), 'clutch', 'scream', TC], [W(128), 'cheer', 'laugh', TC], [W(168), 'cheer', 'cry', TR], [W(210), 'clutch', 'scream', TL], [W(213), 'cheer', 'laugh', TL]],
   },
   prayer: {
-    hide: [[W(31) + 0.5, W(105)], [W(119) + 0.6, W(195)]], crawl: [W(28) + 0.1, W(29) + 0.18], under: [-7.15, 6.55], at: [[0, -7.6, 8.35], [W(105), -1.35, 1.2], [W(195), -5.2, 7.7]], dy: (T) => (T > W(105) && T < W(195) ? 2.32 : 0),
-    keys: [[0, 'raise', 'worried', TR], [W(22) + 0.1, 'clutch', 'scream', TL], [W(28), 'nose', 'worried', TC], [W(105), 'raise', 'worried', TR], [W(111), 'raise', 'scream', TR], [W(114), 'raise', 'happy', TR], [W(195), 'cheer', 'happy', TR], [W(211), 'cheer', 'laugh', TR]],
+    hide: [[W(31) + 0.5, W(97)], [W(119) + 0.6, W(195)]], crawl: [W(28) + 0.1, W(29) + 0.18], under: [-7.15, 6.55], at: [[0, -7.6, 8.35], [W(97), -1.35, 1.2], [W(195), -5.2, 7.7]], dy: (T) => (T > W(97) && T < W(195) ? 2.32 : 0),
+    keys: [[0, 'raise', 'worried', TR], [W(22) + 0.1, 'clutch', 'scream', TL], [W(28), 'nose', 'worried', TC], [W(97), 'raise', 'worried', TR], [W(111), 'raise', 'scream', TR], [W(114), 'raise', 'happy', TR], [W(195), 'cheer', 'happy', TR], [W(211), 'cheer', 'laugh', TR]],
   },
   buyer: {
     hide: [[0, W(70)], [W(82) + 0.4, W(195)]], at: [[W(70), -0.75, 14.75], [W(73) + 0.05, -0.75, 14.75], [W(74) + 0.32, ...BUY, GO], [W(195), ...SHAKE[1]]],

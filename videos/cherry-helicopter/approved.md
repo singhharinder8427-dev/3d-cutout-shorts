@@ -10,3 +10,4 @@
   Differs from storyboard v1: the camera goes back over the wall instead of through the gate; the sister stands on a crate behind the wall; lightning, a swirl of leaves and three new roles for water (mirror puddles) added.
 - 26 Dec 2026, before the board was shown: Standing Order 27 arrived from the other chat. The first camera FAILED it (4.2 height turns per 10 s, max 3). Fixed: one height (1.5 m) for every ground scene, no hops over the car and wall, rotor shake cut. Now 1.7. All 17 beats re-measured, all pass.
   Render estimate on the cloud: half-size draft first (about 20 min), then the full film about 2.4 s a frame, 1.5 to 2 hours. Use few workers and short parts: four heavy jobs at once ran out of memory.
+- 26 Dec 2026, STOP 4: the user approved the picture board and chose the cloud. Wanted: one low-quality preview and a full-quality download link.
