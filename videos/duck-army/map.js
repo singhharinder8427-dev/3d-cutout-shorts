@@ -36,9 +36,9 @@ export const ROUTE = [
   // 5: down to one bud on the first vine, and the snail
   K(W(51) + 0.05, [2.42, 1.05, -3.52], [3.4, 0.93, -3.99], 44, 1.05), K(W(53) + 0.2, [2.56, 1.03, -3.58], [3.4, 0.94, -3.98], 41, 0.9), K(E(57), [2.5, 1.04, -3.54], [3.4, 0.93, -3.99], 43, 1.0), K(W(62) + 0.05, [2.6, 1.18, -1.7], [3.1, 0.82, -4.5], 52, 2.9), K(E(63), [2.65, 1.2, -1.5], [3.15, 0.84, -4.5], 53, 3.1),
   // 6: back to the fence and the bet; the duck goes to her, the cap goes on her
-  KH(W(66) + 0.05, [4.85, 1.45, 2.5], mid(HIM_BET, HER_BET), 0.42, 58, 0), KH(W(72), [4.95, 1.45, 2.35], mid(HIM_BET, HER_BET), 0.42, 58, 0), KH(E(75), [5.1, 1.45, 2.0], mid(HIM_BET, HER_BET, 0.56), 0.42, 58, 0), KH(E(83), [5.05, 1.45, 2.0], mid(HIM_BET, HER_BET, 0.5), 0.42, 58, 0),
+  KH(W(66) + 0.05, [4.6, 1.45, 2.75], mid(HIM_BET, HER_BET), 0.42, 58, 0), KH(W(72), [4.9, 1.45, 2.3], mid(HIM_BET, HER_BET), 0.42, 58, 0), KH(E(75), [5.2, 1.45, 1.95], mid(HIM_BET, HER_BET, 0.56), 0.42, 58, 0), KH(E(83), [4.95, 1.45, 2.3], mid(HIM_BET, HER_BET, 0.5), 0.42, 58, 0),
   // 7: in on the jar; the ducks' necks shoot up behind it
-  KH(W(88) + 0.05, [5.05, 1.42, 1.85], mid(HIM_BET, HER_BET, 0.5), 0.42, 58, 0), KH(E(95), [5.07, 1.42, 1.72], mid(HIM_BET, HER_BET, 0.5), 0.42, 58, 0),
+  KH(W(88) + 0.05, [5.0, 1.42, 2.0], mid(HIM_BET, HER_BET, 0.5), 0.42, 58, 0), KH(E(95), [5.12, 1.42, 1.62], mid(HIM_BET, HER_BET, 0.5), 0.42, 58, 0),
   // 8: straight up through the first drops, over both vineyards; down into the snails
   K(W(98), [5.0, 4.6, 4.2], [4.9, 1.6, -7], 62, 11), K(W(100), [4.95, 4.5, 3.6], [5.0, 1.2, -7], 62, 10), K(W(102) + 0.15, [5.75, 1.36, -1.75], [6.35, 0.92, -3.95], 50, 2.3), K(E(104), [5.82, 1.32, -1.9], [6.4, 0.92, -3.95], 48, 2.1),
   // 9: right, to her picking hand; then down past her back to the bucket
