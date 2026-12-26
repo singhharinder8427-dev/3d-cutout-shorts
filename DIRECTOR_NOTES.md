@@ -407,3 +407,5 @@ Engine: `kit/gfx.js`, off by default. Turn on per film with `film({ tech: { pcss
 - **Everything that affects light must be on film time**, the size of the shadow map too: a beat-local shadow radius made a patch of light jump at a join.
 - **People the beat is not about:** `card.extra = true` keeps the framing audit to the ones it is about (`stars` in `scene.js`).
 - **Several builders at once:** three helpers built the machines, the trees and the props from one brief (`BUILD.md`, `base.js`) while the world and scenes were written. It worked because names, sizes and units were fixed first.
+- **The motion draft found eight faults that 17 passing beats and a clean board had hidden:** a macro out of focus, a push that pulled back on "swell", a picker popping in, a post crossing the lens, a hill that looked like a glass dome, a face brushing the lens, a dog that changed fur, a dryer aimed past its cherry.
+- **Final files should be light** (user, 26 Dec 2026): "dont make it heavy just make it enough so it looks good on youtube".

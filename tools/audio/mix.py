@@ -29,7 +29,7 @@ V = os.path.abspath(next((a for a in args if not a.startswith('--') and os.path.
 OUT = os.path.join(V, 'out', 'audio'); os.makedirs(OUT, exist_ok=True)
 
 # per-kind default level in dB relative to the voice's loudness reference (peak 0 dB = the voice's own level)
-DB = {'plastic': -19, 'seal': -15, 'hum': -27, 'tube': -23, 'fan': -27, 'breath': -19, 'dog': -27, 'splash': -9, 'water_rush': -16, 'drip': -18, 'squelch': -14, 'whoosh': -12, 'thud': -10, 'impact': -8, 'boom': -8, 'clank': -12, 'wood_scrape': -15, 'creak': -15, 'winch': -14,
+DB = {'heli': -17, 'rain': -24, 'thunder': -9, 'dogshake': -12, 'beep': -19, 'glug': -14, 'plastic': -19, 'seal': -15, 'hum': -27, 'tube': -23, 'fan': -27, 'breath': -19, 'dog': -27, 'splash': -9, 'water_rush': -16, 'drip': -18, 'squelch': -14, 'whoosh': -12, 'thud': -10, 'impact': -8, 'boom': -8, 'clank': -12, 'wood_scrape': -15, 'creak': -15, 'winch': -14,
       'gulp': -14, 'hooves': -12, 'snort': -14, 'whinny': -12, 'footsteps': -16, 'crowd': -22, 'drum_hit': -10, 'drum_roll': -12, 'horn': -14, 'bugle': -13, 'bell': -15, 'chime': -16,
       'tick': -20, 'riser': -16, 'downer': -14, 'sting_dark': -10, 'sting_win': -12, 'wind': -24,
       'jet': -22, 'lava': -22, 'fire': -20, 'ignite': -12, 'sizzle': -20, 'engine': -13, 'rock_crack': -9, 'rocks': -17, 'timber': -12, 'grind': -16, 'wave': -11, 'sea': -27, 'gulls': -21,

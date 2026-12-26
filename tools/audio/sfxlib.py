@@ -311,7 +311,7 @@ def chuckle(p):
     return norm(out)
 def slurp(p):
     d = p.get('dur', 0.5); t = T(d); c = 900 + 1700 * t / d; x = noise(d); y = sum(np.where((t >= a) & (t < a + d / 6), band(x, 700 + 280 * i, 1300 + 380 * i), 0) for i, a in enumerate(np.arange(6) * d / 6)); return norm(y * (0.55 + 0.45 * np.sin(2 * np.pi * 27 * t)) * np.sin(np.pi * t / d) + 0 * c)
-WIDE = ('rumble', 'ice_groan', 'turbine', 'cheer', 'jet', 'lava', 'fire', 'sea', 'wave', 'water_rush', 'wind', 'crowd', 'engine', 'rocks', 'timber', 'grind')   # mixed wide: a second take fills the sides
+WIDE = ('rain', 'thunder', 'rumble', 'ice_groan', 'turbine', 'cheer', 'jet', 'lava', 'fire', 'sea', 'wave', 'water_rush', 'wind', 'crowd', 'engine', 'rocks', 'timber', 'grind')   # mixed wide: a second take fills the sides
 
 def phone(p):
     """An old telephone bell: two gongs hit 22 times a second by one clapper."""
@@ -381,7 +381,35 @@ def dog(p):
     for at, f in ((0.0, (470, 380)), (0.27, (430, 340))):
         v = vocal(0.16, f, ((650, 160, 1.0), (1150, 220, 0.8), (2400, 300, 0.3)), 0.55, 0.12); i = int(at * SR); j = min(len(x), i + len(v)); x[i:j] += v[: j - i]
     return norm(band(x, 250, 2200))
+# ---- cherry helicopter (26 Dec 2026)
+def _keys(p, d, k='vol'):
+    v = p.get(k); t = T(d)
+    return np.interp(t, [a for a, _ in v], [b for _, b in v]) if v else np.ones(len(t))
+def heli(p):
+    """A small piston helicopter: two-blade chop over an engine drone. rate = chops a second, vol = [[s, 0..1]] (distance), spin = [[s, 0..1]] (rotor speed)."""
+    d = p.get('dur', 3.0); t = T(d); sp = _keys(p, d, 'spin'); ph = 2 * np.pi * np.cumsum(p.get('rate', 12.5) * sp) / SR
+    chop = np.clip(np.sin(ph), 0, 1) ** 5; low = norm(band(noise(d), 45, 210)); mid = norm(band(noise(d), 250, 1500))
+    blade = low * (0.18 + 1.0 * chop) + 0.42 * mid * (0.12 + chop); e = 2 * np.pi * np.cumsum(88 * (0.35 + 0.65 * sp)) / SR; motor = sum(np.sin(k * e + 0.3 * np.sin(ph)) / k ** 1.1 for k in range(1, 8))
+    return norm(1.0 * norm(blade) + 0.17 * norm(motor)) * _keys(p, d) * (0.25 + 0.75 * sp) * fade(d, 0.05, 0.15)
+def rain(p):
+    d = p.get('dur', 3.0); return norm((norm(band(noise(d), 900, 9000)) * wander(d, 5, 0.8, 1) + 0.5 * norm(grains(d, 70, 1200, 7000, 0.003))) * fade(d, p.get('a', 0.4), p.get('r', 0.5)))
+def thunder(p):
+    d = p.get('dur', 2.6); t = T(d); crack = band(noise(d), 500, 7000) * np.exp(-t / 0.07) + 0.6 * band(noise(d), 300, 4000) * np.exp(-np.maximum(0, t - 0.13) / 0.09) * (t > 0.13); roll = norm(band(noise(d), 30, 190)) * wander(d, 5, 0.25, 1) * np.minimum(1, t / 0.05) * np.exp(-t / 0.9)
+    return norm(0.8 * norm(crack) + 1.0 * norm(roll)) * np.clip((d - t) / 0.4, 0, 1)
+def dogshake(p):
+    """Wet fur and ears flapping, with drops flung off."""
+    d = p.get('dur', 0.95); t = T(d); f = 15 + 5 * np.sin(np.pi * t / d); fl = np.clip(np.sin(2 * np.pi * np.cumsum(f) / SR), 0, 1) ** 2.2
+    return norm((norm(band(noise(d), 180, 1300)) * fl + 0.45 * norm(band(noise(d), 1500, 7000)) * fl + 0.25 * norm(grains(d, 40, 1500, 6000, 0.004))) * np.sin(np.pi * t / d) ** 0.5)
+def beep(p):
+    n = p.get('n', 3); gap = p.get('gap', 0.42); f = p.get('pitch', 1180); out = np.zeros(int(SR * (n * gap + 0.05)))
+    for k in range(n): d = 0.13; t = T(d); h = (np.sin(2 * np.pi * f * t) + 0.35 * np.sin(4 * np.pi * f * t)) * fade(d, 0.004, 0.02); i = int(k * gap * SR); out[i:i + len(h)] += h
+    return norm(out)
+def glug(p):
+    n = p.get('n', 4); gap = p.get('gap', 0.12); out = np.zeros(int(SR * (n * gap + 0.25)))
+    for k in range(n): t = T(0.13); f = 210 + 40 * (k % 2) + 520 * (t / 0.13) ** 2; h = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.045) * np.minimum(1, t / 0.006) + 0.12 * band(noise(0.13), 400, 2500) * np.exp(-t / 0.05); i = int(k * gap * SR); out[i:i + len(h)] += h
+    return norm(out)
 SFX = {k: v for k, v in globals().items() if callable(v) and k in (
+    'heli', 'rain', 'thunder', 'dogshake', 'beep', 'glug',
     'plastic', 'seal', 'hum', 'tube', 'fan', 'breath', 'dog',
     'sprinkler', 'siren', 'dialtone', 'phone', 'splash', 'water_rush', 'drip', 'squelch', 'whoosh', 'thud', 'impact', 'boom', 'clank', 'wood_scrape', 'creak', 'winch', 'gulp', 'hooves', 'snort',
     'whinny', 'footsteps', 'crowd', 'drum_hit', 'drum_roll', 'horn', 'bugle', 'bell', 'chime', 'tick', 'riser', 'downer', 'sting_dark', 'sting_win', 'wind',
