@@ -1,0 +1,11 @@
+# Approvals: Why This Vineyard Hires 1,000 Ducks
+
+- 26 Dec 2026: English, for Story Not Heard. The user picked the topic in the parent chat of the Inspector Engine (trial-1) and asked for "a fully automatic system". This chat asks nothing; the parent brings the voice take and the user's changes.
+- Working title from the parent: "Why This Vineyard Hires 1,000 Ducks". Alternatives: "Why Ducks Guard This Vineyard", "How Ducks Save a Vineyard", "The Army That Marches on Webbed Feet", "The Vineyard That Runs on Ducks".
+- From the parent's notes: the number is "about 1,000" (reports run from 500 to 1,600 and more); never claim the ducks save money; real steps and real anatomy for every duck; marching and quacking is the hero sound.
+- Script rules switched off on purpose: none.
+- Script written to about 240 words (rule E2). Not shown to be approved by the user yet: the voice take is the approval.
+
+## For the plan
+- Hero sound: a thousand feet and quacks. Its loudest moment is right after line 12 ("the army charges!"): leave a gap of about a second there when the take is trimmed.
+- The orange sauce appears in line 7 and pays off in the last line. The bet (line 6) is settled only in the last line.
