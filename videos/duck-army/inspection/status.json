@@ -9,9 +9,14 @@
    "2026-12-26 20:19 UTC",
    "waiting_voice",
    "script passed in round 2, 242 words"
+  ],
+  [
+   "2026-12-26 20:23 UTC",
+   "voice",
+   "take received from the user in this chat"
   ]
  ],
- "stage": "waiting_voice",
- "note": "script passed in round 2, 242 words",
- "time": "2026-12-26 20:19 UTC"
+ "stage": "voice",
+ "note": "take received from the user in this chat",
+ "time": "2026-12-26 20:23 UTC"
 }

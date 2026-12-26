@@ -10,3 +10,5 @@
 - Hero sound: a thousand feet and quacks. Its loudest moment is right after line 12 ("the army charges!"): leave a gap of about a second there when the take is trimmed.
 - The orange sauce appears in line 7 and pays off in the last line. The bet (line 6) is settled only in the last line.
 - From the script inspection (passed, round 2): line 9's picture must show the snails clearly; line 6 must show both prizes (the ducks going to her, her in the march); her own vines are visible from line 2. The description names the rival, the bet, the sauce and the quotes as invented.
+- 27 Dec 2026, the user sent the voice take directly in this chat (not through the parent): "Great this is the audio file now the script is fine". Script APPROVED, word for word. Take 80.1 s; every word matches the script (one recogniser hears "while the duck", a larger one "while a duck": the script's "a" stays).
+- Pauses shortened with `trim.py` to 71.6 s: 0.2 s between sentences, 0.1 s inside, no speed-up. One gap of 0.8 s is held after "the army charges!" for the hero sound.
