@@ -1,0 +1,20 @@
+// The real camera curve, checked by arithmetic before anything is drawn: node videos/the-cradle/route_check.mjs
+import { CAM, seen } from './route.js';
+import { END, swing } from './time.js';
+const you = [-1.35, 1.0, -0.5], maa2 = [-2.3, 1.1, -0.1]; const HR = { you: 0.24, maa: 0.28, dadi: 0.26 };
+const SEE = [[1.3, 'you', you, HR.you], [4.6, 'maa', [0.5, 1.2, -1.9], HR.maa], [5.6, 'maa', [0.5, 1.2, -1.9], HR.maa], [7.7, 'maa', [0.62, 1.2, -1.85], HR.maa], [7.7, 'mirror 1', [-0.05, 1.8, -3.02], 0.3], [9.3, 'dadi', [2.05, 1.05, -0.55], HR.dadi], [9.95, 'dadi', [2.05, 1.05, -0.55], HR.dadi], [9.95, 'mirror 2', [2.53, 1.78, -1.69], 0.3], [9.95, 'maa', [1.68, 1.1, -1.2], HR.maa],
+  [11.0, 'cradle', [0, 0.9, 0], 0.3], [11.0, 'you', [1.45, 0.92, -2.0], HR.you], [12.3, 'you', [1.45, 0.92, -2.0], HR.you], [12.3, 'window', [1.95, 1.3, -2.42], 0.3], [14.2, 'maa', [-0.55, 1.2, 0], HR.maa], [15.4, 'rope', [0, 1.7, 0], 0.1], [16.8, 'cradle', [0, 0.8, 0], 0.3], [18.9, 'dadi', [0.72, 1.1, -0.95], HR.dadi], [18.9, 'you', [1.2, 0.92, -1.35], HR.you],
+  [22.8, 'you', [1.45, 0.92, -2.0], HR.you], [22.8, 'window', [1.95, 1.3, -2.42], 0.3], [25.1, 'cradle', [0, 0.75, 0], 0.3], [26.9, 'you', you, HR.you], [29.5, 'hand', [0, 1.25, 0], 0.1], [31.5, 'you', you, HR.you], [31.5, 'hand', [0, 1.2, 0], 0.1], [36.6, 'you', you, HR.you], [36.6, 'hand', [0, 1.1, 0], 0.1], [39.8, 'you', you, HR.you], [43.8, 'you', you, HR.you], [44.2, 'maa', maa2, HR.maa],
+  [46.2, 'maa', maa2, HR.maa], [47.8, 'baby', [-2.25, 0.78, -0.1], 0.14], [49.6, 'cradle', [0, 0.65, 0], 0.3], [50.9, 'hand', [0, 1.1, 0], 0.12], [51.9, 'arm', [0, 0.8, 0], 0.15], [54.2, 'cradle', [0, 0.65, 0], 0.3], [56.8, 'cradle', [0, 0.9, 0], 0.3]];
+let bad = 0; const say = (s) => { bad++; console.log('  ' + s); };
+let v = 0, w = 0, turnsY = 0, turnsV = 0, sy = 0, sv = 0, tv = 0, tw = 0, still = 0, stillMax = 0, near = 9, len = 0, p = CAM(0); const dt = 1 / 30;
+for (let i = 1; i <= END * 30; i++) {
+  const T = i * dt, c = CAM(T), d = Math.hypot(...c.p.map((q, k) => q - p.p[k])), a = Math.hypot(c.h - p.h, c.v - p.v) * 180 / Math.PI; len += d; if (d / dt > v) { v = d / dt; tv = T; } if (a / dt > w) { w = a / dt; tw = T; }
+  const dy = c.p[1] - p.p[1], dv = c.v - p.v; if (Math.abs(dy) > 2e-4) { if (sy * dy < 0) turnsY++; sy = dy; } if (Math.abs(dv) > 3e-3) { if (sv * dv < 0) turnsV++; sv = dv; }
+  if (d / dt < 0.12 && a / dt < 1.5) { still += dt; if (still > 1.25) console.log('  still at', T.toFixed(1)); stillMax = Math.max(stillMax, still); } else still = 0;
+  if (Math.hypot(c.p[0], c.p[2]) > 2.72) say(`${T.toFixed(1)} s: lens ${(3.1 - Math.hypot(c.p[0], c.p[2])).toFixed(2)} m from the wall`);
+  const zc = Math.sin(swing(T)) * 1.4, gx = Math.max(0, Math.abs(c.p[0]) - 0.3), gz = Math.max(0, Math.abs(c.p[2] - zc) - 0.62), g = Math.hypot(gx, gz); near = Math.min(near, g); if (g < 0.35) say(`${T.toFixed(1)} s: lens ${g.toFixed(2)} m from the swinging cradle`);
+  p = c;
+}
+for (const [T, name, q, r] of SEE) { const s = seen(T, q), top = seen(T, [q[0], q[1] + r, q[2]]).y, bot = seen(T, [q[0], q[1] - r, q[2]]).y, half = (bot - top) / 2 * 16 / 9; const head = /you|maa|dadi/.test(name); if (s.z < 0.3) { say(`${T} s: ${name} is behind the lens`); continue; } if (s.x - half * (head ? 1 : 0.4) < 0.01 || s.x + half * (head ? 1 : 0.4) > 0.99 || top < 0.02 || bot > 0.98) say(`${T} s: ${name} cut: x ${(s.x - half).toFixed(2)}..${(s.x + half).toFixed(2)}, y ${top.toFixed(2)}..${bot.toFixed(2)}`); if (head && bot > 0.64) say(`${T} s: ${name} face reaches the caption band (${bot.toFixed(2)})`); if (process.argv[2]) console.log(T, name, 'x', s.x.toFixed(2), 'y', top.toFixed(2), bot.toFixed(2), 'dist', s.z.toFixed(2)); }
+console.log(`${len.toFixed(1)} m, fastest ${v.toFixed(1)} m/s at ${tv.toFixed(1)}, fastest turn ${w.toFixed(0)} deg/s at ${tw.toFixed(1)}, still at most ${stillMax.toFixed(1)} s, nearest to the cradle ${near.toFixed(2)} m, height turns ${turnsY}, tilt turns ${turnsV}; ${bad ? bad + ' problems' : 'no problems'}`);
