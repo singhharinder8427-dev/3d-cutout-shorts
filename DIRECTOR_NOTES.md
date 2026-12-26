@@ -387,3 +387,7 @@ displacement mapping, fractal trees, procedural textures, ambient occlusion, par
 - Retention graph and audience were not ready: ask for both, and match each drop to the line and picture.
 - **Corrected by the user (screenshot, 26 Dec):** average view duration is **1:01 of 1:10** (about 87%), 0:17 above typical; 677 likes; 1 share. An earlier note divided watch time by all views, swipes included, and got 37 s: never do that, use Studio's own number.
 - **The user wants the next Short at a similar length** (about 69 s, 225-240 words), not shorter. Shares are weak here too (milk Short: 0).
+
+## Cherry helicopter Short: techniques asked for (user, 26 Dec 2026)
+"Displacement mapping, fractal trees, alpha masking, procedural textures, soft shadows (PCSS), ambient occlusion (GTAO), planar reflection, flow map, particle system, volumetric lighting, emissive + bloom: use these techniques wherever applicable."
+Engine: `kit/gfx.js`, off by default. Turn on per film with `film({ tech: { pcss: true, ao: true, sunSize: 0.018 } })`; puddles and lakes with `planarMirror` + `waterMaterial` (first used in `videos/cherry-helicopter/world.js`).
