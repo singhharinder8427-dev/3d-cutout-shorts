@@ -30,4 +30,4 @@ Checks:
 - Line 3 says why the words matter, not that the house will answer in your voice; father's thieves explain it away at once.
 - Father's "हमारे ही होंगे" is a sensible guess in line 8 and turns out true in line 15.
 - The family is never away at seven before line 9, or it would have happened sooner.
-- Line 13 "खड़े हो" is about all four; you can be a boy or a girl if the voice reads it as plural (decide in the storyboard).
+- Line 13 "खड़े हो" is about all four; decided in the storyboard: a boy, because the narrator is a man.
