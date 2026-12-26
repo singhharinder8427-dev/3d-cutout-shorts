@@ -1,0 +1,73 @@
+// Every place, and the ONE camera curve, in film time. x = east, z = south (the lens mostly looks north), metres. Pure arithmetic: route_check.mjs runs it in node.
+//   pond (-23,-4) | his vineyard x -10.6..3.4 | fence 4.9 | her vineyard 6.4..12.4 | her cottage 15.5 | wall 18..23.4 | duck gate 24 | duck yard and its dam (30,-5)
+//   one lane runs along z = 0 from the duck gate (east) to the pond (west)
+import { clamp01, E, END, LEN, lerp, sm, W } from './time.js';
+import { curve } from './curve.js';
+
+export const HEAD = 1.36, GATE = 24, LANE = 1.45, FENCE = 4.9, ROW0 = -3.6, ROWLEN = 28;
+export const HISROWS = [3.4, 1.4, -0.6, -2.6, -4.6, -6.6, -8.6, -10.6], HERROWS = [6.4, 8.4, 10.4, 12.4], ALLEYS = [2.4, 0.4, -1.6, -3.6, -5.6, -7.6, -9.6];
+export const POND = { x: -23, z: -4.2, a: 8.6, b: 7.4, y: -0.12 }, DAM = { x: 30, z: -5.2, a: 4.8, b: 3.4, y: -0.12 };
+export const NEWS = [14.4, 0.05], COUNTER = [4.55, -1.95], BOARD = [5.5, -2.15], GATEKEEP = [21.6, -1.95], GBOARD = [22.55, -2.0];
+export const HIM_BET = [4.4, -1.5], HER_BET = [5.46, -1.5], PICK = [8.0, -2.9], BUCKET = [6.75, -2.35], BANK = [-13.9, 3.75], HIM_H = [4.0, -2.7], HER_H = [6.98, -3.1], DAMHIM = [31.5, -1.0], RIV = [18.75, -0.45];
+export const VTRUNK = -4.1;                                                 // z of the first vine of every row; the next ones every 1.3 m
+export const vineZ = (k) => VTRUNK - 1.3 * k;
+export const EV = { rain0: W(95) + 0.1, rain1: W(99) + 0.1, cap: W(81), dinner: W(95), rim: W(116), spot: W(123), jump: W(130), pop: W(142), charge: W(147), snap: W(158), grow0: E(160) - 0.25, grow1: W(166) + 0.15, click: W(231) + 0.62, eat: W(238) };
+
+/** Where an ellipse-shaped water's edge is: 1 on the shore, below 1 in the water. */
+export const inWater = (P, x, z) => Math.hypot((x - P.x) / P.a, (z - P.z) / P.b) / (1 + 0.05 * Math.sin(3 * Math.atan2(z - P.z, x - P.x) + 1) + 0.03 * Math.sin(5 * Math.atan2(z - P.z, x - P.x)));
+
+const K = (T, pos, look, fov = 58, f) => ({ T, pos, look, fov, f });
+/** Aim so that the head ([x, z] on the ground, or [x, y, z]) sits `frac` of the frame height from the top; dx shifts the aim sideways (+ = right). */
+const KH = (T, pos, head, frac = 0.42, fov = 56, dx = 0, f) => { const h = head.length === 2 ? [head[0], HEAD, head[1]] : head, ax = h[0] - pos[0], az = h[2] - pos[2], d = Math.hypot(ax, az), vis = 2 * d * Math.tan((fov * Math.PI) / 360); return K(T, pos, [h[0] - (az / d) * dx, h[1] - (0.5 - frac) * vis, h[2] + (ax / d) * dx], fov, f ?? d); };
+const mid = (a, b, u = 0.5) => [lerp(a[0], b[0], u), lerp(a[1], b[1], u)];
+const F0 = { pos: [19.3, 0.62, 2.05], look: [24.6, 0.42, -0.35], fov: 60, f: 2.6 };
+export const TRUNK = [-8.6, -6.7], BUD = [3.4, 0.93, -4.1];
+export const ROUTE = [
+  // 1: among the ducks as the gate bursts; back along the lane with them and past the winemaker; up, to see them pour into the vineyard; down to one vine and its guards
+  { ...F0, T: 0 }, K(W(3) + 0.15, [18.2, 0.66, 2.3], [22.2, 0.7, -0.9], 60, 3), K(W(6) + 0.1, [15.6, 1.9, 5.6], [15.2, 0.9, -1.2], 62, 6), K(W(8) + 0.2, [9.8, 4.6, 9.4], [2.6, 0.4, -3], 62, 11), K(W(10) + 0.2, [7.2, 4.5, 8.6], [0.8, 0.5, -5], 61, 11), K(W(15), [3.9, 1.25, 0.6], [3.35, 0.6, -4.1], 56, 4.4), K(E(19) - 0.1, [3.95, 1.2, 0.1], [3.4, 0.58, -4.1], 54, 4.1),
+  // 2: east along the lane to her front path; the ducks close round her
+  KH(W(23) - 0.05, [13.6, 1.4, 5.0], NEWS, 0.42, 58, 0.15), KH(W(28) + 0.1, [14.1, 1.42, 4.5], NEWS, 0.43, 58, 0), KH(W(34) + 0.2, [14.6, 1.45, 4.15], NEWS, 0.42, 58, 0),
+  // 3: closer on her words, and on her ten fingers
+  KH(W(37), [14.35, 1.45, 3.45], NEWS, 0.43, 56, 0), KH(W(40) + 0.4, [14.3, 1.45, 3.1], NEWS, 0.44, 57, 0), KH(E(42) - 0.12, [14.2, 1.45, 3.3], NEWS, 0.44, 57, 0),
+  // 4: along the stream of ducks to the man with the board
+  KH(W(45) + 0.2, [5.3, 1.45, 2.3], mid(COUNTER, BOARD, 0.4), 0.42, 57, 0.05), KH(E(47) - 0.05, [5.15, 1.45, 1.95], mid(COUNTER, BOARD), 0.42, 57, 0.05),
+  // 5: down to one bud on the first vine, and the snail
+  K(W(51) + 0.05, [3.05, 0.98, -3.05], [3.38, 0.92, -4.1], 38, 1.1), K(W(53) + 0.2, [3.1, 0.98, -3.22], [3.4, 0.92, -4.1], 36, 0.95), K(E(57), [3.08, 0.98, -3.15], [3.38, 0.9, -4.1], 38, 1.0), K(W(62) + 0.05, [2.6, 1.18, -1.7], [3.1, 0.82, -4.5], 52, 2.9), K(E(63), [2.65, 1.2, -1.5], [3.15, 0.84, -4.5], 53, 3.1),
+  // 6: back to the fence and the bet; the duck goes to her, the cap goes on her
+  KH(W(66) + 0.05, [4.85, 1.45, 2.5], mid(HIM_BET, HER_BET), 0.42, 58, 0), KH(W(72), [4.95, 1.45, 2.35], mid(HIM_BET, HER_BET), 0.42, 58, 0), KH(E(75), [5.1, 1.45, 2.0], mid(HIM_BET, HER_BET, 0.56), 0.42, 58, 0), KH(E(83), [5.05, 1.45, 2.0], mid(HIM_BET, HER_BET, 0.5), 0.42, 58, 0),
+  // 7: in on the jar; the ducks' necks shoot up behind it
+  KH(W(88) + 0.05, [5.75, 1.42, 1.35], HER_BET, 0.42, 56, -0.12), KH(E(95), [5.7, 1.42, 1.15], HER_BET, 0.42, 56, -0.12),
+  // 8: straight up through the first drops, over both vineyards; down into the snails
+  K(W(98) + 0.1, [5.0, 4.6, 5.6], [4.9, 0.9, -6], 62, 11), K(W(100), [4.95, 4.5, 4.6], [5.0, 0.7, -6], 62, 10), K(W(102) + 0.15, [5.9, 1.4, -0.75], [6.35, 0.82, -4.1], 50, 3.4), K(E(104), [6.05, 1.34, -1.05], [6.45, 0.82, -4.1], 48, 3.1),
+  // 9: right, to her picking hand; then down past her back to the bucket
+  KH(W(106) + 0.1, [7.6, 1.42, 1.0], PICK, 0.42, 57, -0.2), KH(E(110), [7.5, 1.42, 0.9], PICK, 0.42, 57, -0.28), K(W(113), [7.0, 1.08, 0.0], [6.85, 0.52, -2.4], 54, 2.4), K(E(119) + 0.1, [6.95, 1.0, -0.25], [6.8, 0.46, -2.4], 53, 2.2),
+  // 10: along the lane with the army, a beak turns, and there is the pond
+  K(W(121) + 0.25, [-8.0, 1.0, 3.6], [-9.4, 0.45, 0.1], 58, 3.6), K(W(123) + 0.15, [-9.0, 0.98, 3.3], [-10.6, 0.5, 0.05], 57, 3.4), K(W(125) + 0.2, [-10.9, 1.35, 4.9], [-17.5, 0.15, -1.6], 61, 8), K(E(131), [-11.2, 1.4, 5.2], [-17.8, 0.1, -1.8], 61, 8),
+  // 11: him on the bank, waving
+  KH(W(134) + 0.05, [-12.2, 1.4, 7.6], BANK, 0.42, 58, -0.35), KH(E(137), [-12.35, 1.4, 7.4], BANK, 0.42, 58, -0.45),
+  // 12: down to the water: heads, and then all of them at the lens
+  K(W(142), [-14.6, 0.92, 5.4], [-19.0, 0.02, -1.6], 60, 6), K(W(146), [-14.3, 0.9, 5.5], [-18.6, 0.05, -1.5], 60, 6), K(E(147) + 0.35, [-12.4, 0.98, 5.4], [-16.6, 0.12, -0.6], 61, 5), K(E(147) + 0.85, [-9.4, 0.98, 3.2], [-12.0, 0.4, -1.6], 60, 4),
+  // 13: ahead of them into the alley; a neck, a beak, a snail
+  K(W(149) + 0.35, [-7.45, 0.72, -3.9], [-8.75, 0.42, -5.9], 60, 2.3), K(W(152) + 0.1, [-7.4, 0.68, -4.6], [-8.7, 0.44, -6.3], 58, 2.0), K(W(155), [-7.45, 0.66, -5.45], [-8.6, 0.56, -6.6], 50, 1.5), K(W(158) + 0.1, [-7.5, 0.66, -5.6], [-8.6, 0.55, -6.62], 48, 1.45), K(E(160) - 0.05, [-7.5, 0.7, -5.5], [-8.6, 0.6, -6.6], 50, 1.5),
+  // 14: the same vines grow while the lens draws back; over the fence to hers
+  K(W(163), [-6.9, 1.15, -2.4], [-8.7, 0.95, -6.0], 56, 3.6), K(W(167), [-5.9, 1.4, 0.6], [-6.3, 1.0, -4.4], 57, 5), KH(W(170) + 0.25, [6.2, 1.42, 1.1], mid([6.4, -4.1], HER_H, 0.62), 0.44, 57, 0), KH(E(174) + 0.1, [6.25, 1.42, 0.75], mid([6.4, -4.1], HER_H, 0.62), 0.44, 57, 0),
+  // 15: up over the farm, with Cape Town's flat mountain behind it; down along the wall of years
+  K(W(179), [4.6, 4.9, 6.6], [-6, 3.7, -10], 61, 30), K(W(181) + 0.2, [4.9, 5.0, 7.2], [-5, 4.0, -10], 60, 30), K(W(187), [18.3, 1.5, 1.9], [18.9, 1.18, -2.2], 56, 4), K(W(190), [20.0, 1.42, 1.55], [20.5, 1.12, -2.2], 56, 3.8), K(W(195) - 0.1, [22.3, 1.3, 1.7], [22.85, 0.72, -2.0], 55, 3.7), K(E(196) - 0.05, [22.55, 1.25, 1.45], [23.0, 0.7, -2.0], 54, 3.5),
+  // 16: down beside two thousand feet
+  K(W(200) + 0.1, [21.6, 0.85, 4.1], [21.7, 0.5, 0.2], 57, 4), K(E(205) - 0.05, [20.7, 0.8, 3.9], [20.7, 0.48, 0.2], 57, 3.8),
+  // 17: over to the dam: grapes, then a beach full of ducks, then the one with a purple beak
+  K(W(209), [28.3, 1.25, 2.3], [29.0, 0.92, -0.6], 50, 3), K(W(211) + 0.1, [28.6, 1.25, 1.9], [29.2, 0.9, -0.6], 48, 2.6), K(W(215), [29.6, 1.45, 3.9], [30.0, 0.55, -3.6], 60, 6), K(E(216), [29.9, 1.42, 3.6], [30.2, 0.55, -3.6], 60, 6), K(W(218), [31.0, 1.4, 2.5], [31.25, 1.0, -1.0], 57, 3.4), K(E(221) + 0.05, [31.05, 1.38, 2.3], [31.25, 0.98, -1.0], 56, 3.2),
+  // 18: the gate again; the board turns over; and who is that in the middle
+  K(W(225) + 0.1, [21.6, 0.75, 3.4], [23.6, 0.5, -0.4], 60, 4), KH(W(230), [21.75, 1.4, 1.75], mid(GATEKEEP, GBOARD, 0.62), 0.43, 57, 0), KH(W(232) - 0.05, [21.6, 1.42, 1.6], mid(GATEKEEP, GBOARD, 0.62), 0.43, 57, 0), KH(W(234) + 0.1, [18.9, 1.4, 3.0], RIV, 0.42, 56, 0), KH(W(238), [18.95, 1.4, 2.6], RIV, 0.41, 56, 0.05), KH(END + 0.45, [19.0, 1.38, 2.45], RIV, 0.41, 56, 0.05), { ...F0, T: LEN },
+];
+/** [T, x, y, z, yaw, pitch, fov, metres to what the picture is about] */
+const CK = (() => { let py = 0; return ROUTE.map((k, i) => { const d = k.look.map((v, q) => v - k.pos[q]), h = Math.hypot(d[0], d[2]); let yaw = Math.atan2(-d[0], -d[2]); if (i) { while (yaw - py > Math.PI) yaw -= 2 * Math.PI; while (yaw - py < -Math.PI) yaw += 2 * Math.PI; } py = yaw; return [k.T, ...k.pos, yaw, Math.atan2(d[1], h), k.fov, k.f || Math.min(12, Math.hypot(...d))]; }); })();
+/** The lens: the landings' curve averaged over about half a second (a Gaussian, SMOOTH = its width in s), so speed never jumps; the film's end runs into its start. */
+const SMOOTH = 0.2;
+export const camAt = (() => {
+  const raw = curve(CK), turns = CK[CK.length - 1][4] - CK[0][4], H = 120, n = Math.round(LEN * H) + 1, R = Math.round(SMOOTH * 3.2 * H), w = Array.from({ length: 2 * R + 1 }, (_, i) => Math.exp(-0.5 * ((i - R) / (SMOOTH * H)) ** 2)), sw = w.reduce((a, b) => a + b, 0);
+  const ext = (T) => { if (T < 0) { const v = raw(T + LEN); v[3] -= turns; return v; } if (T > LEN) { const v = raw(T - LEN); v[3] += turns; return v; } return raw(T); };
+  const src = Array.from({ length: n + 2 * R }, (_, i) => ext((i - R) / H)), tab = Array.from({ length: n }, (_, i) => { const o = new Array(7).fill(0); for (let k = 0; k <= 2 * R; k++) { const v = src[i + k], q = w[k] / sw; for (let d = 0; d < 7; d++) o[d] += v[d] * q; } return o; });
+  return (T) => { const u = clamp01(T / LEN) * LEN * H, i = Math.min(n - 2, Math.floor(u)), f = u - i; return tab[i].map((v, d) => v + (tab[i + 1][d] - v) * f); };
+})();
+void sm;

@@ -14,9 +14,14 @@
    "2026-12-26 20:23 UTC",
    "voice",
    "take received from the user in this chat"
+  ],
+  [
+   "2026-12-26 20:33 UTC",
+   "storyboard",
+   "storyboard v1 written, camera tested in numbers"
   ]
  ],
- "stage": "voice",
- "note": "take received from the user in this chat",
- "time": "2026-12-26 20:23 UTC"
+ "stage": "storyboard",
+ "note": "storyboard v1 written, camera tested in numbers",
+ "time": "2026-12-26 20:33 UTC"
 }
