@@ -19,9 +19,14 @@
    "2026-12-26 20:30 UTC",
    "voice",
    "take trimmed to 74.8 s, words timed"
+  ],
+  [
+   "2026-12-26 20:36 UTC",
+   "storyboard",
+   "storyboard v1, route tested in numbers"
   ]
  ],
- "stage": "voice",
- "note": "take trimmed to 74.8 s, words timed",
- "time": "2026-12-26 20:30 UTC"
+ "stage": "storyboard",
+ "note": "storyboard v1, route tested in numbers",
+ "time": "2026-12-26 20:36 UTC"
 }
