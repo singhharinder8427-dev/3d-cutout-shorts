@@ -27,18 +27,18 @@ export function curve(keys) {
 /** Lens at pos; the point `at` sits `frac` of the frame height from the top, in the middle of the width (dx metres to its right). f = metres to what the picture is about. */
 const K = (T, pos, at, frac = 0.42, fov = 56, dx = 0, f = 0) => { const ax = at[0] + dx - pos[0], az = at[2] - pos[2], d = Math.hypot(ax, az), el = Math.atan2(at[1] - pos[1], d), pitch = el - Math.atan((1 - 2 * frac) * Math.tan((fov * Math.PI) / 360)); return { T, pos, yaw: Math.atan2(-ax, -az), pitch, fov, f: f || Math.hypot(d, at[1] - pos[1]) }; };
 const face = ([x, z], y = HEAD) => [x, y, z], HI = 1.3, LO = -0.2;
-const FIRST = K(0, [-2.35, HI - 0.05, 4.05], [H1 - 0.06, 0.0, -0.2], 0.5, 57);
+const FIRST = K(0, [-2.66, HI - 0.05, 4.74], [H1 - 0.06, 0.0, -0.2], 0.49, 57);
 export const ROUTE = [
   // 1: one long glide in to the hole, seen from the open side; the dirt closes over the pair
-  FIRST, K(W(5), [-1.62, HI - 0.12, 3.25], [H1 - 0.02, 0.0, -0.2], 0.48, 58), K(W(13), [-1.0, HI - 0.16, 2.6], [H1, 0.0, -0.2], 0.49, 58), K(E(21) + 0.06, [-0.86, HI - 0.16, 2.42], [H1, -0.02, -0.2], 0.49, 59),
+  FIRST, K(W(5), [-1.82, HI - 0.1, 3.72], [H1 - 0.02, 0.0, -0.2], 0.48, 58), K(W(13) + 0.05, [-0.98, HI - 0.16, 2.72], [H1, 0.0, -0.2], 0.49, 58), K(E(21) + 0.06, [-0.78, HI - 0.16, 2.66], [H1, -0.02, -0.2], 0.49, 59),
   // 2, 3: over the fence to her; the crow; one slow push while she talks
-  K(W(27), [-0.42, HI, 3.3], face(N1), 0.42, 56), K(W(33) + 0.1, [-0.34, HI, 3.25], face(N1), 0.43, 57), K(E(39) - 0.05, [-0.06, HI, 2.4], face(N1), 0.42, 56),
+  K(W(27), [-0.5, HI, 3.42], face(N1), 0.42, 56), K(W(33) + 0.1, [-0.32, HI, 3.16], face(N1), 0.43, 57), K(E(39) - 0.05, [-0.06, HI, 2.4], face(N1), 0.42, 56),
   // 4: back to him: the waistband, the flag
   K(W(44), [-0.88, HI - 0.04, 2.85], [H1, 0.05, -0.2], 0.52, 58), K(E(51), [-1.02, HI - 0.02, 3.0], [H1, 0.05, -0.2], 0.54, 59),
   // 5: along the bank to the valley's best field, the sign, the landlady with a handful of soil
   K(W(57), [-4.45, HI, 4.15], [-4.72, HEAD, -0.8], 0.42, 58), K(W(60) + 0.1, [-4.7, HI, 4.0], [-4.86, HEAD, -0.8], 0.42, 58), K(W(66), [-5.2, HI, 3.3], face(LL1), 0.42, 56), K(E(70) - 0.4, [-5.18, HI, 3.05], face(LL1), 0.42, 56),
   // 6: back along the bank to her hole; the sock flies over the fence to him
-  K(W(74) - 0.02, [0.55, HI, 4.05], [0.75, 1.0, -0.5], 0.3, 58), K(W(78), [0.46, HI, 4.0], [0.72, 1.2, -0.5], 0.4, 58), K(W(83) + 0.1, [-0.02, HI, 4.55], [0.02, 1.3, -0.5], 0.41, 60), K(E(89) - 0.05, [0.03, HI, 4.45], [0.04, 1.3, -0.5], 0.41, 60),
+  K(W(74) - 0.02, [0.55, HI, 4.05], [0.75, 1.0, -0.5], 0.3, 58), K(W(78), [0.36, HI, 4.12], [0.72, 1.2, -0.5], 0.4, 58), K(W(83) + 0.1, [-0.06, HI, 4.68], [0.02, 1.3, -0.5], 0.41, 60), K(E(89) - 0.05, [0.06, HI, 4.42], [0.04, 1.3, -0.5], 0.41, 60),
   // 7: he plants the sock beside it
   K(W(93), [-1.2, HI - 0.05, 3.05], [-1.24, 0.05, -0.2], 0.5, 58), K(E(94), [-1.22, HI - 0.05, 3.15], [-1.24, 0.05, -0.2], 0.5, 58),
   // 8: one climb: her bare field and his clover in one picture, the fence between
@@ -48,18 +48,18 @@ export const ROUTE = [
   // 10: under the foot of the fence to his; slowly closer until the microbes fill the picture
   K(W(117) + 0.15, [-0.88, LO, 1.75], [H1, -0.22, 0], 0.42, 57), K(W(121), [-0.95, LO, 1.5], [H1, -0.22, 0], 0.42, 57), K(W(124) + 0.2, [-1.0, LO - 0.04, 1.05], [H1, -0.25, 0], 0.43, 57), K(E(128) + 0.1, [-0.98, LO - 0.07, 0.72], [H1 + 0.03, -0.29, 0], 0.44, 57),
   // 11: up into late summer: both take hold and pull
-  K(W(133), [-0.05, HI, 4.55], [0, 0.95, -0.5], 0.33, 59), K(EV.pull + 0.1, [0.02, HI, 4.5], [0.05, 1.05, -0.5], 0.34, 59),
+  K(W(133), [-0.09, HI, 4.72], [0, 0.95, -0.5], 0.33, 59), K(EV.pull + 0.1, [0.05, HI, 4.46], [0.05, 1.05, -0.5], 0.34, 59),
   // 12, 13, 14: hers, his, the key
-  K(W(143), [0.72, HI, 3.95], [0.8, HEAD, -0.6], 0.47, 58), K(E(151), [0.64, HI, 3.95], [0.7, HEAD, -0.7], 0.47, 58), K(W(155), [-0.62, HI, 3.75], [-0.75, HEAD, -0.7], 0.42, 57), K(E(161), [-0.6, HI, 3.55], [-0.72, HEAD, -0.7], 0.42, 57), K(W(168), [-0.1, HI, 4.35], [-0.04, HEAD, -0.8], 0.42, 60), K(E(168) + 0.15, [-0.02, HI, 4.35], [0.02, HEAD, -0.8], 0.42, 60),
+  K(W(143), [0.84, HI, 4.06], [0.84, HEAD, -0.6], 0.47, 58), K(E(151), [0.6, HI, 3.86], [0.7, HEAD, -0.7], 0.47, 58), K(W(155), [-0.68, HI, 3.8], [-0.75, HEAD, -0.7], 0.42, 57), K(E(161), [-0.52, HI, 3.5], [-0.72, HEAD, -0.7], 0.42, 57), K(W(168), [-0.1, HI, 4.35], [-0.04, HEAD, -0.8], 0.42, 60), K(E(168) + 0.15, [-0.02, HI, 4.35], [0.02, HEAD, -0.8], 0.42, 60),
   // 15: along the bank to the Swiss gardens, down to the black soil, back left with the eating
   K(W(173), [6.6, HI, 4.7], [6.8, HEAD, -0.8], 0.44, 60), K(W(177) + 0.1, [7.9, HI, 4.5], [8.0, HEAD, -0.8], 0.43, 60), K(W(181) + 0.05, [8.78, LO, 3.22], [8.74, -0.18, 0], 0.42, 59), K(W(184), [6.75, LO, 3.05], [6.7, -0.18, 0], 0.42, 59), K(E(185), [6.45, LO, 2.9], [6.4, -0.18, 0], 0.42, 59),
   // 16: a front door in the dead soil, a pizza on the step
-  K(W(191) - 0.03, [2.88, LO - 0.02, 1.75], [DOOR, -0.3, 0], 0.42, 55), K(E(199), [2.78, LO - 0.02, 1.7], [DOOR, -0.3, 0], 0.42, 55),
+  K(W(191) - 0.03, [2.88, LO - 0.02, 1.75], [DOOR, -0.3, 0], 0.42, 55), K(E(199), [2.72, LO - 0.02, 1.64], [DOOR, -0.3, 0], 0.42, 55),
   // 17: past the test tube at the foot of the fence, into his soil: the microbes feed a carrot; up to her, with her whole pair
   K(EV.lab, [0.4, LO, 1.75], [0.3, -0.2, 0], 0.42, 57), K(E(204), [0.12, LO, 1.65], [0.05, -0.2, 0], 0.42, 57), K(W(208) - 0.05, [-1.6, LO, 1.5], [-1.65, -0.22, 0], 0.42, 57), K(E(211), [-1.98, LO, 1.45], [-2.02, -0.22, 0], 0.42, 57), K(W(215) + 0.12, [1.18, HI, 3.5], face(N4), 0.42, 57), K(E(222), [1.16, HI, 3.2], face(N4), 0.42, 57),
   // 18: she sows; along to him: the sock, or what is left of it; the crow takes that too
   K(W(227), [0.95, HI, 3.6], face(N4, 1.25), 0.41, 58), K(E(227) + 0.05, [0.9, HI, 3.65], face(N4, 1.25), 0.41, 58), K(W(231), [-1.12, HI, 3.2], [-1.2, 0.2, -0.3], 0.45, 58), K(W(236), [-1.3, HI, 3.05], [-1.22, 0.55, -0.4], 0.44, 57), K(END + 0.42, [-1.38, HI, 3.1], [-1.2, 0.6, -0.4], 0.44, 57),
-  { ...FIRST, T: LEN - 0.02, pos: [-2.34, HI - 0.05, 4.04] }, { ...FIRST, T: LEN },
+  K(LEN - 0.38, [-2.84, HI - 0.05, 4.92], [H1 - 0.06, 0.0, -0.2], 0.49, 57), { ...FIRST, T: LEN },
 ];
 /** [T, x, y, z, yaw, pitch, fov, focus] */
 const CK = ROUTE.map((k) => [k.T, ...k.pos, k.yaw, k.pitch, k.fov, Math.min(9, Math.max(1.0, k.f))]);

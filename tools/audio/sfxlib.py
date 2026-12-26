@@ -532,7 +532,37 @@ def fishrain(p):
 def slidewhistle(p):
     """A soft falling whistle for something small dropping a long way."""
     d = p.get('dur', 2.0); t = T(d); f = p.get('from_hz', 1500) + (p.get('to_hz', 520) - p.get('from_hz', 1500)) * (t / d) ** 1.4 + 14 * np.sin(2 * np.pi * 6 * t); ph = 2 * np.pi * np.cumsum(f) / SR; return norm((np.sin(ph) + 0.12 * np.sin(2 * ph) + 0.05 * band(noise(d), 900, 3000)) * np.minimum(1, t / 0.15) * np.clip((d - t) / 0.05, 0, 1))
+# ---- buried underwear (26 Dec 2026)
+def caw(p):
+    """A crow: `n` rough falling calls, gap apart; pitch ~ 560."""
+    n = p.get('n', 1); gap = p.get('gap', 0.3); f0 = p.get('pitch', 560); L = p.get('len', 0.27); out = np.zeros(int(SR * (n * gap + L + 0.1)))
+    for k in range(n):
+        t = T(L); u = t / L; f = f0 * (0.86 + 0.32 * np.sin(np.pi * np.clip(u * 1.15, 0, 1)) - 0.1 * u) * (1 + 0.02 * wander(L, 40, -1, 1)); ph = np.cumsum(f) / SR; saw = 2 * (ph % 1) - 1
+        h = (band(saw, 900, 2600) * 1.3 + 0.6 * band(saw, 2600, 5200) + 0.4 * band(noise(L), 1100, 4200)) * (0.62 + 0.38 * np.sign(np.sin(2 * np.pi * 88 * t))) * np.minimum(1, t / 0.018) * np.clip((L - t) / 0.07, 0, 1)
+        i = int(k * gap * SR); out[i:i + len(h)] += h * (1 - 0.12 * (k % 2))
+    return norm(out)
+def wingbeat(p):
+    """Big feathered wings: `rate` soft beats a second; vol = how near."""
+    d = p.get('dur', 1.0); r = p.get('rate', 5.2); t = T(d); q = (t * r + p.get('phase', 0)) % 1.0; g = np.exp(-((q - 0.3) / 0.13) ** 2) + 0.35 * np.exp(-((q - 0.78) / 0.1) ** 2)
+    return norm((norm(band(noise(d), 160, 1500)) + 0.4 * norm(band(noise(d), 2000, 6000))) * g) * _vol(p, d) * np.minimum(1, t / 0.03) * np.clip((d - t) / 0.08, 0, 1)
+def munch(p):
+    """A crowd of tiny mouths: wet little bites and squeaks that swell; vol, rate (bites a second)."""
+    d = p.get('dur', 2.0); n = int(d * p.get('rate', 90)); out = np.zeros(int(SR * (d + 0.2)))
+    for k in range(n):
+        L = 0.035 + 0.04 * _rng.random(); t = T(L); f = 420 + 1500 * _rng.random() ** 1.5; h = np.sin(2 * np.pi * (f * t + 0.5 * f * 0.9 * t * t / L)) * np.exp(-t / (L * 0.35)) * 0.6 + norm(band(noise(L), 700 + 900 * _rng.random(), 3800)) * np.exp(-((t - L * 0.3) / (L * 0.22)) ** 2) * (0.5 + 0.5 * _rng.random())
+        i = int(_rng.random() * d * SR); out[i:i + len(h)] += h * (0.35 + 0.65 * _rng.random())
+    x = norm(out[:len(T(d))]); return np.tanh(2.2 * x) * _vol(p, d) * np.clip((d - T(d)) / 0.05, 0, 1)
+def rooster(p):
+    """A far cock-a-doodle-doo."""
+    d = 1.15; t = T(d); f = np.interp(t, [0, 0.12, 0.17, 0.3, 0.36, 0.5, 0.62, 0.95, 1.15], [520, 700, 640, 760, 700, 1020, 1080, 960, 560]); a = np.interp(t, [0, 0.03, 0.13, 0.17, 0.2, 0.31, 0.35, 0.4, 0.95, 1.15], [0, 1, 0.9, 0.1, 0.9, 0.8, 0.15, 1, 0.8, 0]); ph = np.cumsum(f * (1 + 0.012 * np.sin(2 * np.pi * 24 * t))) / SR; saw = 2 * (ph % 1) - 1
+    return norm((band(saw, 700, 3000) + 0.25 * band(noise(d), 1500, 4500)) * a)
+def knock(p):
+    """n knocks on a small wooden door."""
+    n = p.get('n', 2); gap = p.get('gap', 0.16); f = p.get('pitch', 420); out = np.zeros(int(SR * (n * gap + 0.3)))
+    for k in range(n): t = T(0.2); h = np.sin(2 * np.pi * f * t) * np.exp(-t / 0.022) + 0.7 * np.sin(2 * np.pi * f * 2.3 * t) * np.exp(-t / 0.012) + 0.5 * band(noise(0.2), 600, 3500) * np.exp(-t / 0.006); i = int(k * gap * SR); out[i:i + len(h)] += h
+    return norm(out)
 SFX = {k: v for k, v in globals().items() if callable(v) and k in (
+    'caw', 'wingbeat', 'munch', 'rooster', 'knock',
     'elesteps', 'bees', 'trumpet', 'elerumble', 'earclap', 'steelgroan', 'crickets',
     'propplane', 'bray', 'bigyawn', 'fishflap', 'fishrain', 'slidewhistle',
     'heli', 'rain', 'thunder', 'dogshake', 'beep', 'glug',

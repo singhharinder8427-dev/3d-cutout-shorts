@@ -15,10 +15,10 @@ const clay = () => pic('bu-clay');
 const clayN = () => pic('bu-clay-n', false);
 export const TEX = { loam, clay };
 
-let MAT = null;
+const MATS = {};
 /** Every soil surface shares it. x decides the kind: his loam (west), her clay (0.05 .. 5.2), black garden earth (Swiss side). Deeper = paler subsoil, with a damp line. */
-export function soilMat() {
-  if (MAT) return MAT; const m = MAT = new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: 0.96, metalness: 0, side: THREE.DoubleSide }), u = { tA: { value: loam() }, tB: { value: clay() }, nA: { value: loamN() }, nB: { value: clayN() } };
+export function soilMat(shade = '#ffffff') {
+  if (MATS[shade]) return MATS[shade]; const m = MATS[shade] = new THREE.MeshStandardMaterial({ color: shade, roughness: 0.96, metalness: 0, side: THREE.DoubleSide }), u = { tA: { value: loam() }, tB: { value: clay() }, nA: { value: loamN() }, nB: { value: clayN() } };
   m.onBeforeCompile = (s) => { Object.assign(s.uniforms, u);
     s.vertexShader = 'varying vec3 vW; varying vec3 vNw;\n' + s.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n vW = (modelMatrix * vec4(position, 1.0)).xyz; vNw = normalize(mat3(modelMatrix) * normal);');
     s.fragmentShader = `uniform sampler2D tA, tB, nA, nB; varying vec3 vW; varying vec3 vNw;
@@ -42,13 +42,13 @@ export function cutFace(x0, x1) {
   Y.forEach((y) => X.forEach((x) => P.push(x, y, relief(x, y) * sm(0.0, 0.14, edge(x, y)) - 0.004)));
   for (let j = 1; j < Y.length; j++) for (let i = 1; i < X.length; i++) { if (inHole((X[i - 1] + X[i]) / 2, (Y[j - 1] + Y[j]) / 2)) continue; const a = (j - 1) * X.length + i - 1, b = a + 1, c = a + X.length, d = c + 1; I.push(a, c, b, b, c, d); }
   const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); geo.setAttribute('uv', new THREE.Float32BufferAttribute(new Array((P.length / 3) * 2).fill(0), 2)); geo.setIndex(I); geo.computeVertexNormals(); const face = M(geo, soilMat(), true, true); face.userData.openings = true; face.name = 'cut face'; g.add(face);
-  for (const h of holes) { const w = h.w, d = h.d, y = -h.h, wall = (pw, ph, fx) => { const q = new THREE.PlaneGeometry(pw, ph, 8, 8), p = q.attributes.position; for (let i = 0; i < p.count; i++) { const e = Math.min(pw / 2 - Math.abs(p.getX(i)), ph / 2 - Math.abs(p.getY(i))); p.setZ(i, 0.035 * sm(0, 0.08, e) * (fbm(p.getX(i) * 7 + h.x * 3 + 40, p.getY(i) * 7 + 40, 725, 3) - 0.35)); } fx(q); q.computeVertexNormals(); const m = M(q, soilMat(), false, true); m.userData.openings = true; g.add(m); };
+  for (const h of holes) { const w = h.w, d = h.d, y = -h.h, wall = (pw, ph, fx) => { const q = new THREE.PlaneGeometry(pw, ph, 8, 8), p = q.attributes.position; for (let i = 0; i < p.count; i++) { const e = Math.min(pw / 2 - Math.abs(p.getX(i)), ph / 2 - Math.abs(p.getY(i))); p.setZ(i, 0.035 * sm(0, 0.08, e) * (fbm(p.getX(i) * 7 + h.x * 3 + 40, p.getY(i) * 7 + 40, 725, 3) - 0.35)); } fx(q); q.computeVertexNormals(); const m = M(q, soilMat('#6e6a6c'), false, true); m.userData.openings = true; g.add(m); };
     wall(w, h.h, (q) => q.translate(h.x, y / 2, -d)); wall(d, h.h, (q) => q.rotateY(Math.PI / 2).translate(h.x - w / 2, y / 2, -d / 2)); wall(d, h.h, (q) => q.rotateY(-Math.PI / 2).translate(h.x + w / 2, y / 2, -d / 2)); wall(w, d, (q) => q.rotateX(-Math.PI / 2).translate(h.x, y, -d / 2)); }
   return noRay(g);
 }
 /** Earth that fills a hole from the bottom. userData.level(k, T): 0 empty .. 1 level with the field; the open side and the top are lumpy, the last part slumps in like a mouth closing. */
 export function filling(h, seed = 1) {
-  const g = new THREE.Group(), n = 14, m = 12, front = new THREE.PlaneGeometry(h.w, 1, n, m), top = new THREE.PlaneGeometry(h.w, h.d, n, 8).rotateX(-Math.PI / 2), F = M(front, soilMat(), false, true), U = M(top, soilMat(), true, true); g.add(F, U); g.position.x = h.x; F.frustumCulled = U.frustumCulled = false; F.userData.openings = U.userData.openings = true;
+  const g = new THREE.Group(), n = 14, m = 12, front = new THREE.PlaneGeometry(h.w, 1, n, m), top = new THREE.PlaneGeometry(h.w, h.d, n, 8).rotateX(-Math.PI / 2), F = M(front, soilMat('#fff2e2'), false, true), U = M(top, soilMat('#fff2e2'), true, true); g.add(F, U); g.position.x = h.x; F.frustumCulled = U.frustumCulled = false; F.userData.openings = U.userData.openings = true;
   const fp = front.attributes.position, up = top.attributes.position, bx = Float32Array.from({ length: fp.count }, (_, i) => fp.getX(i)), by = Float32Array.from({ length: fp.count }, (_, i) => fp.getY(i) + 0.5), ux = Float32Array.from({ length: up.count }, (_, i) => up.getX(i)), uz = Float32Array.from({ length: up.count }, (_, i) => up.getZ(i) - h.d / 2); let last = -1;
   const surf = (x, z, k) => { const e = Math.abs(x) / (h.w / 2), pile = 0.055 * (1 - k) * (1 - k * 0.5), lump = 0.03 * (fbm((x + h.x) * 9 + 40 + seed, z * 9 + 40, 731, 3) - 0.5) * 2; return -h.h * (1 - k) + (k > 0.02 ? lump * (k > 0.98 ? 0.7 : 1) : 0) + pile * (e * e * 1.6 - 0.4) + 0.02 * sm(0.9, 1, k); };
   g.userData.level = (k) => { g.visible = k > 0.004; if (!g.visible || Math.abs(k - last) < 1e-5) return; last = k; for (let i = 0; i < fp.count; i++) { const x = bx[i], y1 = Math.min(surf(x, 0, k), 0.05); fp.setXYZ(i, x, lerp(-h.h, y1, by[i]), -0.026 + 0.018 * (fbm((x + h.x) * 12 + 40, by[i] * 9 + 40 + seed, 733, 2) - 0.5)); } for (let i = 0; i < up.count; i++) up.setXYZ(i, ux[i], surf(ux[i], uz[i], k), uz[i] - 0.012); fp.needsUpdate = up.needsUpdate = true; front.computeVertexNormals(); top.computeVertexNormals(); };
