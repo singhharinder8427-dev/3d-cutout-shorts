@@ -41,7 +41,13 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 
 **New English Short (26 Dec 2026): "Why Elephants Won't Cross This Fence"** (`videos/elephant-fence/`; topic and title from the user, who wants **very realistic elephants**). Script APPROVED (STOP 2). **Waiting for the user's voice take.** Then word timings and storyboard (STOP 3). No tests before that: the elephant is made in the build.
 
+**New English Short (user, 26 Dec):** "Why Farmers Feed Their Cows Magnets" (`videos/cow-magnets/`, English). Script APPROVED 26 Dec (STOP 2). **Waiting for the voice**: short sample first, then the full take. Nothing built. The user wants the camera to travel down inside the cow.
+
 **"Why Ski Towns Fired Cannons at Mountains"** (`videos/avalanche-cannon/`, 26 Dec 2026): the user's own idea and title. Script APPROVED in English (STOP 2). **Waiting for the voice**: short sample first, then the full take. Nothing built.
+
+**New English Short (user, 26 Dec):** **"Why Utah Throws Fish Out of Planes"** (`videos/fish-plane/`), from the user's own notes. Facts checked (`sources.md`), script and title APPROVED 26 Dec (STOP 2). **Next: a fast voice sample, then the full take.**
+
+**"Why Farmers Put Glasses on Chickens"** (`videos/chicken-glasses/`, 26 Dec 2026): the user's own idea and title. Script v1 and sources written, **waiting at STOP 2** (script approval and "Hindi or English?"). Nothing built.
 
 **Hindi horror:** "The Second Lamp" is FINISHED (26 Dec 2026, see section 3). Not Manali Part 2 yet (user, 25 Dec): ask what to make next.
 
