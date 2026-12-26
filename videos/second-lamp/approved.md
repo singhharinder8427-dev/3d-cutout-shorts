@@ -8,3 +8,6 @@
 - 25 Dec 2026, STOP 3: the user: "Approve storyboard" (v2). Consent for small test pictures on the cloud while building. Full video render still needs its own OK.
 - 25 Dec 2026: the user: new village setting and new characters (no milk-packet house or people), with the six techniques. Look test built (scene.js is still the test, not the film); awaiting the user's view.
 - 25 Dec 2026: the user wants Indian characters: father with a beard in Indian dress, son with the milk video's side-parted hair. Done in the look test (kurta, dhoti, shoulder cloth; son in a red kurta). Awaiting the user's view.
+- 25 Dec 2026: the user: "Yes, build the film" (village and characters approved).
+- 26 Dec 2026: first board: house looked empty, father stuck in the chair. Fixed (Standing Order 26).
+- 26 Dec 2026, STOP 4: the user: "Approve picture board". Scenes 1-6 and 8-14 locked (lock.json); scene 7 not locked (father crosses in front of the boy, over the overlap limit). White captions (Standing Order 23). Next: ask cloud or PC (Standing Order 7), render, motion check, then sound. Nothing rendered.
