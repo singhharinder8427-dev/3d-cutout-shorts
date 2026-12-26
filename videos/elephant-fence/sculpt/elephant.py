@@ -222,8 +222,8 @@ if __name__ == '__main__':
         e = np.concatenate([T[:, :2], T[:, 1:]]); k, lab = connected_components(coo_matrix((np.ones(len(e)), (e[:, 0], e[:, 1])), (len(V), len(V)))); big = np.bincount(lab).argmax(); T = T[lab[T[:, 0]] == big]; print('pieces', k, 'kept', (lab == big).mean().round(4), 'raw tris', len(T), flush=True)
         used = np.unique(T); re = np.full(len(V), -1); re[used] = np.arange(len(used)); V, T = V[used], re[T]
         out = {}
-        for lod, target in (('', TRIS), ('_far', 26000)):
-            v, f = fast_simplification.simplify(V.astype(F), T.astype(np.int32), target_count=target); v = v.astype(F); e = .004 if not lod else .012; ch = np.array_split(np.arange(len(v)), 32)
+        for lod, target in (('', TRIS), ('_mid', 64000)):
+            v, f = fast_simplification.simplify(V.astype(F), T.astype(np.int32), target_count=target); v = v.astype(F); e = .004 if not lod else .008; ch = np.array_split(np.arange(len(v)), 32)
             def ev(fn, pts): return np.concatenate(pool.map(fn, [pts[i] for i in ch]))
             g = np.stack([ev(full, v + e * v3(*k)) - ev(full, v - e * v3(*k)) for k in np.eye(3)], -1); g /= np.linalg.norm(g, axis=1, keepdims=True) + 1e-9
             fl = v[:, 1] < .012; g[fl & (g[:, 1] < -.3)] = (0, -1, 0)

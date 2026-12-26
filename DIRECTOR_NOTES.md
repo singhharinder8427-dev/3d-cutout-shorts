@@ -419,3 +419,4 @@ Engine: `kit/gfx.js`, off by default. Turn on per film with `film({ tech: { pcss
 ## Replies in chat (user, 26 Dec 2026, fish plane Short)
 - The user did not want voice-making instructions and options after approving the script: "don't throw this unnecessary comments over here", follow the repository's workflow.
   Keep replies short: what is done and the one thing needed next. For the voice step, just ask for the audio file.
+- **Skin tones (user, 26 Dec 2026, during the build):** "don't make the skin colour this dark, it is too much of brown, some make neutral, make variation". Give the people in a film clearly different tones, lighter and less orange than you think: the day grade darkens and saturates them.

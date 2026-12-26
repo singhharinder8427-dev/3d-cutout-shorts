@@ -2,11 +2,11 @@
 //   const e = elephant({ tusk: 1.1, ... }); scene.add(e); e.userData.pose({ ... })   units metres, looks to +z, stands on y = 0.
 // walker(path) turns distance walked into planted feet (elephants walk hind foot, front foot, on one side, then the other; never a gallop).
 import * as THREE from 'three';
-import { clamp01, hash, lerp, noRay, SD, sm, TAU, V } from './base.js';
+import { hash, lerp, noRay, SD, sm, TAU, V } from './base.js';
 
 const at = (f) => new URL(`./${f}`, import.meta.url).href;
 const read = async (name) => { const [j, b] = await Promise.all([fetch(at(`${name}.json`)).then((r) => r.json()), fetch(at(`${name}.bin`)).then((r) => r.arrayBuffer())]); return { j, b }; };
-const [NEAR, FARM, SKIN] = await Promise.all([read('elephant'), read('elephant_far'), new THREE.TextureLoader().loadAsync(at('skin.png'))]);
+const [NEAR, FARM, SKIN] = await Promise.all([read('elephant'), read('elephant_mid'), new THREE.TextureLoader().loadAsync(at('skin.png'))]);
 SKIN.wrapS = SKIN.wrapT = THREE.RepeatWrapping; SKIN.colorSpace = THREE.NoColorSpace; SKIN.anisotropy = 4; SKIN.generateMipmaps = true; SKIN.minFilter = THREE.LinearMipmapLinearFilter;
 const TYPES = { float32: Float32Array, int16: Int16Array, uint8: Uint8Array, uint16: Uint16Array, uint32: Uint32Array }, NORM = { normal: 1, color: 1, skinWeight: 1 };
 const GEO = new Map();
@@ -58,7 +58,9 @@ export const TRUNK = {
   sniff: [0.10, 0.12, 0.14, 0.15, 0.16, 0.16, 0.16, 0.14, 0.12, 0.08, 0.02, -0.08, -0.14],
   reach: [0.16, 0.18, 0.18, 0.15, 0.12, 0.09, 0.06, 0.02, -0.02, -0.06, -0.10, -0.10, -0.08],
   up: [0.30, 0.30, 0.28, 0.24, 0.20, 0.16, 0.12, 0.08, 0.02, -0.04, -0.08, -0.10, -0.10],
-  mouth: [-0.10, -0.06, 0.02, 0.10, 0.08, -0.05, -0.32, -0.46, -0.50, -0.46, -0.38, -0.28, -0.20],
+  mouth: [-0.55, -0.471, -0.228, 0.09, 0.378, 0.55, 0.55, 0.55, 0.55, 0.538, 0.397, 0.224, 0.115],
+  grab: [-0.13, -0.07, 0.033, 0.152, 0.254, 0.318, 0.323, 0.263, 0.147, -0.004, -0.164, -0.304, -0.393],
+  high: [-0.108, 0.009, 0.187, 0.37, 0.504, 0.55, 0.533, 0.405, 0.196, -0.051, -0.287, -0.47, -0.55],
   curl: [0.05, 0.07, 0.08, 0.08, 0.10, 0.16, 0.26, 0.36, 0.42, 0.44, 0.40, 0.32, 0.24],
   back: [-0.10, -0.10, -0.09, -0.08, -0.07, -0.05, -0.03, 0, 0.03, 0.06, 0.08, 0.08, 0.06],
 };
@@ -105,13 +107,4 @@ export function elephant({ far = false, tusks = [1.25, 1.2], tint = '#ffffff', s
   U.pose({}); return g;
 }
 
-// ================================================================ walking
-/** A path on the ground: points [x, z] joined by a smooth curve. at(s) -> { p, yaw } for the body's centre after s metres (it may run past either end, straight on). */
-export function track2(points) { const c = new THREE.CatmullRomCurve3(points.map(([x, z]) => V(x, 0, z)), false, 'centripetal'); c.arcLengthDivisions = 400; const len = c.getLength(); return { len, at: (s) => { const u = clamp01(s / len), p = c.getPointAt(u), t = c.getTangentAt(u); if (s < 0) p.addScaledVector(t, s); if (s > len) p.addScaledVector(t, s - len); return { p, t, yaw: Math.atan2(t.x, t.z) }; } }; }
-const PH = [0, 0.25, 0.5, 0.75], DUTY = 0.70;
-/** Feet and body for distance s along a path at `speed` (m/s). Feet stay planted while the body passes over them. */
-export function stride(path, s, speed, L = 1.95, scale = 1, lift = 0.17) {
-  const duty = lerp(DUTY, 0.56, sm(1.6, 4.5, speed)), a = (duty * L) / 2, c = path.at(s), feet = [], off = [[0.39, -1.09], [0.41, 1.05], [-0.39, -1.09], [-0.41, 1.05]].map(([x, z]) => [x * scale, z * scale]), go = sm(0.02, 0.5, speed);
-  for (let k = 0; k < 4; k++) { const ph = s / L + PH[k], n = Math.floor(ph), u = ph - n, s0 = (n - PH[k]) * L + a, w = u < duty ? 0 : (u - duty) / (1 - duty), e = w * w * (3 - 2 * w), sf = s0 + L * e, q = path.at(sf + off[k][1]), r = V(q.t.z, 0, -q.t.x), P = q.p.clone().addScaledVector(r, off[k][0]); P.y = lift * Math.sin(Math.PI * w) * go; P.pitch = (k % 2 ? 0.95 : 0.55) * Math.sin(Math.PI * Math.min(1, w * 1.15)) * go * (1 - 0.3 * w); P.down = u; feet.push(P); }
-  const w = (s / L) * TAU; return { p: c.p, yaw: c.yaw, feet, bob: 0.018 * go * Math.cos(2 * w) - 0.045 * go, roll: 0.022 * go * Math.sin(w + 0.6), headPitch: 0.035 * go * Math.sin(2 * w + 0.8), chestYaw: 0.02 * go * Math.sin(w) };
-}
+export { stride, track2 } from './walk.js';
