@@ -4,17 +4,22 @@ Only Hindi videos. Update after every Hindi Short. Moved here from `START_HERE.m
 
 ## Being made in other chats: do not touch (Standing Order 30)
 Each belongs to the chat that is making it. Do not open its folder, use its notes or report on it, unless the user started this chat for that video. Its progress is in its own folder, not here.
-- Two Knocks (Mumbai chawl, horror): `videos/two-knocks/`, branch `claude/sweet-mayer-elcjmi`, listed 26 Dec 2026
 - **The House Is Full** (`videos/house-is-full/`, branch `claude/admiring-clarke-x7hv6a`, 26 Dec 2026)
 - The Cradle (horror): `videos/the-cradle/`, branch `claude/upbeat-faraday-hz5o4j`, listed 26 Dec 2026
 
 ## The last Short
+**"Two Knocks"** (`videos/two-knocks/`, 26 Dec 2026, Hindi horror, Small Tales, 54.8 s, 14 beats): one Mumbai chawl room at night, a boy of ten, his mother asleep on her mat, and a grey copy of him under the bed. The user's own idea.
+**Verdict: "Finished"**, picture and sound both accepted without changes; nothing singled out, so do not read more into it. FINISHED: change nothing. Title and description: `publish.md`.
+**Sound source settled for this film:** 39 recordings, all CC0 from freesound.org (`sfx_sources.md`), because Higgsfield's guide says its Epidemic Sound library needs a paid plan and the user's is free. The older films (Milk packet, Manali, Second Lamp) still have the open question below; the user was told.
+Reuse: `time.js` + `route_check.mjs` (one camera curve checked in node before anything is drawn), named hand poses (`HANDS` in `scene.js`), solid sleeping body and heads (`people.js`, `cast.js`), `sounds.sh` + `cues.mjs`. The room and people are not to be used again (Standing Order 25).
+
+## The Short before it
 **"Grandmother's Plate"** (`videos/grandmothers-plate/`, 26 Dec 2026, Hindi horror, Small Tales, 55 s): an old haveli with an open yard, a curly-haired student, Dadi, a family of six, a sculpted cat, and a tall black thing seen in glimpses.
 **Verdict: "absolutely perfect", "detailing is A class".** One thing missed: the family walks out of the gate backwards, still facing the lens. FINISHED: change nothing. **Voice only:** no music or effects were made. Title and description: `publish.md`.
 **Remind the user at the next Hindi video:** try real 3D characters (`RULES.md`, H1).
 Reuse: `haveli.js` techniques (static parts merged by material and shared by all beats), `aim.mjs` and `route_test.mjs` (framing and camera checked in a second, no render), `reach()` in `scene.js` (arms that really touch things), `hourAt` (light that glides between times of day), `cat.js`.
 
-## The Short before it
+## Before that
 **"The Second Lamp"** (`videos/second-lamp/`, 26 Dec 2026, Hindi horror, Small Tales, 52.2 s): a village house, new people, recorded horror sound. **Verdict: "rest of the video is perfect", one flaw: the camera bobs up and down.
 Never again (Standing Order 27).** Finished: change nothing. Title and description: `publish.md` (short Hindi + English shape, the one the user prefers). Open: whether the Epidemic Sound recordings may be used on YouTube with the
 user's free Higgsfield plan (the user was told; the same question covers Milk packet and Manali): settle the sound source before the next Short's sound.

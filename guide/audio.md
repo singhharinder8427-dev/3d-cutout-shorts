@@ -85,3 +85,8 @@ cue density ≤ 70 per minute, mix length matches the voice. The voice is always
 - Check clarity by running speech recognition on the full mix and comparing it with the script.
 - Impacts get a pre-hit riser or silence; releases get a downer or chime. No music bed in the first 0.3 s of a hard impact.
 - Never edit a locked beat's picture to fit a sound; change the cue instead.
+
+## Free recorded sounds: CC0 (26 Dec 2026, Two Knocks)
+Real recordings with no licence question, reachable from the cloud: **freesound.org** with the filter `license:"Creative Commons 0"` (each sound's own page must say CC0; the MP3 previews are good enough) and
+**bigsoundbank.com** (CC0, not in Content ID). Model: `videos/two-knocks/sounds.sh`, `cues.mjs`, `sfx_sources.md`. Search with one or two words; long phrases find nothing.
+You cannot hear them: measure onsets, brightness and decay first, cut single hits from them, then check hero sounds alone in `sfx.wav`. Broad hiss (a fan) under the first consonant of a line can change what the recogniser hears.

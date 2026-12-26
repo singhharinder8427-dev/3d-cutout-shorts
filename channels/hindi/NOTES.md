@@ -90,3 +90,8 @@ Only for Hindi videos. Never apply these to an English one. Moved here from `DIR
 - **Keep:** the furnished haveli, the Indian faces and clothes, small real details (the roti, the licked plate, Dadi's map).
 - **Voice:** the user did not want to record again: "we don't need any pauses in our audio", "read the repo first". Cut every audible silence before judging a take: `tighten_pauses.py --line 0.12 --inner 0.07 --thr 32`, then restore cuts under 0.1 s (they clip consonants). 66.7 s became 55.1 s without any speed-up.
 - The video was closed with the voice only. The user did not say whether that was on purpose.
+
+## Two Knocks finished (user, 26 Dec 2026)
+- The user's words: "Script approved", "Approve storyboard", "Approve, render on cloud", "Add horror sound", "Finished, write them". No change was asked for at any step, and nothing was praised or flagged.
+- **What was new:** the viewer knows more than the person (an empty room next door seen through the ventilator), a silent scream, a sound that stops completely before the scare, a clue in the picture for the comments (three chalk figures).
+- **Ask later:** YouTube Studio numbers and the retention graph; match drops to the lines.
