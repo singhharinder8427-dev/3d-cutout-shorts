@@ -14,3 +14,5 @@
 - 26 Dec 2026: the user: "Render on cloud" (board and fix approved with it). Half-size draft first, then the full render.
 - 26 Dec 2026: half-size draft watched as motion; four faults fixed (Mummy vanishing for a frame at 43.4 s, a caption over the sister in beat 4, faint foot shadows in beat 6, the new family leaving too early in beat 16). All checks pass. Full render started on the cloud in 5-second parts (one long run ran out of memory).
 - 26 Dec 2026: full render done on the cloud (1080x1920, 2088 frames, 69.6 s, 51 MB, about 50 minutes on 4 cores). Checked: no black frames, voice offset 0 ms, last frame matches frame 0, the only whole-picture jump is the house light going out at 7:00 (meant). Voice only, no music or effects yet. Sent as out/house-is-full.mp4, awaiting the verdict. Known soft spot: in beat 15 Papa is partly behind Mummy.
+- 26 Dec 2026: the user: "Add horror sound" (picture accepted with it; the film stays unchanged, sound is mixed on top).
+- 26 Dec 2026: horror sound made (194 cues, `cues.mjs`) and laid over the finished film without changing the picture: `out/house-is-full_sound.mp4`. Waiting for the user's verdict on the sound.
