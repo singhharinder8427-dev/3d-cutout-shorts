@@ -6,4 +6,4 @@
 - **Turning your back:** the card narrows to a tenth for 0.13 s each way (`flip`), so the face does not pop into a back view.
 - **QA in four linked folders side by side** takes under a minute; every beat passes and is locked.
 - **Changed from the storyboard:** the gallery is only seen through its light (bars and fan on the wall); its fist by the wall at the end goes by too fast to be a match on its own, the climb up the bedsheet carries it; the pale smudge on your knuckles was dropped.
-- **Not done yet:** motion judged from strips of stills, not from a playing draft. Sound not started (hero sound: the knocks; times are in `time.js`).
+- **Draft first paid off:** a body snapping at each knock (`heave` now swells before the hit), a hand and a person popping in or out were seen only in motion. Sound not started (hero sound: the knocks; times are in `time.js`).
