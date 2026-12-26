@@ -409,3 +409,6 @@ Engine: `kit/gfx.js`, off by default. Turn on per film with `film({ tech: { pcss
 - **Several builders at once:** three helpers built the machines, the trees and the props from one brief (`BUILD.md`, `base.js`) while the world and scenes were written. It worked because names, sizes and units were fixed first.
 - **The motion draft found eight faults that 17 passing beats and a clean board had hidden:** a macro out of focus, a push that pulled back on "swell", a picker popping in, a post crossing the lens, a hill that looked like a glass dome, a face brushing the lens, a dog that changed fur, a dryer aimed past its cherry.
 - **Final files should be light** (user, 26 Dec 2026): "dont make it heavy just make it enough so it looks good on youtube".
+
+## Cherry helicopter feedback (26 Dec 2026)
+- **The user:** "Finished as it is" (picked from a list of answers). No changes asked for and nothing singled out, so do not read more into it than that.

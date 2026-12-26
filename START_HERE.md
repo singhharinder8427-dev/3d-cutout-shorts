@@ -37,7 +37,7 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 
 **YouTube, "Why Farmers Freeze Their Own Fruit", first 16 hours (26 Dec):** 25.1K views (typical for the channel: about 1.7K), 79.6% stayed to watch, average view 1:01 of 1:10, 677 likes, 1 share, +13 subscribers. The user: "its mind blowing". Retention graph still to come: ask for it. Details in `DIRECTOR_NOTES.md`.
 
-**New English Short (user, 26 Dec):** "double down" on the frozen fruit style. Seven ideas researched; recommended: **"Why Farmers Blow-Dry Their Cherries"** (`videos/cherry-helicopter/`, script and sources). **Length: like frozen fruit, about 69 s (user, 26 Dec).** Script APPROVED 26 Dec (STOP 2). Voice in (74.5 s film); storyboard v1 APPROVED (STOP 3, test pictures allowed). Board APPROVED (STOP 4, cloud); preview sent; full render running; sound effects added on request (`sound.py`, no music). **Verdict not given yet: ask.** Read its `BUILD.md`. Eleven render techniques asked for by the user (`DIRECTOR_NOTES.md`, `kit/gfx.js`). The user wants final files light: enough for YouTube, not heavy.
+**New English Short (user, 26 Dec):** "double down" on the frozen fruit style. Seven ideas researched; recommended: **"Why Farmers Blow-Dry Their Cherries"** (`videos/cherry-helicopter/`, script and sources). **Length: like frozen fruit, about 69 s (user, 26 Dec).** Script APPROVED 26 Dec (STOP 2). Voice in (74.5 s film); storyboard v1 APPROVED (STOP 3, test pictures allowed). Board APPROVED (STOP 4, cloud); preview sent; sound effects added on request (`sound.py`, no music). **Verdict (26 Dec): "Finished as it is". Change nothing.** Read its `BUILD.md`. Eleven render techniques asked for by the user (`DIRECTOR_NOTES.md`, `kit/gfx.js`). The user wants final files light: enough for YouTube, not heavy.
 
 **Hindi horror:** "The Second Lamp" is FINISHED (26 Dec 2026, see section 3). Not Manali Part 2 yet (user, 25 Dec): ask what to make next.
 
@@ -50,6 +50,11 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 **Manali tent series, Part 2** (Hindi horror): not started. Everything needed is in `videos/manali-tent-2/CHECKPOINT.md`.
 
 ## 3. The last Short
+
+**"Why Farmers Blow-Dry Their Cherries"** (`videos/cherry-helicopter/`, 26 Dec 2026, English, Story Not Heard, 74.5 s, 17 beats, sound effects, no music). **Verdict: "Finished as it is"** (26 Dec 2026).
+Nothing singled out, so do not read more into it. Next (user, 26 Dec): a new English Short.
+
+## 3.0000 The Short before it
 
 **"The Second Lamp"** (`videos/second-lamp/`, 26 Dec 2026, Hindi horror, Small Tales, 52.2 s): a village house, new people, recorded horror sound. **Verdict: "rest of the video is perfect", one flaw: the camera bobs up and down.
 Never again (Standing Order 27).** Finished: change nothing. Title and description: `publish.md` (short Hindi + English shape, the one the user prefers). Open: whether the Epidemic Sound recordings may be used on YouTube with the
