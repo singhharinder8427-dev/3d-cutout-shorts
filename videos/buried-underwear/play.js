@@ -2,7 +2,7 @@
 import { clamp01, E, END, hash, LEN, lerp, sm, track, W } from './time.js';
 import { EV, H1, H2, HS, LL1, LL2, M1, N1, N2, N4, SW } from './map.js';
 const mixv = (a, b, u) => a.map((v, i) => lerp(v, b[i], u)), inb = (T, a, b) => T >= a && T < b, bump = (u) => Math.sin(Math.PI * clamp01(u));
-export const IN_Y = 0.03, BASKET = [H1 + 0.52, -0.66], POST = [0.0, 1.13, -1.74];
+export const IN_Y = 0.03, BASKET = [H1 + 0.66, -1.0], POST = [0.0, 1.13, -1.74];
 /** Loosely thrown: from a to b during [t0, t1] with an arch of h. */
 const toss = (T, t0, t1, a, b, h) => { const u = clamp01((T - t0) / (t1 - t0)), p = mixv(a, b, u); p[1] += 4 * h * u * (1 - u); return p; };
 
@@ -26,12 +26,12 @@ export function her(T) {
   if (T < EV.bury2 + 0.5) { const u = sm(W(73) - 0.05, EV.bury2 + 0.4, T); p = mixv([H2 - 0.02, 0.52, 0.02], p, u); wave = 0.6 * (1 - u); held = true; }
   eat = 0.028 * sm(W(127), W(133), T);
   if (T >= EV.grab && T < EV.pull) stretch = 0.05 * sm(EV.grab, EV.pull - 0.1, T) + 0.05 * sm(W(138), EV.pull, T);
-  if (T >= EV.pull) { held = true; const u = sm(EV.pull, EV.pull + 0.55, T), up = sm(W(142) - 0.1, W(145), T); p = mixv(p, [H2, 0.98, -0.3], u); p = mixv(p, [H2, 2.12, -0.42], up); const sw = sm(W(145), W(146), T) * (1 - sm(W(164), W(167), T)), ph = (T - W(146)) * 6.4; p[0] += 0.24 * sw * Math.sin(ph); p[1] -= 0.05 * sw * (1 - Math.cos(2 * ph)); roll = -0.42 * sw * Math.cos(ph) * 0.8; wave = 0.35 * up; const dr = sm(W(165), W(168) + 0.3, T); p = mixv(p, [H2 + 0.1, 0.94, -0.33], dr); roll *= 1 - dr; wave *= 1 - 0.8 * dr; }
-  if (T > 60 && T < LEN - 0.03) { show = T < 72.5; held = true; dirt = 0.5; const lk = sm(W(217), W(218), T), t0 = W(223) + 0.02, u = clamp01((T - t0) / 0.62); p = mixv([N4[0] - 0.02, 0.9, N4[1] + 0.2], [N4[0] - 0.02, 0.97, N4[1] + 0.22], lk); roll = 0.03 * Math.sin(T * 1.7); wave = 0.08; if (u > 0) { held = u < 0.12; p = toss(T, t0, t0 + 0.62, p, [N4[0] + 1.75, 0.7, N4[1] - 1.7], 0.62); roll = -4.2 * u; wave = 0.7; } }
+  if (T >= EV.pull) { held = true; const u = sm(EV.pull, EV.pull + 0.55, T), up = sm(W(142) - 0.1, W(145), T); p = mixv(p, [H2, 0.98, -0.3], u); p = mixv(p, [H2 + 0.33, 1.93, -0.42], up); const sw = sm(W(145), W(146), T) * (1 - sm(W(164), W(167), T)), ph = (T - W(146)) * 6.4; p[0] += 0.1 * sw * Math.sin(ph); roll = -1.571 * up + 0.2 * sw * Math.cos(ph); wave = 0.9 * up; const dr = sm(W(165), W(168) + 0.3, T); p = mixv(p, [H2 + 0.1, 0.94, -0.33], dr); roll *= 1 - dr; wave *= 1 - 0.8 * dr; }
+  if (T > 60 && T < LEN - 0.03) { show = T < 72.5; held = true; dirt = 0.5; const lk = sm(W(217), W(218), T), t0 = W(223) + 0.02, u = clamp01((T - t0) / 0.62); p = mixv([N4[0] - 0.02, 0.9, N4[1] + 0.2], [N4[0] - 0.02, 0.97, N4[1] + 0.22], lk); roll = 0.03 * Math.sin(T * 1.7); wave = 0.08; if (u > 0) { held = u < 0.12; p = toss(T, t0, t0 + 0.62, p, [N4[0] + 1.9, 0.1, N4[1] - 2.2], 0.8); roll = -4.2 * u; wave = 0.7; } }
   return { p, roll, wave, open, stretch, eat, dirt, show, held };
 }
 // ---------------------------------------------------------------- the five Swiss pairs
-export const swissIn = (i) => W(174) - 0.1 + 0.32 * i, swissAte = (i) => W(182) + 0.02 + 0.2 * (4 - i);
+export const swissIn = (i) => W(174) - 0.1 + 0.32 * i, swissAte = (i) => W(182) - 0.36 + 0.2 * (4 - i);
 export function swiss(i, T) { const t0 = swissIn(i), u = sm(t0 - 0.35, t0 + 0.28, T); return { p: [SW[i], lerp(0.5 + 0.03 * Math.sin(T * 3 + i), IN_Y, u), lerp(0.03, -0.006, u)], wave: 0.5 * (1 - u), dirt: 0.2 * u, eat: 0.97 * sm(swissAte(i), swissAte(i) + 0.42, T), show: T > 53 && T < 61.6, held: u < 1 }; }
 // ---------------------------------------------------------------- earth in the holes (0 empty .. 1 level)
 export const LEVEL = {
@@ -43,17 +43,17 @@ export const LEVEL = {
 // ---------------------------------------------------------------- the sock, and what is left of it
 const HAT = [M1[0] - 0.02, 1.66, M1[1] + 0.08];
 export function sock(T) {
-  if (T < W(77) + 0.1 || T > EV.dig + 0.4) return { show: false, p: [0, -9, 0] }; const hand = [N2[0] - 0.36, 0.98, N2[1] + 0.12];
+  if (T < W(77) + 0.1 || T > W(226)) return { show: false, p: [0, -9, 0] }; const hand = [N2[0] - 0.36, 0.98, N2[1] + 0.12];
   if (T < EV.throw) { const u = sm(W(78), EV.throw - 0.03, T); return { show: true, p: mixv(hand, [N2[0] + 0.02, 1.86, N2[1] + 0.06], u), bend: 0, roll: 0.3 * Math.sin(T * 5), flap: 0.3, held: true }; }
   if (T < EV.land) { const u = (T - EV.throw) / (EV.land - EV.throw); return { show: true, p: toss(T, EV.throw, EV.land, [N2[0] + 0.02, 1.86, N2[1] + 0.06], HAT, 0.42), bend: 0.4 + 0.6 * sm(0.8, 1, u), roll: 9.42 * u * (1 - 0.0 * u) - (u > 0.999 ? 9.42 : 0), flap: 0.6 * (1 - u) }; }
   const d = T - EV.land, off = sm(W(90) - 0.1, W(91), T), dn = sm(W(91) + 0.05, W(93) + 0.12, T); let p = HAT.slice(); p[1] -= 0.012 * Math.exp(-d * 6) * Math.cos(d * 22); p = mixv(p, [HS + 0.06, 0.62, M1[1] + 0.3], off); p = mixv(p, [HS, 0.028, -0.1], dn); return { show: true, p, bend: 1 - off, roll: 9.42 * 0, flap: 0.25 * off * (1 - dn), held: off > 0.02 && dn < 1 };
 }
-export function cuff(T, beak) { const t0 = EV.dig + 0.4; if (T < t0 || T > LEN - 0.03) return { show: false, p: [0, -9, 0] }; const u = sm(t0, EV.cuff, T); let p = mixv([HS, 0.02, -0.08], [HS - 0.02, 0.96, M1[1] + 0.2], u); const th = EV.thief; if (T > th && beak) p = [beak[0], beak[1] - 0.03, beak[2]]; return { show: true, p, roll: 0.12 * Math.sin(T * 4), held: T <= th }; }
+export function cuff(T, beak) { const t0 = EV.dig + 0.3; if (T < t0 - 0.25 || T > LEN - 0.03) return { show: false, p: [0, -9, 0] }; const u = sm(t0, EV.cuff, T); let p = mixv([HS, 0.02, -0.08], [HS - 0.02, 0.96, M1[1] + 0.2], u); const th = EV.thief; if (T > th && beak) p = [beak[0], beak[1] - 0.03, beak[2]]; return { show: true, p, roll: 0.12 * Math.sin(T * 4), held: T <= th }; }
 // ---------------------------------------------------------------- the key
-export const BELT = [LL2[0] + 0.12, 0.74, LL2[1] + 0.06], PALM = [M1[0] + 0.36, 1.02, M1[1] + 0.02];
+export const BELT = [LL2[0] + 0.15, 0.74, LL2[1] + 0.06], PALM = [M1[0] + 0.36, 1.02, M1[1] + 0.02];
 export function key(T) { const a = sm(W(163), W(164) + 0.1, T), b = sm(W(165) - 0.15, EV.key, T); let p = mixv(BELT, [LL2[0] - 0.05, 1.06, LL2[1] + 0.2], a); p = mixv(p, PALM, b); return { p, show: T > 40.5 && T < 55, roll: lerp(0, 1.5, b), swing: T > EV.key ? 0.5 * Math.exp(-(T - EV.key) * 4) * Math.sin((T - EV.key) * 13) : 0, held: a > 0.05 }; }
 // ---------------------------------------------------------------- the crow: [T, x, y, z] flights with speed-matched flapping, and perches
-const SAND = [N1[0] - 0.36, 1.12, N1[1] + 0.22], FL = [
+const SAND = [N1[0] - 0.43, 0.98, N1[1] + 0.24], FL = [
   { t: [W(28) - 0.35, EV.crow + 0.06], p: [[-2.9, 2.7, -2.4], [-1.6, 2.15, -1.6], [-0.55, 1.62, -0.95], [SAND[0] - 0.04, SAND[1] + 0.12, SAND[2]]] },
   { t: [EV.crow + 0.06, E(33) - 0.06], p: [[SAND[0] - 0.04, SAND[1] + 0.12, SAND[2]], [0.86, 1.75, -0.95], [0.75, 2.05, -1.9], [0.3, 1.72, -2.25], [POST[0] + 0.02, POST[1] + 0.03, POST[2]]], land: true },
   { t: [EV.thief - 0.62, EV.thief], p: [[POST[0], POST[1], POST[2]], [-0.5, 1.72, -1.3], [-1.05, 1.62, -0.62], [HS + 0.06, 1.1, M1[1] + 0.22]] },

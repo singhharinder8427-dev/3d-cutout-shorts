@@ -4,10 +4,11 @@ import { Card, CARD_H, EXTRA, GEO, PX_M } from 'cutout';
 import { clamp01, lerp, M, noRay, SD, sm, TAU, UP, V } from './base.js';
 import { gait, legs } from './legs.js';
 EXTRA.arms.free = { L: EXTRA.arms.stand.L, omit: 'both' };
+{ const m = (p) => [512 - p[0], p[1]], q = EXTRA.arms.point; EXTRA.arms.pointL = { L: q.R.map(m), R: q.L.map(m), fingerL: true }; }                  // the pointing arm on the other side
 export const HIPY = (CARD_H - (GEO.BODY_BOT - 14)) * PX_M, HEADY = (CARD_H - GEO.CY) * PX_M;
 const loc = (p) => [(p[0] - GEO.CX) * PX_M, (CARD_H - p[1]) * PX_M], mir = (p) => [512 - p[0], p[1]];
 /** Shoulder, elbow, hand of both arms of a kit pose, in card metres. */
-const armOf = (pose) => { const a = EXTRA.arms[pose] || EXTRA.arms.stand, L = a.L.map(loc), R = (a.R || a.L.map(mir)).map(loc); return { L, R, hand: a.finger ? { L: 'fist', R: 'point' } : a.open === 'both' ? { L: 'open', R: 'open' } : a.open ? { L: 'fist', R: 'open' } : ['shrug', 'stunned', 'clutch', 'headhold', 'tray', 'heave'].includes(pose) ? { L: 'open', R: 'open' } : { L: 'fist', R: 'fist' }, over: !!a.over || ['sip', 'nose', 'salute', 'headhold', 'peek', 'clutch'].includes(pose) }; };
+const armOf = (pose) => { const a = EXTRA.arms[pose] || EXTRA.arms.stand, L = a.L.map(loc), R = (a.R || a.L.map(mir)).map(loc); return { L, R, hand: a.fingerL ? { L: 'point', R: 'fist' } : a.finger ? { L: 'fist', R: 'point' } : a.open === 'both' ? { L: 'open', R: 'open' } : a.open ? { L: 'fist', R: 'open' } : ['shrug', 'stunned', 'clutch', 'headhold', 'tray', 'heave'].includes(pose) ? { L: 'open', R: 'open' } : { L: 'fist', R: 'fist' }, over: !!a.over || ['sip', 'nose', 'salute', 'headhold', 'peek', 'clutch'].includes(pose) }; };
 const INKM = () => (INKM.m ||= SD('#1b1a20', { roughness: 0.8 })), RAD = 0.0056;
 /** One line arm with a round hand and line fingers. */
 function arm() {

@@ -8,12 +8,12 @@ export const H1 = -1.0, H2 = 1.0, HS = -1.55, CARROT = -2.05, DOOR = 2.75, BEST 
 export const SLOT = { w: 0.64, h: 0.5, d: 0.36 };                                             // a planting hole, open to the cut face
 /** When things happen. Loud ones sit in real gaps of the voice: the gulp 6.0-6.38, the caw 9.98-10.3, the feast 40.8-41.1, the double pop 44.2-44.4. */
 export const EV = {
-  in: W(5) - 0.1, fill0: W(9), fill1: W(21) + 0.14, gulp: W(21) + 0.06, gasp: W(27), crow: W(31), caw: E(33) + 0.06, pat: W(42), snap: W(45), flag: W(50),
+  in: W(5) - 0.1, fill0: W(9), fill1: W(21) + 0.14, gulp: W(21) + 0.06, gasp: W(27), crow: W(31), caw: 10.03, pat: W(42), snap: W(45), flag: W(50),
   bury2: W(74), throw: W(79), land: W(83) + 0.1, plant: W(93), worms: W(117), fungus: W(120), swarm: W(124), eat: W(127),
   grab: W(134), pull: E(138) + 0.04, key: W(168), swiss: W(172), ate: W(183), night: W(191), dawn: W(198), lab: W(203), feed: W(208), sow: W(226), dig: W(231), cuff: W(233) + 0.25, thief: END + 0.5,
 };
 // ---------------------------------------------------------------- marks [x, z]
-export const M1 = [H1, -0.52], N1 = [0.52, -0.95], N2 = [H2 + 0.02, -0.52], N3 = [1.35, -2.5], LL1 = [-5.4, -0.6], LL2 = [-0.36, -1.3], SIGN = [-4.6, -0.85], N4 = [1.3, -0.55];
+export const M1 = [H1, -0.52], N1 = [0.52, -0.95], N2 = [H2 + 0.02, -0.52], N3 = [1.35, -3.0], LL1 = [-5.4, -0.6], LL2 = [-0.29, -1.3], SIGN = [-4.6, -0.85], N4 = [1.3, -0.55];
 export const SW = [6.2, 6.88, 7.56, 8.24, 8.92], LAB = [0.27, -0.17];                           // the Swiss front row: a volunteer behind each planting hole; the microbe with the test tube, at the foot of the fence
 
 // ---------------------------------------------------------------- the camera
@@ -50,7 +50,7 @@ export const ROUTE = [
   // 11: up into late summer: both take hold and pull
   K(W(133), [-0.05, HI, 4.55], [0, 0.95, -0.5], 0.33, 59), K(EV.pull + 0.1, [0.02, HI, 4.5], [0.05, 1.05, -0.5], 0.34, 59),
   // 12, 13, 14: hers, his, the key
-  K(W(143), [0.62, HI, 4.0], [0.7, HEAD, -0.6], 0.45, 58), K(E(151), [0.5, HI, 4.0], [0.58, HEAD, -0.7], 0.45, 58), K(W(155), [-0.62, HI, 3.75], [-0.75, HEAD, -0.7], 0.42, 57), K(E(161), [-0.6, HI, 3.55], [-0.72, HEAD, -0.7], 0.42, 57), K(W(168), [-0.1, HI, 4.35], [-0.04, HEAD, -0.8], 0.42, 60), K(E(168) + 0.15, [-0.02, HI, 4.35], [0.02, HEAD, -0.8], 0.42, 60),
+  K(W(143), [0.72, HI, 3.95], [0.8, HEAD, -0.6], 0.47, 58), K(E(151), [0.64, HI, 3.95], [0.7, HEAD, -0.7], 0.47, 58), K(W(155), [-0.62, HI, 3.75], [-0.75, HEAD, -0.7], 0.42, 57), K(E(161), [-0.6, HI, 3.55], [-0.72, HEAD, -0.7], 0.42, 57), K(W(168), [-0.1, HI, 4.35], [-0.04, HEAD, -0.8], 0.42, 60), K(E(168) + 0.15, [-0.02, HI, 4.35], [0.02, HEAD, -0.8], 0.42, 60),
   // 15: along the bank to the Swiss gardens, down to the black soil, back left with the eating
   K(W(173), [6.6, HI, 4.7], [6.8, HEAD, -0.8], 0.44, 60), K(W(177) + 0.1, [7.9, HI, 4.5], [8.0, HEAD, -0.8], 0.43, 60), K(W(181) + 0.05, [8.78, LO, 3.22], [8.74, -0.18, 0], 0.42, 59), K(W(184), [6.75, LO, 3.05], [6.7, -0.18, 0], 0.42, 59), K(E(185), [6.45, LO, 2.9], [6.4, -0.18, 0], 0.42, 59),
   // 16: a front door in the dead soil, a pizza on the step
