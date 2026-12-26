@@ -11,14 +11,16 @@ export function groundY(x, z) {
   return FLOOR - RISE * (Math.floor((z - TOP) / TREAD + 1e-6) + 1);
 }
 export const SIZE = { you: 0.76, papa: 0.92, mummy: 0.86, sis: 0.6, lord: 0.92, twin: 0.76, n1: 0.94, n2: 0.86, n3: 0.72, n4: 0.62 };
+/** The moment they leave the jeep: all out of the picture. */
+export const OUT = 43.34;
 // standing spots (tuned by tune.mjs so faces are whole and clear), shared by the moves that end and start there
 export const A = {
   you1: [-0.38, 8.25], sis1: [0.4, 8.2], papa1: [0.74, 8.6], mum1: [-0.92, 8.75], you2: [-0.44, 8.7], you3: [-0.38, 8.1], sis2: [-0.32, 8.53], papa2: [0.58, 8.85],
-  you4: [0.4, -1.91], papa4: [0.41, -2.8], mum4: [0.71, -2.33], sis4: [-0.14, -2.58],
-  you5: [-0.08, -0.2], you6: [-0.2, 2.0], you7: [-0.48, 1.52], papa7: [-0.03, 1.11], mum7: [0.53, 0.9], sis7: [0.13, 2],
-  you8: [2.37, 15.85], sis8: [2.7, 15.3], papa8: [3.6, 15.85], mum8: [3.1, 15.25],
-  you9: [1.04, 7.57], sis9: [-0.06, 7.44], papa9: [-0.3, 5.2], mum9: [-0.8, 6.4],
-  you10: [0.5, 0.28], sis10: [-0.42, 1.16], papa10: [-0.38, 0.5], mum10: [-0.98, 1.08],
+  you4: [0.4, -1.91], papa4: [0.41, -2.8], mum4: [1.38, -2.88], sis4: [-0.14, -2.58],
+  you5: [-0.02, -0.84], you6: [-0.2, 2.0], you7: [-0.48, 1.52], papa7: [-0.03, 1.11], mum7: [0.53, 0.9], sis7: [0.13, 2],
+  you8: [1.82, 15.25], sis8: [2.26, 15.25], papa8: [3.57, 15.86], mum8: [2.72, 15.25],
+  you9: [-1.9, 9.7], sis9: [-2.3, 9.9], papa9: [-2.7, 10.1], mum9: [-3.1, 10.3],
+  you10: [0.6, 0.5], sis10: [-0.46, 1.4], papa13: [-0.6, 0.81], papa10: [-0.36, 0.62], mum10: [-1.0, 1.29],
   you11: [0.24, 5.3], sis11: [0.52, 5.6], papa11: [-0.88, 4.8], mum11: [-0.23, 5.0], mum2: [-0.78, 8.4], you12: [0.31, 4.62], sis12: [0.76, 5.0], papa12: [-0.8, 4.35],
 };
 const loop = [[0.95, 9.2], [1.35, 7.6], [1.3, 5.7], [0.35, 4.55], [-1.05, 4.9], [-1.65, 6.4]];
@@ -27,20 +29,20 @@ export const WHERE = {
   you: { at: [1.75, 10.0], moves: [
     [0.0, 3.6, [[1.75, 10.0], ...loop, [-1.0, 7.6], A.you1], 'run'], [8.3, 9.2, [A.you1, A.you2]], [14.75, 15.5, [A.you2, A.you3]],
     [21.05, 24.55, [A.you3, [-0.5, 4.2], [-0.05, 1.6], [0.1, 0.2], [0.3, -1.0], A.you4], 'run'],
-    [28.0, 29.3, [A.you4, [0.3, -1.4], A.you5]], [30.1, 31.1, [A.you5, [-0.35, 0.35], A.you6]], [33.7, 34.4, [A.you6, A.you7]],
-    [44.2, 46.9, [A.you9, [0.62, 3.6], [0.72, 1.5], A.you10]], [56.45, 58.5, [A.you10, [0.62, 2.0], [0.42, 4.0], A.you11], 'run'], [62.0, 63.0, [A.you11, A.you12]]], put: [[37.6, A.you8], [44.0, A.you9]] },
+    [28.0, 29.2, [A.you4, [0.3, -1.4], A.you5]], [29.85, 31.0, [A.you5, [-0.35, 0.35], A.you6]], [33.7, 34.4, [A.you6, A.you7]],
+    [43.5, 46.9, [A.you9, [-0.2, 8.7], [0.76, 5.4], [0.8, 3.0], [0.75, 1.4], A.you10], 'run'], [56.45, 58.5, [A.you10, [0.62, 2.0], [0.42, 4.0], A.you11], 'run'], [62.0, 63.0, [A.you11, A.you12]]], put: [[37.6, A.you8], [OUT, A.you9]] },
   sis: { at: [1.62, 9.5], moves: [
     [0.0, 3.1, [[1.62, 9.5], [0.9, 8.7], [1.4, 7.0], [1.15, 5.0], [-0.2, 4.2], [-1.45, 5.2], [-1.2, 7.2], A.sis1], 'run'], [19.6, 20.6, [A.sis1, A.sis2]],
-    [22.75, 26.0, [A.sis2, [-0.4, 4.2], [0.0, 1.6], [0.1, 0.2], [0.0, -1.0], A.sis4], 'run'], [32.6, 34.2, [A.sis4, [0.1, -0.4], [-0.05, 1.0], A.sis7]],
-    [44.2, 46.9, [A.sis9, [-0.05, 3.6], [-0.1, 1.6], A.sis10]], [56.5, 58.6, [A.sis10, [0.05, 2.0], [0.55, 4.0], A.sis11], 'run'], [62.2, 63.0, [A.sis11, A.sis12]]], put: [[37.6, A.sis8], [44.0, A.sis9]] },
+    [22.75, 26.0, [A.sis2, [-0.4, 4.2], [0.0, 1.6], [0.1, 0.2], [-0.2, -1.0], A.sis4], 'run'], [32.6, 34.2, [A.sis4, [0.1, -0.4], [-0.05, 1.0], A.sis7]],
+    [43.5, 46.9, [A.sis9, [-0.5, 8.9], [0.42, 5.8], [0.36, 3.2], [-0.05, 1.8], A.sis10], 'run'], [56.5, 58.6, [A.sis10, [0.05, 2.0], [0.55, 4.0], A.sis11], 'run'], [62.2, 63.0, [A.sis11, A.sis12]]], put: [[37.6, A.sis8], [OUT, A.sis9]] },
   papa: { at: [2.0, 10.9], moves: [
     [0.0, 3.1, [[2.0, 10.9], [0.95, 10.2], [0.72, 9.2], A.papa1]], [19.6, 20.5, [A.papa1, A.papa2]], [21.3, 24.9, [A.papa2, [0.4, 4.2], [0.1, 1.6], [0.05, 0.2], [-0.2, -1.4], A.papa4], 'run'],
     [31.7, 34.0, [A.papa4, [0.0, -0.6], [0.05, 0.6], A.papa7]],
-    [44.2, 47.0, [A.papa9, [-0.3, 3.4], [-0.35, 1.6], A.papa10]], [56.5, 58.5, [A.papa10, [-0.3, 1.6], [-0.95, 3.6], A.papa11], 'run'], [62.0, 63.1, [A.papa11, A.papa12]]], put: [[37.6, A.papa8], [44.0, A.papa9]] },
+    [43.5, 47.0, [A.papa9, [-0.7, 9.1], [-0.02, 5.6], [0.02, 3.0], [-0.25, 1.4], A.papa10], 'run'], [49.95, 50.55, [A.papa10, A.papa13]], [56.5, 58.5, [A.papa13, [-0.3, 1.6], [-0.95, 3.6], A.papa11], 'run'], [62.0, 63.1, [A.papa11, A.papa12]]], put: [[37.6, A.papa8], [OUT, A.papa9]] },
   mummy: { at: [2.3, 11.3], moves: [
-    [0.3, 3.6, [[2.3, 11.3], [1.3, 10.6], [0.3, 9.9], [-0.3, 9.0], A.mum1]], [14.7, 15.5, [A.mum1, A.mum2]], [21.6, 25.4, [A.mum2, [-0.45, 5.2], [-0.05, 1.6], [0.05, 0.2], [0.55, -1.6], A.mum4], 'run'],
+    [0.3, 3.6, [[2.3, 11.3], [1.3, 10.6], [0.3, 9.9], [-0.3, 9.0], A.mum1]], [14.7, 15.5, [A.mum1, A.mum2]], [21.6, 25.4, [A.mum2, [-0.45, 5.2], [-0.05, 1.6], [0.05, 0.2], [1.1, -0.95], [1.58, -1.9], A.mum4], 'run'],
     [32.1, 34.2, [A.mum4, [0.15, -0.6], [0.3, 0.7], A.mum7]],
-    [44.2, 47.0, [A.mum9, [-0.7, 3.4], [-0.9, 1.9], A.mum10]], [56.45, 58.4, [A.mum10, [-0.55, 2.0], [-0.3, 4.0], A.mum11], 'run']], put: [[37.6, A.mum8], [44.0, A.mum9]] },
+    [43.5, 47.0, [A.mum9, [-0.85, 9.3], [-0.5, 6.0], [-0.52, 3.4], [-0.8, 1.9], A.mum10], 'run'], [56.45, 58.4, [A.mum10, [-0.55, 2.0], [-0.3, 4.0], A.mum11], 'run']], put: [[37.6, A.mum8], [OUT, A.mum9]] },
   lord: { at: [-0.02, 9.42], moves: [] },
   twin: { at: A.you4, moves: [] },
   n1: { at: [0.6, 14.6], moves: [[65.7, 69.35, [[0.6, 14.6], [1.2, 12.4], [1.95, 10.9]]]] }, n2: { at: [1.3, 14.9], moves: [[65.8, 69.45, [[1.3, 14.9], [1.8, 12.6], [2.4, 11.3]]]] },
@@ -48,7 +50,7 @@ export const WHERE = {
 };
 export const replan = (who) => { if (who) delete plans[who]; else for (const k in plans) delete plans[k]; };
 /** Raised by what they stand or sit on (metres above the ground there). */
-export const lift = (who, T) => (who === 'twin' ? 0.42 : T >= 37.6 && T < 44 ? { you: 0.17, sis: 0.36, mummy: 0.07, papa: 0 }[who] || 0 : who === 'you' && T > 24.2 && T < 28.35 ? 0.42 * sm(24.25, 24.6, T) * (1 - sm(28.05, 28.3, T)) : 0);
+export const lift = (who, T) => (who === 'twin' ? 0.42 : T >= 37.6 && T < OUT ? { you: 0.385, sis: 0.485, mummy: 0.325, papa: 0.245 }[who] || 0 : who === 'you' && T > 24.2 && T < 28.35 ? 0.42 * sm(24.25, 24.6, T) * (1 - sm(28.05, 28.3, T)) : 0);
 export const SEEN = { lord: [[0, 23.95], [65.9, 99]], twin: [[52.9, 56.9]], n1: [[65.7, 99]], n2: [[65.7, 99]], n3: [[65.7, 99]], n4: [[65.7, 99]], you: [[0, 66.1]], sis: [[0, 66.1]], papa: [[0, 66.1]], mummy: [[0, 66.1]] };
 export const seen = (who, T) => (SEEN[who] || [[0, 99]]).some(([a, b]) => T >= a && T < b);
 const plans = {};
@@ -78,5 +80,5 @@ export function state(who, T) {
 export const FOOTFALLS = () => Object.keys(WHERE).flatMap((who) => planOf(who).flatMap((m) => Array.from({ length: m.n + 1 }, (_, k) => { const p = m.at(k < m.n ? m.len * (k + 1) : m.D); return { t: +(m.t0 + m.tau * (k + 1)).toFixed(3), who, run: m.run, x: p[0], z: p[1] }; }))).sort((a, b) => a.t - b.t);
 
 /** Who each moment is about: [from, to, people]. The framing checks judge these; everyone else is passing through or behind. */
-export const STARS = [[0, 0.5, 'lord'], [1.3, 3.0, 'you'], [3.75, 6.8, 'lord papa mummy you sis'], [7.4, 9.6, 'lord'], [9.6, 15.0, 'lord'], [15.3, 16.9, 'papa mummy you sis lord'], [17.5, 19.1, 'papa lord'], [19.9, 21.2, 'lord papa'], [21.6, 22.5, 'lord sis'], [24.9, 26.4, 'you papa'], [28.7, 29.9, 'you'], [31.3, 33.3, 'you'], [34.5, 36.4, 'papa mummy you sis'], [40.15, 42.35, 'papa mummy you sis'], [44.8, 46.8, 'papa mummy you sis'], [51.0, 51.95, 'papa mummy you sis'], [51.95, 53.9, 'you'], [55.0, 56.3, 'twin'], [58.15, 58.85, 'papa mummy you sis'], [63.6, 65.2, 'papa mummy you sis'], [67.6, 69.7, 'lord']];
+export const STARS = [[0, 0.5, 'lord'], [1.3, 3.0, 'you'], [3.75, 6.8, 'lord papa mummy you sis'], [7.4, 9.6, 'lord'], [9.6, 15.0, 'lord'], [15.3, 16.9, 'papa mummy you sis lord'], [17.5, 19.1, 'papa lord'], [19.9, 21.2, 'lord papa'], [21.6, 22.5, 'lord sis'], [24.9, 26.4, 'you papa'], [28.9, 29.7, 'you'], [31.3, 33.3, 'you'], [34.5, 36.4, 'papa mummy you sis'], [40.45, 42.35, 'papa mummy you sis'], [45.2, 46.35, 'papa mummy you sis'], [51.0, 51.95, 'papa mummy you sis'], [51.95, 53.9, 'you'], [55.0, 56.3, 'twin'], [58.15, 58.85, 'papa mummy you sis'], [63.6, 65.2, 'papa mummy you sis'], [67.6, 69.7, 'lord']];
 export const star = (who, T) => STARS.some(([a, b, l]) => T >= a && T <= b && l.split(' ').includes(who));

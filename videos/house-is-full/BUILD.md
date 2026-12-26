@@ -19,8 +19,12 @@
 - **Mark who a moment is about** (`card.extra = !star(...)`) or the framing check counts everyone who walks past the lens.
 - A strip of a frame every 0.2 s (349 frames, 3 minutes) found what stills and numbers had not: an opening sweep faster than the children, two scenes that sat on one framing, people turning round in one frame.
 
+- **Stuck in things** (`stuck.html`, run by `node videos/house-is-full/stuck.mjs 9001 'a=0&b=20&s=0.3'`, the film in four parts side by side): shoots short rays through every person's drawn shape. CUT = scenery passes through them, COVERED = scenery hides them. It found a saree in a trunk, a door through the boy and an arm in a door frame, all of which had passed `qa.mjs`. Run it on every film.
+- **Big heads do not fit a closed car:** only heads show over the door, and they read as loose balls in a box. Use an open vehicle, or show shoulders and hands.
+
 ## Changed from the storyboard
-- The clock is a red digital one under the car's roof (a dashboard clock was out of the picture). Beat 10 lifts over the roof to the house instead of looking past Papa's shoulder.
+- The car is an open jeep (user, 26 Dec 2026: in the closed car "the characters are stuck inside something"). Papa drives, the others sit on the far bench facing the lens; the 7:00 clock hangs on the roll bar. Beat 10 lifts over them to the house.
+- The family run in from the side of the gate in beat 11, so nobody appears in one frame.
 - Beat 12 goes right up to the lock, then swings to the faces as the voice answers. Papa rattles the lock only briefly.
 - No peanuts thrown; he holds a paper cone of them. No shade follows for "engine off".
 - The new family are seen walking up behind the landlord, not from behind.
