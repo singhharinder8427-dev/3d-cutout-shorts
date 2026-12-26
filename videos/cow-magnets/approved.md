@@ -9,3 +9,5 @@
   "cloud or PC?" answer. No video rendered. No sound asked for yet.
   Differs from storyboard v1: ten X-ray plates on a wall instead of ten cattle walking past; only her cow walks behind the live screen; the vet stands instead of kneeling; the judge walks in on fair morning; a small heart glows on her cow's chest on "heart".
   Render estimate on the cloud: about 1 s a frame in a light scene with 4 workers, more with both cows in view: roughly 1 to 2 hours for the film, about 15 minutes for a half-size draft first. Not measured on a whole beat.
+- 26 Dec 2026, STOP 4: the user approved the board and chose the cloud ("Render on the cloud"). Half-size draft first, then the full render.
+- 26 Dec 2026: half-size draft (12 minutes) reviewed in motion; fixed: tongue left hanging, a snap sideways, a one-frame stand-up, wrong focus on the bodyguard, the tiny magnet and the last mouth, a strap in the throat, straw across the lens. All beats re-locked. Full render started on the cloud.
