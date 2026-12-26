@@ -8,3 +8,4 @@
 - 26 Dec 2026, STOP 3: the user: "Approve storyboard" (v1), including captions white with red only for the final whisper, and small test pictures on the cloud while building. The full video render still needs its own OK and the cloud-or-PC question.
 - 26 Dec 2026: film built; all 14 beats pass `qa.mjs` and are locked; camera check passes. Picture board (18 key moments) sent, awaiting approval (STOP 4). No video rendered.
 - 26 Dec 2026, STOP 4: the user: "Approve, render on cloud". Half-size draft first for motion, then the full render.
+- 26 Dec 2026: half-size draft checked frame by frame; fixed: body snapping at each knock, its hand popping in at 43.2 s, you vanishing from the bed at 50 s. All 14 beats pass again. Full render started on the cloud.

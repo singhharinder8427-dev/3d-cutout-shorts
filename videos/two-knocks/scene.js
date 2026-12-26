@@ -1,4 +1,5 @@
 // "Two Knocks" (Hindi, horror): 14 beats on the voice's lines (storyboard.md), one camera through one chawl room.
+// END = 54.74 (time.js; written out here for tools/render-parts.sh)
 import * as THREE from 'three';
 import { captions, Card, CARD_H, film, GEO, onWords, PX_M, World } from 'cutout';
 import { vignette } from '/kit/horror.js';
@@ -7,14 +8,14 @@ import { BOY } from './cast.js';
 import { hand, legs, pose } from './hands.js';
 import { It, Mother } from './people.js';
 import { build as room } from './room.js';
-import { ANSWER, BED, BEDK, cam, DRAW, END, EV, FIST, FOV, pulse, ring, S, sm, swing, W, WE, WORDS, YOU, youZ } from './time.js';
+import { ANSWER, BED, BEDK, cam, DRAW, END, EV, FIST, FOV, heave, pulse, ring, S, sm, swing, W, WE, WORDS, YOU, youZ } from './time.js';
 import { shortsTex } from './tex.js';
 
 const HY = (CARD_H - GEO.CY) * PX_M, BB = (CARD_H - GEO.BODY_BOT) * PX_M, SHY = (CARD_H - (GEO.BODY_TOP + 74)) * PX_M, ROOTY = BED.top - BB * S - 0.012;
 const pick = (list, T) => list.reduce((a, b) => (b[0] <= T ? b : a), list[0]);
 const F1 = { fear: 1 }, F2 = { fear: 2 }, SW = { sweat: 1 };
 // ================================================================ your face, on the words
-const FACE = [[0, 'tkFun'], [1.45, 'tkGrin'], [3.0, 'tkListen'], [W(14), 'happy'], [W(19), 'tkGrin'], [W(24), 'tkHush'], [7.62, 'tkGrin'], [8.3, 'tkListen'], [W(28), 'happy'], [W(31), 'tkPuzzle'], [W(35), 'tkPuzzle'], [W(38), 'tkSleep'], [12.6, 'surprised'], [17.6, 'tkCold'], [W(63), 'dread', SW], [W(66), 'tkCold', SW], [W(69), 'smug'], [W(70), 'laugh'], [W(75), 'tkBoo'], [W(78), 'laugh'], [W(81), 'tkGrin'], [W(85), 'tkListen'], [W(89), 'tkUp'], [29.0, 'tkPuzzle'], [W(107) - 0.05, 'tkPuff'], [W(111), 'puffedWide'], [W(114), 'tkGrin'], [W(118), 'brave', SW], [36.5, 'tkListen', SW], [W(124), 'tkUp', SW], [W(126), 'worried', SW], [BEDK[0], 'surprised', SW], [W(128) + 0.1, 'tkCold', SW], [W(131), 'tkDown', F1], [EV.feetUp - 0.05, 'horror', F2], [W(151), 'back'], [W(155) + 0.22, 'breathless', F2], [W(157), 'shriek', F2], [50.5, 'tkFun']];
+const FACE = [[0, 'tkFun'], [1.45, 'tkGrin'], [3.0, 'tkListen'], [W(14), 'happy'], [W(19), 'tkGrin'], [W(24), 'tkHush'], [7.62, 'tkGrin'], [8.3, 'tkListen'], [W(28), 'happy'], [W(31), 'tkPuzzle'], [W(35), 'tkPuzzle'], [W(38), 'tkSleep'], [12.6, 'surprised'], [17.6, 'tkCold'], [W(63), 'dread', SW], [W(66), 'tkCold', SW], [W(69), 'smug'], [W(70), 'laugh'], [W(75), 'tkBoo'], [W(78), 'laugh'], [W(81), 'tkGrin'], [W(85), 'tkListen'], [W(89), 'tkUp'], [29.0, 'tkPuzzle'], [W(107) - 0.05, 'tkPuff'], [W(111), 'puffedWide'], [W(114), 'tkGrin'], [W(118), 'brave', SW], [36.5, 'tkListen', SW], [W(124), 'tkUp', SW], [W(126), 'worried', SW], [BEDK[0], 'surprised', SW], [W(128) + 0.1, 'tkCold', SW], [W(131), 'tkDown', F1], [EV.feetUp - 0.05, 'horror', F2], [W(151), 'back'], [W(155) + 0.22, 'breathless', F2], [W(157), 'shriek', F2], [51.5, 'tkFun']];
 
 // ================================================================ your hands: where each one is, by name. at, fingers, palm, curl
 const Y = BED.top; let RT = V(1, 0, 0), FW = V(0, 0, 1);
@@ -38,11 +39,11 @@ const HANDS = {
   reach: (T, z) => ({ at: V(-0.56, 1.0 + 0.015 * Math.sin(T * 40), z + 0.42), f: V(-1, 0.05, 0.4), p: V(0, -1, 0), c: 0 }),
   chkR: (T, z) => ({ at: B(z, 0.225, 0.99, 0.06), f: D(-0.12, 1, 0), p: D(-0.7, 0, -0.7), c: 0.05 }), chkL: (T, z) => ({ at: B(z, -0.225, 0.99, 0.06), f: D(0.12, 1, 0), p: D(0.7, 0, -0.7), c: 0.05 }),
 };
-const RH = [[0, 'knock'], [2.75, 'cup'], [W(16), 'restR'], [W(17) - 0.1, 'pat'], [W(23), 'mouthR'], [7.5, 'knock'], [8.32, 'cup'], [W(32), 'low'], [W(35), 'restR'], [W(38) - 0.05, 'pilR'], [12.65, 'flat'], [W(59) + 0.2, 'peel'], [W(68), 'restR'], [W(70) - 0.1, 'wag'], [W(75) - 0.05, 'clawR'], [W(81) - 0.2, 'restR'], [W(85) - 0.1, 'earR'], [28.8, 'restR'], [W(116) - 0.15, 'knock'], [36.45, 'earR'], [BEDK[0], 'gripR'], [EV.feetUp, 'hugR'], [W(157) - 0.1, 'chkR'], [50.5, 'knock']];
-const LH = [[0, 'outL'], [1.9, 'restL'], [W(38) - 0.05, 'pilL'], [12.65, 'restL'], [W(72), 'belly'], [W(75) - 0.05, 'clawL'], [W(81) - 0.2, 'restL'], [BEDK[0], 'gripL'], [EV.feetUp, 'hugL'], [W(151) - 0.05, 'reach'], [W(157) - 0.1, 'chkL'], [50.5, 'outL']];
+const RH = [[0, 'knock'], [2.75, 'cup'], [W(16), 'restR'], [W(17) - 0.1, 'pat'], [W(23), 'mouthR'], [7.5, 'knock'], [8.32, 'cup'], [W(32), 'low'], [W(35), 'restR'], [W(38) - 0.05, 'pilR'], [12.65, 'flat'], [W(59) + 0.2, 'peel'], [W(68), 'restR'], [W(70) - 0.1, 'wag'], [W(75) - 0.05, 'clawR'], [W(81) - 0.2, 'restR'], [W(85) - 0.1, 'earR'], [28.8, 'restR'], [W(116) - 0.15, 'knock'], [36.45, 'earR'], [BEDK[0], 'gripR'], [EV.feetUp, 'hugR'], [W(157) - 0.1, 'chkR'], [51.5, 'knock']];
+const LH = [[0, 'outL'], [1.9, 'restL'], [W(38) - 0.05, 'pilL'], [12.65, 'restL'], [W(72), 'belly'], [W(75) - 0.05, 'clawL'], [W(81) - 0.2, 'restL'], [BEDK[0], 'gripL'], [EV.feetUp, 'hugL'], [W(151) - 0.05, 'reach'], [W(157) - 0.1, 'chkL'], [51.5, 'outL']];
 const curls = (c) => (Array.isArray(c) ? c : [c, c, c, c]);
 function handAt(list, T, z) { let i = 0; while (i < list.length - 1 && list[i + 1][0] <= T) i++; const b = HANDS[list[i][1]](T, z), u = i ? sm(0, 0.24, T - list[i][0]) : 1; if (u >= 1) return { ...b, c: curls(b.c) }; const a = HANDS[list[i - 1][1]](T, z), ca = curls(a.c), cb = curls(b.c); const at = a.at.clone().lerp(b.at, u); at.z += 0.05 * Math.sin(Math.PI * u); return { at, f: a.f.clone().normalize().lerp(b.f.clone().normalize(), u).add(V(0.001, 0, 0)), p: a.p.clone().normalize().lerp(b.p.clone().normalize(), u).add(V(0, 0, 0.001)), c: ca.map((q, k) => lerp(q, cb[k], u)) }; }
-const LEAN = (T) => -0.2 * sm(W(85) - 0.15, W(86), T) * (1 - sm(28.6, 29.6, T)) - 0.2 * sm(36.55, 36.95, T) * (1 - sm(BEDK[0], BEDK[0] + 0.15, T)) + 0.16 * sm(W(38) - 0.1, W(39), T) * (1 - sm(12.6, 12.85, T)) - 0.07 * pulse(T, YOU, 9) + 0.05 * sm(W(30), W(33), T) * (1 - sm(W(35), W(36), T));
+const LEAN = (T) => -0.2 * sm(W(85) - 0.15, W(86), T) * (1 - sm(28.6, 29.6, T)) - 0.2 * sm(36.55, 36.95, T) * (1 - sm(BEDK[0], BEDK[0] + 0.15, T)) + 0.16 * sm(W(38) - 0.1, W(39), T) * (1 - sm(12.6, 12.85, T)) - 0.07 * heave(T, YOU, 9) + 0.05 * sm(W(30), W(33), T) * (1 - sm(W(35), W(36), T));
 const HOP = (T) => { let y = 0; for (const [t0, d, h] of [[0.06, 0.34, 0.05], [0.5, 0.34, 0.06], [0.95, 0.3, 0.05], [BEDK[0], 0.22, 0.05], [BEDK[1], 0.22, 0.045], [EV.feetUp, 0.34, 0.08]]) { const u = (T - t0) / d; if (u > 0 && u < 1) y += h * 4 * u * (1 - u); } return y + 0.012 * Math.abs(Math.sin(T * 12)) * sm(W(70), W(71), T) * (1 - sm(W(80), W(81), T)); };
 
 /** Light one card by film time (from the milk packet Short). */
@@ -75,13 +76,13 @@ function build(shot) {
     // your face and body
     const f = pick(FACE, T); you.set('tkBare', f[1], { noLegs: true, ...(f[2] || {}) }); you.motion.lean = LEAN(T) + (T > W(157) && T < 50 ? 0.012 * Math.sin(T * 60) : 0); const jump = HOP(T) + 0.03 * Math.abs(ring(T, BEDK, 46, 11)); you.group.position.set(0, ROOTY + jump, z);
     const flip = Math.min(1, ...[W(151), W(155) + 0.22].map((q2) => Math.abs(T - q2) / 0.13)); you.pivot.scale.x = Math.max(0.1, Math.sin((Math.PI / 2) * flip));
-    you.group.visible = !(T > 50.0 && T < 53.7);
+    you.group.visible = !(T > 51.0 && T < 53.45);
     const yaw = Math.atan2(q.p[0], q.p[2] - z), rt = V(Math.cos(yaw), 0, -Math.sin(yaw)); RT = rt; FW = V(Math.sin(yaw), 0, Math.cos(yaw)); const body = V(0, ROOTY + jump, z), sway = Math.sin(-you.motion.lean), sh = (k) => body.clone().addScaledVector(rt, (k * 0.112 + sway * SHY) * S).add(V(0, SHY * S, 0)).add(V(Math.sin(yaw) * -0.012, 0, Math.cos(yaw) * -0.012));
     for (const [h, list, k] of [[hR, RH, 1], [hL, LH, -1]]) { const g = handAt(list, T, z); h.visible = you.group.visible; pose(h, g.at, g.f, g.p, sh(k), rt.clone().multiplyScalar(k * 0.075).add(V(0, -0.04, 0.02))); h.userData.each(g.c, g.c[1] > 0.6 ? 0.7 : 0.15); }
     for (const g of long) g.visible = T > W(75) && T < W(80) + 0.1;
     // your legs: crossed on the bed, over its edge, knees to your chin
-    const over = sm(EV.scoot[0] + 0.5, EV.scoot[1], T) * (1 - sm(EV.feetUp, EV.feetUp + 0.2, T)), hug = sm(EV.feetUp + 0.05, EV.feetUp + 0.3, T) * (T < 50.4 ? 1 : 0), hips = [-1, 1].map((k) => V(k * 0.055, BED.top + 0.045 + jump, z + 0.03)), feet = [-1, 1].map((k) => { const cross = V(-k * 0.06, BED.top + 0.03 + jump, z + 0.235 + k * 0.02), dang = V(k * 0.075, 0.335 + 0.008 * Math.sin(T * 2.1 + k), 1.035 + 0.01 * Math.sin(T * 1.7 + k * 2)), kn = V(k * 0.06, BED.top + 0.03 + jump, z + 0.2); return cross.lerp(dang, over).add(V(0, 0.16 * Math.sin(Math.PI * over) ** 2, 0.1 * Math.sin(Math.PI * over))).lerp(kn, hug); });
-    const bends = [-1, 1].map((k) => V(k * lerp(1, 0.12, Math.max(over, hug)), lerp(0.35, 1, Math.max(over, hug)), lerp(0.25, 0.6, over))), curl = T > 42.9 && T < 45.4 ? Math.sin(T * 5) * 0.5 : 0, toes = [-1, 1].map((k) => V(-k * lerp(0.7, -0.15, Math.max(over, hug)), -0.35 * over + 0.4 * curl * over, 1)); L.userData.update(hips, feet, bends, toes, 0.41); L.visible = !(T > 50.0 && T < 53.7);
+    const over = sm(EV.scoot[0] + 0.5, EV.scoot[1], T) * (1 - sm(EV.feetUp, EV.feetUp + 0.2, T)), hug = sm(EV.feetUp + 0.05, EV.feetUp + 0.3, T) * (T < 51.4 ? 1 : 0), hips = [-1, 1].map((k) => V(k * 0.055, BED.top + 0.045 + jump, z + 0.03)), feet = [-1, 1].map((k) => { const cross = V(-k * 0.06, BED.top + 0.03 + jump, z + 0.235 + k * 0.02), dang = V(k * 0.075, 0.335 + 0.008 * Math.sin(T * 2.1 + k), 1.035 + 0.01 * Math.sin(T * 1.7 + k * 2)), kn = V(k * 0.06, BED.top + 0.03 + jump, z + 0.2); return cross.lerp(dang, over).add(V(0, 0.16 * Math.sin(Math.PI * over) ** 2, 0.1 * Math.sin(Math.PI * over))).lerp(kn, hug); });
+    const bends = [-1, 1].map((k) => V(k * lerp(1, 0.12, Math.max(over, hug)), lerp(0.35, 1, Math.max(over, hug)), lerp(0.25, 0.6, over))), curl = T > 42.9 && T < 45.4 ? Math.sin(T * 5) * 0.5 : 0, toes = [-1, 1].map((k) => V(-k * lerp(0.7, -0.15, Math.max(over, hug)), -0.35 * over + 0.4 * curl * over, 1)); L.userData.update(hips, feet, bends, toes, 0.41); L.visible = !(T > 51.0 && T < 53.45);
     you.extra = (T > 41.2 && T < 45.75) || (T > W(151) - 0.1 && T < W(155) + 0.3) || (T > 49.0 && T < 54.5) || (T > 26.7 && T < 32.6); mum.extra = !(T > 13.2 && T < 17.5); it.extra = !(T > 50.7 && T < 53.65);
     mum.step(T); it.step(T, q);
     const un = sm(41.0, 41.9, T) * (1 - sm(45.5, 46.2, T)) + sm(49.0, 49.8, T) * (1 - sm(54.0, 54.6, T)); low.intensity = 0.42 * un; low2.intensity = 0.3 * un; dark.material.opacity = 0.35 + 0.35 * un;

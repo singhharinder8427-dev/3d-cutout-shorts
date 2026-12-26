@@ -15,10 +15,12 @@ export const EV = { bedK: BEDK, scoot: [40.95, 42.35], feetUp: W(146) + 0.1, tru
 /** how far a fist is from the wall (0 touching .. 1 drawn back) for a list of hits */
 export const swing = (T, hits, back = 0.22, out = 0.2) => { let k = 1; for (const h of hits) { const d = T - h; if (d < 0) k = Math.min(k, sm(0, back, -d)); else k = Math.min(k, 0.72 * sm(0.03, out, d) + (d > out ? 0.28 : 0)); } return k; };
 export const ring = (T, hits, f = 60, d = 9) => hits.reduce((a, h) => a + (T >= h ? Math.exp(-(T - h) * d) * Math.sin((T - h) * f) : 0), 0);
+/** like pulse, but it swells for a moment before the hit, so a body leans into it instead of snapping */
+export const heave = (T, hits, d = 7, pre = 0.13) => hits.reduce((a, h) => Math.max(a, T >= h ? Math.exp(-(T - h) * d) : sm(-pre, 0, T - h)), 0);
 export const pulse = (T, hits, d = 7) => hits.reduce((a, h) => Math.max(a, T >= h ? Math.exp(-(T - h) * d) : 0), 0);
 
 // ---------------------------------------------------------------- where you are on the bed: root z (against the wall, ear on it, at the edge)
-export const youZ = (T) => { let z = 0.37; z = lerp(z, 0.31, sm(W(85) - 0.2, W(86) + 0.1, T) * (1 - sm(28.6, 29.6, T))); z = lerp(z, 0.31, sm(36.55, 37.1, T) * (1 - sm(38.8, 39.1, T))); z = lerp(z, 0.8, sm(...EV.scoot, T)); z = lerp(z, 0.42, sm(EV.feetUp, EV.feetUp + 0.38, T)); if (T > 50.5) z = 0.37; return z; };
+export const youZ = (T) => { let z = 0.37; z = lerp(z, 0.31, sm(W(85) - 0.2, W(86) + 0.1, T) * (1 - sm(28.6, 29.6, T))); z = lerp(z, 0.31, sm(36.55, 37.1, T) * (1 - sm(38.8, 39.1, T))); z = lerp(z, 0.8, sm(...EV.scoot, T)); z = lerp(z, 0.42, sm(EV.feetUp, EV.feetUp + 0.38, T)); if (T > 51.5) z = 0.37; return z; };
 
 // ---------------------------------------------------------------- the camera: one list of landings, one smooth curve
 const FOV = 58, TAN = Math.tan((FOV * Math.PI) / 360), H0 = HEAD;
