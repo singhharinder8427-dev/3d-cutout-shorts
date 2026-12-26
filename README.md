@@ -54,6 +54,7 @@ check of every shot against the storyboard, and the render.
 | `SCRIPT_GENERATOR.md` | how every Short starts: recreate the user's script, or find and validate an idea, then write it in the house storytelling style |
 | `tools/script-check.mjs` | checks a script against the house style (length, hook, mockery, "You see", picture, running gag, title) |
 | `SKILL.md` | the step-by-step workflow Claude follows |
+| `channels/hindi/`, `channels/english/` | each channel's own rules, feedback and status; never mixed |
 | `kit/` | the renderer (`core.js`), cards (`card.js`), the lit look (`light.js`), sets, props, effects (`fx.js`), camera, captions, glTF models (`model.js`) |
 | `kit/nature.js` | leaf-card trees, needle pines, grass tufts, cloud sprites, smoke, bark and ground textures |
 | `kit/interiors.js` | textured sets: office, gold mine, ship deck |

@@ -1,0 +1,45 @@
+# Hindi channel (Small Tales): the rules
+
+**Only for Hindi videos. Never apply a rule from this file to an English video.** Rules for both channels are in `STANDING_ORDERS.md`; read those as well.
+The numbers are the ones these rules had there, because other files refer to them. **New Hindi instructions go here,** numbered H1, H2, … with the date, the user's own words and the video they were said about.
+
+Look, name and about text: `brand/small-tales/README.md`. How to write and time Hindi: `guide/hindi.md`. Horror: `guide/horror.md`. Ideas: `guide/story_bank_himachal.md`.
+
+## 14. Language and script (user, 23 Dec 2026)
+- **Hindi: follow `guide/hindi.md`** (built 23 Dec 2026; used on Milk packet, Manali Part 1 and The Second Lamp).
+- **The Hindi script is always given in Devanagari, captions too, in easy everyday Hindi: never Sanskrit or complicated words** (user, 23 Dec 2026; this replaces the earlier Hinglish choice).
+- **The title stays in English** for Hindi Shorts too (user, 23 Dec 2026); only the script and captions are Devanagari.
+- **Indian units in Hindi scripts, never US ones** (user, 23 Dec 2026): लीटर not गैलन, पेट्रोल not गैस (for fuel), किलोमीटर not मील, मीटर not फ़ुट, किलो not पाउंड, डिग्री सेल्सियस. **Convert the number too** (3 लाख US gallons is about 11 लाख लीटर).
+
+## 17. Horror Shorts must sound like horror (user, 24 Dec 2026)
+Continuous horror music from first frame to last, an audible heartbeat that speeds up, screams, gasps, panicked breathing, a body falling when someone faints, a hit on every scare. Use recorded sounds, not code-made ones. The voice stays clear.
+
+## 18. Hindi Shorts look Indian (user, 24 Dec 2026)
+Hairstyles, clothes (kurta, dhoti, saree, gamchha, turban), skin tones and props must read as Indian at a glance.
+
+## 19. Indian horror keeps the Milk packet v3 look (user, 24 Dec 2026)
+"Mind blowing... the Indian feel is coming... for the horror films Indian, please lock this type of style." Every Indian horror film starts from `videos/milk-packet/`:
+rangoli, door garland and tulsi at the house, old painted walls, rusty lock and webs, newspapers on the ground, the milkman-style people (turban, kurta, towel, tilak),
+side-parted hair, cool blue night against warm door light, jointed legs, recorded horror sound (§17). New places and people are built to this level of detail.
+
+**Changed on 25 Dec 2026 by Standing Order 25** (new setting and new people for every Short). For **The Second Lamp**: a village setting, and these techniques:
+displacement mapping, fractal trees, procedural textures, ambient occlusion, particle systems, emissive plus bloom. This changes how Standing Order 19 is used: keep the quality and the Indian feel, not the same sets or people.
+
+## 21. Shorts need a fast voice (user, 24 Dec 2026)
+"The audio is very slow, suitable for long videos. For our Short we need audio that is fast, so that we can cover most under 60 seconds." (Milk packet: 271 syllables in 58.6 s, 4.6 a second.)
+Before the full voice take, say this and ask for a fast read: generator speed 1.1-1.2 and a "fast, urgent" style line (proposed target about 5.5 syllables a second; the user has not set a number).
+Let the user hear a short sample and approve the pace before recording it all. Get the speed from the voice generator, never by stretching a finished take (SKILL.md: 1.19x sounded robotic).
+
+## 22. Horror series: every part ends on a cliffhanger and asks for the next one (user, 24 Dec 2026)
+Long stories are told in parts. The last line of each part asks the viewer to follow for the next part and to comment. This replaces "no part 2" and the seamless-loop ending in `guide/horror.md` for series only.
+First series: Indian states, starting with Himachal. Plan the whole story before writing Part 1, so every cliffhanger is paid off.
+
+## 23. Horror captions change colour with the situation (user, 24 Dec 2026)
+"I want to use the horror captions in red or some color and use the color during different situation for making fear feel." Plan per state: `videos/manali-tent-1/caption_plan.md` (approved and built 24 Dec 2026: `captions.js` in that folder, `drawStyled` in `kit/caption.js`). Other Shorts keep white captions.
+
+## 20. The 3D fall: the reminder is done (user, 24 Dec 2026)
+Standing Order 20 itself is for both channels. The user (24 Dec 2026): "from the next horror video remind me this rule, we will build then, not now."
+**Done:** people lying down were built on 24 Dec 2026 (`videos/manali-tent-1/people3d.js`), and a fall in real 3D was built for the faint in The Second Lamp (`solid()` in `videos/second-lamp/scene.js`, 26 Dec 2026). The user called the rest of that film perfect and did not single the fall out. Reuse it; nothing is waiting to be built.
+
+## New Hindi rules (H1, H2, …)
+None yet.
