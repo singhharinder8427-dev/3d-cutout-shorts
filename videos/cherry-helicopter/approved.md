@@ -14,3 +14,4 @@
 - 26 Dec 2026: preview sent (540x960). While the full version rendered the user asked for sound effects and a final file that is not heavy, "just enough so it looks good on YouTube". Effects made in code (`sound.py` -> `audio.json`, 86 cues, no recordings, so no licence question), no music: `mix.py --no-music`. A music track is prepared in `audio.json`, not used unless asked.
 - 26 Dec 2026: final film delivered: `final/why-farmers-blow-dry-their-cherries.mp4`, 1080x1920, 30 fps, 74.5 s, 8.3 Mbit/s, 77 MB, -14 LUFS. Full render took 65 minutes on the cloud (15 parts of 5 s, 4 workers).
 - 26 Dec 2026: verdict "Finished as it is". Change nothing.
+- 26 Dec 2026, final verdict: "brilliant", "rest is perfect"; one flaw, the helicopter and its wind are too quiet on arrival (Standing Order 28 for the next films). **Project closed: do not re-render.**

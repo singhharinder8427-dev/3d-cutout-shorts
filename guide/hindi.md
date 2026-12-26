@@ -1,6 +1,6 @@
 # Hindi Shorts
 
-For the Hindi channel, **Small Tales** (`brand/small-tales/`). Everything about the picture (worlds, characters, camera, QA, render, sound)
+For the Hindi channel, **Small Tales** (`brand/small-tales/`). The user's Hindi-only instructions are in `channels/hindi/RULES.md`: read them first. Everything about the picture (worlds, characters, camera, QA, render, sound)
 is the same as for English. Only the words differ.
 **Horror stories:** follow `guide/horror.md` (its own shape, rules and script check) instead of the explainer beats and titles below.
 

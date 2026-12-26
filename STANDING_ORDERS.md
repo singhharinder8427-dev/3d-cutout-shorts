@@ -2,6 +2,8 @@
 
 These come from the user after the Ghost Army Short. The user will not repeat them. Follow every one of them on every video.
 
+**This file holds the rules for both channels.** Rules for one channel only are in `channels/hindi/RULES.md` (Small Tales) and `channels/english/RULES.md` (Story Not Heard). Read the one for the video you are making and never mix them (§29).
+
 ## 1. Never render without the user's consent
 - Do not render a single frame, still, board, clip or video unless the user has said so in this conversation for this step.
 - Writing code, planning and reading files need no consent; any `render.mjs` / `render-sw.mjs` run does.
@@ -99,7 +101,7 @@ The user noticed: feet not touching the ground, a pendulum-like swinging of the 
 
 ## 6. Keep raising the quality
 Every upcoming video must be better than the last so it stays engaging and grows subscribers. After each Short, add a dated
-note to `DIRECTOR_NOTES.md`: what the user praised (keep it), what they flagged (rule it), and one thing to push next time.
+note to its channel's `NOTES.md` (§29): what the user praised (keep it), what they flagged (rule it), and one thing to push next time.
 
 ## 7. Ask where to render: cloud or PC (user, 20 Dec 2026)
 At the render step (after the user approves the board at STOP 4, before any `--video` render), always ask the user one question:
@@ -118,7 +120,6 @@ The first ~4 seconds of the last two Shorts felt static. The hook must be strong
 Before any planning, idea search, script, storyboard, build, animation or render, in every chat, read `START_HERE.md` and every
 file it lists, in full, so you know what was done last time, the latest instructions and the mistakes not to repeat. Start
 your first reply with its three lines (last Short, latest rules, won't repeat). After every Short, update `START_HERE.md`.
-
 
 ## 10. QA by arithmetic, and lock what passes (user, 20 Dec 2026)
 Looking and fixing by eye missed things (a camera "whip" that was really a 450 m/s teleport, a horse hoof 9 cm under the ground, a camera
@@ -171,10 +172,7 @@ The user: "before making any video you need to ask me hindi one or english one".
 - Skip the question only when the user already named the language for this video in this conversation.
 - The channels: Hindi is for **Small Tales** (`brand/small-tales/`), English for **Story Not Heard** (`brand/`). If a video seems to belong elsewhere, ask.
 - Write the answer in the Short's `approved.md`; script, title, voice, captions, signs and publish notes all follow it.
-- **Hindi: follow `guide/hindi.md`** (built 23 Dec 2026). It has not yet been used on a real Short.
-- **The Hindi script is always given in Devanagari, captions too, in easy everyday Hindi: never Sanskrit or complicated words** (user, 23 Dec 2026; this replaces the earlier Hinglish choice).
-- **The title stays in English** for Hindi Shorts too (user, 23 Dec 2026); only the script and captions are Devanagari.
-- **Indian units in Hindi scripts, never US ones** (user, 23 Dec 2026): लीटर not गैलन, पेट्रोल not गैस (for fuel), किलोमीटर not मील, मीटर not फ़ुट, किलो not पाउंड, डिग्री सेल्सियस. **Convert the number too** (3 लाख US gallons is about 11 लाख लीटर).
+- Hindi: script, captions, title and units follow `channels/hindi/RULES.md`. English: `channels/english/RULES.md` (Standing Order 29).
 
 ## 15. Hands: the character's own design, and always seen (user, 23 Dec 2026)
 "Keep in mind what is the design of hands of our character. Sometimes you build the hand and then make it invisible: don't do this."
@@ -187,40 +185,34 @@ The user: "before making any video you need to ask me hindi one or english one".
 "Stop making them glide: we need to feel they are walking, running." Anyone who changes place in the picture moves on jointed legs: each foot stays planted on the ground while the body passes over it, the other lifts and swings, about 0.3 s a step walking and 0.2 s running. A footstep sound lands on every plant. Check it in a short moving clip before showing anything.
 
 ## 17. Horror Shorts must sound like horror (user, 24 Dec 2026)
-Continuous horror music from first frame to last, an audible heartbeat that speeds up, screams, gasps, panicked breathing, a body falling when someone faints, a hit on every scare. Use recorded sounds, not code-made ones. The voice stays clear.
+**Hindi channel only:** the full rule is in `channels/hindi/RULES.md` (same number). It does not apply to English videos.
 
 ## 18. Hindi Shorts look Indian (user, 24 Dec 2026)
-Hairstyles, clothes (kurta, dhoti, saree, gamchha, turban), skin tones and props must read as Indian at a glance.
+**Hindi channel only:** the full rule is in `channels/hindi/RULES.md` (same number). It does not apply to English videos.
 
 ## 19. Indian horror keeps the Milk packet v3 look (user, 24 Dec 2026)
-"Mind blowing... the Indian feel is coming... for the horror films Indian, please lock this type of style." Every Indian horror film starts from `videos/milk-packet/`:
-rangoli, door garland and tulsi at the house, old painted walls, rusty lock and webs, newspapers on the ground, the milkman-style people (turban, kurta, towel, tilak),
-side-parted hair, cool blue night against warm door light, jointed legs, recorded horror sound (§17). New places and people are built to this level of detail.
+**Hindi channel only:** the full rule is in `channels/hindi/RULES.md` (same number). It does not apply to English videos.
 
 ## 20. No flat card where the flatness would show (user, 24 Dec 2026)
 "We need to make our character little 3D when they fall down, so it doesn't look 2D: only on the occasions when we are going to get exposed for the 2D look."
 Falling, fainting, lying down, spinning, or a camera that sees a person from the side, above or below: the person must have real depth there (a rounded head and body with the same
 face, hair and clothes), and the change from card to solid must not be visible. Facing shots stay as they are. Test with a short moving clip.
-**Built 24 Dec 2026 for people lying down (`videos/manali-tent-1/people3d.js`); a fall itself is still to do. (user, 24 Dec 2026): "from the next horror video remind me this rule, we will build then, not now."** At the start of the next horror video, remind the user of this rule and build it then.
+Where it stands: `videos/manali-tent-1/people3d.js` (lying down) and the faint in `videos/second-lamp/scene.js`. The reminder the user asked for at the next horror video is in `channels/hindi/RULES.md`.
 
 ## 21. Shorts need a fast voice (user, 24 Dec 2026)
-"The audio is very slow, suitable for long videos. For our Short we need audio that is fast, so that we can cover most under 60 seconds." (Milk packet: 271 syllables in 58.6 s, 4.6 a second.)
-Before the full voice take, say this and ask for a fast read: generator speed 1.1-1.2 and a "fast, urgent" style line (proposed target about 5.5 syllables a second; the user has not set a number).
-Let the user hear a short sample and approve the pace before recording it all. Get the speed from the voice generator, never by stretching a finished take (SKILL.md: 1.19x sounded robotic).
+**Hindi channel only:** the full rule is in `channels/hindi/RULES.md` (same number). It does not apply to English videos.
 
 ## 22. Horror series: every part ends on a cliffhanger and asks for the next one (user, 24 Dec 2026)
-Long stories are told in parts. The last line of each part asks the viewer to follow for the next part and to comment. This replaces "no part 2" and the seamless-loop ending in `guide/horror.md` for series only.
-First series: Indian states, starting with Himachal. Plan the whole story before writing Part 1, so every cliffhanger is paid off.
+**Hindi channel only:** the full rule is in `channels/hindi/RULES.md` (same number). It does not apply to English videos.
 
 ## 23. Horror captions change colour with the situation (user, 24 Dec 2026)
-"I want to use the horror captions in red or some color and use the color during different situation for making fear feel." Plan per state: `videos/manali-tent-1/caption_plan.md` (approved and built 24 Dec 2026: `captions.js` in that folder, `drawStyled` in `kit/caption.js`). Other Shorts keep white captions.
+**Hindi channel only:** the full rule is in `channels/hindi/RULES.md` (same number). It does not apply to English videos.
 
 ## 24. At the start of a chat, offer what to make next (user, 25 Dec 2026)
 Offer the open part of a series, a new Hindi Short or a new English Short (`START_HERE.md` section 2a). After each part of a series, save a `CHECKPOINT.md` in the next part's folder: what viewers know, what is open, what to reuse.
 
 ## 25. New setting and new people for every Short (user, 25 Dec 2026)
-"Don't use the same house and setting again, don't make the same character again, change dress, hairstyle, shoes; make it unique rather than a copy." For **The Second Lamp**: a village setting, and these techniques:
-displacement mapping, fractal trees, procedural textures, ambient occlusion, particle systems, emissive plus bloom. This changes how Standing Order 19 is used: keep the quality and the Indian feel, not the same sets or people.
+"Don't use the same house and setting again, don't make the same character again, change dress, hairstyle, shoes; make it unique rather than a copy."
 
 ## 26. Rooms are lived in, and people really sit (user, 26 Dec 2026)
 - No empty rooms or bare land. Before the first pictures are shown, every place holds the things its people would own. A village
@@ -237,3 +229,34 @@ displacement mapping, fractal trees, procedural textures, ambient occlusion, par
 - **Must pass before any board is shown and before any render:** `node tools/qa.mjs camera videos/<slug>` (under a minute; every full QA run does it too). Limits come from films the user liked: height changes
   direction at most 3 times per 10 s, tilt at most 7, and no steady wobble. A FAIL here means no render.
 - Then watch the half-size draft as **motion** (consecutive frames), not only as separate stills: stills cannot show jitter.
+
+## 28. The loud thing on screen must be heard (user, 26 Dec 2026)
+"When the helicopter arrives and the wind blows I can't hear the helicopter sound and the air; the rest is perfect." (Why Farmers Blow-Dry Their Cherries.)
+- When the sound comes (only when the user asks for it), first name the film's **hero sounds**: the big machine, its wind, a storm, an engine. In that film: the helicopter and its rotor wind.
+- **The arrival is a sound event.** The machine is heard before it is seen, swells as it comes, and is at its loudest when it is over the lens or blows on people, trees and hair. Its wind is a second sound of its own
+  (air gusts, leaves thrashing, hats and cloth flapping), not part of the engine.
+- **Give it room:** place its loudest second in a gap between spoken words; between words let it rise close to the voice, under words let it duck. Do not hide it under a steady duck for the whole scene.
+- **Check it on its own.** In `out/audio/sfx.wav` measure each hero moment. That film's helicopter sat at -31 to -36 dBFS, 15 to 20 dB under the voice: every number passed and the user could not hear it.
+  Start about 8 dB louder, with peaks 6 to 10 dB under the voice in the gaps, then check that speech recognition still reads every word (proposed numbers, not yet judged by the user).
+
+## 29. Two channels, two sets of instructions: never mix them (user, 26 Dec 2026)
+"We are making videos for two separate channels, one is English and one is Hindi ... if I have given some instruction for my Hindi channel for the video, please save them separately, don't mix them with English channel instructions."
+- **Hindi (Small Tales):** `channels/hindi/`. **English (Story Not Heard):** `channels/english/`. In each: `RULES.md` (instructions), `NOTES.md` (feedback, verdicts, YouTube results), `STATUS.md` (last Short, what is running).
+- **Know the channel first.** The video's language names it (Standing Order 14; a Hindi Short's folder has `lang.txt`). Read the shared files and that channel's folder. Do not read the other folder for rules, and never apply its rules.
+- **Save where it was said.** An instruction given while working on a Hindi video goes into `channels/hindi/`, on an English video into `channels/english/`, even when it sounds general. Never copy it into the other folder or into this file by yourself.
+- **This file is for both channels.** Add a rule here only when the user says it is for both. If a new instruction would clearly help the other channel too, ask in one line; until they say yes, it stays with its own channel.
+- **When a channel rule and a rule here disagree,** the channel rule wins for that channel.
+- **Confirmed for both channels** (user, 26 Dec 2026: "Keep for both channels"): rules 15 (hands), 16 (real steps), 20 (3D falls), 25 (new place and people), 26 (furnished rooms, real sitting) and 27 (steady camera), although they were first said on Hindi videos.
+
+## 30. One chat, one video: running chats never read each other (user, 26 Dec 2026)
+"When I start making videos in multiple chats, the running chats read the instructions from one another, which is a point of confusion. We need to prevent this." The user approved these rules ("push this rule now").
+- **One chat makes one video.** Work only in `videos/<your slug>/`. Never open, use, change or report on a video on the "Being made in other chats" list in a channel's `STATUS.md`. Finished videos may be read as examples.
+- **Claim it first.** Once the user has named the video, add one line to that list (title, folder, your branch, date) and push only that line to `main`. If the video is already listed under another branch, ask the user before touching it.
+- **Progress stays private until the video is finished.** Approvals, verdicts on boards, build notes, fixes and instructions go into your video's own folder (`approved.md`, `BUILD.md`). Commit and push them often, to your own branch, not to `main`.
+  Changes to `kit/`, `tools/`, `guide/` and the shared notes wait on your branch too.
+- **Rules are read once, at the start,** from the latest `main`. After that do not fetch, pull or merge `main` until the video is finished, unless the user says "get the latest rules". Then take only the rule files
+  (`STANDING_ORDERS.md` and your channel's `RULES.md`) and tell the user in a line or two what is new.
+- **An instruction belongs to its video first.** Write it, in the user's words, in `approved.md` and follow it at once. When the video is finished, show the user a short numbered list of what they said and ask which to keep for the whole channel
+  (or for both channels). Save only those, in the place Standing Order 29 names. If the user says "this is a rule" or "push this rule" earlier, save that rule to `main` straight away.
+- **Finishing:** when the user calls the video finished, merge the latest `main` into your branch, check shared kit changes, then push to `main`: the video's folder, the kept rules, the feedback in `NOTES.md`, and in `STATUS.md` the line moved from the list to the finished films.
+- **A chat that is not making a video** (rules, branding, results) pushes its change to `main` directly and leaves every running video alone.
