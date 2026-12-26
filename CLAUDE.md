@@ -1,5 +1,8 @@
 # 3D cutout Shorts: the skill lives in this repository
 
+**The Inspector Engine (experimental, this branch only)** sits on top of everything below. If the user says "Inspector Engine" or asks for several Shorts made automatically, read `inspector/README.md` and `inspector/PARENT.md` first.
+If your first message says you are a maker in the Inspector Engine, read `inspector/MAKER.md` first; if it says you are the Inspector, read only `inspector/INSPECT.md` and what it names. In every other chat ignore the folder: the rules below are unchanged.
+
 This repository **is** the `3d-cutout-shorts` skill: the user's permanent copy, used in place of uploading a zip in every chat.
 When the user asks for a 3D cutout Short (or links this repository), work from here.
 

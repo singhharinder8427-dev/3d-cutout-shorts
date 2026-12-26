@@ -4,6 +4,9 @@
 question about a Short, read the instructions below.** No exceptions, every chat, every task, every revision. The point: you
 know what we did last time, what the latest instructions are, and what must not be repeated.
 
+## Inspector Engine (experimental, user, 26 Dec 2026)
+Several Shorts made side by side without stops, each checked by a separate Inspector: `inspector/README.md`. Only when the user asks for it, or when your first message says you belong to it. Its own files say which parts of this page they replace.
+
 ## 0. Which channel? (user, 26 Dec 2026, Standing Order 29)
 There are two channels with **separate instructions. Never mix them.** The language of the video names the channel; if it is not known yet, ask (section 2a).
 
