@@ -22,6 +22,8 @@ c(E(40, 0.02), 'laugh', -17, pitch=285, n=5); f(W(39, 0.1), 'flap', -14); f(W(40
 # ---- 4: three clacks of the board
 for t, g in ((W(44), -14), (W(46), -13), (W(47), -10)): c(t + 0.13, 'clicks', g, n=1); c(t + 0.14, 'thud', g - 5, pitch=210)
 c(E(47, 0.03), 'bell', -19)
+# ---- 15: the column along the wall of years
+bed(W(184), W(193), -19, -16, fi=0.3, fo=0.6)
 # ---- 5: the snail
 c(W(51), 'squelch', -21, dur=0.9); c(W(53, 0.02), 'chew', -13, dur=0.8); c(W(55), 'chew', -16, dur=0.6); c(E(57, 0.02), 'pop', -15); c(W(59), 'gulp', -15); c(W(60), 'chew', -18, dur=1.0); c(W(63), 'creak', -19, dur=0.9)
 # ---- 6-7: the bet; the prize duck; the cap; the jar

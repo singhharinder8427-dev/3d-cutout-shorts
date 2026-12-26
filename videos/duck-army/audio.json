@@ -616,6 +616,26 @@
    "duck": 0.6
   },
   {
+   "file": "out/sfx/flock.wav",
+   "t": 55.88,
+   "gain_db": -19,
+   "from": 57.88,
+   "dur": 2.68,
+   "fade_in": 0.3,
+   "fade_out": 0.6,
+   "duck": 0.62
+  },
+  {
+   "file": "out/sfx/feet.wav",
+   "t": 55.88,
+   "gain_db": -16,
+   "from": 1.88,
+   "dur": 2.68,
+   "fade_in": 0.3,
+   "fade_out": 0.6,
+   "duck": 0.62
+  },
+  {
    "t": 16.4,
    "kind": "squelch",
    "dur": 0.9,
