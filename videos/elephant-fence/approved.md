@@ -9,3 +9,5 @@
 - 26 Dec 2026: the user asked about the pauses and pointed to the strawberry Short: second pass, every pause at most about 0.2 s, voice 71.7 s, film 72.5 s, no speed-up.
 - 26 Dec 2026, STOP 3: the user approved the tightened voice (71.7 s) and storyboard v1. Next: build, numeric QA, picture board (STOP 4), then "cloud or PC?".
 - 26 Dec 2026, during the build: the user: skin colours too dark, too much brown; make some neutral, with variation. Changed to eight lighter, more neutral tones, a different one per person (`cast.js`).
+- 26 Dec 2026: film built. Numeric QA, camera test and draw-order test done; picture board (`board.jpg`) shown at STOP 4. No video rendered. No sound asked for yet.
+- 26 Dec 2026, on the board: the user saw crossed elephant legs in frames 7 to 17. Fixed in `walk.js` (each foot under its own leg), QA assertion added, all beats re-measured. Board rebuilt.

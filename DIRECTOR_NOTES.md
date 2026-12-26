@@ -420,3 +420,4 @@ Engine: `kit/gfx.js`, off by default. Turn on per film with `film({ tech: { pcss
 - The user did not want voice-making instructions and options after approving the script: "don't throw this unnecessary comments over here", follow the repository's workflow.
   Keep replies short: what is done and the one thing needed next. For the voice step, just ask for the audio file.
 - **Skin tones (user, 26 Dec 2026, during the build):** "don't make the skin colour this dark, it is too much of brown, some make neutral, make variation". Give the people in a film clearly different tones, lighter and less orange than you think: the day grade darkens and saturates them.
+- **Elephant legs (user, 26 Dec 2026, on the picture board):** "his legs are looking odd and crossed". Cause: feet planted on the wrong side in the walk code. Fixed, with a QA assertion. Animals get a front and back view check before any board is shown.

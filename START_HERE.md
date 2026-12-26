@@ -41,7 +41,7 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 
 **"Why Ski Towns Fired Cannons at Mountains"** (`videos/avalanche-cannon/`, 26 Dec 2026): the user's own idea and title. Script APPROVED in English (STOP 2). Voice in (79.5 s film); storyboard v1 written, **waiting at STOP 3**. Nothing built.
 
-**New English Short (26 Dec 2026): "Why Elephants Won't Cross This Fence"** (`videos/elephant-fence/`; topic and title from the user, who wants **very realistic elephants**). Script APPROVED (STOP 2). Voice in (71.7 s, film 72.5 s). Voice and storyboard v1 APPROVED (STOP 3). **Being built**; board at STOP 4 next.
+**New English Short (26 Dec 2026): "Why Elephants Won't Cross This Fence"** (`videos/elephant-fence/`; topic and title from the user, who wants **very realistic elephants**). Script APPROVED (STOP 2). Voice in (71.7 s, film 72.5 s). Voice and storyboard v1 APPROVED (STOP 3). Built (18 beats, one shared world, solid elephants). **Picture board shown, waiting at STOP 4** and for "cloud or PC?". Skin tones: light, neutral, varied (user). Read its `BUILD.md`.
 
 **New English Short (user, 26 Dec):** "Why Farmers Feed Their Cows Magnets" (`videos/cow-magnets/`, English). Script APPROVED 26 Dec (STOP 2). Voice in (72 s film). Storyboard v1 APPROVED (STOP 3, test pictures allowed). **Being built**; board at STOP 4 next. The user wants the camera to travel down inside the cow.
 
@@ -202,6 +202,7 @@ Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon
 - **§1–2 Consent and QA:** never render anything without the user's OK; full QA before showing anything.
 
 ## 5. Don't repeat (mistakes already made and flagged)
+- **Crossed animal legs** (Elephant fence, 26 Dec 2026): a walking elephant's feet were planted on the wrong side, so its legs crossed in every scene; the user saw it on the board. Look at every walking animal from the front and the back, and assert in QA that each foot is on its own side.
 - **Adding steps to the workflow** (Elephant fence, 26 Dec 2026): after the script is approved, hand the script over and wait for the user's voice take. No extra tests or renders in between; follow `SKILL.md` in order.
 - **Camera jitter** (The Second Lamp, 26 Dec 2026): an automatic camera placer changed height every 0.7 s. Few landings, placed by hand, one height through a scene. The user noticed it; the checks did not, because motion was judged from still pictures.
 - Empty rooms; a person pushed through a chair instead of sitting on it (The Second Lamp, first board).
