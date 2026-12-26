@@ -6,3 +6,4 @@
 - 26 Dec 2026, STOP 3: the user approved storyboard v1 at 79.5 s, small test pictures included. Next: build, numeric QA, board (STOP 4).
 - 26 Dec 2026: film built (17 beats). Camera test passes (2.1 height turns per 10 s), fastest turn 318 degrees/s, all 17 beats pass `tools/qa.mjs`. Joins, faces and the opening checked in stills; motion not yet watched as video. Board shown at STOP 4, awaiting approval and "cloud or PC?". No sound asked for yet.
   Differs from the storyboard: the plow boss stands beside his plows instead of in a cab; no badge polishing; street lamps go out with the windows; the gate closes with a lever; "remote tower" is small in the background.
+- 26 Dec 2026, STOP 4: the user approved the board and chose the cloud. Half-size draft first, then the full film.
