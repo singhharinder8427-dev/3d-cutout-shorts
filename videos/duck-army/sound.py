@@ -55,7 +55,7 @@ for i in range(11): c(W(200) + 0.154 * i, 'pop', -14 - (i % 2) * 2, pitch=1.0 + 
 c(W(201, 0.1), 'gasp', -19, pitch=300); q(E(205, 0.05), 2, -10, -0.2)
 # ---- 17: grapes; the seaside; four pecks and an innocent face
 c(W(210), 'chime', -17); c(W(213), 'sea', -20, 0.5, dur=3.0); c(W(215), 'gulls', -24, 0.4); f(W(216, 0.05), 'splash', -13); f(W(216, 0.2), 'flap', -13)
-for t in (W(218), W(219), W(220), W(221)): c(t, 'clicks', -9, n=1); c(t + 0.03, 'pop', -14)
+for t in (W(218, 0.02), W(219, 0.02), W(219, 0.22), W(221, 0.06)): c(t, 'clicks', -9, n=1); c(t + 0.03, 'pop', -14)
 c(E(221, 0.02), 'gulp', -9)
 # ---- 18: the gate again; clack; her; glug
 bed(65.6, LEN, -11, -10, fi=0.5, fo=0.02); q(E(221, 0.3), 0, -11, 0.4); q(E(228, 0.03), 3, -11, -0.3); c(EV['click'] + 0.15, 'clicks', -5, n=1); c(EV['click'] + 0.16, 'thud', -12, pitch=210); c(EV['click'] + 0.24, 'bell', -14); q(E(234, 0.02), 5, -10, 0.3); c(EV['eat'], 'glug', -9, n=2); c(W(240, 0.1), 'glug', -12, n=2); c(END + 0.06, 'gulp', -9); q(END + 0.32, 6, -8, -0.1); c(END + 0.7, 'whoosh', -17, dur=0.6)

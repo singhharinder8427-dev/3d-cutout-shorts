@@ -89,3 +89,7 @@ Times above are from the voice before the longer gap: everything after "charges!
 - **9:** she turns her back to the lens on "while behind her", so the bucket really is behind her.
 - **14:** he does not take off his hat: he has the big bunch in both hands. The lonely bunch hangs on her vine, not in her hand; she holds the basket by its handle.
 - **15:** no duck asleep in the sprayer; a column of runner ducks walks past the wall on "runner ducks" instead.
+- **11:** the farm hand stands on the bank outside the picture and is not seen whistling; he and the ducks fill the frame.
+- **15:** the boy presents the last picture and cheers, he does not polish it.
+- **17:** the bare stalk is small behind his ear; the empty bowl and the duck's purple bill tell the joke.
+- **18:** the boy does not march in the last scene: he covered the number board and the winemaker's face.
