@@ -39,7 +39,7 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 
 **New English Short (user, 26 Dec):** "double down" on the frozen fruit style. Seven ideas researched; recommended: **"Why Farmers Blow-Dry Their Cherries"** (`videos/cherry-helicopter/`, script and sources). **Length: like frozen fruit, about 69 s (user, 26 Dec).** Script APPROVED 26 Dec (STOP 2). Voice in (74.5 s film); storyboard v1 APPROVED (STOP 3, test pictures allowed). Board APPROVED (STOP 4, cloud); preview sent; sound effects added on request (`sound.py`, no music). **Verdict (26 Dec): "Finished as it is". Change nothing.** Read its `BUILD.md`. Eleven render techniques asked for by the user (`DIRECTOR_NOTES.md`, `kit/gfx.js`). The user wants final files light: enough for YouTube, not heavy.
 
-**New English Short (26 Dec 2026): "Why Elephants Won't Cross This Fence"** (`videos/elephant-fence/`; topic and title from the user, who wants **very realistic elephants**). Script APPROVED (STOP 2). **Waiting for the user's voice take.** Then word timings and storyboard (STOP 3). No tests before that: the elephant is made in the build.
+**New English Short (26 Dec 2026): "Why Elephants Won't Cross This Fence"** (`videos/elephant-fence/`; topic and title from the user, who wants **very realistic elephants**). Script APPROVED (STOP 2). Voice in (74.2 s, film 75.0 s). **Storyboard v1 waiting at STOP 3.** Nothing built. No extra tests: the elephant is made in the build.
 
 **New English Short (user, 26 Dec):** "Why Farmers Feed Their Cows Magnets" (`videos/cow-magnets/`, English). Script APPROVED 26 Dec (STOP 2). Voice in (72 s film). Storyboard v1 written, **waiting at STOP 3**. Nothing built. The user wants the camera to travel down inside the cow.
 
