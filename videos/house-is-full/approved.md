@@ -7,3 +7,4 @@
 - 26 Dec 2026, STOP 2: the user: "Approve script v3" (script.txt, sha256 a7b395c556b5…). Use it word for word. Title: The House Is Full. Next: the user's voice take, fast read (Hindi rule 21).
 - 26 Dec 2026: voice take received (75.48 s, male voice, all 239 words match the script; the recogniser spelled ज़ोर and बज differently). Over the 70 s limit, so only pauses were shortened: 69.5 s, no speed-up (Hindi rule 21). Levelled to -15.5 LUFS, peak -1.2 dB. `take_original.wav` is untouched.
 - 26 Dec 2026: storyboard v1 written, camera route tested on paper (`route_check.py`). Awaiting approval (STOP 3). Nothing rendered.
+- 26 Dec 2026, STOP 3: the user: "Approve storyboard" (v1, with the caption colours suggested there: white, pale blue for steps and dust, red for the voice inside and "बाहर वाले तुम हो"; and small test pictures of the house and family on the cloud). Full video render still needs its own OK.
