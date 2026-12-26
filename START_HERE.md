@@ -41,6 +41,16 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 
 **"Why Ski Towns Fired Cannons at Mountains"** (`videos/avalanche-cannon/`, 26 Dec 2026): the user's own idea and title. Script APPROVED in English (STOP 2). Voice in (79.5 s film); storyboard v1 written, **waiting at STOP 3**. Nothing built.
 
+**New English Short (26 Dec 2026): "Why Elephants Won't Cross This Fence"** (`videos/elephant-fence/`; topic and title from the user, who wants **very realistic elephants**). Script APPROVED (STOP 2). Voice in (74.2 s, film 75.0 s). **Storyboard v1 waiting at STOP 3.** Nothing built. No extra tests: the elephant is made in the build.
+
+**New English Short (user, 26 Dec):** "Why Farmers Feed Their Cows Magnets" (`videos/cow-magnets/`, English). Script APPROVED 26 Dec (STOP 2). Voice in (72 s film). Storyboard v1 written, **waiting at STOP 3**. Nothing built. The user wants the camera to travel down inside the cow.
+
+**"Why Ski Towns Fired Cannons at Mountains"** (`videos/avalanche-cannon/`, 26 Dec 2026): the user's own idea and title. Script APPROVED in English (STOP 2). **Waiting for the voice**: short sample first, then the full take. Nothing built.
+
+**New English Short (user, 26 Dec):** **"Why Utah Throws Fish Out of Planes"** (`videos/fish-plane/`), from the user's own notes. Facts checked (`sources.md`), script and title APPROVED 26 Dec (STOP 2). **Next: a fast voice sample, then the full take.**
+
+**"Why Farmers Put Glasses on Chickens"** (`videos/chicken-glasses/`, 26 Dec 2026): the user's own idea and title. Script v1 and sources written, **waiting at STOP 2** (script approval and "Hindi or English?"). Nothing built.
+
 **Hindi horror:** "The Second Lamp" is FINISHED (26 Dec 2026, see section 3). Not Manali Part 2 yet (user, 25 Dec): ask what to make next.
 
 **Also from the user (24 Dec): the voice was too slow for a Short. Next time get a fast read and have a sample approved first (Standing Order 21). "Long way to go": keep raising the horror.**
@@ -192,6 +202,7 @@ Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon
 - **§1–2 Consent and QA:** never render anything without the user's OK; full QA before showing anything.
 
 ## 5. Don't repeat (mistakes already made and flagged)
+- **Adding steps to the workflow** (Elephant fence, 26 Dec 2026): after the script is approved, hand the script over and wait for the user's voice take. No extra tests or renders in between; follow `SKILL.md` in order.
 - **Camera jitter** (The Second Lamp, 26 Dec 2026): an automatic camera placer changed height every 0.7 s. Few landings, placed by hand, one height through a scene. The user noticed it; the checks did not, because motion was judged from still pictures.
 - Empty rooms; a person pushed through a chair instead of sitting on it (The Second Lamp, first board).
 - **Trusting passing QA numbers at the joins** (Empty Crossroads): every beat passed while a thumb, broken glass and a car popped in or out. Render the last

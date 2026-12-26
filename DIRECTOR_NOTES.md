@@ -412,3 +412,10 @@ Engine: `kit/gfx.js`, off by default. Turn on per film with `film({ tech: { pcss
 
 ## Cherry helicopter feedback (26 Dec 2026)
 - **The user:** "Finished as it is" (picked from a list of answers). No changes asked for and nothing singled out, so do not read more into it than that.
+
+## Elephant fence Short: keep to the workflow (user, 26 Dec 2026)
+- After approving the script, the user was offered an elephant test and stopped it: "the next step is you give me the script and I record the voice over send it to you ... don't do this silly mistakes". Order: script, the user's voice, storyboard, build. Do not propose extra steps.
+
+## Replies in chat (user, 26 Dec 2026, fish plane Short)
+- The user did not want voice-making instructions and options after approving the script: "don't throw this unnecessary comments over here", follow the repository's workflow.
+  Keep replies short: what is done and the one thing needed next. For the voice step, just ask for the audio file.
