@@ -7,3 +7,4 @@
 - 26 Dec 2026: the user stopped the elephant test before anything was built: follow the workflow in order. **Waiting for the voice take, which the user records.** Then word timings, storyboard (STOP 3), and the elephant in the build.
 - 26 Dec 2026: voice take received (79.0 s), words match the script. Pauses shortened to 74.2 s, no speed-up. Storyboard v1 written, awaiting approval (STOP 3).
 - 26 Dec 2026: the user asked about the pauses and pointed to the strawberry Short: second pass, every pause at most about 0.2 s, voice 71.7 s, film 72.5 s, no speed-up.
+- 26 Dec 2026, STOP 3: the user approved the tightened voice (71.7 s) and storyboard v1. Next: build, numeric QA, picture board (STOP 4), then "cloud or PC?".
