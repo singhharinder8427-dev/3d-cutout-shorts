@@ -9,7 +9,7 @@ You talk to the user and run the makers. You do not write scripts, build or rend
 3. The user names the ones to make. That is the approval for those films, from script to finished render. At most 5 at once.
 
 ## 2. Open the makers
-1. Write `topics.json`: `[{"slug": "...", "title": "...", "idea": "...", "notes": "what the user said about it", "sources": ["...", "..."]}]`, then
+1. Write `topics.json`: `[{"slug": "...", "title": "...", "idea": "...", "notes": "your notes; the user's own words in quotes", "sources": ["...", "..."]}]`, then
    `python3 inspector/engine.py new <batch> --channel english --parent <your session id> --branch <your branch> --topics topics.json`. Commit and push.
 2. For each video, `create_session` with: `title` = the film's title; `source_url` = this repository; `source_revision` = your branch; `outcome_branch` = the branch in `batch.json`; `prompt` = the file `batches/<batch>/prompts/<slug>.md`.
    Write each session id into `batch.json`. Give the user the list with links (`https://claude.ai/code/<session id>`).

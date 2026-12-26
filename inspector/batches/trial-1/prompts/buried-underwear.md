@@ -6,7 +6,7 @@ Read `inspector/MAKER.md` first and follow it: it says what to read next and whi
 - Working title: Why Farmers Bury Their Underwear
 - Channel: english (Story Not Heard); never use the other channel's rules
 - Idea: A farmer buries clean white cotton underwear in his field and the neighbour thinks he has lost his mind. About 60 days later he digs it up: in healthy soil tiny living things have eaten the cotton and mostly the elastic waistband and stitching are left; in poor, lifeless soil it comes out nearly whole.
-- What the user said about it: Picked from five ideas (26 Dec 2026). Told to the user: close to the Frozen fruit hit, a farmer does something that looks crazy and is right. Careful: it is an informal test, not a laboratory one (a Cornell trial called it inconclusive but worth standardizing), so say what it shows, not more. The waistband is left sticking out of the ground so it can be found.
+- Notes from the parent chat (only words in quotes are the user's own): Picked from five ideas (26 Dec 2026). Told to the user: close to the Frozen fruit hit, a farmer does something that looks crazy and is right. Careful: it is an informal test, not a laboratory one (a Cornell trial called it inconclusive but worth standardizing), so say what it shows, not more. The waistband is left sticking out of the ground so it can be found.
 - Sources so far:
 - NPR transcript: https://www.npr.org/transcripts/992846152
 - USDA NRCS Oregon: https://www.nrcs.usda.gov/state-offices/oregon/soil-your-undies-challenge

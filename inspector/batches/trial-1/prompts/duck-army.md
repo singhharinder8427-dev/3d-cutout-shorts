@@ -6,7 +6,7 @@ Read `inspector/MAKER.md` first and follow it: it says what to read next and whi
 - Working title: Why This Vineyard Hires 1,000 Ducks
 - Channel: english (Story Not Heard); never use the other channel's rules
 - Idea: Every morning an army of about 1,000 upright-running Indian runner ducks marches into a South African vineyard (Vergenoegd, near Stellenbosch) to eat the snails that eat the vines, so the farm uses almost no snail poison.
-- What the user said about it: Picked from five ideas (26 Dec 2026). Told to the user: reports of the number run from 500 to 2,000, the newest (AFP, 2026) says about 1,000. Careful: one report says the flock is not the cheapest option, so never claim it saves money. A thousand ducks must walk with real steps and real anatomy (P8), and their marching and quacking is the hero sound (B8, F4).
+- Notes from the parent chat (only words in quotes are the user's own): Picked from five ideas (26 Dec 2026). Told to the user: reports of the number run from 500 to 2,000, the newest (AFP, 2026) says about 1,000. Careful: one report says the flock is not the cheapest option, so never claim it saves money. A thousand ducks must walk with real steps and real anatomy (P8), and their marching and quacking is the hero sound (B8, F4).
 - Sources so far:
 - The Star / AFP, 12 Sep 2026: https://www.thestar.com.my/lifestyle/living/2026/09/12/quacking-down-on-pests-south-african-wine-farm-uses-ducks-for-pest-control
 - NPR 2016: https://www.npr.org/2016/05/07/477037491/for-this-vineyard-its-duck-duck-booze

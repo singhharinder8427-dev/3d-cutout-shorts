@@ -62,7 +62,7 @@ Read `inspector/MAKER.md` first and follow it: it says what to read next and whi
 - Working title: {v["title"]}
 - Channel: {ch} ({"Story Not Heard" if ch == "english" else "Small Tales"}); never use the other channel's rules
 - Idea: {v["idea"]}
-- What the user said about it: {v.get("notes") or "picked it from the list, nothing more"}
+- Notes from the parent chat (only words in quotes are the user's own): {v.get("notes") or "the user picked it from the list, nothing more"}
 - Sources so far:
 {src}
 - Your branch: `{v["branch"]}` (push only there, open no pull request, never push to main)
