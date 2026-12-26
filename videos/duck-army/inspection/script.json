@@ -1,89 +1,84 @@
 {
  "gate": "script",
- "round": 1,
- "passed": false,
- "time": "2026-12-26 20:18 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-26 20:19 UTC",
  "subject": "script.txt",
- "subject_sha": "2176bd14e1bb6ab3e9b5c8a7af3fcf2f932028d934b6441c0b8abecbff1c7c0f",
+ "subject_sha": "872bd9c0a600b82d96bc6915f1d858634e3abde81e3a3338fddeb879e398d8ac",
  "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
  "items": {
   "S1": [
    "pass",
-   "Opened eight of the nine listed sources and read their own text. Line 5: Smithsonian (snails 'love to feast on the buds sprouting off grape vines in spring', picked clean they 'would no longer be able to produce fruits') and NPR ('Those buds are succulent bits of food'). Line 15: estate 1989, Smithsonian 1984, AFP 'around 40 years ago', NPR 'They help us not to use poison on the farm'; 'over 35 years' and 'help keep' say no more than that. Line 17: AFP 'kept away to avoid them being tempted by the fruit', Good News Network 'annual leave during the harvest season ... they would eat the grapes as well'. A thousand ducks: AFP, NPR, estate."
+   "Opened four sources (estate page, Smithsonian, AFP in The Star, Good News Network). Lines 1 and 15: AFP 'Every morning, around 1,000 long-necked ducks', estate 'over 1,000' and 1989, Smithsonian 1984, AFP 'around 40 years ago', so 'over 35 years' is safe. Line 5: Smithsonian on snails and buds (NPR is the second source, not reopened). 'Help fight snails without poison': Smithsonian 'They help us not to use poison on the farm', estate 'without the use of harmful chemical pesticides'. Line 17: AFP 'kept away to avoid them being tempted by the fruit', Good News Network 'they would eat the grapes as well'."
   ],
   "S2": [
    "pass",
-   "Ran script-check on the folder: 13 pass, 0 warn, 0 fail, so no rule needs switching off."
+   "Ran script-check on the folder: 13 pass, 0 warn, 0 fail."
   ],
   "S3": [
    "pass",
-   "All 18 lines give a picture: duck traffic (2), snails climbing out of the bucket (9), a thousand wet heads (12), one lonely bunch (14), ducks on vacation (17). The weakest is the bet in line 6: a handshake, and then the loser marching, which for him is the opening picture again (see S4)."
+   "All 18 lines give a picture. Weakest is line 6, the bet: two outcomes in one sentence, drawable as a handshake with each imagining her or his win. Line 7's jar right after makes the first half visible."
   ],
   "S4": [
-   "fail",
-   "Line 6 does not hold against line 1: the loser 'marches with the ducks', but he already marches them in every morning. Line 7 then threatens dinner, which the bet never mentioned. All other lines follow, and the neighbour is brought in (2) before she speaks (3)."
+   "pass",
+   "Read line by line. The rival is brought in (2) before she speaks (3); the bet (6) gives each side something to lose, line 7 shows what she wants the ducks for, line 14 decides it and line 18 pays it. The bet no longer clashes with line 1: marching is new for her. Line 9 leans on pronouns, noted as small."
   ],
   "S5": [
    "fail",
-   "Compared with all 30 other scripts. Orange sauce, duck traffic, the pond, the vacuum cleaner and worker 1,001 are new. The mockery is not: line 3 'A thousand workers, and not one has hands!' is built like Fish plane's line 3 '10,000 babies, and not one parachute?'."
+   "Searched all other scripts: orange sauce, duck traffic, bet, pond, vacuum cleaner, vacation and worker 1,001 are not used elsewhere (NASA has a rubber duck, a different gag). Line 3 'A thousand workers, and zero hands?' still has the frame of Fish plane line 3 '10,000 babies, and not one parachute?'."
   ],
   "S6": [
    "pass",
-   "No person and no estate is named in the 18 lines, so no real person speaks. Nobody dies: the orange sauce stays a threat and a duck eats it in line 18."
+   "No person or estate is named in the 18 lines, so nobody real speaks. No death: the sauce is only a threat, and a duck eats it in line 18."
   ],
   "S7": [
    "pass",
-   "Line 18 'when they march back to work, worker number 1,001 is the neighbour' runs into line 1 'Every morning, a winemaker marches a thousand ducks'. No 'subscribe'."
+   "Line 18 'when they march back to work' runs into line 1 'Every morning, a winemaker marches a thousand ducks'. No 'subscribe'."
   ],
   "EN-S1": [
    "pass",
-   "Line 15 marks where the truth starts ('a real vineyard near Cape Town'). sources.md names the invented parts: winemaker and neighbour, bet, sauce, bucket, her march, every quote, and the swim in its caveats. The description does not exist yet, so naming them there is still to be checked at the final gate."
+   "Line 15 marks the true part with 'a real vineyard near Cape Town'. sources.md lists the rival, bet, sauce, bucket, her march and all quotes as invented. The description is not written yet, so check it at the final gate."
   ],
   "EN-S2": [
-   "pass",
-   "Counted 240 words, the top of 225-240. That is 69 s at 210 words a minute and 71 to 75 s at the 191-203 of five finished takes (Fish plane, Cherry, Elephant fence, Frozen fruit, Cow magnets), under the 76 s accepted. There is no room for extra words."
+   "fail",
+   "Counted 242 words, two over 225-240. That is 69 s at 210 words a minute and about 72 to 76 s at the 191-203 measured in earlier takes, right at the 76 s ceiling. Elephant fence was accepted at 241."
   ],
   "EN-S3": [
    "pass",
-   "Line 1, 20 words: 'marches a thousand ducks into his vineyard, not to eat his grapes, but to save them'. The odd act is complete after eight words, about 2.5 s."
+   "Line 1, 20 words: 'marches a thousand ducks into his vineyard, not to eat his grapes, but to save them'. The odd act is told in the first ten words."
   ],
   "EN-S4": [
    "pass",
-   "Quoted mockery 3, calm hero 4 (counting beaks), 'You see' stakes 5, sauce gag 7 and 18, both farms tested 8-13, 'You see' fact with a number 15, 'It's like' 16, gag in the last line 18."
+   "Mockery 3, calm hero 4 (counting beaks), stakes 5 and 6, sauce gag 7 and 18, her test 9, his test 10-13, result 14, real fact with 35 years 15, 'It's like' 16, gag in the last line 18."
   ],
   "EN-S5": [
    "pass",
-   "'Why This Vineyard Hires 1,000 Ducks': a Why title, 6 plain words; it says they are hired, not what for."
+   "'Why This Vineyard Hires 1,000 Ducks': a Why title, 6 plain words, does not mention snails."
   ]
  },
  "faults": [
   {
-   "id": "S4",
-   "at": "line 6",
-   "what": "The bet costs him nothing. Line 1 has him marching the ducks in every morning; line 6 makes 'marches with the ducks' the loser's punishment, same verb, about 20 s later. If he loses, he does what he does every day. The real threat, the ducks as dinner, comes in line 7 as a loose joke and is never part of the bet, so the bet adds nothing to the pond scare in line 10. It carries the plot and the last line, and changing it after the voice take means a new take. This user names such gaps (Closet guest: 'the friend laughed out of nowhere'). Marching is a punishment only for her; the orange sauce is what he stands to lose.",
-   "weight": "serious"
+   "id": "EN-S2",
+   "at": "whole script",
+   "what": "242 words, two over the 240 limit and up from 240 in round 1. A slow take could touch 76 s. Two words can go without loss, for example 'like crazy' in line 11.",
+   "weight": "small"
   },
   {
    "id": "S5",
    "at": "line 3",
-   "what": "Same joke frame in the same place as Fish plane: big number, animals as people, 'and not one' plus what they lack ('10,000 babies, and not one parachute?'). 'Howls' is also the mocker's verb in Cherry helicopter, Frozen fruit and Chicken glasses. The 'hands' idea itself is new and pays off in line 9 ('by hand'), so only the frame needs to go.",
+   "what": "The mockery is still a big number, animals as people, then 'and' plus the thing they lack, as in Fish plane line 3. 'Zero' for 'not one' changes the word, not the frame. The idea of hands is new and pays off in line 9.",
    "weight": "small"
   },
   {
-   "at": "lines 9 and 10",
-   "what": "'The bucket' and 'the pond' are spoken as if we had seen them before; both are new. 'Her bucket' and 'a pond' cost no words. Line 9 also has four pronouns (she, hers, her, they) and never says 'snails', so it leans on the last word of line 8.",
+   "at": "line 9",
+   "what": "'She picks hers off by hand, while behind her, they climb out of her bucket' never says 'snails': hers, they and four uses of she/her in one sentence. The picture must show the snails clearly.",
    "weight": "small"
   },
   {
-   "at": "line 15",
-   "what": "'To help keep poison off the farm': nobody in the story uses or mentions poison, so a stranger may hear it as ducks guarding against poison. It never says the poison would be for the snails.",
-   "weight": "small"
-  },
-  {
-   "at": "lines 2 and 6",
-   "what": "She is only 'his neighbour' with a newspaper until the bet, which is the first sign that she grows grapes too. The picture can carry this if her own vines are seen behind her in line 2.",
+   "at": "line 6",
+   "what": "Two ifs in one 20-word sentence, and 'if he does' leans on the first half. It is clear on paper but quick by ear, so the picture must show both prizes: the ducks going to her, then her in the march.",
    "weight": "small"
   }
  ],
- "summary": "The facts are sound against eight opened sources, and the hook, the pond scene and the last line work; one line holds the script back: the bet in line 6 punishes the loser with what the hero already does every morning in line 1. Everything else is small, and the script is already at 240 words, so the repair has to swap words, not add them."
+ "summary": "The serious fault of round 1 is repaired: both sides now have something to lose, and the last line pays the bet. The facts hold in the four sources I opened; what is left is small: two words over length, a mockery still shaped like Fish plane's, and two lines that need clear pictures."
 }

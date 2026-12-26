@@ -9,3 +9,4 @@
 ## For the plan
 - Hero sound: a thousand feet and quacks. Its loudest moment is right after line 12 ("the army charges!"): leave a gap of about a second there when the take is trimmed.
 - The orange sauce appears in line 7 and pays off in the last line. The bet (line 6) is settled only in the last line.
+- From the script inspection (passed, round 2): line 9's picture must show the snails clearly; line 6 must show both prizes (the ducks going to her, her in the march); her own vines are visible from line 2. The description names the rival, the bet, the sauce and the quotes as invented.
