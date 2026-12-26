@@ -11,3 +11,4 @@
 - 25 Dec 2026: the user: "Yes, build the film" (village and characters approved).
 - 26 Dec 2026: first board: house looked empty, father stuck in the chair. Fixed (Standing Order 26).
 - 26 Dec 2026, STOP 4: the user: "Approve picture board". Scenes 1-6 and 8-14 locked (lock.json); scene 7 not locked (father crosses in front of the boy, over the overlap limit). White captions (Standing Order 23). Next: ask cloud or PC (Standing Order 7), render, motion check, then sound. Nothing rendered.
+- 26 Dec 2026: the user: "Render on cloud". Half-size draft first (4 min) showed three motion faults, fixed; full render 19 min on 4 cores (1080x1920, 1566 frames, 40 MB). Checked: no black frames, voice offset 0 ms, loop matches. Sent to the user, awaiting the verdict. Sound not added yet. lock.json predates the motion fixes: unlock and lock again once the picture is approved.
