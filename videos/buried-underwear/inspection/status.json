@@ -14,9 +14,14 @@
    "2026-12-26 20:24 UTC",
    "waiting_voice",
    "script v2 passed the gate, waiting for the voice take"
+  ],
+  [
+   "2026-12-26 20:30 UTC",
+   "voice",
+   "take trimmed to 74.8 s, words timed"
   ]
  ],
- "stage": "waiting_voice",
- "note": "script v2 passed the gate, waiting for the voice take",
- "time": "2026-12-26 20:24 UTC"
+ "stage": "voice",
+ "note": "take trimmed to 74.8 s, words timed",
+ "time": "2026-12-26 20:30 UTC"
 }
