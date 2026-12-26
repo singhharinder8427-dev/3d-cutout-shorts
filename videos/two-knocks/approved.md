@@ -10,3 +10,5 @@
 - 26 Dec 2026, STOP 4: the user: "Approve, render on cloud". Half-size draft first for motion, then the full render.
 - 26 Dec 2026: half-size draft checked frame by frame; fixed: body snapping at each knock, its hand popping in at 43.2 s, you vanishing from the bed at 50 s. All 14 beats pass again. Full render started on the cloud.
 - 26 Dec 2026: full render done on the cloud in about 25 minutes (1080x1920, 1643 frames, 44 MB). Checked: no black frames, no one-frame jumps, voice offset 0 ms, last frame matches frame 0. Beats locked again. Sent to the user, awaiting the verdict. Sound not added yet.
+- 26 Dec 2026: the user: "Add horror sound" (picture approved as sent).
+- 26 Dec 2026: horror sound added: 115 cues, all recordings CC0 (`sfx_sources.md`), picture unchanged. -14.0 LUFS, voice 11.6 dB over the bed, 176 of 177 words read by speech recognition through the mix (one letter, चाल/जाल; it reads right on a shorter clip). Sent as two-knocks_sound.mp4, awaiting the verdict.
