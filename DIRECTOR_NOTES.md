@@ -395,3 +395,10 @@ displacement mapping, fractal trees, procedural textures, ambient occlusion, par
 Engine: `kit/gfx.js`, off by default. Turn on per film with `film({ tech: { pcss: true, ao: true, sunSize: 0.018 } })`; puddles and lakes with `planarMirror` + `waterMaterial` (first used in `videos/cherry-helicopter/world.js`).
 
 - 26 Dec 2026: descriptions for Hindi horror Shorts follow `videos/milk-packet/publish.md`: one Hindi line, one English question, headphones line, hashtags. The user turned down a longer Hindi-only one.
+
+## Cherry helicopter build notes (26 Dec 2026)
+- **One camera curve for the whole film** (`curve()` in `videos/cherry-helicopter/route.js`): shape-preserving, so no join can jump and no move stops at a key. Check it with arithmetic before rendering anything: peak speed, turn rate, lens in the rotor.
+- **`clearLens` deletes anything near the camera path**, per beat: whole trees vanished at joins and left their fruit in the air. Mark such things `userData.dressing` handling in the prop itself and let them melt near the lens instead.
+- **Everything that affects light must be on film time**, the size of the shadow map too: a beat-local shadow radius made a patch of light jump at a join.
+- **People the beat is not about:** `card.extra = true` keeps the framing audit to the ones it is about (`stars` in `scene.js`).
+- **Several builders at once:** three helpers built the machines, the trees and the props from one brief (`BUILD.md`, `base.js`) while the world and scenes were written. It worked because names, sizes and units were fixed first.
