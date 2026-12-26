@@ -16,3 +16,5 @@ Storyboard: `storyboard.md`. Metres; x = east, z = south, y = up. Everything is 
 
 ## Focus lesson (26 Dec 2026)
 `camAt(T)` returns `[x, y, z, yaw, pitch, fov]` with no T in front (the keys in `CK` do have it). A focus helper that reads it one place off gives plausible but wrong distances: everyone goes slightly soft. Print focus against the real depth of the named person at a few times before the first render, and look at the stills large: small sheets hide soft faces.
+
+**Locks:** lock all beats in one command on the real folder. Locking in separate groups draws the frames in another order; the gunner shot (17.6-18.9 s) then differs by at most 40 of 129,600 pixels and `verify` calls beats broken.
