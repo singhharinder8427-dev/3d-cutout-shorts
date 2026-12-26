@@ -14,4 +14,4 @@ rendering, anything):
 2. `SKILL.md` (repository root): the workflow.
 3. `DIRECTOR_NOTES.md` and `RENDER_PREFERENCES.md`.
 
-Then follow `SKILL.md`. Commit and push every update to `main` (see `CLAUDE.md`).
+Then follow `SKILL.md`. One chat makes one video: push to your own branch while making it and to `main` when it is finished (Standing Order 30, `CLAUDE.md`).

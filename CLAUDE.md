@@ -6,7 +6,8 @@ When the user asks for a 3D cutout Short (or links this repository), work from h
 ## FIRST THING, EVERY CHAT: read `START_HERE.md`
 Before planning, research, scripts, storyboards, building, animation, rendering or answering anything about a Short, read
 `START_HERE.md` and every file it lists, in full. Your first reply starts with the three lines it asks for (last Short, latest
-rules, won't repeat). After every Short, update its channel's `STATUS.md` and push it.
+rules, won't repeat). Then **one chat, one video** (Standing Order 30): never read or use a video another chat
+is making. After every Short, update its channel's `STATUS.md` and push it.
 
 ## Read first, every new Short and every revision
 0. `START_HERE.md`: the last Short, the latest rules, the don't-repeat list.
@@ -18,9 +19,10 @@ rules, won't repeat). After every Short, update its channel's `STATUS.md` and pu
 3. `DIRECTOR_NOTES.md` and `RENDER_PREFERENCES.md`: approved looks, feedback from past Shorts, what to push next.
 
 ## Save every change here
-The repository is the single source of truth. Whenever a rule, note, kit change or a Short's files change, commit and push to
-`main` (no pull request), so the next chat starts from the latest version. New feedback and instructions
-from the user go into the folder of the channel the video is for (`NOTES.md` dated, `RULES.md` for a rule, `STATUS.md` for where a
+The repository is the single source of truth. **While a Short is being made, commit and push to
+your own branch only, and do not pull `main`** (Standing Order 30); its feedback and instructions stay in its own folder. When the user calls
+it finished, or says "push this rule", push to `main` (no pull request), so the next chat starts from the latest version. The feedback and
+instructions the user wants to keep go into the folder of the channel the video is for (`NOTES.md` dated, `RULES.md` for a rule, `STATUS.md` for where a
 Short stands). `STANDING_ORDERS.md` gets a rule only when the user says it is for both channels.
 Never commit render outputs (`videos/*/out/` is ignored; GitHub refuses files over 100 MB).
 

@@ -6,20 +6,18 @@ Only English videos. Update after every English Short. Moved here from `START_HE
 **Story Not Heard**, @storynotheard, "True stories you missed." (was "Blob the Brilliant"). Logo: a blue mystery book wearing headphones on coral.
 The channel has **no mascot: never put a character in the branding.** Files, colours and the about text are in `brand/README.md`. Use this name in publish notes and end cards.
 
-## In progress and open
+## Being made in other chats: do not touch (Standing Order 30)
+Each belongs to the chat that is making it. Do not open its folder, use its notes or report on it, unless the user started this chat for that video. Its progress is in its own folder, not here.
+- Why Ski Towns Fired Cannons at Mountains: `videos/avalanche-cannon/`, listed 26 Dec 2026
+- Why Elephants Won't Cross This Fence: `videos/elephant-fence/`, listed 26 Dec 2026
+- Why Farmers Feed Their Cows Magnets: `videos/cow-magnets/`, listed 26 Dec 2026
+- Why Utah Throws Fish Out of Planes: `videos/fish-plane/`, listed 26 Dec 2026
+- Why Farmers Put Glasses on Chickens: `videos/chicken-glasses/`, listed 26 Dec 2026
+
+## Open points on finished films
 **YouTube, "Why Farmers Freeze Their Own Fruit", first 16 hours (26 Dec):** 25.1K views (typical for the channel: about 1.7K), 79.6% stayed to watch, average view 1:01 of 1:10, 677 likes, 1 share, +13 subscribers. The user: "its mind blowing". Retention graph still to come: ask for it. Details in `NOTES.md` in this folder.
 
 **New English Short (user, 26 Dec):** "double down" on the frozen fruit style. Seven ideas researched; recommended: **"Why Farmers Blow-Dry Their Cherries"** (`videos/cherry-helicopter/`, script and sources). **Length: like frozen fruit, about 69 s (user, 26 Dec).** Script APPROVED 26 Dec (STOP 2). Voice in (74.5 s film); storyboard v1 APPROVED (STOP 3, test pictures allowed). Board APPROVED (STOP 4, cloud); rendered in full (74.5 s, 77 MB) with sound effects and no music (`sound.py`); film in `videos/cherry-helicopter/final/`, title and description in `publish.md`. **Final verdict (26 Dec): "all the details everything was fine brilliant, the sound effects were also on point, I don't feel any flaw in camera motion ... the rest is perfect". One flaw: the helicopter and its wind cannot be heard when it arrives (Standing Order 28). PROJECT CLOSED: do not re-render or change anything.** Read its `BUILD.md`. Eleven render techniques asked for by the user (`DIRECTOR_NOTES.md`, `kit/gfx.js`). The user wants final files light: enough for YouTube, not heavy.
-
-**"Why Ski Towns Fired Cannons at Mountains"** (`videos/avalanche-cannon/`, 26 Dec 2026): the user's own idea and title. Script APPROVED in English (STOP 2). Storyboard approved (79.5 s). Film built, all 17 beats pass QA, board APPROVED (STOP 4, cloud), draft checked, **full render running**. Verdict not given yet. Read its `BUILD.md`.
-
-**New English Short (26 Dec 2026): "Why Elephants Won't Cross This Fence"** (`videos/elephant-fence/`; topic and title from the user, who wants **very realistic elephants**). Script APPROVED (STOP 2). Voice in (71.7 s, film 72.5 s). Voice and storyboard v1 APPROVED (STOP 3). Built (18 beats, one shared world, solid elephants; all 18 locked). The user saw crossed elephant legs on the first board: fixed (`walk.js`, see `BUILD.md`). **Corrected picture board shown, waiting at STOP 4** and for "cloud or PC?". Skin tones: light, neutral, varied (user). Read its `BUILD.md`.
-
-**New English Short (user, 26 Dec):** "Why Farmers Feed Their Cows Magnets" (`videos/cow-magnets/`, English). Script APPROVED 26 Dec (STOP 2). Voice in (72 s film). Storyboard v1 APPROVED (STOP 3). **Built: all 17 beats pass QA and are locked; board shown, waiting at STOP 4** (approval and "cloud or PC?"). Read its `BUILD.md`. The user wants the camera to travel down inside the cow.
-
-**New English Short (user, 26 Dec):** **"Why Utah Throws Fish Out of Planes"** (`videos/fish-plane/`), from the user's own notes. Facts checked (`sources.md`), script and title APPROVED 26 Dec (STOP 2). Voice in (76.1 s film); storyboard v1 APPROVED (STOP 3). Built, all 17 beats pass and locked (`BUILD.md`). Board APPROVED (STOP 4, cloud), motion draft checked and fixed. **Full render running; then check it, send it, ask for the verdict.**
-
-**"Why Farmers Put Glasses on Chickens"** (`videos/chicken-glasses/`, 26 Dec 2026): the user's own idea and title. Script v1 and sources written, **waiting at STOP 2** (script approval and "Hindi or English?"). Nothing built.
 
 **"The Elevator That Fell 75 Floors"** (`videos/elevator-fall/`, 23 Dec 2026): 51.8 s, 13 beats, final video rendered on the cloud; music and effects added on request (`audio.json`). **Verdict not given yet: ask.** See its `approved.md`.
 

@@ -8,6 +8,8 @@ description: Make a vertical animated story Short (1080x1920, 30 fps) where flat
 **FIRST, before anything else in any chat: read [START_HERE.md](START_HERE.md) and every file it lists** (what we did last
 time, the latest instructions, the mistakes not to repeat). Start your first reply with its three lines.
 
+**One chat, one video:** other chats may be making other videos; never read or use theirs, and keep this one's progress and instructions in its own folder on your own branch until it is finished ([Standing Orders §30](STANDING_ORDERS.md)).
+
 **Two channels, separate instructions, never mixed:** Hindi (Small Tales) in `channels/hindi/`, English (Story Not Heard) in `channels/english/`. Read the one this video is for and save new instructions there ([Standing Orders §29](STANDING_ORDERS.md)).
 
 **Read [Standing Orders](STANDING_ORDERS.md) first, before anything else, for every new Short and every revision.** They are the user's

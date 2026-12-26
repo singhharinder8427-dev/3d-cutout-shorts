@@ -247,3 +247,16 @@ Offer the open part of a series, a new Hindi Short or a new English Short (`STAR
 - **This file is for both channels.** Add a rule here only when the user says it is for both. If a new instruction would clearly help the other channel too, ask in one line; until they say yes, it stays with its own channel.
 - **When a channel rule and a rule here disagree,** the channel rule wins for that channel.
 - **Confirmed for both channels** (user, 26 Dec 2026: "Keep for both channels"): rules 15 (hands), 16 (real steps), 20 (3D falls), 25 (new place and people), 26 (furnished rooms, real sitting) and 27 (steady camera), although they were first said on Hindi videos.
+
+## 30. One chat, one video: running chats never read each other (user, 26 Dec 2026)
+"When I start making videos in multiple chats, the running chats read the instructions from one another, which is a point of confusion. We need to prevent this." The user approved these rules ("push this rule now").
+- **One chat makes one video.** Work only in `videos/<your slug>/`. Never open, use, change or report on a video on the "Being made in other chats" list in a channel's `STATUS.md`. Finished videos may be read as examples.
+- **Claim it first.** Once the user has named the video, add one line to that list (title, folder, your branch, date) and push only that line to `main`. If the video is already listed under another branch, ask the user before touching it.
+- **Progress stays private until the video is finished.** Approvals, verdicts on boards, build notes, fixes and instructions go into your video's own folder (`approved.md`, `BUILD.md`). Commit and push them often, to your own branch, not to `main`.
+  Changes to `kit/`, `tools/`, `guide/` and the shared notes wait on your branch too.
+- **Rules are read once, at the start,** from the latest `main`. After that do not fetch, pull or merge `main` until the video is finished, unless the user says "get the latest rules". Then take only the rule files
+  (`STANDING_ORDERS.md` and your channel's `RULES.md`) and tell the user in a line or two what is new.
+- **An instruction belongs to its video first.** Write it, in the user's words, in `approved.md` and follow it at once. When the video is finished, show the user a short numbered list of what they said and ask which to keep for the whole channel
+  (or for both channels). Save only those, in the place Standing Order 29 names. If the user says "this is a rule" or "push this rule" earlier, save that rule to `main` straight away.
+- **Finishing:** when the user calls the video finished, merge the latest `main` into your branch, check shared kit changes, then push to `main`: the video's folder, the kept rules, the feedback in `NOTES.md`, and in `STATUS.md` the line moved from the list to the finished films.
+- **A chat that is not making a video** (rules, branding, results) pushes its change to `main` directly and leaves every running video alone.

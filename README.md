@@ -2,7 +2,7 @@
 
 > **Using this repository:** this is the permanent home of the `3d-cutout-shorts` skill. Start a new chat with Claude, link this
 > repository and ask for a Short ("make a 3D cutout Short about a true story"). Claude reads `STANDING_ORDERS.md`, `SKILL.md`
-> and `DIRECTOR_NOTES.md` from here and pushes every new rule, note and Short back to `main`, so nothing has to be uploaded again.
+> and `DIRECTOR_NOTES.md` from here and pushes finished Shorts and the rules you keep back to `main`, so nothing has to be uploaded again.
 
 Vertical animated story Shorts: flat 2D card characters acting in a bright 3D world built in code, a camera that never
 stops, word-by-word captions and your voice. Rendered with three.js in headless Chrome straight to an mp4. No Blender.

@@ -2,6 +2,10 @@
 
 Only Hindi videos. Update after every Hindi Short. Moved here from `START_HERE.md` on 26 Dec 2026.
 
+## Being made in other chats: do not touch (Standing Order 30)
+Each belongs to the chat that is making it. Do not open its folder, use its notes or report on it, unless the user started this chat for that video. Its progress is in its own folder, not here.
+- None right now.
+
 ## The last Short
 **"The Second Lamp"** (`videos/second-lamp/`, 26 Dec 2026, Hindi horror, Small Tales, 52.2 s): a village house, new people, recorded horror sound. **Verdict: "rest of the video is perfect", one flaw: the camera bobs up and down.
 Never again (Standing Order 27).** Finished: change nothing. Title and description: `publish.md` (short Hindi + English shape, the one the user prefers). Open: whether the Epidemic Sound recordings may be used on YouTube with the

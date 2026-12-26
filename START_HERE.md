@@ -17,13 +17,17 @@ There are two channels with **separate instructions. Never mix them.** The langu
 An instruction the user gives on a Hindi video is saved in `channels/hindi/`, on an English video in `channels/english/`. All other files are shared by both.
 (Until 26 Dec 2026 the status and the feedback were in this file and in `DIRECTOR_NOTES.md`. If your branch still has them there, move your lines into the channel's folder when you merge.)
 
+## 0a. One chat, one video (user, 26 Dec 2026, Standing Order 30)
+Other chats may be making other videos right now. Work only on yours: claim it in the channel's `STATUS.md`, keep its progress and the user's instructions in its own folder on your own branch, and do not pull `main` again until it is finished
+or the user says "get the latest rules". Never use anything from a video on the "Being made in other chats" list.
+
 ## 1. Read, in this order (all of them, in full)
 1. This file (`START_HERE.md`): the channel, the latest shared rules, the don't-repeat list.
 2. `STANDING_ORDERS.md`: the user's standing instructions for both channels (they override everything else, except a rule of the video's own channel).
 3. **The channel's folder:** `RULES.md`, `STATUS.md`, `NOTES.md` in `channels/hindi/` or `channels/english/`. Only the one for this video. Then `DIRECTOR_NOTES.md`: approved looks and build lessons for both.
 4. `RENDER_PREFERENCES.md`: the shadow and face checkpoints.
 5. `SKILL.md`: the workflow and its STOP points; `SCRIPT_GENERATOR.md` when a new script is needed.
-6. The newest Short's folder in `videos/` (named in the channel's `STATUS.md`): its `storyboard.md`, `approved.md` and `scene.js`.
+6. The newest **finished** Short's folder in `videos/` (named in the channel's `STATUS.md`): its `storyboard.md`, `approved.md` and `scene.js`.
 
 ## 2. Prove it in your first reply
 Your first reply in a chat starts with three short lines before anything else:
@@ -40,6 +44,7 @@ When a chat starts without naming a video, ask one question with three choices, 
 The choice also answers "Hindi or English?" (Standing Order 14).
 
 ## 4. The latest rules for both channels (newest first; full text in `STANDING_ORDERS.md`)
+- **30 (26 Dec 2026): one chat, one video.** Running chats never read each other; progress and new instructions stay with the video until it is finished.
 - **29 (26 Dec 2026): two channels, two sets of instructions.** Hindi ones in `channels/hindi/`, English ones in `channels/english/`. Never mix them.
 - **28 (26 Dec 2026): the loud thing on screen must be heard.** A machine's arrival and its wind are sound events: heard first, swelling, loudest over the lens. Passing audio numbers do not prove it.
 - **27 (26 Dec 2026): the camera never bobs up and down.** One smooth continuous shot. `node tools/qa.mjs camera videos/<slug>` must pass before a board is shown and before any render.
@@ -86,6 +91,6 @@ The choice also answers "Hindi or English?" (Standing Order 14).
 - **Half-grey faces and shadows detached from the feet:** keep the approved face lighting and shadow settings.
 
 ## 6. After every Short (keep this file current)
-When a Short is finished or the user gives feedback, save it in **that video's channel folder**: `STATUS.md` (the last Short), `NOTES.md` (the dated feedback), `RULES.md` (a new instruction).
+While a Short is being made, everything stays in its own folder on its own branch (Standing Order 30). When it is finished, ask the user which instructions to keep, then save them in **that video's channel folder**: `STATUS.md` (the last Short), `NOTES.md` (the dated feedback), `RULES.md` (a new instruction).
 Craft mistakes any film could make go in section 5 here, technical build lessons in `DIRECTOR_NOTES.md`; a rule goes into `STANDING_ORDERS.md` only when the user says it is for both channels. Then commit and push
 to `main`. The next agent depends on this file being current.
