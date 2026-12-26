@@ -9,3 +9,4 @@
 - 26 Dec 2026: storyboard v1 written, camera route tested with numbers, awaiting approval (STOP 3). Nothing rendered.
 - 26 Dec 2026, STOP 3: the user: "Approve and build". Approved: the 55.1 s voice, storyboard v1, small test pictures on the cloud while building. The full video render still needs its own OK, after the picture board (STOP 4) and the "cloud or PC?" question.
 - 26 Dec 2026: film built: 15 beats, all pass `tools/qa.mjs`, camera check passes (1.6 height turns per 10 s, limit 3), all 15 locked (lock.json), joins and loop compared frame by frame, motion looked at in stills 0.2 s apart. Picture board `out/picture_board.jpg` (18 key moments) shown, awaiting approval (STOP 4). Changes from storyboard v1 are listed in BUILD.md. No video rendered; no sound yet.
+- 26 Dec 2026, STOP 4: the user: "Approve, render on cloud". Half-size draft first, then the full render on the cloud.
