@@ -7,6 +7,7 @@ Each belongs to the chat that is making it. Do not open its folder, use its note
 - Two Knocks (Mumbai chawl, horror): `videos/two-knocks/`, branch `claude/sweet-mayer-elcjmi`, listed 26 Dec 2026
 - **The House Is Full** (`videos/house-is-full/`, branch `claude/admiring-clarke-x7hv6a`, 26 Dec 2026)
 - The Cradle (horror): `videos/the-cradle/`, branch `claude/upbeat-faraday-hz5o4j`, listed 26 Dec 2026
+- **Grandmother's Plate** (`videos/grandmothers-plate/`, branch `claude/nice-pasteur-ml7ie0`, 26 Dec 2026)
 
 ## The last Short
 **"The Second Lamp"** (`videos/second-lamp/`, 26 Dec 2026, Hindi horror, Small Tales, 52.2 s): a village house, new people, recorded horror sound. **Verdict: "rest of the video is perfect", one flaw: the camera bobs up and down.
