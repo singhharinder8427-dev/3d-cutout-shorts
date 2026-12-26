@@ -48,6 +48,8 @@ Added by Fake toll booth (22 Dec 2026): siren (`rate` wails a second), dialtone 
 Added by Cherry helicopter (26 Dec 2026): heli (`vol`, `spin`: [[s, 0..1]] by distance to the lens and rotor speed), rain, thunder, dogshake, beep (`n`, `gap`), glug. Check a hero sound's level on its own (`out/audio/sfx.wav`):
 the first helicopter passed every number and could not be heard.
 
+Added by Elephant fence (26 Dec 2026): elesteps (`hits`: [[s, 0..1]] by distance to the lens, many footfalls in one cue), bees (`vol`: [[s, 0..1]], `angry` 0..1), trumpet, elerumble, earclap, steelgroan, crickets (`vol`).
+
 ## The music, style "score" (preferred, 22 Dec 2026)
 `"music": {"style": "score", "loop": <film seconds>, "gain_db": -9.5, "chords": [one per bar], "hits": [s], "breaks": [[from, to, level]], "lead": [bar, bar]}`.
 One steady beat, a chord per bar, bar length = loop / bars, so the music joins its own start when the Short loops. Tension decides how much plays. Use `breaks`

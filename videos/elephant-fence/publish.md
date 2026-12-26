@@ -13,6 +13,6 @@ Would you trust bees to guard your dinner? 👇
 
 The farmer, the salesman, his steel fence and the fly swatter are invented; the beehive fence is real. About one elephant in four still got through, and in a drought many hives stand empty.
 Sources: King et al. 2024 (Conservation Science and Practice), University of Oxford, Scientific American. Full table in sources.md.
-Voice: AI generated. Animation: three.js, code-built world.
+Voice: AI generated. Animation: three.js, code-built world. Sound effects made in code.
 
 **Pinned comment:** Steel fence or bee fence: which one would you buy? 🐝

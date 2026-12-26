@@ -311,7 +311,7 @@ def chuckle(p):
     return norm(out)
 def slurp(p):
     d = p.get('dur', 0.5); t = T(d); c = 900 + 1700 * t / d; x = noise(d); y = sum(np.where((t >= a) & (t < a + d / 6), band(x, 700 + 280 * i, 1300 + 380 * i), 0) for i, a in enumerate(np.arange(6) * d / 6)); return norm(y * (0.55 + 0.45 * np.sin(2 * np.pi * 27 * t)) * np.sin(np.pi * t / d) + 0 * c)
-WIDE = ('rain', 'thunder', 'rumble', 'ice_groan', 'turbine', 'cheer', 'jet', 'lava', 'fire', 'sea', 'wave', 'water_rush', 'wind', 'crowd', 'engine', 'rocks', 'timber', 'grind')   # mixed wide: a second take fills the sides
+WIDE = ('bees', 'crickets', 'rain', 'thunder', 'rumble', 'ice_groan', 'turbine', 'cheer', 'jet', 'lava', 'fire', 'sea', 'wave', 'water_rush', 'wind', 'crowd', 'engine', 'rocks', 'timber', 'grind')   # mixed wide: a second take fills the sides
 
 def phone(p):
     """An old telephone bell: two gongs hit 22 times a second by one clapper."""
@@ -408,7 +408,46 @@ def glug(p):
     n = p.get('n', 4); gap = p.get('gap', 0.12); out = np.zeros(int(SR * (n * gap + 0.25)))
     for k in range(n): t = T(0.13); f = 210 + 40 * (k % 2) + 520 * (t / 0.13) ** 2; h = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.045) * np.minimum(1, t / 0.006) + 0.12 * band(noise(0.13), 400, 2500) * np.exp(-t / 0.05); i = int(k * gap * SR); out[i:i + len(h)] += h
     return norm(out)
+# ---- elephants, bees, night (26 Dec 2026, Elephant fence)
+def _vol(p, d):
+    """A loudness curve over the cue: vol = [[seconds, 0..1], ...]."""
+    v = p.get('vol'); return np.ones(len(T(d))) if not v else np.interp(T(d), [q[0] for q in v], [q[1] for q in v])
+def elesteps(p):
+    """Heavy soft footfalls: hits = [[seconds, loudness 0..1], ...]. A deep pad, a knock small speakers can play, and a crunch of dry soil."""
+    d = p.get('dur', 2.0); out = np.zeros(int(SR * (d + 0.6)))
+    for t0, a in p.get('hits', [[0, 1]]):
+        t = T(0.5); f = 58 + 8 * _rng.random(); h = np.sin(2 * np.pi * f * t * (1 - 0.25 * t)) * np.exp(-t / 0.13) + 0.95 * np.sin(2 * np.pi * (3.6 * f) * t * (1 - 0.6 * t)) * np.exp(-t / 0.06) + 1.0 * norm(band(noise(0.5), 180, 1300)) * np.exp(-t / 0.055) + 0.2 * norm(band(noise(0.5), 1500, 5000)) * np.exp(-((t - 0.05) / 0.05) ** 2)
+        i = int(max(0, t0) * SR); j = min(len(out), i + len(h)); out[i:j] += h[: j - i] * a * (0.85 + 0.3 * _rng.random())
+    return norm(out)
+def bees(p):
+    """A cloud of bees: many small buzzes, each drifting in pitch and loudness; vol = how near / how many; angry 0..1 raises and roughens it."""
+    d = p.get('dur', 3.0); t = T(d); n = p.get('n', 26); ang = p.get('angry', 0.5); x = np.zeros(len(t))
+    for k in range(n):
+        f = (195 + 75 * _rng.random()) * (1 + 0.22 * ang) * (1 + 0.05 * (wander(d, 5, -1, 1)) + 0.012 * np.sin(2 * np.pi * (6 + 9 * _rng.random()) * t)); ph = np.cumsum(f) / SR + _rng.random(); saw = 2 * (ph % 1) - 1
+        x += saw * wander(d, 4 + 5 * ang, 0.15, 1.0) ** 1.5
+    return norm(band(x, 170, 3200) * (1 + 0.25 * ang * np.sin(2 * np.pi * 31 * t))) * _vol(p, d) * np.minimum(1, t / 0.05) * np.clip((d - t) / 0.15, 0, 1)
+def trumpet(p):
+    """An elephant's trumpet: a brassy, tearing call that jumps up, holds and falls."""
+    d = p.get('dur', 1.2); t = T(d); u = t / d; f0 = p.get('pitch', 430); f = f0 * (0.72 + 0.55 * np.clip(u / 0.16, 0, 1) ** 0.6 - 0.45 * np.clip((u - 0.62) / 0.38, 0, 1) ** 1.4) * (1 + 0.012 * np.sin(2 * np.pi * 27 * t) + 0.02 * wander(d, 22, -1, 1)); ph = 2 * np.pi * np.cumsum(f) / SR
+    x = sum(np.sin(k * ph + 0.3 * k) / k ** 0.55 for k in range(1, 13)); x = np.tanh(1.6 * norm(x) * (1 + 0.35 * np.sin(2 * np.pi * 63 * t) * np.clip(u * 3, 0, 1)))
+    return norm((x + 0.28 * norm(band(noise(d), 700, 5200)) * wander(d, 40, 0.4, 1)) * np.minimum(1, t / 0.035) * np.clip((1 - u) / 0.28, 0, 1) ** 0.8)
+def elerumble(p):
+    """The low growl elephants talk in, with enough overtones to be heard on a phone."""
+    d = p.get('dur', 1.6); t = T(d); f = p.get('pitch', 31) * (1 + 0.10 * np.sin(np.pi * t / d) + 0.03 * wander(d, 6, -1, 1)); ph = 2 * np.pi * np.cumsum(f) / SR
+    x = sum(np.sin(k * ph) * np.exp(-((k - 5) / 5.0) ** 2) for k in range(1, 16)); return norm((x + 0.5 * norm(band(noise(d), 60, 420)) * (0.5 + 0.5 * np.sin(ph))) * fade(d, 0.18, 0.5))
+def earclap(p): t = T(0.22); return norm(band(noise(0.22), 180, 2600) * np.exp(-t / 0.028) + 0.7 * np.sin(2 * np.pi * 120 * t) * np.exp(-t / 0.04))
+def steelgroan(p):
+    """Steel under a great load: a slow bending moan with ticks of metal."""
+    d = p.get('dur', 1.2); t = T(d); f = 118 + 60 * (t / d) ** 2 + 5 * np.sin(2 * np.pi * 7 * t); ph = 2 * np.pi * np.cumsum(f) / SR; x = sum(np.sin(r * ph) * a for r, a in [(1, 1), (2.76, 0.6), (5.4, 0.35), (8.9, 0.2)]); return norm((x * wander(d, 18, 0.35, 1) + 0.5 * norm(grains(d, 16, 1500, 7000, 0.006))) * fade(d, 0.12, 0.12))
+def crickets(p):
+    """Night: a few crickets, each with its own pitch and rhythm."""
+    d = p.get('dur', 5.0); t = T(d); x = np.zeros(len(t))
+    for k in range(5):
+        f = 3900 + 700 * _rng.random(); r = 1.6 + 1.1 * _rng.random(); q = (t * r + _rng.random()) % 1; x += np.sin(2 * np.pi * f * t) * (q < 0.45) * np.clip(np.sin(2 * np.pi * 31 * t), 0, 1) ** 2 * (0.4 + 0.6 * _rng.random())
+    return norm(band(x, 2500, 7000)) * _vol(p, d) * fade(d, 0.4, 0.4)
+
 SFX = {k: v for k, v in globals().items() if callable(v) and k in (
+    'elesteps', 'bees', 'trumpet', 'elerumble', 'earclap', 'steelgroan', 'crickets',
     'heli', 'rain', 'thunder', 'dogshake', 'beep', 'glug',
     'plastic', 'seal', 'hum', 'tube', 'fan', 'breath', 'dog',
     'sprinkler', 'siren', 'dialtone', 'phone', 'splash', 'water_rush', 'drip', 'squelch', 'whoosh', 'thud', 'impact', 'boom', 'clank', 'wood_scrape', 'creak', 'winch', 'gulp', 'hooves', 'snort',
