@@ -9,9 +9,6 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 ## Being made in other chats: do not touch (Standing Order 30)
 Each belongs to the chat that is making it. Do not open its folder, use its notes or report on it, unless the user started this chat for that video. Its progress is in its own folder, not here.
 - Why Ski Towns Fired Cannons at Mountains: `videos/avalanche-cannon/`, listed 26 Dec 2026
-- Why Elephants Won't Cross This Fence: `videos/elephant-fence/`, listed 26 Dec 2026
-- Why Farmers Feed Their Cows Magnets: `videos/cow-magnets/`, listed 26 Dec 2026
-- Why Utah Throws Fish Out of Planes: `videos/fish-plane/`, listed 26 Dec 2026
 - Why Farmers Put Glasses on Chickens: `videos/chicken-glasses/`, listed 26 Dec 2026
 
 ## Open points on finished films
@@ -22,6 +19,27 @@ Each belongs to the chat that is making it. Do not open its folder, use its note
 **"The Elevator That Fell 75 Floors"** (`videos/elevator-fall/`, 23 Dec 2026): 51.8 s, 13 beats, final video rendered on the cloud; music and effects added on request (`audio.json`). **Verdict not given yet: ask.** See its `approved.md`.
 
 ## The last Short
+**"Why Elephants Won't Cross This Fence"** (`videos/elephant-fence/`, 26 Dec 2026, English, 73 s, 18 beats, 84 sound effects, no music; topic and title from the user, who asked for very realistic elephants). One camera along two Kenyan farms: hives on a wire, a steel fence that folds, the bees, sunrise and honey.
+Film: `final/why-elephants-wont-cross-this-fence.mp4`; title and description: `publish.md`. Rendered on the cloud without motion blur.
+- **The user's verdict (26 Dec 2026):** "Perfect", on the full version with sound effects. **FINISHED: change nothing.** Before that they stopped the first draft: "too much jitter and shakes moreover abnormal blurs".
+- **What was new:** solid elephants with planted feet (`sculpt/`, `elephant.js`, `walk.js`), a camera curve averaged over half a second (`SMOOTH` in `map.js`), steady nearly deep focus, an opt-in calm test (`calm.json`, `node tools/qa.mjs camera`), `--width 720` previews, elephant, bee and night sounds.
+- **What is still soft:** the sound was checked with numbers and speech recognition, not by ear; the wire and small bees shimmer a little.
+
+## The Short before it
+**"Why Farmers Feed Their Cows Magnets"** (`videos/cow-magnets/`, 26 Dec 2026, English, 72 s, 17 beats, music and 83 sound effects; the user's own idea). One camera over an autumn farm and a county fair, with three trips through a cow's mouth into her stomach.
+Rendered on the cloud (76 min after a half-size motion draft, then 16 min for two corrected stretches). Title and description: `publish.md`. Upload file 89 MB, sent in the chat, not in the repository.
+- **The user's verdict (26 Dec 2026):** "Video is finished", on the version with music and sound effects. No changes asked for, nothing singled out. **FINISHED: change nothing.**
+- **What was new:** animals sculpted as one smooth skin with a real mouth and fur (`cow.js`, `sculpt.js`); a throat and a honeycomb stomach the lens flies through; a live X-ray screen; a magnet as a bodyguard; ten farm and body sounds (moo, heartbeat, mower, clang and more).
+- **What is still soft:** two brown skins from before rule E3 (pointed out to the user, no change asked for); the sound was checked with numbers and speech recognition, not by ear.
+
+## The Short before it
+**"Why Utah Throws Fish Out of Planes"** (`videos/fish-plane/`, 26 Dec 2026, English, 76.1 s, 17 beats, 88 sound effects, no music; the user's own idea). One camera over one mountain: a turquoise lake on a high shelf, waterfall, zigzag trail, grass airstrip.
+Rendered on the cloud (60 min, after a half-size motion draft). Title and description: `publish.md`. Upload file 65 MB, sent in the chat, not in the repository.
+- **The user's verdict (26 Dec 2026):** "great perfect i like the colors and the scenes near the pond you make the flowers in the grass and camera movements everything perfect". **FINISHED: change nothing.**
+- **What was new:** a landscape on two levels that all faces the camera; a drawn mule whose steps match the distance walked; a camera that truly rides with a plane or a mule (`DENSE` in `route.js`); 1,100 trout that fall like leaves; a cloud that swallows the lake; a prop plane, a bray and falling fish in the sound library.
+- **What is still soft:** the fish boss's skin is quite brown (made before rule E3); the sound was checked with numbers and speech recognition, not by ear.
+
+## The Short before it
 **"Why Farmers Blow-Dry Their Cherries"** (`videos/cherry-helicopter/`, 26 Dec 2026, English, Story Not Heard, 74.5 s, 17 beats, sound effects, no music). **Verdict: "brilliant", "the rest is perfect"; one flaw:
 the helicopter and its wind cannot be heard as it arrives (Standing Order 28).** Project closed (26 Dec 2026): do not re-render. **Keep this method:** `BUILD.md` in its folder, one camera curve (`route.js`), a motion draft before the full render. Next (user, 26 Dec): a new English Short.
 
