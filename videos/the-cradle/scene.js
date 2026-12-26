@@ -1,4 +1,5 @@
 // "The Cradle" (Hindi, horror, Small Tales): 15 beats on the voice's lines (storyboard.md), one camera curve (route.js) through one round room in Kutch.
+// END = 57.0 (read by tools/render-parts.sh; the value itself lives in time.js)
 import * as THREE from 'three';
 import { blendKeepAlpha, cardTextures, film, onWords, softSprite, World } from 'cutout';
 import { tremble, vignette } from '/kit/horror.js';

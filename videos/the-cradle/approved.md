@@ -14,3 +14,4 @@
 - 26 Dec 2026: storyboard v1 written, camera route tested on paper (`route_check.py`), awaiting approval (STOP 3). Nothing rendered.
 - 26 Dec 2026, STOP 3: the user: "Approve storyboard" (asked together with small test pictures and clips on the cloud while building). The full video render still needs its own OK, after the board and "cloud or PC?".
 - 26 Dec 2026: built; two half-size motion drafts checked and fixed; all 15 beats pass `tools/qa.mjs`, the camera check passes. Picture board and a clip of beat 3 shown to the user (STOP 4), awaiting approval. No full render yet: after approval ask "cloud or PC?". Sound not added (only when the user asks).
+- 26 Dec 2026, STOP 4: the user: "Approve, use the cloud" (picture board and beat 3 clip approved; full render on the cloud).
