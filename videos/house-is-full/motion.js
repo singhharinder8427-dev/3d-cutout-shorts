@@ -12,7 +12,7 @@ export function groundY(x, z) {
 }
 export const SIZE = { you: 0.76, papa: 0.92, mummy: 0.86, sis: 0.6, lord: 0.92, twin: 0.76, n1: 0.94, n2: 0.86, n3: 0.72, n4: 0.62 };
 /** The moment they leave the jeep: all out of the picture. */
-export const OUT = 43.34;
+export const OUT = 43.4;
 // standing spots (tuned by tune.mjs so faces are whole and clear), shared by the moves that end and start there
 export const A = {
   you1: [-0.38, 8.25], sis1: [0.4, 8.2], papa1: [0.74, 8.6], mum1: [-0.92, 8.75], you2: [-0.44, 8.7], you3: [-0.38, 8.1], sis2: [-0.32, 8.53], papa2: [0.58, 8.85],
@@ -45,8 +45,10 @@ export const WHERE = {
     [43.5, 47.0, [A.mum9, [-0.85, 9.3], [-0.5, 6.0], [-0.52, 3.4], [-0.8, 1.9], A.mum10], 'run'], [56.45, 58.4, [A.mum10, [-0.55, 2.0], [-0.3, 4.0], A.mum11], 'run']], put: [[37.6, A.mum8], [OUT, A.mum9]] },
   lord: { at: [-0.02, 9.42], moves: [] },
   twin: { at: A.you4, moves: [] },
-  n1: { at: [0.6, 14.6], moves: [[65.7, 69.35, [[0.6, 14.6], [1.2, 12.4], [1.95, 10.9]]]] }, n2: { at: [1.3, 14.9], moves: [[65.8, 69.45, [[1.3, 14.9], [1.8, 12.6], [2.4, 11.3]]]] },
-  n3: { at: [0.9, 13.6], moves: [[65.7, 69.3, [[0.9, 13.6], [1.3, 11.6], [1.75, 10.0]]]] }, n4: { at: [0.5, 13.2], moves: [[65.7, 69.2, [[0.5, 13.2], [1.0, 11.0], [1.62, 9.5]]]] },
+  n1: { at: [0.5, 14.9], moves: [[65.7, 67.5, [[0.5, 14.9], [0.72, 13.3]]], [68.6, 69.45, [[0.72, 13.3], [1.7, 12.0], [2.3, 11.0]], 'run']] },
+  n2: { at: [1.2, 15.2], moves: [[65.8, 67.6, [[1.2, 15.2], [1.42, 13.4]]], [68.6, 69.45, [[1.42, 13.4], [2.2, 12.4], [2.8, 11.6]], 'run']] },
+  n3: { at: [0.75, 14.2], moves: [[65.7, 67.5, [[0.75, 14.2], [1.14, 12.6]]], [68.6, 69.4, [[1.14, 12.6], [1.7, 11.2], [1.85, 10.1]], 'run']] },
+  n4: { at: [0.3, 13.8], moves: [[65.7, 67.4, [[0.3, 13.8], [0.82, 12.0]]], [68.6, 69.4, [[0.82, 12.0], [1.4, 11.0], [1.8, 9.6]], 'run']] },
 };
 export const replan = (who) => { if (who) delete plans[who]; else for (const k in plans) delete plans[k]; };
 /** Raised by what they stand or sit on (metres above the ground there). */
