@@ -48,7 +48,7 @@ export function hillH(x, z) {
 export const SLIDE = {
   her: { x0: -20.5, x1: -2.4, z0: -52, crown: -45.5, crack: W(146) - 0.02, plates: W(150) - 0.04, go: W(151) - 0.06, reset: END + 0.38, depth: 1.75, tail: -27,
     front: track([[W(151) - 0.06, -42], [W(152), -26.5], [W(154), -16.4], [W(155), -14.75]]), rest: -14.75, lag: () => 0 },
-  his: { x0: 4.4, x1: 21, z0: -52, crown: -46, crack: W(165) + 0.02, plates: W(166) - 0.03, go: W(166) - 0.02, reset: 1e9, depth: 2.95, tail: -24, near: (z) => 1 - 0.36 * sm(-5, -2.8, z),
+  his: { x0: 4.4, x1: 21, z0: -52, crown: -46, crack: W(164) + 0.02, plates: W(165) - 0.04, go: W(166) - 0.02, reset: 1e9, depth: 2.95, tail: -24, near: (z) => 1 - 0.36 * sm(-5, -2.8, z),
     front: track([[W(166) - 0.02, -42], [W(171) + 0.1, -20], [W(174) + 0.05, -10.2], [W(176) - 0.05, -7.6], [W(177), -3.4], [W(178) + 0.1, -1.45]]), rest: -1.45, lag: (x) => 0.055 * (x - 7) },
 };
 export const FIRE = [W(13) - 0.02, W(127) - 0.02, W(141) - 0.02];
