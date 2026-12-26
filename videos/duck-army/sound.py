@@ -28,12 +28,12 @@ bed(W(184), W(193), -19, -16, fi=0.3, fo=0.6)
 c(W(51), 'squelch', -21, dur=0.9); c(W(53, 0.02), 'chew', -13, dur=0.8); c(W(55), 'chew', -16, dur=0.6); c(E(57, 0.02), 'pop', -15); c(W(59), 'gulp', -15); c(W(60), 'chew', -18, dur=1.0); c(W(63), 'creak', -19, dur=0.9)
 # ---- 6-7: the bet; the prize duck; the cap; the jar
 bed(21.0, EV['dinner'], -16, -15, fi=0.5, fo=0.03); c(W(66, -0.04), 'flop', -13); q(W(73, 0.02), 3, -9, 0.1); f(W(73, 0.1), 'flap', -11); c(W(74), 'gasp', -20, pitch=170); q(E(75, 0.05), 1, -11, 0.1); c(EV['cap'] - 0.32, 'whoosh', -18, dur=0.3); c(EV['cap'], 'squeak', -17); f(W(81, 0.15), 'flap', -19)
-c(W(82, 0.12), 'whoosh', -26, dur=0.25); c(W(88), 'chime', -17); c(W(91), 'glug', -15, n=2); f(EV['dinner'] + 0.02, 'chorus', -9, 0.5); c(EV['dinner'] + 0.34, 'flop', -12)
+c(W(82, 0.12), 'whoosh', -27, dur=0.4); c(W(88), 'chime', -17); c(W(91), 'glug', -15, n=2); f(EV['dinner'] + 0.02, 'chorus', -9, 0.5); c(EV['dinner'] + 0.34, 'flop', -12)
 # ---- 8: rain; everybody runs; snails everywhere
 bed(EV['dinner'] + 0.62, W(103), -15, -11, fi=0.1, fo=0.6); c(W(96, 0.1), 'gasp', -17, pitch=280); c(W(97, 0.1), 'whoosh', -17, dur=0.9)
 for i in range(6): c(W(102) + 0.17 * i, 'squelch', -20 - (i % 3), dur=0.3, pan=(-0.5, 0.4, -0.1, 0.6, -0.3, 0.2)[i])
 # ---- 9: pluck, toss, plink; up and over the rim
-for i, t in enumerate((W(106, 0.16), W(108, 0.14), W(110, 0.1), W(114, 0.16))): c(t - 0.1, 'pop', -13); c(t + 0.42, 'pail', -14, pan=-0.3)
+for t, g in ((W(107, 0.08), -0.24), (W(110, 0.14), -0.34), (W(115, -0.02), -0.42)): c(t + g, 'pop', -13); c(t + 0.42, 'pail', -14, pan=-0.3)
 c(E(110, 0.02), 'chuckle', -19, pitch=290); c(W(112), 'squelch', -18, dur=0.7); c(W(115), 'squelch', -16, dur=0.8); c(W(118), 'squelch', -18, dur=0.7)
 # ---- 10: in the lane again; one beak turns; the pond
 c(E(119, 0.0), 'whoosh', -15, dur=0.8); bed(36.2, EV['jump'] - 0.1, -12, -12, fi=0.3, fo=0.2); q(EV['spot'] + 0.16, 5, -7, 0.1); q(EV['spot'] + 0.42, 2, -10, -0.4); q(EV['spot'] + 0.55, 7, -11, 0.4); c(W(125, 0.1), 'chime', -17); f(W(126, 0.05), 'chorus', -11)
@@ -44,7 +44,7 @@ c(E(137, 0.02), 'yell', -16, pitch=175); c(W(135), 'bubbles' if False else 'glug
 # ---- 12: heads up; a silence; the charge
 c(EV['pop'], 'pop', -9); c(EV['pop'] + 0.05, 'wave', -18, dur=0.8); f(EV['pop'] + 0.02, 'chorus', -9); c(W(145, 0.05), 'gulp', -20); f(EV['charge'] - 0.02, 'roar', -20, 0.60, fi=0.04, fo=0.7); f(EV['charge'], 'dive', -19, 0.6, dur=1.9, frm=0.6, fi=0.15, fo=0.7); f(EV['charge'] + 0.1, 'run', -16, 0.6, dur=3.0, fi=0.35, fo=0.9); c(EV['charge'] + 0.5, 'drum_hit', -13)
 # ---- 13: squeeze, stretch, snap
-bed(45.0, 49.4, -14, -13, fi=0.5, fo=0.8); c(W(149, 0.05), 'squeak', -15); c(W(149, 0.5), 'pop', -14); q(W(150, 0.3), 6, -13, -0.3); c(W(153, 0.02), 'slidewhistle', -17); c(EV['snap'], 'clicks', -4, n=1); c(EV['snap'] + 0.02, 'pop', -7); c(EV['snap'] + 0.2, 'gulp', -10); c(EV['snap'] + 0.24, 'clicks', -11, n=1, pan=0.4); c(EV['snap'] + 0.42, 'clicks', -12, n=1, pan=0.5); q(E(160, 0.05), 3, -11, 0.4)
+bed(45.0, 49.4, -14, -13, fi=0.5, fo=0.8); c(W(149, 0.05), 'squeak', -15); c(W(149, 0.5), 'pop', -14); q(W(150, 0.3), 6, -13, -0.3); c(W(153, 0.02), 'slidewhistle', -17); c(EV['snap'], 'clicks', -4, n=1); c(EV['snap'] + 0.02, 'pop', -7); c(EV['snap'] + 0.32, 'gulp', -10); c(EV['snap'] + 0.24, 'clicks', -11, n=1, pan=0.4); c(EV['snap'] + 0.42, 'clicks', -12, n=1, pan=0.5); q(E(160, 0.05), 3, -11, 0.4)
 # ---- 14: growing; the giant bunch; her one bunch and its fly
 c(EV['grow0'], 'creak', -17, dur=1.2); c(EV['grow0'] + 0.1, 'rustle', -14, dur=1.6); c(EV['grow0'] + 0.2, 'riser', -20, dur=1.2); c(W(167), 'laugh', -19, pitch=165, n=4); c(W(170), 'whoosh', -18, dur=0.5); c(W(172), 'bees', -21, 0.4, dur=1.6, n=1, angry=0.2, vol=[[0, 0.3], [0.6, 1], [1.3, 0.8], [1.6, 0]]); c(E(174, 0.0), 'sob', -17, pitch=290)
 # ---- 15: over the farm, the wall, the sprayer
