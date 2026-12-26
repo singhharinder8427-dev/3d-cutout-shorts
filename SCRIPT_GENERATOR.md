@@ -7,7 +7,7 @@ story or characters of any existing video.
 
 ## Step 0a: ask the language
 
-First ask **"Hindi or English?"** and wait for the answer ([Standing Orders §14](STANDING_ORDERS.md)). Then ask the route below; both questions may go in one message. **Horror:** use [guide/horror.md](guide/horror.md) instead of the rest of this file. **Hindi:** also follow [guide/hindi.md](guide/hindi.md) (`lang.txt`, Devanagari `script.txt` in easy everyday words, Hindi beats and timing).
+First ask **"Hindi or English?"** and wait for the answer ([Standing Orders §14](STANDING_ORDERS.md)). Then ask the route below; both questions may go in one message. The answer names the channel: read its rules (`channels/hindi/RULES.md` or `channels/english/RULES.md`) and never use the other's. **Horror:** use [guide/horror.md](guide/horror.md) instead of the rest of this file. **Hindi:** also follow [guide/hindi.md](guide/hindi.md) (`lang.txt`, Devanagari `script.txt` in easy everyday words, Hindi beats and timing).
 
 ## Step 0: ask which route
 

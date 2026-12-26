@@ -1,6 +1,6 @@
 # Horror script generator (Hindi, Small Tales)
 
-Built 23 Dec 2026 from `guide/horror_research.md` and the user's corrections on the closet story. **Not yet proven by one of our uploads.** Read with `guide/hindi.md`.
+Built 23 Dec 2026 from `guide/horror_research.md` and the user's corrections on the closet story. **Not yet proven by one of our uploads.** Read with `guide/hindi.md` and `channels/hindi/RULES.md` (Standing Orders 17, 19, 21, 22 and 23 are written out there).
 
 ## The user's rules
 - **It is happening to the viewer** from the first word. No "YOU" label or name tag on screen. तुम in the narration is fine where it sounds natural (the user's own final take says "पर तुम तो घर पर अकेले रहते हो"). A real place or case is revealed late.

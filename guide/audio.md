@@ -72,6 +72,8 @@ loudness -14 LUFS ±1.5, true peak ≤ -0.9 dBFS, voice over everything else whi
 cue density ≤ 70 per minute, mix length matches the voice. The voice is always the loudest thing: music ducks 55 % under speech.
 
 ## Rules of thumb
+- **Hero sounds first (Standing Order 28):** the machine, its wind or the storm the scene is about must be clearly heard. Build it from its own cues (approach, arrival, wind on people and trees, departure), peak it in a gap between words, and measure it alone in `sfx.wav`.
+  The 13 dB voice margin is an average: a hero moment may come closer between words.
 - Sound supports the picture: at most one hero sound per beat plus ambience; leave the voice's key words free of loud effects (use `duck`).
 - Level guide (Iceland): music 16-20 dB under the voice (at -21 dB it vanished), long beds -15 to -25 dB with `duck`, whooshes on camera whips with `duck`.
 - Check clarity by running speech recognition on the full mix and comparing it with the script.

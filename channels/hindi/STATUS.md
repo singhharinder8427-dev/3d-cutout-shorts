@@ -1,0 +1,34 @@
+# Hindi channel (Small Tales): what is done, what is running
+
+Only Hindi videos. Update after every Hindi Short. Moved here from `START_HERE.md` on 26 Dec 2026.
+
+## Being made in other chats: do not touch (Standing Order 30)
+Each belongs to the chat that is making it. Do not open its folder, use its notes or report on it, unless the user started this chat for that video. Its progress is in its own folder, not here.
+- None right now.
+
+## The last Short
+**"The Second Lamp"** (`videos/second-lamp/`, 26 Dec 2026, Hindi horror, Small Tales, 52.2 s): a village house, new people, recorded horror sound. **Verdict: "rest of the video is perfect", one flaw: the camera bobs up and down.
+Never again (Standing Order 27).** Finished: change nothing. Title and description: `publish.md` (short Hindi + English shape, the one the user prefers). Open: whether the Epidemic Sound recordings may be used on YouTube with the
+user's free Higgsfield plan (the user was told; the same question covers Milk packet and Manali): settle the sound source before the next Short's sound.
+Reuse: `furniture.js`, `village.js`, the seated pose and the 3D faint in `scene.js`. **Do not reuse** its camera (`frames()`).
+
+## The Short before it
+**"The Fifth Name in the Echo", Manali tent Part 1** (`videos/manali-tent-1/`, 24 Dec 2026): 56 s, 14 beats, Hindi horror, first part of a 3-part series for Small Tales. Rendered on the cloud with 93 sound cues.
+- **The user's verdict (25 Dec 2026):** "Great video part one". Finished: change nothing unless asked. The film is in the repository: `final/manali-tent-part-1.mp4`; title and description in `publish.md`.
+- **What was new:** solid people (`people3d.js`), captions that change colour with the fear (`captions.js`), dialogue voices made from the user's own take (`voices.py`), her shadow, fingers and face in one computed tent cloth (`tent.js`), real night with one lantern, near silence before the answer.
+- **What is still soft:** a head touches the picture's edge during a few quick turns; the sound was checked with numbers and speech recognition, not by ear.
+
+## In progress and open
+**"The Second Packet of Milk"** (`videos/milk-packet/`, 23 Dec 2026): the first Hindi Short and the first horror Short (Small Tales). The user's voice take is final; first video (v2) rendered and sent; the user's verdict (24 Dec): needs an Indian look, real walking, and real horror sound. **v3 APPROVED (24 Dec 2026): "mind blowing", the user posts it as it is. Its look is locked for Indian horror (Standing Order 19). Next: give people 3D depth when they fall (Standing Order 20, not built), and a long story told in parts.**
+
+**YouTube, The Second Packet of Milk, first 22 hours (25 Dec):** 14.8K views and climbing, 85% stayed to watch, 0:47 average of 0:59, 108 likes, 0 shares. Retention graph still to come: ask for it. Details in `NOTES.md` in this folder.
+
+**Hindi horror:** "The Second Lamp" is FINISHED (26 Dec 2026, see "The last Short"). Not Manali Part 2 yet (user, 25 Dec): ask what to make next.
+
+**Also from the user (24 Dec): the voice was too slow for a Short. Next time get a fast read and have a sample approved first (Standing Order 21). "Long way to go": keep raising the horror.**
+
+**Hindi horror (23 Dec 2026):** `guide/horror.md` (generator, logic table, script check, `kit/horror.js` acting and look) and `guide/horror_research.md`. The closet story (`videos/closet-guest/`) is parked.
+
+**The 3D fall reminder** (their words, 24 Dec: "from the next horror video remind me this rule, we will build then, not now") **is done:** the next horror video was The Second Lamp, and its faint falls in real 3D. Reuse it (`RULES.md`, 20).
+
+**Manali tent series, Part 2** (Hindi horror): not started. Everything needed is in `videos/manali-tent-2/CHECKPOINT.md`.
