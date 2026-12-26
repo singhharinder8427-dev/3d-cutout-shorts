@@ -77,8 +77,8 @@ function farm(s, names, has = {}) {
   const api = land(w, T_), on = (fn) => { w.onUpdate((t) => fn(T_(t), w)); }, late = (fn) => w.after.push(fn), add = (o) => { sc.add(o); return o; }; w.api = api;
   api.gust = (T) => { const h = heliAt(T); return { x: h.x, z: h.z, k: h.power * (1 - sm(5, 13, h.y)) }; };
   // ---- the camera: one curve, a small hand-held sway, shakes on impacts and under the rotor
-  const shakes = [[W(24) + 0.42, 0.03], [W(24) + 0.6, 0.03], [W(39) + 0.02, 0.012], [W(68) + 0.02, 0.004, 14], [EV.land, 0.07, 6], [W(101), 0.05, 5], [W(210), 0.012]];
-  w.cameraFn = (t, c) => { const T = T_(t), k = camAt(T), h = heliAt(T), near = h.power * (1 - sm(4, 14, Math.hypot(k[0] - h.x, k[1] - h.y, k[2] - h.z))) * (T > W(52) - 0.2 && T < W(70) ? 0 : 1); let sx = 0.007 * near * Math.sin(T * 59), sy = 0.009 * near * Math.sin(T * 71); for (const [t0, a, d = 9] of shakes) if (T > t0) { const e = a * Math.exp(-(T - t0) * d); sy += e * Math.sin((T - t0) * 66); sx += 0.6 * e * Math.sin((T - t0) * 51); }
+  const shakes = [[W(24) + 0.42, 0.014], [W(24) + 0.6, 0.014], [W(39) + 0.02, 0.012], [W(68) + 0.02, 0.004, 14], [EV.land, 0.03, 7], [W(101), 0.015, 7], [W(210), 0.012]];
+  w.cameraFn = (t, c) => { const T = T_(t), k = camAt(T), h = heliAt(T), near = h.power * (1 - sm(4, 14, Math.hypot(k[0] - h.x, k[1] - h.y, k[2] - h.z))) * (T > W(52) - 0.2 && T < W(70) ? 0 : 1); let sx = 0.002 * near * Math.sin(T * 59), sy = 0.002 * near * Math.sin(T * 71); for (const [t0, a, d = 9] of shakes) if (T > t0) { const e = a * Math.exp(-(T - t0) * d); sy += e * Math.sin((T - t0) * 66); sx += 0.6 * e * Math.sin((T - t0) * 51); }
     c.position.set(k[0] + sx, k[1] + sy, k[2]); c.rotation.set(0, 0, 0, 'YXZ'); c.rotation.order = 'YXZ'; c.rotation.y = k[3]; c.rotation.x = k[4]; const q = (f, p) => Math.sin(T * f * 6.283 + p), g = 0.0021; c.rotateX(g * (0.6 * q(0.31, 0.4) + 0.4 * q(0.83, 2.1))); c.rotateY(g * (0.6 * q(0.27, 1.7) + 0.4 * q(0.71, 0.2))); c.fov = k[5]; c.updateProjectionMatrix(); };
   const FT = (T) => { let i = 0; while (i + 1 < FOCUS.length && FOCUS[i + 1][0] <= T) i++; return FOCUS[i][1]; }; w.dof = {}; on((T) => { const f = FT(T); if (f) { const n = FOCUS.findIndex((k) => k[0] > T), p = Math.max(0, (n < 0 ? FOCUS.length : n) - 1), pv = p > 0 ? FOCUS[p - 1][1] : null; w.dof.focus = pv ? lerp(pv, f, sm(FOCUS[p][0], FOCUS[p][0] + 0.25, T)) : f; } else w.dof.focus = undefined; });
   // the shadow map follows what the lens looks at
@@ -86,7 +86,7 @@ function farm(s, names, has = {}) {
   // ---- trees
   const tr = add(orchard({ wind, wet, shed, split, clear: (T) => 2 + 1.6 * sm(42.0, 42.35, T) }, [...TREES, ...PLOT])); late((T) => tr.userData.step(T, w));
   // ---- the helicopter, its pilot, its wind
-  const H = add(helicopter()), U = H.userData; H.rotation.order = 'YXZ'; const wash = add(downwash({ n: 150 })); api.heli = H;
+  const H = add(helicopter()), U = H.userData; H.rotation.order = 'YXZ'; const wash = add(downwash({ n: 150 })); wash.traverse((o) => (o.userData.openings = true)); api.heli = H;
   const seat = (T, c) => { H.updateMatrixWorld(true); c.group.position.copy(H.localToWorld(U.seat.clone())); };
   on((T) => { const h = heliAt(T); H.visible = !(T > 24 && T < W(109) - 0.36) && !(T > W(203) + 1 && T < W(207)); H.position.set(h.x, h.y, h.z); H.rotation.set(h.pitch, Math.PI, h.roll); U.step(T, { speed: h.speed, angle: rotor(T) }); const lm = T > EV.lamp && T < W(155) ? (Math.sin((T - EV.lamp) * 15) > -0.35 ? 1 : 0.06) : 0; U.lamp(lm); U.nav(T, 1); U.lights(Math.max(0.9 * WX.storm(T), T < 1.6 ? 1 - T / 1.6 : 0)); wash.userData.step(T, { at: [h.x, h.z], h: h.y + U.hubY, power: h.power * (T > W(52) && T < W(70) ? 0 : 1), wet: WX.wet(T) }, w); });
   // ---- people
