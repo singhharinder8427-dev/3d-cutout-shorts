@@ -1,4 +1,4 @@
-# Logic: Grandmother's Plate (script v1)
+# Logic: Grandmother's Plate (approved script)
 Clue: line 3
 First scare: line 6
 Twist: line 13
