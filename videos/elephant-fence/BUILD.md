@@ -18,6 +18,7 @@ Storyboard: `storyboard.md`. Everything is a pure function of film time T; metre
   (feet on their own side, planted feet not slipping, top speeds: keep a walk under about 3 m/s and a flight under 5).
   Check a walking animal from the FRONT and the BACK, not only from the side. Word indexes are not seconds: `W(169)` was 0.3 s after `W(166)`, and an elephant crossed 7 m in that time.
 - The herd waits in the bush from nightfall and goes back there (`walkAt(..., keep)`), so no elephant appears or vanishes in the picture.
+- **See-through things need a fixed drawing order** (`renderOrder`): bee wings over a hive's glow were layered by distance, and the order could flip with what had been drawn before (a few pixels; the lock check caught it).
 - Trunk shapes were solved with arithmetic (tip place and direction), not by eye.
 - Hives stand 4 m apart here, 10 m in the study, so one picture shows several.
 - Differences from storyboard v1: the grandmother does not pray in 7 (the farmer watches the giants instead); the swatter is not on her belt later; the old neighbour is not shown hanging a hive at the end.
