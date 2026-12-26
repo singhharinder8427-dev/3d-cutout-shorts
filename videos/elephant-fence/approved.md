@@ -3,3 +3,5 @@
 - 26 Dec 2026: idea, title, 76% figure and sources given by the user; "It needs very realistic elephants."
 - Language: English (user, 26 Dec 2026, next Short is a new English one; title and brief given in English). Story Not Heard.
 - Script v1 (`script.txt`) shown at STOP 2: awaiting approval.
+- 26 Dec 2026, STOP 2: script approved (`script.txt`, 241 words, 18 lines). Use it word for word.
+- 26 Dec 2026: the user stopped the elephant test before anything was built: follow the workflow in order. **Waiting for the voice take, which the user records.** Then word timings, storyboard (STOP 3), and the elephant in the build.
