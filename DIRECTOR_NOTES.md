@@ -376,3 +376,12 @@ displacement mapping, fractal trees, procedural textures, ambient occlusion, par
   chair and rather stucked between the chair". Fixed: `furniture.js`, floor kitchen in `village.js`, a real seated pose. Now Standing Order 26.
 - Learned: people drawn smaller than full size must override `headCenter`/`headRadius`, or `tools/qa.mjs` measures the wrong place
   (it gave false dim-face and cut-head failures).
+
+## Frozen fruit on YouTube, first 16 hours (screenshot from the user, 26 Dec 2026)
+- The user: "these are the results its mind blowing". Said about the results, not about any single thing in the film.
+- Chart runs from 25 Dec 20:58 to 26 Dec 12:57: 25.1K views, 23.4K above the channel's typical (about 1.7K); 257.2 hours watched; 666 likes; +13 subscribers.
+- 79.6% stayed to watch / 20.4% swiped away. 97% from the Shorts feed, 1% other YouTube features, 1% other.
+- 5,107 views in the last 60 minutes, but the minute bars fell to about half towards the end of that hour. Slow for the first hours, then a steep climb: the same shape as the milk Short.
+- **Worked out by us:** about 37 s watched per view of a 69 s film (watch time / views); 2.7% of views liked it (milk Short 0.7%); one new subscriber per about 1,900 views.
+- **Reading (ours, not the user's):** likes are strong, subscribers are the weak number. The milk Short held more people at the start (85.0%). Why, we cannot tell without the retention graph.
+- Retention graph and audience were not ready: ask for both, and match each drop to the line and picture.
