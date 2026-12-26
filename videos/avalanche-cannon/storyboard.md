@@ -18,7 +18,7 @@ to the retired gun → **under a snowy branch** → **to the square**, the hands
 **No hard cuts, fades, flashes or wipes.** Time passes inside the moves: blue dawn → bright day → pink dusk → black storm night → dark dawn → gold morning.
 
 ## Cast (all new, Standing Order 25)
-- **Gunner** (hero, she/her): long black braid, orange ear defenders, purple snowsuit, goggles on her forehead, big fur boots. Never raises her voice.
+- **Gunner** (hero, she/her): big curly black hair, orange ear defenders, purple snowsuit, goggles on her forehead, big fur boots. Never raises her voice.
 - **Loader** (her helper, he/him): a lanky teenager, green bobble hat, scarf to his nose. Scared of the gun every single time.
 - **Plow boss** (mocker, he/him): ginger handlebar moustache, checked cap with ear flaps, mustard coat, always a mug of hot chocolate with a marshmallow.
 - **Mayor:** very short, red sash, tall fur hat, clipboard. **Two plow drivers** who copy whatever the boss does. **Skiers** in pyjamas, one in curlers; **a cook**.
