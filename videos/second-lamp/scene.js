@@ -197,6 +197,7 @@ function build(shot) {
     you.set(y[1], y[2], { noLegs: true, ...(y[3] || {}) }); you.group.position.set(q.x, q.g ? q.g.bob : 0, q.z); you.group.visible = !falling;
     body.visible = falling && !you.group.visible;
     if (T > END - 0.6) { const k = sm(END - 0.6, END, T); you.group.visible = true; body.visible = false; you.set('pointer', 'worried', { noLegs: true }); q.x = lerp(0.55, -0.45, k); q.z = 0.45; q.g = null; you.group.position.set(q.x, 0, q.z); }
+    if (!body.visible) body.position.set(0, -50, 0);      // unused: parked out of the lens's way
     if (body.visible) { const k = clamp((T - FALL0 - 0.2) / (FALL1 - FALL0 - 0.2)); body.position.set(q.x, -0.22 * buckle * (1 - k) + 0.1 * k * k, q.z); body.rotation.set(0, Math.atan2(P[0](T) - q.x, P[2](T) - q.z), 0); body.rotateZ(-1.45 * k * k); body.rotateX(0.12 * buckle); }
     // him: not there before the knock, gone from the chair, then in the doorway
     const h = pick(HIM, T), r = walker('him', T), sitK = seatK(T), sit = sitK > 0.02, seen = T >= W(48) && !(T >= 41.0 && T < 42.6);

@@ -370,3 +370,9 @@ The user approved [The Tree Beside the Road](guide/visual-references/tree-beside
 ### New setting and new people for every Short (user, 25 Dec 2026)
 "Don't use the same house and setting again, don't make the same character again, change dress, hairstyle, shoes; make it unique rather than a copy." For **The Second Lamp**: a village setting, and these techniques:
 displacement mapping, fractal trees, procedural textures, ambient occlusion, particle systems, emissive plus bloom. This changes how Standing Order 19 is used: keep the quality and the Indian feel, not the same sets or people.
+
+## 26 Dec 2026: The Second Lamp, first picture board
+- User: "the house looks empty just a empty land put bed an old tv s kitchen on the floor and the father is not sitting on the
+  chair and rather stucked between the chair". Fixed: `furniture.js`, floor kitchen in `village.js`, a real seated pose. Now Standing Order 26.
+- Learned: people drawn smaller than full size must override `headCenter`/`headRadius`, or `tools/qa.mjs` measures the wrong place
+  (it gave false dim-face and cut-head failures).

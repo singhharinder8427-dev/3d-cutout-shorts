@@ -221,3 +221,10 @@ Offer the open part of a series, a new Hindi Short or a new English Short (`STAR
 ## 25. New setting and new people for every Short (user, 25 Dec 2026)
 "Don't use the same house and setting again, don't make the same character again, change dress, hairstyle, shoes; make it unique rather than a copy." For **The Second Lamp**: a village setting, and these techniques:
 displacement mapping, fractal trees, procedural textures, ambient occlusion, particle systems, emissive plus bloom. This changes how Standing Order 19 is used: keep the quality and the Indian feel, not the same sets or people.
+
+## 26. Rooms are lived in, and people really sit (user, 26 Dec 2026)
+- No empty rooms or bare land. Before the first pictures are shown, every place holds the things its people would own. A village
+  house: a bed, an old TV, the kitchen on the floor (mud chulha, rolling board, dough plate, pots, firewood), a trunk with quilts,
+  a rug, a clock, a calendar, clothes on pegs; outside, a cycle, a hand pump, washing. (`videos/second-lamp/furniture.js`.)
+- A seated person sits ON the seat: hips at seat height, thighs over the front edge, knees bent, feet on the floor, the chair's
+  back behind them. Never a standing card pushed through a chair.
