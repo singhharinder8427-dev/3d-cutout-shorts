@@ -26,7 +26,7 @@ const headF = mir((x, y, z) => {
   j = smin(j, ell(x, jy, jz, [0, -0.084, 0.415], [0.07, 0.034, 0.058]), 0.04); j = smin(j, ell(x, jy, jz, [0, -0.1, 0.22], [0.06, 0.035, 0.16]), 0.05);
   d = smin(d, j, 0.028); d = smin(d, ell(x, y, z, [0, -0.1, 0.02], [0.07, 0.08, 0.11]), 0.06);            // throat latch
   d = smax(d, -ell(x, y, z, [0.106, 0.03, 0.163], [0.03, 0.026, 0.034]), 0.02);                            // eye socket
-  d = smax(d, -ell(x, y, z - 0.1 * (y - 0.012), [0.053, 0.014, 0.508], [0.017, 0.022, 0.026]), 0.012); d = smax(d, -cap(x, y, z, [0.07, 0.002, 0.497], [0.085, 0.012, 0.478], 0.009, 0.004), 0.008);   // nostrils
+  d = smax(d, -ell(x, y, z - 0.1 * (y - 0.012), [0.053, 0.014, 0.508], [0.017, 0.022, 0.026]), 0.012); d = smax(d, -cap(x, y, z, [0.066, 0.004, 0.503], [0.079, 0.012, 0.49], 0.012, 0.008), 0.014);   // nostrils
   d = smax(d, -mouthCut(x, y, z), 0.014); return smax(d, -throat(x, y, z), 0.02);
 });
 // ================================================================ the body (world space of the cow)
@@ -88,7 +88,7 @@ function skin(L, x, y, z) {
     if (L.blaze) { const w = 0.03 + 0.028 * sm(0.1, 0.02, hz) + 0.05 * sm(0.3, 0.42, hz) + 0.006 * Math.sin(hz * 40); if (hy > -0.02) c = mixc(c, L.white, 1 - sm(w - 0.006, w + 0.006, hx)); }
     if (!L.patch) c = mixc(c, L.pale, 0.75 * sm(0.36, 0.4, hz + 0.02 * n) * (1 - sm(0.455, 0.47, hz)));
     const wet = Math.max(sm(0.432, 0.452, hz + 0.4 * Math.max(0, hy - 0.02) + 0.05 * hx) * sm(-0.075, -0.045, hy), 0); c = mixc(c, L.nose, wet); fur *= 1 - wet;
-    const dn = ell(hx, hy, hz, [0.053, 0.014, 0.508], [0.017, 0.022, 0.026]); if (dn < 0.007) { c = mixc(c, C('#241012'), 0.9); fur = 0; }
+    const dn = ell(hx, hy, hz, [0.053, 0.014, 0.508], [0.017, 0.022, 0.026]); if (dn < 0.007) fur = 0;                 // (its dark inside is painted per pixel in coat(): per vertex it looked saw-toothed)
     const cut = mouthCut(hx, hy, hz), th = throat(hx, hy, hz), de = ell(hx, hy, hz, [0.106, 0.03, 0.163], [0.03, 0.026, 0.034]);
     if (de < 0.014) { c = mixc(c, C('#20120e'), 1 - sm(0.004, 0.014, de)); fur *= sm(0.004, 0.02, de); }
     if (cut < 0.016) { const k = 1 - sm(0.004, 0.016, cut); c = mixc(c, L.patch ? C('#c98a86') : C('#6a4038'), 0.9 * k); fur *= 1 - k; }      // lips
@@ -125,7 +125,7 @@ function coat(U, k = 0, n = 0, len = 0.011) {
       float dist = length(vViewPosition), fine = 1.0 - smoothstep(1.2, 5.0, dist);
       vec3 q = vec3(vR.x * 330.0, (vR.y * 0.8 - vR.z * 0.55) * 330.0, (vR.y * 0.55 + vR.z * 0.8) * 60.0); float st = n3(q), cl = n3(vR * vec3(60.0, 60.0, 26.0));
       if (uHole > 0.5 && vR.y > 1.1 && vR.z < 0.9) discard;      // the lens is in the mouth: nothing of the back may stand in the throat
-      ${k ? `if (vF < 0.08 || st * 0.8 + cl * 0.25 < ${(0.3 + 0.52 * (k / n)).toFixed(3)}) discard; diffuseColor.rgb *= ${(0.66 + 0.42 * (k / n)).toFixed(3)} * (0.86 + 0.26 * cl);` : 'if (uHole > 0.5 && vF < -0.4 && vR.z < 1.19) discard; diffuseColor.rgb *= mix(1.0, (0.7 + 0.34 * st) * (0.86 + 0.26 * cl), vF * mix(0.35, 1.0, fine)); if (vF < 0.3) diffuseColor.rgb *= 0.9 + 0.2 * n3(vR * 420.0);'}`)
+      ${k ? `if (vF < 0.08 || st * 0.8 + cl * 0.25 < ${(0.3 + 0.52 * (k / n)).toFixed(3)}) discard; diffuseColor.rgb *= ${(0.66 + 0.42 * (k / n)).toFixed(3)} * (0.86 + 0.26 * cl);` : 'if (uHole > 0.5 && vF < -0.4 && vR.z < 1.19) discard; diffuseColor.rgb *= mix(1.0, (0.7 + 0.34 * st) * (0.86 + 0.26 * cl), vF * mix(0.35, 1.0, fine)); if (vF < 0.3) diffuseColor.rgb *= 0.9 + 0.2 * n3(vR * 420.0); if (vR.z > 1.5 && vR.y > 1.35) { vec3 np = (vec3(abs(vR.x), vR.y - HBY, vR.z - HBZ) / HSZ - vec3(0.053, 0.014, 0.508)) / vec3(0.017, 0.022, 0.026), nq = np / vec3(0.017, 0.022, 0.026); float nk = length(np), nd = nk * (nk - 1.0) / max(length(nq), 1e-5); diffuseColor.rgb = mix(diffuseColor.rgb, NOSTRIL, 0.92 * (1.0 - smoothstep(0.0025, 0.0075, nd))); }'.replace(/HBY/, HB[1].toFixed(4)).replace(/HBZ/, HB[2].toFixed(4)).replace(/HSZ/, HS.toFixed(4)).replace(/NOSTRIL/, `vec3(${C('#241012').map((v) => v.toFixed(5)).join(', ')})`)}`)
       .replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\n totalEmissiveRadiance += diffuseColor.rgb * vec3(0.62, 0.44, 0.44) * smoothstep(-0.3, -0.9, vF);')
       .replace('#include <roughnessmap_fragment>', '#include <roughnessmap_fragment>\n roughnessFactor = mix(0.34, 0.78, smoothstep(0.0, 0.4, vF));');
   }; m.customProgramCacheKey = () => `cow${k}/${n}/${len}`; return m;
