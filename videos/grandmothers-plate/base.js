@@ -26,3 +26,10 @@ export const HOURS = [
   { grade: 'exterior', bg: '#f3cf9c', sky: ['#7fb2e2', '#ffdca4'], sun: '#ffd79a', sunK: 3.6, dir: [0.2, 0.82, 0.55], hemi: ['#bcd4ff', '#8d6a48'], hemiK: 3.1, fog: [14, 60], card: { level: 1.22, tint: '#fff3e0', side: 0.45 } },
   { grade: 'interior', bg: '#e0784a', sky: ['#5a4a92', '#ff9a56'], sun: '#ff9a5a', sunK: 2.6, dir: [-0.42, 0.74, 0.52], hemi: ['#c49ac8', '#8a5236'], hemiK: 2.4, fog: [12, 50], card: { level: 1.24, tint: '#ffe6cf', side: -0.45 } },
 ];
+
+/** The light glides from one hour to the next while the lens passes the dark gap and swings away from the closing gate: [from, to, hour before, hour after]. */
+const GLIDE = [[10.16, 10.86, 1, 2], [15.06, 15.98, 2, 0]], C = (a, k, c) => '#' + new THREE.Color(a).lerp(new THREE.Color(c), k).getHexString();
+export function hourAt(T) {
+  for (const [a, z, p, q] of GLIDE) if (T > a && T < z) { const k = sm(a, z, T), A = HOURS[p], B = HOURS[q], n = (x) => lerp(A[x], B[x], k); return { glide: k, from: A.grade, to: B.grade, bg: C(A.bg, k, B.bg), sky: A.sky.map((c, i) => C(c, k, B.sky[i])), sun: C(A.sun, k, B.sun), sunK: n('sunK'), dir: A.dir.map((v, i) => lerp(v, B.dir[i], k)), hemi: A.hemi.map((c, i) => C(c, k, B.hemi[i])), hemiK: n('hemiK'), fog: A.fog.map((v, i) => lerp(v, B.fog[i], k)) }; }
+  return HOURS[hour(T)];
+}

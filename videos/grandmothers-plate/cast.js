@@ -27,6 +27,7 @@ Object.assign(EXPRESSIONS, {
   jokeA: { eyes: 'arc', brow: [-0.2, 12], mouth: 'laugh', cheeks: true }, jokeM: { eyes: 'arc', brow: [-0.2, 10], mouth: 'grin', cheeks: true }, asleep: { eyes: 'closed', brow: [0, -2], mouth: 'o' }, curious: { eyes: 'oval', brow: [-0.15, 8], browUp: true, mouth: 'smirk' }, peer: { eyes: 'half', brow: [0.1, 0], browUp: true, mouth: 'o' },
 });
 Object.assign(EXTRA.arms, {
+  trayOne: { L: EXTRA.arms.tray.L, omit: 'R' },
   inkR: { L: EXTRA.arms.stand.L, omit: 'R' },
   ink2: { L: EXTRA.arms.stand.L, omit: 'both' },
   ink1: { L: EXTRA.arms.stand.L, omit: 'L' },                                                                                                            // the left arm is a real one reaching to the wall
