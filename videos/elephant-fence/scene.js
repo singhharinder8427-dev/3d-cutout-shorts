@@ -38,7 +38,7 @@ function folk(w) {
         if (T < a0 && h > 0) { x = lerp(x, BARROW[0], h); z = lerp(z, BARROW[1], h); y += (1.0 - HIPY) * Math.sin((h * Math.PI) / 2); }
         if (T >= b0 && q < 1) { x = lerp(CHAIR[0], x, q); z = lerp(CHAIR[1], z, q); y += (0.13 - HIPY) * (1 - q) + 0.22 * Math.sin(Math.PI * q); }
       }
-      if (name === 'salesman' && within(T, [W(204), W(215) + 0.1])) y += 0.29; if (name === 'salesman' && within(T, [W(118) - 0.1, W(119) + 0.13])) { const q = sm(W(118) - 0.1, W(119) + 0.05, T); x = lerp(x, BARROW[0] + 0.02, q); z = lerp(z, BARROW[1] - 0.52, sm(0, 0.5, q)); c.group.scale.setScalar(lerp(1, 0.38, q)); } else if (name === 'salesman') c.group.scale.setScalar(1);
+      if (name === 'salesman' && within(T, [W(204), W(215) + 0.36])) { const q = clamp01((T - W(215) - 0.1) / 0.26); y += 0.29 * (1 - q * q) + 0.1 * Math.sin(Math.PI * q); } if (name === 'salesman' && within(T, [W(118) - 0.1, W(119) + 0.13])) { const q = sm(W(118) - 0.1, W(119) + 0.05, T); x = lerp(x, BARROW[0] + 0.02, q); z = lerp(z, BARROW[1] - 0.52, sm(0, 0.5, q)); c.group.scale.setScalar(lerp(1, 0.38, q)); } else if (name === 'salesman') c.group.scale.setScalar(1);
       c.set(pose, cry2(T, expr), c.crying ? { ...marks, tears: 1 + (Math.floor(T * 4) % 3) } : marks); c.motion.lean = lean; c.group.visible = vis; c.group.position.set(x, y, z); c.gait = vis ? g : null; c.ride = vis ? ride : null; c.behind = !!ride || (name === 'farmer' && T > W(214)) || (name === 'gran' && T < W(66)); if (c.contact) c.contact.visible = vis && !ride; if (name === 'gran' && c.proxy) c.proxy.castShadow = T > W(66); lg.visible = vis && (!!g || !!ride);
     });
     // after the cards have turned to the lens: jointed legs for anyone who walks or sits

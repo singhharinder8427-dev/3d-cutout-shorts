@@ -19,7 +19,7 @@ while a < dur - 1e-6:
     if only is not None and a in only and os.path.exists(f): os.remove(f)
     for attempt in range(3):
         if count(f) == want: break
-        try: r = subprocess.run(['node', 'tools/render-sw.mjs', V, '--video', *opt, '--workers', workers, '--from', str(a), '--to', str(b), '--out', f], cwd=root, env=env, capture_output=True, text=True, timeout=2400); print((r.stdout.strip().splitlines() or ['?'])[-1][:150], flush=True)
+        try: r = subprocess.run(['node', 'tools/render-sw.mjs', V, '--video', *opt, '--workers', workers, '--from', str(a), '--to', str(b), '--out', f], cwd=root, env=env, capture_output=True, text=True, timeout=2400); print((r.stdout.strip().splitlines() or ['no output: ' + r.stderr.strip()[-300:]])[-1][:320], flush=True)
         except subprocess.TimeoutExpired: print(f'part {a} timed out, again', flush=True)
     if count(f) != want: sys.exit(f'PART {a} FAILED ({count(f)} of {want} frames)')
     print(f'part {a:g}-{b:g} ok', flush=True); files.append(f); a = b
