@@ -39,7 +39,11 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 
 **New English Short (user, 26 Dec):** "double down" on the frozen fruit style. Seven ideas researched; recommended: **"Why Farmers Blow-Dry Their Cherries"** (`videos/cherry-helicopter/`, script and sources). **Length: like frozen fruit, about 69 s (user, 26 Dec).** Script APPROVED 26 Dec (STOP 2). Voice in (74.5 s film); storyboard v1 APPROVED (STOP 3, test pictures allowed). Board APPROVED (STOP 4, cloud); preview sent; sound effects added on request (`sound.py`, no music). **Verdict (26 Dec): "Finished as it is". Change nothing.** Read its `BUILD.md`. Eleven render techniques asked for by the user (`DIRECTOR_NOTES.md`, `kit/gfx.js`). The user wants final files light: enough for YouTube, not heavy.
 
-**"Why Ski Towns Fired Cannons at Mountains"** (`videos/avalanche-cannon/`, 26 Dec 2026): the user's own idea and title. Script v1 and sources written, **waiting at STOP 2** (script approval and "Hindi or English?"). Nothing built.
+**New English Short (26 Dec 2026): "Why Elephants Won't Cross This Fence"** (`videos/elephant-fence/`; topic and title from the user, who wants **very realistic elephants**). Script v1 and sources written, waiting at STOP 2. Next: approval, voice take, and an elephant test before the storyboard is built.
+
+**"Why Ski Towns Fired Cannons at Mountains"** (`videos/avalanche-cannon/`, 26 Dec 2026): the user's own idea and title. Script APPROVED in English (STOP 2). **Waiting for the voice**: short sample first, then the full take. Nothing built.
+
+**New English Short (user, 26 Dec):** **"Why Utah Throws Fish Out of Planes"** (`videos/fish-plane/`), from the user's own notes. Facts checked (`sources.md`), script v1 written, **awaiting approval (STOP 2)**. Next: a fast voice sample.
 
 **"Why Farmers Put Glasses on Chickens"** (`videos/chicken-glasses/`, 26 Dec 2026): the user's own idea and title. Script v1 and sources written, **waiting at STOP 2** (script approval and "Hindi or English?"). Nothing built.
 
