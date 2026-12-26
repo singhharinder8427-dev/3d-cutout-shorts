@@ -35,6 +35,10 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 
 **YouTube, first 22 hours (25 Dec):** 14.8K views and climbing, 85% stayed to watch, 0:47 average of 0:59, 108 likes, 0 shares. Retention graph still to come: ask for it. Details in `DIRECTOR_NOTES.md`.
 
+**YouTube, "Why Farmers Freeze Their Own Fruit", first 16 hours (26 Dec):** 25.1K views (typical for the channel: about 1.7K), 79.6% stayed to watch, average view 1:01 of 1:10, 677 likes, 1 share, +13 subscribers. The user: "its mind blowing". Retention graph still to come: ask for it. Details in `DIRECTOR_NOTES.md`.
+
+**New English Short (user, 26 Dec):** "double down" on the frozen fruit style. Seven ideas researched; recommended: **"Why Farmers Blow-Dry Their Cherries"** (`videos/cherry-helicopter/`, script and sources). **Length: like frozen fruit, about 69 s (user, 26 Dec).** Script APPROVED 26 Dec (STOP 2). Waiting for the voice take, then the storyboard (STOP 3).
+
 **Next video (user, 25 Dec):** not Manali Part 2 yet. A new, separate Hindi horror Short on a topic like the milk one, same style. Picked: **"The Second Lamp"** (`videos/second-lamp/`, forbidden act). Script and voice in (52.2 s); storyboard v2 approved. Film built (village.js, scene.js); second picture board (furnished house, seated father) APPROVED at STOP 4; asked cloud or PC for the render, awaiting the answer. Check: 13 of 14 scenes pass; scene 7 has the father crossing in front of the boy. Not done: motion check, sound, render. Newest rule: Standing Order 26 (rooms lived in, people really sit). Standing Order 20 (3D fall): reminded; build it in this video.
 
 **Also from the user (24 Dec): the voice was too slow for a Short. Next time get a fast read and have a sample approved first (Standing Order 21). "Long way to go": keep raising the horror.**
@@ -93,7 +97,7 @@ stall, 1934 paper theatre in a postcard rack, ticket booths). Rendered on the cl
 ## 3.0 The Short before it
 **"Why Farmers Freeze Their Own Fruit"** (`videos/frozen-fruit/`, 22 Dec 2026): 69 s, 16 beats, one camera over two strawberry farms in one night (blue midnight, green 3 a.m., gold sunrise).
 Rendered on the cloud (about 35 min + 11 s of corrected stretches), with music and 74 sound effects added on request (`audio.json`).
-- **The user's verdict:** not given yet.
+- **The user's verdict:** none on the film itself; on its YouTube results (26 Dec 2026): "its mind blowing" (25.1K views in 16 hours).
 - **What was new:** clear ice that goes milky, cracks and slides (`iceMaterial`), thousands of water streaks computed on the graphics side (`sprinklers`), dawn on film time, 1,000 falling jugs, all in
   `videos/frozen-fruit/props.js`; every time cue in one file (`schedule.js`); `guest()` puts people from the next beat on screen before a join.
 - **What is still soft:** the last frame does not meet frame 0 (dawn, not night); the ending two-shot is held about 2 s; the sound was checked with numbers and speech recognition, not by ear.
