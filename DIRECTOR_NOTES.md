@@ -409,6 +409,7 @@ Engine: `kit/gfx.js`, off by default. Turn on per film with `film({ tech: { pcss
 - **Several builders at once:** three helpers built the machines, the trees and the props from one brief (`BUILD.md`, `base.js`) while the world and scenes were written. It worked because names, sizes and units were fixed first.
 - **The motion draft found eight faults that 17 passing beats and a clean board had hidden:** a macro out of focus, a push that pulled back on "swell", a picker popping in, a post crossing the lens, a hill that looked like a glass dome, a face brushing the lens, a dog that changed fur, a dryer aimed past its cherry.
 - **Final files should be light** (user, 26 Dec 2026): "dont make it heavy just make it enough so it looks good on youtube".
+- **Joining rendered parts:** the joined file starts 0.042 s late, so a second encode repeated frame 0 and ran one frame behind the sound. Use `setpts=N/30/TB` and `-r 30`, then compare by frame number (SSIM near 1), never by seeking. Light final: crf 24, 8 Mbit/s.
 
 ## Cherry helicopter feedback (26 Dec 2026)
 - **The user:** "Finished as it is" (picked from a list of answers). No changes asked for and nothing singled out, so do not read more into it than that.
@@ -421,3 +422,7 @@ Engine: `kit/gfx.js`, off by default. Turn on per film with `film({ tech: { pcss
   Keep replies short: what is done and the one thing needed next. For the voice step, just ask for the audio file.
 - **Skin tones (user, 26 Dec 2026, during the build):** "don't make the skin colour this dark, it is too much of brown, some make neutral, make variation". Give the people in a film clearly different tones, lighter and less orange than you think: the day grade darkens and saturates them.
 - **Elephant legs (user, 26 Dec 2026, on the picture board):** "his legs are looking odd and crossed". Cause: feet planted on the wrong side in the walk code. Fixed, with a QA assertion. Animals get a front and back view check before any board is shown.
+
+## Cow magnets build notes (26 Dec 2026)
+- **Animals are sculpted now, not assembled:** `videos/cow-magnets/cow.js` makes one smooth skin over real anatomy with a working mouth and fur. Use it instead of tubes and balls. The user has not judged it yet.
+- **Trips inside a body:** warm honey and rose colours, honeycomb walls, light and hay make it wondrous, not gory. See `videos/cow-magnets/BUILD.md`.
