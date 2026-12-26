@@ -17,29 +17,45 @@ export const HEAD = 1.36, GAP = 4, BAY = 0.92, WIRE_Y = 1.3, TOP_Y = 1.96;
 export const HIVES = Array.from({ length: 9 }, (_, k) => ({ k, x: -1.8 - GAP * k, real: k % 2 === 0 })).filter((h) => h.k !== 3);
 export const DOORS = Array.from({ length: 5 }, (_, i) => ({ i, x: -15.04 + 0.62 * i }));
 export const STEEL = { x0: 2.7, w: 1.5, n: 8, h: 2.1 };
-export const EV = { slam: W(68) - 0.15, bump: W(130), lean: W(100), fold: W(106) - 0.04, chair: W(109) - 0.02, pour: W(138) - 0.05, poke: W(193), bell: W(209), flee: W(163) + 0.15 };
+export const EV = { slam: W(68) - 0.15, bump: W(130), lean: W(102), fold: W(106) - 0.04, chair: W(109) - 0.02, pour: W(138) - 0.05, poke: W(193), bell: W(209), flee: W(163) + 0.15 };
 
 // ---------------------------------------------------------------- marks
 export const F1 = [-8.8, 0.78], F2 = [-3.0, 0.85], F3 = [-0.62, 2.35], FAM = [-6.6, 4.35], S1 = [1.25, 2.75], BARROW = [2.15, 3.25], S2 = [0.86, 2.35], OLD = [4.3, 1.75], CHAIR = [8.75, 2.5], HIDE = [2.15, 3.25], CUP = [-1.35, 1.06, 2.9], F4 = [-6.4, 1.85], F5 = [-21.02, 0.72], BOY5 = [-22.7, 0.8], S3 = [-15.3, 0.46], TABLE = [-2.7, 3.35], F6 = [-2.75, 2.65], S4 = [-1.62, 3.3], RES = [-11.1, 1.7], OWN = [-25.7, 1.9];
 
 // ---------------------------------------------------------------- the elephants: distance along a path at film time
 const zAt = (path, z) => { let best = 0, d = 1e9; for (let s = 0; s < path.len; s += 0.02) { const q = Math.abs(path.at(s).p.z - z); if (q < d) { d = q; best = s; } } return best; };
-const seg = (pts, keys, byZ = true) => { const path = track2(pts), c = curve(keys.map(([T, z]) => [T, byZ ? zAt(path, z) : z])); return { path, from: keys[0][0], to: keys[keys.length - 1][0], s: (T) => c(T)[0] }; };
+const nearAt = (path, [x, z]) => { let best = 0, d = 1e9; for (let s = 0; s < path.len; s += 0.02) { const p = path.at(s).p, q = Math.hypot(p.x - x, p.z - z); if (q < d) { d = q; best = s; } } return best; };
+/** A key's value: metres along the path, { z } = where the path is at that z, { near: [x, z] } = its point nearest to that place, { u } = a share of its length. */
+const val = (path, v, byZ) => (typeof v === 'object' ? (v.z !== undefined ? zAt(path, v.z) : v.near ? nearAt(path, v.near) : v.u * path.len) : byZ ? zAt(path, v) : v);
+const seg = (pts, keys, byZ = true) => { const path = track2(pts), c = curve(keys.map(([T, v]) => [T, val(path, v, byZ)])); return { path, from: keys[0][0], to: keys[keys.length - 1][0], s: (T) => c(T)[0] }; };
+/** Paths walked one after the other: each takes over the step count of the one before, so the feet simply go on. */
+const chain = (list) => { for (let i = 1; i < list.length; i++) { const a = list[i - 1], b = list[i]; b.path.f0 = a.path.phase(a.s(a.to)) + (a.path.f0 || 0) - b.path.phase(b.s(b.from)); } return list; };
+/** A U-turn of radius r: a straight run-in of LEAD metres from the north to [x, z], an arc toward +x (side 1) or -x (side -1), then north through `out`. The walker starts LEAD metres along it. */
+const LEAD = 1.5, lead = (keys) => keys.map(([T, v]) => [T, v + LEAD]);
+const uturn = (x, z, r, side, out) => [[x, z - LEAD], [x, z - 0.5], [x, z], ...[30, 60, 90, 120, 150, 180].map((d) => { const a = (d * Math.PI) / 180; return [x + side * r * (1 - Math.cos(a)), z + r * Math.sin(a)]; }), [x + side * 2 * r, z - 1.2 * r], ...out];
 export const BIG = { x: -7.8 }, OLDBULL = { x: 6.45 };
-/** The big curious bull: at the fence on the first evening, then at night. */
-export const E2 = [
-  seg([[-10.2, -26], [-9.0, -13], [-7.7, -6], [-7.7, -3.6], [-7.7, 0]], [[-0.5, -15.5], [0, -14.4], [W(10), -9.4], [W(19), -4.6], [W(20) + 0.12, -3.75], [W(21) - 0.05, -3.72]]),
-  seg([[-7.7, -3.72], [-7.2, -2.7], [-5.9, -2.6], [-5.0, -4.0], [-4.4, -9], [-2, -30]], [[W(21) - 0.05, 0], [W(22), 1.0], [W(24), 6], [W(29), 17], [W(33), 30]], false),
-  seg([[-1.6, -30], [-1.9, -18], [-2.1, -11.5], [-2.15, -9.0], [-4.2, -6.9], [-7.0, -6.2], [-7.8, -4.8], [-7.8, -3], [-7.8, 2]], [[W(83) + 0.05, -20.5], [W(87), -16], [W(94), -10.3], [W(95), -9.7], [W(98), -8.6], [W(120), -5.4], [W(125), -4.35], [W(128) - 0.1, -4.3], [EV.bump, -1.5], [EV.bump + 0.35, -1.36], [W(154) + 0.12, -1.36], [W(156), -2.35], [W(159), -3.4], [W(163) - 0.05, -3.55]]),
-  seg([[-7.8, -3.55], [-8.2, -2.65], [-9.5, -2.6], [-10.3, -3.9], [-9.4, -9], [-8.2, -34]], [[W(163) - 0.05, 0], [W(164), 1.1], [W(165), 2.6], [W(166), 5.2], [W(169), 9], [W(172), 17], [W(176), 30]], false),
-];
-/** The old greedy bull: through the steel next door. */
+/**
+ * The big curious bull. a: to the fence on the first evening, then he backs away from it. b: a wide turn and a slow walk into the bush. c: at dusk he turns round out there
+ * and comes back; the night walk to her wire, the bump, and backing off from the bees. d: a wide turn and away. He never stands still for long and never jumps.
+ */
+export const E2 = (() => {
+  const a = seg([[-10.2, -26], [-9.0, -13], [-7.7, -7.5], [-7.7, -3.6], [-7.7, 0]], [[-0.5, -15.5], [0, -14.4], [W(10), -9.4], [W(19), -4.6], [W(20) + 0.12, -3.75], [W(21) - 0.05, -3.72], [W(24), -4.3], [W(27), -5.7]]);
+  const b = seg(uturn(-7.7, -5.7, 2.0, 1, [[-4.0, -12], [-4.4, -15.2], [-4.6, -17.2]]), [[W(27), LEAD], [W(63), { u: 1 }]], false);
+  const c = seg([[-4.45, -15.6], [-4.55, -16.6], [-4.6, -17.2], [-4.25, -18.5], [-3.3, -19.45], [-2.0, -19.8], [-0.7, -19.45], [0.25, -18.5], [0.6, -17.2], [0.2, -15.3], [-0.7, -13.0], [-1.2, -11.0], [-1.5, -9.6], [-2.6, -8.2], [-4.4, -7.0], [-6.4, -5.9], [-7.5, -4.5], [-7.8, -3.0], [-7.8, 2]],
+    [[W(63), { near: [-4.6, -17.2] }], [W(82), { near: [0.6, -17.2] }], [W(94), { z: -10.3 }], [W(124), { z: -4.6 }], [EV.bump, { z: -1.5 }], [EV.bump + 0.35, { z: -1.36 }], [W(154) + 0.12, { z: -1.36 }], [W(157), { z: -2.4 }], [W(161), { z: -4.4 }]]);
+  const t0 = W(161), p = c.path.at(zAt(c.path, -4.4)).p, d = seg(uturn(p.x, -4.4, 2.0, -1, [[p.x - 4.3, -13], [-8.2, -34]]), lead([[t0, 0], [t0 + 0.8, 0.9], [t0 + 1.6, 2.7], [t0 + 2.4, 5.0], [t0 + 3.2, 8.0], [t0 + 4.6, 14], [t0 + 6.6, 23], [t0 + 9.5, 31]]), false);
+  return chain([a, b, c, d]);
+})();
+/** The old greedy bull: he stands in the bush from the start, then goes through the steel next door (and leaves by another way, out of the picture). */
 export const E1 = [
-  seg([[2.3, -30], [2.7, -18], [3.1, -11.5], [3.2, -8.9], [5.3, -6.4], [6.45, -4.4], [6.45, -3.4], [6.45, -2], [6.45, 4]], [[W(83) + 0.05, -21], [W(87), -16.6], [W(94), -10.0], [W(95), -9.3], [W(97) + 0.1, -5.6], [EV.lean, -2.62], [W(105), -2.55], [EV.fold + 0.3, -1.75], [W(110), -1.6], [W(111), -1.45], [W(113), 0.1], [W(115) + 0.05, 1.7], [W(116) + 0.1, 1.95], [W(160), 1.95]]),
-  seg([[9, -8], [4, -10], [0, -15], [-2, -34]], [[W(160) + 0.2, 0], [W(166), 9], [W(172), 24]], false),
+  seg([[2.3, -30], [2.7, -18], [3.1, -11.5], [3.2, -8.9], [5.3, -6.4], [6.45, -4.4], [6.45, -3.4], [6.45, -2], [6.45, 4]], [[0, -15], [W(83) + 0.05, -15], [W(94), -9.0], [EV.lean, -2.62], [W(105), -2.55], [EV.fold + 0.3, -1.75], [W(110), -1.25], [W(111), -0.4], [W(113), 0.5], [W(115) + 0.05, 1.2], [W(116) + 0.4, 1.95], [W(160), 1.95]]),
+  seg([[9, -8], [4, -10], [0, -15], [-2, -34]], [[W(160) + 0.2, 0], [W(160) + 3.5, 6], [W(160) + 8, 16], [W(160) + 12, 24]], false),
 ];
-/** The four of the study: three turn back, one finds the gap. */
-export const HERD = [-15.8, -19.8, -23.8, -27.9].map((x, i) => { const turn = W(179) + 0.05 + 0.3 * i, side = i % 2 ? -1 : 1; return i < 3 ? { x, turn, segs: [seg([[x - (i ? -1.5 : 4), -26], [x - (i ? -0.6 : 2), -13], [x, -6], [x, -3], [x, 2]], [[W(83), -25.5], [W(150), -24], [W(166), -9.5 - i], [turn - 0.7, -3.75], [turn, -3.5]]), seg([[x, -3.5], [x + 0.45 * side, -2.6], [x + 1.75 * side, -2.7], [x + 2.4 * side, -4.4], [x + 1.6 * side, -10], [x, -34]], [[turn, 0], [turn + 0.5, 1.1], [turn + 1.2, 4], [turn + 4, 17], [turn + 7, 30]], false)] } : { x, turn, gap: true, segs: [seg([[x + 2, -26], [x + 0.8, -13], [x, -6], [x, -3], [x, 6]], [[W(83), -25.5], [W(150), -24], [W(166), -12], [W(179), -4.6], [W(182), -2.9], [W(184) + 0.15, -1.25], [W(188), -0.9]])] }; });
+/** The four of the study wait in the bush from nightfall. Three come to the wire, back away and turn (all the same way, one after the other); one finds the gap. */
+export const HERD = [-15.8, -19.8, -23.8, -27.9].map((x, i) => { const turn = W(179) + 0.05 + 0.45 * i, r = 2.0, t1 = turn + 1.1, stop = [-4.0, -4.7, -5.6][i]; return i < 3 ? { x, turn, segs: chain([
+  seg([[x - (i ? -1.5 : 4), -26], [x - (i ? -0.6 : 2), -13], [x, -7.5], [x, -3], [x, 2]], [[W(83), -19 - i], [W(140), -19 - i], [W(166), -9.5 - i], [turn - 0.7, stop - 0.2], [turn, stop], [t1, stop - 1.6]]),
+  seg(uturn(x, stop - 1.6, r, 1, [[x + 2 * r - 0.6, -14], [x, -34]]), lead([[t1, 0], [t1 + 0.9, 1.2], [t1 + 2.5, 4.6], [t1 + 3.9, 8], [t1 + 6.9, 17], [t1 + 10.9, 27], [t1 + 14, 32]]), false)]) }
+  : { x, turn, gap: true, segs: [seg([[x + 2, -26], [x + 0.8, -13], [x, -7.5], [x, -3], [x, 6]], [[W(83), -21], [W(140), -21], [W(166), -12], [W(179), -4.6], [W(182), -2.9], [W(184) + 0.15, -1.25], [W(188), -0.9]])] }; });
 
 // ---------------------------------------------------------------- the camera
 const K = (T, pos, look, fov = 58) => ({ T, pos, look, fov });
@@ -62,7 +78,7 @@ export const ROUTE = [
   // 6: across the path, the steel slams up, the red swatter
   K(W(65), [-2.2, 1.4, 5.3], [4.2, 1.2, 0.2], 60), K(W(68), [-0.4, 1.4, 6.2], [5.0, 1.15, 0.2], 61), K(W(71), [0.2, 1.4, 6.3], [4.2, 1.2, 0.6], 60), KH(W(74), [0.0, 1.4, 6.6], mid(F3, S2), 0.42, 58), KH(W(76) + 0.04, [0.15, 1.4, 5.75], mid(F3, S2), 0.42, 60), KH(W(78), [0.1, 1.4, 5.7], mid(F3, S2), 0.42, 60), KH(W(80), [0.35, 1.4, 5.05], [S2[0], HEAD, S2[1]], 0.42, 57, -0.25), KH(E(81) + 0.02, [0.35, 1.4, 5.1], [S2[0], HEAD, S2[1]], 0.42, 57, -0.3),
   // 7: the cup shakes; one slow rise to the giants
-  K(W(83) + 0.05, [-1.1, 1.4, 4.4], [-1.32, 1.1, 2.9], 50), K(W(86) + 0.02, [-1.25, 1.42, 4.0], [-1.33, 1.08, 2.9], 48), K(W(86) + 0.3, [-1.24, 1.44, 4.05], [-1.31, 1.12, 2.9], 48), K(W(89), [-0.6, 1.8, 5.0], [0.0, 1.9, -8], 58), K(W(91), [0.0, 2.15, 4.4], [0.3, 2.2, -8], 60), K(W(94) + 0.02, [0.5, 2.55, 3.4], [0.5, 2.3, -8], 60), K(W(94) + 0.4, [0.7, 2.6, 3.35], [0.65, 2.3, -8], 60),
+  K(W(83) + 0.05, [-1.1, 1.4, 4.4], [-1.32, 1.1, 2.9], 50), K(W(86) + 0.02, [-1.25, 1.42, 4.0], [-1.33, 1.08, 2.9], 48), K(W(86) + 0.3, [-1.24, 1.44, 4.05], [-1.31, 1.12, 2.9], 48), K(W(89), [-0.6, 1.8, 5.0], [0.0, 1.9, -8], 58), K(W(91), [0.4, 2.15, 4.4], [0.6, 2.2, -8], 60), K(W(94) + 0.02, [0.9, 2.55, 3.4], [0.9, 2.3, -8], 62), K(W(94) + 0.4, [1.1, 2.6, 3.35], [1.1, 2.3, -8], 62),
   // 8: beside the first elephant, through the steel
   K(W(98), [3.1, 2.6, 4.9], [6.1, 2.1, -2.2], 60), K(W(100) + 0.02, [3.7, 2.6, 4.5], [6.35, 2.05, -0.6], 60), K(W(103), [3.95, 2.55, 4.6], [6.4, 1.95, -0.4], 60), K(W(106) + 0.05, [4.5, 2.4, 5.5], [6.6, 1.7, 0], 62), K(W(107), [4.9, 2.2, 5.45], [6.9, 1.5, 0.4], 62), KH(W(109) + 0.03, [7.05, 1.7, 5.25], [CHAIR[0] - 0.1, 1.2, CHAIR[1]], 0.44, 62, -0.2), KH(E(110) + 0.03, [6.95, 1.55, 5.3], [CHAIR[0] - 0.2, 1.05, CHAIR[1]], 0.44, 62, -0.2),
   // 9: dinner; the wheelbarrow with shoes
@@ -74,7 +90,7 @@ export const ROUTE = [
   // 12: with the bees to his eye, then the trunk tip
   K(W(148) - 0.06, [-9.05, 2.12, 1.9], EYE, 33), K(W(149), [-8.95, 2.12, 1.95], EYE, 30), K(W(152) - 0.05, [-8.25, 1.95, 4.05], TIPT, 44), K(W(153), [-8.15, 1.95, 3.95], TIPT, 44), K(W(154) + 0.06, [-7.95, 1.92, 5.0], [-7.8, 2.25, 1.0], 56), K(E(154) + 0.02, [-7.95, 1.92, 5.1], [-7.8, 2.25, 1.0], 58),
   // 13: back out with the head shake; he leaves
-  K(W(156) + 0.08, [-8.1, 1.9, 5.2], [-7.85, 1.68, 0], 62), K(W(159), [-8.15, 1.9, 5.25], [-7.8, 1.52, -1], 62), K(W(161), [-8.4, 1.9, 4.85], [-7.7, 1.42, -2], 61), K(W(163) + 0.05, [-8.45, 1.9, 4.55], [-7.95, 1.55, -2], 61), K(W(165) + 0.05, [-8.65, 1.9, 5.25], [-8.5, 1.6, -4], 61), K(W(166) - 0.05, [-8.75, 1.9, 5.1], [-8.9, 1.6, -5], 61),
+  K(W(156) + 0.08, [-8.1, 1.9, 5.2], [-7.85, 1.68, 0], 62), K(W(159), [-8.15, 1.9, 5.25], [-7.8, 1.52, -1.5], 62), K(W(161), [-8.4, 1.9, 4.85], [-7.7, 1.42, -2], 61), K(W(163) + 0.05, [-8.45, 1.9, 4.55], [-7.95, 1.55, -2], 61), K(W(165) + 0.05, [-8.65, 1.9, 5.25], [-8.8, 1.6, -3.5], 61), K(W(166) - 0.05, [-8.8, 1.9, 5.1], [-10.2, 1.6, -3.5], 61),
   // 14: along the fence of many farms: three turn, one gets in
   KH(W(170), [-10.6, 1.9, 5.2], RES, 0.46, 57, -0.2), KH(W(171) + 0.2, [-11.4, 1.9, 5.2], RES, 0.46, 57, -0.35), K(W(174), [-15.0, 1.9, 5.3], [-16.9, 1.9, -1.6], 63), K(W(177), [-16.8, 1.9, 5.4], [-18.0, 1.95, -1.6], 64), K(W(179) + 0.1, [-18.4, 1.9, 5.5], [-19.0, 1.95, -1.6], 64), K(W(181), [-20.8, 1.9, 5.5], [-21.6, 1.95, -1.6], 64), K(W(182) + 0.05, [-23.0, 1.9, 5.5], [-25.6, 1.9, -0.6], 64), K(W(184) + 0.08, [-24.9, 1.9, 5.95], [-26.9, 1.95, 0.6], 63), K(E(184) + 0.12, [-24.8, 1.9, 5.85], [-26.8, 1.95, 0.6], 63),
   // 15: one hive is empty; along the wire to a full one
