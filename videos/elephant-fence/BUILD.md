@@ -12,7 +12,11 @@ Storyboard: `storyboard.md`. Everything is a pure function of film time T; metre
 ## Learned
 - One shared world: set the sun's direction before the shadow area is placed, and do the "keep the lens clear" pass yourself for the whole path (`userData.keep`), or frames depend on the order they are drawn in.
   Test: draw the same stills in two opposite orders and compare the pixels.
-- **Crossed legs (the user saw it on the board, 26 Dec 2026):** `walk.js` planted every foot on the opposite side from its own leg. No number caught it. Now each elephant reports `userData.crossed`, and every elephant beat asserts "no elephant crosses its legs". Check a walking animal from the FRONT and the BACK, not only from the side.
+- **Crossed legs (the user saw it on the board, 26 Dec 2026):** `walk.js` planted every foot on the opposite side from its own leg, so every walking elephant crossed its legs. No number caught it.
+  Now: each foot is planted under its own shoulder or hip and stays planted; in a turn the steps get short (`L1`), as with a real animal; an elephant backs away from the wire before a wide U-turn (`uturn`);
+  paths hand the step count on to the next (`chain`), so feet never jump. Checks: `userData.crossed` asserted in every beat ("no elephant crosses its legs"), and an arithmetic test of every frame
+  (feet on their own side, planted feet not slipping, top speeds: keep a walk under about 3 m/s and a flight under 5).
+  Check a walking animal from the FRONT and the BACK, not only from the side. Word indexes are not seconds: `W(169)` was 0.3 s after `W(166)`, and an elephant crossed 7 m in that time.
 - The herd waits in the bush from nightfall and goes back there (`walkAt(..., keep)`), so no elephant appears or vanishes in the picture.
 - Trunk shapes were solved with arithmetic (tip place and direction), not by eye.
 - Hives stand 4 m apart here, 10 m in the study, so one picture shows several.
