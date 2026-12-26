@@ -81,3 +81,11 @@ Staging: both winemakers and everything they do, the bet, the cap, the sauce, th
 ## Changed after the first inspection (v2)
 Him in his own harvest and in her picture; how the couple, the ducks at the fence and the ducks in the alley leave before time jumps; 36 years on the wall; the flight to the pond higher, longer and slower; the rival really walks; he is in the picture when they dive; no gag in the caption band; the bowl stays in the picture on "those too"; the cap is off before the jar comes up; pyjamas instead of a dressing gown; the free gap is a measured second. All of these places are now in `route_check.mjs`.
 Times above are from the voice before the longer gap: everything after "charges!" lands 0.2 to 0.3 s later; the film takes every cue from `words.json`.
+
+## Changed while building (none removes a story point)
+- **1:** the duck reaches for the painted grapes and turns round guilty by itself; he does not pull the sign away (he is at the other end of the lane, and the line gives the moment under half a second).
+- **7:** the white duck faints on the grass beside him, not into his arms: his hands are full with the cap.
+- **7, 8:** he keeps the cap and she keeps the jar as they run from the rain; nothing is put away on screen.
+- **9:** she turns her back to the lens on "while behind her", so the bucket really is behind her.
+- **14:** he does not take off his hat: he has the big bunch in both hands. The lonely bunch hangs on her vine, not in her hand; she holds the basket by its handle.
+- **15:** no duck asleep in the sprayer; a column of runner ducks walks past the wall on "runner ducks" instead.

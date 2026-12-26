@@ -1,0 +1,239 @@
+{
+ "gate": "picture",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-26 22:29 UTC",
+ "subject": "out/draft.mp4",
+ "subject_sha": "5b046640c1a5f180752f96b58bb2c53e2ceb0d8c5252648beef1a5b185773cde",
+ "sources": "e7b6f050120413c530860d3fef36e61a2fe595776ef87833277cf887090255f3",
+ "items": {
+  "P1": [
+   "fail",
+   "I ran both. All 18 beats PASS at the 0.1 s step (qa.mjs --beats 1..18). qa.mjs camera exits with FAIL on one row: stop-and-go 22 stops in 73.0 s = 3.015 per 10 s (max 3). All other camera rows pass."
+  ],
+  "P2": [
+   "pass",
+   "Motion sheets 0-73 s and camera run: height turns 2.3 per 10 s, tremble 0.21 deg, film_check 0.31 px a frame when slow. No shake seen in the 30 fps strips at 8.2, 25.5, 36.3, 62.0 s."
+  ],
+  "P3": [
+   "pass",
+   "Full-size frames at 5.3, 17.6, 40.6, 48.4, 59.0, 70.4 s: faces and subjects sharp, only the near grass is soft. film_check found no suddenly soft second."
+  ],
+  "P4": [
+   "fail",
+   "29.47 to 29.50 s: the sauce jar in her raised hand is gone in one frame. 62.63 to 62.67 s: the dam changes colour in one frame. 8.37 s: open newspaper appears in one frame. 25.60 s and 29.20 s: duck cap appears on and vanishes from him in one frame. 25.90 and 26.50 s: the cap changes model and doubles in size in one frame. 27.03 s: jar appears in one frame."
+  ],
+  "P5": [
+   "fail",
+   "62.63 to 62.67 s: the dam is flat pale blue without reflections, next frame dark teal with reflected trees. Rain (29.6-30.4 s) and harvest gold (50.0-51.0 s) do glide."
+  ],
+  "P6": [
+   "pass",
+   "2.8-3.3 s farm hand, 29.7-30.2 s both running off, 68.4-71.9 s rival and boy: legs alternate, feet reach the ground. Card float at most 0.06 m in QA. Ducks step in the strip 0.0-1.5 s."
+  ],
+  "P7": [
+   "pass",
+   "29.8-30.3 s he runs left and she runs right, seen from front/side in the direction of travel, not away from the lens. Ducks walking up the row at 20.0-21.0 s are seen from behind."
+  ],
+  "P8": [
+   "fail",
+   "60.0-62.0 s, the duck head of the vacuum cleaner is malformed: the bill grows out of the forehead and points up and away, a blank white stump hangs where the bill should be. The army itself is good: front 0-1.6 s, back 20.0-21.0 s, side 57 s, feet on their own side."
+  ],
+  "P9": [
+   "fail",
+   "52.3-54.0 s: the big harvest basket hangs in front of her with no hand on it, both black hands are up at her hair. Elsewhere hands are the card's own (13.2, 29.3, 59.0 s)."
+  ],
+  "P10": [
+   "fail",
+   "52.3-54.0 s the basket floats without a hand. 23.80-23.93 s the white duck rises from the crowd to her chest in 0.13 s before her hands reach it. 8.27 s the rolled paper leaves the milk can with no hand near it."
+  ],
+  "P11": [
+   "na",
+   "Nobody sits on anything in this film."
+  ],
+  "P12": [
+   "pass",
+   "No person lies, falls or faints; 9.0, 31.0 and 54.5 s high views show no edge-on card. The people are upright all through."
+  ],
+  "P13": [
+   "pass",
+   "Full-size: 8.6 happy, 9.5 startled, 10.7 angry, 13.2 smug, 24.1 he worried and she delighted, 40.6 furious, 41.3 desperate, 53.7 crying, 65.3 gritted teeth, 71.3 sulking with the boy laughing. All above the caption band, evenly lit. The same smirk on both at 22.3-23.2 s is under 'also'."
+  ],
+  "P14": [
+   "pass",
+   "Shadows start at the feet and fall the same way at 0.0, 45.1, 59.0 s; soft brown, not black."
+  ],
+  "P15": [
+   "fail",
+   "48.13-48.60 s, the snap: the bill closes beside the big snail and never touches it; the duck pulls down and away, and at 48.57 s the snail vanishes from the trunk by itself. The gulp lump in the neck after it is good. The dive has all stages (39.6, 40.6, 42.0 s)."
+  ],
+  "P16": [
+   "pass",
+   "62.30-62.43 and 66.27-66.40 s: the lens passes beside the gate pillar and gate, at least 0.86 m clear in QA; the pillar takes under a third of the width and nothing is entered. 45.6 and 50.1 s: vine posts pass beside the lens."
+  ],
+  "P17": [
+   "fail",
+   "8.4-10.2 s: the headline MORNING NEWS runs to both edges of the page, the last S touches the edge. Readable and right: WORKERS 997/999/1,000/1,001, years 1990-2026, STAFF, POISON, ORANGE SAUCE (her fist covers part of SAUCE at 27.1-29.4 s)."
+  ],
+  "P18": [
+   "pass",
+   "Backgrounds at 15.5, 24.1, 59.0, 69.4 s: nothing contradicts the story there, no empty clothes. The bucket is a subject and is under P24."
+  ],
+  "P19": [
+   "pass",
+   "Fastest turn 93 deg/s at 16.2 s, hardest jolt 61 m/s2 at 36.8 s, both far inside the limits."
+  ],
+  "P20": [
+   "pass",
+   "Board turns 1,000 at 15.2 s on 'beaks' and 1,001 at 68.3 s, after the word starts at 67.84. Heads come up at 42.5 s on 'pop up'. Grapes turn purple at 51 s on 'heavy'. She enters at 68.4 s, during '1,001', a second before 'rival': acceptable, the number is hers."
+  ],
+  "P21": [
+   "pass",
+   "No frame is blank. The emptiest are 36.2-36.37 s (bare lane, 0.2 s) and 62.6-62.8 s (yard)."
+  ],
+  "P22": [
+   "pass",
+   "Thatch, shutters and flower boxes at 8.6 s, bark and wire at 17.6 s, roses at the rows, gabled house, pond with reflections at 39.3 s, framed pictures at 57.0 s: up to the channel's best."
+  ],
+  "P23": [
+   "pass",
+   "11.4-13.1 s and 28.8-29.4 s: her mouth opens and closes over the quote and is shut before and after; his stays a closed wavy line at 28.7-29.2 s. His open mouth at 40-41.7 s is shouting at the ducks."
+  ],
+  "P24": [
+   "fail",
+   "33.0-36.0 s: 'behind her' shows the bucket in front of her, nearer the lens, with her facing it. The storyboard's move down past her back is missing, and no snail is seen in her fingers on 'picks'. Also missing and not listed: he pulls the sign from the duck (4.9 s), hands meet on the bet (21.5 s), the white duck faints into his arms (29.2 s), a duck asleep in the sprayer (59 s), he takes off his hat (53 s)."
+  ],
+  "P25": [
+   "pass",
+   "Last word ends 71.54 s, the picture stays on her until about 72.0 s, then pans to the gate; last frame against first frame differs by 14 in film_check and the lead duck is in the same place."
+  ],
+  "EN-P1": [
+   "pass",
+   "24.1 and 59.0 s: he and she light peach, boy a little warmer, none brown. His and hers are close to each other but read apart by beard and hair."
+  ],
+  "EN-P2": [
+   "pass",
+   "26.6, 40.0-40.7 and 69.4 s are the angriest faces: black eyes, reddened skin, no glow."
+  ],
+  "EN-P3": [
+   "fail",
+   "Stop-and-go is 3.015 against 3 (22 stops); the other numbers are inside. I looked at the landings at 17.8, 24.6, 33.6, 38.7, 48.3 s: each is a landing on a subject and does not look wrong. One stop less puts it inside."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P4",
+   "at": 29.5,
+   "what": "The sauce jar vanishes from her raised hand in one frame (29.47 there, 29.50 gone), in the middle of the picture. She needs to pocket it or run off with it.",
+   "weight": "serious"
+  },
+  {
+   "id": "P5",
+   "at": 62.67,
+   "what": "The dam changes in one frame from flat pale blue to dark water with reflections while it is in the picture (62.63 to 62.67). The same fault was found on Fish plane.",
+   "weight": "serious"
+  },
+  {
+   "id": "P8",
+   "at": 60.0,
+   "what": "The vacuum cleaner's duck head is broken: bill out of the forehead pointing up, a white stump where the bill should be, and the snails shrink away on the ground without reaching it. About 2 s, large, on the 'It's like' joke.",
+   "weight": "serious"
+  },
+  {
+   "id": "P9",
+   "at": 52.3,
+   "what": "The big basket hangs in front of her with no hand on it until 54.0 s; both hands are up at her hair.",
+   "weight": "serious"
+  },
+  {
+   "id": "P15",
+   "at": 48.57,
+   "what": "The hero snap misses: the bill never touches the big snail, the duck draws back, then the snail disappears from the trunk by itself.",
+   "weight": "serious"
+  },
+  {
+   "id": "P24",
+   "at": 34.3,
+   "what": "'Behind her' shows the bucket in front of her and she faces it smiling, so the joke (she does not see them escape) is lost. She is also never seen with a snail in her fingers on 'picks hers off by hand'.",
+   "weight": "serious"
+  },
+  {
+   "id": "P4",
+   "at": 8.37,
+   "what": "The open newspaper appears in both hands in one frame; the rolled one left the milk can at 8.27 with no hand near it.",
+   "weight": "serious"
+  },
+  {
+   "id": "P4",
+   "at": 25.6,
+   "what": "The duck cap appears in one frame in front of him (25.60), swaps from a small 3D cap to a twice as large drawn one on her head (25.90), swaps back (26.50), and vanishes from his belly in one frame (29.20).",
+   "weight": "serious"
+  },
+  {
+   "id": "P4",
+   "at": 27.03,
+   "what": "The jar appears in one frame beside her instead of coming out of the pocket.",
+   "weight": "small"
+  },
+  {
+   "id": "P10",
+   "at": 23.8,
+   "what": "The white duck shoots up from the crowd to her chest in 0.13 s before her hands are on it.",
+   "weight": "small"
+  },
+  {
+   "id": "P17",
+   "at": 8.4,
+   "what": "The headline MORNING NEWS runs to both edges of the page.",
+   "weight": "small"
+  },
+  {
+   "id": "P1",
+   "at": 0,
+   "what": "qa.mjs camera fails on stop-and-go, 3.015 per 10 s against 3.",
+   "weight": "small"
+  },
+  {
+   "id": "EN-P3",
+   "at": 0,
+   "what": "Same number: 22 stops where 21 would pass.",
+   "weight": "small"
+  },
+  {
+   "at": 17.0,
+   "what": "The hero snail (16.6-19.2 s, the closest close-up of the film) hangs in the air: clear daylight between its foot and the vine arm, nothing under it. It should sit on the wood.",
+   "weight": "serious"
+  },
+  {
+   "at": 21.6,
+   "what": "On 'they bet' the two hands stop well short of each other across the fence; it reads as pointing, not shaking on it.",
+   "weight": "small"
+  },
+  {
+   "at": 22.3,
+   "what": "He and she wear the same smirk for about 0.9 s.",
+   "weight": "small"
+  },
+  {
+   "at": 33.4,
+   "what": "The thrown snails tumble across the front of her yellow hat and look stuck to it.",
+   "weight": "small"
+  },
+  {
+   "at": 38.3,
+   "what": "From 37.7 to 39.7 s and again at 43.7-44.3 s the lower 40 percent of the picture is plain lawn while the ducks are small above it, just before the two biggest moments.",
+   "weight": "small"
+  },
+  {
+   "at": 53.0,
+   "what": "Her one lonely bunch is three loose grapes against her hair and reads like an earring; the words are about that bunch.",
+   "weight": "small"
+  },
+  {
+   "at": 65.2,
+   "what": "Small orange petal scraps and black specks float on the cream wall above the flowers (65.2-65.8 s).",
+   "weight": "small"
+  }
+ ],
+ "summary": "The army, the farm, the light and the camera are strong, but it does not pass: props appear and vanish in single frames, the dam changes colour in one frame, the basket floats, the vacuum's duck head is malformed, the hero snail hovers and the hero snap misses its snail, and the bucket stands in front of her on 'behind her'. Judged from every sheet, 30 fps strips and full-size frames of the 720p draft; I cannot hear, and sound was not judged at this gate beyond the film_check numbers."
+}

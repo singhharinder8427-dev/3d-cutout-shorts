@@ -64,6 +64,11 @@ void duckNeck(inout vec3 p, inout vec3 n){
   float k = smoothstep(0.40, 0.57, p.y); float thin = 1.0 - 0.9 * max(0.0, aP.y) * smoothstep(0.42, 0.47, p.y) * (1.0 - h); p.x = 0.053 + (p.x - 0.053) * mix(1.0, thin, step(0.42, p.y) * (1.0 - h)); p.z *= mix(1.0, thin, step(0.42, p.y) * (1.0 - h)); p.y += aP.y * k;
   float L = max(0.02, p.y - 0.385); if (p.y > 0.385) { float a = aP.x * clamp((p.y - 0.385) / (0.19 + aP.y), 0.0, 1.0); vec2 j = vec2(0.045, 0.385); float t = clamp((p.y - 0.385) / (0.19 + aP.y), 0.0, 1.0), len = (0.19 + aP.y) * t; vec2 ctr; if (abs(aP.x) < 0.01) ctr = vec2(0.0, len); else { float R = (0.19 + aP.y) / aP.x; ctr = vec2(R * (1.0 - cos(a)), R * sin(a)); } vec2 off = vec2(p.x - j.x, p.y - 0.385 - len); mat2 B = r2(a); p.xy = j + ctr + B * off; n.xy = B * n.xy; }
 }`;
+/** Where the tip of the bill is, for a duck looking straight ahead: the same bends as the shader above. */
+export function billTip({ x, y, z, yaw, pitch = 0, bow = 0, up = 0, nod = 0, size = 1 }, from = [0.194, 0.584]) {
+  const R = (a, u, v) => [Math.cos(a) * u + Math.sin(a) * v, -Math.sin(a) * u + Math.cos(a) * v]; let q = R(nod, from[0] - 0.062, from[1] - 0.575); q = [0.062 + q[0], 0.575 + q[1] + up]; const len = 0.19 + up, c = Math.abs(bow) < 0.01 ? [0, len] : [(len / bow) * (1 - Math.cos(bow)), (len / bow) * Math.sin(bow)], o = R(bow, q[0] - 0.045, q[1] - 0.385 - len), a = 0.045 + c[0] + o[0], b = 0.385 + c[1] + o[1], X = (Math.cos(pitch) * a - Math.sin(pitch) * b) * size, Y = (Math.sin(pitch) * a + Math.cos(pitch) * b) * size;
+  return [x + Math.cos(yaw) * X, y + Y, z - Math.sin(yaw) * X];
+}
 function duckMat(o = {}) {
   const m = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.72, side: o.double ? THREE.DoubleSide : THREE.FrontSide });
   m.onBeforeCompile = (s) => { s.vertexShader = NECK + '\n' + s.vertexShader.replace('#include <beginnormal_vertex>', '#include <beginnormal_vertex>\n vec3 dp = position; vL = position; vPart = aPart; vWet = aQ.z; if (aQ.w > 0.01 && aPart < 0.5) { float q = (position.y - aQ.w) / 0.022; float b = 0.013 * exp(-q * q); dp += normal * b * smoothstep(-0.01, 0.03, position.x); } duckNeck(dp, objectNormal);').replace('#include <begin_vertex>', 'vec3 transformed = dp;');
