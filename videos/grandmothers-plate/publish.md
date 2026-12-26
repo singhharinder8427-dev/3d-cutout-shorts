@@ -6,7 +6,9 @@ Other options: Grandmother's Plate 😨 · The Plate Outside the Closed Room
 हर रात दादी बंद कमरे के बाहर थाली रखती हैं... और सुबह वो खाली मिलती है। 🍽️
 Then who eats it every night?
 
+🎧 Headphones लगाकर देखो।
+
 #horrorstory #hindihorror #horrorshorts #bhootkikahani #shorts #SmallTales
 
 **Pinned comment:** वो पूरी वीडियो में कितनी बार दिखा? ध्यान से गिनकर बताओ... 👀
-**Video:** `grandmothers-plate-v1_final.mp4` (55 s), voice only. The usual "🎧 Headphones लगाकर देखो।" line is left out because there is no music or effects; put it back if the horror sound is added.
+**Video:** `grandmothers-plate_sound.mp4` (55 s, with horror music and 178 sound cues). **Still open:** whether the Epidemic Sound recordings may be used on YouTube with the user's free Higgsfield plan (`sfx_sources.md`); the user has been told.

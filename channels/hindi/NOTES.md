@@ -89,4 +89,4 @@ Only for Hindi videos. Never apply these to an English one. Moved here from `DIR
 - **The one flaw:** the family leaves for the wedding walking backwards, facing into the house. The user puts it down to flat characters and wants to try 3D characters in future (`RULES.md`, H1).
 - **Keep:** the furnished haveli, the Indian faces and clothes, small real details (the roti, the licked plate, Dadi's map).
 - **Voice:** the user did not want to record again: "we don't need any pauses in our audio", "read the repo first". Cut every audible silence before judging a take: `tighten_pauses.py --line 0.12 --inner 0.07 --thr 32`, then restore cuts under 0.1 s (they clip consonants). 66.7 s became 55.1 s without any speed-up.
-- The video was closed with the voice only. The user did not say whether that was on purpose.
+- The video was first closed with the voice only; the user then asked: "Add horror music". Verdict on the sound not given yet.
