@@ -43,11 +43,11 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 
 **New English Short (26 Dec 2026): "Why Elephants Won't Cross This Fence"** (`videos/elephant-fence/`; topic and title from the user, who wants **very realistic elephants**). Script APPROVED (STOP 2). Voice in (71.7 s, film 72.5 s). Voice and storyboard v1 APPROVED (STOP 3). **Being built**; board at STOP 4 next.
 
-**New English Short (user, 26 Dec):** "Why Farmers Feed Their Cows Magnets" (`videos/cow-magnets/`, English). Script APPROVED 26 Dec (STOP 2). Voice in (72 s film). Storyboard v1 APPROVED (STOP 3, test pictures allowed). **Being built**; board at STOP 4 next. The user wants the camera to travel down inside the cow.
+**New English Short (user, 26 Dec):** "Why Farmers Feed Their Cows Magnets" (`videos/cow-magnets/`, English). Script APPROVED 26 Dec (STOP 2). Voice in (72 s film). Storyboard v1 APPROVED (STOP 3). **Built: all 17 beats pass QA and are locked; board shown, waiting at STOP 4** (approval and "cloud or PC?"). Read its `BUILD.md`. The user wants the camera to travel down inside the cow.
 
 **"Why Ski Towns Fired Cannons at Mountains"** (`videos/avalanche-cannon/`, 26 Dec 2026): the user's own idea and title. Script APPROVED in English (STOP 2). **Waiting for the voice**: short sample first, then the full take. Nothing built.
 
-**New English Short (user, 26 Dec):** **"Why Utah Throws Fish Out of Planes"** (`videos/fish-plane/`), from the user's own notes. Facts checked (`sources.md`), script and title APPROVED 26 Dec (STOP 2). Voice in (76.1 s film); storyboard v1 APPROVED (STOP 3, test pictures allowed). **Now building.**
+**New English Short (user, 26 Dec):** **"Why Utah Throws Fish Out of Planes"** (`videos/fish-plane/`), from the user's own notes. Facts checked (`sources.md`), script and title APPROVED 26 Dec (STOP 2). Voice in (76.1 s film); storyboard v1 APPROVED (STOP 3). Built, all 17 beats pass and locked (`BUILD.md`). **Board shown, awaiting approval and "cloud or PC?" (STOP 4).** Then: half-size motion draft before the full render.
 
 **"Why Farmers Put Glasses on Chickens"** (`videos/chicken-glasses/`, 26 Dec 2026): the user's own idea and title. Script v1 and sources written, **waiting at STOP 2** (script approval and "Hindi or English?"). Nothing built.
 
