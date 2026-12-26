@@ -1,6 +1,6 @@
 # Build notes: Two Knocks
 
-- **One camera curve** (`time.js`, `KEYS`): 23.3 m, fastest 2.1 m/s, fastest turn 82 degrees a second, height changes direction 1.1 times per 10 s (max 3). Check it without drawing: `node route_check.mjs`.
+- **One camera curve** (`time.js`, `KEYS`): 23.6 m, fastest 2.1 m/s, fastest turn 87 degrees a second, height changes direction 1.1 times per 10 s (max 3). Check it without drawing: `node route_check.mjs`.
 - **One timeline on film time:** faces `FACE`, hands `RH` / `LH` (named poses in `HANDS`), knocks `YOU` / `ANSWER` / `BEDK`. Hands that belong to the body are placed by the lens's right and front, hands on the wall in world space.
 - **A card against a wall gets cut by it** when the lens looks along the wall: `youZ` keeps you far enough out while you lean, and a QA assertion tests it.
 - **Turning your back:** the card narrows to a tenth for 0.13 s each way (`flip`), so the face does not pop into a back view.
