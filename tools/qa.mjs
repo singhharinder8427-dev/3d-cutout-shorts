@@ -65,8 +65,8 @@ function judge(m, prevEnd, nextStart) {
   if (m.overlapMax > R.overlapMax) fails.push(`heads overlap by ${(m.overlapMax * 100).toFixed(0)}% (max ${R.overlapMax * 100}%)`);
   for (const [name, a] of Object.entries(m.asserts)) if (a.bad) fails.push(`story assertion "${name}" false in ${a.bad}/${a.ok + a.bad} samples`);
   for (const f of m.focus) { if (f.area < f.need) fails.push(`${f.name} fills ${(f.area * 100).toFixed(1)}% of the frame at t=${f.t} (needs ${(f.need * 100).toFixed(1)}%)`); else if (Math.abs(f.cx) > 0.95 || Math.abs(f.cy) > 0.95) notes.push(`${f.name} centred near the frame edge at t=${f.t}`); }
-  // a note, not a failure, since 26 Dec 2026: this rule asked for a push on every key word, and that made the Elephant fence film jerky. The people act on the word; the lens stays calm.
-  if (m.keyHits.length) { const hit = m.keyHits.filter((k) => k.event >= 0.6).length / m.keyHits.length; if (hit < R.keyHitMin) notes.push(`only ${(hit * 100).toFixed(0)}% of key words have a camera move on them (${m.keyHits.map((k) => `${k.t}s:${k.event.toFixed(1)}`).join(' ')})`); }
+  // a note, not a failure, in films with a calm.json (26 Dec 2026): this rule asked for a push on every key word, and that made the Elephant fence film jerky. The people act on the word; the lens stays calm.
+  if (m.keyHits.length) { const hit = m.keyHits.filter((k) => k.event >= 0.6).length / m.keyHits.length; if (hit < R.keyHitMin) (fs.existsSync(path.join(OUT, '..', 'calm.json')) ? notes : fails).push(`only ${(hit * 100).toFixed(0)}% of key words have a camera move on them (${m.keyHits.map((k) => `${k.t}s:${k.event.toFixed(1)}`).join(' ')})`); }
   for (const n of m.needs || []) if (n.px && n.water !== undefined && n.px.water < n.water) fails.push(`${n.name || 'water'} at t=${n.t}: water covers ${(n.px.water * 100).toFixed(0)}% of the frame (needs ${(n.water * 100).toFixed(0)}%)`);
   for (const p of m.pixels) {
     const dom = m.wide ? R.dominantMaxWide : R.dominantMax;
@@ -127,7 +127,8 @@ function cameraCheck() {
   const runs = h.filter((t, i) => i >= BOB.run - 1 && t - h[i - BOB.run + 1] <= BOB.runS), rows = [
     ['camera height changes direction', per(h) <= BOB.height, `${per(h).toFixed(1)} per 10 s (max ${BOB.height})`], ['camera tilt changes direction', per(tl) <= BOB.tilt, `${per(tl).toFixed(1)} per 10 s (max ${BOB.tilt})`],
     ['no steady up-and-down wobble', !runs.length, runs.length ? `wobbles near ${runs.slice(0, 12).map((t) => t.toFixed(1)).join(', ')} s` : 'none']];
-  rows.push(...calmRows(P));
+  // opt-in: these fail only a film that has a calm.json ({} = the limits above); for every other film they are printed as notes
+  const calm = fs.existsSync(path.join(OUT, '..', 'calm.json')), cr = calmRows(P); if (calm) rows.push(...cr); else for (const [n, ok, v] of cr) console.log(`note  ${n}: ${v}${ok ? '' : ' (over)'}`);
   for (const [n, ok, v] of rows) console.log(`${ok ? 'PASS' : 'FAIL'}  ${n}: ${v}`); return rows.filter((r) => !r[1]).length;
 }
 if (cmd === 'camera') process.exit(cameraCheck() ? 1 : 0);
