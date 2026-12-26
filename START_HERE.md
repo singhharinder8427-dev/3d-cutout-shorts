@@ -64,6 +64,8 @@ The choice also answers "Hindi or English?" (Standing Order 14).
 - **§1–2 Consent and QA:** never render anything without the user's OK; full QA before showing anything.
 
 ## 5. Don't repeat (mistakes already made and flagged)
+- **Judging motion and signs from small stills** (Cow magnets, 26 Dec 2026, caught before delivery): a tongue stayed out, a man jumped sideways in one frame, a poster line ran off its edges, nostrils were saw-toothed. Watch a half-size draft in motion before the full render, then read every sign and closest close-up at full size.
+- **People leaving backwards** (Grandmother's Plate, 26 Dec 2026): the family walked out of the gate facing the lens. Anyone who walks away is seen from behind, background people too. The only flaw the user named in that film.
 - **A hero sound nobody hears** (cherry helicopter, 26 Dec 2026): the helicopter and its wind were 15 to 20 dB under the voice as it arrived. The only flaw the user named in that film.
 - **Crossed animal legs** (Elephant fence, 26 Dec 2026): a walking elephant's feet were planted on the wrong side, so its legs crossed in every scene; the user saw it on the board. Look at every walking animal from the front and the back, and assert in QA that each foot is on its own side.
 - **Adding steps to the workflow** (Elephant fence, 26 Dec 2026): after the script is approved, hand the script over and wait for the user's voice take. No extra tests or renders in between; follow `SKILL.md` in order.
