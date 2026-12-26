@@ -41,8 +41,8 @@ export const ACT = {
       [W(192), 'lift', 'sad', TL], [W(229), 'lift', 'cry', TL], [W(232) - 0.05, 'lift', 'sad', TL], [W(237) - 0.05, 'lift', 'worried', TC], [W(239), 'lift', 'happy', TC], [W(241), 'lift', 'laugh', TC]],
   },
   driver1: {
-    at: [[0, 11.1, -2.95], [W(62), 3.4, -0.95], [E(91) + 0.42, -3.85, 0.75], [W(134), 19.6, -4.4], [W(224), 6.6, -2.3]], dy: (T) => (T >= W(134) && T < W(224) ? 3.13 : 0), hide: [[W(112), W(134)]],
-    keys: [[0, 'hips', 'neutral', TL], [W(46) + 0.22, 'cheer', 'laugh', TL], [W(62), 'hips', 'smug', TL], [W(91), 'thumb', 'laugh', TL], [E(91) + 0.42, 'hips', 'laugh', TL], [W(107), 'clutch', 'laugh', TL], [W(134), 'hips', 'happy', TL], [W(167), 'stunned', 'surprised', TL], [W(172), 'clutch', 'scream', SWL], [W(224), 'cheer', 'happy', TL]],
+    at: [[0, 11.1, -2.95], [W(62), 3.4, -0.95], [E(91) + 0.42, -3.85, 0.75], [W(134), 19.6, -4.4], [W(224), 2.3, -1.7]], dy: (T) => (T >= W(134) && T < W(224) ? 3.13 : 0), hide: [[W(112), W(134)]],
+    keys: [[0, 'hips', 'neutral', TL], [W(46) + 0.22, 'cheer', 'laugh', TL], [W(62), 'hips', 'smug', TL], [W(91), 'thumb', 'laugh', TL], [E(91) + 0.42, 'hips', 'laugh', TL], [W(107), 'clutch', 'laugh', TL], [W(134), 'hips', 'happy', TL], [W(167), 'stunned', 'surprised', TL], [W(172), 'clutch', 'scream', SWL], [W(224), 'hips', 'laugh', TL]],
   },
   driver2: {
     at: [[0, 7.35, -3.15], [W(62), 1.8, -2.1], [E(91) + 0.42, -4.45, 0.0], [W(134), 20.5, -4.2], [W(202) + 0.45, -12.5, -1.0], [W(216) + 0.35, -12.5, -1.0], [W(220) + 0.18, -14.2, -0.95, GO], [W(224), 3.05, -2.3]], dy: (T) => (T >= W(134) && T < W(202) ? 3.13 : 0), hide: [[W(112), W(134)]],
