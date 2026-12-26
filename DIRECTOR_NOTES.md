@@ -393,3 +393,5 @@ displacement mapping, fractal trees, procedural textures, ambient occlusion, par
 ## Cherry helicopter Short: techniques asked for (user, 26 Dec 2026)
 "Displacement mapping, fractal trees, alpha masking, procedural textures, soft shadows (PCSS), ambient occlusion (GTAO), planar reflection, flow map, particle system, volumetric lighting, emissive + bloom: use these techniques wherever applicable."
 Engine: `kit/gfx.js`, off by default. Turn on per film with `film({ tech: { pcss: true, ao: true, sunSize: 0.018 } })`; puddles and lakes with `planarMirror` + `waterMaterial` (first used in `videos/cherry-helicopter/world.js`).
+
+- 26 Dec 2026: descriptions for Hindi horror Shorts follow `videos/milk-packet/publish.md`: one Hindi line, one English question, headphones line, hashtags. The user turned down a longer Hindi-only one.
