@@ -1,0 +1,27 @@
+[
+ {
+  "name": "the gate bursts, the army",
+  "from": 0.1,
+  "to": 1.4
+ },
+ {
+  "name": "the army jumps in",
+  "from": 39.4,
+  "to": 40.4
+ },
+ {
+  "name": "the charge",
+  "from": 44.2,
+  "to": 45.2
+ },
+ {
+  "name": "the snap",
+  "from": 48.2,
+  "to": 48.6
+ },
+ {
+  "name": "the last march",
+  "from": 71.6,
+  "to": 72.8
+ }
+]

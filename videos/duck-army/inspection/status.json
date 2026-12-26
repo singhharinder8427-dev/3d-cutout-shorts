@@ -24,9 +24,14 @@
    "2026-12-26 21:06 UTC",
    "build",
    "film built, numeric QA running"
+  ],
+  [
+   "2026-12-26 21:12 UTC",
+   "draft",
+   "motion draft rendering"
   ]
  ],
- "stage": "build",
- "note": "film built, numeric QA running",
- "time": "2026-12-26 21:06 UTC"
+ "stage": "draft",
+ "note": "motion draft rendering",
+ "time": "2026-12-26 21:12 UTC"
 }
