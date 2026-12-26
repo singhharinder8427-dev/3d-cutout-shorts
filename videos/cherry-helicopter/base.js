@@ -38,12 +38,12 @@ export const W = (i) => WORDS[i].start, E = (i) => WORDS[i].end, END = WORDS[WOR
 export const ROWX = [2.6, 5.8, 9.0, 12.2, 15.4], TREEZ = [1, -2, -5, -8, -11, -14, -17, -20];        // rows run north-south; his are at -x, hers at +x
 export const TREES = [...ROWX.flatMap((x, r) => TREEZ.map((z, k) => ({ x: -x, z, his: true, row: r, k, seed: r * 8 + k + 1 }))), ...ROWX.flatMap((x, r) => TREEZ.map((z, k) => ({ x, z, his: false, row: r, k, seed: 50 + r * 8 + k })))];
 /** The neighbour's plot in the west, where a tractor blower does the same job slowly. */
-export const PLOT = [-19.5, -22.7].flatMap((x, r) => [2, 5, 8].map((z, k) => ({ x, z, his: false, plot: true, row: r, k, seed: 200 + r * 8 + k })));
+export const PLOT = [-18.5, -23.7].flatMap((x, r) => [2, 5, 8].map((z, k) => ({ x, z, his: false, plot: true, row: r, k, seed: 200 + r * 8 + k })));
 export const TREE = { H: 3.3, crown: 1.35, trunk: 0.95 };        // a tree's height, crown radius, clear trunk under the leaves
 export const MAP = {
   wall: { x: 0, z0: -23, z1: 6.4, h: 0.95, t: 0.42 }, gate: [-4.3, -2.7],               // dry stone wall; its south end is at z1
   farmer: [-2.3, 4.7], sister: [0.85, 5.0],                      // where they stand to talk over the wall
-  truck: [-6.6, 6.4], pad: [-22.5, -8], shed: [-26.2, -2.4],     // pickers' truck; the grass the helicopter drops on; the fuel shed
+  truck: [-6.6, 6.4], pad: [-22.5, -8], shed: [-27.6, -5.4],     // pickers' truck; the grass the helicopter drops on; the fuel shed
   stand: [0, 10.6], car: [0.6, 13.6], porch: [7.4, 7.6],         // fruit stand at the wall's end, the buyer's car on the lane, her porch
   tractor: [-21.1, 5], dogHome: [-1.4, 8.2],
 };
