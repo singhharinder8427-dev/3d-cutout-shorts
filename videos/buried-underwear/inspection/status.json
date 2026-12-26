@@ -24,9 +24,14 @@
    "2026-12-26 20:36 UTC",
    "storyboard",
    "storyboard v1, route tested in numbers"
+  ],
+  [
+   "2026-12-26 20:46 UTC",
+   "storyboard",
+   "v2 after round 1"
   ]
  ],
  "stage": "storyboard",
- "note": "storyboard v1, route tested in numbers",
- "time": "2026-12-26 20:36 UTC"
+ "note": "v2 after round 1",
+ "time": "2026-12-26 20:46 UTC"
 }
