@@ -13,3 +13,6 @@ Storyboard: `storyboard.md`. Metres; x = east, z = south, y = up. Everything is 
 - **White on white:** strong faces and clothes, blue shade, a low warm sun.
 - **QA:** merged or hidden props have huge boxes ("camera inside solid"): flag them `openings`, mark height fields `terrain`, park hidden props at y = -60.
 - **Checks side by side:** four linked copies of this folder on separate ports measure all 17 beats in about 80 s. Never delete a copy while its job still runs.
+
+## Focus lesson (26 Dec 2026)
+`camAt(T)` returns `[x, y, z, yaw, pitch, fov]` with no T in front (the keys in `CK` do have it). A focus helper that reads it one place off gives plausible but wrong distances: everyone goes slightly soft. Print focus against the real depth of the named person at a few times before the first render, and look at the stills large: small sheets hide soft faces.
