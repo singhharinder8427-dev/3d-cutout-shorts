@@ -9,25 +9,24 @@ const toss = (T, t0, t1, a, b, h) => { const u = clamp01((T - t0) / (t1 - t0)), 
 // ---------------------------------------------------------------- his pair (blue band)
 const TOP = [H1 + 0.02, 0.46, 0.05], WHOLE = LEN - 0.34;
 export function his(T) {
-  const t = T < 1 ? T : T; let p = [H1, IN_Y, -0.006], eat = 0, dirt = 0, open = 0, tilt = 0, roll = 0, wave = 0, stretch = 0, show = true, held = false;
+  const t = T < 1 ? T : T; let p = [H1, IN_Y, -0.006], eat = 0, dirt = 0, open = 0, tilt = 0, roll = 0, wave = 0, stretch = 0, show = true, held = false, size = 1;
   if (T > END + 0.62) { const u = sm(END + 0.66, LEN + 0.05, T), up = [BASKET[0], 0.36, BASKET[1] + 0.05]; p = mixv(up, TOP, sm(0.15, 1, u)); p[1] += 0.12 * bump(u) - 0.3 * (1 - sm(0, 0.2, u)); wave = 0.8 * u; roll = 0.5 * (1 - u); held = true; return { p, eat, dirt, open, tilt, roll, wave, stretch, show, held, fresh: true }; }
   if (t < EV.in) { const u = sm(-0.15, EV.in, t); p = mixv(TOP, [H1, IN_Y, -0.006], u); p[2] += 0.05 * bump(u); wave = 0.8 * (1 - sm(0.6, 1, u)); held = true; }
   { const d = T - EV.gulp; if (d > 0 && d < 1.2) p[1] -= 0.028 * Math.exp(-d * 5) * Math.sin(d * 19); } dirt = 0.16 * sm(EV.fill0, EV.gulp, T) + 0.5 * sm(35, 44, T) + 0.2 * sm(44, 48, T); eat = track([[EV.eat - 0.75, 0], [EV.eat + 0.1, 0.3], [EV.eat + 0.65, 0.46], [EV.eat + 1.3, 0.62], [W(133), 0.76], [EV.pull, 0.9], [EV.pull + 0.5, 0.96]])(T);
   { const d = T - EV.snap; stretch = 0.12 * sm(W(44) - 0.1, W(44) + 0.35, T) * (d < 0 ? 1 : 0) + (d >= 0 && d < 1.2 ? 0.12 * Math.exp(-d * 7) * Math.cos(d * 30) : 0); }
   if (T >= EV.grab && T < EV.pull) stretch = 0.05 * sm(EV.grab, EV.pull - 0.1, T) + 0.03 * sm(W(138), EV.pull, T);
-  if (T >= EV.pull) { const tug = 0.05 * sm(EV.pull, EV.pull + 0.12, T) + 0.05 * sm(44.9, 45.1, T) + 0.05 * sm(45.7, 45.9, T) + 0.06 * sm(46.6, 46.8, T) + 0.05 * sm(47.3, 47.5, T); p[1] += tug; const u = sm(W(152) - 0.12, W(155) + 0.15, T); p = mixv(p, [H1 + 0.0, 1.0, -0.33], u); held = true; open = 0.4 * u;
-    const e = sm(W(157), W(159), T) * (1 - sm(W(162), W(163) + 0.1, T)); p = mixv(p, [H1 + 0.05, HEADEYE, -0.2], e); open = lerp(open, 1, e); tilt = 1.25 * e; const dn = sm(W(162) + 0.1, W(164), T); p = mixv(p, [H1 - 0.36, 0.86, -0.42], dn); open = lerp(open, 0.35, dn); wave = 0; }
-  if (T > 54.6) show = false; return { p, eat, dirt, open, tilt, roll, wave, stretch, show, held };
+  if (T >= EV.pull) { const tug = 0.05 * sm(EV.pull, EV.pull + 0.12, T) + 0.05 * sm(44.9, 45.1, T) + 0.05 * sm(45.7, 45.9, T) + 0.06 * sm(46.6, 46.8, T) + 0.05 * sm(47.3, 47.5, T); p[1] += tug; const u = sm(W(152) - 0.12, W(155) + 0.15, T); p = mixv(p, [H1 + 0.0, 0.74, -0.2], u); held = true; open = 0.3 * u; size = 1 + 0.2 * u;
+    const e = sm(W(157), W(159), T) * (1 - sm(W(162), W(163) + 0.1, T)); p = mixv(p, [H1, 0.84, -0.14], e); roll = 0.16 * e * Math.sin((T - W(157)) * 8); const dn = sm(W(162) + 0.1, W(164), T); p = mixv(p, [H1 - 0.34, 0.7, -0.3], dn); wave = 0; }
+  if (T > 54.6) show = false; return { p, eat, dirt, open, tilt, roll, wave, stretch, show, held, size };
 }
-const HEADEYE = 1.4;
 // ---------------------------------------------------------------- her pair (red band)
 export function her(T) {
   let p = [H2, IN_Y, -0.006], roll = 0, wave = 0, open = 0, stretch = 0, eat = 0, dirt = 0.22 * sm(W(76), W(110), T) + 0.35 * sm(EV.pull - 1, EV.pull, T), show = T > 20.9 && T < 54.2, held = false;
   if (T < EV.bury2 + 0.5) { const u = sm(W(73) - 0.05, EV.bury2 + 0.4, T); p = mixv([H2 - 0.02, 0.52, 0.02], p, u); wave = 0.6 * (1 - u); held = true; }
   eat = 0.028 * sm(W(127), W(133), T);
   if (T >= EV.grab && T < EV.pull) stretch = 0.05 * sm(EV.grab, EV.pull - 0.1, T) + 0.05 * sm(W(138), EV.pull, T);
-  if (T >= EV.pull) { held = true; const u = sm(EV.pull, EV.pull + 0.55, T), up = sm(W(142) - 0.1, W(145), T); p = mixv(p, [H2, 0.98, -0.3], u); p = mixv(p, [H2 + 0.33, 1.93, -0.42], up); const sw = sm(W(145), W(146), T) * (1 - sm(W(164), W(167), T)), ph = (T - W(146)) * 6.4; p[0] += 0.1 * sw * Math.sin(ph); roll = -1.571 * up + 0.2 * sw * Math.cos(ph); wave = 0.9 * up; const dr = sm(W(165), W(168) + 0.3, T); p = mixv(p, [H2 + 0.1, 0.94, -0.33], dr); roll *= 1 - dr; wave *= 1 - 0.8 * dr; }
-  if (T > 60 && T < LEN - 0.03) { show = T < 72.5; held = true; dirt = 0.5; const lk = sm(W(217), W(218), T), t0 = W(223) + 0.02, u = clamp01((T - t0) / 0.62); p = mixv([N4[0] - 0.02, 0.9, N4[1] + 0.2], [N4[0] - 0.02, 0.97, N4[1] + 0.22], lk); roll = 0.03 * Math.sin(T * 1.7); wave = 0.08; if (u > 0) { held = u < 0.12; p = toss(T, t0, t0 + 0.62, p, [N4[0] + 1.9, 0.1, N4[1] - 2.2], 0.8); roll = -4.2 * u; wave = 0.7; } }
+  if (T >= EV.pull) { held = true; const u = sm(EV.pull, EV.pull + 0.5, T), sd = sm(EV.pull + 0.35, W(142) + 0.1, T), up = sm(W(142) - 0.15, W(145) - 0.1, T); p = mixv(p, [H2, 0.8, -0.3], u); p = mixv(p, [H2 + 0.52, 0.95, -0.36], sd); p = mixv(p, [H2 + 0.36, 1.95, -0.42], up); const sw = sm(W(145), W(146), T) * (1 - sm(W(164), W(167), T)), ph = (T - W(146)) * 6.4; p[0] += 0.1 * sw * Math.sin(ph); roll = -1.571 * up + 0.3 * sw * 0 + 0.2 * sw * Math.cos(ph); wave = 0.9 * up; const d1 = sm(W(164), W(166), T), dr = sm(W(166) - 0.1, W(168) + 0.2, T); p = mixv(p, [H2 + 0.52, 1.0, -0.33], d1); p = mixv(p, [H2 + 0.02, 0.84, -0.33], dr); roll *= 1 - Math.max(dr, 0.7 * d1); wave *= 1 - 0.8 * dr; }
+  if (T > 60 && T < LEN - 0.03) { show = T > 67.35 && T < 72.5; held = true; dirt = 0.5; const lk = sm(W(217), W(218), T), t0 = W(223) + 0.02, u = clamp01((T - t0) / 0.62); p = mixv([N4[0] - 0.02, 0.9, N4[1] + 0.2], [N4[0] - 0.02, 0.97, N4[1] + 0.22], lk); roll = 0.03 * Math.sin(T * 1.7); wave = 0.08; if (u > 0) { held = u < 0.12; p = toss(T, t0, t0 + 0.62, p, [N4[0] + 1.9, 0.1, N4[1] - 2.2], 0.8); roll = -4.2 * u; wave = 0.7; } }
   return { p, roll, wave, open, stretch, eat, dirt, show, held };
 }
 // ---------------------------------------------------------------- the five Swiss pairs
@@ -56,7 +55,7 @@ export function key(T) { const a = sm(W(163), W(164) + 0.1, T), b = sm(W(165) - 
 const SAND = [N1[0] - 0.43, 0.98, N1[1] + 0.24], FL = [
   { t: [W(28) - 0.35, EV.crow + 0.06], p: [[-2.9, 2.7, -2.4], [-1.6, 2.15, -1.6], [-0.55, 1.62, -0.95], [SAND[0] - 0.04, SAND[1] + 0.12, SAND[2]]] },
   { t: [EV.crow + 0.06, E(33) - 0.06], p: [[SAND[0] - 0.04, SAND[1] + 0.12, SAND[2]], [0.86, 1.75, -0.95], [0.75, 2.05, -1.9], [0.3, 1.72, -2.25], [POST[0] + 0.02, POST[1] + 0.03, POST[2]]], land: true },
-  { t: [EV.thief - 0.62, EV.thief], p: [[POST[0], POST[1], POST[2]], [-0.5, 1.72, -1.3], [-1.05, 1.62, -0.62], [HS + 0.06, 1.1, M1[1] + 0.22]] },
+  { t: [EV.thief - 0.62, EV.thief], p: [[POST[0], POST[1], POST[2]], [-0.45, 2.05, -1.35], [-1.15, 2.12, -0.8], [-1.72, 1.72, -0.4], [HS + 0.06, 1.1, M1[1] + 0.22]] },
   { t: [EV.thief, LEN - 0.04], p: [[HS + 0.06, 1.1, M1[1] + 0.22], [-2.2, 1.75, -0.5], [-2.9, 2.6, -1.2], [-3.5, 3.6, -2.2]] },
 ];
 const cat = (P, u) => { const n = P.length - 1, s = clamp01(u) * n, i = Math.min(n - 1, Math.floor(s)), f = s - i, a = P[Math.max(0, i - 1)], b = P[i], c = P[i + 1], d = P[Math.min(n, i + 2)]; return [0, 1, 2].map((k) => 0.5 * (2 * b[k] + (c[k] - a[k]) * f + (2 * a[k] - 5 * b[k] + 4 * c[k] - d[k]) * f * f + (3 * b[k] - a[k] - 3 * c[k] + d[k]) * f * f * f)); };
