@@ -1,0 +1,19 @@
+// The real camera curve, checked with numbers before anything is drawn: node route_check.mjs
+import { BED, cam, END, FIST, FOV, HEAD, MUM, S, VENT, youZ } from './time.js';
+const N = Math.round(END * 30), P = Array.from({ length: N + 1 }, (_, i) => cam(i / 30)), deg = 180 / Math.PI, k = Math.tan(FOV / 2 / deg), bad = new Set();
+const dot = (a, b) => a.reduce((s, v, i) => s + v * b[i], 0), dist = (a, b) => Math.hypot(...a.map((v, i) => v - b[i]));
+const see = (T, p) => { const { p: c, d: f, h } = cam(T), r = [-Math.cos(h), 0, Math.sin(h)], u = [r[1] * f[2] - r[2] * f[1], r[2] * f[0] - r[0] * f[2], r[0] * f[1] - r[1] * f[0]], d = p.map((v, i) => v - c[i]), z = dot(d, f); return z <= 0 ? null : { x: 0.5 + dot(d, r) / z / k / (9 / 16) / 2, y: 0.5 - dot(d, u) / z / k / 2, z, r: (q) => q / z / k / 2 }; };
+let fast = [0, 0], spin = [0, 0], len = 0, near = [9, 0];
+for (let i = 1; i <= N; i++) { const a = P[i - 1], b = P[i], T = i / 30, d = dist(a.p, b.p) * 30, w = Math.acos(Math.min(1, dot(a.d, b.d))) * deg * 30; len += d / 30; if (d > fast[0]) fast = [d, T]; if (w > spin[0]) spin = [w, T]; const hd = dist(b.p, [0, HEAD[1], youZ(T)]); if (hd < near[0]) near = [hd, T];
+  if (b.p[2] < 0.08 && !(b.p[0] > VENT.x0 + 0.12 && b.p[0] < VENT.x1 - 0.12 && b.p[1] > VENT.y0 + 0.1 && b.p[1] < VENT.y1 - 0.1)) bad.add(`${T.toFixed(1)} s lens in the shared wall`);
+  if (b.p[0] > BED.x0 - 0.1 && b.p[0] < BED.x1 + 0.1 && b.p[2] < BED.z1 + 0.1 && b.p[1] < BED.top + 0.15) bad.add(`${T.toFixed(1)} s lens in the bed`); }
+const flips = (v, eps) => { let c = 0, s = 0, ref = v[0]; for (const x of v) { if (s >= 0 && x > ref) { ref = x; s = 1; } else if (s <= 0 && x < ref) { ref = x; s = -1; } else if (Math.abs(x - ref) > eps) { c++; s = -s; ref = x; } } return c; };
+console.log(`${len.toFixed(1)} m, fastest ${fast[0].toFixed(2)} m/s at ${fast[1].toFixed(1)}, turn ${spin[0].toFixed(0)} deg/s at ${spin[1].toFixed(1)}, nearest your head ${near[0].toFixed(2)} m at ${near[1].toFixed(1)}; height flips ${(flips(P.map((q) => q.p[1]), 0.03) / END * 10).toFixed(1)}/10 s, tilt ${(flips(P.map((q) => q.e * deg), 1.5) / END * 10).toFixed(1)}/10 s`);
+for (let s = 0; s < 4; s++) console.log(` second ${s}: ${dist(P[s * 30].p, P[s * 30 + 30].p).toFixed(2)} m, ${(Math.acos(Math.min(1, dot(P[s * 30].d, P[s * 30 + 30].d))) * deg).toFixed(1)} deg`);
+// your whole head inside the frame, above the caption band, whenever you are on
+const HR = 0.232, on = [[0, 9.4], [11.2, 12.7], [18.0, 26.4], [33.0, 40.6], [46.2, 49.0], [END - 0.25, END]];
+let line = '';
+for (const [a, b] of on) for (let T = a; T <= b; T += 0.1) { const q = see(T, [0, HEAD[1], youZ(T)]); if (!q) { bad.add(`${T.toFixed(1)} s you behind the lens`); continue; } const rx = q.r(HR) / (9 / 16), ry = q.r(HR); if (q.x - rx < 0.02 || q.x + rx > 0.98 || q.y - ry < 0.03 || q.y + ry > 0.66) bad.add(`${T.toFixed(1)} s head at x ${(q.x * 100).toFixed(0)}% y ${(q.y * 100).toFixed(0)}% size ${(ry * 200).toFixed(0)}%`); if (Math.abs(T * 2 - Math.round(T * 2)) < 0.01) line += `${T.toFixed(1)}:${(ry * 200).toFixed(0)}% `; }
+console.log('head size', line);
+for (const [T, n, p] of [[0, 'fist', FIST], [1.5, 'fist', FIST], [3.6, 'fist', FIST], [5.4, 'drawing', [0.6, 1.25, 0]], [10.2, 'low wall', [0.2, 0.72, 0]], [13.6, 'mother', MUM], [15, 'mother', MUM], [17, 'mother', MUM], [18.6, 'hand', FIST], [28, 'vent', [0.3, 2.4, 0]], [30.6, 'fan', [0, 2.45, -1.7]], [35.9, 'fist', FIST], [42.2, 'gap', [0, 0.25, 0.9]], [44.3, 'marks', [-0.15, 0.28, 0.02]], [45.7, 'feet', [0, 0.7, 0.85]], [47.2, 'mother', MUM], [51.5, 'its face', [0, 0.27, 0.52]], [53.4, 'its face', [0, 0.27, 0.52]]]) { const q = see(T, p), ok = q && q.x > 0.07 && q.x < 0.93 && q.y > 0.06 && q.y < 0.8; console.log(` ${T} ${n} ${q ? `x ${(q.x * 100).toFixed(0)}% y ${(q.y * 100).toFixed(0)}% ${q.z.toFixed(2)} m` : 'behind'}${ok ? '' : '  <-- OUT'}`); if (!ok) bad.add(`${T} ${n} out`); }
+console.log([...bad].join('\n') || 'no problems found');

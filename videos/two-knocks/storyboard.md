@@ -23,7 +23,7 @@ Look: Indian horror quality of the approved films, but a new place and new peopl
 **Route (one line):** your fist → round you to see who you are → the chalk drawing → down the low part of the wall → across the room to your mother → back to your hand → your grin → your ear on the wall → up the wall to the ventilator →
 through it, a look into Sonu's empty room → back out and down to you → your fist → the silence → **down the side of the bed** → the gap → your feet flying up → past you to your sleeping mother → **into the gap, its face** → up the wall to your fist: frame 0.
 
-Paper test (`python3 route_check.py`, the real curve sampled 30 times a second): 35 landings, 18.7 m, fastest 1.4 m/s at 46.8 s, fastest turn 80 deg/s at 46.5 s, nearest your face 0.56 m at 54.7 s; height changes direction 4 times = 0.7 per 10 s (max 3); tilt 12 = 2.2 per 10 s (max 7); no problems found.
+Test of the real curve (`node route_check.mjs`): numbers in `BUILD.md`.
 It does not test faces crossed by props or people; that needs the built scene.
 
 ## Cast (all new)
