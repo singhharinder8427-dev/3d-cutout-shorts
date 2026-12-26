@@ -10,3 +10,5 @@
   2. the camera travels with the cup to grandmother; on "माँ" the mirror beside her shows what she imagines: mother rocking the cradle at night. She strokes mother's head: poor girl, up all night.
   3. each takes the other's kindness as proof. Between them the cradle sways a little by itself and nobody looks.
   Every motion finished: look, reach, grip, hand over, take, sip, stroke. Real steps, hands in front of what they hold. Check it in a short moving clip, sound off, before the board.
+- 26 Dec 2026: voice take received (62.2 s, all 184 words match; the recogniser misheard two sounds only). Pauses shortened to 56.8 s (`tighten.py`), speech untouched. Slightly over the 55 s aim.
+- 26 Dec 2026: storyboard v1 written, camera route tested on paper (`route_check.py`), awaiting approval (STOP 3). Nothing rendered.
