@@ -1,4 +1,4 @@
-# Sources: Why Farmers Blow-Dry Their Cherries (DRAFT, not approved)
+# Sources: Why Farmers Blow-Dry Their Cherries
 
 Read 26 Dec 2026. The farmer, sister, buyer, hair dryer, second storm, fuel stop and every quoted line are invented staging.
 - S1: CBC (British Columbia): https://amp.cbc.ca/lite/story/1.6884178
