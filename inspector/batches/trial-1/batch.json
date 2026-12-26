@@ -1,0 +1,41 @@
+{
+ "batch": "trial-1",
+ "channel": "english",
+ "parent": "session_012R7ivEKvSeKU7myDNb1KwU",
+ "parent_branch": "experimental/inspector-engine",
+ "made": "2026-12-26 20:06 UTC",
+ "videos": [
+  {
+   "slug": "buried-underwear",
+   "title": "Why Farmers Bury Their Underwear",
+   "idea": "A farmer buries clean white cotton underwear in his field and the neighbour thinks he has lost his mind. About 60 days later he digs it up: in healthy soil tiny living things have eaten the cotton and mostly the elastic waistband and stitching are left; in poor, lifeless soil it comes out nearly whole.",
+   "notes": "Picked from five ideas (26 Dec 2026). Told to the user: close to the Frozen fruit hit, a farmer does something that looks crazy and is right. Careful: it is an informal test, not a laboratory one (a Cornell trial called it inconclusive but worth standardizing), so say what it shows, not more. The waistband is left sticking out of the ground so it can be found.",
+   "sources": [
+    "NPR transcript: https://www.npr.org/transcripts/992846152",
+    "USDA NRCS Oregon: https://www.nrcs.usda.gov/state-offices/oregon/soil-your-undies-challenge",
+    "Oregon State University Extension (PDF): https://workspace.oregonstate.edu/hubfs/Extension/Test%20Your%20Soil%20Health%20by%20Burying%20a%20Pair%20of%20Briefs.pdf",
+    "Cornell Cooperative Extension Ulster: https://ulster.cce.cornell.edu/resources/soil-your-undies",
+    "Swiss study with 1,000 people: https://www.goodgoodgood.co/articles/new-study-bury-underwear-soil-health",
+    "These came from search results: open and read them before a line is called true"
+   ],
+   "branch": "inspector/trial-1/buried-underwear",
+   "session": null
+  },
+  {
+   "slug": "duck-army",
+   "title": "Why This Vineyard Hires 1,000 Ducks",
+   "idea": "Every morning an army of about 1,000 upright-running Indian runner ducks marches into a South African vineyard (Vergenoegd, near Stellenbosch) to eat the snails that eat the vines, so the farm uses almost no snail poison.",
+   "notes": "Picked from five ideas (26 Dec 2026). Told to the user: reports of the number run from 500 to 2,000, the newest (AFP, 2026) says about 1,000. Careful: one report says the flock is not the cheapest option, so never claim it saves money. A thousand ducks must walk with real steps and real anatomy (P8), and their marching and quacking is the hero sound (B8, F4).",
+   "sources": [
+    "The Star / AFP, 12 Sep 2026: https://www.thestar.com.my/lifestyle/living/2026/09/12/quacking-down-on-pests-south-african-wine-farm-uses-ducks-for-pest-control",
+    "NPR 2016: https://www.npr.org/2016/05/07/477037491/for-this-vineyard-its-duck-duck-booze",
+    "Atlas Obscura: https://www.atlasobscura.com/articles/duck-pest-control",
+    "Smithsonian: https://www.smithsonianmag.com/smart-news/duck-army-here-clean-pests-and-time-its-real-180974490/",
+    "Engineering News 2016: https://www.engineeringnews.co.za/article/wine-farm-has-its-ducks-in-a-row-2016-08-05",
+    "These came from search results: open and read them before a line is called true"
+   ],
+   "branch": "inspector/trial-1/duck-army",
+   "session": null
+  }
+ ]
+}
