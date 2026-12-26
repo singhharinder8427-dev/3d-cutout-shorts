@@ -246,3 +246,4 @@ Offer the open part of a series, a new Hindi Short or a new English Short (`STAR
 - **Save where it was said.** An instruction given while working on a Hindi video goes into `channels/hindi/`, on an English video into `channels/english/`, even when it sounds general. Never copy it into the other folder or into this file by yourself.
 - **This file is for both channels.** Add a rule here only when the user says it is for both. If a new instruction would clearly help the other channel too, ask in one line; until they say yes, it stays with its own channel.
 - **When a channel rule and a rule here disagree,** the channel rule wins for that channel.
+- **Confirmed for both channels** (user, 26 Dec 2026: "Keep for both channels"): rules 15 (hands), 16 (real steps), 20 (3D falls), 25 (new place and people), 26 (furnished rooms, real sitting) and 27 (steady camera), although they were first said on Hindi videos.
