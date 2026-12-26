@@ -1,6 +1,6 @@
 # Sources: Why Farmers Blow-Dry Their Cherries (DRAFT, not approved)
 
-Read 26 Dec 2026. The farmer, sister, buyer, hair dryer, second storm and every quoted line are invented staging.
+Read 26 Dec 2026. The farmer, sister, buyer, hair dryer, second storm, fuel stop and every quoted line are invented staging.
 - S1: CBC (British Columbia): https://amp.cbc.ca/lite/story/1.6884178
 - S2: Canadian Food Focus: https://canadianfoodfocus.org/farming/protecting-canadian-cherry-cropswith-helicopters/
 - S3: Edible Geography, quoting the Seattle Times and pilot Maria Langer: https://www.ediblegeography.com/wet-cherries
