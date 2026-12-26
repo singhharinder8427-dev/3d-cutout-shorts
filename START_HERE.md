@@ -47,7 +47,7 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 
 **"Why Ski Towns Fired Cannons at Mountains"** (`videos/avalanche-cannon/`, 26 Dec 2026): the user's own idea and title. Script APPROVED in English (STOP 2). **Waiting for the voice**: short sample first, then the full take. Nothing built.
 
-**New English Short (user, 26 Dec):** **"Why Utah Throws Fish Out of Planes"** (`videos/fish-plane/`), from the user's own notes. Facts checked (`sources.md`), script and title APPROVED 26 Dec (STOP 2). Voice in (76.1 s film); storyboard v1 APPROVED (STOP 3). Built, all 17 beats pass and locked (`BUILD.md`). **Board shown, awaiting approval and "cloud or PC?" (STOP 4).** Then: half-size motion draft before the full render.
+**New English Short (user, 26 Dec):** **"Why Utah Throws Fish Out of Planes"** (`videos/fish-plane/`), from the user's own notes. Facts checked (`sources.md`), script and title APPROVED 26 Dec (STOP 2). Voice in (76.1 s film); storyboard v1 APPROVED (STOP 3). Built, all 17 beats pass and locked (`BUILD.md`). Board APPROVED (STOP 4, cloud), motion draft checked and fixed. **Full render running; then check it, send it, ask for the verdict.**
 
 **"Why Farmers Put Glasses on Chickens"** (`videos/chicken-glasses/`, 26 Dec 2026): the user's own idea and title. Script v1 and sources written, **waiting at STOP 2** (script approval and "Hindi or English?"). Nothing built.
 

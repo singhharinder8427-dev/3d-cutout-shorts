@@ -57,7 +57,7 @@ export function landY(x, z) {
   return h;
 }
 export const MAP = {
-  fisher: [-1.5, -7], fisher2: [-0.25, -7.9], driver: [2.3, -6.9], mule: [4.15, -6.7],               // the shore camp
+  fisher: [-1.5, -7], fisher2: [-0.82, -7.9], driver: [2.3, -6.9], mule: [4.15, -6.7],               // the shore camp
   p0: [13.75, 19.9], pilot0: [16.12, 21.05], sign: [7.6, 16.1],                                        // plane at the tanks; end of the road
   p1: [-7.3, 19.9], office: [-13.8, 17.6], boss: [-12.45, 20.7],                                     // plane at the fish office
   dock: [-30.2, -8.6, -13.8], hangar: [22.6, 16.8],

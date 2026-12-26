@@ -37,7 +37,7 @@ export const HEAD = 1.36;
 const K = (T, pos, look, fov = 58) => ({ T, pos, look, fov });
 /** Aim so that `head` ([x, z] on ground g, or [x, y, z]) sits `frac` of the frame height from the top; dx shifts the aim sideways (+ = right). */
 const KH = (T, pos, head, frac = 0.42, fov = 56, dx = 0, g = 0) => { const h = head.length === 2 ? [head[0], g + HEAD, head[1]] : head, ax = h[0] - pos[0], az = h[2] - pos[2], d = Math.hypot(ax, az), vis = 2 * d * Math.tan((fov * Math.PI) / 360); return K(T, pos, [h[0] - (az / d) * dx, h[1] - (0.5 - frac) * vis, h[2] + (ax / d) * dx], fov); };
-const rel = (f) => (T, off, look, fov = 58) => { const [x, y, z] = f(T); return K(T, [x + off[0], y + off[1], z + off[2]], [x + look[0], y + look[1], z + look[2]], fov); };
+const rel = (f) => (T, off, look, fov = 58) => { const [x, y, z] = f(T); return { ...K(T, [x + off[0], y + off[1], z + off[2]], [x + look[0], y + look[1], z + look[2]], fov), ride: f, off, look2: look }; };
 const KP = rel((T) => { const p = planeAt(T); return [p.x, p.y, p.z]; }), KM = rel(muleAt);
 const mid = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
 export const FI = MAP.fisher, D1 = MAP.driver, PF = MAP.pilot0, B = MAP.boss, DRP = [-11.8, 21.15], DR0 = [-14.0, 21.1], PL1 = [-10.05, 21.3], B2 = [0.1, 20.6], DOCK = [-30.2, -12.9], DOCKF = [-29.35, -12.2], HUGB = [4.08, -7.3], HUGP = [4.6, -7.22], KD = [6.75, -7.6], MK = [8.2, -7.35], LD = [5.95, -11.6], LEAF = [0.95, -9.8];
@@ -58,7 +58,7 @@ export const ROUTE = [
   // 5: the road ends; up the trail to the mule and its cans
   K(W(62) + 0.06, [7.4, 1.5, 20.5], [7.6, 1.25, 16.1], 56), K(W(63) + 0.25, [6.6, 1.6, 20.3], [6.4, 1.5, 15.5], 57), KM(W(67), [-0.7, 1.5, 4.9], [-0.95, 0.95, 0], 60), KM(W(70) + 0.05, [-0.7, 1.45, 4.5], [-0.75, 0.95, 0], 58), KM(W(74) + 0.05, [0.15, 1.5, 2.6], [0.12, 0.98, 0], 52), KM(E(75) + 0.05, [0.2, 1.5, 2.5], [0.14, 0.98, 0], 52),
   // 6: down to the fish office
-  K(W(77), [-6.6, 3.9, 18.4], [-10.5, 2.2, 14], 58), KH(W(78) + 0.12, [-12.6, 1.5, 24.9], B, 0.42, 56), KH(W(81), [-12.55, 1.5, 24.3], B, 0.42, 56), KH(W(85) + 0.05, [-12.5, 1.5, 23.75], B, 0.43, 56), KH(W(87) + 0.08, [-11.7, 1.5, 28.6], [-11.7, 21], 0.42, 58), KH(W(90) + 0.06, [-13.3, 1.5, 28.2], [-13.5, 21], 0.42, 58),
+  K(W(77), [-7.4, 4.7, 18.0], [-11, 2.6, 13.5], 58), KH(W(78) + 0.12, [-12.6, 1.5, 24.9], B, 0.42, 56), KH(W(81), [-12.55, 1.5, 24.3], B, 0.42, 56), KH(W(85) + 0.05, [-12.5, 1.5, 23.75], B, 0.43, 56), KH(W(87) + 0.08, [-11.7, 1.5, 28.6], [-11.7, 21], 0.42, 58), KH(W(90) + 0.06, [-13.3, 1.5, 28.2], [-13.5, 21], 0.42, 58),
   // 7: along to the propeller and the toy parachute
   KH(W(94) + 0.02, [-11.5, 1.5, 24.8], [-11.45, 20.9], 0.42, 56), K(W(97) + 0.08, [-11.05, 1.5, 22.75], [-10.98, 1.3, 20.2], 54), K(W(98) + 0.1, [-11.05, 1.5, 22.8], [-10.98, 1.3, 20.2], 54), KH(W(101) - 0.05, [-10.93, 1.5, 26.2], [-10.95, 21.2], 0.42, 56), KH(E(104), [-10.91, 1.5, 25.95], [-10.92, 21.2], 0.42, 56),
   // 8: along the plane into Saturday; the flag; plane left, mule right
@@ -78,12 +78,14 @@ export const ROUTE = [
   // 15: up over the mountain, many lakes; down to the block of trout
   K(W(187), [-24, 40, 12], [-18, 12, -45], 60), K(W(190), [-16, 52, 18], [-10, 8, -80], 60), K(W(193) + 0.3, [-11, 53, 16], [-6, 8, -80], 60), K(W(199) + 0.05, [-2.2, 24.5, -7.2], [-2.3, 11.7, -14], 54), K(W(203), [-2.0, 23, -8.0], [-2.1, 11.7, -14], 54),
   // 16: down with a leaf
-  K(W(208) + 0.1, [0.4, 16.8, -4.0], [0.45, 17.0, -9.6], 56), K(W(212) + 0.15, [0.3, 15.0, -3.9], [0.32, 15.3, -9.6], 56), K(W(214) + 0.1, [0.25, H + 1.7, -3.8], [0.25, 13.1, -9.4], 57), K(W(216), [0.22, H + 1.5, -3.8], [0.22, 12.7, -9.4], 57), K(W(217) + 0.12, [0.22, H + 1.5, -4.0], [0.22, 12.65, -9.4], 56),
+  K(W(208) + 0.1, [0.62, 16.8, -4.0], [0.62, 17.0, -9.6], 56), K(W(212) + 0.15, [0.6, 14.6, -3.9], [0.6, 14.9, -9.6], 56), K(W(213) + 0.02, [0.3, H + 1.7, -3.8], [0.3, 13.2, -9.4], 57), K(W(214) + 0.12, [-0.12, H + 1.5, -3.6], [-0.12, 12.75, -9.4], 57), K(W(216), [-0.12, H + 1.5, -3.6], [-0.12, 12.7, -9.4], 57), K(W(217) + 0.12, [-0.1, H + 1.5, -3.8], [-0.1, 12.65, -9.4], 56),
   // 17: the hug, the kick, the parachute; then up into the sky of frame 0
   KH(W(221) + 0.02, [4.3, H + 1.5, -3.2], mid(HUGB, HUGP), 0.42, 56, 0, H), KH(W(223) + 0.1, [4.35, H + 1.5, -3.4], mid(HUGB, HUGP), 0.42, 56, 0, H), KH(W(226) - 0.02, [7.3, H + 1.5, -2.4], [7.35, -7.5], 0.42, 58, 0, H), K(W(228) + 0.05, [7.0, H + 1.5, -2.5], [6.9, 13.6, -8], 58), K(W(231) + 0.12, [5.9, H + 1.5, -3.2], [5.8, 12.75, -11], 58), K(W(235) + 0.05, [5.3, H + 1.5, -2.9], [5.35, 12.75, -9], 58), K(W(238), [5.4, H + 1.5, -4.2], [5.7, 12.7, -11], 57), K(W(239) + 0.12, [5.65, H + 1.5, -7.0], [5.92, 12.5, -11.6], 55), K(END + 0.4, [5.65, H + 1.5, -7.1], [5.92, 12.5, -11.6], 55),
   K(LEN, CL, [CL[0] + 9, CL[1] + 3.1, CL[2] - 5.5], 62),
 ];
+/** Keys that ride with the plane or the mule: between two of them the lens keeps riding (its offset is what eases), sampled every 0.1 s, so it never drifts along its subject. */
+const DENSE = (() => { const out = []; let i = 0; while (i < ROUTE.length) { const a = ROUTE[i]; let j = i; while (a.ride && j + 1 < ROUTE.length && ROUTE[j + 1].ride === a.ride) j++; if (j === i) { out.push(a); i++; continue; } const run = ROUTE.slice(i, j + 1), cv = curve(run.map((k) => [k.T, ...k.off, ...k.look2, k.fov])), n = Math.max(1, Math.round((ROUTE[j].T - a.T) / 0.1)); for (let q = 0; q <= n; q++) { const T = lerp(a.T, ROUTE[j].T, q / n), v = cv(T), [x, y, z] = a.ride(T); out.push(K(T, [x + v[0], y + v[1], z + v[2]], [x + v[3], y + v[4], z + v[5]], v[6])); } i = j + 1; } return out; })();
 /** [T, x, y, z, yaw, pitch, fov] */
-const CK = (() => { let py = 0; return ROUTE.map((k, i) => { const d = V(...k.look).sub(V(...k.pos)), h = Math.hypot(d.x, d.z); let yaw = Math.atan2(-d.x, -d.z); if (i) { while (yaw - py > Math.PI) yaw -= 2 * Math.PI; while (yaw - py < -Math.PI) yaw += 2 * Math.PI; } py = yaw; return [k.T, ...k.pos, yaw, Math.atan2(d.y, h), k.fov]; }); })();
+const CK = (() => { let py = 0; return DENSE.map((k, i) => { const d = V(...k.look).sub(V(...k.pos)), h = Math.hypot(d.x, d.z); let yaw = Math.atan2(-d.x, -d.z); if (i) { while (yaw - py > Math.PI) yaw -= 2 * Math.PI; while (yaw - py < -Math.PI) yaw += 2 * Math.PI; } py = yaw; return [k.T, ...k.pos, yaw, Math.atan2(d.y, h), k.fov]; }); })();
 export const camAt = curve(CK);
 void clamp01; void lerp; void mh;
