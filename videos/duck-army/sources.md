@@ -1,7 +1,7 @@
 # Sources: Why This Vineyard Hires 1,000 Ducks
 
 Checked 26 Dec 2026. The real place is Vergenoegd Löw wine estate, near Stellenbosch, outside Cape Town.
-**Invented staging:** the winemaker and his neighbour as characters, the newspaper, the bet, the orange sauce, the wet morning on two farms, the bucket, her single bunch, her joining the march, and every quoted line. No real person speaks in the film.
+**Invented staging:** the winemaker and his rival as characters, the newspaper, the bet, the orange sauce, the wet morning on two farms, the bucket, her single bunch, her joining the march, and every quoted line. No real person speaks in the film.
 
 Read in full (by a reader that reported short quotes):
 - S1 AFP in The Star, Sep 2026: https://www.thestar.com.my/lifestyle/living/2026/09/12/quacking-down-on-pests-south-african-wine-farm-uses-ducks-for-pest-control (same wire at RTE, 22 Aug 2026: https://www.rte.ie/news/newslens/2026/0822/1588801-ducks-south-african-wine-farm/)
@@ -25,14 +25,14 @@ Could not be opened: Atlas Obscura, Engineering News, CNN, HowStuffWorks, the Re
 | They fit between the vines and use their long necks to take snails off (13) | S3 ("skinny enough to fit between the vines", "pluck snails from high up on the trunk"), S1, S2, S8 |
 | Runner ducks, near Cape Town (15) | S1, S2, S3, S4 |
 | Over 35 years (15) | S4 (1989, the latest date anyone gives), S2 and S6 (1984), S1 (about 40 years), S3 (in 2016: at least 30) |
-| Help keep poison off the farm (15) | S2 and S3 ("They help us not to use poison on the farm"), S7 ("significantly reduce the use of pesticides"), S4 |
+| Help fight snails without poison (15) | S2 and S3 ("They help us not to use poison on the farm"), S7 ("significantly reduce the use of pesticides"), S4 |
 | Kept away from ripe grapes because they would eat them (17) | S1 ("kept away to avoid them being tempted by the fruit"), S5 ("annual leave during the harvest season"; "If they stayed year-round, they would eat the grapes as well"), S6 |
 | Two thousand feet (16) | a thousand ducks, two each |
 
 Caveats
 - **The number moves:** 500 (S8, 2023), 890 plus 400 ducklings to come (S1, Aug 2026), about 1,000 (S1, S3, S4), 1,200 (S2), 1,600 (S5). The description says "about 1,000".
 - **Never say it saves money:** a search summary of Reuters 2016 gives a month of ducks at about 30,000 rand against 50,000 rand of pesticide for a season. Not in the script.
-- **Never say "no poison at all":** the estate says it farms without harmful chemical pesticides; others say reduced, or "we try to". The line says "help keep".
+- **Never say "no poison at all":** the estate says it farms without harmful chemical pesticides; others say reduced, or "we try to". The line says "help fight snails without poison".
 - S5 alone says 1970s; not used. The estate's own page is marketing; nothing rests on it alone except the swim, which is also staging.
 - Hand-picking and the bucket are a joke, not a claim that only ducks work.
 
