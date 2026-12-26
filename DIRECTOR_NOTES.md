@@ -396,6 +396,11 @@ Engine: `kit/gfx.js`, off by default. Turn on per film with `film({ tech: { pcss
 
 - 26 Dec 2026: descriptions for Hindi horror Shorts follow `videos/milk-packet/publish.md`: one Hindi line, one English question, headphones line, hashtags. The user turned down a longer Hindi-only one.
 
+## Verdict on The Second Lamp (26 Dec 2026): "rest of the video is perfect", one flaw
+- **The flaw:** the camera moves up and down unnecessarily, it jitters. Never again (Standing Order 27, now a test in `tools/qa.mjs`). The user keeps the video as it is: change nothing.
+- **Why it slipped through:** motion was judged from separate still frames, and no check measured the camera's height over time. It was reported as fine when it was not.
+- **Keep:** the furnished village house, kitchen on the floor, the father's Indian look, the real seated pose, the 3D faint, the horror sound.
+
 ## Cherry helicopter build notes (26 Dec 2026)
 - **One camera curve for the whole film** (`curve()` in `videos/cherry-helicopter/route.js`): shape-preserving, so no join can jump and no move stops at a key. Check it with arithmetic before rendering anything: peak speed, turn rate, lens in the rotor.
 - **`clearLens` deletes anything near the camera path**, per beat: whole trees vanished at joins and left their fruit in the air. Mark such things `userData.dressing` handling in the prop itself and let them melt near the lens instead.
