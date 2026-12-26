@@ -311,7 +311,7 @@ def chuckle(p):
     return norm(out)
 def slurp(p):
     d = p.get('dur', 0.5); t = T(d); c = 900 + 1700 * t / d; x = noise(d); y = sum(np.where((t >= a) & (t < a + d / 6), band(x, 700 + 280 * i, 1300 + 380 * i), 0) for i, a in enumerate(np.arange(6) * d / 6)); return norm(y * (0.55 + 0.45 * np.sin(2 * np.pi * 27 * t)) * np.sin(np.pi * t / d) + 0 * c)
-WIDE = ('rain', 'thunder', 'rumble', 'ice_groan', 'turbine', 'cheer', 'jet', 'lava', 'fire', 'sea', 'wave', 'water_rush', 'wind', 'crowd', 'engine', 'rocks', 'timber', 'grind')   # mixed wide: a second take fills the sides
+WIDE = ('mower', 'rain', 'thunder', 'rumble', 'ice_groan', 'turbine', 'cheer', 'jet', 'lava', 'fire', 'sea', 'wave', 'water_rush', 'wind', 'crowd', 'engine', 'rocks', 'timber', 'grind')   # mixed wide: a second take fills the sides
 
 def phone(p):
     """An old telephone bell: two gongs hit 22 times a second by one clapper."""
@@ -408,8 +408,63 @@ def glug(p):
     n = p.get('n', 4); gap = p.get('gap', 0.12); out = np.zeros(int(SR * (n * gap + 0.25)))
     for k in range(n): t = T(0.13); f = 210 + 40 * (k % 2) + 520 * (t / 0.13) ** 2; h = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.045) * np.minimum(1, t / 0.006) + 0.12 * band(noise(0.13), 400, 2500) * np.exp(-t / 0.05); i = int(k * gap * SR); out[i:i + len(h)] += h
     return norm(out)
+# ---- farm and body sounds, added by Cow magnets (26 Dec 2026)
+def moo(p):
+    """A cow: a nasal 'mmm' that opens into a long 'ooo' and falls. pitch about 150 (big cow, 95 = groan), strain 0..1 = a groan of pain, `open` = seconds until the mouth opens."""
+    d = p.get('dur', 1.2); t = T(d); u = t / d; st = p.get('strain', 0.0); f0 = p.get('pitch', 150); op = np.clip(t / p.get('open', 0.28 * d), 0, 1)
+    f = f0 * (0.86 + 0.3 * np.sin(np.pi * np.clip(u * 1.15, 0, 1)) ** 0.8 - 0.16 * u + (0.012 + 0.03 * st) * np.sin(2 * np.pi * (5.5 + 2 * st) * t))
+    ph = 2 * np.pi * np.cumsum(f) / SR; buzz = sum(np.sin(k * ph + 0.3 * k) / k ** 0.75 for k in range(1, 30) if k * f0 < 6000) * (1 + (0.12 + 0.55 * st) * np.sin(ph / 2)) + (0.12 + 0.2 * st) * _rng.standard_normal(len(t))
+    hum_ = norm(band(buzz, 90, 330)); ooo = norm(norm(band(buzz, 330, 560)) + 0.6 * norm(band(buzz, 700, 1050)) + 0.28 * norm(band(buzz, 2000, 2900)))
+    return norm(np.tanh(1.5 * (hum_ * (1 - 0.65 * op) + ooo * op)) * np.minimum(1, t / 0.05) * np.clip((d - t) / min(0.28, d * 0.35), 0, 1))
+def heartbeat(p):
+    """lub-dub from inside the chest: rate = beats a second, t0 = film time of the cue (so it beats with the picture), vol = [[s, 0..1]]. Has mid thump and skin noise, so a phone speaker plays it."""
+    d = p.get('dur', 3.0); r = p.get('rate', 1.55); t0 = p.get('t0', 0.0); n = int(SR * d); out = np.zeros(n + SR); k = int(np.ceil(t0 * r - 1e-6))
+    while k / r - t0 < d:
+        for dt, f, a in ((0.0, 58, 1.0), (0.24 / r, 74, 0.72)):
+            i = int((k / r - t0 + dt) * SR); g = T(0.26); q = f * (1 + 1.1 * np.exp(-g / 0.02)); ph = 2 * np.pi * np.cumsum(q) / SR
+            h = 0.75 * np.tanh(2.6 * np.sin(ph) * np.exp(-g / 0.065)) + 1.1 * np.sin(2 * np.pi * (3.1 * f + 60 * np.exp(-g / 0.03)) * g) * np.exp(-g / 0.05) + 0.5 * np.sin(2 * np.pi * 5.3 * f * g) * np.exp(-g / 0.03) + 0.5 * norm(band(noise(0.26), 200, 1100)) * np.exp(-g / 0.024)
+            if i >= 0 and i < n: out[i:i + len(h)] += h * a * np.minimum(1, g / 0.004)
+        k += 1
+    return norm(out[:n]) * _keys(p, d) * fade(d, 0.02, 0.12)
+def squeeze(p):
+    """A stomach wall tightening round you: a wet, rubbery creak that rises, then lets go."""
+    d = p.get('dur', 0.8); t = T(d); u = t / d; f = p.get('pitch', 85) * (1 + 0.9 * u) * (1 + 0.05 * np.sin(2 * np.pi * 11 * t)); ph = 2 * np.pi * np.cumsum(f) / SR
+    rub = band(np.sign(np.sin(ph)) * (0.6 + 0.4 * np.sin(2 * np.pi * 23 * t)), 150, 1300); wet = band(noise(d), 200, 1700) * (0.4 + 0.6 * np.clip(np.sin(2 * np.pi * (9 + 9 * u) * t), 0, 1) ** 2)
+    return norm((0.8 * norm(rub) + 0.9 * norm(wet) + 0.5 * np.sin(0.5 * ph)) * np.sin(np.pi * u ** 0.75) ** 1.1)
+def twang(p):
+    """A tight fence wire snapping: a plucked steel string whose pitch drops as it goes slack."""
+    d = p.get('dur', 0.8); t = T(d); f = p.get('pitch', 330) * (0.55 + 0.45 * np.exp(-t / 0.16)) * (1 + 0.012 * np.sin(2 * np.pi * 17 * t)); ph = 2 * np.pi * np.cumsum(f) / SR
+    return norm(sum(np.sin(k * np.sqrt(1 + 0.004 * k * k) * ph) * np.exp(-t / (0.34 / k ** 0.6)) / k ** 0.6 for k in range(1, 14)) + 0.9 * norm(band(noise(d), 2500, 9000)) * np.exp(-t / 0.012))
+def squirt(p):
+    """A thin jet of milk: a sharp hiss with a wet pulse."""
+    d = p.get('dur', 0.4); t = T(d); return norm((norm(band(noise(d), 1700, 7500)) * (0.8 + 0.2 * np.sin(2 * np.pi * 31 * t)) + 0.35 * norm(band(noise(d), 350, 1300))) * np.minimum(1, t / 0.012) * np.clip((d - t) / 0.09, 0, 1) * (1 - 0.35 * t / d))
+def pail(p):
+    """Milk filling a tin pail: a hiss whose ring climbs in pitch as the pail fills."""
+    d = p.get('dur', 0.8); t = T(d); u = t / d; x = noise(d); n = 6; ring = sum(np.where((u >= i / n) & (u < (i + 1) / n), band(x, (420 + 240 * i) * 0.93, (420 + 240 * i) * 1.07), 0) for i in range(n))
+    return norm((0.75 * norm(band(noise(d), 900, 6500)) + 0.9 * norm(ring)) * (0.85 + 0.15 * np.sin(2 * np.pi * 13 * t)) * np.minimum(1, t / 0.03) * np.clip((d - t) / 0.12, 0, 1))
+def mower(p):
+    """A tractor mower: steady diesel, whining blades and a clattering reel. vol = [[s, 0..1]] by distance, load = [[s, 0..1]] when it bites into something."""
+    d = p.get('dur', 4.0); t = T(d); ld = _keys(p, d, 'load') if p.get('load') else np.zeros(len(t)); f = 27 * (1 - 0.16 * ld); ph = 2 * np.pi * np.cumsum(f) / SR; pulse_ = np.clip(np.sin(ph), 0, 1) ** 4
+    die = norm(band(noise(d), 70, 420)) * (0.2 + pulse_) + 0.8 * sum(np.sin(k * ph) / k ** 0.8 for k in range(1, 9)) / 2.2
+    bl = 2 * np.pi * np.cumsum(310 * (1 - 0.13 * ld)) / SR; blade = sum(np.sin(k * bl + np.sin(ph)) / k for k in range(1, 7)) * (0.7 + 0.3 * np.sin(2 * np.pi * 8.5 * t)); reel = norm(band(noise(d), 1300, 5200)) * np.clip(np.sin(2 * np.pi * 8.5 * t), 0, 1) ** 6
+    return norm(0.8 * norm(band(die, 95, 900)) + 0.42 * norm(blade) + 0.45 * reel + 0.7 * ld * norm(band(noise(d), 500, 4200)) * (0.5 + 0.5 * pulse_)) * _keys(p, d) * fade(d, 0.04, 0.2)
+def clang(p):
+    """Steel hitting a strong magnet: a hard clack, a bright uneven ring, and a short buzz as it settles."""
+    d = p.get('dur', 1.5); t = T(d); f = p.get('pitch', 640); x = sum(a * np.sin(2 * np.pi * f * r * t + r) * np.exp(-t / tau) for r, a, tau in ((1, 0.9, 0.42), (1.007, 0.6, 0.4), (2.32, 0.8, 0.3), (3.87, 0.6, 0.2), (5.41, 0.42, 0.13), (7.9, 0.3, 0.07)))
+    x += 1.3 * norm(band(noise(d), 1500, 9000)) * np.exp(-t / 0.012) + 0.9 * np.sin(2 * np.pi * 120 * t) * np.exp(-t / 0.05); s0 = np.maximum(0, t - 0.06); x += 0.3 * np.sin(2 * np.pi * f * 2.32 * t) * (t > 0.06) * np.clip(np.sin(2 * np.pi * (34 + 60 * s0) * s0), 0, 1) ** 4 * np.exp(-s0 / 0.12)
+    return norm(x * np.clip((d - t) / 0.2, 0, 1))
+def chew(p):
+    """A cow chewing hay: `rate` slow wet crunches a second."""
+    d = p.get('dur', 1.0); r = p.get('rate', 2.6); t = T(d); q = (t * r) % 1.0; g = np.sin(np.pi * np.clip(q / 0.7, 0, 1)) ** 1.5
+    return norm((norm(grains(d, 170, 900, 6500, 0.004)) + 0.45 * norm(band(noise(d), 250, 1500))) * g * fade(d, 0.02, 0.08))
+def cowbell(p):
+    """A small brass bell on a strap: n dull 'tonk's, gap apart."""
+    n = p.get('n', 2); gap = p.get('gap', 0.2); f = p.get('pitch', 780); out = np.zeros(int(SR * (n * gap + 0.7)))
+    for k in range(n): t = T(0.6); h = sum(a * np.sin(2 * np.pi * f * m * (1 + 0.01 * (k % 2)) * t) * np.exp(-t / tau) for m, a, tau in ((1, 1, 0.13), (1.51, 0.7, 0.09), (2.68, 0.45, 0.06), (4.1, 0.3, 0.03))) * (1 - 0.18 * (k % 3)); i = int(k * gap * SR); out[i:i + len(h)] += h
+    return norm(out)
 SFX = {k: v for k, v in globals().items() if callable(v) and k in (
     'heli', 'rain', 'thunder', 'dogshake', 'beep', 'glug',
+    'moo', 'heartbeat', 'squeeze', 'twang', 'squirt', 'pail', 'mower', 'clang', 'chew', 'cowbell',
     'plastic', 'seal', 'hum', 'tube', 'fan', 'breath', 'dog',
     'sprinkler', 'siren', 'dialtone', 'phone', 'splash', 'water_rush', 'drip', 'squelch', 'whoosh', 'thud', 'impact', 'boom', 'clank', 'wood_scrape', 'creak', 'winch', 'gulp', 'hooves', 'snort',
     'whinny', 'footsteps', 'crowd', 'drum_hit', 'drum_roll', 'horn', 'bugle', 'bell', 'chime', 'tick', 'riser', 'downer', 'sting_dark', 'sting_win', 'wind',
