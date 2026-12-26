@@ -410,3 +410,13 @@ Engine: `kit/gfx.js`, off by default. Turn on per film with `film({ tech: { pcss
 - **The motion draft found eight faults that 17 passing beats and a clean board had hidden:** a macro out of focus, a push that pulled back on "swell", a picker popping in, a post crossing the lens, a hill that looked like a glass dome, a face brushing the lens, a dog that changed fur, a dryer aimed past its cherry.
 - **Final files should be light** (user, 26 Dec 2026): "dont make it heavy just make it enough so it looks good on youtube".
 - **Joining rendered parts:** the joined file starts 0.042 s late, so a second encode repeated frame 0 and ran one frame behind the sound. Use `setpts=N/30/TB` and `-r 30`, then compare by frame number (SSIM near 1), never by seeking. Light final: crf 24, 8 Mbit/s.
+
+## Cherry helicopter feedback (26 Dec 2026)
+- **The user:** "Finished as it is" (picked from a list of answers). No changes asked for and nothing singled out, so do not read more into it than that.
+
+## Elephant fence Short: keep to the workflow (user, 26 Dec 2026)
+- After approving the script, the user was offered an elephant test and stopped it: "the next step is you give me the script and I record the voice over send it to you ... don't do this silly mistakes". Order: script, the user's voice, storyboard, build. Do not propose extra steps.
+
+## Replies in chat (user, 26 Dec 2026, fish plane Short)
+- The user did not want voice-making instructions and options after approving the script: "don't throw this unnecessary comments over here", follow the repository's workflow.
+  Keep replies short: what is done and the one thing needed next. For the voice step, just ask for the audio file.

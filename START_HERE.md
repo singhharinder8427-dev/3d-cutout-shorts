@@ -37,7 +37,19 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 
 **YouTube, "Why Farmers Freeze Their Own Fruit", first 16 hours (26 Dec):** 25.1K views (typical for the channel: about 1.7K), 79.6% stayed to watch, average view 1:01 of 1:10, 677 likes, 1 share, +13 subscribers. The user: "its mind blowing". Retention graph still to come: ask for it. Details in `DIRECTOR_NOTES.md`.
 
-**New English Short (user, 26 Dec):** "double down" on the frozen fruit style. Seven ideas researched; recommended: **"Why Farmers Blow-Dry Their Cherries"** (`videos/cherry-helicopter/`, script and sources). **Length: like frozen fruit, about 69 s (user, 26 Dec).** Script APPROVED 26 Dec (STOP 2). Voice in (74.5 s film); storyboard v1 APPROVED (STOP 3, test pictures allowed). Board APPROVED (STOP 4, cloud); rendered in full (74.5 s, 77 MB) with sound effects and no music, sent 26 Dec; film in `videos/cherry-helicopter/final/`, title and description in `publish.md`. **Verdict not given yet: ask.** Read its `BUILD.md`. Eleven render techniques asked for by the user (`DIRECTOR_NOTES.md`, `kit/gfx.js`). The user wants final files light: enough for YouTube, not heavy.
+**New English Short (user, 26 Dec):** "double down" on the frozen fruit style. Seven ideas researched; recommended: **"Why Farmers Blow-Dry Their Cherries"** (`videos/cherry-helicopter/`, script and sources). **Length: like frozen fruit, about 69 s (user, 26 Dec).** Script APPROVED 26 Dec (STOP 2). Voice in (74.5 s film); storyboard v1 APPROVED (STOP 3, test pictures allowed). Board APPROVED (STOP 4, cloud); rendered in full (74.5 s, 77 MB) with sound effects and no music (`sound.py`); film in `videos/cherry-helicopter/final/`, title and description in `publish.md`. **Verdict (26 Dec): "Finished as it is". Change nothing.** Read its `BUILD.md`. Eleven render techniques asked for by the user (`DIRECTOR_NOTES.md`, `kit/gfx.js`). The user wants final files light: enough for YouTube, not heavy.
+
+**"Why Ski Towns Fired Cannons at Mountains"** (`videos/avalanche-cannon/`, 26 Dec 2026): the user's own idea and title. Script APPROVED in English (STOP 2). Voice in (79.5 s film); storyboard v1 written, **waiting at STOP 3**. Nothing built.
+
+**New English Short (26 Dec 2026): "Why Elephants Won't Cross This Fence"** (`videos/elephant-fence/`; topic and title from the user, who wants **very realistic elephants**). Script APPROVED (STOP 2). Voice in (71.7 s, film 72.5 s). Voice and storyboard v1 APPROVED (STOP 3). **Being built**; board at STOP 4 next.
+
+**New English Short (user, 26 Dec):** "Why Farmers Feed Their Cows Magnets" (`videos/cow-magnets/`, English). Script APPROVED 26 Dec (STOP 2). Voice in (72 s film). Storyboard v1 APPROVED (STOP 3, test pictures allowed). **Being built**; board at STOP 4 next. The user wants the camera to travel down inside the cow.
+
+**"Why Ski Towns Fired Cannons at Mountains"** (`videos/avalanche-cannon/`, 26 Dec 2026): the user's own idea and title. Script APPROVED in English (STOP 2). **Waiting for the voice**: short sample first, then the full take. Nothing built.
+
+**New English Short (user, 26 Dec):** **"Why Utah Throws Fish Out of Planes"** (`videos/fish-plane/`), from the user's own notes. Facts checked (`sources.md`), script and title APPROVED 26 Dec (STOP 2). Voice in (76.1 s film); storyboard v1 APPROVED (STOP 3, test pictures allowed). **Now building.**
+
+**"Why Farmers Put Glasses on Chickens"** (`videos/chicken-glasses/`, 26 Dec 2026): the user's own idea and title. Script v1 and sources written, **waiting at STOP 2** (script approval and "Hindi or English?"). Nothing built.
 
 **Hindi horror:** "The Second Lamp" is FINISHED (26 Dec 2026, see section 3). Not Manali Part 2 yet (user, 25 Dec): ask what to make next.
 
@@ -50,6 +62,11 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 **Manali tent series, Part 2** (Hindi horror): not started. Everything needed is in `videos/manali-tent-2/CHECKPOINT.md`.
 
 ## 3. The last Short
+
+**"Why Farmers Blow-Dry Their Cherries"** (`videos/cherry-helicopter/`, 26 Dec 2026, English, Story Not Heard, 74.5 s, 17 beats, sound effects, no music). **Verdict: "Finished as it is"** (26 Dec 2026).
+Nothing singled out, so do not read more into it. Next (user, 26 Dec): a new English Short.
+
+## 3.0000 The Short before it
 
 **"The Second Lamp"** (`videos/second-lamp/`, 26 Dec 2026, Hindi horror, Small Tales, 52.2 s): a village house, new people, recorded horror sound. **Verdict: "rest of the video is perfect", one flaw: the camera bobs up and down.
 Never again (Standing Order 27).** Finished: change nothing. Title and description: `publish.md` (short Hindi + English shape, the one the user prefers). Open: whether the Epidemic Sound recordings may be used on YouTube with the
@@ -185,6 +202,7 @@ Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon
 - **§1–2 Consent and QA:** never render anything without the user's OK; full QA before showing anything.
 
 ## 5. Don't repeat (mistakes already made and flagged)
+- **Adding steps to the workflow** (Elephant fence, 26 Dec 2026): after the script is approved, hand the script over and wait for the user's voice take. No extra tests or renders in between; follow `SKILL.md` in order.
 - **Camera jitter** (The Second Lamp, 26 Dec 2026): an automatic camera placer changed height every 0.7 s. Few landings, placed by hand, one height through a scene. The user noticed it; the checks did not, because motion was judged from still pictures.
 - Empty rooms; a person pushed through a chair instead of sitting on it (The Second Lamp, first board).
 - **Trusting passing QA numbers at the joins** (Empty Crossroads): every beat passed while a thumb, broken glass and a car popped in or out. Render the last
