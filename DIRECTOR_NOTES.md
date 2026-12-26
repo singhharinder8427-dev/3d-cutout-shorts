@@ -424,3 +424,9 @@ Engine: `kit/gfx.js`, off by default. Turn on per film with `film({ tech: { pcss
 ## Cow magnets build notes (26 Dec 2026)
 - **Animals are sculpted now, not assembled:** `videos/cow-magnets/cow.js` makes one smooth skin over real anatomy with a working mouth and fur. Use it instead of tubes and balls. The user has not judged it yet.
 - **Trips inside a body:** warm honey and rose colours, honeycomb walls, light and hay make it wondrous, not gory. See `videos/cow-magnets/BUILD.md`.
+
+## Fish plane build notes (26 Dec 2026)
+- Details in `videos/fish-plane/BUILD.md`. Worth keeping: a real landscape on two levels (lake shelf, waterfall, trail, valley) that all faces the camera, so one lens can travel it without big turns; a drawn mule whose steps are tied to the distance walked;
+  a camera that truly rides with a plane or a mule (`DENSE` in `route.js`); 1,100 modelled trout that fall like leaves.
+- The half-size motion draft again found faults that passing beats had hidden: a one-frame colour jump of the lake, focus jumps in pans, a lens drifting along its subject.
+- Push next time: a light upload file from the start (CRF 23 looks the same and is 40% smaller).
