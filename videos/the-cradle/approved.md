@@ -12,3 +12,4 @@
   Every motion finished: look, reach, grip, hand over, take, sip, stroke. Real steps, hands in front of what they hold. Check it in a short moving clip, sound off, before the board.
 - 26 Dec 2026: voice take received (62.2 s, all 184 words match; the recogniser misheard two sounds only). Pauses shortened to 56.8 s (`tighten.py`), speech untouched. Slightly over the 55 s aim.
 - 26 Dec 2026: storyboard v1 written, camera route tested on paper (`route_check.py`), awaiting approval (STOP 3). Nothing rendered.
+- 26 Dec 2026, STOP 3: the user: "Approve storyboard" (asked together with small test pictures and clips on the cloud while building). The full video render still needs its own OK, after the board and "cloud or PC?".
