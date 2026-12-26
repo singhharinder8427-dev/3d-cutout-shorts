@@ -39,7 +39,7 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 
 **New English Short (user, 26 Dec):** "double down" on the frozen fruit style. Seven ideas researched; recommended: **"Why Farmers Blow-Dry Their Cherries"** (`videos/cherry-helicopter/`, script and sources). **Length: like frozen fruit, about 69 s (user, 26 Dec).** Script APPROVED 26 Dec (STOP 2). Voice in (74.5 s film); storyboard v1 APPROVED (STOP 3, test pictures allowed). Building; next the picture board (STOP 4).
 
-**Next video (user, 25 Dec):** not Manali Part 2 yet. A new, separate Hindi horror Short on a topic like the milk one, same style. Picked: **"The Second Lamp"** (`videos/second-lamp/`, forbidden act). Script and voice in (52.2 s); storyboard v2 approved. Film built (village.js, scene.js); second picture board (furnished house, seated father) APPROVED at STOP 4; rendered on the cloud 26 Dec; horror sound added and sent; the user wants the video left as it is; title and description in `publish.md`. Open: sound licence for YouTube (user told). Check: 13 of 14 scenes pass; scene 7 has the father crossing in front of the boy. Motion checked. Newest rule: Standing Order 26 (rooms lived in, people really sit). Standing Order 20 (3D fall): reminded; build it in this video.
+**Hindi horror:** "The Second Lamp" is FINISHED (26 Dec 2026, see section 3). Not Manali Part 2 yet (user, 25 Dec): ask what to make next.
 
 **Also from the user (24 Dec): the voice was too slow for a Short. Next time get a fast read and have a sample approved first (Standing Order 21). "Long way to go": keep raising the horror.**
 
@@ -50,6 +50,13 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 **Manali tent series, Part 2** (Hindi horror): not started. Everything needed is in `videos/manali-tent-2/CHECKPOINT.md`.
 
 ## 3. The last Short
+
+**"The Second Lamp"** (`videos/second-lamp/`, 26 Dec 2026, Hindi horror, Small Tales, 52.2 s): a village house, new people, recorded horror sound. **Verdict: "rest of the video is perfect", one flaw: the camera bobs up and down.
+Never again (Standing Order 27).** Finished: change nothing. Title and description: `publish.md` (short Hindi + English shape, the one the user prefers). Open: whether the Epidemic Sound recordings may be used on YouTube with the
+user's free Higgsfield plan (the user was told; the same question covers Milk packet and Manali): settle the sound source before the next Short's sound.
+Reuse: `furniture.js`, `village.js`, the seated pose and the 3D faint in `scene.js`. **Do not reuse** its camera (`frames()`).
+
+## 3.000 The Short before it
 **"The Fifth Name in the Echo", Manali tent Part 1** (`videos/manali-tent-1/`, 24 Dec 2026): 56 s, 14 beats, Hindi horror, first part of a 3-part series for Small Tales. Rendered on the cloud with 93 sound cues.
 - **The user's verdict (25 Dec 2026):** "Great video part one". Finished: change nothing unless asked. The film is in the repository: `final/manali-tent-part-1.mp4`; title and description in `publish.md`.
 - **What was new:** solid people (`people3d.js`), captions that change colour with the fear (`captions.js`), dialogue voices made from the user's own take (`voices.py`), her shadow, fingers and face in one computed tent cloth (`tent.js`), real night with one lantern, near silence before the answer.
@@ -160,6 +167,9 @@ Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon
 **"Why Farmers Paint Eyes on Cow Butts"** (`videos/cow-eyes/`): the animals (lions especially) looked like dummies; the first ~4 s felt static.
 
 ## 4. The latest rules (newest first; full text in `STANDING_ORDERS.md`)
+- **27 (26 Dec 2026): the camera never bobs up and down.** One smooth continuous shot. `node tools/qa.mjs camera videos/<slug>` must pass before a board is shown and before any render.
+- **26 (26 Dec 2026): rooms are lived in, and people really sit** on their chairs.
+- **25 (25 Dec 2026): new setting and new people** for every Short.
 - **Hindi horror (23 Dec 2026):** `guide/horror.md` (generator, logic table, script check, `kit/horror.js` acting and look) and `guide/horror_research.md`. The closet story (`videos/closet-guest/`) is parked.
 - **§14 Ask "Hindi or English?" before making any video:** the first question of every new Short, before ideas or a script. Never assume. Hindi: `guide/hindi.md` (script and captions in Devanagari, easy everyday words, never Sanskrit), not yet used on a real Short.
 - **§13 Characters feel things:** everyone on screen, background people too, shouts, cries, laughs or panics for a reason. No one just stands and watches.
@@ -175,6 +185,8 @@ Dutch polder (dike, sluices, flood, farms, windmills, Naarden fort, army, cannon
 - **§1–2 Consent and QA:** never render anything without the user's OK; full QA before showing anything.
 
 ## 5. Don't repeat (mistakes already made and flagged)
+- **Camera jitter** (The Second Lamp, 26 Dec 2026): an automatic camera placer changed height every 0.7 s. Few landings, placed by hand, one height through a scene. The user noticed it; the checks did not, because motion was judged from still pictures.
+- Empty rooms; a person pushed through a chair instead of sitting on it (The Second Lamp, first board).
 - **Trusting passing QA numbers at the joins** (Empty Crossroads): every beat passed while a thumb, broken glass and a car popped in or out. Render the last
   frame before and the first after every join and look at them. Turns above about 400 degrees per second read as cuts.
 - **Leaving the last joke too soon:** hold the final picture about 0.4 s after the last word before swinging back to frame 0.

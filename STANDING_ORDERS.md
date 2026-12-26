@@ -228,3 +228,12 @@ displacement mapping, fractal trees, procedural textures, ambient occlusion, par
   a rug, a clock, a calendar, clothes on pegs; outside, a cycle, a hand pump, washing. (`videos/second-lamp/furniture.js`.)
 - A seated person sits ON the seat: hips at seat height, thighs over the front edge, knees bent, feet on the floor, the chair's
   back behind them. Never a standing card pushed through a chair.
+
+## 27. The camera never bobs up and down (user, 26 Dec 2026)
+"This video jitters so much, like the camera is moving up and down unnecessarily. Please don't repeat this again, we need one continuous shot as we always do. It should never happen again." (The Second Lamp.)
+- One continuous shot means one smooth, calm path. The lens rises or falls only when the story needs it, then holds its height. Never up, down, up, down to "keep it moving".
+- **Cause that time:** a camera placer chose a new spot and height every 0.7 s (`frames()` in `videos/second-lamp/scene.js`): 37 changes of direction in 52 s. **Never copy it.** Place a few landings by hand
+  (about one per spoken line), keep one height through a scene, and fix a framing problem by moving the people or one landing, not by adding landings.
+- **Must pass before any board is shown and before any render:** `node tools/qa.mjs camera videos/<slug>` (under a minute; every full QA run does it too). Limits come from films the user liked: height changes
+  direction at most 3 times per 10 s, tilt at most 7, and no steady wobble. A FAIL here means no render.
+- Then watch the half-size draft as **motion** (consecutive frames), not only as separate stills: stills cannot show jitter.

@@ -53,6 +53,11 @@ if (!S) {
         }
         await post('/stat', { kind: 'qa', data: out }, true);
       }
+      if (job.type === 'camera') {      // the lens alone, every frame of the whole film: nothing is drawn, so it takes seconds
+        const s = await scene('off'), out = [];
+        s.shots.forEach((sh, i) => { const w = s.world(i), c = w.camera, n = Math.round((sh.to - sh.from) * 30); for (let k = 0; k < n; k++) { const t = k / 30; if (w.cameraFn) w.cameraFn(t, c); else w.update(t); c.updateMatrixWorld(true); const e = c.matrixWorld.elements; out.push([+(sh.from + t).toFixed(3), e[12], e[13], e[14], -e[8], -e[9], -e[10]].map((v) => +v.toFixed(4))); } });
+        await post('/stat', { kind: 'camera', data: out }, true);
+      }
       if (job.type === 'anatomy') { const P = await import('/video/props.js'); await post('/stat', { kind: 'anatomy', data: P.horse({}).userData.measure() }, true); }
       if (job.type === 'audio') { const { collectAudio } = await import('/kit/audio.js'); const s = await scene('off'); await post('/stat', { kind: 'audio', data: collectAudio(s) }, true); }
       if (job.type === 'audit') { const s = await scene('off'); await post('/stat', { kind: 'audit', audit: s.audit({ step: 0.25 }) }, true); }

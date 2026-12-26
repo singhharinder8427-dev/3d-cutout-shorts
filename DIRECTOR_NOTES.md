@@ -395,3 +395,8 @@ displacement mapping, fractal trees, procedural textures, ambient occlusion, par
 Engine: `kit/gfx.js`, off by default. Turn on per film with `film({ tech: { pcss: true, ao: true, sunSize: 0.018 } })`; puddles and lakes with `planarMirror` + `waterMaterial` (first used in `videos/cherry-helicopter/world.js`).
 
 - 26 Dec 2026: descriptions for Hindi horror Shorts follow `videos/milk-packet/publish.md`: one Hindi line, one English question, headphones line, hashtags. The user turned down a longer Hindi-only one.
+
+## Verdict on The Second Lamp (26 Dec 2026): "rest of the video is perfect", one flaw
+- **The flaw:** the camera moves up and down unnecessarily, it jitters. Never again (Standing Order 27, now a test in `tools/qa.mjs`). The user keeps the video as it is: change nothing.
+- **Why it slipped through:** motion was judged from separate still frames, and no check measured the camera's height over time. It was reported as fine when it was not.
+- **Keep:** the furnished village house, kitchen on the floor, the father's Indian look, the real seated pose, the 3D faint, the horror sound.

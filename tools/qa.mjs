@@ -9,6 +9,7 @@
 //   node tools/qa.mjs lock videos/<slug> --beats 3,4 lock beats that pass (refuses a failing beat); stores 3 frame hashes + the beat's source hash
 //   node tools/qa.mjs unlock videos/<slug> --beats 3  release a lock (only when the user asks for a change to that beat)
 //   node tools/qa.mjs verify videos/<slug>           re-render the locked beats' frames and compare to the lock: LOCK BROKEN if an edit changed one
+//   node tools/qa.mjs camera videos/<slug>           the whole film's camera path only (under a minute): fails if the lens bobs up and down (Standing Order 27)
 // Needs CHROME=<headless shell> in the cloud (see CLAUDE.md). Writes out/qa_report.md and out/qa_raw.json.
 import { createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
@@ -18,7 +19,7 @@ import { fileURLToPath } from 'node:url';
 
 const KIT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const argv = process.argv.slice(2);
-const cmd = ['lock', 'unlock', 'verify'].includes(argv[0]) ? argv.shift() : 'run';
+const cmd = ['lock', 'unlock', 'verify', 'camera'].includes(argv[0]) ? argv.shift() : 'run';
 const has = (k) => argv.includes(`--${k}`);
 const arg = (k, d) => { const i = argv.indexOf(`--${k}`); return i >= 0 && argv[i + 1] && !argv[i + 1].startsWith('--') ? argv[i + 1] : d; };
 const VIDEO = path.resolve(argv.find((a) => !a.startsWith('--') && fs.existsSync(path.join(path.resolve(a), 'scene.js'))) || '');
@@ -100,6 +101,19 @@ if (has('anatomy')) {
   for (const [k, [lo, hi]] of Object.entries(RULES.anatomy)) { const ok = a[k] >= lo && a[k] <= hi; if (!ok) bad++; console.log(`${ok ? 'PASS' : 'FAIL'}  horse ${k} = ${a[k]}  (real horse ${lo}..${hi})`); }
   process.exit(bad ? 1 : 0);
 }
+// ---------------------------------------------------------------- bobbing (26 Dec 2026, user: "it should never happen again")
+// Measured on films the user liked: Milk packet 2.2 height turns and 6.7 tilt turns per 10 s, Manali 2.0 and 3.9. The Second Lamp, which bobbed: 7.1 and 9.4.
+export const BOB = { height: 3, tilt: 7, run: 4, runS: 3 };   // turns per 10 s; and never `run` height turns inside `runS` seconds (a steady wobble)
+function cameraCheck() {
+  renderer(['--camera', '--half']); const P = JSON.parse(fs.readFileSync(path.join(OUT, 'camera_path.json'), 'utf8')), T = P.length / 30;
+  const turns = (a, tol) => { let hi = a[0], lo = a[0], d = 0; const at = []; a.forEach((v, i) => { hi = Math.max(hi, v); lo = Math.min(lo, v); if (d >= 0 && v < hi - tol) { if (d) at.push(P[i][0]); d = -1; lo = v; } else if (d <= 0 && v > lo + tol) { if (d) at.push(P[i][0]); d = 1; hi = v; } }); return at; };
+  const h = turns(P.map((p) => p[2]), 0.04), tl = turns(P.map((p) => Math.asin(Math.max(-1, Math.min(1, p[5]))) * 180 / Math.PI), 1.5), per = (a) => a.length / T * 10;
+  const runs = h.filter((t, i) => i >= BOB.run - 1 && t - h[i - BOB.run + 1] <= BOB.runS), rows = [
+    ['camera height changes direction', per(h) <= BOB.height, `${per(h).toFixed(1)} per 10 s (max ${BOB.height})`], ['camera tilt changes direction', per(tl) <= BOB.tilt, `${per(tl).toFixed(1)} per 10 s (max ${BOB.tilt})`],
+    ['no steady up-and-down wobble', !runs.length, runs.length ? `wobbles near ${runs.slice(0, 12).map((t) => t.toFixed(1)).join(', ')} s` : 'none']];
+  for (const [n, ok, v] of rows) console.log(`${ok ? 'PASS' : 'FAIL'}  ${n}: ${v}`); return rows.filter((r) => !r[1]).length;
+}
+if (cmd === 'camera') process.exit(cameraCheck() ? 1 : 0);
 const metrics = (beats) => { if (!beats.length) return []; renderer(['--qa', '--beats', beats.join(','), '--step', arg('step', '0.1')]); return JSON.parse(fs.readFileSync(path.join(OUT, 'qa_raw.json'), 'utf8')); };
 function report(data, allData) {
   const lines = ['# QA report (numbers, 20 Dec 2026)', '', `Rules: tools/qa.mjs RULES. Locked beats: ${Object.keys(lock.beats).join(', ') || 'none'}.`, ''];
@@ -133,11 +147,13 @@ if (cmd === 'verify' || cmd === 'run') {
     if (cmd === 'verify') process.exit(broken || stale.length ? 1 : 0);
   } else if (cmd === 'verify') { console.log('no locked beats'); process.exit(0); }
   const todo = arg('beats', '') ? parseBeats([]) : has('all') ? allBeats() : allBeats().filter((b) => !lock.beats[b]);
-  if (!todo.length) { console.log('every beat is locked'); process.exit(0); }
+  const bob = arg('beats', '') ? 0 : cameraCheck();      // the whole film's camera, on every full run
+  if (!todo.length) { console.log('every beat is locked'); process.exit(bob ? 1 : 0); }
   const data = metrics(todo);
   const nFail = report(data, data);
+  if (bob) console.log('\nCAMERA BOBS: fix the camera path first (Standing Order 27). Do not render.');
   console.log(nFail ? `\n${nFail} beat(s) FAIL. Fix only those, then run again.` : '\nall measured beats PASS. Lock them: node tools/qa.mjs lock ' + path.relative(process.cwd(), VIDEO) + ' --beats ' + todo.join(','));
-  process.exit(nFail ? 1 : 0);
+  process.exit(nFail || bob ? 1 : 0);
 }
 if (cmd === 'lock') {
   const beats = parseBeats([]); if (!beats.length) { console.error('lock needs --beats'); process.exit(1); }
