@@ -63,8 +63,8 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 
 ## 3. The last Short
 
-**"Why Farmers Blow-Dry Their Cherries"** (`videos/cherry-helicopter/`, 26 Dec 2026, English, Story Not Heard, 74.5 s, 17 beats, sound effects, no music). **Verdict: "Finished as it is"** (26 Dec 2026).
-Nothing singled out, so do not read more into it. Next (user, 26 Dec): a new English Short.
+**"Why Farmers Blow-Dry Their Cherries"** (`videos/cherry-helicopter/`, 26 Dec 2026, English, Story Not Heard, 74.5 s, 17 beats, sound effects, no music). **Verdict: "brilliant", "the rest is perfect"; one flaw:
+the helicopter and its wind cannot be heard as it arrives (Standing Order 28).** Project closed (26 Dec 2026): do not re-render. **Keep this method:** `BUILD.md` in its folder, one camera curve (`route.js`), a motion draft before the full render. Next (user, 26 Dec): a new English Short.
 
 ## 3.0000 The Short before it
 
