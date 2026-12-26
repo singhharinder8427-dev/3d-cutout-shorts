@@ -25,6 +25,7 @@ Read 26 Dec 2026. The farmer, the show-off, the fair, the fridge magnets, the sh
 | Usually stays for life (15) | S4, S7 |
 | Compass shows whether a magnet is there (15) | S5, S8 |
 | A magnet is also the treatment (17) | S1, S2, S3 |
+| The second stomach has honeycomb walls (picture, 10) | https://en.wikipedia.org/wiki/Reticulum_(anatomy) (not opened; general knowledge) |
 
 Caveats: metal inside is not the same as illness, most of it did no harm. Reaching the heart is occasional (S1). Magnets do not always work: used as
 a treatment they caught the metal in about half of cows in two studies (search summary). They do not hold aluminium. Fewer cases since twine replaced baling wire.

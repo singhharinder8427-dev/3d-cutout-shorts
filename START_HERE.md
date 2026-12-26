@@ -39,13 +39,15 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 
 **New English Short (user, 26 Dec):** "double down" on the frozen fruit style. Seven ideas researched; recommended: **"Why Farmers Blow-Dry Their Cherries"** (`videos/cherry-helicopter/`, script and sources). **Length: like frozen fruit, about 69 s (user, 26 Dec).** Script APPROVED 26 Dec (STOP 2). Voice in (74.5 s film); storyboard v1 APPROVED (STOP 3, test pictures allowed). Board APPROVED (STOP 4, cloud); preview sent; sound effects added on request (`sound.py`, no music). **Verdict (26 Dec): "Finished as it is". Change nothing.** Read its `BUILD.md`. Eleven render techniques asked for by the user (`DIRECTOR_NOTES.md`, `kit/gfx.js`). The user wants final files light: enough for YouTube, not heavy.
 
+**"Why Ski Towns Fired Cannons at Mountains"** (`videos/avalanche-cannon/`, 26 Dec 2026): the user's own idea and title. Script APPROVED in English (STOP 2). Voice in (79.5 s film); storyboard v1 written, **waiting at STOP 3**. Nothing built.
+
 **New English Short (26 Dec 2026): "Why Elephants Won't Cross This Fence"** (`videos/elephant-fence/`; topic and title from the user, who wants **very realistic elephants**). Script APPROVED (STOP 2). Voice in (71.7 s, film 72.5 s). **Storyboard v1 waiting at STOP 3.** Nothing built. No extra tests: the elephant is made in the build.
 
-**New English Short (user, 26 Dec):** "Why Farmers Feed Their Cows Magnets" (`videos/cow-magnets/`, English). Script APPROVED 26 Dec (STOP 2). **Waiting for the voice**: short sample first, then the full take. Nothing built. The user wants the camera to travel down inside the cow.
+**New English Short (user, 26 Dec):** "Why Farmers Feed Their Cows Magnets" (`videos/cow-magnets/`, English). Script APPROVED 26 Dec (STOP 2). Voice in (72 s film). Storyboard v1 APPROVED (STOP 3, test pictures allowed). **Being built**; board at STOP 4 next. The user wants the camera to travel down inside the cow.
 
 **"Why Ski Towns Fired Cannons at Mountains"** (`videos/avalanche-cannon/`, 26 Dec 2026): the user's own idea and title. Script APPROVED in English (STOP 2). **Waiting for the voice**: short sample first, then the full take. Nothing built.
 
-**New English Short (user, 26 Dec):** **"Why Utah Throws Fish Out of Planes"** (`videos/fish-plane/`), from the user's own notes. Facts checked (`sources.md`), script and title APPROVED 26 Dec (STOP 2). **Next: a fast voice sample, then the full take.**
+**New English Short (user, 26 Dec):** **"Why Utah Throws Fish Out of Planes"** (`videos/fish-plane/`), from the user's own notes. Facts checked (`sources.md`), script and title APPROVED 26 Dec (STOP 2). Voice in (76.1 s film); storyboard v1 written, **awaiting approval (STOP 3)**. Nothing built or rendered.
 
 **"Why Farmers Put Glasses on Chickens"** (`videos/chicken-glasses/`, 26 Dec 2026): the user's own idea and title. Script v1 and sources written, **waiting at STOP 2** (script approval and "Hindi or English?"). Nothing built.
 

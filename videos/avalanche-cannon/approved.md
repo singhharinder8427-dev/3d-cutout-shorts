@@ -2,3 +2,4 @@
 
 - 26 Dec 2026: the user gave the idea, title and three sources. Script v1 drafted in English (language to be confirmed), waiting at STOP 2. Nothing approved yet.
 - 26 Dec 2026, STOP 2: the user approved the script and title, in English (Story Not Heard). Use `script.txt` word for word (242 words). Next: a short voice sample for pace (Standing Order 21), then the full take.
+- 26 Dec 2026: voice take received (85.7 s, matches the script). Pauses shortened to 78.9 s, no speed-up; harder cutting damaged a word ("skiers"). Film about 79.5 s, longer than the 69 s the user likes: told them. Storyboard v1 written, awaiting approval (STOP 3).
