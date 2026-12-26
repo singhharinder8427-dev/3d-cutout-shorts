@@ -1,3 +1,12 @@
 # Approvals: The Cradle
 - 26 Dec 2026: the user brought the idea (cloth cradle rocks by itself, heavy creak, baby in mother's lap at the twist, everyone blames the wind or the family). Language: Hindi, Small Tales.
 - 26 Dec 2026: script v1 written, awaiting approval (STOP 2). Proposed, not yet approved: a round mud house in Kutch, because The Second Lamp was also a village mud house (Standing Order 25).
+- 26 Dec 2026, STOP 2: the user: "script is approved" (script.txt, sha256 5244f26b0154…). Use it word for word. The Kutch house was part of the same question and the user raised nothing against it: go on with it, confirm at the storyboard. Next: the user's voice take (fast read).
+
+## The user's instructions for this video
+- 26 Dec 2026: "we have to take care of every motion during when dadi think maa kar rahi hai and ma sochti hai dadi it should be clearly depicted".
+  Line 3 must read with the sound off: who thinks what about whom. Plan for the storyboard (proposed to the user, not yet approved):
+  1. on "दादी": mother looks across at grandmother, thankful, and holds out a cup of tea; the wall mirror beside mother shows what she imagines: grandmother rocking the cradle at night.
+  2. the camera travels with the cup to grandmother; on "माँ" the mirror beside her shows what she imagines: mother rocking the cradle at night. She strokes mother's head: poor girl, up all night.
+  3. each takes the other's kindness as proof. Between them the cradle sways a little by itself and nobody looks.
+  Every motion finished: look, reach, grip, hand over, take, sip, stroke. Real steps, hands in front of what they hold. Check it in a short moving clip, sound off, before the board.
