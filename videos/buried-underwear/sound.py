@@ -50,7 +50,8 @@ for i in range(3): c(W(208) + 0.48 * i, 'drip', -16 - (i % 2), pan=-0.1 * i)
 c(W(211), 'chime', -15); c(W(218), 'grind', -23, dur=0.8)
 # ---- 18: hers flies away; seeds; sprouts; the cuff; the crow takes that too
 c(EV['sow'], 'rustle', -13, dur=0.5)
-for i in range(3): c(W(227) - 0.05 + 0.2 * i, 'pop', -16 - i % 3, pan=0.12 * (i - 2))
+for i in range(2): c(W(227) - 0.05 + 0.2 * i, 'pop', -16 - i % 3, pan=0.12 * (i - 2))
+c(70.82, 'whoosh', -13, dur=0.4); c(71.4, 'flop', -17)                    # her old pair goes over her shoulder and lands
 c(EV['dig'], 'earth', -9, dur=0.35); c(EV['dig'] + 0.2, 'earth', -10, dur=0.35); c(EV['cuff'] - 0.1, 'pop', -9); c(EV['thief'] - 0.6, 'wingbeat', -7, 0.6, dur=1.6, vol=[[0, 0.3], [0.55, 1], [1.0, 0.8], [1.6, 0.1]]); c(EV['thief'] + 0.02, 'paper', -10, False, dur=0.2); c(EV['thief'] + 0.28, 'caw', -9, False, n=1); 
 S.sort(key=lambda x: x['t'])
 CH = ['G', 'C', 'G', 'D', 'G', 'C', 'Am', 'D', 'C', 'G', 'C', 'D', 'G', 'D', 'Em', 'Am', 'Em', 'C', 'D', 'G', 'Em', 'Am', 'D', 'G', 'C', 'G', 'Em', 'Am', 'C', 'D', 'G', 'D']
