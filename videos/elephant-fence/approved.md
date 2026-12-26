@@ -5,3 +5,4 @@
 - Script v1 (`script.txt`) shown at STOP 2: awaiting approval.
 - 26 Dec 2026, STOP 2: script approved (`script.txt`, 241 words, 18 lines). Use it word for word.
 - 26 Dec 2026: the user stopped the elephant test before anything was built: follow the workflow in order. **Waiting for the voice take, which the user records.** Then word timings, storyboard (STOP 3), and the elephant in the build.
+- 26 Dec 2026: voice take received (79.0 s), words match the script. Pauses shortened to 74.2 s, no speed-up. Storyboard v1 written, awaiting approval (STOP 3).
