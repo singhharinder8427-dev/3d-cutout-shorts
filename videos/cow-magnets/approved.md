@@ -5,3 +5,7 @@
 - 26 Dec 2026, STOP 2: the user approved the script (`script.txt`, 240 words, 17 lines) and the title. Use it word for word.
 - 26 Dec 2026: voice take received (76.9 s, every word matches). 31 pauses shortened to 71.5 s, no speed-up. Storyboard v1 written, awaiting approval (STOP 3). Nothing built or rendered.
 - 26 Dec 2026, STOP 3: the user approved storyboard v1, including small test pictures while building. No sound asked for. Next: build, numeric QA, board (STOP 4).
+- 26 Dec 2026: film built (17 beats, 72 s). All 17 beats pass `tools/qa.mjs` and are locked; `qa.mjs camera` passes (1.0 height turns and 3.6 tilt turns per 10 s); all 16 joins compared; frames do not depend on draw order. Picture board shown at STOP 4, awaiting approval and the
+  "cloud or PC?" answer. No video rendered. No sound asked for yet.
+  Differs from storyboard v1: ten X-ray plates on a wall instead of ten cattle walking past; only her cow walks behind the live screen; the vet stands instead of kneeling; the judge walks in on fair morning; a small heart glows on her cow's chest on "heart".
+  Render estimate on the cloud: about 1 s a frame in a light scene with 4 workers, more with both cows in view: roughly 1 to 2 hours for the film, about 15 minutes for a half-size draft first. Not measured on a whole beat.

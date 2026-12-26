@@ -419,3 +419,7 @@ Engine: `kit/gfx.js`, off by default. Turn on per film with `film({ tech: { pcss
 ## Replies in chat (user, 26 Dec 2026, fish plane Short)
 - The user did not want voice-making instructions and options after approving the script: "don't throw this unnecessary comments over here", follow the repository's workflow.
   Keep replies short: what is done and the one thing needed next. For the voice step, just ask for the audio file.
+
+## Cow magnets build notes (26 Dec 2026)
+- **Animals are sculpted now, not assembled:** `videos/cow-magnets/cow.js` makes one smooth skin over real anatomy with a working mouth and fur. Use it instead of tubes and balls. The user has not judged it yet.
+- **Trips inside a body:** warm honey and rose colours, honeycomb walls, light and hay make it wondrous, not gory. See `videos/cow-magnets/BUILD.md`.
