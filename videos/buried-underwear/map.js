@@ -14,7 +14,7 @@ export const EV = {
 };
 // ---------------------------------------------------------------- marks [x, z]
 export const M1 = [H1, -0.52], N1 = [0.52, -0.95], N2 = [H2 + 0.02, -0.52], N3 = [1.35, -2.5], LL1 = [-5.4, -0.6], LL2 = [-0.36, -1.3], SIGN = [-4.6, -0.85], N4 = [1.3, -0.55];
-export const SW = [6.2, 6.88, 7.56, 8.24, 8.92], LAB = [0.3, -0.17];                           // the Swiss front row: a volunteer behind each planting hole; the microbe with the test tube, at the foot of the fence
+export const SW = [6.2, 6.88, 7.56, 8.24, 8.92], LAB = [0.27, -0.17];                           // the Swiss front row: a volunteer behind each planting hole; the microbe with the test tube, at the foot of the fence
 
 // ---------------------------------------------------------------- the camera
 /** A smooth curve through [T, ...numbers] keys: shape-preserving cubic (no overshoot, no stop at the keys unless two keys agree). */
@@ -38,7 +38,7 @@ export const ROUTE = [
   // 5: along the bank to the valley's best field, the sign, the landlady with a handful of soil
   K(W(57), [-4.45, HI, 4.15], [-4.72, HEAD, -0.8], 0.42, 58), K(W(60) + 0.1, [-4.7, HI, 4.0], [-4.86, HEAD, -0.8], 0.42, 58), K(W(66), [-5.2, HI, 3.3], face(LL1), 0.42, 56), K(E(70) - 0.4, [-5.18, HI, 3.05], face(LL1), 0.42, 56),
   // 6: back along the bank to her hole; the sock flies over the fence to him
-  K(W(74) - 0.02, [0.55, HI, 4.05], [0.75, 1.0, -0.5], 0.315, 58), K(W(78), [0.46, HI, 4.0], [0.72, 1.2, -0.5], 0.4, 58), K(W(83) + 0.1, [-0.02, HI, 4.55], [0.02, 1.3, -0.5], 0.41, 60), K(E(89) - 0.05, [0.03, HI, 4.45], [0.04, 1.3, -0.5], 0.41, 60),
+  K(W(74) - 0.02, [0.55, HI, 4.05], [0.75, 1.0, -0.5], 0.3, 58), K(W(78), [0.46, HI, 4.0], [0.72, 1.2, -0.5], 0.4, 58), K(W(83) + 0.1, [-0.02, HI, 4.55], [0.02, 1.3, -0.5], 0.41, 60), K(E(89) - 0.05, [0.03, HI, 4.45], [0.04, 1.3, -0.5], 0.41, 60),
   // 7: he plants the sock beside it
   K(W(93), [-1.2, HI - 0.05, 3.05], [-1.24, 0.05, -0.2], 0.5, 58), K(E(94), [-1.22, HI - 0.05, 3.15], [-1.24, 0.05, -0.2], 0.5, 58),
   // 8: one climb: her bare field and his clover in one picture, the fence between
@@ -52,11 +52,11 @@ export const ROUTE = [
   // 12, 13, 14: hers, his, the key
   K(W(143), [0.62, HI, 4.0], [0.7, HEAD, -0.6], 0.45, 58), K(E(151), [0.5, HI, 4.0], [0.58, HEAD, -0.7], 0.45, 58), K(W(155), [-0.62, HI, 3.75], [-0.75, HEAD, -0.7], 0.42, 57), K(E(161), [-0.6, HI, 3.55], [-0.72, HEAD, -0.7], 0.42, 57), K(W(168), [-0.1, HI, 4.35], [-0.04, HEAD, -0.8], 0.42, 60), K(E(168) + 0.15, [-0.02, HI, 4.35], [0.02, HEAD, -0.8], 0.42, 60),
   // 15: along the bank to the Swiss gardens, down to the black soil, back left with the eating
-  K(W(173), [6.6, HI, 4.7], [6.8, HEAD, -0.8], 0.44, 60), K(W(177) + 0.1, [7.9, HI, 4.5], [8.0, HEAD, -0.8], 0.43, 60), K(W(181) + 0.05, [8.42, LO, 3.05], [8.36, -0.18, 0], 0.42, 59), K(W(184), [6.75, LO, 2.95], [6.7, -0.18, 0], 0.42, 59), K(E(185), [6.45, LO, 2.9], [6.4, -0.18, 0], 0.42, 59),
+  K(W(173), [6.6, HI, 4.7], [6.8, HEAD, -0.8], 0.44, 60), K(W(177) + 0.1, [7.9, HI, 4.5], [8.0, HEAD, -0.8], 0.43, 60), K(W(181) + 0.05, [8.74, LO, 3.2], [8.7, -0.18, 0], 0.42, 59), K(W(184), [6.75, LO, 3.05], [6.7, -0.18, 0], 0.42, 59), K(E(185), [6.45, LO, 2.9], [6.4, -0.18, 0], 0.42, 59),
   // 16: a front door in the dead soil, a pizza on the step
-  K(W(191) + 0.1, [2.9, LO - 0.02, 1.75], [DOOR, -0.3, 0], 0.42, 55), K(E(199) - 0.02, [2.8, LO - 0.02, 1.55], [DOOR, -0.3, 0], 0.42, 55),
+  K(W(191) - 0.03, [2.88, LO - 0.02, 1.75], [DOOR, -0.3, 0], 0.42, 55), K(E(199), [2.78, LO - 0.02, 1.7], [DOOR, -0.3, 0], 0.42, 55),
   // 17: past the test tube at the foot of the fence, into his soil: the microbes feed a carrot; up to her, with her whole pair
-  K(EV.lab, [0.4, LO, 1.75], [0.3, -0.2, 0], 0.42, 57), K(E(204), [0.12, LO, 1.65], [0.05, -0.2, 0], 0.42, 57), K(W(208), [-1.55, LO, 1.5], [-1.65, -0.22, 0], 0.42, 57), K(E(211), [-1.88, LO, 1.35], [-1.94, -0.22, 0], 0.42, 57), K(W(215) + 0.12, [1.18, HI, 3.5], face(N4), 0.42, 57), K(E(222), [1.16, HI, 3.2], face(N4), 0.42, 57),
+  K(EV.lab, [0.4, LO, 1.75], [0.3, -0.2, 0], 0.42, 57), K(E(204), [0.12, LO, 1.65], [0.05, -0.2, 0], 0.42, 57), K(W(208) - 0.05, [-1.6, LO, 1.5], [-1.65, -0.22, 0], 0.42, 57), K(E(211), [-1.98, LO, 1.45], [-2.02, -0.22, 0], 0.42, 57), K(W(215) + 0.12, [1.18, HI, 3.5], face(N4), 0.42, 57), K(E(222), [1.16, HI, 3.2], face(N4), 0.42, 57),
   // 18: she sows; along to him: the sock, or what is left of it; the crow takes that too
   K(W(227), [0.95, HI, 3.6], face(N4, 1.25), 0.41, 58), K(E(227) + 0.05, [0.9, HI, 3.65], face(N4, 1.25), 0.41, 58), K(W(231), [-1.12, HI, 3.2], [-1.2, 0.2, -0.3], 0.45, 58), K(W(236), [-1.3, HI, 3.05], [-1.22, 0.55, -0.4], 0.44, 57), K(END + 0.42, [-1.38, HI, 3.1], [-1.2, 0.6, -0.4], 0.44, 57),
   { ...FIRST, T: LEN - 0.02, pos: [-2.34, HI - 0.05, 4.04] }, { ...FIRST, T: LEN },
