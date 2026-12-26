@@ -143,15 +143,16 @@ export function rooms(w) {
   const photo = colorTex('vg-photo', 128, 160, (u, v) => { const face = Math.hypot((u - 0.5) * 1.5, (v - 0.4) * 1.3) < 0.27, hair = Math.hypot((u - 0.5) * 1.3, (v - 0.34) * 1.2) < 0.34, sari = v > 0.62 && Math.abs(u - 0.5) < (v - 0.45); return face ? [188, 124, 86] : hair ? [28, 18, 16] : sari ? [160, 40, 60] : [190, 176, 150]; });
   s.add(mesh(new THREE.BoxGeometry(0.04, 0.5, 0.4), wood, -2.17, 1.55, -1.0)); const ph = mesh(new THREE.PlaneGeometry(0.34, 0.43), std('#ffffff', { map: photo, emissive: '#ffffff', emissiveMap: photo, emissiveIntensity: 0.25 }), -2.14, 1.55, -1.0, false); ph.rotation.y = Math.PI / 2; s.add(ph);
   for (let i = 0; i <= 16; i++) { const a = Math.PI * (i / 16); s.add(mesh(new THREE.SphereGeometry(0.026, 8, 6), std(i % 2 ? '#f08a18' : '#f2c21c'), -2.11, 1.8 - 0.2 * Math.sin(a), -1.0 + 0.24 * Math.cos(a))); }
-  // charpai-style chair in the dark corner
-  for (const [x, z] of [[-1.75, -2.8], [-1.25, -2.8], [-1.75, -3.25], [-1.25, -3.25]]) s.add(mesh(new THREE.CylinderGeometry(0.03, 0.035, 0.46, 8), wood, x, 0.23, z));
-  s.add(mesh(new THREE.BoxGeometry(0.6, 0.05, 0.55), std('#a98a58'), -1.5, 0.46, -3.02)); for (const x of [-1.75, -1.25]) s.add(mesh(new THREE.CylinderGeometry(0.025, 0.025, 0.62, 8), wood, x, 0.76, -3.27)); s.add(mesh(new THREE.BoxGeometry(0.58, 0.14, 0.04), wood, -1.5, 0.95, -3.27));
-  // mud stove, iron tawa, flame, counter
-  s.add(mesh(new THREE.BoxGeometry(0.8, 0.72, 0.5), surface('vg-chulha', HMUD, [120, 74, 48], [180, 126, 84], { k: 4 }), 1.55, 0.36, -5.1)); s.add(mesh(new THREE.CylinderGeometry(0.19, 0.17, 0.03, 30), dark, 1.45, 0.745, -5.1));
-  const roti = mesh(new THREE.CylinderGeometry(0.11, 0.11, 0.012, 30), std('#d9a860'), 1.45, 0.77, -5.1); s.add(roti);
-  const flames = []; for (let i = 0; i < 5; i++) { const fl = mesh(new THREE.ConeGeometry(0.04, 0.16, 8), glow(std('#ff7a18', { emissive: '#ff8a20', emissiveIntensity: 2 }), 0.8), 1.3 + i * 0.075, 0.4, -4.83, false); flames.push(fl); s.add(fl); }
-  const fire = new THREE.PointLight('#ff8a30', 3, 4, 1.8); fire.position.set(1.4, 0.8, -4.6); s.add(fire);
-  w.onUpdate((t) => flames.forEach((o, i) => o.scale.setScalar(0.8 + 0.3 * Math.abs(Math.sin(t * 13 + i * 2)))));
+  // the kitchen is on the floor: a low U-shaped mud chulha, iron tawa, roti, flames in its mouth
+  const mudS = surface('vg-chulha', HMUD, [120, 74, 48], [180, 126, 84], { k: 4 });
+  for (const [bw, bh, bd, bx, bz] of [[0.13, 0.24, 0.46, 1.2, -5.2], [0.13, 0.24, 0.46, 1.62, -5.2], [0.55, 0.24, 0.13, 1.41, -5.4]]) s.add(mesh(new THREE.BoxGeometry(bw, bh, bd, 6, 6, 6), mudS, bx, 0.12, bz));
+  for (const [bx, bz] of [[1.2, -5.0], [1.62, -5.0], [1.41, -5.42]]) s.add(mesh(new THREE.SphereGeometry(0.07, 16, 12), mudS, bx, 0.24, bz));
+  for (const k of [-1, 1]) { const l = mesh(new THREE.CylinderGeometry(0.022, 0.026, 0.55, 8).rotateX(Math.PI / 2 - 0.08), wood, 1.41 + k * 0.05, 0.05, -4.92); l.rotation.y = k * 0.12; s.add(l); }
+  s.add(mesh(new THREE.CylinderGeometry(0.21, 0.18, 0.025, 30), dark, 1.41, 0.3, -5.2));
+  const roti = mesh(new THREE.CylinderGeometry(0.12, 0.12, 0.012, 30), std('#d9a860'), 1.41, 0.32, -5.2); s.add(roti);
+  const flames = []; for (let i = 0; i < 6; i++) { const fl = mesh(new THREE.ConeGeometry(0.035, 0.16, 8), glow(std('#ff7a18', { emissive: '#ff8a20', emissiveIntensity: 2 }), 0.7), 1.3 + (i % 3) * 0.105, 0.11, -5.04 - Math.floor(i / 3) * 0.12, false); flames.push(fl); s.add(fl); }
+  const fire = new THREE.PointLight('#ff8a30', 3, 4.5, 1.7); fire.position.set(1.38, 0.5, -4.75); s.add(fire);
+  w.onUpdate((t) => flames.forEach((o, i) => o.scale.setScalar(0.8 + 0.35 * Math.abs(Math.sin(t * 13 + i * 2)))));
   // shelf of steel pots (they fall)
   for (const y of [1.25, 1.62]) s.add(mesh(new THREE.BoxGeometry(1.2, 0.03, 0.24), wood, -0.3, y, -5.86));
   const pots = []; for (let i = 0; i < 8; i++) { const o = mesh(new THREE.LatheGeometry([[0, 0], [0.07, 0.01], [0.09, 0.09], [0.06, 0.15], [0.075, 0.17]].map(([x, y]) => new THREE.Vector2(x, y)), 18), i % 3 ? steel : std('#b8862c', { metalness: 0.7, roughness: 0.35 }), -0.8 + (i % 4) * 0.33, i < 4 ? 1.265 : 1.635, -5.82); pots.push(o); s.add(o); }

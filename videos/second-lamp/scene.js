@@ -4,6 +4,7 @@ import { Card, CARD_H, CARD_W, cardTextures, EXPRESSIONS, film, GEO, glow, GRIPS
 import { horrorLight, vignette } from '/kit/horror.js';
 import { colorTex, softSprite } from '/kit/nature.js';
 import { diya, ground, house, night, particles, peepal, rooms } from './village.js';
+import { CHAIR, chair, furnish, yard } from './furniture.js';
 import WORDS from './words.js';
 
 const V = (x, y, z) => new THREE.Vector3(x, y, z), clamp = (x) => Math.min(1, Math.max(0, x)), sm = (a, b, x) => { const u = clamp((x - a) / (b - a)); return u * u * (3 - 2 * u); }, lerp = (a, b, k) => a + (b - a) * k;
@@ -19,17 +20,17 @@ const PAPA = { id: 'sl-papa', body: '#b9c6d6', trim: '#6d4a2c', pattern: ['dhoti
 // ================================================================ the lens: [time, position, look] (route_check.py's landings)
 // look: a person ('you', 'him', 'both') is aimed at where they are at that time; min = nearest the lens may stand to them
 const R0 = [[0, [-0.35, 1.2, 2.15], [-0.62, 0.95, 0.2]], [1.0, [0.25, 1.35, 2.75], [-0.55, 0.95, 0.25]], [2.0, [-0.75, 1.4, 2.5], [-0.4, 0.95, 0.4]], [3.0, [0.2, 1.45, 3.0], [1.6, 0.8, 2.0]], [4.4, [-0.5, 1.35, 2.4], [2.6, 0.8, 2.4]],
-  [6.0, [0.6, 1.25, 2.3], 'you'], [8.2, [-0.2, 1.2, 2.9], 'you'], [10.6, [-0.3, 1.15, 2.5], 'you'], [12.4, [0.7, 1.25, -2.9], 'you'], [13.4, [0.6, 1.3, -3.2], [0.0, 0.95, -0.2]],
-  [15.2, [-1.1, 1.3, -3.3], 'both'], [17.0, [-1.0, 1.3, -3.2], 'both'], [19.0, [-0.8, 1.35, -2.4], [1.2, 0.9, 1.4]], [20.8, [0.4, 1.3, -3.0], 'him'], [22.6, [0.3, 1.3, -3.45], 'him'],
+  [6.0, [0.6, 1.25, 2.3], 'you'], [8.2, [-0.2, 1.2, 2.9], 'you'], [10.6, [-0.3, 1.15, 2.5], 'you'], [11.6, [0.12, 1.25, 0.9], [-0.3, 0.9, -0.6]], [12.4, [0.3, 1.25, -2.9], 'you'], [13.4, [0.6, 1.3, -3.2], [-0.2, 0.95, -0.4]],
+  [15.2, [0.7, 1.3, -3.0], 'both'], [17.0, [0.1, 1.3, -3.2], 'both'], [19.0, [0.6, 1.35, -2.8], 'both'], [20.8, [0.4, 1.3, -3.0], 'him'], [22.6, [0.3, 1.3, -3.45], 'him'],
   [23.8, [0.8, 1.55, -3.3], [-0.1, 0.25, -1.4]], [26.0, [0.5, 1.3, -1.3], 'him'], [27.9, [-0.7, 1.15, -0.6], 'both'], [30.2, [-0.8, 1.2, -0.75], 'both'], [32.1, [0.3, 1.45, -1.3], 'you'],
-  [33.4, [1.0, 1.45, -2.0], 'you'], [34.4, [0.95, 1.45, -3.7], 'you'], [36.3, [-0.4, 1.25, -4.1], 'you'], [38.0, [-0.3, 1.4, -4.8], [2.6, 1.3, -4.8]], [39.9, [-0.1, 1.4, -4.8], [4.0, 1.05, -4.75]], [41.2, [-0.9, 1.3, -4.2], 'you'],
-  [43.0, [-1.0, 1.3, -4.4], 'you'], [44.9, [-1.2, 1.35, -5.0], 'him'], [47.0, [-1.2, 1.4, -5.0], 'him'], [48.2, [0.55, 1.45, -5.4], [1.0, 0.95, -3.2]], [49.0, [1.0, 1.5, -4.3], [0.6, 0.95, -2.0]], [49.35, [1.0, 1.5, -3.6], [0.4, 0.9, -1.4]], [49.8, [-1.9, 1.5, -3.2], [0.22, 0.95, -0.95]],
-  [50.9, [-1.95, 1.5, -3.2], [0.35, 0.72, -1.3]], [51.45, [-1.45, 1.45, -0.4], [-0.8, 1.15, 0.4]], [51.75, [-1.45, 1.45, 0.45], [-0.75, 1.05, 0.15]], [52.2, [-0.35, 1.2, 2.15], [-0.62, 0.95, 0.2]]];
-const HEADY = 0.86;
+  [33.4, [1.0, 1.45, -2.0], 'you'], [34.4, [1.0, 1.45, -3.95], 'you'], [36.3, [-0.4, 1.25, -4.1], 'you'], [38.0, [-1.7, 1.45, -4.3], [1.5, 0.92, -4.65]], [39.9, [-1.75, 1.35, -4.6], [1.5, 0.92, -4.6]], [41.2, [-0.9, 1.3, -4.2], 'you'],
+  [43.0, [-1.0, 1.3, -4.4], 'you'], [44.9, [-1.2, 1.35, -5.0], 'him'], [47.0, [-1.3, 1.4, -5.0], 'both'], [48.3, [-1.3, 1.45, -5.2], 'both'], [49.0, [0.3, 1.5, -5.6], [0.85, 0.95, -3.2]], [49.6, [0.95, 1.55, -4.5], [0.5, 0.85, -1.6]],
+  [50.6, [0.95, 1.6, -4.25], [0.3, 0.68, -1.5]], [51.15, [0.98, 1.65, -3.7], [0.0, 0.5, -1.6]], [51.38, [0.5, 1.6, -2.3], [-0.9, 1.2, 0.2]], [51.62, [-1.45, 1.46, -0.45], [-1.35, 1.35, 1.2]], [51.8, [-1.45, 1.44, 0.5], [-0.7, 1.05, 0.9]], [52.2, [-0.35, 1.2, 2.15], [-0.62, 0.95, 0.2]]];
+const HEADY = 0.9;
 // Each landing is re-chosen by arithmetic: heads whole in the picture, no wall between lens and face, lens clear of walls, never parked.
 const seenAt = (who, T) => (who === 'you' ? true : T >= W(48) && !(T >= 41.0 && T < 42.6) && T < END - 0.6);
-const headAt = (who, T) => { const q = walker(who, T), sit = who === 'him' && T > 26.2 && T < 41.0; const drop = who === 'you' && T > W(164) + 0.15 && T < END - 0.6 ? 0.6 * clamp((T - W(164) - 0.35) / 1.2) ** 2 : 0;
-  return { at: V(q.x, who === 'you' ? 0.87 - drop : sit ? 0.72 : T > 42.6 ? 1.02 : 0.93, q.z), r: who === 'you' ? 0.31 : 0.32 }; };
+const headAt = (who, T) => { const q = walker(who, T), drop = who === 'you' && T > W(164) + 0.15 && T < END - 0.6 ? 0.6 * clamp((T - W(164) - 0.35) / 1.2) ** 2 : 0;
+  return { at: V(q.x, who === 'you' ? 0.97 - drop : 1.1 - 0.08 * seatK(T), q.z), r: who === 'you' ? 0.27 : 0.3 }; };
 /** does the line a→b pass through a wall (the front wall at z=0, the kitchen wall at z=-3.6), missing its doorway? */
 const walled = (a, b) => [[0, -0.4, 0.4], [-3.6, 0.65, 1.35]].some(([z, x0, x1]) => { if ((a.z - z) * (b.z - z) >= 0) return false; const u = (z - a.z) / (b.z - a.z), x = a.x + (b.x - a.x) * u; return x < x0 || x > x1; });
 const probe = new THREE.PerspectiveCamera(56, 9 / 16, 0.05, 80);
@@ -51,13 +52,15 @@ function frames() {
   // landings every 0.7 s between the authored ones, so a walker cannot leave the picture between two of them
   const fine = R0.flatMap((r, i) => { const n = R0[i + 1]; if (!n || r[0] < 4.4 || r[0] >= 50.9) return [r]; const k = Math.max(1, Math.round((n[0] - r[0]) / 0.7)); return Array.from({ length: k }, (_, j) => { const u = j / k; return [r[0] + (n[0] - r[0]) * u, r[1].map((v, a) => lerp(v, n[1][a], u)), u < 0.5 ? r[2] : n[2]]; }); });
   return fine.map(([t, pos, look]) => {
-    if (t < 4.5 || t > 51.2 || (t > 31.9 && t < 34.6) || (t > 46.6 && t < 49.4)) { prev = V(...pos); const q = typeof look === 'string' ? walker(look === 'him' ? 'him' : 'you', t) : null; return [t, pos, q ? [q.x, HEADY, q.z] : look]; }
+    if (t < 4.5 || (t > 31.9 && t < 34.6) || t > 48.4) { prev = V(...pos); const q = typeof look === 'string' ? walker(look === 'him' ? 'him' : 'you', t) : null; return [t, pos, q ? [q.x, HEADY, q.z] : look]; }
     const at = (T) => { if (typeof look !== 'string') return V(...look); const a = walker('you', T), b = walker('him', T), q = look === 'you' ? a : look === 'him' ? b : { x: (a.x + b.x) / 2, z: (a.z + b.z) / 2 }; return V(q.x, HEADY, q.z); };
     const aim0 = at(t), home = V(...pos), inside = pos[2] < 0, kitchen = t > 34 && t < 48; let best = home, bestAim = aim0, low = 1e9, aim = aim0;
     const tryAt = (p, extra) => {
       if (inside && (Math.abs(p.x) > 1.92 || p.z > -0.35 || p.z < -5.65 || Math.abs(p.z + 3.6) < 0.4 || (kitchen && p.z > -4.0))) return;
-      if (!inside && p.z < 0.5) return;
-      if (Math.hypot(p.x + 1.5, p.z + 3.0) < 0.75 || Math.hypot(p.x - 1.55, p.z + 5.1) < 0.85 || (!inside && Math.hypot(p.x - 2.1, p.z - 1.25) < 0.8)) return;
+      if (!inside && p.z < 0.9) return;
+      if (p.y > 1.8) return;
+      if (t > 11.7 && t < 12.8 && p.x > 0.32) return;      // keep off the open door leaf on the way in
+      if (Math.hypot(p.x + 1.5, p.z + 3.0) < 0.75 || Math.hypot(p.x + 1.86, p.z + 1.72) < 0.6 || (p.x > 1.35 && p.z > -1.85 && p.z < -0.3) || (!inside && Math.hypot(p.x - 2.1, p.z - 1.25) < 0.8)) return;
       let c = extra + p.distanceTo(home) * (typeof look === 'string' ? 2 : 8);
       if (prev) { const m = p.distanceTo(prev); if (m < 0.4) c += (0.4 - m) * 150; else c += m * 2; if (walled(prev, p)) c += 80; }
       if (c >= low) return;
@@ -85,16 +88,19 @@ let CAMS;
 const lensAt = () => (CAMS ||= (() => { const R = frames(), TT = R.map((r) => r[0]), P = [0, 1, 2].map((k) => curve(TT, R.map((r) => r[1][k]))), L = [0, 1, 2].map((k) => curve(TT, R.map((r) => r[2][k]))); return { P, L }; })());
 
 // ================================================================ walking: [t0, t1, from, to]; planted feet never move
+const SITF = [Math.sin(CHAIR.yaw), Math.cos(CHAIR.yaw)], STAND = [CHAIR.x + SITF[0] * 0.42, CHAIR.z + SITF[1] * 0.42], SEATED = [CHAIR.x + SITF[0] * 0.06, CHAIR.z + SITF[1] * 0.06];
 const MOVES = {
-  you: [[11.6, 13.0, [-0.45, 0.45], [0.3, -0.75]], [20.6, 21.8, [0.3, -0.75], [0.75, -0.95]], [23.2, 24.4, [0.75, -0.95], [0.35, -1.55]], [26.6, 28.0, [0.35, -1.55], [-0.6, -2.95]], [31.6, 32.9, [-0.6, -2.95], [1.0, -3.35]], [32.9, 33.8, [1.0, -3.35], [0.55, -4.4]], [47.0, 47.7, [0.55, -4.4], [1.3, -5.2]], [48.1, 49.8, [1.3, -5.2], [0.5, -1.45]]],
-  him: [[20.8, 23.4, [0.0, 0.4], [-0.05, -1.55]], [23.6, 26.2, [-0.05, -1.55], [-1.45, -2.9]], [47.2, 49.7, [1.1, -3.7], [0.05, -0.55]]],
+  you: [[11.6, 13.0, [-0.45, 0.45], [-0.5, -0.95]], [20.6, 21.5, [-0.5, -0.95], [-1.0, -1.15]], [25.3, 26.7, [-1.0, -1.15], [-0.55, -2.65]], [31.6, 32.9, [-0.55, -2.65], [1.0, -3.35]], [32.9, 33.8, [1.0, -3.35], [0.55, -4.4]], [48.9, 49.3, [0.55, -4.4], [1.0, -3.7]], [49.3, 50.0, [1.0, -3.7], [0.75, -2.15]]],
+  him: [[20.8, 23.4, [0.0, 0.4], [-0.05, -1.55]], [23.6, 26.0, [-0.05, -1.55], STAND], [48.35, 49.95, [1.1, -3.7], [0.05, -0.55]]],
 };
+/** 0 standing … 1 on the seat */
+const seatK = (T) => sm(26.0, 26.7, T) * (T < 41 ? 1 : 0);
 const START = { you: [-0.45, 0.45], him: [0, 0.4] };
 function walker(who, T) {
   let at = START[who], g = null;
-  if (who === 'him' && T >= 42.6) at = [1.1, -3.7]; else if (who === 'him' && T >= 26.2) at = [-1.45, -2.9];
+  if (who === 'him' && T >= 42.6) at = [1.1, -3.7]; else if (who === 'him' && T >= 26.0) { const k = seatK(T); at = [lerp(STAND[0], SEATED[0], k), lerp(STAND[1], SEATED[1], k)]; }
   for (const [t0, t1, a, b] of MOVES[who]) {
-    if (T < t0 || (who === 'him' && T >= 42.6 && t0 < 42)) continue;
+    if (T < t0 || (who === 'him' && ((T >= 42.6 && t0 < 42) || (T >= 26.0 && t0 < 26)))) continue;
     if (T >= t1) { at = b; continue; }
     const d = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.max(2, Math.ceil(d / 0.38)), tau = (t1 - t0) / (n + 1), k = Math.min(n, Math.floor((T - t0) / tau)), s = clamp((T - t0 - k * tau) / tau), len = d / n;
     const after = (j) => { const u = [0, 0]; for (let i = 0; i < j; i++) { if (i < n) u[i % 2] = len * (i + 1); else u[n % 2] = d; } return u; }, A = after(k), B = after(k + 1), dir = [(b[0] - a[0]) / d, (b[1] - a[1]) / d];
@@ -117,11 +123,11 @@ function solid(s) {
   EXPRESSIONS.slFaint = { eyes: 'arc', brow: [-0.6, 14], mouth: 'o' };
   const g = new THREE.Group(); g.scale.setScalar(SY); const HR = 0.33, tex = cardTextures(BOY, 'stunned', 'slFaint', { noLegs: true }).map, cw = CARD_W, ch = CARD_H;
   const headG = new THREE.SphereGeometry(HR, 48, 36), p = headG.attributes.position, uv = headG.attributes.uv;
-  for (let i = 0; i < p.count; i++) { const x = p.getX(i) / HR, y = p.getY(i) / HR, z = p.getZ(i) / HR, k = z > 0 ? 0.93 : 0.2; uv.setXY(i, (GEO.CX + x * GEO.R * k) / cw, 1 - (GEO.CY - y * GEO.R * k) / ch); }
-  const head = mesh(headG, std('#ffffff', { map: tex, emissive: '#ffffff', emissiveMap: tex, emissiveIntensity: 0.18 }), 0, 1.36, 0);
-  const hair = mesh(new THREE.SphereGeometry(HR * 1.04, 40, 24, 0, Math.PI * 2, 0, Math.PI * 0.34), std('#16100e'), 0, 1.36, 0); hair.rotation.x = -0.45;
-  const body = mesh(new THREE.LatheGeometry([[0.0, 0.56], [0.2, 0.58], [0.19, 0.72], [0.13, 0.98], [0.06, 1.05], [0, 1.06]].map(([x, y]) => new THREE.Vector2(x, y)), 30), std('#a8342f', { emissive: '#a8342f', emissiveIntensity: 0.15 }));
-  g.add(head, hair, body);
+  for (let i = 0; i < p.count; i++) { const x = p.getX(i) / HR, y = p.getY(i) / HR, z = p.getZ(i) / HR, back = z < 0.02 && y > -0.25, k = z > 0 ? 0.93 : 0.2; uv.setXY(i, (GEO.CX + x * GEO.R * (back ? 0.3 : k)) / cw, 1 - (GEO.CY - (back ? 0.88 : y * k) * GEO.R) / ch); }
+  const head = mesh(headG, std('#ffffff', { map: tex, emissive: '#ffffff', emissiveMap: tex, emissiveIntensity: 0.32 }), 0, 1.36, 0);
+  const hair = mesh(new THREE.SphereGeometry(HR * 1.04, 40, 24, 0, Math.PI * 2, 0, Math.PI * 0.5), std('#16100e'), 0, 1.36, 0); hair.rotation.x = -0.6;
+  const body = mesh(new THREE.LatheGeometry([[0.0, 0.56], [0.2, 0.58], [0.19, 0.72], [0.13, 0.98], [0.06, 1.05], [0, 1.06]].map(([x, y]) => new THREE.Vector2(x, y)), 30), std('#b83a34', { emissive: '#a8342f', emissiveIntensity: 0.4 }));
+  g.add(head, hair, body); g.add(mesh(new THREE.BoxGeometry(0.035, 0.17, 0.012), std('#e3a92c'), 0, 0.94, 0.128, false)); for (const y of [0.89, 0.94, 0.99]) g.add(mesh(new THREE.SphereGeometry(0.009, 8, 6), std('#fff6e0'), 0, y, 0.136, false));
   const limb = (a, b) => { const d = b.clone().sub(a), m = mesh(new THREE.CapsuleGeometry(0.009, d.length(), 4, 8), std('#14100f'), 0, 0, 0); m.position.copy(a).addScaledVector(d, 0.5); m.quaternion.setFromUnitVectors(V(0, 1, 0), d.normalize()); g.add(m); };
   for (const k of [-1, 1]) { limb(V(k * 0.13, 0.95, 0), V(k * 0.33, 0.68, 0.06)); g.add(mesh(new THREE.SphereGeometry(0.035, 12, 10), std('#14100f'), k * 0.33, 0.68, 0.06)); limb(V(k * 0.08, 0.58, 0), V(k * 0.1, 0.04, 0)); g.add(mesh(new THREE.SphereGeometry(0.04, 12, 10).scale(1.1, 0.5, 1.7), std('#1f9a8a'), k * 0.1, 0.025, 0.03)); }
   s.add(g); return g;
@@ -139,7 +145,7 @@ const FALL0 = W(164) + 0.15, FALL1 = END - 0.75;
 
 function build(shot) {
   const { P, L } = lensAt(), from = shot.from, w = new World({ grade: 'night' }), s = w.scene;
-  night(w); ground(s); house(s); peepal(s, [-2.95, 0, 0.35]); const room = rooms(w);
+  night(w); ground(s); house(s); peepal(s, [-2.95, 0, 0.35]); const room = rooms(w), home = furnish(w); chair(s); yard(s); home.tv.on = (t) => { const T = from + t; return T < W(167) + 0.25 || T > END - 0.25; };
   // the lamp: it dies on "बुझ", you light it on "जला", it dies again as the bolt shuts
   const lit = (T) => T < W(4) || (T >= W(40) && T < W(167) + 0.25) || T > END - 0.25;
   diya(w, [-0.78, 1.12, 0.07], { lit: (t) => lit(from + t), bend: (t) => (from + t < W(4) ? 0.9 : 0) });
@@ -147,11 +153,16 @@ function build(shot) {
   // the front door
   const door = new THREE.Group(); door.position.set(0.55, 0, -0.06); const leaf = mesh(new THREE.BoxGeometry(1.08, 2.08, 0.055), std('#5a3720'), -0.55, 1.04, 0); door.add(leaf); for (const y of [0.3, 1.05, 1.8]) door.add(mesh(new THREE.BoxGeometry(1.0, 0.07, 0.085), std('#2c1a0e'), -0.55, y, 0)); s.add(door);
   const bolt = mesh(new THREE.CylinderGeometry(0.018, 0.018, 0.26, 10).rotateZ(Math.PI / 2), std('#c8b890', { metalness: 0.7, roughness: 0.3 }), -0.8, 1.2, -0.05); door.add(bolt);
-  const openAt = (T) => (T < 11.9 ? 1 : T < W(45) + 0.9 ? 1 - sm(12.2, 13.0, T) : T < 48 ? sm(W(48), W(48) + 0.5, T) * (1 - sm(22.6, 23.4, T)) : 0);
+  const openAt = (T) => (T < 11.9 ? 1 : T < W(45) + 0.9 ? 1 - sm(12.5, 13.15, T) : T < 48 ? sm(W(48), W(48) + 0.5, T) * (1 - sm(22.6, 23.4, T)) : 0);
   // people
   const card = (look, pose, expr, light) => { const c = w.addCard(new Card(look, { pose, expr, marks: { noLegs: true }, name: look.id, contact: false })); c.motion.rock = c.motion.bob = 0; horrorLight(c, light); return c; };
   const you = card(BOY, 'stand', 'worried', { level: 1.22, tint: '#f6ece4', side: -0.35 }), him = card(PAPA, 'stand', 'happy', { level: 1.25, tint: '#f4e8de', side: 0.35 });
   you.group.scale.setScalar(SY); him.group.scale.setScalar(SH);
+  // the kit measures heads at full size; these people are drawn smaller
+  for (const c of [you, him]) { c.headCenter = (v = new THREE.Vector3()) => v.copy(c.group.position).add(V(0, ((CARD_H - GEO.CY) * PX_M + c.pivot.position.y) * c.group.scale.y, 0)); c.headRadius = () => GEO.R * PX_M * c.group.scale.y; }
+  // over his knees the dhoti is real cloth, so he sits on the chair instead of standing through it
+  const cloth = std('#d9cfb8', { side: THREE.DoubleSide }), inkM = new THREE.MeshBasicMaterial({ color: '#14100f', side: THREE.BackSide }), lined = (g, r) => { const o = new THREE.Group(), a = mesh(g, cloth), b = mesh(g, inkM, 0, 0, 0, false); g.computeBoundingBox(); const z = g.boundingBox.getSize(V(0, 0, 0)); b.scale.set(1 + 2 * r / z.x, 1 + 2 * r / z.y, 1 + 2 * r / z.z); o.add(a, b); o.visible = false; s.add(o); return o; };
+  const thighs = [0, 1].map(() => lined(new THREE.CapsuleGeometry(0.058, 0.25, 8, 18), 0.009)), shins = [0, 1].map(() => lined(new THREE.LatheGeometry([[0, -0.21], [0.07, -0.21], [0.075, -0.2], [0.062, -0.04], [0.05, 0], [0, 0.02]].map(([x, y]) => new THREE.Vector2(x, y)), 18), 0.009)), SITY = CHAIR.seat - (CARD_H - GEO.BODY_BOT) * PX_M * SH + 0.02;
   const legYou = legs(s, 'chappal'), legHim = legs(s, 'jutti'), body = solid(s), hip = (CARD_H - (GEO.BODY_BOT - 14)) * PX_M, LEN = hip * 1.04;
   // what you and he hold: the thing, with the black hand in front of it
   const held = (c, make) => { const g = new THREE.Group(); g.add(make); const fist = mesh(new THREE.SphereGeometry(0.036, 16, 12), std('#14100f'), 0, -0.035, 0.05, false); g.add(fist); c.pivot.add(g); return g; };
@@ -164,10 +175,10 @@ function build(shot) {
   const glassM = std('#c9d4dc', { metalness: 0.75, roughness: 0.25 }), glass = held(you, mesh(new THREE.CylinderGeometry(0.045, 0.036, 0.13, 20), glassM));
   const frost = mesh(new THREE.CylinderGeometry(0.047, 0.038, 0.13, 20, 1, true), std('#eef8ff', { transparent: true, opacity: 0, emissive: '#9fc4e8', emissiveIntensity: 0.5 }), 0, 0, 0, false); glass.add(frost);
   // his wet footprints, toes pointing back to the door
-  const wet = new THREE.MeshStandardMaterial({ color: '#101a2c', roughness: 0.05, metalness: 0.7, emissive: '#0a1226', transparent: true, opacity: 0.85, depthWrite: false }), prints = [];
+  const wet = new THREE.MeshStandardMaterial({ color: '#101a2c', roughness: 0.3, metalness: 0.7, emissive: '#0a1226', transparent: true, opacity: 0.85, depthWrite: false }), prints = [];
   for (let i = 0; i < 11; i++) { const k = i / 10, a = k < 0.5 ? [lerp(0, -0.05, k * 2), lerp(0.1, -1.55, k * 2)] : [lerp(-0.05, -1.2, k * 2 - 1), lerp(-1.55, -2.7, k * 2 - 1)], side = i % 2 ? 0.08 : -0.08, yaw = k < 0.5 ? 0 : 0.75; const g = new THREE.Group(); g.add(mesh(new THREE.CircleGeometry(0.055, 20).rotateX(-Math.PI / 2).scale(0.75, 1, 1.5), wet, 0, 0, 0, false)); for (let j = -2; j <= 2; j++) g.add(mesh(new THREE.CircleGeometry(0.012, 10).rotateX(-Math.PI / 2), wet, j * 0.019, 0, 0.1 - Math.abs(j) * 0.008, false)); g.position.set(a[0] + side, 0.028, a[1]); g.rotation.y = yaw; s.add(g); prints.push({ g, t: 21.0 + k * 4.8 }); }
   // his shadow: on the wall before he knocks, and later leaning towards the light
-  const shM = new THREE.MeshBasicMaterial({ color: '#000000', transparent: true, opacity: 0, depthWrite: false }), shadow = (px, py, pz, ry) => { const g = new THREE.Group(); g.add(mesh(new THREE.CircleGeometry(0.24, 30), shM, 0, 1.36, 0, false), mesh(new THREE.PlaneGeometry(0.34, 1.1), shM, 0, 0.6, 0, false)); g.position.set(px, py, pz); g.rotation.y = ry; g.traverse((o) => { o.castShadow = o.receiveShadow = false; }); s.add(g); return g; };
+  const shM = new THREE.MeshBasicMaterial({ color: '#000000', map: cardTextures(PAPA, 'stand', 'happy', {}).map, transparent: true, opacity: 0, depthWrite: false, side: THREE.DoubleSide }), shadow = (px, py, pz, ry) => { const g = new THREE.Group(), m = mesh(new THREE.PlaneGeometry(CARD_W * PX_M, CARD_H * PX_M), shM, 0, CARD_H * PX_M / 2, 0, false); m.receiveShadow = false; g.add(m); g.position.set(px, py, pz); g.rotation.y = ry; g.scale.setScalar(0.95); s.add(g); return g; };
   const sh1 = shadow(1.25, -0.3, 0.075, 0), sh2 = shadow(-2.16, 0, -2.7, Math.PI / 2);
   // feet in the lane, and the real father's headlamp far away
   const far = legs(s, 'jutti');
@@ -186,19 +197,26 @@ function build(shot) {
     you.set(y[1], y[2], { noLegs: true, ...(y[3] || {}) }); you.group.position.set(q.x, q.g ? q.g.bob : 0, q.z); you.group.visible = !falling;
     body.visible = falling && !you.group.visible;
     if (T > END - 0.6) { const k = sm(END - 0.6, END, T); you.group.visible = true; body.visible = false; you.set('pointer', 'worried', { noLegs: true }); q.x = lerp(0.55, -0.45, k); q.z = 0.45; q.g = null; you.group.position.set(q.x, 0, q.z); }
-    if (body.visible) { const k = clamp((T - FALL0 - 0.2) / (FALL1 - FALL0 - 0.2)); body.position.set(q.x, -0.22 * buckle * (1 - k) + 0.1 * k * k, q.z); body.rotation.set(0, Math.atan2(P[0](T) - q.x, P[2](T) - q.z), 0); body.rotateZ(1.45 * k * k); body.rotateX(0.12 * buckle); }
+    if (body.visible) { const k = clamp((T - FALL0 - 0.2) / (FALL1 - FALL0 - 0.2)); body.position.set(q.x, -0.22 * buckle * (1 - k) + 0.1 * k * k, q.z); body.rotation.set(0, Math.atan2(P[0](T) - q.x, P[2](T) - q.z), 0); body.rotateZ(-1.45 * k * k); body.rotateX(0.12 * buckle); }
     // him: not there before the knock, gone from the chair, then in the doorway
-    const h = pick(HIM, T), r = walker('him', T), sit = T > 26.2 && T < 41.0, seen = T >= W(48) && !(T >= 41.0 && T < 42.6);
+    const h = pick(HIM, T), r = walker('him', T), sitK = seatK(T), sit = sitK > 0.02, seen = T >= W(48) && !(T >= 41.0 && T < 42.6);
     let expr = h[2]; if (expr === 'slOpen' && !talking(T)) expr = 'slShut';
-    him.set(h[1], expr, { noLegs: true }); him.group.visible = seen && T < END - 0.6; him.group.position.set(r.x, sit ? -0.2 : r.g ? r.g.bob : 0, r.z); him.group.scale.setScalar(SH * (T > 42.6 ? 1.02 : 1));
+    him.set(h[1], expr, { noLegs: true }); him.group.visible = seen && T < END - 0.6; him.group.position.set(r.x, sit ? SITY * sitK : r.g ? r.g.bob : 0, r.z); him.group.scale.setScalar(SH * (T > 42.6 ? 1.02 : 1));
     // legs under each card
     for (const [c, q2, draw, seated, fallen] of [[you, q, legYou, false, falling], [him, r, legHim, sit, false]]) {
       const on = c.group.visible && (!fallen || T > END - 0.6); c.group.updateMatrixWorld(true);
       const toCam = V(P[0](T) - q2.x, 0, P[2](T) - q2.z).normalize(), hips = [-1, 1].map((k) => c.pivot.localToWorld(V(k * 0.075, hip, -0.012)));
       let feet = [-1, 1].map((k) => V(q2.x + k * 0.085, 0.012, q2.z + 0.01)), fwd = toCam;
       if (q2.g) { fwd = V(q2.g.dir[0], 0, q2.g.dir[1]); if (c === him && T > 47) fwd.negate(); feet = q2.g.feet.map((f) => V(f[0], 0.012 + f[1], f[2])); if (hips[0].distanceTo(feet[0]) + hips[1].distanceTo(feet[1]) > hips[0].distanceTo(feet[1]) + hips[1].distanceTo(feet[0])) feet.reverse(); }
-      if (seated) { fwd = toCam; feet = feet.map((f) => f.addScaledVector(toCam, 0.3)); }
-      draw(on, hips, feet, fwd, LEN * (c === you ? SY : SH));
+      let len = LEN * (c === you ? SY : SH);
+      if (seated) { // hips on the seat, thighs out over its front edge, shins down, both feet planted where he stood
+        fwd = V(SITF[0], 0, SITF[1]); const sideV = V(SITF[1], 0, -SITF[0]);
+        for (let i = 0; i < 2; i++) { const k = i ? 1 : -1; hips[i] = V(SEATED[0], CHAIR.seat + 0.05, SEATED[1]).addScaledVector(sideV, k * 0.085).addScaledVector(fwd, 0.06); feet[i] = V(STAND[0], 0.012, STAND[1]).addScaledVector(sideV, k * 0.1); }
+        len = 0.74;
+        for (let i = 0; i < 2; i++) { const k = V(0, 0, 0).copy(hips[i]).addScaledVector(fwd, 0.3); k.y = CHAIR.seat + 0.03; const d = k.clone().sub(hips[i]), l = d.length(); thighs[i].position.copy(hips[i]).addScaledVector(d, 0.5); thighs[i].quaternion.setFromUnitVectors(V(0, 1, 0), d.divideScalar(l)); shins[i].position.copy(k).y += 0.03; }
+      }
+      if (c === him) for (const m of [...thighs, ...shins]) m.visible = on && seated;
+      draw(on, hips, feet, fwd, len);
     }
     far(T > 3.1 && T < 4.7, [V(2.0, 0.5, 2.0), V(2.18, 0.5, 2.0)], [V(1.98, 0.012, 2.0), V(2.2, 0.012, 2.0)], V(-1, 0, 0), LEN);
     // things in hands
