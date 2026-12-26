@@ -23,6 +23,6 @@ export const groundY = (x, z, up) => { if (x > STAIR.x1 + 0.05 || z > STAIR.z0 |
 export const hour = (T) => (T < 3.36 ? 0 : T < 10.42 ? 1 : T < 15.4 ? 2 : 0);
 export const HOURS = [
   { grade: 'night', bg: '#0a1230', sky: ['#050a20', '#1c2f66'], sun: '#93abff', sunK: 1.25, dir: [0.42, 0.72, 0.55], hemi: ['#40549c', '#20140f'], hemiK: 0.7, fog: [9, 30], card: { level: 1.12, tint: '#e4e6fb', side: 0.35 } },
-  { grade: 'exterior', bg: '#f3cf9c', sky: ['#7fb2e2', '#ffdca4'], sun: '#ffd79a', sunK: 3.6, dir: [0.2, 0.82, 0.55], hemi: ['#bcd4ff', '#8d6a48'], hemiK: 3.1, fog: [14, 60], card: { level: 1.04, tint: '#fff3e0', side: 0.45 } },
-  { grade: 'interior', bg: '#e0784a', sky: ['#5a4a92', '#ff9a56'], sun: '#ff9a5a', sunK: 2.6, dir: [-0.42, 0.74, 0.52], hemi: ['#c49ac8', '#8a5236'], hemiK: 2.4, fog: [12, 50], card: { level: 1.0, tint: '#ffe6cf', side: -0.45 } },
+  { grade: 'exterior', bg: '#f3cf9c', sky: ['#7fb2e2', '#ffdca4'], sun: '#ffd79a', sunK: 3.6, dir: [0.2, 0.82, 0.55], hemi: ['#bcd4ff', '#8d6a48'], hemiK: 3.1, fog: [14, 60], card: { level: 1.22, tint: '#fff3e0', side: 0.45 } },
+  { grade: 'interior', bg: '#e0784a', sky: ['#5a4a92', '#ff9a56'], sun: '#ff9a5a', sunK: 2.6, dir: [-0.42, 0.74, 0.52], hemi: ['#c49ac8', '#8a5236'], hemiK: 2.4, fog: [12, 50], card: { level: 1.24, tint: '#ffe6cf', side: -0.45 } },
 ];

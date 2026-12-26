@@ -20,8 +20,8 @@ function lightAt(T, p, key) {
   const h = HOURS[hour(T)].card; if (key === 'dadi' && (T < 3.4 || T > 54.4)) return { level: 0.98, tint: '#f7dcb8', side: 0.45, shade: '#a9857c', cast: 2.6 };
   if (hour(T) === 1) return { ...h, shade: '#b9a6c8' }; if (hour(T) === 2) return { ...h, shade: '#9a6a9c', rim: 0.5, rimTint: '#ff9a50' };
   if (T < 21.6) { const k = T < 20.8 ? 1 : 1 - sm(20.8, 21.6, T); return { level: 1.06, tint: k > 0.5 ? '#ffdcb0' : '#eadfe0', side: 0.55, shade: '#6b6fb4', rim: 0.4, rimTint: '#8fb0ff' }; }
-  if (T < 29.6) return { level: 1.06, tint: '#ffe3bd', side: -0.45, shade: '#6f78a8' }; if (T < 37.6) return { level: 1.0, tint: '#d5defc', side: 0.4, shade: '#5f6cb0', rim: 0.5, rimTint: '#9db8ff' };
-  const dark = sm(49.9, 50.6, T); return { level: 1.02 - 0.12 * dark, tint: '#d9e1fb', side: 0.4, shade: '#5a67aa', rim: 0.4, rimTint: '#a8c0ff' };
+  if (T < 29.6) return { level: 1.06, tint: '#ffe3bd', side: -0.45, shade: '#6f78a8' }; if (T < 37.6) return { level: 1.14, tint: '#d5defc', side: 0.4, shade: '#7480c0', rim: 0.5, rimTint: '#9db8ff' };
+  const dark = sm(49.9, 50.6, T); return { level: 1.16 - 0.12 * dark, tint: '#d9e1fb', side: 0.4, shade: '#707cc0', rim: 0.4, rimTint: '#a8c0ff' };
 }
 // ================================================================ one world for a beat, on film time
 function build(s) {
@@ -80,8 +80,8 @@ function build(s) {
   }
   if (near(46.9, 49)) {                                                     // both hands slam the leaves, then the left one takes the chain over
     const hook = (T) => { const k = T < 47.7 ? 0 : T < 48.02 ? 0.4 * Math.sin(Math.PI * clamp((T - 47.7) / 0.3)) : sm(48.02, W(167) + 0.08, T); return [2.55 + 0.12 * Math.sin(Math.PI * k), F2 + lerp(0.92, 1.25, k), lerp(-3.4, -3.66, k)]; };
-    reach('you', 1, (T) => T >= 46.98 && T < 48.6, (T) => { const a = [2.62, F2 + 1.0, -3.72]; return a.map((v, i) => lerp(v, [2.6, F2 + 0.95, -3.86][i], sm(47.55, 47.8, T))); }, { elbow: [0.06, -0.12, 0.05] });
-    reach('you', -1, (T) => T >= 46.98 && T < 48.6, (T) => { const a = [2.62, F2 + 1.1, -3.3], h = hook(T), k = sm(47.5, 47.72, T); return a.map((v, i) => lerp(v, h[i], k)); }, { elbow: [-0.08, -0.12, 0.05] });
+    reach('you', 1, (T) => T >= 46.98 && T < 48.92, (T) => { const a = [2.62, F2 + 1.0, -3.72]; return a.map((v, i) => lerp(v, [2.6, F2 + 0.95, -3.86][i], sm(47.55, 47.8, T))); }, { elbow: [0.06, -0.12, 0.05] });
+    reach('you', -1, (T) => T >= 46.98 && T < 48.92, (T) => { const a = [2.62, F2 + 1.1, -3.3], h = hook(T), k = sm(47.5, 47.72, T); return a.map((v, i) => lerp(v, h[i], k)); }, { elbow: [-0.08, -0.12, 0.05] });
   }
   if (near(0, 1) || near(54.4, END)) for (const sd of [-1, 1]) reach('dadi', sd, (T) => { const u = T > END - 0.55 ? T - END : T; return u < 0.95; }, () => [pl.position.x - 0.11, F2 + 0.05, pl.position.z - sd * 0.13], { elbow: [sd * 0.05, 0.02, 0.04] });
   if (near(4, 4.9)) reach('dadi', 1, (T) => T > 4.1 && T < 4.62, (T) => { const k = sm(4.12, 4.34, T), r = [pl.position.x - 0.15, pl.position.y + 0.03, pl.position.z + 0.02]; return [1.2, F2 + 0.45, -3.4].map((v, i) => lerp(v, r[i], k)); }, { elbow: [0.05, 0.1, 0.02] });
