@@ -12,3 +12,4 @@
 - 26 Dec 2026: film built. Numeric QA, camera test and draw-order test done; picture board (`board.jpg`) shown at STOP 4. No video rendered. No sound asked for yet.
 - 26 Dec 2026, on the board: the user saw crossed elephant legs in frames 7 to 17. Fixed in `walk.js` (each foot under its own leg), QA assertion added, all beats re-measured. Board rebuilt.
 - 26 Dec 2026: after the leg fix the whole film was re-measured: 18 of 18 beats pass and are locked (`lock.json`), locks verify, the camera test passes (0.4 height turns per 10 s), no elephant crosses its legs at any frame, same frames in either drawing order. New board: `board.jpg`. Waiting at STOP 4 and for "cloud or PC?". No video rendered.
+- 26 Dec 2026, STOP 4: the user approved the corrected picture board and chose the cloud for the render. Plan: half-size draft first (motion check), then the full film.
