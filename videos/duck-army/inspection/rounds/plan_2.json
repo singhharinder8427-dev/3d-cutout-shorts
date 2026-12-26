@@ -1,0 +1,142 @@
+{
+ "gate": "plan",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-26 20:42 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "e29b2c27b441125f88b45e7fafa5f0b1b248da6a44bf86bfc19300fa53691205",
+ "sources": "602ca87aade1ab02d8ab5683949eaa649910f0c64f2f7001ad64e10b131fdc54",
+ "items": {
+  "T1": [
+   "pass",
+   "saved recognition of the trimmed take against script.txt: 242 words, only 'two thousand' written 2000 and one 'a' heard as 'the'; last word 'sauce' ends 71.54 s"
+  ],
+  "T2": [
+   "pass",
+   "only recogniser spellings differ (2000; 'the duck' for 'a duck' by one model); nothing to change in captions"
+  ],
+  "T3": [
+   "pass",
+   "80.09 s to 71.85 s by 41 pause cuts and one lengthened gap in trim.py; no tempo change in the code"
+  ],
+  "T4": [
+   "pass",
+   "cuts lie inside stretches under -37 dBFS and leave 0.1-0.2 s; words are still recognised. Several removed bits peak at -20 to -26 dB (4.15, 29.7, 38.8, 55.5, 70.4 s of the take): breaths or soft consonants, cannot be told without ears"
+  ],
+  "T5": [
+   "pass",
+   "62.4-71.5 s: 36 words in 9.1 s, about 4.0 a second with pauses, no speed-up; '1,001' has over 1 s"
+  ],
+  "B1": [
+   "pass",
+   "route line followed arrow by arrow in map.js: one lane, no cut, loop gap 0. 29.5-30.6 s the couple and ducks now leave in the picture before the wet dawn"
+  ],
+  "B2": [
+   "pass",
+   "frame 0 gate in the picture at x 57-70%, ducks bursting; lens moves 0.9, 2.7, 6.4, 5.9 m in seconds 0-3; winemaker 0.96, river of ducks 2.3, vines 3.6"
+  ],
+  "B3": [
+   "fail",
+   "26.8-29.4 s: every line has an action and a word, but the winemaker is outside the picture from 27.5 to 29.4 s, so the faint into his arms on 'dinner' and his covering its ears cannot be seen"
+  ],
+  "B4": [
+   "pass",
+   "feeling, cause and act for him, her, farm hand, boy and ducks in each beat, e.g. 2 sleepy, puzzled, outraged; 11 desperate; 14 slow horror and him sorry for the vine"
+  ],
+  "B5": [
+   "pass",
+   "Cape vineyard, winemaker with ginger beard and waistcoat, rival in mint pyjamas, farm hand, boy: none on the used list; pyjamas instead of the Frozen fruit dressing gown"
+  ],
+  "B6": [
+   "pass",
+   "lane with three flower colours, reeds, cottage, milk can, sign, wall of pictures, rusty sprayer with flowers, dam with parasols, roses at row ends"
+  ],
+  "B7": [
+   "fail",
+   "splash, rain and buds are finished to the end, but 48.8-49.6 s gives the alley ducks no time for the slow exit that is written"
+  ],
+  "B8": [
+   "pass",
+   "three hero sounds named; measured quiet from 44.42 to 45.20 s with one short breath at 44.7, 1.16 s between the words 'charges' and 'They'"
+  ],
+  "B9": [
+   "pass",
+   "ran route_check: 2.3 height turns per 10 s, no wobble; 1.40-1.45 m held 7-15.5 s and 21.5-29 s"
+  ],
+  "B10": [
+   "pass",
+   "ran route_check.mjs myself: jolt 55, turn 89 deg/s, no problems found; it does not test him at 27-29.4 s, nor the boards against heads"
+  ],
+  "B11": [
+   "pass",
+   "projected the places word by word: bud 17.6, jar 27.5, bucket 35, pond 37.8, him with bunch 51.4, both 52.2-53.5, wall 56.9, feet 61, bowl 63.1 and 65.2, board 68.2, her 69.5-71.8 at x 48%"
+  ],
+  "EN-T1": [
+   "pass",
+   "longest silence outside the hero gap is 0.19 s at -35 dB; hero gap 0.24 + 0.45 s, on purpose"
+  ],
+  "EN-B1": [
+   "pass",
+   "orange, white and purple flowers, blue mountains, rain, sun on the pond with reflections and reeds, gold harvest"
+  ],
+  "EN-B2": [
+   "pass",
+   "no mascot or branding character in the storyboard"
+  ]
+ },
+ "faults": [
+  {
+   "id": "B3",
+   "at": 29.2,
+   "weight": "small",
+   "what": "His place (HIM_BET) slides out at 27.4 s and is at x -3 to -6% until 29.3 s: cap in his hand, the white duck fainting into his arms and him covering its ears are all off screen. The rain cue (29.26) and the climb (29.3) start 0.1 s after 'dinner' (29.16), so even the thirty necks get about 0.3 s. Let the white duck faint on the fence or in HER picture, or keep him in frame, and start rain and climb after 'dinner' ends (29.44). Add him to route_check to E(95)"
+  },
+  {
+   "id": "B7",
+   "at": 49.2,
+   "weight": "small",
+   "what": "The ducks' exit does not fit the clock. Twenty snaps run to 'snails' (48.8), the lens holds until 49.2 and is out of the alley by 50.0, and EV.grow0 starts the growth at 49.01. 'Full and slow, they file out past the lens, the last one hiccups' needs 2-3 s. In the build this becomes ducks vanishing or ducks among growing grapes. Leave few ducks near the lens, start them out on 'snap', move them briskly, or start growth later than 49.01"
+  },
+  {
+   "at": 21.5,
+   "weight": "small",
+   "what": "The counting board of beat 4 (BOARD 5.5, -2.15) stands 0.65 m behind her place at the fence (5.46, -1.5), on her side of the fence: x 70-73%, y 43% against her head at x 73%, y 42%. The numbers sit behind her face through the bet and the jar (21.5-29.4), and between the couple at harvest (x 47% from 52.4). Move it to his side or say who takes it away"
+  },
+  {
+   "at": 14.9,
+   "weight": "small",
+   "what": "Beat 4: man and board enter only at 14.85-14.95 and the lens leaves from 15.5; 997, 998, 999 clack while the board is off screen or sweeping in at 10 m/s, and the deadpan joke has about 0.6 s. Arrive on 'He just' or show only 999 and 1,000"
+  },
+  {
+   "at": 36.7,
+   "weight": "small",
+   "what": "Bucket to army: 13 m in about 0.7 s, peak 22 m/s at under 4 m from the lane, the fastest sweep of the film by far (next is 16). 'His whole vineyard goes by' will be a smear, and rain turns to sun in the same half second. Watch it first in the motion draft"
+  },
+  {
+   "at": 55.0,
+   "weight": "small",
+   "what": "Beat 15 promises the whole farm with the white house in the pond, but at 54.8-55.3 s the lens looks 32 degrees left of north with a 37 degree wide picture: the pond is outside the left edge. Turn further, or promise only vines, house and mountain"
+  },
+  {
+   "at": 1.2,
+   "weight": "small",
+   "what": "The gate board and his gate post cross the middle of the picture at 0.8-1.6 s. The plan does not say what the board shows then; it must not already say 1,001 and must be the same object as in beat 18. The flower sprayer of beat 15 (x 22.85) also stands almost on the board's place (22.55)"
+  },
+  {
+   "at": 30.2,
+   "weight": "small",
+   "what": "The sky goes dark and back to grey dawn within about a second (29.7-30.6). A quick dark dip can read as a flash; the user dislikes flashes. Make it a passing rain cloud, not a night"
+  },
+  {
+   "at": 43.8,
+   "weight": "small",
+   "what": "Beat 12: he cheers knee-deep and gets his hat back, but his place is off the right edge from 41.8 to 44.3 and crosses the picture for about half a second at 44.4-44.9. The hat's return will be missed"
+  },
+  {
+   "at": 27.4,
+   "weight": "small",
+   "what": "The text disagrees with itself: in beat 7 the cap is in his hand, under 'How the gag objects travel' it is thrown on the fence post (7)"
+  }
+ ],
+ "summary": "The three serious faults of round 1 are repaired in the text and in the camera numbers: he is seen at harvest, the couple leaves before the wet morning, and the ducks have an exit, though it is too short as written. What remains is small and can be fixed in the build; sound and voice were judged by numbers and saved speech recognition only, not by ear."
+}
