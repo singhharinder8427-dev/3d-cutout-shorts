@@ -311,7 +311,7 @@ def chuckle(p):
     return norm(out)
 def slurp(p):
     d = p.get('dur', 0.5); t = T(d); c = 900 + 1700 * t / d; x = noise(d); y = sum(np.where((t >= a) & (t < a + d / 6), band(x, 700 + 280 * i, 1300 + 380 * i), 0) for i, a in enumerate(np.arange(6) * d / 6)); return norm(y * (0.55 + 0.45 * np.sin(2 * np.pi * 27 * t)) * np.sin(np.pi * t / d) + 0 * c)
-WIDE = ('rain', 'thunder', 'rumble', 'ice_groan', 'turbine', 'cheer', 'jet', 'lava', 'fire', 'sea', 'wave', 'water_rush', 'wind', 'crowd', 'engine', 'rocks', 'timber', 'grind')   # mixed wide: a second take fills the sides
+WIDE = ('propplane', 'fishrain', 'rain', 'thunder', 'rumble', 'ice_groan', 'turbine', 'cheer', 'jet', 'lava', 'fire', 'sea', 'wave', 'water_rush', 'wind', 'crowd', 'engine', 'rocks', 'timber', 'grind')   # mixed wide: a second take fills the sides
 
 def phone(p):
     """An old telephone bell: two gongs hit 22 times a second by one clapper."""
@@ -408,7 +408,40 @@ def glug(p):
     n = p.get('n', 4); gap = p.get('gap', 0.12); out = np.zeros(int(SR * (n * gap + 0.25)))
     for k in range(n): t = T(0.13); f = 210 + 40 * (k % 2) + 520 * (t / 0.13) ** 2; h = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.045) * np.minimum(1, t / 0.006) + 0.12 * band(noise(0.13), 400, 2500) * np.exp(-t / 0.05); i = int(k * gap * SR); out[i:i + len(h)] += h
     return norm(out)
+# ---- fish plane (26 Dec 2026)
+def propplane(p):
+    """A small propeller plane: a buzzing two-blade drone with exhaust bark and rushing air, strong enough above 300 Hz for a phone speaker. vol = [[s, 0..1]] (distance), rpm = [[s, 1 = cruise]], air = the share of wind."""
+    d = p.get('dur', 3.0); t = T(d); r = _keys(p, d, 'rpm') * wander(d, 3, 0.985, 1.015); ph = 2 * np.pi * np.cumsum(78 * r) / SR
+    tone = sum(np.sin(k * ph + 1.7 * k * k) / k ** 0.62 for k in range(1, 20)); beat = 0.72 + 0.28 * np.sin(ph / 2) ; bark = norm(band(noise(d), 260, 1900)) * np.clip(np.sin(ph), 0, 1) ** 3
+    air = norm(band(noise(d), 500, 4200)) * wander(d, 6, 0.7, 1.0); return norm((0.85 * norm(tone * beat) + 0.75 * norm(bark) + p.get('air', 0.35) * air) * _keys(p, d) * np.clip(r, 0, 1) ** 0.7 * fade(d, 0.05, 0.12))
+def _rasp(f, formants, rough=0.35):
+    n = len(f); g = f * (1 + rough * 0.12 * np.interp(np.arange(n) / SR * 60, np.arange(int(n / SR * 60) + 3), _rng.standard_normal(int(n / SR * 60) + 3))); return np.tanh(_voice(g, formants, 0.5) * 2.2)
+def bray(p):
+    """A mule: hee (a squeal on the in-breath), haw (a deep rasp on the out-breath), n times."""
+    n = p.get('n', 2); one = 0.62; out = np.zeros(int(SR * (one * n + 0.1)))
+    for k in range(n):
+        d = 0.24; t = T(d); hee = _rasp(620 + 520 * (t / d) ** 0.6, ((900, 1.0), (1900, 0.8), (3100, 0.4)), 0.5) * np.minimum(1, t / 0.03) * np.clip((d - t) / 0.06, 0, 1); d2 = 0.36; u = T(d2); haw = _rasp(300 - 110 * u / d2, ((620, 1.0), (1080, 0.7), (2300, 0.25)), 0.6) * np.minimum(1, u / 0.03) * np.clip((d2 - u) / 0.16, 0, 1)
+        i = int(k * one * SR); out[i:i + len(hee)] += 0.8 * hee; i += int(0.25 * SR); out[i:i + len(haw)] += haw * (1 - 0.15 * k)
+    return norm(out)
+def bigyawn(p):
+    """A huge lazy animal yawn that opens, sags and ends in a sigh."""
+    d = p.get('dur', 1.1); t = T(d); u = t / d; f = p.get('pitch', 210) * (0.8 + 0.75 * np.sin(np.pi * np.clip(u * 1.15, 0, 1)) ** 1.3 - 0.35 * u); v = _rasp(f, ((540, 1.0), (950, 0.7), (2200, 0.3)), 0.12); return norm((v * np.clip(1.15 - u, 0, 1) + 0.35 * norm(band(noise(d), 300, 2600)) * u) * np.minimum(1, t / 0.12) * np.clip((d - t) / 0.3, 0, 1))
+def fishflap(p):
+    """A small wet fish wriggling: quick slaps."""
+    n = p.get('n', 5); gap = p.get('gap', 0.062); out = np.zeros(int(SR * (n * gap + 0.1)))
+    for k in range(n): t = T(0.06); h = band(noise(0.06), 700, 5200) * np.exp(-t / 0.011) + 0.5 * np.sin(2 * np.pi * (420 + 160 * (k % 2)) * t) * np.exp(-t / 0.014); i = int((k * gap + 0.008 * _rng.random()) * SR); out[i:i + len(h)] += h * (0.7 + 0.3 * _rng.random())
+    return norm(out)
+def fishrain(p):
+    """Hundreds of small fish landing in a lake: many little plips over a fizz of spray. vol = [[s, 0..1]]."""
+    d = p.get('dur', 3.0); n = int(SR * d); out = np.zeros(n); v = _keys(p, d)
+    for _ in range(int(p.get('rate', 90) * d)):
+        a = _rng.random() * d * 0.97; t = T(0.07); f = 700 + 1900 * _rng.random(); h = np.sin(2 * np.pi * (f * t + 0.5 * f * 9 * t * t)) * np.exp(-t / (0.008 + 0.014 * _rng.random())) * (0.3 + 0.7 * _rng.random()); i = int(a * SR); j = min(n, i + len(h)); out[i:j] += h[: j - i] * v[min(n - 1, i)]
+    return norm(norm(out) + 0.55 * norm(band(noise(d), 900, 7000) * v)) * fade(d, 0.05, 0.12)
+def slidewhistle(p):
+    """A soft falling whistle for something small dropping a long way."""
+    d = p.get('dur', 2.0); t = T(d); f = p.get('from_hz', 1500) + (p.get('to_hz', 520) - p.get('from_hz', 1500)) * (t / d) ** 1.4 + 14 * np.sin(2 * np.pi * 6 * t); ph = 2 * np.pi * np.cumsum(f) / SR; return norm((np.sin(ph) + 0.12 * np.sin(2 * ph) + 0.05 * band(noise(d), 900, 3000)) * np.minimum(1, t / 0.15) * np.clip((d - t) / 0.05, 0, 1))
 SFX = {k: v for k, v in globals().items() if callable(v) and k in (
+    'propplane', 'bray', 'bigyawn', 'fishflap', 'fishrain', 'slidewhistle',
     'heli', 'rain', 'thunder', 'dogshake', 'beep', 'glug',
     'plastic', 'seal', 'hum', 'tube', 'fan', 'breath', 'dog',
     'sprinkler', 'siren', 'dialtone', 'phone', 'splash', 'water_rush', 'drip', 'squelch', 'whoosh', 'thud', 'impact', 'boom', 'clank', 'wood_scrape', 'creak', 'winch', 'gulp', 'hooves', 'snort',
