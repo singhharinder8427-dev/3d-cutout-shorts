@@ -387,3 +387,5 @@ displacement mapping, fractal trees, procedural textures, ambient occlusion, par
 - Retention graph and audience were not ready: ask for both, and match each drop to the line and picture.
 - **Corrected by the user (screenshot, 26 Dec):** average view duration is **1:01 of 1:10** (about 87%), 0:17 above typical; 677 likes; 1 share. An earlier note divided watch time by all views, swipes included, and got 37 s: never do that, use Studio's own number.
 - **The user wants the next Short at a similar length** (about 69 s, 225-240 words), not shorter. Shares are weak here too (milk Short: 0).
+
+- 26 Dec 2026, The Second Lamp: a half-size draft (`--video --half --blur off`, 4 minutes) before the full render caught three faults that stills had hidden. Do this before every full render.
