@@ -53,10 +53,10 @@ export const BELT = [LL2[0] + 0.15, 0.74, LL2[1] + 0.06], PALM = [M1[0] + 0.36, 
 export function key(T) { const a = sm(W(163), W(164) + 0.1, T), b = sm(W(165) - 0.15, EV.key, T); let p = mixv(BELT, [LL2[0] - 0.05, 1.06, LL2[1] + 0.2], a); p = mixv(p, PALM, b); return { p, show: T > 40.5 && T < 55, roll: lerp(0, 1.5, b), swing: T > EV.key ? 0.5 * Math.exp(-(T - EV.key) * 4) * Math.sin((T - EV.key) * 13) : 0, held: a > 0.05 }; }
 // ---------------------------------------------------------------- the crow: [T, x, y, z] flights with speed-matched flapping, and perches
 const SAND = [N1[0] - 0.43, 0.98, N1[1] + 0.24], FL = [
-  { t: [W(28) - 0.35, EV.crow + 0.06], p: [[-2.9, 2.7, -2.4], [-1.6, 2.15, -1.6], [-0.55, 1.62, -0.95], [SAND[0] - 0.04, SAND[1] + 0.12, SAND[2]]] },
-  { t: [EV.crow + 0.06, E(33) - 0.06], p: [[SAND[0] - 0.04, SAND[1] + 0.12, SAND[2]], [0.86, 1.75, -0.95], [0.75, 2.05, -1.9], [0.3, 1.72, -2.25], [POST[0] + 0.02, POST[1] + 0.03, POST[2]]], land: true },
+  { t: [W(28) - 0.35, EV.crow + 0.06], p: [[-2.9, 2.7, -2.4], [-1.6, 2.15, -1.6], [-0.55, 1.62, -0.95], [SAND[0] - 0.26, SAND[1] + 0.02, SAND[2]]] },
+  { t: [EV.crow + 0.06, E(33) - 0.06], p: [[SAND[0] - 0.26, SAND[1] + 0.02, SAND[2]], [0.08, 1.62, -0.95], [0.5, 2.12, -1.9], [0.3, 1.72, -2.25], [POST[0] + 0.02, POST[1] + 0.03, POST[2]]], land: true },
   { t: [EV.thief - 0.62, EV.thief], p: [[POST[0], POST[1], POST[2]], [-0.45, 2.05, -1.35], [-1.15, 2.12, -0.8], [-1.72, 1.72, -0.4], [HS + 0.06, 1.1, M1[1] + 0.22]] },
-  { t: [EV.thief, LEN - 0.04], p: [[HS + 0.06, 1.1, M1[1] + 0.22], [-2.2, 1.75, -0.5], [-2.9, 2.6, -1.2], [-3.5, 3.6, -2.2]] },
+  { t: [EV.thief, LEN - 0.04], p: [[HS + 0.06, 1.1, M1[1] + 0.22], [-2.5, 1.66, -0.45], [-3.05, 2.6, -1.2], [-3.5, 3.6, -2.2]] },
 ];
 const cat = (P, u) => { const n = P.length - 1, s = clamp01(u) * n, i = Math.min(n - 1, Math.floor(s)), f = s - i, a = P[Math.max(0, i - 1)], b = P[i], c = P[i + 1], d = P[Math.min(n, i + 2)]; return [0, 1, 2].map((k) => 0.5 * (2 * b[k] + (c[k] - a[k]) * f + (2 * a[k] - 5 * b[k] + 4 * c[k] - d[k]) * f * f + (3 * b[k] - a[k] - 3 * c[k] + d[k]) * f * f * f)); };
 export function crow(T) {

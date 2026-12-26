@@ -27,7 +27,7 @@ export function curve(keys) {
 /** Lens at pos; the point `at` sits `frac` of the frame height from the top, in the middle of the width (dx metres to its right). f = metres to what the picture is about. */
 const K = (T, pos, at, frac = 0.42, fov = 56, dx = 0, f = 0) => { const ax = at[0] + dx - pos[0], az = at[2] - pos[2], d = Math.hypot(ax, az), el = Math.atan2(at[1] - pos[1], d), pitch = el - Math.atan((1 - 2 * frac) * Math.tan((fov * Math.PI) / 360)); return { T, pos, yaw: Math.atan2(-ax, -az), pitch, fov, f: f || Math.hypot(d, at[1] - pos[1]) }; };
 const face = ([x, z], y = HEAD) => [x, y, z], HI = 1.3, LO = -0.2;
-const FIRST = K(0, [-2.66, HI - 0.05, 4.74], [H1 - 0.06, 0.0, -0.2], 0.49, 57);
+const FIRST = K(0, [-2.8, HI - 0.05, 4.9], [H1 - 0.06, 0.0, -0.2], 0.49, 57);
 export const ROUTE = [
   // 1: one long glide in to the hole, seen from the open side; the dirt closes over the pair
   FIRST, K(W(5), [-1.82, HI - 0.1, 3.72], [H1 - 0.02, 0.0, -0.2], 0.48, 58), K(W(13) + 0.05, [-0.98, HI - 0.16, 2.72], [H1, 0.0, -0.2], 0.49, 58), K(E(21) + 0.06, [-0.78, HI - 0.16, 2.66], [H1, -0.02, -0.2], 0.49, 59),
@@ -59,7 +59,7 @@ export const ROUTE = [
   K(EV.lab, [0.4, LO, 1.75], [0.3, -0.2, 0], 0.42, 57), K(E(204), [0.12, LO, 1.65], [0.05, -0.2, 0], 0.42, 57), K(W(208) - 0.05, [-1.6, LO, 1.5], [-1.65, -0.22, 0], 0.42, 57), K(E(211), [-1.98, LO, 1.45], [-2.02, -0.22, 0], 0.42, 57), K(W(215) + 0.12, [1.18, HI, 3.5], face(N4), 0.42, 57), K(E(222), [1.16, HI, 3.2], face(N4), 0.42, 57),
   // 18: she sows; along to him: the sock, or what is left of it; the crow takes that too
   K(W(227), [0.95, HI, 3.6], face(N4, 1.25), 0.41, 58), K(E(227) + 0.05, [0.9, HI, 3.65], face(N4, 1.25), 0.41, 58), K(W(231), [-1.12, HI, 3.2], [-1.2, 0.2, -0.3], 0.45, 58), K(W(236), [-1.3, HI, 3.05], [-1.22, 0.55, -0.4], 0.44, 57), K(END + 0.42, [-1.38, HI, 3.1], [-1.2, 0.6, -0.4], 0.44, 57),
-  K(LEN - 0.38, [-2.84, HI - 0.05, 4.92], [H1 - 0.06, 0.0, -0.2], 0.49, 57), { ...FIRST, T: LEN },
+  K(LEN - 0.66, [-3.05, HI - 0.05, 5.26], [H1 - 0.06, 0.0, -0.2], 0.49, 57), { ...FIRST, T: LEN },
 ];
 /** [T, x, y, z, yaw, pitch, fov, focus] */
 const CK = ROUTE.map((k) => [k.T, ...k.pos, k.yaw, k.pitch, k.fov, Math.min(9, Math.max(1.0, k.f))]);

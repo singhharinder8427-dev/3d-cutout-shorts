@@ -10,7 +10,7 @@ mode = sys.argv[1] if len(sys.argv) > 1 else 'draft'; only = [float(x) for x in 
 step = float(os.environ.get('STEP', 6)); workers = os.environ.get('WK', '4')
 env = dict(os.environ, CHROME=os.environ.get('CHROME', '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell'))
 w = json.load(open(os.path.join(here, 'words.json'))); w = w['words'] if isinstance(w, dict) else w; dur = round(w[-1]['end'] + 1.6, 3)
-opt = ['--width', '720', '--blur', 'off', '--crf', '20'] if mode == 'draft' else ['--blur', 'off', '--crf', '17']
+opt = ['--width', '720', '--blur', 'off', '--crf', '24'] if mode == 'draft' else ['--blur', 'off', '--crf', '17']
 out = os.path.join(here, 'out'); parts = os.path.join(out, 'parts_' + mode); os.makedirs(parts, exist_ok=True)
 count = lambda f: int((subprocess.run(['ffprobe', '-v', 'error', '-count_packets', '-select_streams', 'v', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', f], capture_output=True, text=True).stdout.strip().strip(',') or 0)) if os.path.exists(f) else 0
 files = []; a = 0.0
