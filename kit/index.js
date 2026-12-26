@@ -11,6 +11,7 @@ export * from './caption.js';
 export * from './card.js';
 export * from './core.js';
 export * from './geom.js';
+export { planarMirror, waterMaterial } from './gfx.js';
 export * from './fx.js';
 export * from './lang.js';
 export * from './light.js';
@@ -160,7 +161,7 @@ export function clearLens(world, len, { r = 2.5, step = 0.25 } = {}) {
  * sets `caption` (a function of chapter t, or false for none).
  * Returns the scene factory: async (canvas, { width, height, fps, blur, probe }) → { render(t), timing(), probeFrame() }.
  */
-export function film({ shots, words = [], caption } = {}) {
+export function film({ shots, words = [], caption, tech } = {}) {
   checkShots(shots);
   const capFn = typeof caption === 'function' ? caption : caption === false ? () => '' : captions(words);
   const duration = shots[shots.length - 1].to;
@@ -172,7 +173,7 @@ export function film({ shots, words = [], caption } = {}) {
     const gl = canvas.getContext('webgl2', { antialias: false, alpha: false, depth: true, stencil: false, powerPreference: 'high-performance', preserveDrawingBuffer: present });
     const debug = gl?.getExtension('WEBGL_debug_renderer_info');
     const software = debug && /swiftshader|llvmpipe|software/i.test(gl.getParameter(debug.UNMASKED_RENDERER_WEBGL));
-    const core = createCore({ canvas, width, height, present, msaa: software ? 0 : 4 });
+    const core = createCore({ canvas, width, height, present, msaa: software ? 0 : 4, tech });
     const built = new Map();               // shot index → World, oldest first
     const worldFor = (i) => {
       if (built.has(i)) { const w = built.get(i); built.delete(i); built.set(i, w); return w; }

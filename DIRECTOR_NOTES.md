@@ -389,3 +389,7 @@ displacement mapping, fractal trees, procedural textures, ambient occlusion, par
 - **The user wants the next Short at a similar length** (about 69 s, 225-240 words), not shorter. Shares are weak here too (milk Short: 0).
 
 - 26 Dec 2026, The Second Lamp: a half-size draft (`--video --half --blur off`, 4 minutes) before the full render caught three faults that stills had hidden. Do this before every full render.
+
+## Cherry helicopter Short: techniques asked for (user, 26 Dec 2026)
+"Displacement mapping, fractal trees, alpha masking, procedural textures, soft shadows (PCSS), ambient occlusion (GTAO), planar reflection, flow map, particle system, volumetric lighting, emissive + bloom: use these techniques wherever applicable."
+Engine: `kit/gfx.js`, off by default. Turn on per film with `film({ tech: { pcss: true, ao: true, sunSize: 0.018 } })`; puddles and lakes with `planarMirror` + `waterMaterial` (first used in `videos/cherry-helicopter/world.js`).

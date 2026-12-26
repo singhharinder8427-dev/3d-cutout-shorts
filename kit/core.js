@@ -1,6 +1,7 @@
 // 3D cutout core: renderer, per-frame pipeline and stats (STYLE_SPEC §1–3, §8).
 // renderFrame(t, { blur }) = world.update(t) → draw (sub-frames over a 180° shutter, averaged in half float)
 // → glow (half-res bloom, emissive-only via the alpha mask) → grade → caption → RGBA8 pixels (bottom-up rows).
+import { drawMirror, installPCSS, makeAO, pcssRadius } from './gfx.js';
 import * as THREE from 'three';
 import { captionLayer } from './caption.js';
 import { LIT, look } from './light.js';
@@ -147,13 +148,14 @@ export const GRADES = {
  * with no pixel read-back, so the page's own screenshot sees it (the app's render path); otherwise the frame
  * lands in an offscreen RGBA8 target and renderFrame returns its pixels (the dev harness).
  */
-export function createCore({ canvas, width = W, height = H, msaa = 4, captionFont = 'Montserrat', present = false } = {}) {
+export function createCore({ canvas, width = W, height = H, msaa = 4, captionFont = 'Montserrat', present = false, tech = {} } = {}) {
+  if (tech.pcss) installPCSS();
   const W = width, H = height;
   if (!canvas) { canvas = document.createElement('canvas'); canvas.width = W; canvas.height = H; }
   if (present && (canvas.width !== W || canvas.height !== H)) throw new Error(`the kit draws ${W}x${H} only (canvas is ${canvas.width}x${canvas.height})`);
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, alpha: false, depth: true, stencil: false, powerPreference: 'high-performance', preserveDrawingBuffer: present });
   renderer.setPixelRatio(1); renderer.setSize(W, H, false);
-  renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
+  renderer.shadowMap.enabled = true; renderer.shadowMap.type = tech.pcss ? THREE.BasicShadowMap : THREE.PCFShadowMap;
   renderer.info.autoReset = false;
   renderer.setClearColor(0x000000, 0);
   const gl = renderer.getContext();
@@ -178,6 +180,7 @@ export function createCore({ canvas, width = W, height = H, msaa = 4, captionFon
   const fsQuad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2)); fsQuad.frustumCulled = false; fsScene.add(fsQuad);
   const fsPass = (mat, target, clear = true) => { fsQuad.material = mat; renderer.setRenderTarget(target); renderer.autoClear = clear; renderer.render(fsScene, fsCam); renderer.autoClear = true; };
 
+  const applyAO = tech.ao ? makeAO({ renderer, fsPass, W, H, depthTex, rtOpts }) : null;
   const accumMat = passMat(ACCUM, { t: { value: null }, w: { value: 1 } }, {
     blending: THREE.CustomBlending, blendEquation: THREE.AddEquation, blendSrc: THREE.OneFactor, blendDst: THREE.OneFactor, blendSrcAlpha: THREE.OneFactor, blendDstAlpha: THREE.OneFactor, transparent: true });
   const preMat = passMat(PRE, { t: { value: null }, px: { value: new THREE.Vector2(1 / W, 1 / H) }, thr: { value: 0.9 }, allThr: { value: 1 }, allK: { value: 0 }, expo: { value: 1 } });
@@ -221,6 +224,7 @@ export function createCore({ canvas, width = W, height = H, msaa = 4, captionFon
   /** Render one frame of `world` at time t (seconds). Returns { pixels, ms, calls, triangles, subframes } (pixels null when presenting). */
   /** The key light's shadow look (LIT.shadow): soft edges, a finer map, shade that keeps a little of the key. Once per light. */
   function tuneShadow(light) {
+    if (tech.pcss && light && light.castShadow && look() === 'lit') { const S = LIT.shadow; light.shadow.intensity = S.intensity; if (light.shadow.mapSize.x < S.mapSize) { light.shadow.mapSize.set(S.mapSize, S.mapSize); light.shadow.map?.dispose(); light.shadow.map = null; } light.shadow.radius = pcssRadius(light, tech.sunSize); return; }
     if (!light || !light.castShadow || light.userData.shadowTuned || look() !== 'lit') return;
     const S = LIT.shadow; light.shadow.radius = S.radius; light.shadow.intensity = S.intensity;
     if (light.shadow.mapSize.x < S.mapSize) { light.shadow.mapSize.set(S.mapSize, S.mapSize); light.shadow.map?.dispose(); light.shadow.map = null; }
@@ -234,7 +238,7 @@ export function createCore({ canvas, width = W, height = H, msaa = 4, captionFon
     let src;
     renderer.shadowMap.autoUpdate = false;
     if (N === 1) {
-      world.update(t); renderer.shadowMap.needsUpdate = true;
+      world.update(t); if (tech.pcss) tuneShadow(world.sun); renderer.shadowMap.needsUpdate = true; if (world.mirror) drawMirror(renderer, world, W, H);
       renderer.setRenderTarget(rtScene); renderer.clear(); renderer.render(world.scene, world.camera);
       src = rtScene;
     } else {
@@ -242,13 +246,16 @@ export function createCore({ canvas, width = W, height = H, msaa = 4, captionFon
       accumMat.uniforms.w.value = 1 / N;
       for (let k = 0; k < N; k++) {
         world.update(t + (k / N) * SHUTTER);
+        if (tech.pcss && k === 0) tuneShadow(world.sun);
         renderer.shadowMap.needsUpdate = k === 0;       // the sun barely moves inside one shutter: shadows drawn once per frame
+        if (world.mirror && k === 0) drawMirror(renderer, world, W, H);
         renderer.setRenderTarget(rtScene); renderer.clear(); renderer.render(world.scene, world.camera);
         accumMat.uniforms.t.value = rtScene.texture; fsPass(accumMat, rtAccum, false);   // autoClear off: keep the running sum
       }
       src = rtAccum;
     }
     const sceneCalls = renderer.info.render.calls, sceneTris = renderer.info.render.triangles;
+    if (applyAO && look() === 'lit') src = applyAO(world, src);
     if (look() === 'lit') src = applyDof(world, src);
     // glow: emissive-only (alpha mask), half then quarter resolution
     const lit = look() === 'lit', lg = LIT.grades[world.grade] || LIT.grades.exterior;
