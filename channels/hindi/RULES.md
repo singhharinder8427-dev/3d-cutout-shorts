@@ -46,3 +46,14 @@ Standing Order 20 itself is for both channels. The user (24 Dec 2026): "from the
 Saved at the user's request, their words in Hindi, translated: when the family leaves for the wedding "they go backwards, still looking into the house; they do not turn round and go. Because our characters are not 3D yet. Once they are 3D this problem will not come ... in future we will also try 3D characters."
 **At the next Hindi video, remind the user of this and ask whether to try 3D characters in that one.** A test clip comes first; the approved look of the faces, hair and Indian clothes stays.
 Until then (our own working advice, not the user's words): a card that walks away from the lens is drawn from behind (`marks.back` with the `back` face, see `cast.js` and `people.js` in `videos/grandmothers-plate/`). It was used there for the student and Dadi, and wrongly not for the family at the gate.
+
+### H2. The opening explains the strange deal clearly (user, 26 Dec 2026, The House Is Full; kept for the channel 27 Dec 2026)
+On script v2: "nahi opening thodi confusing hai thodi or achi karo opening ye jo link hai rent aadhe vale isko ache se thoda explain karo." The first lines say in plain words what the unusual thing is and what it asks of the people
+(here: a whole house at half rent, one strange condition, a line shouted every evening at seven). A strong opening is never bought with confusion: a mystery starts after the viewer has understood the situation.
+
+### H3. Nobody is stuck inside things (user, 26 Dec 2026, The House Is Full; kept 27 Dec 2026)
+On the car scene: "I think the characters are stuck inside something ... fix that particular frame and watch the whole video if the same mistake is repeated." No person cuts through or is swallowed by a car, door, wall, box or furniture.
+Found once, the whole film is checked for it, not only that frame. How we check (our advice): the ray test `stuck.html` + `stuck.mjs` in `videos/house-is-full/`, run on every film before the picture board; `tools/qa.mjs` does not catch this. Big heads do not fit a closed car: use an open vehicle.
+
+### H4. A Hindi Short may run up to 70 seconds (user, 26 Dec 2026, The House Is Full; kept 27 Dec 2026)
+"Humari script fast hogi, tume pta hai na 70 sec tak ja sakte hai hum." Seventy seconds is the limit, not the target: rule 21 (fast voice, most Shorts under 60) still holds, and the extra time is for a story that needs it. Check with `node tools/script-check.mjs videos/<slug> --max 70`.

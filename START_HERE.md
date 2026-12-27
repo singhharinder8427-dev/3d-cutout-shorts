@@ -65,6 +65,7 @@ The choice also answers "Hindi or English?" (Standing Order 14).
 
 ## 5. Don't repeat (mistakes already made and flagged)
 - **Judging motion and signs from small stills** (Cow magnets, 26 Dec 2026, caught before delivery): a tongue stayed out, a man jumped sideways in one frame, a poster line ran off its edges, nostrils were saw-toothed. Watch a half-size draft in motion before the full render, then read every sign and closest close-up at full size.
+- **People stuck in things** (The House Is Full, 26 Dec 2026): a family in a closed car read as heads stuck in a box, and a test then found a saree in a trunk and a door swinging through a boy. `tools/qa.mjs` passed all of it. Run `stuck.mjs` (`videos/house-is-full/`) before the board.
 - **People leaving backwards** (Grandmother's Plate, 26 Dec 2026): the family walked out of the gate facing the lens. Anyone who walks away is seen from behind, background people too. The only flaw the user named in that film.
 - **A hero sound nobody hears** (cherry helicopter, 26 Dec 2026): the helicopter and its wind were 15 to 20 dB under the voice as it arrived. The only flaw the user named in that film.
 - **Shakes, snaps and jumping focus** (Elephant fence, first draft, 26 Dec 2026): camera shakes added on purpose, 90 moves of under 0.6 s, a focus distance that switched, people vibrating at 20 to 90 rad/s. All checks passed and the user stopped it. Measure the finished picture itself (point tracking, sharpness, ground flicker), see `videos/elephant-fence/BUILD.md`.

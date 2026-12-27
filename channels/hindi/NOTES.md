@@ -95,3 +95,10 @@ Only for Hindi videos. Never apply these to an English one. Moved here from `DIR
 - The user's words: "Script approved", "Approve storyboard", "Approve, render on cloud", "Add horror sound", "Finished, write them". No change was asked for at any step, and nothing was praised or flagged.
 - **What was new:** the viewer knows more than the person (an empty room next door seen through the ventilator), a silent scream, a sound that stops completely before the scare, a clue in the picture for the comments (three chalk figures).
 - **Ask later:** YouTube Studio numbers and the retention graph; match drops to the lines.
+
+## The House Is Full finished (user, 27 Dec 2026)
+- **What the user steered:** script v1 "Stronger opening"; v2 "opening thodi confusing hai", explain the half rent, up to 70 s; script v3, storyboard and board approved; then the 7:00 car scene: "the characters are stuck inside something". After the open jeep: "Render on cloud", "Add horror sound", "Approve the sound", "Keep these sounds", and "Keep all three" for the rules H2 to H4.
+- **What was new:** a rule of the house as the hook, a voice behind the door made from the user's own take, a hero sound that is only feet leaving, an end that hands the same line to a new family (loop).
+- **Learned:** the closed car passed every number and still looked wrong to a person: only heads showed over the door. A first sound mix passed too, with its horror bed 23 to 28 dB under the voice; measure the bed under words, not only the margin.
+- Speech recognition on a whole take skips sentences (100 of 239 words heard); test the mix scene by scene (237 of 239).
+- **Ask later:** YouTube Studio numbers, the retention graph, and whether any sound claim came.
