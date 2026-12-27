@@ -1,0 +1,36 @@
+// ONE camera curve for the whole film (Standing Orders 4b and 27), in the boat's own frame: place, heading, tilt and lens; closed into a loop. Pure numbers.
+import { END, EV, W } from './time.js';
+/** [time, lens place, the thing it is about, where that thing sits in the picture (0 top .. 1 bottom), vertical lens angle] */
+export const RING = [[-0.06, 1.5, 3.32], [0.0, 0.44, 0.1], 0.46, 67];      // THE picture: everyone, and every foot (line 1 and again on line 15)
+export const RING2 = [[0.08, 1.48, 3.14], [0.0, 0.44, 0.1], 0.46, 69];
+export const FEET = [[-0.12, 1.0, 2.35], [0.02, 0.06, 0.12], 0.5, 58], FEET2 = [[0.02, 1.02, 2.22], [0.02, 0.06, 0.12], 0.5, 60];      // the same six pairs of feet, large: yours dry, later yours wet
+export const R = [
+  [0.0, [-0.28, 0.72, 2.0], [0.12, 0.08, 0.25], 0.5, 62], [0.95, ...FEET], [2.0, ...FEET2], [2.95, ...RING], [3.65, ...RING2],
+  [4.8, [-0.5, 1.2, 1.75], [1.35, 0.55, 0.35], 0.46, 62], [6.2, [-0.52, 1.16, 1.5], [1.4, 0.6, 0.5], 0.45, 62], [8.0, [-0.1, 1.14, 1.75], [0.1, 0.8, -1.2], 0.42, 60], [9.2, [-0.06, 1.08, 1.45], [0.06, 0.76, -1.2], 0.42, 58],
+  [10.9, [-0.06, 0.6, 1.3], [-0.06, 0.08, -0.2], 0.52, 62], [12.4, [-0.26, 0.6, 1.4], [0.34, 0.1, 0.3], 0.51, 62], [14.1, [-0.22, 0.98, -0.52], [0.76, 0.84, 0.95], 0.42, 64], [15.6, [-0.2, 0.98, -0.5], [0.77, 0.83, 0.92], 0.42, 62], [16.9, [-0.3, 0.98, -0.42], [0.79, 0.82, 0.9], 0.42, 61],
+  [18.4, [0.26, 0.98, -0.04], [-0.84, 0.76, 0.52], 0.4, 62], [19.5, [0.32, 0.98, 0.06], [-0.84, 0.76, 0.52], 0.4, 61], [20.5, [0.2, 0.98, -0.02], [-0.84, 0.76, 0.52], 0.4, 60], [21.9, [-0.32, 0.98, -0.52], [0.74, 0.86, 0.82], 0.42, 58], [23.2, [-0.2, 0.98, -0.5], [0.74, 0.86, 0.82], 0.42, 57], [24.4, [-0.24, 0.98, -0.46], [0.74, 0.86, 0.82], 0.42, 58],
+  [26.1, [-0.02, 1.16, 2.35], [0.0, 0.62, -0.5], 0.44, 64], [27.7, [-0.2, 1.08, 1.3], [0.52, 0.72, -0.5], 0.42, 60], [29.5, [0.14, 1.06, 1.3], [-0.5, 0.74, -0.5], 0.42, 60], [31.4, [-0.32, 0.98, -0.52], [0.72, 0.86, 0.84], 0.42, 60], [33.2, [-0.2, 0.98, -0.5], [0.72, 0.86, 0.84], 0.42, 58],
+  [34.0, [0.25, 1.0, 1.1], [1.6, 0.6, 0.6], 0.42, 60], [34.6, [1.7, 1.02, 1.5], [0.9, 0.5, 0.0], 0.42, 60], [35.5, [4.0, 0.92, 0.7], [0.75, 0.0, 0.25], 0.43, 60], [36.5, [3.9, 0.94, 0.5], [0.6, 0.2, 0.15], 0.44, 60], [38.1, [0.4, 1.02, 1.2], [-0.6, 0.98, -0.26], 0.37, 60], [39.2, [0.34, 1.02, 1.16], [-0.6, 0.98, -0.26], 0.37, 62],
+  [40.5, [0.0, 1.3, 3.1], [0.0, 0.6, 0.0], 0.44, 70], [41.8, [0.06, 1.26, 3.0], [0.0, 0.62, 0.0], 0.43, 70], [43.1, [-0.32, 1.0, 0.22], [0.84, 0.76, 0.55], 0.42, 56], [44.7, [-0.26, 1.0, 0.24], [0.84, 0.76, 0.55], 0.42, 54],
+  [46.3, [0.0, 1.4, 3.3], [0.0, 0.48, 0.0], 0.45, 68], [47.6, [-0.1, 1.14, 2.6], [0.3, 0.6, 0.1], 0.43, 62], [49.0, [-0.3, 1.0, 2.0], [0.7, 0.66, 0.2], 0.42, 58], [50.3, [-0.18, 0.98, 1.95], [0.7, 0.65, 0.2], 0.42, 57], [51.5, [-0.28, 0.96, 1.85], [0.7, 0.64, 0.2], 0.42, 58],
+  [52.45, ...FEET], [53.75, ...FEET2], [54.6, ...RING], [55.3, ...RING2], [56.5, [-0.26, 1.0, -0.5], [0.78, 0.8, 0.88], 0.42, 64], [57.5, [-0.2, 1.0, -0.44], [0.78, 0.8, 0.88], 0.42, 63],
+  [59.2, [-0.38, 1.1, 0.36], [1.4, 0.72, 0.8], 0.42, 66], [60.9, [-0.36, 1.06, 0.5], [1.4, 0.74, 0.84], 0.4, 66], [61.3, [-0.3, 1.0, 0.85], [1.3, 0.7, 0.75], 0.41, 65], [62.3, [-0.34, 0.9, 1.5], [0.7, 0.42, 0.5], 0.48, 62], [END, [-0.28, 0.72, 2.0], [0.12, 0.08, 0.25], 0.5, 62]];
+void EV; void W;
+const D = Math.PI / 180, rows = [];
+for (const [t, p, l, f, fov] of R) { const dx = l[0] - p[0], dy = l[1] - p[1], dz = l[2] - p[2]; let h = Math.atan2(dx, -dz); const last = rows[rows.length - 1]; if (last) while (Math.abs(h - last[4]) > Math.PI) h += h < last[4] ? 2 * Math.PI : -2 * Math.PI; rows.push([t, ...p, h, Math.atan2(dy, Math.hypot(dx, dz)) - Math.atan((0.5 - f) * 2 * Math.tan(fov * D / 2)), fov]); }
+const n0 = rows.length, wind = rows[n0 - 1][4] - rows[0][4], sh = (r, s) => [r[0] + s * END, r[1], r[2], r[3], r[4] + s * wind, r[5], r[6]];
+const K = [sh(rows[n0 - 3], -1), sh(rows[n0 - 2], -1), ...rows, sh(rows[1], 1), sh(rows[2], 1)];
+/** shape-preserving cubic: no overshoot, no stop unless two keys agree */
+function curve(keys) {
+  const n = keys.length, dim = keys[0].length - 1, t = keys.map((k) => k[0]), y = Array.from({ length: dim }, (_, d) => keys.map((k) => k[d + 1]));
+  const m = y.map((v) => { const s = Array.from({ length: n - 1 }, (_, i) => (v[i + 1] - v[i]) / (t[i + 1] - t[i])), o = new Array(n).fill(0); for (let i = 1; i < n - 1; i++) if (s[i - 1] * s[i] > 0) { const h0 = t[i] - t[i - 1], h1 = t[i + 1] - t[i], w1 = 2 * h1 + h0, w2 = h1 + 2 * h0; o[i] = (w1 + w2) / (w1 / s[i - 1] + w2 / s[i]); } return o; });
+  return (T) => { let i = 0; while (i < n - 2 && t[i + 1] < T) i++; const h = t[i + 1] - t[i], u = (T - t[i]) / h, u2 = u * u, u3 = u2 * u; return y.map((v, d) => (2 * u3 - 3 * u2 + 1) * v[i] + (u3 - 2 * u2 + u) * h * m[d][i] + (3 * u2 - 2 * u3) * v[i + 1] + (u3 - u2) * h * m[d][i + 1]); };
+}
+const C = curve(K);
+/** { p, h heading (0 = towards the back wall, + = right), v tilt, fov, f, r } at film time T */
+export function CAM(T) {
+  const [x, y, z, h, v, fov] = C(T), q = 0.0022, hh = h + q * (Math.sin(T * 2.756 + 1) + 0.6 * Math.sin(T * 6.724)), vv = v + q * 0.6 * Math.sin(T * 3.307 + 2);      // a breath of hand-held, whole turns per film
+  return { p: [x, y, z], h: hh, v: vv, fov, f: [Math.sin(hh) * Math.cos(vv), Math.sin(vv), -Math.cos(hh) * Math.cos(vv)], r: [Math.cos(hh), 0, Math.sin(hh)] };
+}
+/** Where a point is in the picture: x and y from 0 (left/top) to 1, and its distance ahead. */
+export function seen(T, q) { const c = CAM(T), d = q.map((v, i) => v - c.p[i]), z = d.reduce((a, v, i) => a + v * c.f[i], 0), x = d[0] * c.r[0] + d[2] * c.r[2], u = [c.r[2] * -c.f[1], c.r[2] * -c.f[0] * -1, 0], up = [-Math.sin(c.v) * Math.sin(c.h), Math.cos(c.v), Math.sin(c.v) * Math.cos(c.h)], y = d.reduce((a, v, i) => a + v * up[i], 0), k = Math.tan(c.fov * D / 2) * z; void u; return { x: 0.5 + x / (k * 9 / 16) / 2, y: 0.5 - y / k / 2, z }; }
