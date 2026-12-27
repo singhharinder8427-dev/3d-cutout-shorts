@@ -92,3 +92,6 @@ cue density ≤ 70 per minute, mix length matches the voice. The voice is always
 Real recordings with no licence question, reachable from the cloud: **freesound.org** with the filter `license:"Creative Commons 0"` (each sound's own page must say CC0; the MP3 previews are good enough) and
 **bigsoundbank.com** (CC0, not in Content ID). Model: `videos/two-knocks/sounds.sh`, `cues.mjs`, `sfx_sources.md`. Search with one or two words; long phrases find nothing.
 You cannot hear them: measure onsets, brightness and decay first, cut single hits from them, then check hero sounds alone in `sfx.wav`. Broad hiss (a fan) under the first consonant of a line can change what the recogniser hears.
+
+**A source made for programs (26 Dec 2026, The Cradle):** the FSD50K collection on Hugging Face (`Fhrozen/FSD50k`) holds 51,197 freesound.org recordings with each one's licence listed; 19,873 are CC0. Download the two `metadata/*_clips_info_FSD50K.json` files, keep only
+`publicdomain/zero`, search titles, then fetch single clips from `clips/dev|eval/<id>.wav`. Model: `videos/the-cradle/sound_prep.py`. On 26 Dec 2026 bigsoundbank.com asked scripts and AI assistants not to fetch its audio files (the user may download them with a free account), and freesound.org's robots.txt closed its search pages: use the collection instead.

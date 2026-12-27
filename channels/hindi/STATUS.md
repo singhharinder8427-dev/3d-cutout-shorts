@@ -4,9 +4,15 @@ Only Hindi videos. Update after every Hindi Short. Moved here from `START_HERE.m
 
 ## Being made in other chats: do not touch (Standing Order 30)
 Each belongs to the chat that is making it. Do not open its folder, use its notes or report on it, unless the user started this chat for that video. Its progress is in its own folder, not here.
-- The Cradle (horror): `videos/the-cradle/`, branch `claude/upbeat-faraday-hz5o4j`, listed 26 Dec 2026
+- None right now.
 
 ## The last Short
+**"Who Is Rocking the Cradle?"** (`videos/the-cradle/`, 27 Dec 2026, Hindi horror, Small Tales, 57.0 s, 15 beats): a round mud house in Kutch, a curly-haired boy, his mother, grandmother and baby brother; a grey hand that comes out of the cradle. The user's own idea.
+**Verdict: "The Cradle is finished".** Script, storyboard, board, picture and sound all accepted without a change; nothing singled out, so do not read more into it. FINISHED: change nothing. Film: `final/the-cradle.mp4`; title and description: `publish.md`.
+**Sound:** 51 recordings, all public domain (CC0), no Epidemic Sound (`sfx_sources.md`, `sound_prep.py`, `cues.mjs`).
+Reuse: thoughts shown in a mirror (`think.js`), hands keyed to where they must be (`HANDS` in `acts.js`), `route_check.mjs`, the hour as weights (`hour()` in `time.js`), a music bed made from recorded cellos and violins. The house and people are not to be used again (Standing Order 25).
+
+## The one before
 **"The House Is Full"** (`videos/house-is-full/`, 27 Dec 2026, Hindi horror, Small Tales, 69.6 s, 16 beats): an old rented house at half rent, a family of four, a landlord who never steps inside, and a line that must be shouted at seven every evening.
 **Verdict:** "Approve the sound", then "Keep these sounds". Picture and sound accepted; nothing singled out as good, so do not read more into it. FINISHED: change nothing. Title and description: `publish.md`. New rules from it: H2, H3, H4.
 **Sound:** 36 Epidemic Sound recordings through the user's free Higgsfield plan. The user was told a claim is possible, was offered CC0 recordings instead, and chose to keep these. For the next film offer CC0 first (`guide/audio.md`).

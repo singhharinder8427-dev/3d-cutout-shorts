@@ -240,3 +240,8 @@ Engine: `kit/gfx.js`, off by default. Turn on per film with `film({ tech: { pcss
 - **A flat card near a wall is cut by it** when the lens looks along the wall. Keep the person far enough out, or the lens nearer to square on.
 - **A key word needs a real move:** a smooth, calm curve failed the check on most words; a 0.25 to 0.35 m push in the half second before the word fixed all of them without any bob.
 - **Found only in the draft:** a reaction that starts on the hit snaps the body in one frame; let it swell for 0.13 s before the hit (`heave`).
+
+## The Cradle build notes (27 Dec 2026)
+- **Who thinks what about whom, with the sound off:** warm morning in the room, the thought in blue night inside a round mirror beside the thinker's head (a canvas drawn every frame with the other person's own card).
+- **Found only in the motion draft:** the twist (mother with the baby) stood in the picture 5 s before its line, and a bed was empty as the camera swung back over it. Ask of every frame before a reveal: can the answer already be seen?
+- **Joining rendered parts** again started the picture 0.021 s late and doubled frame 0; fixed with one encode (`setpts=N/30/TB`, `-r 30`). Copying the stream without its times loses frames.

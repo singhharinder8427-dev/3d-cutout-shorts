@@ -102,3 +102,9 @@ Only for Hindi videos. Never apply these to an English one. Moved here from `DIR
 - **Learned:** the closed car passed every number and still looked wrong to a person: only heads showed over the door. A first sound mix passed too, with its horror bed 23 to 28 dB under the voice; measure the bed under words, not only the margin.
 - Speech recognition on a whole take skips sentences (100 of 239 words heard); test the mix scene by scene (237 of 239).
 - **Ask later:** YouTube Studio numbers, the retention graph, and whether any sound claim came.
+
+## The Cradle finished (user, 27 Dec 2026)
+- **The user's words:** "script is approved but we have to take care of every motion during when dadi think maa kar rahi hai and ma sochti hai dadi it should be clearly depicted you know what i mean", "Approve storyboard", "Approve, use the cloud", "Add horror sound", "The Cradle is finished". No change was asked for after the script; nothing was praised or flagged.
+- **What was new:** two people's thoughts shown as blue night in mirrors, a loop whose first line means something else the second time, a shawl on a line that looks like mother until it falls, a clue nobody mentions (the black thread), everything falling silent when the cradle stops.
+- **Told the user:** Milk packet, Manali Part 1 and The Second Lamp carry Epidemic Sound recordings; redoing their sound with CC0 ones was offered, no answer yet.
+- **Ask later:** YouTube Studio numbers and the retention graph; match drops to the lines.

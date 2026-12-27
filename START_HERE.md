@@ -64,6 +64,7 @@ The choice also answers "Hindi or English?" (Standing Order 14).
 - **§1–2 Consent and QA:** never render anything without the user's OK; full QA before showing anything.
 
 ## 5. Don't repeat (mistakes already made and flagged)
+- **Giving the twist away early** (The Cradle, 26 Dec 2026, caught in the draft): mother and the baby were visible behind the boy 5 s before she answers. Before a reveal, look at every frame of the draft for the answer.
 - **Judging motion and signs from small stills** (Cow magnets, 26 Dec 2026, caught before delivery): a tongue stayed out, a man jumped sideways in one frame, a poster line ran off its edges, nostrils were saw-toothed. Watch a half-size draft in motion before the full render, then read every sign and closest close-up at full size.
 - **People stuck in things** (The House Is Full, 26 Dec 2026): a family in a closed car read as heads stuck in a box, and a test then found a saree in a trunk and a door swinging through a boy. `tools/qa.mjs` passed all of it. Run `stuck.mjs` (`videos/house-is-full/`) before the board.
 - **People leaving backwards** (Grandmother's Plate, 26 Dec 2026): the family walked out of the gate facing the lens. Anyone who walks away is seen from behind, background people too. The only flaw the user named in that film.
