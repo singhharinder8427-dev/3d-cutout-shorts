@@ -33,6 +33,7 @@ The House Is Full and The Cradle finished later (27 Dec 2026): their verdicts ar
 **HI-F1** *horror* Recorded sounds, not code-made ones, CC0 only, each with its page in `sfx_sources.md`. Continuous music from first to last frame, a heartbeat that speeds up, breaths, gasps, a hit on each scare, 90-125 cues. (user, rule 17; sources as in Two Knocks)
 **HI-F2** *horror* Near silence just before the biggest scare, and the scare is louder than the bed. (Manali tent, Two Knocks)
 **HI-F3** Voice 10 to 12 dB over the bed; every word still recognised, dialogue in another voice included. (Manali 10.3, Two Knocks 11.6, Second Lamp 12.2)
+**HI-F5** *horror* The horror bed is heard ALL the way through, not only on average: measure it against the voice in every 5 seconds of the film. Wider than about 15 dB under the voice for longer than 3 s is a fault, unless it is a planned near silence just before a scare (HI-F2). The first real scare never plays over a nearly empty bed, and a door, a step or a breath that brings someone in is heard. (found by the Fable comparison on Don't Come Home, 27 Dec 2026: seconds 3 to 17 lay 19 to 22 dB under the voice although the average passed; the door creak at 45.2 s was drowned, found by the Opus inspector; user, rule 17: continuous horror music)
 **HI-F4** Description in the user's shape: one Hindi line, one English question, the headphones line, hashtags. Not a longer Hindi-only text. (user, Second Lamp)
 
 ## Film by film: what was said, and what it taught
