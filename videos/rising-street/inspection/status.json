@@ -24,9 +24,14 @@
    "2026-12-27 07:26 UTC",
    "build",
    "plan gate passed in round 2; building"
+  ],
+  [
+   "2026-12-27 08:18 UTC",
+   "build",
+   "whole film checked in one go, all numbers pass, every LOOK repaired or answered; picture gate next"
   ]
  ],
  "stage": "build",
- "note": "plan gate passed in round 2; building",
- "time": "2026-12-27 07:26 UTC"
+ "note": "whole film checked in one go, all numbers pass, every LOOK repaired or answered; picture gate next",
+ "time": "2026-12-27 08:18 UTC"
 }
