@@ -1,0 +1,110 @@
+{
+ "gate": "final",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 09:51 UTC",
+ "subject": "out/final.mp4",
+ "subject_sha": "f542978d4f98b49d652a1469fbb1b9ba7008644c23d6634e2b6f3ed76c7aefe7",
+ "sources": "a8aeaeda1d88fbbceaba0c9386c695c02b9d7771486188cf463da19a1fa6c019",
+ "items": {
+  "F1": [
+   "pass",
+   "report.md is of this file (09:42, after the 09:40 film): no FAIL. LOOK sheets opened: 3.53, 38.73, 43.47, 44.10, 45.03 s bolts, 4.17 s glow in the logs, 48.80, 50.00, 61.87, 62.20, 65.47, 65.80 s the lens moving past edges; 63.5-64.5 s the rattling house, not rendered again"
+  ],
+  "F2": [
+   "pass",
+   "All motion sheets, plus every frame of 5.0-5.9, 38.2-39.1, 61.6-62.5, 63.4-64.6, 65.2-66.1 s: no flicker or cutting through. Full-size faces at 16.0, 25.1, 34.2, 43.0, 70.4 s and the 1 ZAP sign at 56.8 s are clean"
+  ],
+  "F3": [
+   "pass",
+   "Compared with speech recognition: captions right at 5.0 'not to burn', 28.6 'they wake', 47.3 'a single', 64.9 'hits', 68.33 'of', 70.4 s 'up!'. No matched word I listed is more than 0.34 s off (who, 9.3 s), wording is the script's"
+  ],
+  "F4": [
+   "pass",
+   "Hum starts at 36.0 s, the machine enters the frame at about 36.4 s; it swells to 37.2 s with the coils filling the frame, loudest -7.2, on the whole -9.1 dB (was -20 / -22.8). Gone by 37.9 s"
+  ],
+  "F5": [
+   "pass",
+   "38.2-38.7 s: three models on five cuts each hear 'and crack' in 14 of 15 on the film (one 'quack', base model, shortest cut), 15 of 15 on the take. 'The machine hums' survives the louder hum in every cut that holds it. Whole film read once with the small model: only 'caps' at 51 s is weaker, listed as small"
+  ],
+  "F6": [
+   "pass",
+   "38.78 s: the crack sound now starts after the word (ends 38.70) and two to three frames after the bolt is seen at 38.70; reads as one event. Effects before it are below -55 dB from 37.9 to 38.7 s"
+  ],
+  "F7": [
+   "pass",
+   "ffprobe: 1080x1920, 30 fps, H.264, 9.96 Mbit/s picture, 92 MB"
+  ],
+  "F8": [
+   "pass",
+   "publish.md read: title, description, 7 hashtags, pinned comment, true / invented, sources, voice and animation credit, thumbnail second"
+  ],
+  "F9": [
+   "pass",
+   "approved.md: cold ambience asked for (E8), film balance -20.2 and 0% warm; chosen title used in publish.md"
+  ],
+  "EN-F1": [
+   "pass",
+   "audio_report of the new mix: voice 13.1 dB over the bed, 171 cues, -14.1 LUFS; hum peaks 7 dB under the voice, the big crack -2.3 dB in its gap"
+  ],
+  "EN-F3": [
+   "pass",
+   "cool.py run again: film -20.2, thumbnail -32.9, both 0% warm; the bolt frame at 38.77 s is unchanged, so the thumbnail is still a frame of this film"
+  ],
+  "EN-F2": [
+   "pass",
+   "publish.md: true and invented parts, sources, 'Voice: AI generated', 7 hashtags, one question about the shock or the fear"
+  ],
+  "P2": [
+   "pass",
+   "24-30, 48-54 and 54-60 s (rendered again) seen at four frames a second and 28.0-29.1, 52.2-52.7, 54.35-54.6 s frame by frame: steady glide. Tremble 1.15 px (max 1.3)"
+  ],
+  "P3": [
+   "pass",
+   "Full-size 28.5 and 38.8 s sharp; frames of 48-60 s sharp; film check finds no soft frame"
+  ],
+  "P4": [
+   "pass",
+   "Seams of the new parts at 24, 30, 48, 54, 60 s, two to three frames each side: trees, branches, people and light the same, although three cedars lost their low branches. Joins 33.3-49.8 s also looked at"
+  ],
+  "P9": [
+   "pass",
+   "28.5 s full size: arm goes from his shoulder to a round hand with the thumb up beside the clock, nothing over the face. 27.0 s: his hand is on the clock as he hangs it. The yawning cap's short arms stay as small"
+  ],
+  "P10": [
+   "pass",
+   "26.0-26.9 s: the clock is in the neighbour's hand until it hangs, then the hand lifts to a thumb up. Nothing new moves by itself in 48-60 s"
+  ],
+  "P13": [
+   "pass",
+   "28.5 s neighbour laughing, face free; 52.1-52.4 s farmer laughing, mouth free though the frame edge cuts him in passing; 53.8 s all four faces whole, neighbour stunned"
+  ],
+  "P16": [
+   "pass",
+   "54.35-54.6 s every frame: the black branch is gone, nothing close to the lens. 48-60 s clear"
+  ]
+ },
+ "faults": [
+  {
+   "at": 51.2,
+   "what": "The louder burst (+3 dB) covers the p of 'caps': two smaller speech models hear 'fat cats' in 5 of 6 cuts on the film and 'fat caps' in all on the take; the medium model hears 'caps' in all. The caption says caps",
+   "weight": "small"
+  },
+  {
+   "at": 38.77,
+   "what": "The foot of the bolt still covers the assistant's mouth for a few frames, also in the thumbnail (left as it was)",
+   "weight": "small"
+  },
+  {
+   "at": 29.03,
+   "what": "The caption 'but' still crosses the neighbour's face for about four frames (left as it was)",
+   "weight": "small"
+  },
+  {
+   "at": 49.4,
+   "what": "The yawning cap's hands are still black dots with almost no arm (left as it was)",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check: both serious sound faults are gone, 'and crack' is recognised in 14 of 15 tries and the hum is at -7 / -9 dB, and the arm, branch and mushroom repairs hold without a pop at the new seams. Four small things remain. I cannot hear: sound is judged by levels and speech recognition only."
+}

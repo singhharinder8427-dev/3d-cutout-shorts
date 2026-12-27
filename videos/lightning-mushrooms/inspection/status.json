@@ -34,9 +34,14 @@
    "2026-12-27 09:21 UTC",
    "sound",
    "film joined, 72.1 s, 92 MB; final gate"
+  ],
+  [
+   "2026-12-27 09:51 UTC",
+   "done",
+   "72.1 s, 92 MB"
   ]
  ],
- "stage": "sound",
- "note": "film joined, 72.1 s, 92 MB; final gate",
- "time": "2026-12-27 09:21 UTC"
+ "stage": "done",
+ "note": "72.1 s, 92 MB",
+ "time": "2026-12-27 09:51 UTC"
 }
