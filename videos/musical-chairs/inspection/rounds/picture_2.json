@@ -1,0 +1,178 @@
+{
+ "gate": "picture",
+ "round": 2,
+ "passed": false,
+ "time": "2026-12-27 08:41 UTC",
+ "subject": "scene.js",
+ "subject_sha": "75ee4e38510aafce5ffd35609f115b8e707cebc8c0d6e66bbf4fc649aeb165be",
+ "sources": "5f78b3f8deddc527984538a4099d375b68d3e78fc18cf8d5fb63602324a4bae9",
+ "items": {
+  "P1": [
+   "pass",
+   "qa.mjs run again on beats 1-16: all PASS; the 7 camera rows PASS with the new route at 4-9.4 s."
+  ],
+  "P2": [
+   "pass",
+   "Camera numbers: tilt changes 2.5 per 10 s, tremble 0.14 deg, no jolts; stills at 0.1 s through 53.3-54.1, 57.9-58.6 and 62.4-63.9 s travel evenly."
+  ],
+  "P3": [
+   "pass",
+   "Subjects sharp in full-size stills at 12.4, 24.4, 31.0, 34.3, 44.3, 48.8, 60.9 s; only the back row is softened at 30-31 s. Stills carry no motion blur, so smear must be judged in the film."
+  ],
+  "P4": [
+   "fail",
+   "59.83 to 59.87 s: her lower hand drops and turns over in one frame; 59.97 to 60.0 s it turns back in one frame. New with the raised finger (the frames before the repair at the same seconds are steady). Listed as small."
+  ],
+  "P5": [
+   "pass",
+   "Lamp off at 1.50 and on at 2.40-2.43 s follow the bulb; 58.0-58.3 s sag glides over several frames; no jumping patches."
+  ],
+  "P6": [
+   "pass",
+   "Running 25.6-26.0 and 40.4-41.3 s and your walk 36.2-37.0 s show alternating steps on the floor; Meenu walks the chair away 22.3-24.4 s."
+  ],
+  "P7": [
+   "pass",
+   "Meenu 22.3-24.4 s, Jassi and Chhotu 32.5-33.4 s, you 41.8-42.35 s, runners at the far turn: all from behind."
+  ],
+  "P8": [
+   "na",
+   "No animal appears in the stills from 0 to 64 s; the only one is the duck printed on Chhotu's sweater."
+  ],
+  "P9": [
+   "fail",
+   "46.8-52.2 and 58.5-61 s: the knot is gone, but her lower arm is now in plain view and is wrong. It runs as a straight rod from her shoulder through your shirt, past the hand, folds back, and the hand points back at her with the bangles on a stump outside it (full-size stills 48.8, 60.6 s). The upper hand and the raised finger are right."
+  ],
+  "P10": [
+   "pass",
+   "White chair has Meenu's hand on it at 24.4 s. The PLAY key sinks alone at 61.85-61.95 s, which is the story."
+  ],
+  "P11": [
+   "pass",
+   "52.8, 53.2 s: you sit in the middle of the old chair with bare cane under you."
+  ],
+  "P12": [
+   "na",
+   "Nobody lies, falls or faints; the high view at 0-3 s still shows full faces."
+  ],
+  "P13": [
+   "pass",
+   "The moustache mouth is gone: at 35.5, 36.05, 37.5, 38.8, 39.8, 42.4 and 44.3 s Tara, Pinky, Meenu, Golu and Jassi have an open red mouth with a tongue, or clenched pale teeth; it reads as fear. Your face is cut at the mouth only at 6.7 s and is out by 7.0 s. Captions still brush faces (small)."
+  ],
+  "P14": [
+   "pass",
+   "Soft shadows at the feet at 12.4, 31.0, 37.0-38.6 s, all under the one bulb; not black."
+  ],
+  "P15": [
+   "pass",
+   "Lamp: glow, orange filament, blue dark at 1.47-1.76 s. Drag lines stay on the floor at 31.0 and 58.6 s. The shirt stays creased at 52.8 s."
+  ],
+  "P16": [
+   "pass",
+   "Nearest passes: your face 53.8-54.1 and 58.2-58.35 s, Tara's head 63.2-63.5 s. Close, but the lens goes through nobody; qa clearance is at least 0.79 m."
+  ],
+  "P17": [
+   "pass",
+   "0-0.6, 1.5 and 63.8-64.07 s: the whole banner reads, no streamer over the name."
+  ],
+  "P18": [
+   "pass",
+   "Back row and photo checked in every half-second still from 4 to 64 s: nothing undoes the story; no headless coat."
+  ],
+  "P19": [
+   "pass",
+   "Fastest turn 50 deg/s at 40.1 s; camera moves last longer than 0.3 s."
+  ],
+  "P20": [
+   "pass",
+   "She is on the chair at 1.5, 26.7, 33.5 and 41.4 s as approved, so the viewer knows before the child does. The empty photo is large only at 55 s."
+  ],
+  "P21": [
+   "pass",
+   "55.7-57.7 s is wall, but holds the photo that is the subject. No blank stretch in the half-second stills."
+  ],
+  "P22": [
+   "pass",
+   "Peeling two-colour wall, cobweb and cane on the chair, alpana, calendar, clock, photo with garland at 12.4 and 57.3 s: level with the earlier films I drew for comparison."
+  ],
+  "P23": [
+   "pass",
+   "Golu and Meenu open and close at 14.25-16.25 s, Chhotu at 30.75-31.3 s, the girl at 49.75-51.25 and 59.6-60.9 s. Shape only: sync was not judged in motion."
+  ],
+  "P24": [
+   "pass",
+   "31.0 s: Chhotu holds up one wrist and has the other hand round it. 60.1-60.9 s: she lifts one finger beside her cheek."
+  ],
+  "P26": [
+   "pass",
+   "Duck, railway calendar, plain player: no emblem in the full-size stills."
+  ],
+  "P25": [
+   "pass",
+   "64.07 against 0.0 s: Bhaiya has the same grin and pose; people, chairs and banner match."
+  ],
+  "HI-P1": [
+   "pass",
+   "Tilak, bindi, patka, kurta, salwar-kameez with dupatta, ghagra-choli, maang tikka and jasmine at 12.4 and 36.05 s."
+  ],
+  "HI-P2": [
+   "pass",
+   "34.3, 44.3 s: blue dark, red eye of the player, faces readable."
+  ],
+  "HI-P3": [
+   "pass",
+   "Your face: 44.3 s dread, 47.75 s teeth, 48.8 s glance, 50.25 s gasp, 60.9 s shriek; hair on end and drained from 47.75 s. The onlookers' fear mouth fails under P13."
+  ],
+  "HI-P4": [
+   "pass",
+   "White captions throughout, as the storyboard says."
+  ],
+  "HI-P5": [
+   "pass",
+   "Alpana, garlanded photo, samosas (39.8 s), wired switchboard, railway calendar, water pot and sacks."
+  ],
+  "HI-P6": [
+   "pass",
+   "qa camera with calm.json (same numbers as calm/hindi.json): nothing over."
+  ],
+  "HI-P7": [
+   "pass",
+   "From the pictures alone at 44.3-51.9 s: the boy has sat on a dead girl and she has her arms round him. Light on at 52.2 s: nobody there. Understood without words."
+  ],
+  "HI-P8": [
+   "pass",
+   "Five stills each of Milk packet, Manali 1, Second Lamp, Grandmother's Plate, Two Knocks, House Is Full and The Cradle drawn and compared: no repeated person. Indian dress or room detail in every scene."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P9",
+   "at": 60.6,
+   "what": "46.8-52.2 and 58.5-61 s: her lower arm is a straight rod that goes through your shirt, passes the wrist and folds back, so the hand points back towards her and the bangles sit on a stump on the outside. It is the hand of the line 'चूड़ियों वाले हाथ तुम्हें पकड़ लेते हैं', in the closest shots, for about 8 s; at 60-61 s nothing else covers it. The fold was there before the repair, hidden in the knot. Either bring the forearm round behind your back and in from your other side, with no rod across the shirt, or lay it over the shirt from her side with the hand pointing away from her and the bangles between hand and elbow.",
+   "weight": "serious"
+  },
+  {
+   "id": "P4",
+   "at": 59.87,
+   "what": "The same lower hand flips in one frame at 59.87 s and back at 60.0 s, when 'hug' blends into 'tell'. Keep that hand on its fixed target through the blend.",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 58.31,
+   "what": "Captions still brush faces for a few frames: 9.75, 58.31 (your eyes), 63.0, 63.6-63.8 s. Known and brief.",
+   "weight": "small"
+  },
+  {
+   "at": 60.0,
+   "what": "On its way up her hand passes in front of her own mouth at 59.97-60.03 s, between two words.",
+   "weight": "small"
+  },
+  {
+   "at": 52.4,
+   "what": "52.24-52.6 s: you slide sideways to the middle of the seat with no push; slight, just after the light comes on.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The serious fault of round 1 is gone and so are the banner, bangle gesture, loop, player light and hem faults. One serious fault remains next to the repair: her lower arm in the hug is folded the wrong way and goes through your shirt, now that the knot no longer hides it. Judged from stills and numbers; motion blur, lip sync and sound were not judged."
+}

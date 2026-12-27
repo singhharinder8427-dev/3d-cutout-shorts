@@ -1,15 +1,15 @@
 {
  "gate": "picture",
- "round": 1,
+ "round": 2,
  "passed": false,
- "time": "2026-12-27 08:26 UTC",
+ "time": "2026-12-27 08:41 UTC",
  "subject": "scene.js",
- "subject_sha": "7389e3f761865c7aeece105643ce6b8b50a77ea78ba664b71c49f6ffe73855ec",
- "sources": "d22dbaa66abd46550d6b963c7be809a188018240ffc3f182de67afe1059ab9eb",
+ "subject_sha": "75ee4e38510aafce5ffd35609f115b8e707cebc8c0d6e66bbf4fc649aeb165be",
+ "sources": "5f78b3f8deddc527984538a4099d375b68d3e78fc18cf8d5fb63602324a4bae9",
  "items": {
   "P1": [
    "pass",
-   "I ran qa.mjs on beats 1-16: all PASS; qa.mjs camera: all 7 rows PASS."
+   "qa.mjs run again on beats 1-16: all PASS; the 7 camera rows PASS with the new route at 4-9.4 s."
   ],
   "P2": [
    "pass",
@@ -20,8 +20,8 @@
    "Subjects sharp in full-size stills at 12.4, 24.4, 31.0, 34.3, 44.3, 48.8, 60.9 s; only the back row is softened at 30-31 s. Stills carry no motion blur, so smear must be judged in the film."
   ],
   "P4": [
-   "pass",
-   "Both frames of all 15 joins opened: continuous. The girl changes only with the lamp (1.50, 2.43, 26.6, 27.53, 33.5, 35.03, 41.4, 52.23, 59.07, 59.47 s). The loop's one face change is under P25."
+   "fail",
+   "59.83 to 59.87 s: her lower hand drops and turns over in one frame; 59.97 to 60.0 s it turns back in one frame. New with the raised finger (the frames before the repair at the same seconds are steady). Listed as small."
   ],
   "P5": [
    "pass",
@@ -40,8 +40,8 @@
    "No animal appears in the stills from 0 to 64 s; the only one is the duck printed on Chhotu's sweater."
   ],
   "P9": [
-   "pass",
-   "Arms are joined in full-size stills at 8.6 (switch), 12.4, 24.4 (Meenu's hand on the chair), 31.0, 46.8, 48.8 s. The girl's grey hands are deliberate. Her crossed hands at 46.8-52 s make a knot, listed as small."
+   "fail",
+   "46.8-52.2 and 58.5-61 s: the knot is gone, but her lower arm is now in plain view and is wrong. It runs as a straight rod from her shoulder through your shirt, past the hand, folds back, and the hand points back at her with the bangles on a stump outside it (full-size stills 48.8, 60.6 s). The upper hand and the raised finger are right."
   ],
   "P10": [
    "pass",
@@ -49,15 +49,15 @@
   ],
   "P11": [
    "pass",
-   "You on the red chair 4-6 s, on the yellow one at 31.0 and 34.3 s: on the seat, knees bent. At 52.2-53.5 s you hover on purpose; see the small note."
+   "52.8, 53.2 s: you sit in the middle of the old chair with bare cane under you."
   ],
   "P12": [
    "na",
    "Nobody lies, falls or faints; the high view at 0-3 s still shows full faces."
   ],
   "P13": [
-   "fail",
-   "35.4-41.3 s: the scared mouth is a black drooping crescent under the nose. On Tara, Pinky, Meenu, Golu and Jassi it reads as a moustache, three of them girls. Smaller: captions cross faces at 9.75, 58.31, 63.0 and 63.6 s."
+   "pass",
+   "The moustache mouth is gone: at 35.5, 36.05, 37.5, 38.8, 39.8, 42.4 and 44.3 s Tara, Pinky, Meenu, Golu and Jassi have an open red mouth with a tongue, or clenched pale teeth; it reads as fear. Your face is cut at the mouth only at 6.7 s and is out by 7.0 s. Captions still brush faces (small)."
   ],
   "P14": [
    "pass",
@@ -73,7 +73,7 @@
   ],
   "P17": [
    "pass",
-   "Banner reads जन्मदिन मुबारक पिंकी complete at 36.05 s; जन्म 12 नवंबर complete at 57.3 s; calendar November with 12 ringed; cassette पिंकी के गाने. Streamers cover part of पिंकी at 0-2.5 s: small."
+   "0-0.6, 1.5 and 63.8-64.07 s: the whole banner reads, no streamer over the name."
   ],
   "P18": [
    "pass",
@@ -101,7 +101,7 @@
   ],
   "P24": [
    "pass",
-   "All 16 beats are there. Not readable: Chhotu's finger ring round his wrist (31.0 s), her raised finger at नहीं हुई (60.9 s). Neither is needed for the story; listed as small."
+   "31.0 s: Chhotu holds up one wrist and has the other hand round it. 60.1-60.9 s: she lifts one finger beside her cheek."
   ],
   "P26": [
    "pass",
@@ -109,7 +109,7 @@
   ],
   "P25": [
    "pass",
-   "Last word ends 63.64 s, film ends 64.1 s: 0.46 s. People and chairs match frame 0. Bhaiya's face does not: small."
+   "64.07 against 0.0 s: Bhaiya has the same grin and pose; people, chairs and banner match."
   ],
   "HI-P1": [
    "pass",
@@ -146,62 +146,33 @@
  },
  "faults": [
   {
-   "id": "P13",
-   "at": 35.4,
-   "what": "35.4-41.3 s (Jassi also 42.4-44.3 s): the scared mouth, a black drooping crescent with a thin strip of teeth, reads as a moustache on Tara, Pinky, Meenu, Golu and Jassi. It stays 6 s, just as the fear should build, beside Bhaiya who has a real moustache, and turns it comic. Give the small faces another fear mouth (the round o, the wavy line or clenched teeth), or show red/tongue inside.",
+   "id": "P9",
+   "at": 60.6,
+   "what": "46.8-52.2 and 58.5-61 s: her lower arm is a straight rod that goes through your shirt, passes the wrist and folds back, so the hand points back towards her and the bangles sit on a stump on the outside. It is the hand of the line 'चूड़ियों वाले हाथ तुम्हें पकड़ लेते हैं', in the closest shots, for about 8 s; at 60-61 s nothing else covers it. The fold was there before the repair, hidden in the knot. Either bring the forearm round behind your back and in from your other side, with no rod across the shirt, or lay it over the shirt from her side with the hand pointing away from her and the bangles between hand and elbow.",
    "weight": "serious"
   },
   {
-   "id": "P13",
-   "at": 9.75,
-   "what": "Captions cross faces: Golu's cheek 9.75, your eyes 58.31, Pinky 63.0, Tara 63.6-63.8 s. Each is brief.",
+   "id": "P4",
+   "at": 59.87,
+   "what": "The same lower hand flips in one frame at 59.87 s and back at 60.0 s, when 'hug' blends into 'tell'. Keep that hand on its fixed target through the blend.",
    "weight": "small"
   },
   {
    "id": "P13",
-   "at": 6.7,
-   "what": "The lens rises past you: your face is cut at the mouth at 6.7 s, then the top of your hair sits at the bottom edge until about 9.4 s.",
+   "at": 58.31,
+   "what": "Captions still brush faces for a few frames: 9.75, 58.31 (your eyes), 63.0, 63.6-63.8 s. Known and brief.",
    "weight": "small"
   },
   {
-   "id": "P9",
-   "at": 46.8,
-   "what": "46.8-52 and 58.5-61 s: her two hands and bangles cross into one knot on your belly; hard to read as two hands holding you.",
+   "at": 60.0,
+   "what": "On its way up her hand passes in front of her own mouth at 59.97-60.03 s, between two words.",
    "weight": "small"
   },
   {
-   "id": "P17",
-   "at": 0.0,
-   "what": "0-2.5 s: streamers hang over पिंकी on the banner.",
-   "weight": "small"
-  },
-  {
-   "id": "P24",
-   "at": 31.0,
-   "what": "चूड़ियाँ: Chhotu's hands lie on the duck, not round his wrist; the bangle gesture is not readable. Her raised finger at 60.9 s is missing too.",
-   "weight": "small"
-  },
-  {
-   "id": "P25",
-   "at": 64.07,
-   "what": "Bhaiya is wide-eyed with a hand up in the last frame and calm in frame 0: his face changes in one frame at the loop, at the left edge.",
-   "weight": "small"
-  },
-  {
-   "at": 24.4,
-   "what": "While the song plays, the player's red light hangs on the wall to the right of the player instead of on it (also 0.0, 62.8, 64.07 s).",
-   "weight": "small"
-  },
-  {
-   "at": 12.4,
-   "what": "Black legs are drawn over Meenu's skirt, Tara's ghagra (36.05 s) and Golu's kurta instead of coming out under the hem. The House Is Full had the same and the user did not object.",
-   "weight": "small"
-  },
-  {
-   "at": 52.8,
-   "what": "52.2-53.5 s: from this side you seem to perch on the front left corner by the arm post; the gap of air under you is hard to see.",
+   "at": 52.4,
+   "what": "52.24-52.6 s: you slide sideways to the middle of the seat with no push; slight, just after the light comes on.",
    "weight": "small"
   }
  ],
- "summary": "The film tells its scare in pictures and the camera, joins, light and key moment hold; one serious fault: for six seconds the frightened children, girls included, look as if they have moustaches. Judged from stills only: motion blur, lip sync and sound were not judged."
+ "summary": "The serious fault of round 1 is gone and so are the banner, bangle gesture, loop, player light and hem faults. One serious fault remains next to the repair: her lower arm in the hug is folded the wrong way and goes through your shirt, now that the knot no longer hides it. Judged from stills and numbers; motion blur, lip sync and sound were not judged."
 }

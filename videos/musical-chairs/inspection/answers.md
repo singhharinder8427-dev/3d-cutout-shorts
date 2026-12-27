@@ -25,3 +25,9 @@ All 16 beats pass; pops, swaps, hands and light pass. The two LOOK rows, each op
 - Left: captions brush a face for a few frames at 9.75, 58.31, 63.0 and 63.7 s while the lens or a runner passes. Captions stay in one place by the user's rule.
 
 **Sound, HI-F5:** measured each second: the bed is 7 to 15 dB under the voice from the first to the last second. One planned near silence: 43.0-43.9 s (22 dB), just before "कुर्सी नहीं, किसी की गोद है".
+
+# Picture gate, round 2: answers
+- Serious (her lower arm): it now goes round behind your back and comes in from your other side, bangles between elbow and hand, hand flat on your belly pointing away from its own elbow. The other arm comes across from her side. Nothing passes through the shirt.
+- The hand no longer flips at 59.87-60.0 s (the blend kept only one elbow; it now blends both). Her finger hand goes out to her side first and then up, so it does not cross her mouth.
+- 52.24 s: the shift is now her letting go: you were held to her side, the light comes on, and you swing back upright with a small overshoot, body lean included.
+- Left: captions brush a face for a few frames in four places; captions stay in one place by the user's rule.
