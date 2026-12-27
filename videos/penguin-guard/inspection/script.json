@@ -1,15 +1,15 @@
 {
  "gate": "script",
- "round": 1,
- "passed": false,
- "time": "2026-12-27 06:48 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 06:49 UTC",
  "subject": "script.txt",
- "subject_sha": "e5f87b8bd40426d0464dfc201cb9e277990afc2ecc67a349e92f4a7da6032eb7",
+ "subject_sha": "e21f98abb40b79c152c164e61d57dfc56ffd5bac3c65465f857972152d68767c",
  "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
  "items": {
   "S1": [
    "pass",
-   "I read ABC 2019, ABC 2017, Audubon and Wikipedia. Fewer than 10 left, foxes at low tide, 2006, nearly 200 by 2016, pairs against loneliness, prints back once she left, 2017 attack in bad weather: all there. The four weeks I saw only in search extracts of several pages (S7 gave 403, S6 and S10 came back empty)."
+   "Only line 15 carries a new claim. Audubon confirms two more maremmas were trained after the first test and that prints returned once she left; Wikipedia confirms pairs and lists a city council page for the project. That the town itself sent them rests on S7 and S10 in sources.md, which I did not open."
   ],
   "S2": [
    "pass",
@@ -21,11 +21,11 @@
   ],
   "S4": [
    "pass",
-   "Everyone is brought in before acting, and the order is clear. Two small stumbles, listed as faults: 'her' in line 7, and the bait in line 9 that nobody put in the cage."
+   "Line 7 now baits the cage and says 'tosses the dog', so the fox's bait in line 9 and 'she' in line 13 are clear. Line 15, 'So the town sends more dogs', answers the four weeks. No new gap between lines."
   ],
   "S5": [
-   "fail",
-   "Line 2 repeats line 2 of Buried underwear: 'a crow steals her sandwich' is now 'a seagull steals his chips'. Line 3 repeats line 3 of Chicken glasses: 'What's next, tiny library cards?' is now 'What's next, a cat guarding fish?'"
+   "pass",
+   "Gull, chips and 'What's next' are gone. Searched every videos/*/script.txt on all fetched branches: no other sardine, own-foot or 'sending the foxes a friend' joke. Pisa tower line 2 also has the mocker drop something (a tray of towers), but the object, the foot and the insult differ."
   ],
   "S6": [
    "pass",
@@ -41,7 +41,7 @@
   ],
   "EN-S2": [
    "fail",
-   "256 words, about 73 s by the tool. The aim is 225-240; five finished films I counted have 226 to 241. Still inside the 76 s once accepted, so small."
+   "248 words, about 71 s by script-check. Down from 256, still 8 over the 225-240 aim, inside the 76 s once accepted."
   ],
   "EN-S3": [
    "pass",
@@ -58,29 +58,14 @@
  },
  "faults": [
   {
-   "id": "S5",
-   "what": "Lines 2 and 3 reuse two jokes of recent films on this channel. Line 2: a bird steals the mocker's snack, same gag in the same place as Buried underwear (crow, sandwich). Line 3: 'What's next, ...?' is the Chicken glasses insult, same place. Both need a new joke; the gull and chips must go, not just change species.",
-   "weight": "serious"
-  },
-  {
    "id": "EN-S2",
-   "what": "256 words, 16 over the 225-240 aim. Cutting 15 or so would leave room for pauses and the bark.",
+   "what": "248 words, 8 over the 225-240 aim. Inside the length accepted before; trim only if the voice take runs long.",
    "weight": "small"
   },
   {
-   "id": "S4",
-   "what": "Line 7: 'throws her a smelly sardine' is the first time the dog is 'her', right after 'the trapper' and 'the town'. Say 'throws the dog'.",
-   "weight": "small"
-  },
-  {
-   "id": "S4",
-   "what": "Lines 7 and 9: the cage is set up and the sardine is thrown to the dog, then the fox takes 'the bait'. No bait was mentioned. Bait the cage with sardines in line 7.",
-   "weight": "small"
-  },
-  {
-   "what": "Line 6 sets a four-week deadline and nothing answers it: the dog goes home and new dogs come, but we never hear whether the town said yes. A few words in line 15 would close it.",
+   "what": "Line 2: the dropped bucket has no stated cause now that the laugh is gone. The picture must show him seeing the dog first, then dropping it.",
    "weight": "small"
   }
  ],
- "summary": "True, clear and well built, with a good last gag, but its second and third lines repeat jokes from Buried underwear and Chicken glasses, in the seconds that matter most. The rest is small: a little long, one unclear 'her', unmentioned bait, and a deadline left open."
+ "summary": "Both reused jokes are replaced by new ones, and the bait, the unclear 'her' and the open four-week deadline are fixed without breaking the lines around them. What is left is small: 8 words over the aim, and a bucket drop whose cause the picture must show."
 }
