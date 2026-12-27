@@ -43,3 +43,8 @@ Right as they are:
 
 # After the picture gate passed (round 2): small points repaired before the render
 - 47.70: the head turns over half a second. 48.13: a hind paw in the air no longer rises beside the hip (all legs share the repair; every pose looked at again). 48.60: the hen's hop takes 12 frames. 5.55: the lens is higher, so the last penguin crosses in full. 57.7, 66.2: more colour in the wave, less foam behind the dogs.
+
+# Finished film: the LOOKs of film_check
+- P3, P5, P8: every flagged frame is inside a fast pan (cage, sardine, dog or ute coming into the picture; calm sea and sky read as "soft"), the lamp switching on (62.27) or the bark's camera turn (39.63). Nothing pops.
+- S4: the one pause of 0.55 s at 39.30 is on the storyboard: the bark sits alone in it.
+- Speech recognition on the full mix: 239 of 239 words, one heard differently ("here" as "yeah").

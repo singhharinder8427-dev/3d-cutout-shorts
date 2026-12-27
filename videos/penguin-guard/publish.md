@@ -19,4 +19,4 @@ Voice: AI generated. Animation: three.js, code-built world. Music and most effec
 
 **Pinned comment:** Payment for this job: one smelly sardine a day. Is your dog in? 🐟
 
-**Thumbnail:** thumbnail.png, a frame of the film (moonlit blue: the dog on her rock, the penguins walking past her nose). Cold colours, no text.
+**Thumbnail:** thumbnail.png, the film at 43.4 s, cut closer (moonlit blue: a penguin nose to nose with the dog). Cold colours, no text.
