@@ -1,0 +1,140 @@
+{
+ "gate": "final",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-27 09:31 UTC",
+ "subject": "out/final.mp4",
+ "subject_sha": "821a848e33cabc9c16cc2dcdf6ab03e0965bfbadc41179e10ef58e7357091b44",
+ "sources": "ce7066bf71474b3d6c96f91009e997e25f9cc70bbff2ff706b5668d7add19009",
+ "items": {
+  "F1": [
+   "pass",
+   "report.md is of this file (sha 821a848e): no FAIL. Every LOOK opened: 3.53, 38.73, 43.47, 44.10, 45.03 s are bolts; 48.80, 50.00, 61.87, 62.20, 65.47, 65.80 s are the lens turning past edges; 71.97 s a spark on the dome; 63.5 s the stump house rattles with its alarm"
+  ],
+  "F2": [
+   "pass",
+   "All motion sheets, plus every frame of 5.0-5.9, 38.2-39.1, 61.6-62.5, 63.4-64.6, 65.2-66.1 s: no flicker or cutting through. Full-size faces at 16.0, 25.1, 34.2, 43.0, 70.4 s and the 1 ZAP sign at 56.8 s are clean"
+  ],
+  "F3": [
+   "pass",
+   "Compared with speech recognition: captions right at 5.0 'not to burn', 28.6 'they wake', 47.3 'a single', 64.9 'hits', 68.33 'of', 70.4 s 'up!'. No matched word I listed is more than 0.34 s off (who, 9.3 s), wording is the script's"
+  ],
+  "F4": [
+   "fail",
+   "Machine hum: 35.98-36.5 s, before the machine is seen, 37 dB under the voice; 36.5-37.5 s, coils filling the frame on 'hums', loudest -20.0, on the whole -22.8 dB. The bolts, alarm and slide pass"
+  ],
+  "F5": [
+   "fail",
+   "38.3-38.7 s 'and crack!': three models on five cuts each never hear 'crack' in the film (mostly 'crap', else nothing) and hear 'and crack' 15 of 15 times in the bare take. Every other word survives"
+  ],
+  "F6": [
+   "fail",
+   "38.68 s: the big crack starts on the closing k of the spoken 'crack' (word ends 38.70). Other onsets sit on the picture: bolt 3.485, dome 32.945, clock 26.79, second bolt 43.45 s"
+  ],
+  "F7": [
+   "pass",
+   "ffprobe: 1080x1920, 30 fps, H.264, 9.96 Mbit/s picture, 92 MB, 72.17 s"
+  ],
+  "F8": [
+   "pass",
+   "publish.md read: title, description, 7 hashtags, pinned comment, true / invented, sources, voice and animation credit, thumbnail second"
+  ],
+  "F9": [
+   "pass",
+   "approved.md: cold ambience asked for (E8), film balance -20.2 and 0% warm; chosen title used in publish.md"
+  ],
+  "EN-F1": [
+   "pass",
+   "audio_report: voice 13.1 dB over the bed; 171 cues, many of them repeated steps and ticks. The big crack peaks at -2.7 dB, above the 5 to 9 range but in a gap. The hum is judged under F4"
+  ],
+  "EN-F3": [
+   "pass",
+   "cool.py run by me: film -20.2, thumbnail -32.9, both 0% warm. Thumbnail is the frame at 38.75-38.77 s, machine and bolt read small, second named in publish.md"
+  ],
+  "EN-F2": [
+   "pass",
+   "publish.md: true and invented parts, sources, 'Voice: AI generated', 7 hashtags, one question about the shock or the fear"
+  ],
+  "P2": [
+   "pass",
+   "Sheets 0-72 s and every frame of 63.4-64.6 s: lens glides, only the house and clock rattle. film_check tremble 1.14 px (max 1.3); pace.py 7% still"
+  ],
+  "P3": [
+   "pass",
+   "Full-size frames at 5.0, 16.9, 25.1, 34.2, 43.0, 61.8, 70.4 s sharp, no smear on people; log close-up 20.4-21.4 s stays sharp"
+  ],
+  "P4": [
+   "pass",
+   "All 15 joins in 03_joins looked at, before and after: same people, props, light. Snow comes 21.4-21.9 and melts 22.4-23.0 s in patches; loop 72.13 to 0.00 s matches"
+  ],
+  "P9": [
+   "fail",
+   "28.1-29.0 s: neighbour's raised arm is drawn across his cheek and ends under the hat brim, no hand visible. Hands right at 16.0 (umbrella), 25.1 (purse), 34.2 (rod), 71.3 s"
+  ],
+  "P10": [
+   "pass",
+   "Log 17.8-18.5, clock 26.0-26.9, dome 32.3-32.9, rod 34.2, blanket 35.2-35.6, dug mushrooms 67.3-67.9 s: a hand on each. The heap at 68.0 s slides as the gag"
+  ],
+  "P13": [
+   "pass",
+   "Farmer glad 12-13.6, neighbour mocking 15.3, assistant scared 5.0, lead tense 43.0, neighbour sorry 70.4 s: whole and evenly lit. Short covers listed as small"
+  ],
+  "P16": [
+   "fail",
+   "54.47 s: one frame with a black cedar branch very close to the lens in the upper left corner. Nothing else is passed through, 49.9-50.1 and 61.0-62.5 s looked at"
+  ]
+ },
+ "faults": [
+  {
+   "id": "F5",
+   "at": 38.3,
+   "what": "The climax words 'and crack!' are lost in the mix: speech recognition hears 'crap' or nothing in 15 of 15 tries on the film, 'and crack' in 15 of 15 on the take. 'and' (38.3-38.45) is spoken softly and lies about 1 to 9 dB UNDER the rising hum and the leader sparks; the closing k is covered by the bolt. In my test mix, starting the bolt sound 0.1 s later AND lowering everything before it by 10 dB from 37.9 s brought the words back in most tries; either one alone did not",
+   "weight": "serious"
+  },
+  {
+   "id": "F4",
+   "at": 36.0,
+   "what": "'The machine hums' over a machine nobody can hear: with the checker's own method its hum is loudest -20.0 and on the whole -22.8 dB against the voice while the coils fill the frame, and -37 dB before the machine is seen. The limit is -10 / -17; the helicopter the user could not hear had -14 / -22. It only swells from about 37.9 s. sound.py calls the hum a hero, but hero.json leaves it out, so the tool never measured it. Louder at 36.0-37.5 s, lower under 'and crack', and into hero.json",
+   "weight": "serious"
+  },
+  {
+   "id": "F6",
+   "at": 38.68,
+   "what": "The big crack begins on the last consonant of the word 'crack' (word ends 38.70 s). Cured together with F5",
+   "weight": "small"
+  },
+  {
+   "id": "P9",
+   "at": 28.1,
+   "what": "For 0.9 s, on the closest view of the neighbour, his raised arm runs as a thin black line over his cheek and disappears under the hat, with no hand to be seen. Reads as a scratch on the face",
+   "weight": "small"
+  },
+  {
+   "id": "P16",
+   "at": 54.47,
+   "what": "A black branch flashes in the upper left corner for one frame as the lens flies east",
+   "weight": "small"
+  },
+  {
+   "at": 52.4,
+   "what": "A mushroom grows exactly over the cheering farmer's mouth for about 0.3 s",
+   "weight": "small"
+  },
+  {
+   "at": 38.77,
+   "what": "The foot of the bolt covers the assistant's mouth and chin for a few frames; also in the thumbnail",
+   "weight": "small"
+  },
+  {
+   "at": 29.03,
+   "what": "The caption 'but' crosses the neighbour's face for about four frames while the lens climbs",
+   "weight": "small"
+  },
+  {
+   "at": 49.4,
+   "what": "The yawning cap's hands are black dots on its hat and side with almost no arm between",
+   "weight": "small"
+  }
+ ],
+ "summary": "The picture holds: cold, lively, steady, no pops at the joins, only small slips. It goes back for sound alone: at the climax the words 'and crack!' cannot be recognised, and the machine that 'hums' is quieter than the helicopter the user could not hear; no re-render is needed. I cannot hear: sound is judged by levels and speech recognition only."
+}

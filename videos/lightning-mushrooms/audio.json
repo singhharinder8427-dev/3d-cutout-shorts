@@ -8,7 +8,7 @@
   "style": "score",
   "loop": 72.12,
   "seed": 33,
-  "gain_db": -20,
+  "gain_db": -21,
   "chords": [
    "Am",
    "F",
@@ -45,7 +45,7 @@
   ],
   "hits": [
    3.48,
-   38.68,
+   38.77,
    51.24,
    67.93
   ],
@@ -270,7 +270,7 @@
   {
    "file": "out/sfx/sparks.wav",
    "t": 0,
-   "gain_db": -18.4,
+   "gain_db": -19,
    "from": 0,
    "dur": 3.0,
    "fade_in": 0.001,
@@ -280,7 +280,7 @@
   {
    "file": "out/sfx/hum.wav",
    "t": 0,
-   "gain_db": -26.4,
+   "gain_db": -27,
    "from": 0,
    "dur": 3.4,
    "fade_in": 0.01,
@@ -290,7 +290,7 @@
   {
    "file": "out/sfx/thunder_far.wav",
    "t": 0.44,
-   "gain_db": -15.4,
+   "gain_db": -16,
    "from": 0,
    "fade_in": 0.005,
    "fade_out": 0.05,
@@ -300,20 +300,20 @@
    "t": 0.45,
    "kind": "whoosh",
    "dur": 0.8,
-   "gain_db": -26.4,
+   "gain_db": -27,
    "duck": 0.43
   },
   {
    "t": 2.66,
    "kind": "clicks",
    "n": 1,
-   "gain_db": -18.4,
+   "gain_db": -19,
    "duck": 0.43
   },
   {
    "file": "out/sfx/sparks_fast.wav",
    "t": 3.24,
-   "gain_db": -19.4,
+   "gain_db": -20,
    "from": 0,
    "dur": 0.26,
    "fade_in": 0.005,
@@ -343,103 +343,103 @@
    "t": 3.78,
    "kind": "sizzle",
    "dur": 1.4,
-   "gain_db": -25.4,
+   "gain_db": -26,
    "duck": 0.43
   },
   {
    "t": 4.12,
    "kind": "yell",
    "pitch": 260,
-   "gain_db": -29.4,
+   "gain_db": -30,
    "duck": 0.43
   },
   {
    "t": 4.04,
    "kind": "footsteps",
    "n": 1,
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "t": 4.33,
    "kind": "footsteps",
    "n": 1,
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "t": 4.62,
    "kind": "footsteps",
    "n": 1,
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "t": 4.91,
    "kind": "footsteps",
    "n": 1,
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "t": 5.18,
    "kind": "gasp",
    "pitch": 210,
-   "gain_db": -25.4,
+   "gain_db": -26,
    "duck": 0.43
   },
   {
    "t": 5.3,
    "kind": "breath",
    "dur": 0.4,
-   "gain_db": -19.4,
+   "gain_db": -20,
    "duck": 0.43
   },
   {
    "t": 5.5,
    "kind": "sizzle",
    "dur": 0.7,
-   "gain_db": -22.4,
+   "gain_db": -23,
    "duck": 0.43
   },
   {
    "t": 6.14,
    "kind": "chime",
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "t": 6.92,
    "kind": "whoosh",
    "dur": 0.7,
-   "gain_db": -27.4,
+   "gain_db": -28,
    "duck": 0.43
   },
   {
    "t": 8.3,
    "kind": "rain",
    "dur": 11.7,
-   "gain_db": -30.4,
+   "gain_db": -31,
    "duck": 0.4
   },
   {
    "t": 8.1,
    "kind": "whoosh",
    "dur": 0.8,
-   "gain_db": -25.4,
+   "gain_db": -26,
    "duck": 0.43
   },
   {
    "t": 9.33,
    "kind": "gasp",
    "pitch": 190,
-   "gain_db": -28.4,
+   "gain_db": -29,
    "duck": 0.43
   },
   {
    "file": "out/sfx/thunder_far.wav",
    "t": 11.22,
-   "gain_db": -16.4,
+   "gain_db": -17,
    "from": 0,
    "fade_in": 0.005,
    "fade_out": 0.05,
@@ -448,21 +448,21 @@
   {
    "t": 11.34,
    "kind": "cheer",
-   "gain_db": -26.4,
+   "gain_db": -27,
    "duck": 0.43
   },
   {
    "t": 12.77,
    "kind": "chuckle",
    "pitch": 180,
-   "gain_db": -27.4,
+   "gain_db": -28,
    "duck": 0.43
   },
   {
    "t": 13.83,
    "kind": "whoosh",
    "dur": 0.4,
-   "gain_db": -27.4,
+   "gain_db": -28,
    "duck": 0.43
   },
   {
@@ -470,13 +470,13 @@
    "kind": "laugh",
    "pitch": 210,
    "n": 3,
-   "gain_db": -22.4,
+   "gain_db": -23,
    "duck": 0.43
   },
   {
    "file": "out/sfx/snore.wav",
    "t": 16.3,
-   "gain_db": -22.4,
+   "gain_db": -23,
    "from": 0,
    "fade_in": 0.005,
    "fade_out": 0.05,
@@ -485,7 +485,7 @@
   {
    "file": "out/sfx/thunder_far2.wav",
    "t": 17.18,
-   "gain_db": -12.4,
+   "gain_db": -13,
    "from": 0,
    "fade_in": 0.005,
    "fade_out": 0.05,
@@ -494,21 +494,21 @@
   {
    "t": 17.2,
    "kind": "pop",
-   "gain_db": -16.4,
+   "gain_db": -17,
    "duck": 0.43
   },
   {
    "t": 17.38,
    "kind": "gasp",
    "pitch": 220,
-   "gain_db": -22.4,
+   "gain_db": -23,
    "duck": 0.43
   },
   {
    "t": 15.8,
    "kind": "wood_scrape",
    "dur": 0.3,
-   "gain_db": -25.4,
+   "gain_db": -26,
    "duck": 0.43
   },
   {
@@ -516,7 +516,7 @@
    "kind": "footsteps",
    "n": 1,
    "pan": 0.2,
-   "gain_db": -26.4,
+   "gain_db": -27,
    "duck": 0.43
   },
   {
@@ -524,7 +524,7 @@
    "kind": "footsteps",
    "n": 1,
    "pan": 0.2,
-   "gain_db": -26.4,
+   "gain_db": -27,
    "duck": 0.43
   },
   {
@@ -532,7 +532,7 @@
    "kind": "footsteps",
    "n": 1,
    "pan": 0.2,
-   "gain_db": -26.4,
+   "gain_db": -27,
    "duck": 0.43
   },
   {
@@ -540,7 +540,7 @@
    "kind": "footsteps",
    "n": 1,
    "pan": 0.2,
-   "gain_db": -26.4,
+   "gain_db": -27,
    "duck": 0.43
   },
   {
@@ -548,7 +548,7 @@
    "kind": "footsteps",
    "n": 1,
    "pan": 0.2,
-   "gain_db": -26.4,
+   "gain_db": -27,
    "duck": 0.43
   },
   {
@@ -556,39 +556,39 @@
    "kind": "footsteps",
    "n": 1,
    "pan": 0.2,
-   "gain_db": -26.4,
+   "gain_db": -27,
    "duck": 0.43
   },
   {
    "t": 18.4,
    "kind": "timber",
-   "gain_db": -18.4,
+   "gain_db": -19,
    "duck": 0.43
   },
   {
    "t": 18.42,
    "kind": "thud",
-   "gain_db": -18.4,
+   "gain_db": -19,
    "duck": 0.43
   },
   {
    "t": 18.98,
    "kind": "thud",
    "pitch": 170,
-   "gain_db": -22.4,
+   "gain_db": -23,
    "duck": 0.43
   },
   {
    "t": 19.14,
    "kind": "thud",
    "pitch": 170,
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "file": "out/sfx/glassy.wav",
    "t": 20.58,
-   "gain_db": -21.4,
+   "gain_db": -22,
    "from": 0,
    "fade_in": 0.005,
    "fade_out": 0.05,
@@ -598,161 +598,161 @@
    "t": 21.2,
    "kind": "breath",
    "dur": 0.9,
-   "gain_db": -25.4,
+   "gain_db": -26,
    "duck": 0.43
   },
   {
    "t": 21.62,
    "kind": "whoosh",
    "dur": 0.6,
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "t": 21.82,
    "kind": "wind",
    "dur": 1.4,
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.36
   },
   {
    "t": 22.82,
    "kind": "chime",
-   "gain_db": -27.4,
+   "gain_db": -28,
    "duck": 0.43
   },
   {
    "t": 23.02,
    "kind": "rain",
    "dur": 0.9,
-   "gain_db": -31.4,
+   "gain_db": -32,
    "duck": 0.36
   },
   {
    "t": 23.2,
    "kind": "birds",
    "dur": 8,
-   "gain_db": -31.4,
+   "gain_db": -32,
    "duck": 0.29
   },
   {
    "t": 24.3,
    "kind": "rustle",
    "dur": 0.18,
-   "gain_db": -20.4,
+   "gain_db": -21,
    "duck": 0.43
   },
   {
    "t": 24.52,
    "kind": "rustle",
    "dur": 0.18,
-   "gain_db": -20.4,
+   "gain_db": -21,
    "duck": 0.43
   },
   {
    "t": 24.68,
    "kind": "rustle",
    "dur": 0.18,
-   "gain_db": -20.4,
+   "gain_db": -21,
    "duck": 0.43
   },
   {
    "t": 24.9,
    "kind": "pop",
-   "gain_db": -25.4,
+   "gain_db": -26,
    "duck": 0.43
   },
   {
    "t": 25.36,
    "kind": "rustle",
    "dur": 0.35,
-   "gain_db": -21.4,
+   "gain_db": -22,
    "duck": 0.43
   },
   {
    "t": 25.56,
    "kind": "whoosh",
    "dur": 0.5,
-   "gain_db": -27.4,
+   "gain_db": -28,
    "duck": 0.43
   },
   {
    "t": 26.81,
    "kind": "clank",
-   "gain_db": -18.4,
+   "gain_db": -19,
    "duck": 0.43
   },
   {
    "t": 26.83,
    "kind": "bell",
    "pitch": 2100,
-   "gain_db": -22.4,
+   "gain_db": -23,
    "duck": 0.43
   },
   {
    "t": 27.21,
    "kind": "tick",
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "t": 27.46,
    "kind": "tick",
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "t": 27.71,
    "kind": "tick",
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "t": 27.96,
    "kind": "tick",
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "t": 28.21,
    "kind": "tick",
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "t": 28.46,
    "kind": "tick",
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "t": 28.71,
    "kind": "tick",
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "t": 28.96,
    "kind": "tick",
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "t": 29.21,
    "kind": "tick",
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "t": 29.46,
    "kind": "tick",
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "t": 29.71,
    "kind": "tick",
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
@@ -760,59 +760,59 @@
    "kind": "laugh",
    "pitch": 210,
    "n": 4,
-   "gain_db": -23.4,
+   "gain_db": -24,
    "duck": 0.43
   },
   {
    "t": 29.02,
    "kind": "whoosh",
    "dur": 1.0,
-   "gain_db": -21.4,
+   "gain_db": -22,
    "duck": 0.43
   },
   {
    "t": 29.88,
    "kind": "wind",
    "dur": 1.6,
-   "gain_db": -30.4,
+   "gain_db": -31,
    "duck": 0.36
   },
   {
    "t": 31.0,
    "kind": "whoosh",
    "dur": 0.5,
-   "gain_db": -25.4,
+   "gain_db": -26,
    "duck": 0.43
   },
   {
    "t": 31.74,
    "kind": "chime",
-   "gain_db": -22.4,
+   "gain_db": -23,
    "duck": 0.43
   },
   {
    "t": 32.12,
    "kind": "ratchet",
    "dur": 0.6,
-   "gain_db": -22.4,
+   "gain_db": -23,
    "duck": 0.43
   },
   {
    "t": 32.94,
    "kind": "clank",
-   "gain_db": -14.4,
+   "gain_db": -15,
    "duck": 0.43
   },
   {
    "t": 32.96,
    "kind": "thud",
-   "gain_db": -18.4,
+   "gain_db": -19,
    "duck": 0.43
   },
   {
    "file": "out/sfx/sparks.wav",
    "t": 33.13,
-   "gain_db": -22.4,
+   "gain_db": -23,
    "from": 2,
    "dur": 1.2,
    "fade_in": 0.005,
@@ -822,7 +822,7 @@
   {
    "file": "out/sfx/hum.wav",
    "t": 33.08,
-   "gain_db": -29.4,
+   "gain_db": -30,
    "from": 0,
    "dur": 2.6,
    "fade_in": 0.3,
@@ -833,57 +833,66 @@
    "t": 34.2,
    "kind": "wood_scrape",
    "dur": 0.2,
-   "gain_db": -19.4,
+   "gain_db": -20,
    "duck": 0.43
   },
   {
    "t": 34.23,
    "kind": "thud",
    "pitch": 190,
-   "gain_db": -18.4,
+   "gain_db": -19,
    "duck": 0.43
   },
   {
    "t": 35.16,
    "kind": "whoosh",
    "dur": 0.5,
-   "gain_db": -18.4,
+   "gain_db": -19,
    "duck": 0.43
   },
   {
    "t": 35.88,
    "kind": "flop",
-   "gain_db": -18.4,
+   "gain_db": -19,
    "duck": 0.43
   },
   {
    "t": 35.82,
    "kind": "thud",
    "pitch": 120,
-   "gain_db": -25.4,
+   "gain_db": -26,
    "duck": 0.43
   },
   {
    "t": 35.96,
    "kind": "thud",
    "pitch": 120,
-   "gain_db": -26.4,
+   "gain_db": -27,
    "duck": 0.43
   },
   {
    "file": "out/sfx/hum_up.wav",
    "t": 35.98,
-   "gain_db": -14.4,
+   "gain_db": -15,
    "from": 0,
-   "dur": 2.7,
+   "dur": 1.92,
    "fade_in": 0.05,
-   "fade_out": 0.05,
+   "fade_out": 0.25,
    "duck": 0.32
+  },
+  {
+   "file": "out/sfx/hum_mid.wav",
+   "t": 35.96,
+   "gain_db": -8,
+   "from": 0,
+   "fade_in": 0.005,
+   "fade_out": 0.05,
+   "duck": 0.61
   },
   {
    "file": "out/sfx/sparks.wav",
    "t": 36.58,
-   "gain_db": -25.4,
+   "gain_db": -26,
    "from": 4,
    "dur": 2.0,
    "fade_in": 0.3,
@@ -894,28 +903,18 @@
    "t": 37.56,
    "kind": "whoosh",
    "dur": 0.25,
-   "gain_db": -22.4,
+   "gain_db": -23,
    "duck": 0.43
   },
   {
-   "t": 37.7,
+   "t": 37.68,
    "kind": "flop",
-   "gain_db": -20.4,
+   "gain_db": -23,
    "duck": 0.43
-  },
-  {
-   "file": "out/sfx/sparks_fast.wav",
-   "t": 38.34,
-   "gain_db": -14,
-   "from": 0,
-   "dur": 0.34,
-   "fade_in": 0.005,
-   "fade_out": 0.05,
-   "duck": 0.5
   },
   {
    "file": "out/sfx/crack_big.wav",
-   "t": 38.68,
+   "t": 38.77,
    "gain_db": -4.5,
    "from": 0,
    "fade_in": 0.005,
@@ -924,7 +923,7 @@
   },
   {
    "file": "out/sfx/aftermath.wav",
-   "t": 38.73,
+   "t": 38.82,
    "gain_db": -11,
    "from": 0,
    "fade_in": 0.005,
@@ -932,13 +931,13 @@
    "duck": 0.43
   },
   {
-   "t": 38.68,
+   "t": 38.77,
    "kind": "boom",
    "gain_db": -11,
    "duck": 0.29
   },
   {
-   "t": 38.8,
+   "t": 38.88,
    "kind": "scream",
    "pitch": 230,
    "dur": 0.4,
@@ -948,7 +947,7 @@
   {
    "file": "out/sfx/sparks_fast.wav",
    "t": 40.32,
-   "gain_db": -19.4,
+   "gain_db": -20,
    "from": 0,
    "dur": 1.0,
    "fade_in": 0.005,
@@ -958,38 +957,38 @@
   {
    "t": 40.78,
    "kind": "rock_crack",
-   "gain_db": -19.4,
+   "gain_db": -20,
    "duck": 0.43
   },
   {
    "t": 41.36,
    "kind": "sizzle",
    "dur": 1.6,
-   "gain_db": -20.4,
+   "gain_db": -21,
    "duck": 0.43
   },
   {
    "t": 41.7,
    "kind": "drip",
-   "gain_db": -20.4,
+   "gain_db": -21,
    "duck": 0.43
   },
   {
    "t": 42.14,
    "kind": "drip",
-   "gain_db": -19.4,
+   "gain_db": -20,
    "duck": 0.43
   },
   {
    "t": 42.57,
    "kind": "squeak",
-   "gain_db": -25.4,
+   "gain_db": -26,
    "duck": 0.43
   },
   {
    "file": "out/sfx/sparks_fast.wav",
    "t": 43.3,
-   "gain_db": -19.4,
+   "gain_db": -20,
    "from": 0,
    "dur": 0.15,
    "fade_in": 0.005,
@@ -1054,7 +1053,7 @@
   {
    "t": 44.53,
    "kind": "bell",
-   "gain_db": -20.4,
+   "gain_db": -21,
    "duck": 0.43
   },
   {
@@ -1078,7 +1077,7 @@
   {
    "file": "out/sfx/hum.wav",
    "t": 42.78,
-   "gain_db": -28.4,
+   "gain_db": -32,
    "from": 0,
    "dur": 2.4,
    "fade_in": 0.1,
@@ -1089,107 +1088,107 @@
    "t": 45.48,
    "kind": "wind",
    "dur": 2.4,
-   "gain_db": -28.4,
+   "gain_db": -29,
    "duck": 0.36
   },
   {
    "t": 46.1,
    "kind": "birds",
    "dur": 6.5,
-   "gain_db": -31.4,
+   "gain_db": -32,
    "duck": 0.29
   },
   {
    "t": 45.68,
    "kind": "tick",
-   "gain_db": -25.4,
+   "gain_db": -26,
    "duck": 0.43
   },
   {
    "t": 45.8,
    "kind": "tick",
-   "gain_db": -25.4,
+   "gain_db": -26,
    "duck": 0.43
   },
   {
    "t": 45.92,
    "kind": "tick",
-   "gain_db": -25.4,
+   "gain_db": -26,
    "duck": 0.43
   },
   {
    "t": 46.04,
    "kind": "tick",
-   "gain_db": -25.4,
+   "gain_db": -26,
    "duck": 0.43
   },
   {
    "t": 46.16,
    "kind": "tick",
-   "gain_db": -25.4,
+   "gain_db": -26,
    "duck": 0.43
   },
   {
    "t": 46.28,
    "kind": "tick",
-   "gain_db": -25.4,
+   "gain_db": -26,
    "duck": 0.43
   },
   {
    "t": 46.4,
    "kind": "tick",
-   "gain_db": -25.4,
+   "gain_db": -26,
    "duck": 0.43
   },
   {
    "t": 46.52,
    "kind": "tick",
-   "gain_db": -25.4,
+   "gain_db": -26,
    "duck": 0.43
   },
   {
    "t": 46.64,
    "kind": "tick",
-   "gain_db": -25.4,
+   "gain_db": -26,
    "duck": 0.43
   },
   {
    "t": 47.02,
    "kind": "drip",
-   "gain_db": -21.4,
+   "gain_db": -22,
    "duck": 0.43
   },
   {
    "t": 48.3,
    "kind": "rustle",
    "dur": 0.5,
-   "gain_db": -20.4,
+   "gain_db": -21,
    "duck": 0.43
   },
   {
    "t": 48.32,
    "kind": "boing",
-   "gain_db": -26.4,
+   "gain_db": -27,
    "duck": 0.43
   },
   {
    "t": 49.45,
    "kind": "bigyawn",
    "pitch": 420,
-   "gain_db": -28.4,
+   "gain_db": -29,
    "duck": 0.43
   },
   {
    "t": 50.7,
    "kind": "wood_scrape",
    "dur": 0.25,
-   "gain_db": -22.4,
+   "gain_db": -23,
    "duck": 0.43
   },
   {
    "file": "out/sfx/burst.wav",
    "t": 51.24,
-   "gain_db": -3.9,
+   "gain_db": -3,
    "from": 0,
    "fade_in": 0.005,
    "fade_out": 0.05,
@@ -1199,40 +1198,40 @@
    "t": 52.94,
    "kind": "squeak",
    "pan": -0.4,
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "t": 53.14,
    "kind": "squeak",
    "pan": 0.3,
-   "gain_db": -25.4,
+   "gain_db": -26,
    "duck": 0.43
   },
   {
    "t": 53.34,
    "kind": "squeak",
    "pan": -0.1,
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "t": 53.54,
    "kind": "squeak",
    "pan": 0.5,
-   "gain_db": -25.4,
+   "gain_db": -26,
    "duck": 0.43
   },
   {
    "t": 52.76,
    "kind": "cheer",
-   "gain_db": -20.4,
+   "gain_db": -21,
    "duck": 0.43
   },
   {
    "t": 53.46,
    "kind": "cheer",
-   "gain_db": -22.4,
+   "gain_db": -23,
    "duck": 0.43
   },
   {
@@ -1240,27 +1239,27 @@
    "kind": "laugh",
    "pitch": 240,
    "n": 4,
-   "gain_db": -22.4,
+   "gain_db": -23,
    "duck": 0.43
   },
   {
    "t": 54.1,
    "kind": "whoosh",
    "dur": 1.1,
-   "gain_db": -18.4,
+   "gain_db": -19,
    "duck": 0.43
   },
   {
    "t": 54.74,
    "kind": "birds",
    "dur": 10,
-   "gain_db": -32.4,
+   "gain_db": -33,
    "duck": 0.29
   },
   {
    "file": "out/sfx/row8.wav",
    "t": 56.19,
-   "gain_db": -14.4,
+   "gain_db": -15,
    "from": 0,
    "fade_in": 0.005,
    "fade_out": 0.05,
@@ -1270,20 +1269,20 @@
    "t": 57.21,
    "kind": "gasp",
    "pitch": 230,
-   "gain_db": -25.4,
+   "gain_db": -26,
    "duck": 0.43
   },
   {
    "t": 58.26,
    "kind": "whoosh",
    "dur": 0.6,
-   "gain_db": -21.4,
+   "gain_db": -22,
    "duck": 0.43
   },
   {
    "file": "out/sfx/row15.wav",
    "t": 58.62,
-   "gain_db": -12.4,
+   "gain_db": -13,
    "from": 0,
    "fade_in": 0.005,
    "fade_out": 0.05,
@@ -1292,32 +1291,32 @@
   {
    "t": 60.32,
    "kind": "cheer",
-   "gain_db": -21.4,
+   "gain_db": -22,
    "duck": 0.43
   },
   {
    "t": 60.86,
    "kind": "boing",
-   "gain_db": -28.4,
+   "gain_db": -29,
    "duck": 0.43
   },
   {
    "t": 61.14,
    "kind": "boing",
-   "gain_db": -29.4,
+   "gain_db": -30,
    "duck": 0.43
   },
   {
    "t": 61.34,
    "kind": "boing",
-   "gain_db": -28.4,
+   "gain_db": -29,
    "duck": 0.43
   },
   {
    "t": 61.88,
    "kind": "whoosh",
    "dur": 0.6,
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
@@ -1335,7 +1334,7 @@
    "kind": "clicks",
    "n": 1,
    "pan": 0.5,
-   "gain_db": -16.4,
+   "gain_db": -17,
    "duck": 0.43
   },
   {
@@ -1343,7 +1342,7 @@
    "kind": "clicks",
    "n": 1,
    "pan": -0.4,
-   "gain_db": -16.4,
+   "gain_db": -17,
    "duck": 0.43
   },
   {
@@ -1351,20 +1350,20 @@
    "kind": "clicks",
    "n": 1,
    "pan": 0.3,
-   "gain_db": -16.4,
+   "gain_db": -17,
    "duck": 0.43
   },
   {
    "t": 65.06,
    "kind": "flop",
-   "gain_db": -22.4,
+   "gain_db": -23,
    "duck": 0.43
   },
   {
    "t": 65.43,
    "kind": "whoosh",
    "dur": 0.7,
-   "gain_db": -20.4,
+   "gain_db": -21,
    "duck": 0.43
   },
   {
@@ -1381,65 +1380,65 @@
    "t": 66.58,
    "kind": "gasp",
    "pitch": 220,
-   "gain_db": -21.4,
+   "gain_db": -22,
    "duck": 0.43
   },
   {
    "t": 67.22,
    "kind": "rustle",
    "dur": 0.2,
-   "gain_db": -19.4,
+   "gain_db": -20,
    "duck": 0.43
   },
   {
    "t": 67.74,
    "kind": "pop",
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "t": 67.46,
    "kind": "rustle",
    "dur": 0.2,
-   "gain_db": -19.4,
+   "gain_db": -20,
    "duck": 0.43
   },
   {
    "t": 67.98,
    "kind": "pop",
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "t": 67.7,
    "kind": "rustle",
    "dur": 0.2,
-   "gain_db": -19.4,
+   "gain_db": -20,
    "duck": 0.43
   },
   {
    "t": 68.22,
    "kind": "pop",
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "t": 67.94,
    "kind": "rustle",
    "dur": 0.2,
-   "gain_db": -19.4,
+   "gain_db": -20,
    "duck": 0.43
   },
   {
    "t": 68.46,
    "kind": "pop",
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "file": "out/sfx/tumble.wav",
    "t": 67.93,
-   "gain_db": -7.4,
+   "gain_db": -8,
    "from": 0,
    "fade_in": 0.005,
    "fade_out": 0.05,
@@ -1450,13 +1449,13 @@
    "kind": "scream",
    "pitch": 230,
    "dur": 0.4,
-   "gain_db": -24.4,
+   "gain_db": -25,
    "duck": 0.43
   },
   {
    "file": "out/sfx/alarm.wav",
    "t": 68.13,
-   "gain_db": -22.4,
+   "gain_db": -23,
    "from": 0,
    "dur": 3.19,
    "fade_in": 0.005,
@@ -1466,14 +1465,14 @@
   {
    "t": 68.78,
    "kind": "pop",
-   "gain_db": -18.4,
+   "gain_db": -19,
    "duck": 0.43
   },
   {
    "t": 70.03,
    "kind": "chuckle",
    "pitch": 180,
-   "gain_db": -21.4,
+   "gain_db": -22,
    "duck": 0.43
   },
   {

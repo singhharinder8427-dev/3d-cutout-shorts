@@ -27,6 +27,9 @@ save('crack_big', crack(1.6, 3, 1.2), 0.92); [save(f'crack{i}', crack(1.1, 20 + 
 save('aftermath', thunder(2.6, 14, 0.6))
 def hum(d, f0, f1): t = T(d); f = np.interp(t, [0, d], [f0, f1]); p = 2 * np.pi * np.cumsum(f) / SR; return nz(sum(a * np.sin(k * p) for k, a in ((1, .5), (2, 1), (3, .8), (4, .5), (6, .35), (8, .2))) * (0.85 + 0.15 * np.sin(2 * np.pi * 7 * t)) + 0.25 * band(N(d), 1200, 5000) * (0.5 + 0.5 * np.sin(p * 2)))
 save('hum_up', hum(3.2, 60, 128) * np.minimum(1, T(3.2) / 2.4) ** 1.5); save('hum', hum(5.0, 100, 100))
+# the same hum an octave and more up, so that a phone can play it: it swells while the coils fill the picture and is gone before "and crack"
+def hum_mid(d): t = T(d); f = np.interp(t, [0, d], [104, 126]); p = 2 * np.pi * np.cumsum(f) / SR; return nz(sum(a * np.sin(k * p + k) for k, a in ((2, .8), (3, 1), (4, .9), (5, .5), (6, .6), (8, .35), (10, .2))) * (0.8 + 0.2 * np.sin(2 * np.pi * 9 * t))) * np.minimum(1, t / 0.35) * np.minimum(1, np.maximum(0, d - t) / 0.35)
+save('hum_mid', hum_mid(1.9))
 def sparks(d, rate, seed):
     global R; R = np.random.default_rng(seed); x = np.zeros(int(d * SR) + 4000); n = int(d * rate)
     for i in range(n): k = int(R.random() * d * SR); m = int((0.002 + 0.006 * R.random()) * SR); x[k:k + m] += R.standard_normal(m) * np.exp(-np.arange(m) / (m * 0.25)) * R.random() ** 1.5

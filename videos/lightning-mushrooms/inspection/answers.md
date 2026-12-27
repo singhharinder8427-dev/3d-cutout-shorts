@@ -66,3 +66,11 @@ The rows that are left, each looked at:
 - S4: the 0.53 s at 45.0 s hold the last bolt.
 - The film was joined at 92 MB (the parts were 128 MB). Colour: balance -18, 0% warm; thumbnail -33.
 - thumbnail.png is the film's own picture at 38.75 s.
+
+# The film, after round 1 of the final gate (2 serious, 7 small)
+- "and crack!": hum and leader sparks are gone before the words; the bolt is heard 0.09 s after it is seen. Two speech models, five cuts each, on the new mix: "crack" in 9 of 10 ("quack" once, small model base.en on the shortest cut).
+- "The machine hums": a hum with its strength where a phone plays it, 36.0 to 37.8 s, loudest -7, on the whole -9 dB; it is in hero.json now.
+- Neighbour's arm 28.1 to 29.0 s: thumb up beside the clock, hand visible, nothing over his face.
+- Black branch at 54.4 s: gone (the three cedars the lens flies past carry no low branches). Farmer 52.4 s: he and the neighbour stand further left, no mushroom over his mouth.
+- Left: the bolt before the assistant's mouth for a few frames, "but" over the neighbour for four frames, the yawning cap's short arms.
+- Parts 24, 48 and 54 s were rendered again. These are changes to the scene after the picture gate, so P2, P3, P4, P9, P10, P13 and P16 are asked again.

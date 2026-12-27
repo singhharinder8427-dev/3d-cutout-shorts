@@ -30,19 +30,19 @@ c(E(96, 0.0), 'laugh', -18, pitch=210, n=4)
 c(W(97), 'whoosh', -16, dur=1.0); c(W(99), 'wind', -25, 0.5, dur=1.6); c(W(102), 'whoosh', -20, dur=0.5); c(E(104, 0.02), 'chime', -17); c(W(107), 'ratchet', -17, dur=0.6); c(EV['dome'] + 0.06, 'clank', -9); c(EV['dome'] + 0.08, 'thud', -13); f(EV['dome'] + 0.25, 'sparks', -17, dur=1.2, frm=2, fo=0.4); f(EV['dome'] + 0.2, 'hum', -24, dur=2.6, fi=0.3, fo=0.8)
 c(EV['rod'], 'wood_scrape', -14, dur=0.2); c(EV['rod'] + 0.03, 'thud', -13, pitch=190); c(EV['fling'], 'whoosh', -13, dur=0.5); c(EV['fling'] + 0.72, 'flop', -13); c(W(123), 'thud', -20, pitch=120); c(W(123, 0.14), 'thud', -21, pitch=120)
 # ---- 9: the hum swells before the machine is seen; down; the CRACK in its gap
-f(EV['hum'] - 0.6, 'hum_up', -9, 0.45, fi=0.05, fo=0.05, dur=EV['crack'] - EV['hum'] + 0.6); f(W(126), 'sparks', -20, dur=2.0, frm=4, fi=0.3); c(W(128, 0.02), 'whoosh', -17, dur=0.25); c(W(128, 0.16), 'flop', -15); f(EV['leader'], 'sparks_fast', -14, 0.7, dur=0.34)
-f(EV['crack'], 'crack_big', -4.5, 0.25, fo=0.2); f(EV['crack'] + 0.05, 'aftermath', -11, 0.6, fo=0.8); c(EV['crack'], 'boom', -11, 0.4); c(EV['crack'] + 0.12, 'scream', -17, pitch=230, dur=0.4)
+f(EV['hum'] - 0.6, 'hum_up', -9, 0.45, fi=0.05, fo=0.25, dur=37.9 - EV['hum'] + 0.6); f(EV['hum'] - 0.62, 'hum_mid', -2, 0.85); f(W(126), 'sparks', -20, dur=2.0, frm=4, fi=0.3); c(W(128, 0.02), 'whoosh', -17, dur=0.25); c(W(128, 0.14), 'flop', -17); # the words "and crack" stand alone; the bolt is heard a tenth of a second after it is seen
+f(EV['crack'] + 0.09, 'crack_big', -4.5, 0.25, fo=0.2); f(EV['crack'] + 0.14, 'aftermath', -11, 0.6, fo=0.8); c(EV['crack'] + 0.09, 'boom', -11, 0.4); c(EV['crack'] + 0.2, 'scream', -17, pitch=230, dur=0.4)
 f(EV['rip'] - 0.1, 'sparks_fast', -14, 0.6, dur=1.0, fo=0.3); c(W(134), 'rock_crack', -14); c(E(136), 'sizzle', -15, dur=1.6)
 # ---- 10: nothing
 c(W(138), 'drip', -15); c(W(141), 'drip', -14); c(E(142, 0.03), 'squeak', -20)
 # ---- 11: again, again, fifty
-f(EV['z2'] - 0.14, 'sparks_fast', -14, dur=0.15); f(EV['z2'], 'crack1', -6.5, 0.35); f(EV['z2'] + 0.05, 'thunder_roll', -17, 0.6, dur=0.8, fo=0.4); f(EV['z3'], 'crack2', -6.5, 0.35); f(EV['z3'] + 0.05, 'thunder_roll', -19, 0.6, dur=0.9, frm=0.5, fo=0.4); f(W(148), 'sparks_fast', -17, 0.6, dur=1.0); c(W(148), 'counter', -13, dur=0.44); c(W(148, 0.45), 'bell', -15); f(EV['z50'], 'crack3', -6, 0.35); f(EV['z50'] + 0.05, 'aftermath', -13, 0.6, fo=1.2); f(W(143), 'hum', -23, dur=2.4, fi=0.1, fo=0.4)
+f(EV['z2'] - 0.14, 'sparks_fast', -14, dur=0.15); f(EV['z2'], 'crack1', -6.5, 0.35); f(EV['z2'] + 0.05, 'thunder_roll', -17, 0.6, dur=0.8, fo=0.4); f(EV['z3'], 'crack2', -6.5, 0.35); f(EV['z3'] + 0.05, 'thunder_roll', -19, 0.6, dur=0.9, frm=0.5, fo=0.4); f(W(148), 'sparks_fast', -17, 0.6, dur=1.0); c(W(148), 'counter', -13, dur=0.44); c(W(148, 0.45), 'bell', -15); f(EV['z50'], 'crack3', -6, 0.35); f(EV['z50'] + 0.05, 'aftermath', -13, 0.6, fo=1.2); f(W(143), 'hum', -26, dur=2.4, fi=0.1, fo=0.4)
 # ---- 12: fog; the frog; a yawn
 c(W(150), 'wind', -23, 0.5, dur=2.4); c(W(152), 'birds', -26, 0.4, dur=6.5)
 for i in range(9): c(W(150, 0.2) + 0.12 * i, 'tick', -20)
 c(W(155), 'drip', -16); c(EV['peek'], 'rustle', -15, dur=0.5); c(EV['peek'] + 0.02, 'boing', -21); c(E(163, -0.25), 'bigyawn', -23, pitch=420)
 # ---- 13: everything bursts
-c(E(168, 0.02), 'wood_scrape', -17, dur=0.25); f(EV['burst'], 'burst', 1.5, 0.8)
+c(E(168, 0.02), 'wood_scrape', -17, dur=0.25); f(EV['burst'], 'burst', 3, 0.8)
 for i in range(4): c(W(176) + 0.2 * i, 'squeak', -19 - i % 2, pan=(-.4, .3, -.1, .5)[i])
 c(E(175, 0.0), 'cheer', -15); c(W(178), 'cheer', -17); c(E(179, 0.02), 'laugh', -17, pitch=240, n=4)
 # ---- 14: the rows
@@ -59,10 +59,10 @@ f(EV['storm'] + 0.02, 'thunder_roll', -5, 0.4, dur=1.4, fo=0.35); c(END + 0.5, '
 # under the voice everything steps back a little more; the hero moments keep their level (they sit in the gaps)
 HERO = [(EV['crack'] - 0.35, EV['crack'] + 0.5), (EV['bolt1'] - 0.05, EV['bolt1'] + 0.2), (EV['z2'] - 0.05, EV['z2'] + 0.2), (EV['z3'] - 0.05, EV['z3'] + 0.2), (EV['z50'] - 0.05, EV['z50'] + 0.4), (EV['ring'] - 0.02, EV['ring'] + 0.02), (EV['ring2'] - 0.02, EV['ring2'] + 0.02), (END, LEN)]
 for q in S:
-    if not any(a <= q['t'] <= b for a, b in HERO): q['gain_db'] = round(q['gain_db'] - 5.4, 1)
+    if not any(a <= q['t'] <= b for a, b in HERO): q['gain_db'] = round(q['gain_db'] - 6, 1)
     q['duck'] = round(q.get('duck', 0.6) * (0.72 if q['t'] < END else 1), 2)
 # ---- the band: curious and tip-toed, big for the storm, silent before the crack and under "nothing"
-music = {'style': 'score', 'loop': LEN, 'seed': 33, 'gain_db': -20, 'chords': ['Am', 'F', 'Dm', 'E', 'Am', 'C', 'G', 'Am', 'F', 'C', 'Dm', 'Am', 'F', 'G', 'Am', 'Dm', 'E', 'Am', 'F', 'Dm', 'Am', 'C', 'F', 'G', 'C', 'F', 'C', 'G', 'Am', 'F', 'G', 'C'], 'hits': [round(EV['bolt1'], 2), round(EV['crack'], 2), round(EV['burst'], 2), round(EV['slide'], 2)], 'lead': [21, 25],
+music = {'style': 'score', 'loop': LEN, 'seed': 33, 'gain_db': -21, 'chords': ['Am', 'F', 'Dm', 'E', 'Am', 'C', 'G', 'Am', 'F', 'C', 'Dm', 'Am', 'F', 'G', 'Am', 'Dm', 'E', 'Am', 'F', 'Dm', 'Am', 'C', 'F', 'G', 'C', 'F', 'C', 'G', 'Am', 'F', 'G', 'C'], 'hits': [round(EV['bolt1'], 2), round(EV['crack'] + 0.09, 2), round(EV['burst'], 2), round(EV['slide'], 2)], 'lead': [21, 25],
          'breaks': [[W(49), E(52) + 0.2, 0.15], [W(79), E(80) + 0.15, 0.2], [W(128), EV['crack'] + 0.9, 0.04], [W(137), W(143), 0.06], [EV['z50'] - 0.05, EV['z50'] + 0.8, 0.1], [W(160), W(164), 0.2], [EV['ring2'], EV['ring2'] + 0.5, 0.15], [END, LEN - 0.3, 0.12]]}
 tension = [[0, 0.8], [W(7), 0.95], [W(12), 0.6], [W(20), 0.5], [W(24), 0.4], [W(31), 0.65], [W(41), 0.4], [W(53), 0.4], [W(60), 0.35], [W(69), 0.5], [W(78), 0.3], [W(81), 0.45], [W(97), 0.6], [W(105), 0.65], [W(110), 0.75], [W(111), 0.55], [W(120), 0.45], [W(124), 0.7], [W(128), 0.9], [EV['crack'], 1.0], [W(133), 0.8], [W(137), 0.2], [W(143), 0.8], [W(149), 1.0], [W(150), 0.35], [W(158), 0.25], [W(164), 0.5], [EV['burst'], 0.9], [E(179), 0.85], [W(184), 0.5], [W(188), 0.65], [W(197), 0.7], [W(200), 0.9], [W(202), 0.45], [EV['ring'], 0.7], [W(221), 0.5], [W(222), 0.45], [EV['ring2'], 0.7], [EV['slide'], 0.95], [W(236), 0.6], [END, 0.6], [LEN, 0.8]]
 json.dump({'tail': round(LEN - VO, 3), 'lufs': -14, 'limit': 0.80, 'voice_margin': 13, 'max_density': 170, 'music': music, 'tension': [[round(t, 2), v] for t, v in tension], 'sfx': S}, open(V + '/audio.json', 'w'), indent=1); print(len(S), 'effects')

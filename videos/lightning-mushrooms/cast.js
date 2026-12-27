@@ -16,7 +16,7 @@ const GO = 'go', H = LEN + 1, off = (a, b) => [a, b];
 export const ACT = {
   farmer: {
     hide: [off(-1, W(24) - 0.1), off(W(82), W(98)), off(W(110), 35.55), off(FOGOUT, FOGIN), off(W(181), W(201)), off(W(207) + 0.2, W(222))],
-    at: [[0, ...FARM], [W(45) + 0.55, ...FARM], [W(45) + 1.05, FARM[0] + 0.7, -2.25, GO], [W(55) + 0.05, STACK[0], STACK[1], GO], [W(63), ...PURSE], [W(90), ...FARM7], [W(118), ...FARMT], [48.5, -0.90, -3.4], [W(190), ...SHRUG[2]], [W(215), ...FARM16], [H, ...FARM16]],
+    at: [[0, ...FARM], [W(45) + 0.55, ...FARM], [W(45) + 1.05, FARM[0] + 0.7, -2.25, GO], [W(55) + 0.05, STACK[0], STACK[1], GO], [W(63), ...PURSE], [W(90), ...FARM7], [W(118), ...FARMT], [48.5, -1.18, -3.4], [W(190), ...SHRUG[2]], [W(215), ...FARM16], [H, ...FARM16]],
     keys: [[0, 'stand', 'happy', TL], [W(27), 'stand', 'surprised', TL], [W(30) - 0.02, 'heave', 'laugh', TC], [W(35), 'heave', 'laugh', TL], [W(36) - 0.1, 'raise', 'happy', TC], [W(39) - 0.1, 'point', 'happy', TR], [E(40) + 0.25, 'hips', 'bliss', TR], [W(45) + 0.12, 'pushL', 'happy', TL], [W(45) + 0.42, 'hold', 'happy', TR], [EV.stack - 0.18, 'push', 'happy', TR], [EV.stack + 0.28, 'hips', 'smug', TR], [W(59) - 0.06, 'push', 'happy', TR], [W(60) + 0.1, 'hips', 'happy', TR],
       [W(63), 'hold', 'happy', TR], [W(69), 'hold', 'shiver', TC], [W(71), 'hold', 'sleepy', TC], [W(72) + 0.1, 'hold', 'surprised', TL], [W(74), 'hold', 'worried', TR], [W(76), 'hold', 'happy', TC], [W(78), 'hold', 'worried', TC], [W(80) + 0.05, 'hold', 'surprised', TL], [W(80) + 0.36, 'hold', 'sad', TL],
       [W(90), 'point', 'surprised', TR], [W(103), 'heave', 'laugh', TR], [W(118), 'stand', 'happy', TR], [W(127), 'stand', 'laugh', TR], [EV.crack, 'heave', 'laugh', TR], [W(137), 'stand', 'happy', TC], [W(143), 'stand', 'happy', TR], [EV.z2 - 0.05, 'heave', 'laugh', TR], [W(147), 'heave', 'laugh', TR], [EV.z3, 'heave', 'laugh', TR], [W(160), 'stand', 'happy', TR], [EV.burst + 0.25, 'heave', 'laugh', TR], [W(177), 'heave', 'laugh', TR], [W(178), 'heave', 'laugh', TR],
@@ -24,9 +24,9 @@ export const ACT = {
   },
   neighbour: {
     hide: [off(-1, W(24) + 0.06), off(W(60), W(81)), off(W(97) + 0.45, W(114)), off(W(124) - 0.03, 36.8), off(FOGOUT, FOGIN), off(W(181), W(222))],
-    at: [[0, ...NEI], [W(70), ...NCLOCK], [W(108), ...TUCK], [W(124) + 0.05, ...NEIT], [48.5, -1.58, -3.4], [W(190), ...NEI16], [H, ...NEI16]],
+    at: [[0, ...NEI], [W(70), ...NCLOCK], [W(108), ...TUCK], [W(124) + 0.05, ...NEIT], [48.5, -1.90, -3.4], [W(190), ...NEI16], [H, ...NEI16]],
     keys: [[0, 'raise', 'smug', TL], [W(41) - 0.05, 'raise', 'smug', TL], [W(41), 'raise', 'happy', TL], [W(46) - 0.06, 'raise', 'laugh', TL], [W(50), 'raise', 'blink', TR], [W(52) + 0.2, 'raise', 'surprised', TC], [E(52) + 0.3, 'raise', 'worried', TL],
-      [W(70), 'point', 'smug', TR], [EV.hang + 0.16, 'thumb', 'laugh', TR], [W(91) - 0.08, 'salute', 'happy', TR], [E(96) + 0.05, 'salute', 'laugh', TC],
+      [W(70), 'point', 'smug', TR], [EV.hang + 0.16, 'thumb', 'laugh', TR], [W(91) - 0.08, 'thumb', 'happy', TR], [E(96) + 0.05, 'thumb', 'laugh', TC],
       [W(108), 'hold', 'smug', TL], [EV.fling, 'pushL', 'laugh', TL], [EV.fling + 0.75, 'hips', 'smug', TL], [W(123) - 0.12, 'pushL', 'bliss', TL],
       [W(124) + 0.05, 'stand', 'smug', TR], [W(128), 'stand', 'surprised', TR], [EV.leader - 0.1, 'stand', 'smug', TR], [EV.crack + 0.03, 'headhold', 'scream', SW], [W(138), 'stand', 'worried', TC], [W(141), 'hips', 'smug', TC], [W(143), 'stand', 'worried', TR], [EV.z2, 'headhold', 'scream', SW], [EV.z3 - 0.2, 'headhold', 'worried', SW], [EV.z3, 'headhold', 'scream', SW], [W(148), 'headhold', 'ouch', SW],
       [W(160), 'hips', 'smug', TR], [EV.burst + 0.3, 'hips', 'surprised', TR], [W(173), 'headhold', 'stunned', TR],
