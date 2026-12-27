@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 1,
- "passed": false,
- "time": "2026-12-27 09:25 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 09:47 UTC",
  "subject": "scene.js",
- "subject_sha": "ffc17b559d902dfd13d415b544c958cde4470a923f50ae95ecb28e0c83809061",
- "sources": "389f213929e894f5f045c38110f3f2ad200fc237a098e6567ba2cfbbb2a1948d",
+ "subject_sha": "2ed79e99a06ba6ce4de41cf491d0f8ba6e887cdcff329c63a57393ead0d2dea5",
+ "sources": "843071dbb29b7af1be3a2af020e246a274cd238a7fd778cb87593227007c0282",
  "items": {
   "P1": [
    "pass",
@@ -20,32 +20,32 @@
    "faces sharp at 7.8, 12.0, 26.5, 39.1, 53.9, 57.1, 72.1 s; softness only in the mirror reflections."
   ],
   "P4": [
-   "fail",
-   "39.80 to 39.83 s grandmother goes from the steps to inside the cabin in one frame; 39.87-39.90 s the boy; 39.97-40.00 s the bowler man. answers.md says these paths are unbroken: the frames show they are not. The 17 joins themselves are clean."
+   "pass",
+   "39.63 to 40.60 s: each passenger is seen in the air between the steps and the cabin (39.80, 39.83, 39.87, 39.90, 39.97, 40.00, 40.05 s) and comes down on the bench; no one-frame jump. The captain leaps in from 40.10 to 40.50 s and no longer rises through the floor. The report lists no pops. New small fault: two heads cut the roof on the way in."
   ],
   "P5": [
    "pass",
    "48.4-52.0 s the gold patch grows and glides over slope, roofs and crowd; 34.3-35.2 s overcast fades in; no jump at the joins."
   ],
   "P6": [
-   "fail",
-   "69.4-70.35 s the bowler man at the foot of the ladder sinks into the snow until only his hat dome is left. Other walkers step: captain 69.5-71.3 s."
+   "pass",
+   "69.20 to 70.35 s: grandmother, boy and bowler man stay on the rungs, the bowler man's feet clear of the snow in every frame; the captain walks off with steps (69.5, 69.7, 69.9, 70.1 s)."
   ],
   "P7": [
-   "fail",
-   "39.1-40.3 s grandmother, bowler man, boy and then the captain all run away from us to the cabin with their faces to the lens: they run backwards."
+   "pass",
+   "38.90 to 40.00 s: grandmother, boy and bowler man show only the backs of their heads as they run in; the captain too from 39.80 to 40.43 s. Faces turn to us only inside the cabin."
   ],
   "P8": [
    "na",
    "no animals in the film"
   ],
   "P9": [
-   "fail",
-   "0-1.7 s the helpers' hands are open and empty beside them while the ropes hang behind them. Elsewhere hands are the card's own and joined (10.2, 13.0, 26.3, 53.9 s)."
+   "pass",
+   "0.10 to 1.70 s, enlarged at 0.30 and 1.60 s: both helpers' arms reach the rope and the fists sit on it; hands open only when they let go at 1.73 s."
   ],
   "P10": [
-   "fail",
-   "0-1.7 s the giant mirror swings up with nobody pulling: both ropes run from its top edge down behind the helpers, no hand on either."
+   "pass",
+   "0.10 to 1.70 s: a taut rope runs from the mirror's top edge through each helper's fists while the mirror rises; it sags to the snow after the lock (1.93 to 2.20 s)."
   ],
   "P11": [
    "pass",
@@ -68,8 +68,8 @@
    "mirror clunk and powder 1.65-3.2 s; soup steam, frost, solid 7.8-10.2 s; cream on the nose from 26.5 s on; cloud splits and drifts off 45.2-46.1 s; two rays sink 63.2-63.7 s. First squirt leaves no trace (see also)."
   ],
   "P16": [
-   "fail",
-   "23.5-24.05 s the cable car with all four riders drives through the snow cliff: the slope cuts the cabin in half and buries the bowler man to his hat (23.8 s). The lens itself stays clear."
+   "pass",
+   "21.80 to 24.25 s: the cabin floor stays above the snow with its shadow below it at 23.70 to 23.85 s; all riders visible to the waist. The ride at 40.8 to 42.8 s on the changed cable is clean as well."
   ],
   "P17": [
    "pass",
@@ -100,8 +100,8 @@
    "captain's mouth moves at 11.1-13.4 and 37.4-37.8 s and closes between words; the artist never speaks."
   ],
   "P24": [
-   "fail",
-   "35.4-36.7 s the promised artist poking out of the cloud and fanning it away is missing: three tiny faces are swallowed at 35.3 s and the shot is only cloud. The ropes pulled by both helpers (beat 1) are not there either."
+   "pass",
+   "36.00 to 36.70 s: the artist in his beret stands out of the cloud, mouth open, fanning with the blue cloth, a crying helper beside him. Tiny in the picture, but there. The ropes in beat 1 are there too."
   ],
   "P25": [
    "pass",
@@ -134,82 +134,27 @@
  },
  "faults": [
   {
-   "id": "P10",
-   "at": 0.0,
-   "what": "0-1.7 s, the hook: the mirror rises by itself. The helpers strain with empty open hands at their sides while both ropes hang from the mirror behind them. Put the ropes in their hands and take them taut from mirror to fist.",
-   "weight": "serious"
-  },
-  {
-   "id": "P9",
-   "at": 0.0,
-   "what": "same moment: helpers' hands hold nothing; fixed together with P10.",
-   "weight": "serious"
-  },
-  {
-   "id": "P16",
-   "at": 23.5,
-   "what": "23.5-24.05 s: the cabin drives through the snow cliff below the ledge; the slope cuts across the bench and buries the riders (only the bowler hat shows at 23.8 s), just on 'to find it'. Lift the cable or cut the ledge back.",
-   "weight": "serious"
-  },
-  {
-   "id": "P7",
-   "at": 39.1,
-   "what": "39.1-40.3 s: all three passengers, then the captain, run away from the lens with their faces to us. Show backs until they turn round in the cabin.",
-   "weight": "serious"
-  },
-  {
    "id": "P4",
-   "at": 39.8,
-   "what": "39.80-39.83, 39.87-39.90, 39.97-40.00 s: each passenger jumps from the steps into the cabin in one frame; 40.4 s the captain rises through the cabin floor, his legs hanging out below it. Needs a visible climb or hop in.",
-   "weight": "serious"
-  },
-  {
-   "id": "P6",
-   "at": 69.4,
-   "what": "69.4-70.35 s: the bowler man goes down into the snow at the foot of the ladder until only the dome of his hat is left, in the middle of 'climbs down'. Stop him on the snow, or let him walk off.",
-   "weight": "serious"
+   "at": 40.0,
+   "what": "39.97-40.05 s the bowler man's hat and 40.37-40.43 s the captain's cap go through the cabin roof as they leap in: the cap is cut with a square notch at 40.40 s. About 0.1 s each, far from the lens. A lower arc would clear it.",
+   "weight": "small"
   },
   {
    "id": "P24",
-   "at": 35.3,
-   "what": "35.4-36.7 s: the artist with his beret out of the cloud, fanning, is missing; nobody feels anything in this shot.",
+   "at": 35.4,
+   "what": "35.37-35.80 s: the cloud is solid now, but faint darker discs still show in the middle of a few balls.",
    "weight": "small"
   },
   {
-   "at": 35.2,
-   "what": "35.2-36.8 s: the cloud looks like see-through soap bubbles, with discs and rings showing inside the balls; at 45.2 s it is solid and good. Make it as opaque here.",
-   "weight": "small"
-  },
-  {
-   "at": 24.9,
-   "what": "24.9-25.3 s: a first squirt runs over his glasses and is gone at 25.4 s; the nose stays clean until a second squirt lands at 26.5 s.",
+   "at": 2.0,
+   "what": "1.93-4.05 s: the slack ropes bend like stiff rods, with sharp corners on the snow, not like soft rope.",
    "weight": "small"
   },
   {
    "at": 43.45,
-   "what": "43.45-43.75 s: the captain's scream snaps to a small closed mouth and back while the others go on screaming.",
-   "weight": "small"
-  },
-  {
-   "at": 28.4,
-   "what": "28.40 s: the paper roll passes across the captain's face as he throws.",
-   "weight": "small"
-  },
-  {
-   "at": 62.3,
-   "what": "62.30-62.40 s: the ten rays look like strings of light bulbs or little snowmen for a moment.",
-   "weight": "small"
-  },
-  {
-   "at": 71.7,
-   "what": "71.7-72.1 s: 'drops into the chair' is a soft slide, and he ends with his body below the seat's front bar and straight legs, so he half stands in front of the chair.",
-   "weight": "small"
-  },
-  {
-   "at": 54.0,
-   "what": "53.9-54.1 s: the Norwegian flag slides down past the man's legs and is gone into the ground.",
+   "what": "43.45-43.95 s: the captain now screams throughout, but the boy beside him is laughing in the same shot; he was screaming at 42.0 s. It can pass as a child enjoying it.",
    "weight": "small"
   }
  ],
- "summary": "The world, light, crowd and most acting are strong, and the numbers for camera, pace and colour pass, but four places would be named by the user: the mirror in the hook lifts with no hand on the ropes, the cable car drives through the snow cliff, the passengers run backwards and jump into the cabin in one frame, and a man sinks into the snow under the ladder. Judged from the one-go sheets and about 250 extra stills, not in motion and without judging sound."
+ "summary": "All six serious faults are gone and the small ones are repaired or much reduced: sunscreen dab stays, captain keeps screaming, roll passes his ear, flag goes behind the coat, he hops and drops into the seat, rays read as light. The repairs left only small marks, chiefly two heads cutting the cabin roof for about 0.1 s. Judged from the nine repair sheets, the new LOOKs and about 80 extra half-size stills, not in motion and without judging sound."
 }
