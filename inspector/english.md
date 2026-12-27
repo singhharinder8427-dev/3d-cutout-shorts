@@ -1,6 +1,6 @@
 # Inspector, English channel (Story Not Heard)
 
-**Only for English videos.** Read with `shared.md`. Built 26 Dec 2026 from all 20 finished English films, their approval logs, build notes and `channels/english/`.
+**Only for English videos.** Read with `shared.md`. **The reference film is Frozen fruit, for everything (user, 27 Dec 2026, E7; about 40K views).** Built 26 Dec 2026 from all 20 finished English films, their approval logs, build notes and `channels/english/`.
 Not read, because other chats were still making them: Avalanche cannon, Chicken glasses.
 
 ## Extra checks for this channel
@@ -14,6 +14,8 @@ Not read, because other chats were still making them: Avalanche cannon, Chicken 
 **EN-B2** No mascot, no character in the branding. (user)
 **EN-P1** Skin tones light, neutral and different for every person: paint lighter than you think, the grade darkens them. (user, E3, Elephant fence: "too much of brown")
 **EN-P2** No glowing red eyes (`furious`) on ordinary people. (found, Ice trucker)
+**EN-B3** The storyboard was compared with Frozen fruit beat by beat (`videos/frozen-fruit/storyboard.md`): as many camera moves, the same drive, a clear move on nearly every line. (user, E7, Buried underwear: "the camera is too slow")
+**EN-P4** `python inspector/pace.py videos/<slug>` passes: the camera is about as lively as Frozen fruit's. Name any stretch where the picture only drifts. (user, E7)
 **EN-P3** Camera, measured: inside `calm/english.json`. If one number is over, look at that second in motion and say why it is right (a chase, a crash) or fail it.
 **EN-F1** Sound: score-style music that follows the tension plus 70-90 effects, voice at least 13 dB over the bed on average; hero sounds 5 to 9 dB under the voice at their peak. (accepted on Fish plane and Elephant fence)
 **EN-F2** Description: what is true, what is invented, sources, "Voice: AI generated", 5-7 hashtags, one question.
@@ -41,11 +43,13 @@ Not read, because other chats were still making them: Avalanche cannon, Chicken 
 | Cow magnets | "Video is finished" | Found: tongue left out, a sideways snap, poster text off its edges, saw-toothed nostrils | P17 F2 |
 | Fish plane | "Great perfect", colours, the lake, flowers in the grass, camera | Found: lake changing colour in one frame, focus jumps in four pans | EN-B1 P3 |
 | Elephant fence | First draft: "not good, too much jitter and shakes, abnormal blurs". Board: legs "odd and crossed". Skin "too much of brown". Final: "Perfect" | The user stopped it although every test had passed | P2 P3 P8 EN-P1 |
+| Buried underwear (27 Dec, first film of this engine) | "Daang mindblowing details in one frame", "but one thing the camera is too slow" | **User: camera too slow.** The gates only had upper limits, so all inspectors praised it as "calm". Found: soil through the clean cloth in the hook, seen only at the final gate | EN-B3 EN-P4 |
 
-**Keep, because the user praised it again and again:** details (8 films), camera movement (6), colours and land (2), acting and expressions (1), storyboard (1).
+**Keep, because the user praised it again and again:** details (9 films), camera movement (6), colours and land (2), acting and expressions (1), storyboard (1).
 
 ## Already used: do not repeat the place, the people or the gag
 Ghost army: Rhine camp, inflatable tank · Cow eyes: savanna valley, sunglasses · Dutch waterline: polder, fort · Iceland: harbour town, herring merchant, burnt hat · Empty crossroads: crossroads, pumpkins, hubcaps · Jet tank: oil desert, coffee and cake ·
 Turning office: 1930 street corner, coffee mug · Ice trucker: frozen lake road · Fake toll booth: highway booth · Frozen fruit: two strawberry farms, jugs · Pisa: Italian square, postcards, gelato · Clasped graves: Dutch cemetery, 1842 town · Storm fall: jet, thunderhead, pine wood ·
 Airship rope: airfield 1932 · Sea hand: sunken tug, quay · Elevator fall: skyscraper shaft 1945 · Cherry: two cherry orchards above a lake, hair dryer · Cow magnets: autumn farm, county fair, fridge magnets · Fish plane: mountain lake, mule, toy parachute · Elephant fence: two Kenyan farms, steel fence salesman.
+Buried underwear: two small farms on a cut bank, Swiss village, crow, sock, landlady · Duck army: Cape vineyard, duck cap, orange sauce.
 In work elsewhere: ski-town cannons, chickens with glasses.

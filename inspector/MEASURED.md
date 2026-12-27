@@ -28,8 +28,21 @@ Height and tilt = changes of direction per 10 s; wobbles = places of steady up-a
 | elephant-fence | "Perfect" (first draft: jitter) | 71.5 | 202 | 0.17 | 0.4 | 2.7 | 0 | 31 | 0.23 | 1.8 | 115 |
 
 **What it says.** The films before 26 Dec break today's height rule and many were loved anyway, so these numbers alone do not make a film good or bad. The user's rule 27 stands all the same, and the four newest films are all inside it; three of them (Cherry helicopter, Fish plane, Elephant fence) drew clear praise for the camera or the film.
-The rejected first draft of the Elephant fence measured jolt 239, tremble 0.76, stops 4.7; the "Perfect" version 31, 0.23, 1.8. `calm/english.json` is set between them: jolt 200, tremble 0.55, stops 3, turn 220.
-Cherry helicopter, Cow magnets and Fish plane go over one or more of these and were accepted: over the limit means *look at that second in motion*, not *always wrong*.
+The rejected first draft of the Elephant fence measured jolt 239, tremble 0.76, stops 4.7; the "Perfect" version 31, 0.23, 1.8. The first limits were set between them (jolt 200, tremble 0.55, stops 3, turn 220). **That was too tight: it made Buried underwear crawl** (user, 27 Dec 2026: "the camera is too slow").
+Now `calm/english.json` is the edge of Cherry helicopter, Cow magnets and Fish plane, whose cameras the user accepted: jolt 420, tremble 1.0, stops 5.5, turn 375. The rejected Elephant fence draft would pass these numbers; its shaking came from added shakes, vibrating people and jumping focus, which P2, P3 and `film_check.py` look for.
+
+### How lively is the camera (`pace.py`, 27 Dec 2026)
+| Film | Travel m/s | Turning deg/s | Clear moves a minute | Nearly still |
+|---|---|---|---|---|
+| **Frozen fruit (reference)** | 3.3 | 12.1 | 37 | 37% |
+| Cherry helicopter | 4.5 | 16.7 | 31 | 27% |
+| Fish plane | 5.4 | 10.7 | 20 | 16% |
+| Duck army (round 3) | 2.8 | 11.1 | 20 | 31% |
+| Cow magnets | 1.9 | 11.1 | 24 | 37% |
+| Elephant fence | 1.6 | 13.9 | 18 | 28% |
+| **Buried underwear, "too slow"** | 0.9 | 3.5 | 11 | 61% |
+
+Limits: at least 2.6, 9.5 and 20; at most 45% nearly still. Frozen fruit itself breaks the height rule (6.8 turns per 10 s): take its pace, not its bobbing.
 
 ## Hindi (Small Tales)
 | Film | The user | Length s | Words a min | Syll. a s | Longest silence s | Height | Tilt | Wobbles | Jolt | Tremble | Stops | Turn |
