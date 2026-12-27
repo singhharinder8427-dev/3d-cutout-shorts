@@ -8,7 +8,7 @@ const F = (name, t, gain_db, o = {}) => { if (t < 0) t += END; const d = o.dur ?
 const bed = (n, a, b, g, o = {}) => F(n, a, g, { dur: +(b - a).toFixed(3), fade_in: 0.4, fade_out: 0.4, duck: 0.5, ...o });
 
 // ================================================================ music: one score from the first frame to the last
-F('score', 0, -9.5, { duck: 0.52, fade_in: 0.001, fade_out: 0.001 });
+F('score', 0, -10.2, { duck: 0.52, fade_in: 0.001, fade_out: 0.001 });
 // ================================================================ the prayer meeting: nobody makes a sound
 bed('wind', 0, 11.2, -25, { fade_in: 0.001, fade_out: 0.8 }); bed('murmur', 1.9, 7.2, -27, { fade_in: 0.3, fade_out: 0.2, duck: 0.6 }); F('crows', 3.0, -25, { duck: 0.6, pan: 0.5 }); F('rustle', 0.35, -19, { duck: 0.5 }); F('cloth', EV.garland - 0.05, -18, { duck: 0.45, pan: 0.2 }); F('bell', 0.02, -19, { duck: 0.55, fade_in: 0.002 });
 F('hit_low', 2.42, -13, { dur: 2.2, fade_out: 1.4, duck: 0.6 }); F('sniff', 4.5, -19, { duck: 0.5 }); F('bangle0', 4.95, -21, { duck: 0.5, pan: 0.5 }); F('gasp0', 5.95, -20, { duck: 0.55 });
@@ -24,7 +24,7 @@ for (let i = 0; i < 4; i++) F(`bangle${i}`, 19.02 + i * 0.36, -21 - i, { duck: 0
 bed('rain_out', 23.95, 27.3, -7.5, { fade_in: 0.9, fade_out: 0.5, duck: 0.5 }); bed('gutter', 24.2, 27.2, -17, { fade_in: 0.6, fade_out: 0.4, pan: 0.4 }); bed('rain_umbrella', EV.brolly, EV.shut, -12, { fade_in: 0.12, fade_out: 0.15 }); bed('rain_in', 26.9, 37.2, -17, { fade_in: 0.5, fade_out: 0.4, duck: 0.45 });
 F('rustle', 24.3, -17, { duck: 0.4 }); F('brolly_open', EV.brolly - 0.1, -9, { duck: 0.35 }); F('thunder', 25.75, -13, { dur: 4.5, fade_out: 2.5, duck: 0.55 }); F('brolly_shut', EV.shut - 0.2, -14, { duck: 0.6 }); F('drip0', 27.42, -17, { duck: 0.4 }); F('drip1', 27.75, -19, { duck: 0.4 }); F('drip2', 28.2, -20, { duck: 0.4 });
 // ---------------- two cups for one woman
-F('creak', 27.3, -18, { duck: 0.45, pan: -0.3 }); F('kettle', 27.22, -17, { duck: 0.45, pan: -0.3 }); F('pour', 28.62, -9.5, { dur: 1.05, fade_in: 0.05, fade_out: 0.12, duck: 0.4, pan: -0.2 }); F('kettle', 29.98, -14, { duck: 0.4, pan: -0.3 }); F('hit_low', W(110) - 0.02, -15, { dur: 2, fade_out: 1.2, duck: 0.6 }); F('cup', 30.6, -14, { duck: 0.45 });
+F('creak', 27.3, -18, { duck: 0.45, pan: -0.3 }); F('kettle', 27.22, -17, { duck: 0.45, pan: -0.3 }); F('pour', 28.62, -10.5, { dur: 1.05, fade_in: 0.05, fade_out: 0.6, duck: 0.62, pan: -0.2 }); F('kettle', 29.98, -14, { duck: 0.4, pan: -0.3 }); F('hit_low', W(110) + 0.2, -16, { dur: 2, fade_out: 1.2, duck: 0.6 }); F('cup', 30.6, -14, { duck: 0.45 });
 F('riser', EV.grab - 1.0, -14, { dur: 1.02, from: len('riser') - 1.02, fade_in: 0.4, fade_out: 0.015, duck: 0.55 }); F('hit', EV.grab - 0.02, -4.5, { dur: 0.42, fade_out: 0.3, duck: 0.7 }); F('stab2', EV.grab - 0.01, -11, { dur: 0.4, fade_out: 0.3, duck: 0.8 }); F('jolt', EV.grab + 0.06, -9, { duck: 0.55 }); F('bangle1', EV.grab, -14, { duck: 0.4 }); F('breath', 32.1, -21, { from: 0.4, dur: 2.2, fade_in: 0.2, fade_out: 0.4, duck: 0.6 });
 F('tiffin0', 33.36, -20, { duck: 0.7 }); F('tiffin1', 34.0, -19, { duck: 0.45 });
 // ---------------- she is talking to the empty chair

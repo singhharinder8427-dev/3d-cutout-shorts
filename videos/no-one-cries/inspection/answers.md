@@ -43,3 +43,12 @@
 10. Little you laughs from 14.35. The neighbour's husband: garlanded photograph on her wall, 27.8-37 s.
 11. Held rain: long drops with a short tail. No rain near the lens, under the umbrella or between the lens and your face. Umbrella held higher, its stick beside the head.
 12. The grey husband: the lens goes right up to the window (56-57.4). Photograph moved clear of the small window. Tear track softer. The plain wall before "hours later" fills the picture 0.1 s longer, with thunder over it.
+
+## Picture, round 2 (repair check; all repaired)
+1. Nana's eyes while he speaks (13.87-15.17): all three lip shapes now have the same smiling eyes, only the mouth moves. The same fault was looked for in every other speaker: yours ("क्यों?") had two different eyes too, now one.
+2. Garland 1.24-1.46: his left hand goes up with the corner it holds.
+3. Third cup: Nani holds it by the far rim, no hand inside.
+4. Tear track: smooth edges, thinner, half as bright.
+5. 36.95: a sad face, no closed happy eyes.
+6. The ring sits on the middle finger, thin silver band with a small red stone; the same on living and dead Nana.
+7. "Hours later": the bare wall fills the picture for about 0.35 s.
