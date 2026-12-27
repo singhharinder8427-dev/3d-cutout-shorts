@@ -1,0 +1,57 @@
+{
+ "history": [
+  [
+   "2026-12-26 20:11 UTC",
+   "script",
+   "script and sources written, gate next"
+  ],
+  [
+   "2026-12-26 20:23 UTC",
+   "script",
+   "v2 after round 1, new inspection"
+  ],
+  [
+   "2026-12-26 20:24 UTC",
+   "waiting_voice",
+   "script v2 passed the gate, waiting for the voice take"
+  ],
+  [
+   "2026-12-26 20:30 UTC",
+   "voice",
+   "take trimmed to 74.8 s, words timed"
+  ],
+  [
+   "2026-12-26 20:36 UTC",
+   "storyboard",
+   "storyboard v1, route tested in numbers"
+  ],
+  [
+   "2026-12-26 20:46 UTC",
+   "storyboard",
+   "v2 after round 1"
+  ],
+  [
+   "2026-12-26 21:08 UTC",
+   "build",
+   "whole film built, numeric checks running"
+  ],
+  [
+   "2026-12-26 22:24 UTC",
+   "draft",
+   ""
+  ],
+  [
+   "2026-12-26 23:31 UTC",
+   "render",
+   "picture gate passed"
+  ],
+  [
+   "2026-12-27 01:44 UTC",
+   "done",
+   "all gates passed, 76.1 s, 88 MB"
+  ]
+ ],
+ "stage": "done",
+ "note": "all gates passed, 76.1 s, 88 MB",
+ "time": "2026-12-27 01:44 UTC"
+}

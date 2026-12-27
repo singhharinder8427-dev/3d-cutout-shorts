@@ -1,0 +1,72 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-26 20:24 UTC",
+ "subject": "script.txt",
+ "subject_sha": "1806113b078a43392ddc31c168814c85a4f8004d0f5fa82fd723d27b4ee75a89",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Opened S3 (EurekAlert: '1,000 volunteers buried more than 2,000 pairs of cotton underwear', two months, 'most rapidly in private gardens'), S13 (tilled pairs 'almost completely intact', untilled 'all that was left was the elastic waistband'), S2 (tilled 'still very much intact', cover crop 'badly eroded'), S11 PDF (conventional corn 0.5%, alfalfa 45.1%) and S5. Lines 8 to 15 say no more than these. Cotton is now in line 1. S12 answered 403 to me; S2 and S11 carry the waistband line without it."
+  ],
+  "S2": [
+   "pass",
+   "Ran it: 13 pass, 0 warn, 0 fail."
+  ],
+  "S3": [
+   "pass",
+   "Every line has a picture: buried pair (1), crow and sandwich (2), waistband sticking out (4), landlady at the field (5), sock thrown and planted (6, 7), two fields side by side (8), worms and fungus below ground (10), the pull (11 to 13), key (14), pizza (16), sock dug up (18). Line 17 is talk, but a whole pair in someone's hands and crops growing carry it."
+  ],
+  "S4": [
+   "pass",
+   "Neighbor enters in line 2 before she speaks in 3, landlady in 5 before the key in 14. Line 8 now has the field already plowed, so 9 follows, and 'Two months later' in 11 has a clear start. Line 18 names the neighbor again after the facts."
+  ],
+  "S5": [
+   "pass",
+   "Searched all other scripts: no sock, sandwich, pizza, clover, landlady, worm or waistband. 'Pants' appears once in Jet tank (champion's pants catch fire), 'flag' in Avalanche cannon (surrender); neither is this joke."
+  ],
+  "S6": [
+   "pass",
+   "Quotes in 3 and 6 belong to the invented neighbor. The Swiss volunteers in 15 are unnamed and say nothing. No deaths."
+  ],
+  "S7": [
+   "pass",
+   "Line 18 'digs up her sock, or what's left of it' answers line 1 'to see if the dirt will eat it'. No subscribe."
+  ],
+  "EN-S1": [
+   "pass",
+   "sources.md lists farmer, neighbor, crow, sock, landlady, contest and quotes as invented; none has a real name or place. The description does not exist yet: check at final."
+  ],
+  "EN-S2": [
+   "pass",
+   "240 words, about 69 s at 210 wpm. Top of the range, so any added word needs a cut."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: 'buries clean cotton underwear in his field, not to hide it, but to see if the dirt will eat it'."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery 3, calm hero 4 and 7, 'You see' stakes 5, sock 6/7/18, both sides 8 to 13, 'You see' with numbers 15, 'It's like' 16, gag in 18."
+  ],
+  "EN-S5": [
+   "pass",
+   "'Why Farmers Bury Their Underwear': 5 plain words, why stays open."
+  ]
+ },
+ "faults": [
+  {
+   "at": 27.3,
+   "what": "Line 8: 'while his stays covered in clover' can be heard as 'his stays' (a noun) for a moment, and 'lies plowed' is followed by 'just lies there' in line 9. 'Her field is plowed and bare, but his is covered in clover' has the same length and reads cleaner; optional.",
+   "weight": "small"
+  },
+  {
+   "at": 40.0,
+   "what": "Line 12: she waves a whole pair like a winner's flag, but no line says that whole means losing until the pizza at 53.5 s. The landlady's face and the live-against-dead soil picture must make it clear at 40 to 48 s, or the key looks unexplained.",
+   "weight": "small"
+  }
+ ],
+ "summary": "All five points from round one are fixed, and the facts hold against the four sources I opened and read. Nothing serious; two optional small notes, one on wording and one for the storyboard."
+}

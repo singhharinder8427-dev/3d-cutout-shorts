@@ -1,0 +1,84 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-26 20:19 UTC",
+ "subject": "script.txt",
+ "subject_sha": "872bd9c0a600b82d96bc6915f1d858634e3abde81e3a3338fddeb879e398d8ac",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Opened four sources (estate page, Smithsonian, AFP in The Star, Good News Network). Lines 1 and 15: AFP 'Every morning, around 1,000 long-necked ducks', estate 'over 1,000' and 1989, Smithsonian 1984, AFP 'around 40 years ago', so 'over 35 years' is safe. Line 5: Smithsonian on snails and buds (NPR is the second source, not reopened). 'Help fight snails without poison': Smithsonian 'They help us not to use poison on the farm', estate 'without the use of harmful chemical pesticides'. Line 17: AFP 'kept away to avoid them being tempted by the fruit', Good News Network 'they would eat the grapes as well'."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check on the folder: 13 pass, 0 warn, 0 fail."
+  ],
+  "S3": [
+   "pass",
+   "All 18 lines give a picture. Weakest is line 6, the bet: two outcomes in one sentence, drawable as a handshake with each imagining her or his win. Line 7's jar right after makes the first half visible."
+  ],
+  "S4": [
+   "pass",
+   "Read line by line. The rival is brought in (2) before she speaks (3); the bet (6) gives each side something to lose, line 7 shows what she wants the ducks for, line 14 decides it and line 18 pays it. The bet no longer clashes with line 1: marching is new for her. Line 9 leans on pronouns, noted as small."
+  ],
+  "S5": [
+   "fail",
+   "Searched all other scripts: orange sauce, duck traffic, bet, pond, vacuum cleaner, vacation and worker 1,001 are not used elsewhere (NASA has a rubber duck, a different gag). Line 3 'A thousand workers, and zero hands?' still has the frame of Fish plane line 3 '10,000 babies, and not one parachute?'."
+  ],
+  "S6": [
+   "pass",
+   "No person or estate is named in the 18 lines, so nobody real speaks. No death: the sauce is only a threat, and a duck eats it in line 18."
+  ],
+  "S7": [
+   "pass",
+   "Line 18 'when they march back to work' runs into line 1 'Every morning, a winemaker marches a thousand ducks'. No 'subscribe'."
+  ],
+  "EN-S1": [
+   "pass",
+   "Line 15 marks the true part with 'a real vineyard near Cape Town'. sources.md lists the rival, bet, sauce, bucket, her march and all quotes as invented. The description is not written yet, so check it at the final gate."
+  ],
+  "EN-S2": [
+   "fail",
+   "Counted 242 words, two over 225-240. That is 69 s at 210 words a minute and about 72 to 76 s at the 191-203 measured in earlier takes, right at the 76 s ceiling. Elephant fence was accepted at 241."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1, 20 words: 'marches a thousand ducks into his vineyard, not to eat his grapes, but to save them'. The odd act is told in the first ten words."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery 3, calm hero 4 (counting beaks), stakes 5 and 6, sauce gag 7 and 18, her test 9, his test 10-13, result 14, real fact with 35 years 15, 'It's like' 16, gag in the last line 18."
+  ],
+  "EN-S5": [
+   "pass",
+   "'Why This Vineyard Hires 1,000 Ducks': a Why title, 6 plain words, does not mention snails."
+  ]
+ },
+ "faults": [
+  {
+   "id": "EN-S2",
+   "at": "whole script",
+   "what": "242 words, two over the 240 limit and up from 240 in round 1. A slow take could touch 76 s. Two words can go without loss, for example 'like crazy' in line 11.",
+   "weight": "small"
+  },
+  {
+   "id": "S5",
+   "at": "line 3",
+   "what": "The mockery is still a big number, animals as people, then 'and' plus the thing they lack, as in Fish plane line 3. 'Zero' for 'not one' changes the word, not the frame. The idea of hands is new and pays off in line 9.",
+   "weight": "small"
+  },
+  {
+   "at": "line 9",
+   "what": "'She picks hers off by hand, while behind her, they climb out of her bucket' never says 'snails': hers, they and four uses of she/her in one sentence. The picture must show the snails clearly.",
+   "weight": "small"
+  },
+  {
+   "at": "line 6",
+   "what": "Two ifs in one 20-word sentence, and 'if he does' leans on the first half. It is clear on paper but quick by ear, so the picture must show both prizes: the ducks going to her, then her in the march.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The serious fault of round 1 is repaired: both sides now have something to lose, and the last line pays the bet. The facts hold in the four sources I opened; what is left is small: two words over length, a mockery still shaped like Fish plane's, and two lines that need clear pictures."
+}

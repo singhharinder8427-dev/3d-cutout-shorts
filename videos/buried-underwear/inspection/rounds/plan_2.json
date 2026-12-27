@@ -1,0 +1,141 @@
+{
+ "gate": "plan",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-26 20:51 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "4dd9bd1894c6c62ea7e1eb7f4a79ecee95081dee6ede60f077dcd84a0b8e5b63",
+ "sources": "bb92223f1ae7d2f913b892088e3d2e838600e09fb7f0781aea8c8b9d4d739b96",
+ "items": {
+  "T1": [
+   "pass",
+   "Ran small.en and base.en on vo.wav myself: every script word is heard, the last line 'or what's left of it' included; differences are only homophones (pair/pear) and '1,000' / 'a thousand'. words.json equals script.txt, 240 words."
+  ],
+  "T2": [
+   "pass",
+   "14.60 s: both my runs hear 'so we can find it'; script.txt and words.json say 'we'. Only the beat 4 row of the storyboard still prints 'he' (small, listed)."
+  ],
+  "T3": [
+   "pass",
+   "tighten_cuts.json holds only cuts: 80.95 s to 74.80 s, no tempo change."
+  ],
+  "T4": [
+   "pass",
+   "24 cuts in pauses; levels at 9.5-10.5, 44.0-44.6 and 74.2-74.8 s fall away naturally, no word lost in recognition. Two cuts are 0.055 s and 0.045 s long, short but in silence. Judged by numbers, not heard."
+  ],
+  "T5": [
+   "pass",
+   "70.64-74.48 s: 17 words in 3.84 s with a 0.12 s breath at 72.41 and 0.1 s at 73.58; every word recognised; no faster than the opening."
+  ],
+  "B1": [
+   "pass",
+   "Followed all arrows in map.js: the lens never goes nearer than 0.75 m to the cut face, every pass over the fence is in open air, start and end pose meet within 5 mm. The loop action itself is now real; two leftovers at its right edge are listed as small."
+  ],
+  "B2": [
+   "pass",
+   "0 s: arm coming down with the flapping pair; 2.04 it slides in; 2.56-3.3 worm and smoothing hands; 3.34 earth. Lens glides over 2 m in the first 4 s. The second between 0.5 and 1.5 s rests on the flapping cloth alone."
+  ],
+  "B3": [
+   "pass",
+   "All 18 rows name an action, a result and a word. Without sound: buried, robbed, mocked, second pair, two soils, two results, key, sock. Living soil against dead soil (32.4-41 s) makes the outcome readable."
+  ],
+  "B4": [
+   "pass",
+   "Every named person has a feeling with a cause in each beat, the crow and microbes too (12: triumphant, sorry, puzzled). The painted terrace crowd (56.9 s) has none, listed as small."
+  ],
+  "B5": [
+   "pass",
+   "Brook-cut soil slice, blue braces, dotted yellow scarf, violet coat with magnifier: none is in the used list. Two farms and a fence recur (Elephant fence, Frozen fruit), but the open ground is a new picture."
+  ],
+  "B6": [
+   "pass",
+   "Plan and the maker's stills at 1, 17.6, 30, 56 s: houses, washing line, tractor, window boxes, flower meadow, terraces, chalets. Her bare field is the story."
+  ],
+  "B7": [
+   "pass",
+   "Earth slumps, puffs, leaves crumbs; lettuce stays on the rail; cloth stains, holes, threads; pizza steam fades; sock hole slumps shut. Each has a contact, a reaction and a trace."
+  ],
+  "B8": [
+   "pass",
+   "Caw, feast, double pop named. Measured in vo.wav: under -40 dB at 10.06-10.29, 40.80-41.07, 44.20-44.40. Room is real, but map.js fires the caw late (small, listed)."
+  ],
+  "B9": [
+   "pass",
+   "Five changes of height in 76 s (6.8, 31.7, 41.0, 57.2, 67.6): 1.3 m for people, one climb to 2.3 m, long stretches below ground."
+  ],
+  "B10": [
+   "pass",
+   "Ran route_check.mjs: 'all in frame', 40 windows ok, 6.6 m/s, 25.9 deg/s, no stop over 0.5 s, same as claimed. It has no window for him in beat 12 nor for the neighbour and sprouts at the loop, see faults."
+  ],
+  "B11": [
+   "pass",
+   "Checked key words on the route: test tube in frame from 64.56, carrot at 67.08-67.69, her face from 68.3, sowing 71.2, digging 72.7, cuff 74.08 to 74.9. The last ten seconds match."
+  ],
+  "EN-T1": [
+   "pass",
+   "Silence between sentences 0.19-0.26 s, inside 0.12-0.17 s; longest 0.39 s at 52.92-53.31, inside 0.15-0.42 (the storyboard says 0.34)."
+  ],
+  "EN-B1": [
+   "pass",
+   "Clover with red and white heads, poppies and cornflowers, seven light states, brook with stones and ferns, pond with reflections. Early stills at 1 and 17.6 s already show flowers in the grass."
+  ],
+  "EN-B2": [
+   "pass",
+   "No mascot and no branding character in cast or beats."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B1",
+   "at": 75.9,
+   "weight": "small",
+   "what": "Loop, right edge: 'her sprouts are out of the frame' is not true. From 75.4 s to frame 0 her field from x 0.15 on is visible right of and through the fence (picture x 0.81-0.95, y 0.42-0.50). land.js therefore shrinks the green sprouts back into the ground in 0.6 s in full view, the clover un-grows. Keep them off the strip the lens sees (plant from about x 0.9 at the front edge), or hide the strip."
+  },
+  {
+   "id": "B1",
+   "at": 0.0,
+   "weight": "small",
+   "what": "The neighbour's place for beats 2-3 (N1) is inside frame 0: her head would sit at picture x 0.90, y 0.22 until about 1.5 s. At the end she is at N4, out of frame. The plan says neither. If she stands at the rail at 0 s she pops in at the loop and is given away before 'neighbor'. Plan her absent at 0-2.5 s and in place before the lens reaches her at about 6.8 s."
+  },
+  {
+   "id": "B10",
+   "at": 46.0,
+   "weight": "small",
+   "what": "Beat 12 promises him 'at the left edge, still tugging at his band'. On the route his head centre is at x -0.10 and his band at -0.14 from 45.5 to 47.5 s, so he is out of the picture except for a possible sliver of hat or elbow. Nothing of that action is seen. Harmless (threads before 'His' would give the result away), but drop it from the plan or keep him cleanly out."
+  },
+  {
+   "id": "B8",
+   "at": 10.16,
+   "weight": "small",
+   "what": "The caw is planned for 9.98-10.30 but EV.caw in map.js is 10.16 (end of 'sandwich' 10.10 + 0.06): a 0.3 s caw would run over 'Underwear?' at 10.31. Quiet starts at about 10.04; set the cue there."
+  },
+  {
+   "id": "B4",
+   "at": 56.9,
+   "weight": "small",
+   "what": "The painted crowd on the terraces has no feeling or action in the plan. Give them two or three (waving a pair, digging, laughing), or they will read as cut-outs behind the five."
+  },
+  {
+   "id": "T2",
+   "at": 14.6,
+   "weight": "small",
+   "what": "Leftovers in the storyboard: beat 4 still reads 'so he can find it' (the take says 'we'), and a few start times are the old ones (beat 4 12.28, voice 12.43; beat 8 28.48, voice 28.14; beat 15 53.66, voice 53.33). The build must take its cues from words.json."
+  },
+  {
+   "at": 68.0,
+   "weight": "small",
+   "what": "Carrot to her face: 4 m in 0.6 s at 6.6 m/s, about three picture widths a second, diagonally up out of the ground during 'so if yours'. The sweep to the pizza at 61.0 s is as fast across blank cracked soil. The numbers pass; the user stopped a film for blur and jitter, so watch both as motion in the draft first."
+  },
+  {
+   "at": 62.5,
+   "weight": "small",
+   "what": "The strip above the turf is planned for beats 9, 10 and 17 but not for 16: in the stills at 62.4 and 64.0 s a big blue tractor with two round lamps looks like a face over the tiny door. It competes with the pizza and with 'nobody's home'."
+  },
+  {
+   "at": 61.6,
+   "weight": "small",
+   "what": "Dusk, moon and sunrise in 1.6 s start on the very word 'pizza', as the lens arrives. The hot pizza has almost no daylight moment before it goes dark; it can read as a flicker. Let night start about 0.3 s later."
+  }
+ ],
+ "summary": "The two serious faults of round 1 are gone: the test tube is in the picture on 'lab test', and the loop is one real action with him kneeling in one place; story, feelings, height plan and route hold up on my own run of the numbers. What is left is small, mostly the right edge of frame 0 (sprouts, neighbour) and stale cues; I cannot hear, so the voice and gaps were judged by levels and speech recognition only."
+}

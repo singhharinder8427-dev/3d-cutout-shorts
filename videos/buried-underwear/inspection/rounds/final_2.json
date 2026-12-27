@@ -1,0 +1,78 @@
+{
+ "gate": "final",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 01:31 UTC",
+ "subject": "final/why-farmers-bury-their-underwear.mp4",
+ "subject_sha": "909b1fba103df4cff34a48d5abec6a7f13e94eb52d6edfff05e3f348c5e22d7e",
+ "sources": "f31bf619f0f569a7e74422789b3a8b2c62d830dde8a820282768fdc83a296cfc",
+ "items": {
+  "F1": [
+   "pass",
+   "Ran film_check on this exact file (sha 909b1fba): all rows PASS, no FAIL, no LOOK. Opened the opening, all 13 motion sheets, 3 join sheets and the loop; the 21 joins step smoothly and 76.07 s meets 0.00 s."
+  ],
+  "F2": [
+   "pass",
+   "Full-size frames at about 45 moments. The white pair stays whole and clean through 3.4-6.3 s (17 frames in a row): last round's soil spike is gone. Faces at 4.7, 18.7, 49.5 and 58.8 s, FOR RENT sign, Swiss flags, crow at 9.0-9.2 s and hands at 27.3 s are clean. At 44.27-44.6 s her pair leaves the hole uncut; at 50.9-51.6 s the magnifier goes to the belt and a hand takes the key."
+  ],
+  "F3": [
+   "pass",
+   "Compared the caption with the word at all 240 words. Text matches throughout; captions come on up to about 0.08 s before the word, never late. Checked closely: 12.6 'he just', 60.7-61.0 'it's / like / leaving', 68.8 'whole', 73.1 'her sock', 74.3 'of it'."
+  ],
+  "F4": [
+   "pass",
+   "By numbers: wings start at 8.25 s, the crow enters at about 8.85 s; caw at 10.03 s in a voice gap. The feast is heard from 38.8 s and climbs from -45 to -21 dB, peaking at 40.9 s when the microbes fill the lens. Wings and caw are separate sounds. No machine or storm here."
+  ],
+  "F5": [
+   "pass",
+   "medium.en on the film and on the bare take gives the same words. The one mishearing ('winter's flag' at 47 s) is the same in the bare take, so the mix does not cause it."
+  ],
+  "F6": [
+   "pass",
+   "Cues against frames: sandwich 9.07 s (beak on it 9.05), sock on the hat 24.74, both pull free 44.24 (band snaps 44.27), key 52.6, crow takes the cuff 75.0. Caw and pull fall in silence. Small effects touch 'waistband', 'sock' and 'key', but all those words are still recognised."
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264 yuv420p, 9.06 Mbit/s video, 88.2 MB, 76.1 s; decodes to the end without an error."
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title, description, pinned comment, credits and sources; the stray line about sources.md is gone."
+  ],
+  "F9": [
+   "pass",
+   "The user's only words on this video in approved.md are that the voice and script are fine; the film carries that take at +0 ms with every word in it."
+  ],
+  "EN-F1": [
+   "pass",
+   "Score music, 87 cues, voice 15.2 dB over the bed (maker's mix report). Measured by me in the finished file above 200 Hz: caw, feast and pull peak 6.1 to 6.6 dB under the loud speech level (90th percentile), level with average speech. Last round they were over it."
+  ],
+  "EN-F2": [
+   "pass",
+   "States the true part and the invented part (farmer, neighbor, landlady, contest, sock, crow), sources, 'Voice: AI generated', 7 hashtags, one question."
+  ]
+ },
+ "faults": [
+  {
+   "at": 45.6,
+   "what": "45.5-47.9 s: the landlady's powder reads as a pale beaded stick lying across the fence. Her hand is hidden behind the rail, the stream slants and keeps one shape, so it does not look like falling dust. Off to the left while the eye is on the waving neighbor.",
+   "weight": "small"
+  },
+  {
+   "at": 57.0,
+   "what": "56.3-57.6 s: white captions 'buried', 'over', '2,000', 'pairs' lie on the white pairs. The black outline keeps them readable, but the key number is the weakest caption of the film. Known and left open by the maker.",
+   "weight": "small"
+  },
+  {
+   "at": 64.3,
+   "what": "64.2-66.2 s: the lens passes both open holes and neither the neighbor nor the farmer is there, though she stood behind hers at 53.7 s and both are back at 67.7-68.3 s. Nobody pops in view.",
+   "weight": "small"
+  },
+  {
+   "at": 58.8,
+   "what": "55-60 s: the badge on the red-shirted volunteer is a red cross on white, the Red Cross emblem, not the Swiss cross (white on red). Tiny, but a protected sign and probably not what was meant.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The serious fault of round one (soil cutting through the clean pair at 3.9-5.9 s) is gone, its small faults are fixed except the captions on white, and I found nothing the user would stop the film for; four small points remain. I cannot hear: sound was judged by levels and speech recognition only."
+}

@@ -1,0 +1,89 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": true,
+ "time": "2026-12-26 20:22 UTC",
+ "subject": "script.txt",
+ "subject_sha": "ac310eff886aaadda4eca6e96166a78401dfec886c8c302af21c8c6cb4121700",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "fail",
+   "Opened S1 to S9 and the study itself. Lines 10 to 15 hold: 'more than 2000 cotton underpants', private gardens fastest (58% gone), tilled pairs almost intact, only a waistband left in living soil. Line 17 says more than the sources do: every one of them tests cotton, and the script never says the word."
+  ],
+  "S2": [
+   "pass",
+   "Ran the checker on this script: 13 pass, 0 warn, 0 fail, so there were no switched-off rules to look up."
+  ],
+  "S3": [
+   "pass",
+   "All 18 lines have someone or something to draw: crow takes the sandwich (2), sock thrown and planted (6, 7), worms and fungus under the clover (10), pizza left out (16). Line 17 is the most talk-like; a whole pair pulled out of the ground carries it."
+  ],
+  "S4": [
+   "fail",
+   "Everyone is brought in before acting: neighbor and crow in line 2, landlady in line 5. Two joints do not hold: line 9 after line 8 (she plows all summer over her own buried pair, yet it lies there untouched) and line 11 ('Two months later' after 'All summer')."
+  ],
+  "S5": [
+   "pass",
+   "Read the 24 other English scripts: no sock, sandwich, crow, pizza, clover or landlady in any. Nearest echo is Avalanche cannon's tiny white flag of surrender; here white underwear is waved as a winner's flag in line 12, the opposite meaning and not the gag object."
+  ],
+  "S6": [
+   "pass",
+   "The only quotes (lines 3 and 6) belong to the invented neighbor. The only real people, the 1,000 Swiss volunteers in line 15, are unnamed and say nothing. Nobody dies."
+  ],
+  "S7": [
+   "pass",
+   "Line 18, 'digs up her sock, or what's left of it', answers line 1's 'to see if the dirt will eat it', and digging up runs back into burying. No subscribe line."
+  ],
+  "EN-S1": [
+   "pass",
+   "sources.md names the farmer, neighbor, crow, sock, landlady, contest and every quote as invented, and the script gives none of them a real name or place. The description is not written yet, so this has to be checked again at the final gate."
+  ],
+  "EN-S2": [
+   "pass",
+   "Counted 240 words, 242 as spoken, 69 s at 210 words a minute. That is the top of the range: any added word needs a cut."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: 'buries clean white underwear in his field, not to hide it, but to see if the dirt will eat it'. The odd act is out within the first six words."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery 3, calm hero 4 and 7, stakes 5, sock 6, 7 and 18, both sides tested 8 to 13, fact with numbers 15, pizza 16, sock in the last line. The neighbor gets off lightly at the end, so her reaction has to come from the picture."
+  ],
+  "EN-S5": [
+   "pass",
+   "'Why Farmers Bury Their Underwear': house pattern, five plain words, and it leaves the why open."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S1",
+   "at": 60.3,
+   "what": "Line 17: the script never says cotton, yet tells viewers that a pair that 'comes up whole' may mean poor soil. The test only works with cotton; a polyester-cotton pair stays nearly intact after eight weeks even when the cotton is eaten (Al Jazeera, 29 Apr 2021). 'Clean cotton underwear' in line 1 costs no extra word, since the picture already shows white.",
+   "weight": "small"
+  },
+  {
+   "id": "S4",
+   "at": 27.4,
+   "what": "Line 8: 'All summer, she plows her field bare' drives a plow through the spot where her own pair is buried, yet line 9 has it lying there untouched. Those who run this test bury after tilling and leave the pair undisturbed (Messenger News, Iowa, Apr 2019). 'Two months later' in line 11 then also seems to count from the end of the summer. 'Her field lies plowed and bare, while he keeps his covered in clover' settles both; if the words stay, the storyboard must steer the plow round her waistband.",
+   "weight": "small"
+  },
+  {
+   "at": 34.3,
+   "what": "Lines 10 to 17: nothing says why a farmer wants dirt that eats underwear. The hook raises that question and the only answer is the landlady's rent. The sources have it: the same microbes turn dead matter into food for the crops (Agroscope, NRCS).",
+   "weight": "small"
+  },
+  {
+   "at": 50.3,
+   "what": "Line 15 and sources.md: the Swiss study does not back the plowed-against-clover result. In it, plowed fields lost about 51% and permanent grassland about 47%, no significant difference, and the authors suggest that disturbing the soil can speed rotting. The result is true, but from farmers' own tests, and sources.md lists only one of those. Add Minnesota (KDHL: tilled pairs 'almost completely intact', untilled only the waistband left) and Iowa (tilled corn 0.5% gone, alfalfa 45%), and do not credit the study with it in the description. Messenger News also gives line 4's waistband its second source ('so you can come back and find it').",
+   "weight": "small"
+  },
+  {
+   "at": 64.6,
+   "what": "Line 18: 'So she plants clover too' comes after the landlady, the last woman named, and 14 seconds of facts. 'So the neighbor plants' is clear; dropping 'the' before 'rich garden soil' in line 15 pays for the word.",
+   "weight": "small"
+  }
+ ],
+ "summary": "A clear, funny script with every house beat in 240 words, and its facts hold against the sources and the study itself. Nothing serious; five small points, all free to fix before the voice take, first the missing word 'cotton' and the plow that would tear up her own pair."
+}

@@ -1,0 +1,42 @@
+{
+ "history": [
+  [
+   "2026-12-26 20:11 UTC",
+   "script",
+   "script written, going to the inspector"
+  ],
+  [
+   "2026-12-26 20:19 UTC",
+   "waiting_voice",
+   "script passed in round 2, 242 words"
+  ],
+  [
+   "2026-12-26 20:23 UTC",
+   "voice",
+   "take received from the user in this chat"
+  ],
+  [
+   "2026-12-26 20:33 UTC",
+   "storyboard",
+   "storyboard v1 written, camera tested in numbers"
+  ],
+  [
+   "2026-12-26 21:06 UTC",
+   "build",
+   "film built, numeric QA running"
+  ],
+  [
+   "2026-12-26 21:12 UTC",
+   "draft",
+   "motion draft rendering"
+  ],
+  [
+   "2026-12-27 00:28 UTC",
+   "stuck",
+   "picture gate, round 3: the duck cap flies with no hand on it (25.6 and 26.6 s); the rolled newspaper vanishes in one frame (12.2 s)"
+  ]
+ ],
+ "stage": "stuck",
+ "note": "picture gate, round 3: the duck cap flies with no hand on it (25.6 and 26.6 s); the rolled newspaper vanishes in one frame (12.2 s)",
+ "time": "2026-12-27 00:28 UTC"
+}

@@ -1,0 +1,156 @@
+{
+ "gate": "plan",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-26 20:42 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "061b8efea5dec24cf80d6ae40090894a9a8434531f2418633dc0bfbf161bbecf",
+ "sources": "945f5e9a586119a2cda0a67bdc93eb4c020d9a573caca14fb82cad186e988e7f",
+ "items": {
+  "T1": [
+   "pass",
+   "I ran speech recognition (small.en and medium.en) on vo.wav: all 18 lines are there, from 'A farmer' to 'what's left of it' at 74.3 s; only the he/we difference below."
+  ],
+  "T2": [
+   "fail",
+   "14.6 s: four of the five recognition runs I have (the maker's saved vo.wav run, medium.en on vo.wav, small.en and medium.en on the original take) hear 'so WE can find it'; script.txt and words.json say 'he'."
+  ],
+  "T3": [
+   "pass",
+   "Take 80.95 s, 26 pause cuts in tighten_cuts.json, 74.80 s left; that is the cuts alone, no speed change."
+  ],
+  "T4": [
+   "pass",
+   "26 cuts of 0.04-0.54 s; every word next to them is still recognised in the trimmed file (field, his, pull, key, home), so no clipped word found. Judged by recognition, not by ear."
+  ],
+  "T5": [
+   "pass",
+   "70.7-74.5 s: the last 17 words take 3.8 s, about 4.5 a second, against about 3.2 over the film; quicker than average, but both models read every word."
+  ],
+  "B1": [
+   "fail",
+   "75.0-75.9 s: the last arrow (his next pair, frame 0) is not a real path. The lens moves only 0.4 m, so he stays in frame (x 0.50 to 0.24), yet he must change from standing at -1.5 with the sock cuff to kneeling at -1.0 with a clean pair."
+  ],
+  "B2": [
+   "pass",
+   "0-4 s: frame 0 is arm down with the pair flapping, pair slides in at 2.04, shovelling from 3.34. Weak spot 2.6-3.3 s, listed under also."
+  ],
+  "B3": [
+   "fail",
+   "59.5-60.5 s: the disappearing Swiss row cannot be read. Two of the five pairs are outside the frame when the eating starts and the picture holds one or two at a time."
+  ],
+  "B4": [
+   "pass",
+   "Checked beats 2, 6, 8, 11-14, 17: farmer, neighbor, landlady, crow and volunteers each have a feeling, cause and act, e.g. 47.3 s landlady sad over grey powder while the neighbor cheers."
+  ],
+  "B5": [
+   "pass",
+   "Compared with the used list: two farms and a fence are the house shape, but the cut-open bank, landlady, Swiss terraces and front door in the soil are new, and so are the people and clothes."
+  ],
+  "B6": [
+   "pass",
+   "Meadow with poppies and pond (17 s), clover with bees (31 s), house and washing line, tractor on her side, chalets with geraniums (55 s). Her bare field is the story, and it has furrows, tractor and dust devil."
+  ],
+  "B7": [
+   "pass",
+   "Followed earth, elastic, sock, sandwich, holes, pizza steam and sprouts to their ends in the table and the 'every effect finished' list; the sock leaves a hat dent, the holes stay open."
+  ],
+  "B8": [
+   "fail",
+   "Heroes are named, but two are not in gaps: the caw at 8.10-8.50 lies on 'gasps' (voice loud until 8.40) and the double pop at 43.98 lies on 'pull' (voice until about 44.17). The feast at 40.8-41.05 is in a true gap."
+  ],
+  "B9": [
+   "pass",
+   "Height plan read from the route: 1.1-1.3 m, one climb to 2.3 m at 29.5 s, down to -0.2 m at 33.5 s, up at 41-42 s, down at 58 s, up at 68 s. Five turns in 76 s, each with a reason."
+  ],
+  "B10": [
+   "fail",
+   "I ran route_check.mjs: it ends '2 to fix' (his pair in the caption band, her face at the right edge 24.6-26.6 s), but the storyboard says every face is inside. The test windows also start after the word in beats 6 and 17, and beat 18's digging is not tested."
+  ],
+  "B11": [
+   "fail",
+   "64.56 s 'lab test': the microbe with the test tube is in HIS soil (x below 0), but the lens then sees x 0.75 to 1.69, her dead soil. The gag cannot be seen on its words."
+  ],
+  "EN-T1": [
+   "pass",
+   "Silences measured at -40 dB in vo.wav: about 0.19-0.25 s between sentences, longest 0.33 s at 53.0-53.3 s, inside 0.15-0.42 s."
+  ],
+  "EN-B1": [
+   "pass",
+   "Poppies and cornflowers by the pond (17 s), red and white clover (31 s), geraniums (55 s), brook with stones; light runs morning, noon, gold, clear mountain day, dusk to sunrise."
+  ],
+  "EN-B2": [
+   "pass",
+   "Cast list has no mascot and no channel character; the microbes with faces belong to this story only."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B11",
+   "at": 64.56,
+   "weight": "serious",
+   "what": "'It's no lab test': the microbe in goggles is planned in his soil, but at 64.3-64.7 s the lens is still racing past her dead soil (sees x 0.75-1.69 at 64.56; his soil enters at about 64.75, his spot at 65.2). The words play over empty pale earth and the joke is lost. Put the gag where the lens is (her dead soil, near the door), or let the lens leave earlier or slower."
+  },
+  {
+   "id": "B1",
+   "at": 75.0,
+   "weight": "serious",
+   "what": "The loop has no plan and would pop. From 73.0 s to the end he, the spot M1 and the first hole are all in frame (hole at x 0.81, y 0.78), so 'what differs is out of the frame when it changes' is not true. In 0.9 s he must stop standing with the cuff at x -1.5, and be kneeling at x -1.0 with a new pair in the air. Plan a real action (cuff into a pocket, pair pulled from his bag, steps, kneel) with time for it, or a route where he is truly out of frame."
+  },
+  {
+   "id": "B3",
+   "at": 59.5,
+   "weight": "small",
+   "what": "The row being eaten, 'gulp, gulp, gulp', from right to left: at 59.5 s pairs 4 and 5 are out of frame right and only the middle pair is fully in; pairs 2 and 1 enter at about 59.9 and 60.4 s. 'Fastest' needs several pairs in one picture: lens further back under the ground (it sits 2.3 m away) or holes closer together, and gulps timed to pairs in frame."
+  },
+  {
+   "id": "B10",
+   "at": 25.0,
+   "weight": "small",
+   "what": "The storyboard reports the route test as clean; it prints '2 to fix'. Her head touches the right edge (x to 1.00) during her lip-synced 'Here, grow me the other one!', and his pair reaches y 0.65, into the caption band. Fix both, start each window on the word itself, and add the missing ones: her at 'buries', the goggles microbe, the sock hole in beat 18, the hole and him through the loop."
+  },
+  {
+   "id": "B8",
+   "at": 8.1,
+   "weight": "small",
+   "what": "Crow caw planned 8.10-8.50 covers the end of 'gasps' (still loud to 8.40; the real gap is only 8.42-8.55). The double pop at 43.98 covers 'pull'; the real gap is 44.17-44.40. Move the burst and its sound to about 44.18, and let the caw go after 'sandwich' (9.9-10.3) or duck it."
+  },
+  {
+   "id": "T2",
+   "at": 14.6,
+   "weight": "small",
+   "what": "The take most likely says 'so we can find it'; the caption would show 'he'. Recheck that word and make script.txt, words.json and words.js follow the take."
+  },
+  {
+   "at": 21.96,
+   "weight": "small",
+   "what": "'Buries': the lens is still flying 7.5 m/s along the bank and she enters the frame only at about 22.05 s (settled 22.35), so stuffing the pair into the hole is missed; only the stamp is seen. Start the stuffing at about 22.2, or leave the landlady a little earlier. This 7 m in 1.3 s is about three picture widths a second: watch it for strobing in the draft."
+  },
+  {
+   "at": 73.2,
+   "weight": "small",
+   "what": "The last gag starts under the captions: the sock hole is at y 0.65-0.71 (73.2-73.6 s), inside the caption band, and he is half out of frame at 'digs' (72.72). Lower the pitch or lift the hole in the frame so the digging and the pull are seen."
+  },
+  {
+   "at": 36.05,
+   "weight": "small",
+   "what": "Word times are late after some pauses: the voice says 'worms' at about 36.05 (words.json 36.38, same as 'wriggle'), and 'You see' starts by about 53.4-53.6 (both words 53.66). Captions and the worms would come about 0.3 s late."
+  },
+  {
+   "at": 33.7,
+   "weight": "small",
+   "what": "In all under-ground shots the turf edge sits at 23-34% from the top, so the top quarter to third of the picture is open air. The storyboard does not say what is there: cut-off legs, sky, stalks? And 'the microbes fill the picture' is not true at 40 s. Plan that strip (no headless legs, light, leaves)."
+  },
+  {
+   "at": 2.9,
+   "weight": "small",
+   "what": "Between the pair landing (2.56) and the first earth (3.34) nothing is planned and the lens creeps about 0.1 m/s; 'clean' and 'cotton' have no action either. The user has twice called openings static: shake the pair out on 'clean', and start the earth at about 2.9."
+  },
+  {
+   "at": 46.0,
+   "weight": "small",
+   "what": "While she waves the flag he stands half in the picture at the left edge (head centre x -0.13 to -0.09), with nothing planned for him. A sliver of hat and shoulder: move him or the lens so he is in or out."
+  }
+ ],
+ "summary": "A strong, clear plan with a new idea (the ground cut open), a calm height plan and feelings for everyone, but two moments do not work on the route as drawn: the lab-test joke is off screen on its words, and the loop needs him to change place, pose and prop in full view. I judged the voice by speech recognition and level measurements only, not by ear; nothing was rendered."
+}

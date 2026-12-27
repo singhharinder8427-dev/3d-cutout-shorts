@@ -21,7 +21,7 @@ Each belongs to the chat that is making it. Do not open its folder, use its note
 ## The last Shorts: batch english-1, five films made side by side by the Inspector Engine
 All English, 27 Dec 2026, 1080x1920, music and sound effects, cold colours (rule E8), voices recorded by the user. **The user's verdict (27 Dec 2026): "All five videos are finished ... Everything is perfect." FINISHED: change nothing.** Nothing was singled out, so do not read more into it.
 **Later the same day:** too cold, "like they are all shooted in winter season"; keep the natural orange of soil, floors and the like. For the next films (E8, corrected); these five stay as they are.
-Film files are in each film's chat; title and description in each folder's `publish.md`, open small points in `inspection/final.json`. Numbers of the batch: `inspector/MEASURED.md`.
+Film files are in each film's chat; title and description in each folder's `publish.md`, open small points in `inspection/final.json`. Numbers of the batch: `inspector/MEASURED-english.md`.
 | Film | Folder | Length | Place |
 |---|---|---|---|
 | The Town That Stole the Sun | `videos/stolen-sun/` | 75.3 s | Rjukan, Norway: a blue valley, mirrors, a cable car |
@@ -32,7 +32,7 @@ Film files are in each film's chat; title and description in each folder's `publ
 
 - **Still to come from the user:** YouTube numbers, to see whether cold colours and thumbnails bring more views.
 - **What is still soft:** the sound was checked with numbers and speech recognition; the user has not said anything about it by itself.
-- Two earlier films of the same engine, Buried underwear and Duck army, are on their own branches (`inspector/trial-1/...`), not on `main`.
+- Two earlier films of the same engine are here as code too (27 Dec 2026): **Buried underwear** (`videos/buried-underwear/`; "mindblowing details", "the camera is too slow") and **Duck army** (`videos/duck-army/`; "we don't need to change anything, it looks good", camera "not fast enough"). Both finished: change nothing. Their film files are in their chats.
 
 ## The Short before it
 **"Why Elephants Won't Cross This Fence"** (`videos/elephant-fence/`, 26 Dec 2026, English, 73 s, 18 beats, 84 sound effects, no music; topic and title from the user, who asked for very realistic elephants). One camera along two Kenyan farms: hives on a wire, a steel fence that folds, the bees, sunrise and honey.
