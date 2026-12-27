@@ -33,7 +33,7 @@ At each step run `python3 inspector/engine.py stage videos/<slug> <stage> "<note
 5. **draft** Board, then the whole film at `--width 720 --blur off` with the voice (`videos/elephant-fence/render.py` does it in short parts; copy it). `python3 inspector/film_check.py videos/<slug> <draft> --draft`. Look at the sheets yourself first and fix what you see. Gate **picture**.
 6. **render** Full size, same settings, in parts, in the background. Two heavy jobs at once at most: four ran out of memory. Before you end a turn with a render running, set `send_later` 40 minutes ahead so you wake even if it dies.
 7. **sound** `guide/audio.md` and your channel's sound checks. Write `hero.json` (the loud things on screen, each with `from` and `to` in seconds at its loudest). Mix, join, `film_check.py` on the final file. `publish.md`. Gate **final**.
-8. **done** `SendUserFile` the film (and the effects-only file) in this chat, `status: proactive`. Message the parent: done, length, size, and every point the Inspector left open. Stage `done`.
+8. **done** Only when `engine.py stage ... done` accepts it: if it says NOT DONE, that is the truth, not a formality; do what it asks or tell the parent. Film files stay out of git (`git rm --cached` if one slipped in). `SendUserFile` the film (and the effects-only file) in this chat, `status: proactive`. Message the parent: done, length, size, and every point the Inspector left open. Stage `done`.
 
 ## 4. The gates
 At each gate start ONE new agent (Agent tool, general-purpose, not a fork, wait for it) with exactly this prompt and nothing of your own, no defence, no hints:

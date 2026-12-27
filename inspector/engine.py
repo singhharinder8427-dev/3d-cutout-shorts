@@ -32,6 +32,11 @@ def checks(ch, gate):
         for i, t in re.findall(r'^\*\*((?:EN-|HI-)?[A-Z]\d+)\*\* (.+)$', open(f'{HERE}/{f}', encoding='utf-8').read(), re.M):
             if i.split('-')[-1][0] in GATES[gate]: out[i] = t
     return out
+RECHECK = ['P2', 'P3', 'P4', 'P9', 'P10', 'P13', 'P16']      # the picture checks the final inspector answers again when the scene was repaired after the picture gate
+def needed(V, gate):
+    c = checks(channel(V), gate); p = f'{V}/inspection/picture.json'
+    if gate == 'final' and os.path.exists(p) and load(p)['sources'] != sources(V): q = checks(channel(V), 'picture'); c.update({i: q[i] for i in RECHECK})
+    return c
 def sources(V):
     """One hash for everything that decides the picture. A change after the picture gate closes it again."""
     h = hashlib.sha256()
@@ -114,7 +119,7 @@ def stage():
     d = load(p) if os.path.exists(p) else {'history': []}; d.update(stage=s, note=sys.argv[4] if len(sys.argv) > 4 else '', time=now()); d['history'].append([d['time'], s, d['note']]); save(p, d); print(f'{os.path.basename(V)}: {s}')
 
 def items():
-    V, g = video(sys.argv[2]), sys.argv[3]; ch = channel(V); c = checks(ch, g); print(f'{len(c)} checks, channel {ch}, gate {g}. Answer every one.\n'); [print(f'{i}: {t}') for i, t in c.items()]
+    V, g = video(sys.argv[2]), sys.argv[3]; ch = channel(V); c = needed(V, g); print(f'{len(c)} checks, channel {ch}, gate {g}. Answer every one.\n'); [print(f'{i}: {t}') for i, t in c.items()]
     if os.path.exists(f'{V}/inspection/answers.md'): print('\nThe maker answered earlier faults in inspection/answers.md: read it after your own look.')
 
 def film_report(V, film):
@@ -127,7 +132,7 @@ def film_report(V, film):
 film_report.mode = ''
 
 def verdict():
-    V, g, f = video(sys.argv[2]), sys.argv[3], load(sys.argv[4]); sub = os.path.abspath(opt('--subject')); need = checks(channel(V), g); got = f.get('items', {}); bad = []
+    V, g, f = video(sys.argv[2]), sys.argv[3], load(sys.argv[4]); sub = os.path.abspath(opt('--subject')); need = needed(V, g); got = f.get('items', {}); bad = []
     if not os.path.exists(sub): sys.exit(f'no such file: {sub}')
     for i in need:
         a = got.get(i)
@@ -157,7 +162,9 @@ def closed(V, g):
         if miss: out.append(f'{k}: never answered: {", ".join(miss)}')
         if k == g or k == 'picture':      # the script may follow the take, the storyboard the build; the picture may not change once inspected
             if k == g and (not os.path.exists(sub) or sha(sub) != d['subject_sha']): out.append(f'{k}: {d["subject"]} is not the file that was inspected')
-            if k == 'picture' and sources(V) != d['sources']: out.append('picture: the scene changed after the inspection: new draft, new inspection')
+            # small faults are repaired after the picture gate; a passed final inspection of the film made from exactly this scene covers that (trial 1, 27 Dec 2026)
+            fp = f'{V}/inspection/final.json'; seen = g == 'final' and os.path.exists(fp) and load(fp)['passed'] and load(fp).get('sources') == sources(V) and not [i for i in RECHECK if i not in load(fp)['items']]
+            if k == 'picture' and sources(V) != d['sources'] and not seen: out.append('picture: the scene changed after the inspection: new draft and new inspection, or (small repairs only) a final inspection that also answers ' + ', '.join(RECHECK))
     return out
 def gate():
     V, g = video(sys.argv[2]), sys.argv[3]; w = closed(V, g); d = load(f'{V}/inspection/{g}.json') if os.path.exists(f'{V}/inspection/{g}.json') else {}

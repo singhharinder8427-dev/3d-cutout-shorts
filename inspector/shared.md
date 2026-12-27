@@ -60,6 +60,7 @@ Look at the draft's sheets, not only at stills: nearly every film since Iceland 
 **P22** The detail level is at least the channel's best films: textured ground, real sky, plants, worn props. (user, every praise so far names "details")
 **P23** Mouths of quoted people follow the words; nobody else's mouth moves as if speaking. (user, Ghost army)
 **P24** Everything the approved storyboard promised is there, or the change is listed and is not worse.
+**P26** No protected or real emblems by accident: the red cross on white, real logos, real uniforms' badges. (found: Buried underwear, a volunteer's badge from the kit's `cross` pattern)
 **P25** The last picture is held about 0.4 s after the last word, then meets frame 0. (found: Empty crossroads)
 
 ## F: the finished film
