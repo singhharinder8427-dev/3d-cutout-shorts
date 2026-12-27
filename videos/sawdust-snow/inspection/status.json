@@ -34,9 +34,14 @@
    "2026-12-27 08:21 UTC",
    "draft",
    "One-go check passes; picture gate next"
+  ],
+  [
+   "2026-12-27 08:45 UTC",
+   "render",
+   "Full-size render running"
   ]
  ],
- "stage": "draft",
- "note": "One-go check passes; picture gate next",
- "time": "2026-12-27 08:21 UTC"
+ "stage": "render",
+ "note": "Full-size render running",
+ "time": "2026-12-27 08:45 UTC"
 }
