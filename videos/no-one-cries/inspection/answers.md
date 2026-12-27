@@ -56,3 +56,4 @@
 ## Picture, round 3 (passed; small ones repaired before the render)
 - 1.24-1.6: his left hand stays beside his chin, the arm no longer crosses his face. Ring band thicker and brighter. Tear track fainter.
 - Left as it is: the bare wall before midnight is 0.1-0.15 s (the note above said 0.35 s: wrong); the clock, the dark and the thunder tell the hour.
+- 11.6-12.9 (found in the finished film): the toy tyre turned too fast on its rim; it now tips over calmly. Only 6-18 s were rendered again.
