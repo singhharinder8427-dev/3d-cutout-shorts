@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 1,
- "passed": false,
- "time": "2026-12-27 07:04 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 07:10 UTC",
  "subject": "storyboard.md",
- "subject_sha": "88be25f04adeb221b0be274519950e8fcf8f3b1460b40c6316b3076d0a5ac462",
- "sources": "2cb487e6eb34be9416ed28435269ecf5b501fa0a8ee8d95edbfcbb4de7aa14af",
+ "subject_sha": "cfddaaf91b4df05cdfd9954e6787b71cf50c172d52013da3580759dd260a22f5",
+ "sources": "f67996e9d4013a22e68a1d32e765a924fc2601547262294c4b776a11f6b81a7f",
  "items": {
   "T1": [
    "pass",
@@ -36,8 +36,8 @@
    "Frame 0: the cup is in the air at (0.38, 0.84), smash at 0.3; then the pour to 1.1, pointing at 1.2, wagging finger at 2.3, you by 4.0."
   ],
   "B3": [
-   "fail",
-   "16.3 to 17.8 s: neither the cup nor your face is in the picture while the voice says 'कोई चाय पी रहा है'; the planned action on पी (an eye opens, 17.52) is behind the lens. Other lines land."
+   "pass",
+   "Computed the picture every 0.2 s from route.js: the drinking cup is near the middle (x 0.42 to 0.49, 165 to 200 px tall) from 14.8 to 15.8; the lens turns 16.0 to 17.0; at 17.2 cup (0.17, 0.42) and face (0.76, 0.49) are both in, so the eye opening on पी (17.52, face x 0.71) is seen."
   ],
   "B4": [
    "pass",
@@ -68,12 +68,12 @@
    "Ran route_check.mjs: 37.7 m, 4.1 m/s, 230 deg/s, jolt 9, no problems. Its list of sights has no entry between 15.7 and 18.0 s, which is why it missed the hole in B3."
   ],
   "B11": [
-   "fail",
-   "17.07 to 17.93 s 'कोई चाय पी रहा है': the lens sweeps the far wall of the dark room, heading 127 to 285 degrees; no cup, no drinker, no you."
+   "pass",
+   "कोई 17.07, चाय 17.23, पी 17.53: cup and sleeping face are both in frame from 17.1 on. The only dark sweep left, 16.0 to 17.0, runs into 'अँधेरे में' (16.51), which it suits."
   ],
   "B12": [
-   "fail",
-   "No row for the porter's cup that he slurps from in beats 2-3 and holds to his chest at 54-59, nor for the half-filled cup the tea seller holds at 11.2."
+   "pass",
+   "Rows added for the porter's empty hands in beats 1 to 3, her next cup from the counter to the throw, and the tea seller's half-filled cup (11.3 to 13.9, set on the counter). Every held second has a hand or is 'it'."
   ],
   "HI-T1": [
    "pass",
@@ -100,80 +100,47 @@
    "Bed, trunk, calendar, rope line, stove with cooker, lota, bucket, broom listed for the room; gamchha, kulhads, matka and lemon-chillies at the stall."
   ],
   "HI-B6": [
-   "fail",
-   "The sentence is plain and the held picture works: at 48 to 51 s glass (0.35, 0.35), your face (0.65, 0.38) and shards (0.2, 0.75) are all in frame. But the first 'before' is not seen as promised: the cup leaves the frame at 16.0 and next shows at 17.9, already sinking."
+   "pass",
+   "The 'before' now holds for about 1.1 s in the middle of the picture through both spoken sips, then again from 17.1 with cup left and you right, the framing of nights two and three. The held picture at 48 to 51.4 is unchanged. The cup at 17.2 is small (about 80 px tall against 165 at 33.0), but it has just been seen large."
   ],
   "HI-B7": [
-   "fail",
-   "The porter (0.0 s) has a thick handlebar moustache, a head cloth, kurta and dhoti: the same set as Milk packet's finished milkman in cast.js (orange turban, handlebar, kurta, dhoti). The table compares with an old design (brown cap, maroon sweater) that is not in that film."
+   "pass",
+   "The porter is now a broad woman of 35: red porter's shirt, brass badge, bottle-green salwar, head coil, hoops, chin dots. I searched the code and storyboards of seven earlier Hindi films for salwar, hoops, plait and tattoo (a text search, not a look at each drawn face): none has that set, and the milkman likeness is gone. One feature still repeats, see faults."
   ]
  },
  "faults": [
   {
-   "id": "B3",
-   "at": 16.3,
-   "weight": "serious",
-   "what": "First scare: the cup leaves the frame at 16.0 and your face at 16.2; until 17.8 only dark room goes by in the film's fastest turn (230 deg/s). The eye that opens on पी (17.52) cannot be seen. Let the lens reach the 'same picture' (you right, cup left) by about 17.0, or stay with the drinking cup until पी."
+   "id": "HI-B7",
+   "at": 0.5,
+   "weight": "small",
+   "what": "The table says no hair is used again, but The Cradle's Maa also has one long plait over the shoulder with a red tie (the-cradle/cast.js line 35, drawn almost the same way), and the row does not mention it. In beat 1 the porter even tosses it. Give her a rolled bun under the coil or a short crop, and another small gesture."
   },
   {
    "id": "B11",
-   "at": 17.1,
-   "weight": "serious",
-   "what": "Same hole: 'कोई चाय पी रहा है' is said over an empty wall. The words must land on the cup drinking."
-  },
-  {
-   "id": "HI-B6",
-   "at": 15.0,
-   "weight": "serious",
-   "what": "Same hole: the 'before' (cup in the air 15.2 to 18.0) is visible for only about 0.8 s from a moving lens, then again as it sinks. Show night one's second sip in the same framing as nights two and three, so the glass is recognised at once. Add cup and face at 16.5, 17.1, 17.5 to route_check."
-  },
-  {
-   "id": "HI-B7",
-   "at": 0.0,
-   "weight": "serious",
-   "what": "The porter in the very first picture repeats the milkman of Milk packet: handlebar moustache, cloth on the head, kurta and dhoti. The user asked for no old characters. Give him another face, hair and lower garment (the red coolie shirt and brass armband can stay), and check the table against each film's finished cast.js, sister films too."
-  },
-  {
-   "id": "B12",
-   "at": 6.2,
+   "at": 17.5,
    "weight": "small",
-   "what": "Add rows: porter's cup in beats 2-3 (his first one is smashed at 0.3) and at 54-59, joined to the 59-63 row that has him take it from the tray; the tea seller's half-filled cup at 11.2, from where to where."
+   "what": "The third drink of night one is only in the prose: time.js has sip1 (15.23) and sip1b (15.66) but no third event, the sound list has no sip at 17.5, and the props row still says 15.2 to 18.0 instead of 14.8 to 18.2. Add the event on पी, or the cup will hang still there."
   },
   {
-   "at": 57.9,
+   "at": 20.55,
    "weight": "small",
-   "what": "The thing is switched on at 57.9 while its place is already in the frame (its left side from about 57.3), so it would pop in. Have it there before the lens turns, or move it further right."
+   "what": "New in v2: 'you move from bed to window at 20.55 when the bed is out of the picture'. But the window place is in the picture from 20.1 and at x 0.45 by 20.55, so you would pop up in the middle. Give a path in numbers: from outside the right edge, walking in yawning, at the sill by about 21.3."
   },
   {
-   "at": 58.44,
+   "at": 52.8,
    "weight": "small",
-   "what": "The tea seller is out of frame from 58.2, so 'on पीछे his eyes go over your shoulder' is not seen; put the look at 57.9. It also stands beside the counter end (z -0.95), not on the line behind you as he sees you."
+   "what": "New in v2: throwing off the quilt at 52.7 is not seen (your head leaves the frame at 52.4), and bed to door by 53.0 is 2.9 m in 0.25 s, about 12 m/s, passing under 1 m from the lens: a huge blur for two or three frames. Start the getting up at about 52.1 while you are in frame and leave by the right edge, or drop the crossing. The run seen through the window from 53.63 works."
   },
   {
-   "at": 36.0,
+   "at": 57.5,
    "weight": "small",
-   "what": "The row of pens is centred at z -1.15 and the steel glass stands at z -1.06 on the same table: they overlap. Separate them."
+   "what": "Beat 14 has the thing gliding in from 57.5, but the last paragraph still says it is invisible before 57.9, when its middle is already at x 0.98 and its left side at about 0.8. Built from that line it would pop in. Delete the old line and keep it beyond the right edge until it glides."
   },
   {
-   "at": 26.0,
+   "at": 57.5,
    "weight": "small",
-   "what": "You are out of the picture from 25.7 to 27.0, so waving the steam away on भाप is not seen; you return at 27.1. Keep the laugh and nod for 27.3 to 28."
-  },
-  {
-   "at": 20.1,
-   "weight": "small",
-   "what": "Clothes are changed from 20.1, but your face is still at the right edge until about 20.3. Start the change at 20.4."
-  },
-  {
-   "at": 53.6,
-   "weight": "small",
-   "what": "On भागते you are off screen: the bed leaves at 52.4 and the lens is in the window at 53.8. The run over the bridge is not in the picture; give your path in numbers so that you enter from the side running, not appear."
-  },
-  {
-   "at": 18.0,
-   "weight": "small",
-   "what": "You sleep with the window open in January fog. One small reason in the picture (a shutter that does not close, a missing pane) closes the question."
+   "what": "The porter backing away in terror at the thing is never seen: she leaves the left edge at 55.0 and is out until about 63. Leave it out, or let her shrink back at 54.6 to 54.9 while she is in the picture."
   }
  ],
- "summary": "Clear story and a strong held twist picture, but the first scare's words fall on an empty dark wall, and the porter in frame 0 looks like the milkman of Milk packet. The voice was judged by numbers and speech recognition only; I cannot hear it."
+ "summary": "All five sent-back points are repaired: the cup is seen drinking through both sips and is back in frame with your face before 'कोई चाय पी', and the porter is a new person. What remains is small and quick to settle in the text and numbers before the scene is built. This was a repair check by arithmetic and reading; the voice was not judged again and I cannot hear."
 }

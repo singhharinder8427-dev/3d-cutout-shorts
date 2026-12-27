@@ -1,0 +1,146 @@
+{
+ "gate": "plan",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 07:10 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "cfddaaf91b4df05cdfd9954e6787b71cf50c172d52013da3580759dd260a22f5",
+ "sources": "f67996e9d4013a22e68a1d32e765a924fc2601547262294c4b776a11f6b81a7f",
+ "items": {
+  "T1": [
+   "pass",
+   "Speech recognition of the take (out/heard_*.json) carries every script word incl. the last line to 'सबसे कहता हूँ'; 223 timed words equal the script's 223; only spelling differs."
+  ],
+  "T2": [
+   "pass",
+   "I compared the heard text with script.txt line by line: nothing said differs from script or captions."
+  ],
+  "T3": [
+   "pass",
+   "tighten.py only cuts and joins, then sets level; there is no tempo filter. 75.9 s to 63.2 s comes from pauses alone."
+  ],
+  "T4": [
+   "pass",
+   "Measured the level inside all cuts of 0.1 s or more: none contains sound above -38 dB (speech averages -21), so no word is clipped; shorter cuts are skipped by the script."
+  ],
+  "T5": [
+   "pass",
+   "Judged by numbers and recognition: from 52.7 s the read is about a third quicker than before (about 7.2 against 5.8 by the same count), but that is the user's own read, untouched, and the recogniser caught it, with one word split ('कुल्हड़' at 60.0). No further trimming there."
+  ],
+  "B1": [
+   "pass",
+   "Followed the arrows in route.js: stall, platform, over the lane, window, room, out of the same window, platform, stall. One connected curve, first key equals last key."
+  ],
+  "B2": [
+   "pass",
+   "Frame 0: the cup is in the air at (0.38, 0.84), smash at 0.3; then the pour to 1.1, pointing at 1.2, wagging finger at 2.3, you by 4.0."
+  ],
+  "B3": [
+   "pass",
+   "Computed the picture every 0.2 s from route.js: the drinking cup is near the middle (x 0.42 to 0.49, 165 to 200 px tall) from 14.8 to 15.8; the lens turns 16.0 to 17.0; at 17.2 cup (0.17, 0.42) and face (0.76, 0.49) are both in, so the eye opening on पी (17.52, face x 0.71) is seen."
+  ],
+  "B4": [
+   "pass",
+   "Read every beat: you, tea seller, porter (satisfied, later backs away) and sleeper each have a feeling with a cause and an act."
+  ],
+  "B5": [
+   "pass",
+   "Platform tea stall and rented room beside a station are not in the channel's used list; clothes and shoes are listed for each. People are judged in HI-B7."
+  ],
+  "B6": [
+   "pass",
+   "Stall: stove, kettle, cup stacks in straw, jars, marigold, matka. Room: trunk, calendar, Saraswati print, rope line, cooker, bucket. Lane and station wall are furnished too."
+  ],
+  "B7": [
+   "pass",
+   "The 'Every effect finished' list gives contact, reaction and remains for smash, pour, steam, drop, sip and fog; shards stay to the end."
+  ],
+  "B8": [
+   "pass",
+   "Heroes named: sip and smash. The twist sip has a measured quiet of 0.94 s at 49.18; the second smash (41.05) has its gap only at 42.88, after the shards."
+  ],
+  "B9": [
+   "pass",
+   "Lens height is 1.18 m in every key of route.js, no climbs."
+  ],
+  "B10": [
+   "pass",
+   "Ran route_check.mjs: 37.7 m, 4.1 m/s, 230 deg/s, jolt 9, no problems. Its list of sights has no entry between 15.7 and 18.0 s, which is why it missed the hole in B3."
+  ],
+  "B11": [
+   "pass",
+   "कोई 17.07, चाय 17.23, पी 17.53: cup and sleeping face are both in frame from 17.1 on. The only dark sweep left, 16.0 to 17.0, runs into 'अँधेरे में' (16.51), which it suits."
+  ],
+  "B12": [
+   "pass",
+   "Rows added for the porter's empty hands in beats 1 to 3, her next cup from the counter to the throw, and the tea seller's half-filled cup (11.3 to 13.9, set on the counter). Every held second has a hand or is 'it'."
+  ],
+  "HI-T1": [
+   "pass",
+   "Counted about 320 to 365 syllables (depends on silent vowels) in 63.2 s: 5.1 to 5.8 a second with pauses, in the range of the approved films."
+  ],
+  "HI-T2": [
+   "pass",
+   "Measured quiet stretches of 0.25 s or more at 13.8, 14.9, 16.1, 29.8, 33.5, 42.9, 44.3, 47.0, 49.2, 52.4, 54.0, 57.4, 58.9; the story pauses are listed in approved.md."
+  ],
+  "HI-B1": [
+   "pass",
+   "Falling tea, drinking cup, wet lip mark, shadow, shadow with glass, then itself once at 58 to 59.3; you see it before the person each time."
+  ],
+  "HI-B2": [
+   "pass",
+   "The sip is first the uncle upstairs (18.0), then beside the ear (32.6), then your own glass (48.0), one motion and one recording."
+  ],
+  "HI-B3": [
+   "pass",
+   "Chimney steaming under the window at 26.6 and the footbridge explain the excuse and the quick run back. The open winter window is noted under also."
+  ],
+  "HI-B4": [
+   "pass",
+   "Bed, trunk, calendar, rope line, stove with cooker, lota, bucket, broom listed for the room; gamchha, kulhads, matka and lemon-chillies at the stall."
+  ],
+  "HI-B6": [
+   "pass",
+   "The 'before' now holds for about 1.1 s in the middle of the picture through both spoken sips, then again from 17.1 with cup left and you right, the framing of nights two and three. The held picture at 48 to 51.4 is unchanged. The cup at 17.2 is small (about 80 px tall against 165 at 33.0), but it has just been seen large."
+  ],
+  "HI-B7": [
+   "pass",
+   "The porter is now a broad woman of 35: red porter's shirt, brass badge, bottle-green salwar, head coil, hoops, chin dots. I searched the code and storyboards of seven earlier Hindi films for salwar, hoops, plait and tattoo (a text search, not a look at each drawn face): none has that set, and the milkman likeness is gone. One feature still repeats, see faults."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-B7",
+   "at": 0.5,
+   "weight": "small",
+   "what": "The table says no hair is used again, but The Cradle's Maa also has one long plait over the shoulder with a red tie (the-cradle/cast.js line 35, drawn almost the same way), and the row does not mention it. In beat 1 the porter even tosses it. Give her a rolled bun under the coil or a short crop, and another small gesture."
+  },
+  {
+   "id": "B11",
+   "at": 17.5,
+   "weight": "small",
+   "what": "The third drink of night one is only in the prose: time.js has sip1 (15.23) and sip1b (15.66) but no third event, the sound list has no sip at 17.5, and the props row still says 15.2 to 18.0 instead of 14.8 to 18.2. Add the event on पी, or the cup will hang still there."
+  },
+  {
+   "at": 20.55,
+   "weight": "small",
+   "what": "New in v2: 'you move from bed to window at 20.55 when the bed is out of the picture'. But the window place is in the picture from 20.1 and at x 0.45 by 20.55, so you would pop up in the middle. Give a path in numbers: from outside the right edge, walking in yawning, at the sill by about 21.3."
+  },
+  {
+   "at": 52.8,
+   "weight": "small",
+   "what": "New in v2: throwing off the quilt at 52.7 is not seen (your head leaves the frame at 52.4), and bed to door by 53.0 is 2.9 m in 0.25 s, about 12 m/s, passing under 1 m from the lens: a huge blur for two or three frames. Start the getting up at about 52.1 while you are in frame and leave by the right edge, or drop the crossing. The run seen through the window from 53.63 works."
+  },
+  {
+   "at": 57.5,
+   "weight": "small",
+   "what": "Beat 14 has the thing gliding in from 57.5, but the last paragraph still says it is invisible before 57.9, when its middle is already at x 0.98 and its left side at about 0.8. Built from that line it would pop in. Delete the old line and keep it beyond the right edge until it glides."
+  },
+  {
+   "at": 57.5,
+   "weight": "small",
+   "what": "The porter backing away in terror at the thing is never seen: she leaves the left edge at 55.0 and is out until about 63. Leave it out, or let her shrink back at 54.6 to 54.9 while she is in the picture."
+  }
+ ],
+ "summary": "All five sent-back points are repaired: the cup is seen drinking through both sips and is back in frame with your face before 'कोई चाय पी', and the porter is a new person. What remains is small and quick to settle in the text and numbers before the scene is built. This was a repair check by arithmetic and reading; the voice was not judged again and I cannot hear."
+}

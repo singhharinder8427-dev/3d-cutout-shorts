@@ -24,10 +24,10 @@ export function pose(hd, at, fingers, palm, elbow, bend = null) {
 const UP = V(0, 1, 0);
 /** legs.update(hips[2], feet[2], forward): world points; knees bend towards `forward`. A foot is its sole on the ground. */
 export function legs({ r = 0.0054, len = 0.66, color = '#1c1a22', shoe = null } = {}) {
-  const k = SD(color, { roughness: 0.75 }), sk = shoe ? SD(shoe, { roughness: 0.6 }) : k, g = new THREE.Group(), seg = new THREE.CylinderGeometry(r, r, 1, 8), ball = new THREE.SphereGeometry(r * (r > 0.012 ? 1 : 1.25), 12, 10), sh = new THREE.SphereGeometry(1, 16, 10).scale(0.026, 0.021, 0.05).translate(0, 0.018, 0.018);
-  const L = [0, 1].map(() => { const o = { a: M(seg, k), b: M(seg, k), n: M(ball, k), f: M(sh, sk) }; for (const m of Object.values(o)) { m.frustumCulled = false; g.add(m); } return o; }), q = new THREE.Quaternion();
+  const k = SD(color, { roughness: 0.75, emissive: color, emissiveIntensity: r > 0.012 ? 0.16 : 0 }), sk = shoe ? SD(shoe, { roughness: 0.6 }) : k, g = new THREE.Group(), seg = new THREE.CylinderGeometry(r, r, 1, 8), ball = new THREE.SphereGeometry(r * (r > 0.012 ? 1 : 1.25), 12, 10), sh = new THREE.SphereGeometry(1, 16, 10).scale(0.026, 0.021, 0.05).translate(0, 0.018, 0.018);
+  const L = [0, 1].map(() => { const o = { a: M(seg, k), b: M(seg, k), n: M(ball, k), f: M(sh, sk) }; for (const m of Object.values(o)) { m.frustumCulled = false; m.receiveShadow = false; g.add(m); } return o; }), q = new THREE.Quaternion();
   const span = (m, p, t) => { const d = t.clone().sub(p), l = Math.max(1e-4, d.length()); m.position.copy(p).addScaledVector(d, 0.5); m.quaternion.copy(q.setFromUnitVectors(UP, d.divideScalar(l))); m.scale.set(1, l, 1); };
-  g.userData.update = (hips, feet, forward, size = 1, reach = len) => {
+  g.userData.shoe = shoe ? sk : null; g.userData.update = (hips, feet, forward, size = 1, reach = len) => {
     const half = (reach * size) / 2;
     for (let i = 0; i < 2; i++) {
       const h = hips[i], ankle = feet[i].clone().add(V(0, 0.024 * size, 0)), d = ankle.clone().sub(h), dist = Math.min(d.length(), half * 1.998), u = d.normalize(), out = Math.sqrt(Math.max(0, half * half - (dist / 2) ** 2));

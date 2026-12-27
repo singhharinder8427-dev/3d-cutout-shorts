@@ -12,7 +12,7 @@ export const P = {
   chai: [0.1, -1.4], coolie: [-0.86, 0.1], you: [1.02, 0.05], it: [1.62, -0.42], counter: -0.78, shelfCup: [-0.62, 1.2, -1.72],
   wall: 6.0, room: { x0: 6.15, x1: 10.3, z0: -2.2, z1: 1.7, h: 2.75 }, win: { z0: -0.78, z1: 0.68, y0: 0.86, y1: 2.06 }, door: [7.5, 8.3],
   table: { x0: 6.24, x1: 6.88, z0: -1.75, z1: -0.56, y: 0.74 }, bed: { x0: 7.1, x1: 9.1, z0: -1.62, z1: -0.76, y: 0.5 }, head: [7.45, -1.16],
-  sillCup: [6.07, 0.88, -0.6], tableCup: [6.66, 0.74, -0.8], glass: [6.74, 0.74, -0.65], ear: [7.36, 0.94, -0.72], smash: [7.46, 0, -0.42],
+  sillCup: [6.07, 0.88, -0.6], tableCup: [6.66, 0.74, -0.8], glass: [6.4, 0.74, -0.68], ear: [7.5, 0.98, -0.66], smash: [7.46, 0, -0.42],
 };
 // ---------------------------------------------------------------- events
 export const EV = {
@@ -33,3 +33,17 @@ export const day = (T) => sm(EV.dawn, EV.dawn + 1.05, T) * (1 - sm(EV.dusk, EV.d
 export const lamp = (T) => (T > 40 ? 1 - sm(54.6, 55.0, T) : sm(EV.light, EV.light + 0.09, T));
 /** 0 the light belongs to the platform .. 1 to the room */
 export const inside = (T) => sm(15.6, 17.0, T) * (1 - sm(53.8, 55.0, T));
+
+// ---------------------------------------------------------------- the sip: one motion for every vessel that nobody holds
+/** when each vessel leaves its place, when it drinks, when it is back */
+export const AIR = {
+  sill: { up: [14.5, 14.95], sips: [EV.sip1, EV.sip1b, 17.42], down: [17.8, 18.45] },
+  table: { up: [32.0, 32.4], sips: [EV.ear2, 33.04], down: [33.42, 33.76] },
+  glass: { up: [47.5, 47.92], sips: [EV.sip3, EV.sip3b, 49.62, 51.0], down: [52.5, 52.95] },
+  shelf: { up: [60.3, 60.68], sips: [60.84, 61.5], down: [61.85, 62.2] },
+};
+/** { u: 0 at rest .. 1 in the air, tip: 0 upright .. 1 drinking, n: sips finished (0..) } */
+export function sip(a, T) {
+  const u = sm(...a.up, T) * (1 - sm(...a.down, T)); let tip = 0, n = 0; for (const t of a.sips) { tip = Math.max(tip, sm(t - 0.2, t + 0.02, T) * (1 - sm(t + 0.3, t + 0.52, T))); n += sm(t, t + 0.32, T); } return { u, tip, n };
+}
+export const loopT = (T) => (T > 60 ? T - END : T);
