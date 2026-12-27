@@ -74,7 +74,7 @@ export function state(who, T0) {
   const after = (j) => { const u = [0, 0]; for (let i = 0; i < j; i++) { if (i < m.n) u[i % 2] = m.len * (i + 1); else u[m.n % 2] = m.D; } return u; }, A = after(k), B = after(k + 1);
   const spot = (u, f) => { const p = m.at(u), d = dirAt(u), o = (f ? 1 : -1) * 0.07 * m.k; return [p[0] - d[1] * o, 0, p[1] + d[0] * o]; }, e = sm(0.04, 0.96, s);
   const feet = [0, 1].map((f) => { const a = spot(A[f], f); if (A[f] === B[f]) return a; const b = spot(B[f], f); return [lerp(a[0], b[0], e), m.lift * Math.sin(Math.PI * s), lerp(a[2], b[2], e)]; });
-  const u = lerp((A[0] + A[1]) / 2, (B[0] + B[1]) / 2, s), p = m.at(u); return { x: p[0], z: p[1], bob: m.bob * (Math.sin(Math.PI * s) - 0.55) * sm(m.t0, m.t0 + m.tau, T) * (1 - sm(m.t1 - m.tau, m.t1, T)), feet, dir: dirAt(u), run: m.run, phase: k + s };
+  const u = lerp((A[0] + A[1]) / 2, (B[0] + B[1]) / 2, s), p = m.at(u); return { x: p[0], z: p[1], bob: m.bob * (Math.sin(Math.PI * s) - 0.55) * sm(m.t0, m.t0 + m.tau, T) * (1 - sm(m.t1 - m.tau, m.t1, T)), feet, dir: dirAt(u), run: m.run, phase: k + s, env: sm(m.t0, m.t0 + 0.2, T) * (1 - sm(m.t1 - 0.2, m.t1, T)) };
 }
 /** Head centre in the world, sitting or standing: for the camera's checks. */
 export function headOf(who, T) { const s = SIZE[who], q = state(who, T), k = sit(who, T); let x = q.x, z = q.z, y = 0; if (k.c) { const c = CH[k.c]; x = lerp(x, c[0], k.k); z = lerp(z, c[1] + 0.04, k.k); y = lerp(0, SEAT - HIP1 * s, k.k); } if (who === 'you' && T > EV.sit && T < AGAIN) { x -= 0.09 * sm(44.1, 44.8, T); z += 0.18; y += 0.12; } return [x, y + 1.349 * s, z, 0.3325 * s]; }
