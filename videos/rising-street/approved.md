@@ -10,3 +10,4 @@
 - Before he runs (14) he is seen caught: everyone under the shops staring at him.
 - Shot 1 shows the screws turning clearly, so the pickle jar joke lands.
 - If the trimmed take runs over 76 s, cut line 13 or the second half of line 9.
+- Silence in the voice the story needs: 53.7-54.2 s, after "whistle!": the false whistle squeaks and fails there (planned in storyboard.md).
