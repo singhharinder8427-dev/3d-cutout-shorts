@@ -9,16 +9,16 @@ export const path3 = (keys) => (t) => { let i = 1; if (t <= keys[0][0]) return k
 
 // ---------------------------------------------------------------- places (metres; platform, room floor: y 0)
 export const P = {
-  chai: [0.1, -1.4], coolie: [-0.86, 0.1], you: [1.02, 0.05], it: [1.66, -0.95], counter: -0.78, shelfCup: [-0.62, 1.2, -1.72],
+  chai: [0.1, -1.4], coolie: [-0.86, 0.1], you: [1.02, 0.05], it: [1.62, -0.42], counter: -0.78, shelfCup: [-0.62, 1.2, -1.72],
   wall: 6.0, room: { x0: 6.15, x1: 10.3, z0: -2.2, z1: 1.7, h: 2.75 }, win: { z0: -0.78, z1: 0.68, y0: 0.86, y1: 2.06 }, door: [7.5, 8.3],
   table: { x0: 6.24, x1: 6.88, z0: -1.75, z1: -0.56, y: 0.74 }, bed: { x0: 7.1, x1: 9.1, z0: -1.62, z1: -0.76, y: 0.5 }, head: [7.45, -1.16],
-  sillCup: [6.07, 0.88, -0.6], tableCup: [6.66, 0.74, -0.8], glass: [6.7, 0.74, -1.06], ear: [7.36, 0.94, -0.72], smash: [7.46, 0, -0.42],
+  sillCup: [6.07, 0.88, -0.6], tableCup: [6.66, 0.74, -0.8], glass: [6.74, 0.74, -0.65], ear: [7.36, 0.94, -0.72], smash: [7.46, 0, -0.42],
 };
 // ---------------------------------------------------------------- events
 export const EV = {
   crash0: 0.3,                                        // the porter's cup hits the platform (the throw began before frame 0)
   bag: W(17) + 0.12, dip: W(38) + 0.02, yes: W(51),
-  sip1: W(54), sip1b: W(55) + 0.02, dawn: 20.05, wake: W(73) + 0.1,
+  sip1: W(54), sip1b: W(55) + 0.02, dawn: 20.1, wake: W(73) + 0.1,
   take: W(78) - 0.02, hot: W(79) + 0.02, rim: W(83) + 0.05, steam: W(94), back: 26.95,
   pens: W(100) + 0.02, set: W(104) + 0.06, dusk: 29.72,
   penOut: 30.55, ear2: W(118) + 0.05, light: W(121) + 0.32, row: W(128),
@@ -32,4 +32,4 @@ export const day = (T) => sm(EV.dawn, EV.dawn + 1.05, T) * (1 - sm(EV.dusk, EV.d
 /** the bulb in the room: 0 off, 1 on */
 export const lamp = (T) => (T > 40 ? 1 - sm(54.6, 55.0, T) : sm(EV.light, EV.light + 0.09, T));
 /** 0 the light belongs to the platform .. 1 to the room */
-export const inside = (T) => sm(14.7, 16.6, T) * (1 - sm(53.4, 54.9, T));
+export const inside = (T) => sm(15.6, 17.0, T) * (1 - sm(53.8, 55.0, T));
