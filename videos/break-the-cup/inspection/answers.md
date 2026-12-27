@@ -43,3 +43,8 @@
 
 # Answers to the picture inspection, round 2 (all six small points repaired before the render)
 - Hops at 40.2, 44.1 and 52.2 s: the legs come out over the edge of the bed. 29.2-29.7 s: he puts the cup down with one hand, the other hangs beside him. 24.0 s: the drop hangs under the hand and falls to the floor. 22.2 s: the hand stays on the cup. 45.4-45.8 s: the glass is at his lips. 46.2-46.7 s: he leans over to put the glass back and draws the hand in at once; his legs stay in view until the quilt covers them.
+
+# Answers to the film check's LOOKs
+- P4 34.23 s: the bulb is switched on ("बत्ती जलाते हो"). P5: caption words changing, faces changing with the word, fast turns of the lens; 35.20 s his fright face starts on "पेन".
+- S4: the four pauses are kept on purpose (approved.md): the sip in the dark (13.8), after the smash (42.9), the sip from your own glass (49.2), the drink behind you (58.9).
+- HI-F5: `bed_check.py` measures the bed against the voice in every 5 seconds: never more than 15 dB under. It is hushed only just before the first sip and before your own glass. The whisper that brings the thing in at 57.1-58.4 s was raised.
