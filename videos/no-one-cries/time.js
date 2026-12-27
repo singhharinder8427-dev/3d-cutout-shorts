@@ -15,8 +15,8 @@ export const EV = {
   drop: W(163), land: W(163) + 0.26,          // the tear leaves the chin, meets the floor
   still: W(169),                              // the rain stops in the air: "रुक"
   touch: W(177) + 0.32, wipe: W(179),         // the hand reaches the cheek; the thumb wipes: "पोंछता"
-  face: W(184), fall: WE(186) + 0.04,         // his face comes out of the dark: "मैं"; the held rain drops
-  dawn: 50.98, sees: W(190), cup3: W(196), pour3: W(196) + 0.2, takes: W(199) + 0.12,
+  face: W(183) + 0.05, fall: WE(186) + 0.04,         // his face comes out of the dark just before "मैं" and stays; the held rain drops
+  dawn: 50.98, sees: W(190), cup3: W(196), takes: W(198) + 0.1,
   nod: W(206), again: W(215), close: W(221),
 };
 /** day | mem | eve | night | dawn as weights that always add up to 1 */

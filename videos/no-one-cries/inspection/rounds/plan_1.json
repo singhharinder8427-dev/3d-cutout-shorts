@@ -1,0 +1,172 @@
+{
+ "gate": "plan",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-27 07:05 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "528d722e9b43156e2cb0925b0addbb3daa2fbf0a915905b5610f597036b94625",
+ "sources": "ebbc53f15e7bfad879955480ee749adda3c0f4c415d988e295c0acfb279d7116",
+ "items": {
+  "T1": [
+   "pass",
+   "Ran asr_words.py on a copy of vo.wav: 224 of 224 script words matched, the last word इसीलिए included. Three near-misses of the recogniser only (पोंछ/पूँचते, देती/दी, हुए/वे)"
+  ],
+  "T2": [
+   "pass",
+   "words.json is word for word the script and the recogniser found no real difference between take and script"
+  ],
+  "T3": [
+   "pass",
+   "tighten.py only removes pauses, adds 3 dB and a limiter; there is no tempo filter"
+  ],
+  "T4": [
+   "pass",
+   "74.4 s to 62.2 s with 37 cuts, the shortest 0.11 s. Loudest 10 ms inside any cut is -41 dB against speech at -21 dB, so no word is cut; the words round each cut are still recognised"
+  ],
+  "T5": [
+   "pass",
+   "57.4 to 61.8 s: every word of the last line recognised, pauses of 0.25 s after रात and 0.18 s before इसीलिए remain. Judged by numbers, not by ear"
+  ],
+  "B1": [
+   "pass",
+   "Followed all arrows in route.js: yard, veranda, lane, her door, back, our door, room, door, portrait; both doors are crossed inside their frames, no cut. At the window (55.5-57.4) the lens looks through and stays at x 0.92, it does not go to her table as the route line says"
+  ],
+  "B2": [
+   "fail",
+   "0-1.4 s is fine: garland in the elder's hands, landing on मरने. From 1.4 to 3.0 s the lens looks at the door; the seated crowd that should bite lips and look up is outside the picture, so only an elder folding his hands at the left edge is left"
+  ],
+  "B3": [
+   "fail",
+   "Line 1 (रोता नहीं, 2.2-2.8 s) and line 3 (पलटते, 8.9-9.3 s) do not show their action: the seated rows are outside the frame at 0-3 s and only two adults are in frame at the turn. Lines 5, 7-13 have a clear action on the word"
+  ],
+  "B4": [
+   "pass",
+   "Each person has a feeling and an act in the beats (woman 2 checks a dry fingertip at 5.5, old man looks up, mother rocks the child at 11). Whether they are in the picture is judged under B3"
+  ],
+  "B5": [
+   "pass",
+   "Laterite houses in Konkan rain, not in the already-used list; new clothes and hair for all named people. See HI-B7 for one likeness"
+  ],
+  "B6": [
+   "pass",
+   "Room, yard and her kitchen are listed: bed, trunk, radio, pendulum clock, copper pots, coconut scraper, tulsi, fishing net, cycle, stove and tins"
+  ],
+  "B7": [
+   "fail",
+   "Garland, tyre, tea, umbrella and door are finished. Two are not: the held rain falls at 50.95 with the window outside the picture (x 4.9), and the tear is planned to land on the floor at 43.18 although a quilt lies over your knees, at y 0.94 of the picture"
+  ],
+  "B8": [
+   "pass",
+   "Four hero sounds are named with times; measured gaps in vo.wav: 45.50-45.92 s after the rain stops and 50.70-51.07 s for the falling rain"
+  ],
+  "B9": [
+   "pass",
+   "route.js: 1.10 m by day, 1.00 in the memory, 1.10 in the rain, 1.00 all night, 1.10 out; five gentle changes of 10 cm, one height through each scene"
+  ],
+  "B10": [
+   "pass",
+   "Ran route_check.mjs: 36.4 m, 3.1 m/s, 170 deg/s, walls clear, one edge touch at 8.0 s. It does not test the crowd, which is how the empty opening slipped through"
+  ],
+  "B12": [
+   "fail",
+   "51.0-51.9 s: dead Nana is in the middle of the picture and the table has him in the chair from 51.5 with no way out of the frame. Nani holds the tray from 51.3 but is asleep until 51.4. Our door is opened by you at 24.1 while you are in full view taking the umbrella"
+  ],
+  "B11": [
+   "fail",
+   "At 2.2-2.8 s the voice says nobody weeps and the picture is a door and an elder; at 8.9-9.3 s it says everyone turns and two women are seen. The last ten seconds match: neighbour on पड़ोस, stroke on लौट, door on इसीलिए"
+  ],
+  "HI-T1": [
+   "pass",
+   "About 5.5 to 5.9 syllables a second over 61.8 s by my count (368 with every silent vowel counted), at or a little over the target and not sped up"
+  ],
+  "HI-T2": [
+   "pass",
+   "Silence over 0.2 s in vo.wav: 45.50 (0.42), 49.09 (0.20), 50.70 (0.37). All three are scare pauses named at the top of the storyboard; they should also be copied into approved.md"
+  ],
+  "HI-B1": [
+   "pass",
+   "Empty chair 40.8, chair rocking without towel and slippers 46.5, hand 47.1, face 50.1; the viewer sees the chair before you do and the close grey face comes once"
+  ],
+  "HI-B2": [
+   "pass",
+   "The thumb wiping a cheek: loving at 12.9 s, terrible at 48.5 s, with the same sentence. The poured second cup does the same job"
+  ],
+  "HI-B3": [
+   "pass",
+   "Nani asleep in the same picture closes 'whose hand is it': her bed is at the left edge from 47.2 to about 50 s (x 0.08 to 0.01), half cut, so keep her face on the inner side"
+  ],
+  "HI-B4": [
+   "pass",
+   "Bedroll, trunk, quilt, radio, calendar, pegs, clay stove, brass tins; outside cycle, washing line, tulsi. Reads as an Indian village home"
+  ],
+  "HI-B6": [
+   "fail",
+   "Named in one plain sentence, with before and after, and hand plus photograph are held 3.3 s. But it is not 'from the same side': in the memory Nana is on the LEFT (x 0.28) and the child right (0.76), at night you are left (0.29) and he is right (0.69), so the photo of 'exactly that moment' is the mirror image of the pair under it"
+  ],
+  "HI-B7": [
+   "pass",
+   "Compared with cast files of the earlier Hindi films and break-the-cup's table: Nana, Nani, you, neighbour are new. Of the sister films only break-the-cup has a cast on its branch yet. The grey husband has no comparison in the table"
+  ]
+ },
+ "faults": [
+  {
+   "id": "B3",
+   "at": 2.2,
+   "what": "The crowd is never in the opening picture. With the rows where route_check.mjs puts them (x 1.28, z 0.55 and 1.25; men about x -1.2, z 0.9) every seated person is outside the frame or behind the lens from 0 to 3.25 s (woman 2 at x 1.54 at best, men at -0.4 at best). The hook 'nobody cries' has no people in it. The men are then only whipped past at 15.7-16.0 s at 170 deg/s, so the old man, bearded man, girl and man 2 are never really seen. Move rows back to about z -1.2 or start further out, and add the crowd to route_check",
+   "weight": "serious"
+  },
+  {
+   "id": "B2",
+   "at": 1.5,
+   "what": "Same cause: 1.4 to 3.0 s shows only an elder folding his hands and sliding out at the left edge, you and Nani coming in at the right from 2.25 s. Repaired when the crowd is in the picture",
+   "weight": "small"
+  },
+  {
+   "id": "B11",
+   "at": 8.9,
+   "what": "'सब डरकर पलटते हैं' is the first scare and needs a crowd turning. The lens looks right from (-0.62, 0.9): only woman 2 (x 0.18) and the mother (x 0.63) are in frame, the men's row with the bearded man who half rises is behind the lens. The five heads that snap round cannot be seen. Give places to all five inside the frame, and test them",
+   "weight": "serious"
+  },
+  {
+   "id": "B12",
+   "at": 51.0,
+   "what": "Dead Nana has no way out after the scare. His place (0.25, -5.3) stays in the picture without a break from 47 to 53.7 s (x 0.66 at 51.0, 0.54 at 51.5), and the storyboard has him in the chair from 51.5 (chair outside the frame until about 53): he vanishes in full view while the sun comes up. At the same moment Nani must leave her bed at the left edge, fetch a tray at the hearth and kneel at the right by 51.9, and the storyboard says both 'tray in both hands from 51.3' and 'asleep, rises 51.4-51.9'. Plan how he goes (draws back into the dark before the light, or the lens leaves him) and when and from which side she comes",
+   "weight": "serious"
+  },
+  {
+   "id": "HI-B6",
+   "at": 47.6,
+   "what": "The memory and the night are mirrored (Nana left in the memory, right at night), so the photograph cannot be both that moment and the same pose from the same side. Swap Nana and the child in the memory so gesture, photo and night match at a glance. Also, his face is there for only 0.85 s (50.13 to dawn at 50.98): let it stay a full second if the voice gap allows",
+   "weight": "small"
+  },
+  {
+   "id": "B7",
+   "at": 43.18,
+   "what": "The tear's landing is a hero moment but the floor under your chin is at y 0.92-0.94, under the captions and the phone's own buttons, and the quilt over your knees (from 39.4) lies where it should fall. Let it land higher in the picture, for instance on your hand or the quilt, or fold the quilt back",
+   "weight": "small"
+  },
+  {
+   "id": "B7",
+   "at": 50.95,
+   "what": "'All drops fall at once' is only heard: the window is far outside the picture from 46.2 s to the morning. Someone without sound never sees the rain start again. Show its light or shadow on the wall behind you, or accept it as a sound and say so",
+   "weight": "small"
+  },
+  {
+   "id": "B12",
+   "at": 24.1,
+   "what": "The table says you open the house door at 24.1 off screen, but you are in full view at x 0.6 taking the umbrella at 24.2, and the door is partly in the picture until 24.4. time.js keeps it shut until 30 s. Settle one: Nani goes in and opens it, which also says where she is from 24 to 39 s (not written anywhere)",
+   "weight": "small"
+  },
+  {
+   "at": 56.5,
+   "what": "The grey husband (thin, old, black cap, moustache) is close to the landlord of The House Is Full (thin, old, black cap, white moustache), and his 'not like' cell is empty. Give him another head covering or none",
+   "weight": "small"
+  },
+  {
+   "at": 59.4,
+   "what": "Nani is kneeling at 59.3 and at the door by 60.5: getting up and walking 2 m in 1.2 s is a run for a woman of 72 and will look like gliding. Let her start earlier or stand nearer the door",
+   "weight": "small"
+  }
+ ],
+ "summary": "The heart of the film is strong: one gesture, one ring, two cups, and the route itself is smooth and safe by the numbers. It goes back because the frightened crowd is outside the picture in both places where it is the whole point (0-3 s and 9 s), and because dead Nana disappears in full view at 51 s while Nani is asleep and carrying the tray at once. The voice was judged by speech recognition and level measurements only; I cannot hear it."
+}
