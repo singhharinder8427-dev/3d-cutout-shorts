@@ -8,7 +8,7 @@ export const track = (keys) => (t) => { if (t <= keys[0][0]) return keys[0][1]; 
 export const SEAT = { you: [0.75, 0.6], girl: [0.57, -0.34], bride: [0.27, -1.08], groom: [-0.27, -1.1], amma: [-0.58, -0.36], uncle: [-0.75, 0.57] }, BENCH = 0.24;
 export const EV = {
   land: 0.16, sit: 0.95, push: 5.95, plank: 6.9, pull: W(42), ask: W(49), coinOut: W(57), pay: W(58) + 0.2, laugh: W(64), lean: W(74), tap: W(82), all: W(87), wave: W(100), palm: W(107), tip: W(114), side: W(117), rise: W(129), tilt: W(141), out: W(144) + 0.05,
-  shut: W(151), match: 44.1, lit: W(159) - 0.35, tug: W(172), down: W(183), wet: W(188), back: W(199), fog: W(202), ghat: W(212), new: W(217), say: W(221),
+  shut: W(151), match: 44.1, lit: W(159) - 0.35, tug: W(172), down: W(183), wet: W(188), back: W(199), fog: W(202), ghat: W(212), new: W(217), say: W(212),
 };
 /** Where the boatman stands: [time, x, z]; between two entries he walks. He is always behind the lens when the lens looks down the boat. */
 export const BOATMAN = [[0, 0.35, 4.1], [4.1, 0.5, 4.1], [5.6, 0.72, 1.62], [7.1, 0.72, 1.62], [8.8, 0.5, 4.1], [11.9, 0.6, 4.1], [13.75, 0.76, 1.46], [21.0, 0.76, 1.46], [21.6, 0.72, 1.24], [33.15, 0.72, 1.24], [35.1, 0.5, 4.1], [42.1, 0.3, 4.1], [43.5, -0.5, 2.2], [44.65, -0.5, 2.2], [45.75, 0.35, 4.1], [54.6, 0.6, 4.1], [56.5, 0.76, 1.46], [57.9, 0.76, 1.46], [59.7, 0.35, 4.1], [END, 0.35, 4.1]];

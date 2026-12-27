@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 2,
- "passed": false,
- "time": "2026-12-27 07:09 UTC",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-27 07:12 UTC",
  "subject": "storyboard.md",
- "subject_sha": "bfa5e99ab458c837d4f7caabba8d7af59525ebee99817d7c76fd60af47fe4c74",
- "sources": "c59aa3fc2045f1bce636473e788dda18d91e0754667927861f418afaf43b726b",
+ "subject_sha": "b567bf6db0dcfb8f4fddb3fc7846931e869714da22473d9030443bd8725a69c8",
+ "sources": "ef4e7f706778f8c476d62bbd9d992b72c8897913e81f8061e53698d0780ccbcb",
  "items": {
   "T1": [
    "pass",
@@ -68,20 +68,20 @@
    "41.35 s has only the small glass strike; the loudest wave is moved to the kept pause 43.75-44.35, and words.json is empty from 43.74 to 44.37"
   ],
   "B9": [
-   "fail",
-   "measured: 0.96 (35.5), 1.20 (40.5), 1.00 (44.7), 1.24 (46.3), 0.96 (51.5), 1.50 (55.1), 1.00 (57.8): climbs are lower, but the reversals are all still there"
+   "pass",
+   "measured again: only two large height moves are left, 1.02 to 1.50 at 3.1-4.0 s and down to 0.60 at 10.9 s; from 14 to 57 s the lens stays between 0.96 and 1.16 (was 0.96 to 1.50), and the second rise to the faces at 54.4 is gone"
   ],
   "B10": [
    "fail",
-   "ran route_check.mjs: the boatman and the 'feet not seen' test are in and clean, but it still ends with 1 problem: amma 0.33 m at 58.5 s (about 0.2 m from her head, behind the lens)"
+   "ran route_check.mjs: the 58.5 s spot is gone, but it still ends with 1 problem, now lens 0.396 m from amma at 33.3 s (limit 0.40; she is behind the lens, not seen)"
   ],
   "B11": [
-   "fail",
-   "both key pictures now hold: your foot is 151 px at the end of 'सूखे' (3.25) and 160 px through 'गीले' (53.91-54.23). But at 62.4-62.9, 'तुम कहते हो', your speaking face is out of the picture (x 1.66 and more)"
+   "pass",
+   "60.7-61.4 s, 'एक नए आदमी से': your face is whole at x 0.74-0.79, y 0.43-0.45, the new man at x 0.12-0.16; on 'तुम कहते हो' (62.4-62.9) the lens is on his step. 54.8-55.4: your white face passes large at x 0.7-1.0 on the way up from the feet"
   ],
   "B12": [
-   "fail",
-   "pot now stays in Amma's arm and the boatman has a path, but that path has him at the stern (z 4.1) until 12.2 s while the plank row says he pulls it in with both hands at 6.0-7.0"
+   "pass",
+   "5.9-6.6 s: the boatman now stands at (0.72, 1.62), about 0.5 m from the gunwale; hands at z 1.0-1.2 fall at x 0.67-0.89, y 0.56-0.59, inside the picture, so the plank has hands. His walks there and back are 1.5-1.7 m/s and clear of the lens. The separate pole is gone, the oar row matches his path"
   ],
   "HI-B1": [
    "pass",
@@ -110,50 +110,28 @@
  },
  "faults": [
   {
+   "id": "B10",
+   "at": 33.3,
+   "what": "The route test still reports one problem: lens 0.396 m from Amma, limit 0.40, new since the last repair (the spot at 58.5 is fixed). Move the key at 33.2 one or two centimetres away from her; the commit note 'no problems left' is not true of this version",
+   "weight": "small"
+  },
+  {
+   "id": "B11",
+   "at": 60.7,
+   "what": "The storyboard starts your lips at 60.7, but time.js still has EV.say = W(221) = 62.36, when your face is already out of the picture. Built from that number the old fault returns. Set it to W(212) or W(213)",
+   "weight": "small"
+  },
+  {
    "id": "B12",
    "at": 6.0,
-   "what": "New with the repair: the plank has no hands. Beat 3 and the props table say the boatman draws it in with both hands at 6.0-7.0, but BOATMAN in time.js keeps him at (0.47, 4.1), behind the lens, from 0 to 12.2 s. The lens looks straight at that gunwale (z 0.3 to 0.95 at x 0.28-0.85, y 0.54-0.62), so the main action of the line is a plank sliding in by itself. Give him a timed place at the plank and a walk back to the pole, then test it against the lens; or let someone seated there pull it",
-   "weight": "serious"
-  },
-  {
-   "id": "B11",
-   "at": 62.4,
-   "what": "Beat 17 has you begin to speak on 'कहते हो' (62.48-62.90), but your face leaves the picture at 61.5 and the new man at 62.0. Start your lips on 'एक नए आदमी' (from 61.3 at the latest) or keep the face longer",
+   "what": "At 5.6-7.0 the boatman's head and chest are outside the right edge (x 1.4 and more): only his forearms and the plank show. Beat 3 reads as if he were seen. Make the arms large and clearly his (bare, brown), with both hands at z 1.0-1.2, or the plank still looks as if it moves alone",
    "weight": "small"
   },
   {
-   "id": "B11",
-   "at": 0.95,
-   "what": "The storyboard plants both feet at 0.95, but time.js still has EV.sit = 1.75. Built from that number, the first picture is unsettled again until 1.75",
-   "weight": "small"
-  },
-  {
-   "id": "B9",
    "at": 46.3,
-   "what": "Six reversals of 20 to 54 cm between 35.5 and 57.8 s. The rises to the faces take 0.65 s (54.4-55.05) and 0.83 s (3.12-3.95), although the height plan says every move lasts a second or more",
-   "weight": "small"
-  },
-  {
-   "id": "B10",
-   "at": 58.5,
-   "what": "One problem left in the route test: the lens passes about 0.2 m from Amma's head (she is behind it, so not seen). Move it out or the test never ends clean",
-   "weight": "small"
-  },
-  {
-   "at": 40.95,
-   "what": "The bag 'lands on your feet', but the visibility test puts it 24 cm nearer the lens. Built really on the feet, toes can show past it; use the tested place",
-   "weight": "small"
-  },
-  {
-   "at": 33.2,
-   "what": "The boatman, 80, walks back at 2.8 m/s, a run; about 0.15 s of it is in the picture, right after the palm turns over",
-   "weight": "small"
-  },
-  {
-   "at": 56.1,
-   "what": "Still 3.3 m/s and 137 deg/s on 'चुपचाप तुम्हारा', the quietest line (was 4.5 and 175)",
+   "what": "Height still goes 1.14, 0.99, 1.16, 0.96 between 40.5 and 51.5 s, 15 to 20 cm each way, and the rise to the faces at 3.12-3.95 takes 0.83 s. Judge both in motion at the picture gate",
    "weight": "small"
   }
  ],
- "summary": "Every serious fault of round 1 is gone: new girl, feet hidden until the reveal, both ring pictures held through their word, free way past the boatman. Sent back for one new conflict: the boatman's new path leaves the plank at 6 s sliding in without hands. Judged from the plan and its numbers; nothing is drawn yet."
+ "summary": "Repair check of B9 to B12: the serious fault is gone, the boatman now stands at the plank with his hands in the picture, and your face is seen while you speak. Four small points are left, two of them single numbers in route.js and time.js. Judged from the plan and its numbers only; nothing is drawn yet and nothing was listened to."
 }
