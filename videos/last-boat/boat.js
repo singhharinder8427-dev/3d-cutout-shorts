@@ -46,9 +46,9 @@ export function pool(w, mirror) {
     vertexShader: 'uniform mat4 tMat; varying vec3 vP; varying vec4 vM; void main(){ vec4 q = modelMatrix * vec4(position, 1.0); vP = q.xyz; vM = tMat * q; gl_Position = projectionMatrix * viewMatrix * q; }',
     fragmentShader: `uniform sampler2D tM; uniform float mK, dry, creep, uT, lamp, side; uniform vec2 pf; uniform vec4 rings[12]; varying vec3 vP; varying vec4 vM;
 float h(vec2 p){ return fract(sin(dot(p, vec2(41.3, 289.1))) * 43758.5453); } float n(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f); return mix(mix(h(i), h(i + vec2(1, 0)), f.x), mix(h(i + vec2(0, 1)), h(i + vec2(1, 1)), f.x), f.y); }
-void main(){ vec2 g = vP.xz; float ed = 0.09 * (n(g * 5.0) - 0.5) + 0.05 * (n(g * 13.0) - 0.5);
+void main(){ vec2 g = vP.xz; float ed = 0.13 * (n(g * 5.0) - 0.5) + 0.05 * (n(g * 13.0) - 0.5);
   // the pool: an oval that fills the ring of feet; your patch is cut out of it
-  vec2 c = vec2(-0.03 + side * 0.1, -0.12); float r = length((g - c) / vec2(0.66, 0.92)); r = min(r, length((g - vec2(-0.36, 1.12)) / vec2(0.27, 0.95)) ); float inside = smoothstep(1.02, 0.97, r + ed);
+  vec2 c = vec2(-0.03 + side * 0.1, -0.12); float r = length((g - c) / vec2(0.66, 0.92)); r = min(r, length((g - vec2(-0.34 + 0.09 * sin(g.y * 3.7 + 0.6), 0.98)) / vec2(0.2 + 0.05 * sin(g.y * 7.0), 0.86)) ); float inside = smoothstep(1.02, 0.97, r + ed);
   float notch = length((g - pf - vec2(0.06, 0.07)) / vec2(0.3, 0.34)) + ed * 1.3; float cut = smoothstep(1.0, 1.06, notch + creep * 0.2); inside *= mix(1.0, cut, dry); 
   vec2 w = vec2(0.0); for (int i = 0; i < 12; i++) { vec4 q = rings[i]; if (q.z > 1.2 || q.z < 0.0) continue; vec2 v = g - q.xy; float l = length(v), R = 0.02 + q.z * 0.22; w += normalize(v + 1e-4) * cos((l - R) * 160.0) * exp(-pow((l - R) / 0.022, 2.0)) * exp(-q.z * 3.0) * q.w; }
   w += 0.12 * vec2(n(g * 9.0 + uT * 0.35) - 0.5, n(g * 9.0 - uT * 0.3 + 7.0) - 0.5);

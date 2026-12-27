@@ -1,7 +1,7 @@
 <script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/","cutout":"/kit/index.js"}}</script><script type="module">
 import * as THREE from 'three';
-const q = new URLSearchParams(location.search), A = +q.get('a'), B = +q.get('b'), ST = +q.get('s'); const mod = await import('/video/scene.js'); const { star, seen } = await import('/video/motion.js');
-const cv = document.createElement('canvas'); cv.width = 54; cv.height = 96; const sc = await mod.default(cv, { width: 54, height: 96, blur: 'off', present: false, look: 'lit' }), w = sc.world(0).base, s = w.scene, V = (x, y, z) => new THREE.Vector3(x, y, z), ray = new THREE.Raycaster();
+const q = new URLSearchParams(location.search), A = +q.get('a'), B = +q.get('b'), ST = +q.get('s'); const mod = await import('/video/scene.js'); 
+const cv = document.createElement('canvas'); cv.width = 54; cv.height = 96; const sc = await mod.default(cv, { width: 54, height: 96, blur: 'off', present: false, look: 'lit' }), w = sc.world(0), s = w.scene, V = (x, y, z) => new THREE.Vector3(x, y, z), ray = new THREE.Raycaster();
 const alpha = new Map(), al = (c, u, v) => { const im = c.mat.uniforms.map.value.image; let d = alpha.get(im); if (!d) { d = im.getContext('2d').getImageData(0, 0, im.width, im.height); alpha.set(im, d); } return d.data[(Math.floor((1 - v) * (d.height - 1)) * d.width + Math.floor(u * (d.width - 1))) * 4 + 3]; };
 const cards = new Set(w.cards.map((c) => c.group)), inCard = (o) => { for (let p = o; p; p = p.parent) if (cards.has(p)) return true; return false; }, vis = (o) => { for (let p = o; p; p = p.parent) if (!p.visible) return false; return true; };
 const box = new THREE.Box3(), cb = new THREE.Box3(), out = {};
