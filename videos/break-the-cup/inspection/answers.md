@@ -40,3 +40,6 @@
 - 14.20 s: you and the cup used to pop into the window inside the picture; that switch now happens at 14.02 s, before the window is in the picture.
 - The full one-go was run again with the corrected tool: all 15 beats pass the numbers.
 - 13.95 s and 30.57 s: a hand set off for the bed a few frames before its owner, so a long arm crossed the picture; the hand now changes place with him. Every arm was measured on every frame (`stuck.mjs ... arms=0.72`): none is longer than its reach.
+
+# Answers to the picture inspection, round 2 (all six small points repaired before the render)
+- Hops at 40.2, 44.1 and 52.2 s: the legs come out over the edge of the bed. 29.2-29.7 s: he puts the cup down with one hand, the other hangs beside him. 24.0 s: the drop hangs under the hand and falls to the floor. 22.2 s: the hand stays on the cup. 45.4-45.8 s: the glass is at his lips. 46.2-46.7 s: he leans over to put the glass back and draws the hand in at once; his legs stay in view until the quilt covers them.
