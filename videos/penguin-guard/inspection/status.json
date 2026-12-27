@@ -34,9 +34,14 @@
    "2026-12-27 07:44 UTC",
    "build",
    "plan gate passed in round 4 (extra round allowed by the user)"
+  ],
+  [
+   "2026-12-27 08:25 UTC",
+   "draft",
+   "one-go check passes; picture gate next"
   ]
  ],
- "stage": "build",
- "note": "plan gate passed in round 4 (extra round allowed by the user)",
- "time": "2026-12-27 07:44 UTC"
+ "stage": "draft",
+ "note": "one-go check passes; picture gate next",
+ "time": "2026-12-27 08:25 UTC"
 }
