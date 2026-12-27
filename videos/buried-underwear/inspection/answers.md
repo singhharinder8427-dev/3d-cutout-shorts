@@ -36,3 +36,6 @@ Left open: the neighbor's walk to the tractor happens outside the frame (26.9-28
 4. Her pair rises out of the hole before it moves back, so no edge of the hole cuts it.
 5. `publish.md`: the sentence about sources.md is gone.
 Left open: at 56.3-57.6 s the captions lie on the white pairs; they keep their black outline and stay readable.
+
+## Picture gate, round 3 (needed because the scene changed after round 2)
+`out/draft.mp4` is the current full render scaled to 720 wide with the bare voice; no film file has changed since that render. Changed since round 2: the five fixes listed under round 2, the back-row volunteers' pairs, and the fixes under "Final gate, round 1".

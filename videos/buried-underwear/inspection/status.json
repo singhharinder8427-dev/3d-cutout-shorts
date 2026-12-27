@@ -44,9 +44,14 @@
    "2026-12-26 23:31 UTC",
    "render",
    "picture gate passed"
+  ],
+  [
+   "2026-12-27 01:44 UTC",
+   "done",
+   "all gates passed, 76.1 s, 88 MB"
   ]
  ],
- "stage": "render",
- "note": "picture gate passed",
- "time": "2026-12-26 23:31 UTC"
+ "stage": "done",
+ "note": "all gates passed, 76.1 s, 88 MB",
+ "time": "2026-12-27 01:44 UTC"
 }

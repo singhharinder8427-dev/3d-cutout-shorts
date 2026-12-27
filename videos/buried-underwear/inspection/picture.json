@@ -1,51 +1,51 @@
 {
  "gate": "picture",
- "round": 2,
+ "round": 3,
  "passed": true,
- "time": "2026-12-26 23:28 UTC",
+ "time": "2026-12-27 01:44 UTC",
  "subject": "out/draft.mp4",
- "subject_sha": "8f328fcec6e2a4dd81f077eac902904c1d69bea876337485e7cd4c1f530f7779",
- "sources": "9afd745750541b25f4de8de8084806fa1a7ab756db5b940bce1a3cd82258aeaf",
+ "subject_sha": "178aad64656a91c2f5462d61b3a13739db6918d128211670cca44c3565a12daf",
+ "sources": "f31bf619f0f569a7e74422789b3a8b2c62d830dde8a820282768fdc83a296cfc",
  "items": {
   "P1": [
    "pass",
-   "Ran qa.mjs myself with --beats 1..18: all 18 PASS (largest float 0.07 m, beat 12); qa.mjs camera: 7 of 7 PASS. With --all the tool finds no beats in this scene.js and only prints 'every beat is locked': use --beats."
+   "Ran qa.mjs myself with --beats 1..18 at step 0.1: 18 of 18 PASS (largest float 0.07 m, beat 12); qa.mjs camera: 7 of 7 PASS. A plain or --all run finds no beats in this scene.js and prints 'every beat is locked' without measuring any; there is no lock file."
   ],
   "P2": [
    "pass",
-   "Trembling 0.07 deg, hardest change 20 m/s2 at 67.8 s, 1.2 stops per 10 s; the held pictures at 8-12, 45-48 and 69-71 s glide without bobbing."
+   "Trembling 0.07 deg, hardest change 20 m/s2 at 67.8 s, 1.2 stops per 10 s; film_check 0.14 px. Strips of 8.5-10.1, 45.5-48 and 68.3-71.7 s glide with no bob."
   ],
   "P3": [
    "pass",
-   "Full-size frames at 7.5, 14.75, 20.6, 34.2, 41.4, 47.3, 49.5, 56.6, 69.4, 73.9 s: faces and hero things sharp. The draft has no motion blur, so smear must be looked at again in the final."
+   "Full-size crops at 9.6, 10.4, 24.8, 33.8, 46.5, 52.5-53.2, 65.0 s and frames in the fast moves (12.6, 16.2, 67.8 s): faces and hero things sharp, no smear; film_check finds no sudden soft frame."
   ],
   "P4": [
    "pass",
-   "Stepped through the old pops: flag stands in the basket until his hand takes it at 14.3 s; sock hangs on her shirt from the kneel and leaves with her hand at 22.9-23.3 s; her pair leaves with her hand on it at 70.8 s; worms sink away 41.2-43 s. film_check: no one-frame jumps."
+   "Opened all 15 joins; every frame at 22.2-22.7 (her hole closes over about 12 frames), 26.6-27.4 and 27.4-27.9 s (sock hole fills over 4). The 60.87 s flag from film_check is only the fast pan: nothing appears."
   ],
   "P5": [
    "pass",
-   "Gold light glides in at 41-42 s and out at 52.9-54 s; dusk, stars and sunrise at 62.0-63.4 s move in small steps, the step's shadow turns smoothly."
+   "Gold in at 41-42 s, out at 52.9-54 s, dusk to sunrise 62.0-63.4 s stepped at 0.1 s: all glide, the doorstep's shadow turns smoothly."
   ],
   "P6": [
    "fail",
-   "Standing feet are planted (7-12, 24-26, 45-53, 69-72 s) and nobody glides, but the neighbor stands at the edge at 26.9 s and is about 3 m back beside the tractor when she returns at 28.3 s."
+   "Visible feet are planted (24-26, 45-53, 69-72 s), nobody glides. But the neighbor is at the front edge at 26.9 s and well back beside the tractor when she returns at 28.1 s; no step is ever seen."
   ],
   "P7": [
    "pass",
-   "Nobody walks away in this film; all people stand or kneel facing the lens. The crow is seen from behind as it flies off at 9.2 and 75.2 s."
+   "Nobody walks away in this film. The crow is seen from behind as it leaves at 9.2 and 75.1 s."
   ],
   "P8": [
    "pass",
-   "Crow at 8.8-10.3, 14.75, 33.0, 68.0 and 74.6-75.4 s: feathered wings, two legs apart, grips the post; worms at 36-40 s have rings and saddle, no faces."
+   "Crow at 8.9-9.2, 10.4, 24.8, 75.0 s: feathered wings, two separate legs, grips the post; no walking. Worms at 36.9 and 39.7 s have rings and saddle."
   ],
   "P9": [
    "pass",
-   "Crops of hands on the pair (22.2 s), flag (14.4 s), key (52.4-53.3 s), cuff (73.9 s), ring (50.2 s): black line arms joined to the shoulder, hand on the thing."
+   "Crops: pair 22.2 s, sock 23.2 s, flag 14.3 s, key 52.5-53.2 s, cuff 73.2 s, five volunteers 55.3-56.7 s: black line arms joined to the shoulder, round hands on the thing."
   ],
   "P10": [
-   "fail",
-   "Flag, sock, her pair, key and cuff all move with a hand on them, but the sock's hole opens by itself at 26.9 s while both his hands hold the sock beside it."
+   "pass",
+   "Hand on it as it moves: flag 14.3 s, sock 23.2-23.35 s, sock off the hat 26.7 s, her pair 70.2-70.8 s, cuff until the crow has it 75.0 s, next pair out of the basket 75.3-75.7 s. The sock's hole is already dug when it comes into view at 26.6 s."
   ],
   "P11": [
    "na",
@@ -53,107 +53,112 @@
   ],
   "P12": [
    "pass",
-   "Nobody lies or falls; her lean while laughing at 12.0-12.4 s and the kneeling at 26.8-27.0 s keep their volume."
+   "Nobody lies or falls. Her laughing lean at 12.0-12.4 s and the kneeling at 26.8-27.1 s keep their volume."
   ],
   "P13": [
-   "pass",
-   "Faces whole and above the captions: 2.5 happy, 6.0 amazed, 9.7 angry, 14.3 deadpan, 20.3 in love, 44.0 straining, 47.3 sad beside cheering, 50.2 puzzled beside delighted, 69 worried. Crow's wing crosses her mouth for about 0.1 s at 9.1 s; key now stays below the chin."
+   "fail",
+   "Main faces are whole and read: 2.5 happy, 6.0 amazed, 9.7 angry, 14.3 deadpan, 20.1 in love, 44.0 straining, 47.3 sad beside cheering, 49.9 puzzled beside delighted, 69 worried. But at 55.8-56.4 s a leafy branch covers the mouth and chin of the curly-haired man at the left end of the back row."
   ],
   "P14": [
    "pass",
-   "Shadows start at the feet and fall the same way at 7.5, 28.7 and 53.5 s; shade under the ground is dark brown, faces stay light."
+   "Shadows start at the feet and fall the same way at 7.7, 28.7, 53.5 and 68.8 s; shade under ground is dark brown, faces stay light."
   ],
   "P15": [
    "pass",
-   "Earth burst at 44.3 s: contact, dust and clods at 44.5, crumbs falling past the hole at 45.0, hole stays open to 72 s. Lettuce falls and lies on the ground at 10.8 s. Steam fades 62.0-62.4 s."
+   "Pull: contact 44.2 s, dust and clods 44.5 s, clods falling and dust thinning 45.0-45.5 s, hole still open at 72 s. Lettuce falls 9.2-9.5 s. Steam gone by 62.4 s."
   ],
   "P16": [
    "pass",
-   "Lens stays over the brook the whole film; fence post passed at 35.2-35.6 and 64.7 s in front of it, not through it. Nearest surface 1.56 m in qa."
+   "Lens stays over the brook; the fence post at 35.2-35.6 and 64.6-65.5 s passes in front, not through. Nearest surface 1.56 m."
   ],
   "P17": [
    "pass",
-   "FOR RENT / best field: right spelling, inside its edges, whole and nearly still 17.0-18.3 s. The Swiss flag is right."
+   "FOR RENT / best field at 17.0-18.3 s: spelled right, inside its edges, whole and nearly still for over a second."
   ],
   "P18": [
    "pass",
-   "Crow is gone from behind the landlady at 41-54 s; washing line and tractor read as what they are; nothing looks like a headless person."
+   "Washing line, tractor and houses read as what they are at 13, 30, 49 s; the crow is away while the landlady stands there; nothing looks like a headless person."
   ],
   "P19": [
    "pass",
-   "Fastest camera turn 31 deg/s at 12.7 s; the sock's spin at 23.4-24.7 s is a thrown thing; pushes last longer than 0.3 s."
+   "Fastest camera turn 31 deg/s at 12.7 s; fast moves at 16.0-16.7, 21.0-21.8 and 67.6-68.3 s last longer than 0.3 s."
   ],
   "P20": [
    "pass",
-   "Her ground is closed at 7-12.5 s; holes in the cotton first show at 39.6-40.0 s with 'start eating'; key lands in his hand at 52.4-52.6 s with the word."
+   "Her ground is closed at 7-12.5 s; first real holes in the cotton at 39.7-40.3 s with 'start eating'; key in his hand at 52.5 s on 'key'; the cuff comes up at 72.9 s on 'up'."
   ],
   "P21": [
    "pass",
-   "Between hers and his (35.0-35.5 s) and at 61.0-61.3 s the cracked wall is large, but her face, houses or the door are always in the picture."
+   "The cracked wall is large at 61.0-61.3 and 64.0-64.2 s, about 0.3 s each, but sky, house, tractor and the door or hole are in the picture."
   ],
   "P22": [
    "pass",
-   "Cracked clods, roots, fungus threads, clover heads with bees, flower boxes, straw hat weave, worn dirt on her pair: at the level of the channel's best."
+   "Cracked clods, roots, fungus threads, clover heads with bees, flower boxes, straw weave, stained cotton: crops at 33.8, 39.7, 66.7 s are at the channel's level."
   ],
   "P23": [
    "pass",
-   "Neighbor's mouth opens and closes at 10.4-12.0 s and 25.0-26.3 s; farmer and landlady keep still smiles or an o while the narrator speaks."
+   "Every frame of 10.2-12.2 and 24.9-26.9 s: her mouth opens on the syllables and shuts in the gaps. Farmer and landlady hold still faces under the narrator. Same open/closed method as Elephant fence and Cherry helicopter."
   ],
   "P24": [
    "fail",
-   "Two changes are listed (no leaning on the rail, no scarf fan). Not there and not listed: the hammer (17-18 s she only touches the sign), his eye looking through the ring (49-51 s); the brow wipe named in answers.md cannot be seen at 29-31 s, she has her hands on her hips."
+   "Listed changes are fine. Not there and not listed: she hammers no nail (17-18 s she only touches the sign); he is out of frame at 45.3-47.6 s, though plan and answers.md say he tugs at his band at the left edge. The eye through the ring is listed as left open."
   ],
   "P25": [
    "pass",
-   "Last word ends 74.48 s, cuff held up until the crow takes it at about 75.0 s; 76.1 s against frame 0: difference 2, same pose and place."
+   "Last word ends 74.48 s, cuff held until the crow has it at 75.0 s; frame 76.07 against 0.00: difference 2, same pose and place."
   ],
   "EN-P1": [
    "pass",
-   "Farmer, neighbor, landlady and five volunteers have light, different skin at 41.4 and 56.6 s; the man in the red cardigan is a warm tan, not brown-grey."
+   "Farmer, neighbor, landlady and the five volunteers have light, different skins at 24.8, 47.3, 55.3 s; the man in the red cardigan is a warm tan."
   ],
   "EN-P2": [
    "pass",
-   "Angry faces at 9.7 and 44.0 s have black eyes and a flush, no red glow."
+   "Anger at 9.7 and 44.0 s is black eyes, brows and a flushed face; no red eyes."
   ],
   "EN-P3": [
    "pass",
-   "All camera numbers inside calm/english.json: jolt 20 of 200, trembling 0.07 of 0.55, stops 1.2 of 3, turn 31 of 220."
+   "Film's calm.json equals english.json; 1.1 height changes and 1.2 stops per 10 s, 20 of 200 m/s2, 31 of 220 deg/s: nothing over."
   ]
  },
  "faults": [
   {
    "id": "P6",
-   "at": 28.3,
-   "what": "The neighbor stands at the edge of her field at 26.9 s and is about 3 m further back beside the tractor at 28.3 s; the walk happens outside the frame in 1.4 s.",
+   "at": 27.5,
+   "what": "The neighbor gets from the front edge back to the tractor in about 1.2 s outside the frame, with no step seen",
    "weight": "small"
   },
   {
-   "id": "P10",
-   "at": 26.9,
-   "what": "The sock's hole opens by itself while both his hands hold the sock; nobody digs.",
+   "id": "P13",
+   "at": 56.0,
+   "what": "A leafy branch covers mouth and chin of the man at the left end of the back row for about 0.6 s",
    "weight": "small"
   },
   {
    "id": "P24",
-   "at": 17.5,
-   "what": "The landlady does not hammer, she only touches the sign; the brow wipe at 29-31 s and his eye through the ring at 49-51 s are not to be seen. Missing sound partner if hammer taps are in the mix: check audio.json.",
+   "at": 46.5,
+   "what": "The farmer tugging at his band is not in the picture at 45.3-47.6 s, although answers.md says he is; the hammer at 17 s is missing and not listed",
    "weight": "small"
   },
   {
-   "at": 35.5,
-   "what": "The right-hand worm lies across the grass and clover above the ground before it goes down into the soil (35.3-36.0 s); it looks pasted on.",
+   "at": 46.5,
+   "what": "The landlady's 'grey powder' looks like a pale knotted cord hanging still beside the fence; the hint that her soil is dead cannot be read. Her sad face carries it",
    "weight": "small"
   },
   {
-   "at": 66.5,
-   "what": "The microbes that feed the carrot have straight, grim mouths; this is the happy moment, they should smile.",
+   "at": 64.2,
+   "what": "A straight dark line runs through the dead soil below her hole, the lower edge of the patch",
    "weight": "small"
   },
   {
-   "at": 56.6,
-   "what": "Volunteers in the back rows have the white pair stuck on chest or hips, so some seem to wear it instead of holding it.",
+   "at": 11.1,
+   "what": "Lip sync swaps the whole face: brows and eyes flip with the mouth, in single frames at 11.0-11.2 s. Accepted in earlier films, a little nervous here",
+   "weight": "small"
+  },
+  {
+   "at": 57.0,
+   "what": "Captions lie on the white pairs at 56.3-57.6 s; the black outline keeps them readable",
    "weight": "small"
   }
  ],
- "summary": "The three serious faults of round 1 (flag, sock, her thrown pair) are gone, stepped through frame by frame, and nothing new breaks the spell: calm camera, clear feelings, rich ground, clean loop. Six small faults remain; I cannot hear, so sound was not judged beyond film_check's numbers."
+ "summary": "No serious fault: every sheet opened, all 18 beats and the camera measured again, joins and hand contacts stepped through; seven small things remain. I judged the picture only: I cannot hear, and this file carries the bare voice, which film_check puts at +0 ms against the take."
 }
