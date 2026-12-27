@@ -8,3 +8,4 @@
 
 - **Voice (27 Dec 2026):** the user's take, 86.0 s, passed on by the parent chat: it approves the script. Pauses shortened, no speed-up (`cut_take.py`). At 76.7 s it was still over 76 s, so one whole line was left out, as the user chose every time before: "So the town gives the dog just four weeks." The story does not need it. Film voice: 73.5 s.
 - **Reference:** Frozen fruit (E7) for energy; nothing copied from it.
+- 27 Dec 2026: after three plan rounds the user answered "Run fourth plan check" in this chat: one more plan inspection allowed.
