@@ -42,7 +42,7 @@ Now `calm/english.json` is the edge of Cherry helicopter, Cow magnets and Fish p
 | Elephant fence | 1.6 | 13.9 | 18 | 28% |
 | **Buried underwear, "too slow"** | 0.9 | 3.5 | 11 | 61% |
 
-Limits: at least 2.6, 9.5 and 20; at most 45% nearly still. Frozen fruit itself breaks the height rule (6.8 turns per 10 s): take its pace, not its bobbing.
+Limits: at least 3.0, 11.5 and 28; at most 40% nearly still (raised 27 Dec 2026: the user called Duck army's camera smooth but not fast enough). Frozen fruit itself breaks the height rule (6.8 turns per 10 s): take its pace, not its bobbing.
 
 ## Hindi (Small Tales)
 | Film | The user | Length s | Words a min | Syll. a s | Longest silence s | Height | Tilt | Wobbles | Jolt | Tremble | Stops | Turn |

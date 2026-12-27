@@ -5,7 +5,7 @@ Calm limits only say how fast is too fast. This says how slow is too slow. Reads
 import json, os, sys
 import numpy as np
 REF = dict(travel=3.29, turn=12.1, moves=37, still=37)      # videos/frozen-fruit
-LIM = dict(travel=2.6, turn=9.5, moves=20, still=45)        # at least, at least, at least, at most
+LIM = dict(travel=3.0, turn=11.5, moves=28, still=40)       # at least, at least, at least, at most. Raised 27 Dec 2026: Duck army (2.8, 11.1, 20, 31%) was "good" and "smooth" but "not fast enough"
 V = sys.argv[1] if len(sys.argv) > 1 else sys.exit(__doc__); f = f'{V}/out/camera_path.json'
 if os.path.exists(f'{V}/lang.txt') and open(f'{V}/lang.txt').read().strip() == 'hi': sys.exit(print('Hindi film: this rule is for the English channel only') or 0)
 if not os.path.exists(f): sys.exit(f'{f} is missing: run tools/qa.mjs camera first')

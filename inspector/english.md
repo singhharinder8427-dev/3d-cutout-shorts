@@ -44,6 +44,7 @@ Not read, because other chats were still making them: Avalanche cannon, Chicken 
 | Fish plane | "Great perfect", colours, the lake, flowers in the grass, camera | Found: lake changing colour in one frame, focus jumps in four pans | EN-B1 P3 |
 | Elephant fence | First draft: "not good, too much jitter and shakes, abnormal blurs". Board: legs "odd and crossed". Skin "too much of brown". Final: "Perfect" | The user stopped it although every test had passed | P2 P3 P8 EN-P1 |
 | Buried underwear (27 Dec, first film of this engine) | "Daang mindblowing details in one frame", "but one thing the camera is too slow" | **User: camera too slow.** The gates only had upper limits, so all inspectors praised it as "calm". Found: soil through the clean cloth in the hook, seen only at the final gate | EN-B3 EN-P4 |
+| Duck army (27 Dec) | "Better than this farmer film", camera "good" and "smooth" "but not fast enough", "we don't need to change anything, it looks good" | **User: camera still not fast enough.** The user accepted it with two faults the Inspector called serious: a cap flying without a hand (25.6 s), a newspaper gone in one frame (12.2 s) | EN-P4, limits raised |
 
 **Keep, because the user praised it again and again:** details (9 films), camera movement (6), colours and land (2), acting and expressions (1), storyboard (1).
 

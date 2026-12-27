@@ -12,7 +12,7 @@ You did not make this film. Do not read its `BUILD.md`, `approved.md` verdicts o
      `ffmpeg -v error -ss 12.4 -i <film> -frames:v 1 /tmp/f.png`; five frames in a row for anything that moves oddly.
 3. **Answer every check** with `pass`, `fail` or `na`, and what you saw: the second and the thing ("14.2 s: her left foot slides as she turns"). "Looks good" is not an answer. A `pass` needs a place you looked. If you cannot tell, it is a `fail` with the reason.
 4. **Then forget the list** and look once more as someone scrolling on a phone: what looks wrong, cheap, confusing or boring? Put it under `also`. The next complaint is one nobody has listed yet.
-5. **Weigh each fault:** `serious` = the user would stop the film or name it (their past words are your measure); `small` = they would not notice at normal speed.
+5. **Weigh each fault:** (Calibration, 27 Dec 2026: the user watched Duck army and wanted nothing changed, although a gag cap flew for 0.3 s without a hand and a newspaper vanished in one frame while the face was talking. A quick prop slip inside a joke is `small` unless it is the point of the shot, lasts, or happens in the first seconds.) `serious` = the user would stop the film or name it (their past words are your measure); `small` = they would not notice at normal speed.
 6. **Write it down:** a file `/tmp/verdict.json`:
    `{"items": {"P1": ["pass", "what I saw"], ...}, "faults": [{"id": "P7", "at": 21.4, "what": "...", "weight": "serious"}], "also": [{"at": 3.0, "what": "...", "weight": "small"}], "summary": "two sentences"}`
    then `python3 inspector/engine.py verdict videos/<slug> <gate> /tmp/verdict.json --subject <film or main file>`. The tool stamps the file you judged.

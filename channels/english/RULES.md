@@ -32,5 +32,6 @@ Unused ideas for both are in `NOTES.md` in this folder.
 "The camera is too slow ... for english videos the perfect reference video is the farmer who freezes his own food, that video got 40K views, it is the perfect reference video, next time use that video for everything." (`videos/frozen-fruit/`, "Why Farmers Freeze Their Own Fruit".)
 - Before a storyboard and again before the build, read its `script.txt`, `storyboard.md`, `schedule.js` and `scene.js`, and match its energy: camera, rhythm, length, humour, light that changes through the story, music and effects.
 - **The camera is lively.** Measured there: 3.3 m a second of travel, 12 degrees a second of turning, 37 clear moves a minute. Buried underwear had 0.9, 3.5 and 11, the slowest of all English films.
+- Duck army, second film (user, 27 Dec 2026): "camera movements are also good, but not fast enough. They are smooth." It had 2.8, 11 and 20. So: that smoothness, with Frozen fruit's speed and number of moves.
 - Lively is not shaky: no bobbing (Standing Order 27), no jitter, no added shakes, no focus jumps. Bigger and more frequent smooth moves, not faster trembling.
 - Its place, people and jokes are not copied (Standing Order 25).
