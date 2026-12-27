@@ -8,3 +8,8 @@
 - The opening shows a railway platform at a glance (name board, standing train). Home, and the cup in the window, must be clear before the first slurp; that slurp's sound may start under the end of line 3.
 - Line 7: the kitchen pipe steams under the window at that moment. Line 12: act out the relief (listen, long breath, sweep, drink).
 - Ending: the tea seller's hollow face, the level falling in his cup and something behind you carry the fear.
+- 27 Dec 2026: voice take received (parent commit 8034f43); it approves the script.
+
+## The user's words for all five films (27 Dec 2026, given with the voice takes)
+> "whenever we are performing something horror ... like in the video where the mother is calling his son and the son is already sitting beside the mother eating his food, and the same son is on video call with her, this connection should be felt simply. Even a normal person can feel what we want to amplify there, and we need to make new characters. Don't reuse the same old characters. Use Indian attires, Indian culture based around it. I need this."
+Our connection: a sip from a cup nobody holds, then the very same sip from your own glass.
