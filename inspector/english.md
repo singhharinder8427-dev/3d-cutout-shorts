@@ -11,17 +11,17 @@ Not read, because other chats were still making them: Avalanche cannon, Chicken 
 **EN-S5** Title: "Why ___", "How ___" or "The ___ That/Who ___", 4-8 plain words, not giving the answer away.
 **EN-T1** Pauses about 0.2 s between sentences and 0.1 s inside, "like the Frozen fruit Short". Longest silence in the finished takes: 0.15 to 0.42 s. (user, Elephant fence)
 **EN-B1** Outdoor scenes are colourful: thick grass with small flowers in two or three colours, light that changes with the story, water with reflections and a natural shore. (user, E6, Fish plane)
-**EN-B4** The storyboard has a colour line for every beat, and the film's base is cold: blue, teal, cool green, silver, white. Each warm thing is named, small, and there for a reason. No orange dusk, no golden field as the look. (user, E8)
-**EN-B5** The thumbnail frame is planned: which second, one big subject, cold. (user, E8)
+**EN-B4** The storyboard names, for every beat, the season, the light and the natural colour of the ground and the main things. No orange tint over the picture, and no blue one either: soil is brown, wood is wood, summer looks like summer. Blue all through only for a story really set in snow, night or storm. (user, E8 as corrected: "like they are all shooted in winter season")
+**EN-B5** The thumbnail frame is planned: which second, one big subject, a little toward cold, natural colours. (user, E8)
 **EN-B2** No mascot, no character in the branding. (user)
 **EN-P1** Skin tones light, neutral and different for every person: paint lighter than you think, the grade darkens them. (user, E3, Elephant fence: "too much of brown")
 **EN-P2** No glowing red eyes (`furious`) on ordinary people. (found, Ice trucker)
 **EN-B3** The storyboard was compared with Frozen fruit beat by beat (`videos/frozen-fruit/storyboard.md`): as many camera moves, the same drive, a clear move on nearly every line. (user, E7, Buried underwear: "the camera is too slow")
 **EN-P4** `python inspector/pace.py videos/<slug>` passes: the camera is about as lively as Frozen fruit's. Name any stretch where the picture only drifts. (user, E7)
-**EN-P5** `/home/user/venv/bin/python inspector/cool.py videos/<slug>/out/stills` passes, and the first three seconds look cold to the eye. Name the warmest shot and say why it is right. Faces natural, not blue; the picture is cold, not grey or dull. (user, E8)
+**EN-P5** `/home/user/venv/bin/python inspector/cool.py videos/<slug>/out/stills` passes (or `--cold-story` with a reason that is true of the story). Then by eye, in five places: which season does it look like, is it the story's? Is the soil, floor, wood, brick its own colour? No orange veil, no blue veil. (user, E8 as corrected)
 **EN-P3** Camera, measured: inside `calm/english.json`. If one number is over, look at that second in motion and say why it is right (a chase, a crash) or fail it.
 **EN-F1** Sound: score-style music that follows the tension plus 70-90 effects, voice at least 13 dB over the bed on average; hero sounds 5 to 9 dB under the voice at their peak. (accepted on Fish plane and Elephant fence)
-**EN-F3** `inspector/cool.py` passes on the finished film and on `thumbnail.png`; the thumbnail is a frame of this film, reads at the size of a stamp, and `publish.md` names its second. (user, E8)
+**EN-F3** `inspector/cool.py` passes on the finished film and on `thumbnail.png`; season and ground colours still read as in EN-P5; the thumbnail is a frame of this film, reads at the size of a stamp, and `publish.md` names its second. (user, E8)
 **EN-F2** Description: what is true, what is invented, sources, "Voice: AI generated", 5-7 hashtags, one question.
 
 ## Film by film: what was said, and what it taught
@@ -49,7 +49,7 @@ Not read, because other chats were still making them: Avalanche cannon, Chicken 
 | Elephant fence | First draft: "not good, too much jitter and shakes, abnormal blurs". Board: legs "odd and crossed". Skin "too much of brown". Final: "Perfect" | The user stopped it although every test had passed | P2 P3 P8 EN-P1 |
 | Buried underwear (27 Dec, first film of this engine) | "Daang mindblowing details in one frame", "but one thing the camera is too slow" | **User: camera too slow.** The gates only had upper limits, so all inspectors praised it as "calm". Found: soil through the clean cloth in the hook, seen only at the final gate | EN-B3 EN-P4 |
 | Duck army (27 Dec) | "Better than this farmer film", camera "good" and "smooth" "but not fast enough", "we don't need to change anything, it looks good" | **User: camera still not fast enough.** The user accepted it with two faults the Inspector called serious: a cap flying without a hand (25.6 s), a newspaper gone in one frame (12.2 s) | EN-P4, limits raised |
-| Stolen sun, Penguin guard, Sawdust snow, Rising street, Lightning mushrooms (27 Dec, one batch) | "All five videos are finished", "Everything is perfect". About two small points in Rising street: "Leave Chicago as it is" | Accepted with 5 to 11 small points each (stiff ropes, a blank paper, a mop held by nobody for two frames): `small` was the right weight for these | E8 kept |
+| Stolen sun, Penguin guard, Sawdust snow, Rising street, Lightning mushrooms (27 Dec, one batch) | "All five videos are finished", "Everything is perfect". **Then, the same day: "Now the video looks like they are all shooted in winter season"; soil, floors and other essential things had lost their own orange.** About two small points in Rising street: "Leave Chicago as it is" | Accepted with 5 to 11 small points each (stiff ropes, a blank paper, a mop held by nobody for two frames): `small` was the right weight for these. **The user saw what every inspector had passed: the colour limits only asked for cold, so all five went blue** | E8 rewritten, EN-B4 EN-P5 EN-F3, two-sided `cool.py` |
 
 **Keep, because the user praised it again and again:** details (9 films), camera movement (6), colours and land (2), acting and expressions (1), storyboard (1).
 

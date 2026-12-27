@@ -93,3 +93,4 @@ False alarms are normal (a prop changed behind something, a flip-book drawing): 
 Voices in at 07:05 UTC, films done between 09:42 and 10:49. Learned:
 - The trace misses instanced crowds: a row of penguins vanished in one frame and was not listed; an inspector saw it. Not fixed in `kit/trace.js` yet.
 - Sawdust snow was sent back after its full render (a coach who popped in, trembling 1.34 px); a camera change meant rendering the whole film again. Its pushed stage said "render running" for over an hour while it was repairing: look inside a chat whose stage does not move.
+- **Colour, the user's verdict:** all five "like they are all shooted in winter season". So -11 to -28 is too cold as a look, +14 to +20 too orange. New band for a film: -6 to +6 (ours, not judged yet).

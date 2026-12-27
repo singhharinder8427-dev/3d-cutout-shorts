@@ -20,6 +20,7 @@ Each belongs to the chat that is making it. Do not open its folder, use its note
 
 ## The last Shorts: batch english-1, five films made side by side by the Inspector Engine
 All English, 27 Dec 2026, 1080x1920, music and sound effects, cold colours (rule E8), voices recorded by the user. **The user's verdict (27 Dec 2026): "All five videos are finished ... Everything is perfect." FINISHED: change nothing.** Nothing was singled out, so do not read more into it.
+**Later the same day:** too cold, "like they are all shooted in winter season"; keep the natural orange of soil, floors and the like. For the next films (E8, corrected); these five stay as they are.
 Film files are in each film's chat; title and description in each folder's `publish.md`, open small points in `inspection/final.json`. Numbers of the batch: `inspector/MEASURED.md`.
 | Film | Folder | Length | Place |
 |---|---|---|---|
