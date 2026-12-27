@@ -1,0 +1,135 @@
+{
+ "gate": "plan",
+ "round": 2,
+ "passed": false,
+ "time": "2026-12-27 07:25 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "f4950e9acae4a7cac7e3322290229c79286a5d6b2a4c6b7ba597dd99a28bac22",
+ "sources": "5b6a472816007a626d1823ad6e38676c494cf626ce6602dd116e4142255036fb",
+ "items": {
+  "T1": [
+   "pass",
+   "Ran speech recognition again on vo.wav: all 248 script words found, 0.00 to 73.04 s, last line 'she hands the ski boss back his mop' included. The model's only differences are snowkeeper, 'in' for 'and', and winter for winter's; it hears the same three in the uncut take."
+  ],
+  "T2": [
+   "pass",
+   "No real difference between take and script (see T1); words.json keeps the script's spelling. '74%' is spoken 56.48-57.16."
+  ],
+  "T3": [
+   "pass",
+   "81.0 s take minus 7.6 s of cut pauses = 73.4 s; tighten_cuts.json holds cuts only, no speed change."
+  ],
+  "T4": [
+   "pass",
+   "Measured the loudest 10 ms inside all 30 cuts in the original take: -39.8 dB or quieter against a voice average of -20 dB, so no word is clipped. Five cuts are under 0.1 s (33.09, 52.94, 60.97, 73.60, 78.47 of the take), all in silence."
+  ],
+  "T5": [
+   "pass",
+   "Last two lines, 63.48 to 73.04 s: recognised word for word, 0.42 s pause before 'So', only pauses were shortened."
+  ],
+  "B1": [
+   "pass",
+   "Followed the route arrow by arrow against map.js: one valley, no cut, every arrow is a continuous move and frame 0 is met again at 74.49 s (loop gap 0.000). The obstacle on the arrow at 47.4 s is under B10."
+  ],
+  "B2": [
+   "pass",
+   "Frame 0: blower roaring, jet over the lens. 1 s: her at the handles (54% x, 40% y). 2 s: lens climbs, brown edge crawls. 3 s: along the jet. Camera covers 0.7, 2.4, 1.7 and 5.2 m in the first four seconds."
+  ],
+  "B3": [
+   "pass",
+   "Gone: beat 12 and the props table now say the digger cuts the front third off (46-50 s, lens is with him) and that this snow becomes the new track, laid 60-63 s, seen at 68.2 s. Bare bridge in beat 10, white bridge in beat 16: the pay-off is now shown."
+  ],
+  "B4": [
+   "pass",
+   "Projected her storm place myself: 35.4-37.4 s at 37-76% of the width and 40-55% of the height, beside the hole, above the captions. Driver, cloth helpers and both groups of villagers in beat 10 now have a feeling and a job."
+  ],
+  "B5": [
+   "pass",
+   "Compared with the used list: ski valley with two snow piles, snow keeper with earmuffs, ski boss with silver fur hat, mop. No earlier film has them. The neighbour structure is the house style."
+  ],
+  "B6": [
+   "pass",
+   "Peaks, spruce woods, two villages with towers, chalets, hay rack, fence, benches, road, poster, snow patches, crocuses, summer flowers."
+  ],
+  "B7": [
+   "pass",
+   "The boy's stuck cheek at 53 s is out of the plan; beat 12 now has two villagers who jump and hug, nothing left open."
+  ],
+  "B8": [
+   "pass",
+   "Four hero sounds named, blower in the gap 18.06-18.60 s (0.54 s between words, checked in words.json), wall slide 51.1-52.3, gust 35.6-36.5, plink 33.9. Judged on paper only."
+  ],
+  "B9": [
+   "pass",
+   "Route check: height changes direction 2.6 times per 10 s (limit 3), no wobble; held at 1.5 through 11.8-16.4 s and 68 s to the end. It is near the limit, but the climbs belong to places."
+  ],
+  "B10": [
+   "pass",
+   "Ran route_check.mjs again: no problems found, loop gap 0.000, 37 moves a minute, 3.0 m/s. Boss laughing 35-79% of the width; poster moved to (6.4, 1.3), out of the frame from 46.2 to 50 s; keeper at the blower no longer brushed. One test point is wrong (bucket), see B11."
+  ],
+  "B11": [
+   "fail",
+   "43.4-44.2 s: both summits now in the frame (1-5% and 94-96%), about 60% of each pile. But 45.12-45.36 s: the bucket does not reach wood in the picture; digger cut by the left edge, driver at 5-8%."
+  ],
+  "B12": [
+   "pass",
+   "Track, bridge snow, snowman and front third of the pile have rows. Track edge z = -1.82, scientists, tripod and board now at z = -2.45 to -2.7: clear. Skis (-6.25, -2.1) and spout (-4.6, -2.72) apart, skis outside the cup close-up at 33.0-34.5 s. Small gaps listed."
+  ],
+  "EN-T1": [
+   "pass",
+   "Measured silences at -25 dB: 0.20 to 0.32 s, longest 0.32 s at 58.7 s (at -20 dB one of 0.47 s before 'So', 22.4 s); word gaps up to 0.54 s hold breath and tails."
+  ],
+  "EN-B1": [
+   "pass",
+   "April crocuses in green grass, July gentian, bellflower and daisy, frosted October grass, storm, night, stars, teal water over pebbles. Add reflections of the banks in the stream when building."
+  ],
+  "EN-B4": [
+   "pass",
+   "Read the colour table: all 16 beats covered, base white, blue, teal, cool green. Warm things named: pale birch wood, coral mittens, headlamp, rose line, heat glow, far larches."
+  ],
+  "EN-B5": [
+   "pass",
+   "About 52.6 s: white wall, hat of pale wood, blue sky, her with arms up. Checked the lens there: 5.6 m from the wall, about 5 m of height in frame, so wall, hat and sky fit."
+  ],
+  "EN-B2": [
+   "pass",
+   "No mascot; the snowman is only the comparison in the words of beat 15."
+  ],
+  "EN-B3": [
+   "pass",
+   "Read both storyboards side by side; pace.py: travel 3.0 m/s, turning 17.3 deg/s, 29.8 moves a minute, 3.4% still, all passing. Travel is exactly at the limit, so a repair must not slow it."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B11",
+   "at": 45.2,
+   "what": "Half of the 'same second' is still not in the picture. The route check tests the bucket at (-2.35, 1.0, -3.2), but that point is empty air, 1.24 m from the nearest wood of her pile (hillY = 0 there), so its 'ok, 9-19%' proves nothing. Measured at 45.12-45.36 s: the digger's body reaches from -18% to 30% of the width, so it is cut by the left edge; the driver's face is at 5-8%; the nearest visible wood he could bite is at about 7%, 2 m behind the digger's own body. The cloth on the right does work (88-92%). Pull the lens back or aim it further left on 'same second', or move digger and bite nearer the stream, and test the real bite point on the wood plus the driver's head.",
+   "weight": "serious"
+  },
+  {
+   "id": "B11",
+   "at": 43.6,
+   "what": "The storyboard says 'both whole piles, top to toe'. Measured at the widest moment: about 60% of each, outer toes at -26% and 127% of the width, summits right at the frame edges (5% and 94%). It reads as two hills, but not whole: go a little wider or higher, or correct the words.",
+   "weight": "small"
+  },
+  {
+   "id": "B12",
+   "at": 48.0,
+   "what": "The skis with the tag have no moment of leaving. They stand at (-6.25, -2.1), in the digger's way west (z = -2.35 to -2.9, 1.3 m half width), and if still there they stand in front of the wall at 50.4-51.6 s (6-64% of the width). Say who takes them and when, before 46 s or while the lens is with him.",
+   "weight": "small"
+  },
+  {
+   "id": "B12",
+   "at": 35.0,
+   "what": "From cup to storm: she holds the tin cup at 34.5 s and has both hands on the wood 1 m up the flank at 35.4 s, while her place stays in or at the edge of the frame (8-28% of the width). The cup 'leaves with her' has no hand or landing, the climb is not described, and her clothes in the August storm are not named (July shirt or jacket).",
+   "weight": "small"
+  },
+  {
+   "at": 56.5,
+   "what": "The scientists' joy on '74%' is planned (she hugs him, he drops the pen) but both are outside the frame from about 56.0 to 57.4 s; before that they sit at the edges (0-6% and 89-103%). Put them closer to the board or let the hug land at 57.6 s, when she is at 51%.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Five of the six serious faults are gone, checked by projecting the new places through the camera myself: poster, track history, scientists, skis and spout, her panic. The sixth is half repaired: both hills now share the wide picture, but on 'same second' the bucket's bite is still off or behind the cropped digger, and the route check hides this by testing a point in empty air. Sound was not judged again in this repair check."
+}

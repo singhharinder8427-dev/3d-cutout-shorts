@@ -1,0 +1,198 @@
+{
+ "gate": "plan",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-27 07:19 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "4f1a79d4a6e4b451709a5c8d63ff9dc5279f64eef0bc4ff3893f3765d81ae306",
+ "sources": "6e56d161d8cc66c9d930cfd2f7ff0caac6a8edc8f840b09d5d92773ecc555938",
+ "items": {
+  "T1": [
+   "pass",
+   "Ran speech recognition again on vo.wav: all 248 script words found, 0.00 to 73.04 s, last line 'she hands the ski boss back his mop' included. The model's only differences are snowkeeper, 'in' for 'and', and winter for winter's; it hears the same three in the uncut take."
+  ],
+  "T2": [
+   "pass",
+   "No real difference between take and script (see T1); words.json keeps the script's spelling. '74%' is spoken 56.48-57.16."
+  ],
+  "T3": [
+   "pass",
+   "81.0 s take minus 7.6 s of cut pauses = 73.4 s; tighten_cuts.json holds cuts only, no speed change."
+  ],
+  "T4": [
+   "pass",
+   "Measured the loudest 10 ms inside all 30 cuts in the original take: -39.8 dB or quieter against a voice average of -20 dB, so no word is clipped. Five cuts are under 0.1 s (33.09, 52.94, 60.97, 73.60, 78.47 of the take), all in silence."
+  ],
+  "T5": [
+   "pass",
+   "Last two lines, 63.48 to 73.04 s: recognised word for word, 0.42 s pause before 'So', only pauses were shortened."
+  ],
+  "B1": [
+   "pass",
+   "Followed the route arrow by arrow against map.js: one valley, no cut, every arrow is a continuous move and frame 0 is met again at 74.49 s (loop gap 0.000). The obstacle on the arrow at 47.4 s is under B10."
+  ],
+  "B2": [
+   "pass",
+   "Frame 0: blower roaring, jet over the lens. 1 s: her at the handles (54% x, 40% y). 2 s: lens climbs, brown edge crawls. 3 s: along the jet. Camera covers 0.7, 2.4, 1.7 and 5.2 m in the first four seconds."
+  ],
+  "B3": [
+   "fail",
+   "Beat 12: the back wall stands at z = -5.2 while her pile reached z = -2.4 at 45 s. Nobody says where that front third of the snow went, and the white track in beat 16 has no origin (see B12). Without sound the pay-off 'she skis on LAST winter's snow' is not shown. All other lines have action, result and word."
+  ],
+  "B4": [
+   "fail",
+   "Beat 8: her terror at the foot of the pile (35.9-38.6 s) is not in the picture. KFOOT sits at 83 to 170% of the frame height from 35.8 to 38.8 s, under the captions or outside. Also no feeling for the digger driver, his two cloth helpers and the crowd of beat 10."
+  ],
+  "B5": [
+   "pass",
+   "Compared with the used list: ski valley with two snow piles, snow keeper with earmuffs, ski boss with silver fur hat, mop. No earlier film has them. The neighbour structure is the house style."
+  ],
+  "B6": [
+   "pass",
+   "Peaks, spruce woods, two villages with towers, chalets, hay rack, fence, benches, road, poster, snow patches, crocuses, summer flowers."
+  ],
+  "B7": [
+   "fail",
+   "Beat 12: the boy's cheek is stuck to the wall at about 53 s and never comes off in the plan; at 64 s he is zipping a coat. Everything else is followed to its end."
+  ],
+  "B8": [
+   "pass",
+   "Four hero sounds named, blower in the gap 18.06-18.60 s (0.54 s between words, checked in words.json), wall slide 51.1-52.3, gust 35.6-36.5, plink 33.9. Judged on paper only."
+  ],
+  "B9": [
+   "pass",
+   "Route check: height changes direction 2.6 times per 10 s (limit 3), no wobble; held at 1.5 through 11.8-16.4 s and 68 s to the end. It is near the limit, but the climbs belong to places."
+  ],
+  "B10": [
+   "fail",
+   "I ran route_check.mjs: it ends with 'PROBLEMS: boss laughs' (OUT, 39-87%), while the storyboard says every named face is inside the frame. Its header promises 'lens clear of piles, people and props' but only piles are tested. Measured myself: the lens drives into the SKI CAMP poster at 47.4 s."
+  ],
+  "B11": [
+   "fail",
+   "Beat 10, 42.4-45.8 s: 'both towns uncover their hills at the same second' cannot be seen from this route. At the widest moment (43.8 s) both summits are outside the frame (-4% and 104%), and on 'same second' the digger is 40% or more off the left side."
+  ],
+  "B12": [
+   "fail",
+   "The ski track, the snow bridge and the snowman have no row. The skis (kept in the toe until October) stand in the same spot as the spout of beat 7. The scientists and their board 'stay' on the track the racers use."
+  ],
+  "EN-T1": [
+   "pass",
+   "Measured silences at -25 dB: 0.20 to 0.32 s, longest 0.32 s at 58.7 s (at -20 dB one of 0.47 s before 'So', 22.4 s); word gaps up to 0.54 s hold breath and tails."
+  ],
+  "EN-B1": [
+   "pass",
+   "April crocuses in green grass, July gentian, bellflower and daisy, frosted October grass, storm, night, stars, teal water over pebbles. Add reflections of the banks in the stream when building."
+  ],
+  "EN-B4": [
+   "pass",
+   "Read the colour table: all 16 beats covered, base white, blue, teal, cool green. Warm things named: pale birch wood, coral mittens, headlamp, rose line, heat glow, far larches."
+  ],
+  "EN-B5": [
+   "pass",
+   "About 52.6 s: white wall, hat of pale wood, blue sky, her with arms up. Checked the lens there: 5.6 m from the wall, about 5 m of height in frame, so wall, hat and sky fit."
+  ],
+  "EN-B2": [
+   "pass",
+   "No mascot; the snowman is only the comparison in the words of beat 15."
+  ],
+  "EN-B3": [
+   "pass",
+   "Read both storyboards side by side; pace.py: travel 3.0 m/s, turning 17.3 deg/s, 29.8 moves a minute, 3.4% still, all passing. Travel is exactly at the limit, so a repair must not slow it."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B11",
+   "at": 43.8,
+   "what": "The central event is not in the picture. A tall frame at 20 m shows about 12 m of width, the two summits are 14.4 m apart: at best 45% of each pile, both cut by the frame edges, summits outside. On 'same second' (45.1-45.4) the lens is close to the coach: her pile 5-14% visible, his 9-21%, the digger on the WEST side at -194 to -132% of the width. So neither the bucket's bite nor both piles can be seen. Needs a wider or higher view, or bucket and cloth corner on the inner flanks beside the stream, and the piles in the route check.",
+   "weight": "serious"
+  },
+  {
+   "id": "B10",
+   "at": 47.4,
+   "what": "The lens runs into the SKI CAMP poster on the word 'mud'. Poster at (6.2, 0.1), 'still there in October'; the lens passes 0.45 m from its middle at poster height (1.50 m). It sweeps across the frame from 47.1 to 47.5 s at 1.7 to 0.5 m and hides the reveal of the mud. Move the poster or the path, and test the path against every post, board and person.",
+   "weight": "serious"
+  },
+  {
+   "id": "B12",
+   "at": 69.1,
+   "what": "The white ski track and snow bridge have no history. The map calls it 'the winter's ski track' and the camera follows it in July (32.5 s, 'along the ski track over the stream'); the coach stands on the bridge in October BEFORE anything is uncovered. If white snow lies there in summer the story is broken (only her sawdust saved snow); if not, nobody says when it melts or who lays her snow there. Plan it: gone by July, bare in beat 10, laid from the snow cut out of her pile, which also explains where the front of her pile went before beat 12.",
+   "weight": "serious"
+  },
+  {
+   "id": "B12",
+   "at": 69.2,
+   "what": "Scientists and board stand where the racers skate. Track centre z = -1.1; she stands at z = -1.35, he at -1.6, tripod -1.6, board -1.75, and the table says they 'stay'. They are in view from 68.2 to 69.4 s as the racers push off, so the racers go through her.",
+   "weight": "serious"
+  },
+  {
+   "id": "B12",
+   "at": 33.8,
+   "what": "The blue skis with the OCTOBER tag and the water spout are in the same spot: skis (-3.05, -2.05), spout (-3.05, -2.12). In the close-up of the one drip both fall on the same point of the frame (36%, 53%), and the table says nobody touches the skis until October. Either skis and tag cover the spout or they vanish.",
+   "weight": "serious"
+  },
+  {
+   "id": "B4",
+   "at": 37.0,
+   "what": "Her panic in the storm is planned but never visible: at her place at the foot she is at 83 to 170% of the height from 35.8 to 38.8 s (and mostly outside the sides too), below the caption line. The crisis plays without a face. Bring her up the slope beside the hole or tip the lens down to her, and add her to the route check.",
+   "weight": "serious"
+  },
+  {
+   "id": "B10",
+   "at": 11.84,
+   "what": "The ski boss is quoted from 11.60 s but is outside the frame until about 11.8 s, and at 87% of the width on 'not a ski hill', where his jab is planned. This is the OUT the route check itself reports.",
+   "weight": "small"
+  },
+  {
+   "id": "B10",
+   "at": 6.2,
+   "what": "The lens passes 0.12 m beside the middle of the keeper's head at 1.76 m between 5.9 and 6.6 s, and 0.07 m at 1.83 m at about 11.5 s, while she stands at the blower (0-18.6 s). Her head centre is at 1.36 m, so it grazes the bun. Go higher or beside her.",
+   "weight": "small"
+  },
+  {
+   "id": "B12",
+   "at": 50.4,
+   "what": "The snowman has no row: nobody builds or brings him. He, the board and a scientist stand between the lens and the wall at 50.4 s (53%, 57% and 24% of the width), before the wall is shown, and he is behind the board at 53.6-57.5 s, ten seconds before his line.",
+   "weight": "small"
+  },
+  {
+   "id": "B4",
+   "at": 45.4,
+   "what": "Digger driver, the two cloth helpers and the villagers of beat 10 have jobs but no feeling or cause.",
+   "weight": "small"
+  },
+  {
+   "id": "B7",
+   "at": 53.0,
+   "what": "The boy's cheek stuck to the wall has no end.",
+   "weight": "small"
+  },
+  {
+   "id": "B3",
+   "at": 50.5,
+   "what": "The front third of her pile is gone between 45.8 and 50.5 s without a word on how; solved together with the track.",
+   "weight": "small"
+  },
+  {
+   "at": 47.4,
+   "what": "The lens is aimed at the snowball from 47.45 s, but 'snowball' is said at 49.20. The joke is seen 1.7 s early. Hide it behind the cloth edge or his boots, or show only mud first.",
+   "weight": "small"
+  },
+  {
+   "at": 48.5,
+   "what": "His breakdown has no place on the map and his face is not in the route check: the close view of the ball is only about 1 m wide, so his sobbing face can easily fall outside. Give him a spot and test his head.",
+   "weight": "small"
+  },
+  {
+   "at": 35.9,
+   "what": "The mop 'whipped by the storm' is never inside the frame in beat 8 (145% of the width or more).",
+   "weight": "small"
+  },
+  {
+   "at": 28.9,
+   "what": "The sun hangs in the north sky, in front of the lens, while the light is said to come always from the front left. Shadows and sun will disagree in beat 7.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Strong storyboard: clear story, cold colours, lively camera, clean voice take. It goes back because the map and route do not deliver it in six places: the double uncovering is out of frame, the poster blocks the mud, the ski track has no history, scientists stand on it, skis and spout share one spot, and her panic is under the captions. Sound was judged only from numbers and speech recognition."
+}
