@@ -16,3 +16,16 @@
 2. Husband: redrawn in `cast.js` (it had only been changed on paper) and in beat 15.
 3. Heads hiding each other: the villagers' places were searched for with the cover test (some stand, some sit).
 4. Third cup: it is empty, on purpose; nobody pours.
+
+## Build: what differs from the storyboard, and why (P24)
+- Nani waits and steps in at z -3.42 (behind the door leaves), not -3.0: at -3.0 the closing leaves cut through her.
+- Moved so that no head hides another: the girl sits on the veranda step (0.27, -0.85); the woman (1.12, 0.32); the young man (-0.83, 0.72).
+- "Hours later" (38.72) happens while a plain wall fills the lens: you sit on your mat when it opens again.
+- The umbrella swing, the cup and the tray are slower than planned, so nothing seems to jump.
+
+## Build: looks from the machine that stay, and why
+- 26.57 and 28.47 "you flips front to back": a flat card turning round to walk in, and again to face the table; animated over several frames.
+- 25.57 "you jumps": a walking step past the lens at 2 m/s, not a jump; same speed before and after.
+- 31.43 cup 2: her hand snatches your wrist and the cup drops 8 cm to the table: the start is meant.
+- 26.97 umbrella: folded and swung down beside you as you step in at the door, over half a second.
+- 38.50 and 38.73 umbrella: the lens passes him close by, then he is out of the picture for the change of hour.
