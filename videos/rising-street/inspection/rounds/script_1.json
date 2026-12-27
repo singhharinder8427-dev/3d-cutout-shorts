@@ -1,0 +1,96 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-27 06:50 UTC",
+ "subject": "script.txt",
+ "subject_sha": "68a3872bb3432ff7c5fd4f5b100771ac0803c0764afee5c7838c1d01ad8531e7",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "fail",
+   "Opened the 1860 Press and Tribune transcript, Wikipedia, WBEZ, the Cooter page and the two blogs: 600 men, 6,000 screws, quarter turn, 4 ft 8 in five days, hung sidewalks, open shops, public underneath and 'not a pane of glass' are all there. Line 5 'the whole city has to go up' says more than Wikipedia ('central Chicago', wooden houses demolished or moved) and Gizmodo ('downtown and along the river')."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 13 pass, 0 warn, 0 fail, 245 words, about 70 s."
+  ],
+  "S3": [
+   "pass",
+   "Read all 15 lines: each has a thing to draw (men under shops, whistle, muddy boot, screws, hanging sidewalk, crowd below, cake, boots stuck in mud, umbrella hook). Line 5 needs a picture of blocked drains and low ground."
+  ],
+  "S4": [
+   "fail",
+   "Everyone is introduced before acting, but line 3's 'pickle jar' joke needs turning screws and the words name no screw until line 8; line 1 only says 'lift it by hand'. Line 7 'When it falls down, you'll be needing these!' does not follow: boots are for mud, not for a falling shop."
+  ],
+  "S5": [
+   "fail",
+   "Compared with every script here and on the other branches. Line 2 'laughs himself off his stool' is Elephant fence line 2 'The fence salesman laughs himself right into his wheelbarrow'; also Cow eyes line 2 'falls off his donkey laughing' and batch-mate Lightning mushrooms line 3 'rolls right off the woodpile'. Boots, umbrella hook and cake lift are new."
+  ],
+  "S6": [
+   "pass",
+   "No named person in any line; the quotes belong to an invented boot seller and lady; line 12 paraphrases the 2 April 1860 paper correctly; nobody is hurt."
+  ],
+  "S7": [
+   "pass",
+   "Line 15 pays back line 7 word for word and the mud and dry raised sidewalk lead back to line 1 'save it from the mud'. No subscribe."
+  ],
+  "EN-S1": [
+   "pass",
+   "sources.md lists boot seller, single builder, lady, rain and quotes as invented. The description must also say that the whistle comes from Chicago raisings in general, not this block."
+  ],
+  "EN-S2": [
+   "pass",
+   "245 words, about 70 s at 210 wpm: five words over the 225-240 range, inside the accepted 76 s."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: odd act, then 'not to steal it, but to save it from the mud'."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery line 3, calm builder line 4, stakes lines 5-6, taunt line 7, boot seller hunting a crack line 11, fact with number line 12, cake line 13, gag reversed line 15; raised side against muddy side is lines 14-15."
+  ],
+  "EN-S5": [
+   "pass",
+   "'The Street That Rose While Everyone Shopped': 7 words, right shape, does not say how or why."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S5",
+   "at": "line 2",
+   "what": "Third or fourth use of the rival laughing himself off his seat, in the same line position and nearly the same words as Elephant fence line 2 (a salesman too), and in this same batch's Lightning mushrooms line 3. Give the boot seller his own reaction, one that uses boots.",
+   "weight": "serious"
+  },
+  {
+   "id": "S4",
+   "at": "line 3",
+   "what": "The pickle jar joke comes before any word about turning screws (first named in line 8), so a listener hears 'lift by hand' and then a joke about twisting. Name the screws early, or have shot 1 show the turning very clearly.",
+   "weight": "small"
+  },
+  {
+   "id": "S4",
+   "at": "line 7",
+   "what": "The running gag's setup is loose: nobody needs boots because a building falls. Tie it to landing back in the mud, so that the return in line 15 hits harder.",
+   "weight": "small"
+  },
+  {
+   "id": "S1",
+   "at": "line 5",
+   "what": "'The whole city has to go up' is more than the sources say: it was central Chicago, and many wooden houses were moved away or pulled down. 'Downtown' would be exact.",
+   "weight": "small"
+  },
+  {
+   "at": "lines 8-11",
+   "what": "Nothing goes wrong. The threat of line 6 never comes close, so the middle is four lines of smooth success; Frozen fruit has the pump die at this point. A near-miss that breaks no fact (a held breath, a missed whistle, a teacup sliding upstairs) would hold a scroller.",
+   "weight": "small"
+  },
+  {
+   "at": "line 14",
+   "what": "'He stomps over to complain': about what? The reason is missing, so his walk into the mud feels arranged for the gag.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Strong true story, facts checked against the 1860 newspaper and Wikipedia, good hook and a clean payoff. Sent back for one thing: line 2 repeats the 'laughs himself off his seat' joke of Elephant fence and of a film in this same batch; five small wording points can be fixed in the same pass."
+}
