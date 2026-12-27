@@ -16,3 +16,9 @@ Our connection: a sip from a cup nobody holds, then the very same sip from your 
 
 ## Pauses kept on purpose (all others trimmed to a breath)
 Before "उसी रात" (0.7 s, the way home), before and after the first sip, before "बत्ती", after the smash and after "अब कोई आवाज़ नहीं" (listening), before the twist sip (0.5 s) and after it (1 s), before "अब वो तुम्हारे पीछे है", before the last line. The take was not sped up; the words themselves run at 5.4 to 6 syllables a second.
+
+## Changed from the storyboard while building
+- The drinking glass is thick pressed glass instead of steel, so the falling water can be seen.
+- Wall calendar hangs on the back wall, so that the wall over the bed is free for its shadow.
+- The room door is shut at night and flies open as you run.
+- Kettle and fresh cup: he lifts the kettle again in the last second, so the pour of frame 0 has already begun.

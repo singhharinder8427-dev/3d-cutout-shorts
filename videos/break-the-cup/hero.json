@@ -1,0 +1,27 @@
+[
+ {
+  "name": "the first sip",
+  "from": 15.18,
+  "to": 15.98
+ },
+ {
+  "name": "the first smash",
+  "from": 0.3,
+  "to": 0.7
+ },
+ {
+  "name": "your smash",
+  "from": 41.05,
+  "to": 41.65
+ },
+ {
+  "name": "the sip from your glass",
+  "from": 47.94,
+  "to": 48.59
+ },
+ {
+  "name": "the sip behind you",
+  "from": 58.62,
+  "to": 59.2
+ }
+]
