@@ -4,3 +4,13 @@ All eight serious and eight small points were taken up; the route was changed, n
 # Answers to the plan inspection, round 2
 - B11: spin on "but to", grab on "steal" (4.26), fist hugged by 4.55; the lens stays 0.08 s longer; the route check tests this window strictly, with no forgiveness at its end.
 - Small 1: the second house is built 3.4 m wide, 4.2 m with its eaves. 2: he starts at the glass (`ARTP`) and steps back. 3: the roll leaves the hand at 28.4 and flies higher. 4: the right helper falls to the east. 5: the last picture is framed 0.2 m wider.
+
+# The one-go check: what was repaired, and why the remaining LOOKs are right
+Repaired after the first run: the spoon and the frozen bowl crossed his face with no hand on them (he now stirs, digs and lifts with the hand next to the counter); the sunscreen, the petition roll, the flags and the sunglasses appeared in one frame (they come from behind the body and leave by falling or into the coat); the crowd was switched on in the picture (it runs in from the edges from "1,000"); the tennis players appeared (they come out of the rim); the cable car man jumped 3 m between two places (one unbroken run from the ladder to the chair); the roll vanished from the table; the neighbour's face lay under the caption.
+What the report may still list:
+- **spoon and bowl jump, 7.8, 9.3, 10.2**: he stirs fast, digs, and yanks the frozen bowl up on "solid": the hand is on the spoon the whole time.
+- **her hat, 19.4**: it slips off her head and falls. **Drumstick 34.4**: the drummer stops dead when the cloud comes. **Hand bell 38.2, 39.2**: he rings it, then puts it on the counter.
+- **sunglasses 53.9 to 54.4**: they go up from the hand onto the nose in a fifth of a second, one person after the other; then they are drawn on the face.
+- **tray and cocktail 56.0, 57.1; pA, pB, pC, man, waiter, players**: people running close past the lens, or the lens passing them. Their paths are unbroken; all of them have planted feet.
+- **artist flips front to back, 4.0**: the spin on "but to": he turns from the glass to us.
+- **beach chair 54.7**: swung open by the man who holds it.

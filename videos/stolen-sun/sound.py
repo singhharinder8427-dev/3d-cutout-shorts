@@ -6,7 +6,7 @@ import json, os, sys, wave
 V = os.path.dirname(os.path.abspath(__file__)); _v = wave.open(V + '/vo.wav'); VO = _v.getnframes() / _v.getframerate(); w = json.load(open(V + '/words.json')); w = w['words'] if isinstance(w, dict) else w; END = w[-1]['end']; LEN = round(END + 1.45, 3); S = []
 W = lambda i, d=0.0: round(w[i]['start'] + d, 3); E = lambda i, d=0.0: round(w[i]['end'] + d, 3)
 def c(t, kind, gain, duck=0.6, **k):
-    gain = round(gain - (5.0 if duck > .5 else 3.2), 1); S.append({'t': round(max(0, t), 3), 'kind': kind, **k, 'gain_db': gain, **({'duck': duck} if duck else {})})
+    gain = round(gain - (5.6 if duck > .5 else 3.8), 1); S.append({'t': round(max(0, t), 3), 'kind': kind, **k, 'gain_db': gain, **({'duck': duck} if duck else {})})
 JERK, STOP, DANG, GIVE, BLOB, THROW, LAND, SIT, TEAR, TURN, LANDS, BALLS, DROP, BLOB2 = W(145, .02), W(146, .05), W(148), W(98, .02), W(94, .08), E(98, .22), W(102, .28), W(122, .1), W(155, .05), W(161, -.05), W(178, -.1), W(209, .15), W(241, .42), W(251, -.02)
 # ---- air: high wind on the ledge, still cold air below
 for a, b, g in ((0, 6.2, -19), (13.9, 19.2, -21), (24.0, 29.0, -22), (34.6, 36.9, -20), (43.0, 48.4, -19), (58.6, 64.2, -22), (74.6, LEN, -19)): c(a, 'wind', g, .45, dur=round(b - a, 2))
