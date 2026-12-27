@@ -36,7 +36,7 @@ f(UP + .22, 'slides', -18, dur=0.5)
 c(DI - .02, 'squelch', -14, dur=0.4); c(CL, 'thud', -8); c(E(110, .02), 'whoosh', -17, dur=0.8)
 # ---- 7: THE WHISTLE, then six thousand screws; the row; the coin
 f(BLOW[0], 'whistle', -6.5, 0.7); c(BLOW[0] + .95, 'riser', -20, dur=0.6); turn(W(116, -.02), 0, -7, 0, 0.7); f(W(116), 'groan', -15, 0.62, dur=3.0)
-turn(W(123, .15), 2, -17); f(W(123), 'groan', -19, 0.6, dur=2.2, frm=0.4, fi=0.2); c(W(124), 'gasp', -20, pitch=300); turn(W(127), 0, -17); c(E(130, .02), 'clicks', -9, n=1); c(E(130, .06), 'bell', -19, pitch=2600)
+turn(W(123, .15), 2, -17); f(W(123), 'groan', -19, 0.6, dur=2.2, frm=0.4, fi=0.2); c(W(124), 'gasp', -20, pitch=300); turn(W(127), 0, -17); c(W(129, -.16), 'clicks', -10, n=1); c(E(130, .04), 'bell', -19, pitch=2600)
 # ---- 8: whistle, turn, whistle, turn; the hat shop and the ladies riding up
 f(BLOW[1], 'whistle_s', -9, 0.8); turn(W(132), 1, -10.5, 0, 0.7); f(BLOW[2], 'whistle_s', -9, 0.8); turn(W(134), 2, -10.5, 0, 0.7)
 for i, g in ((0, -17), (2, -20), (4, -21)): turn(W(134, .75 * (i + 1)), i % 3, g)

@@ -14,3 +14,7 @@ Repaired before this report: the aunt who vanished at 2 s, the crowd that popped
 | 48.53, 48.80 | fan, legs | her fan waves in her hand; people walk in under the row |
 | 51.7-52.43, 66.57, 67.27-68.27 | his boots move | they are on his feet: he tiptoes, climbs, runs, and leaves them |
 | 72.03-72.88 | umbrella and boots move with no hand near | the umbrella is let down and hooks the loops of the boots; that is the last joke. Her two hands stay on the other end |
+
+## Round 1 of the picture gate: what was repaired
+Black boxes (a mud ring drawn at zero height): gone, rings start with a real height. He no longer walks backwards: he runs to one spot, sticks there and only reaches. The coin man stands beside the post with a visible arm; a gold coin lies in the gap from 40.2 to 40.9. The crawler's pale back is small and dark. Anchor plate away from the lady's face. The clay street shows its windows, its people and a black crack; the crank is on its post. The little people fall out of the boot's opening. The aunt stands up before her skirt can hang under the sidewalk; the lady kneels less, so no hem shows. Workers rest their hands and smile while the staff counts. "4 FEET 8" flips open on "4". No face behind the day flags. The newsboy stays at the bank. The seller climbs in front of the ladder. The umbrella points aside until it is needed.
+Left as it is: 24.6 s, the caption touches the word HERE for 3 frames in a fast pan; that sign was already read at 8 s.
