@@ -1,0 +1,73 @@
+{
+ "gate": "script",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-27 06:55 UTC",
+ "subject": "script.txt",
+ "subject_sha": "9d11e23ac023908ef6c7675d167beaafaeca714f501f4b9827c11e4656178356",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Opened S4 to S10. S6 text and fig. 6: 7 of 15 logs bare after one pulse, none after fifty; fig. 4: 30 g untreated, 2,290 g after fifty (line 12-14). S8 and S9: the old saying led to the test (2, 7). S7, another university, and S4: about double (1). New line 5, 'the log earns him nothing', claims no lost year any more. Line 14 rests on one team's single test and is worded as such."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 13 pass, 0 warn, 0 fail."
+  ],
+  "S3": [
+   "pass",
+   "All 16 lines can be drawn: fake snoring (3), stacking (4), clock on the pile (6), blanket (8), ducking (9), cap under the blanket (12), caps shoving (13), buried clock (16). Line 5 needs a cutaway into the log, 14 rows of logs to count."
+  ],
+  "S4": [
+   "pass",
+   "Read in order: farmer 2, neighbour 3, scientists 1 and 7, clock hung in 6, rung in 16; each line follows. One loose pronoun: 'They fire again' (11) comes right after 'the logs just lie there' (10)."
+  ],
+  "S5": [
+   "pass",
+   "Searched every script on every branch available here for alarm, clock, snooze, blanket, snoring, bedtime: no earlier use of these as a gag. Buried clock is a different joke from the man buried in pumpkins (Empty crossroads)."
+  ],
+  "S6": [
+   "pass",
+   "No real person is named; the quotes belong to the invented farmer and neighbour (lines 2, 3, 6, 16). Nobody dies."
+  ],
+  "S7": [
+   "pass",
+   "Line 16 'They're up!' answers line 6, and the mushroom mountain leads back to line 1. No subscribe."
+  ],
+  "EN-S1": [
+   "pass",
+   "The experiment is real (S4, S5, S6). sources.md lists farmer, neighbour, clock, blanket, their words and the one-then-fifty order as invented, for the description."
+  ],
+  "EN-S2": [
+   "fail",
+   "Counted 241 words by wc and by script-check; the range is 225-240. answers.md says 'under 240', which is not so."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: 'fire lightning at a pile of logs, not to burn them, but to grow twice as many mushrooms'."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery 3, calm hero 4, 'You see' stakes 5, clock gag 6, both piles 8 to 13, 'You see' with numbers 14, 'it's like' 15, gag back in 16. The stake in 5 is mild but true."
+  ],
+  "EN-S5": [
+   "pass",
+   "'Why Scientists Zap Mushrooms With Lightning': Why shape, 6 plain words, the reason is not given."
+  ]
+ },
+ "faults": [
+  {
+   "id": "EN-S2",
+   "at": 0,
+   "what": "241 words, 1 over the range, though answers.md says under 240. Cut one or two words before the voice take, e.g. 'and all that time, it earns him nothing' (line 5) and 'fifty woke every one' (line 14)",
+   "weight": "small"
+  },
+  {
+   "at": 41,
+   "what": "line 11 'They fire again': 'they' points at the logs of line 10. 'So the scientists fire again, and again, fifty times' is clearer but adds two words; the picture (scientists at the switch) can also settle it",
+   "weight": "small"
+  }
+ ],
+ "summary": "Clear, funny, drawable, and the facts hold against the opened sources; the overstated 'whole year is gone' is fixed. Only one word over length and one loose 'they' remain, both small."
+}

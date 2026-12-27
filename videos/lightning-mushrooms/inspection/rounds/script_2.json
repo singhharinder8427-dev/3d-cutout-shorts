@@ -1,0 +1,79 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 06:53 UTC",
+ "subject": "script.txt",
+ "subject_sha": "bd65a49c32fdd9837a75bf8fec6599d9db61d2b61c9327148748a643dedbd661",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "fail",
+   "Opened S3, S4, S5, S6, S8. Lines 1, 2, 7, 9, 11, 12 and 14 hold: S6 fig. 6 shows 7 of 15 logs bare after one pulse and none after fifty, S4 says the 30 g of the untreated group came from only one log, S8 has the saying and that the test was based on it. But line 5 'if they don't pop out, that whole year is gone' is in no source, and S4 speaks against it: untreated logs went from 2 g each in the first autumn to 167 g over four seasons. A quiet log is late, not lost."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 13 pass, 0 warn, 0 fail."
+  ],
+  "S3": [
+   "pass",
+   "All 16 lines can be drawn: snoring neighbour (3), clock on the pile (6), blanket (8), ducking and crack (9), cap under the blanket (12), caps shoving (13), buried clock (16). Hardest: 5 needs a cutaway into the log; 14 needs rows of logs to count."
+  ],
+  "S4": [
+   "pass",
+   "Read in order: farmer 2, neighbour 3, scientists 1 and 7, clock hung in 6 and rung in 16. The bedtime story joke leads to the snoring, the clock, the blanket and the sleepy cap. 'The other pile' in 13 is the zapped one, clear because 12 names the blanket."
+  ],
+  "S5": [
+   "pass",
+   "Compared with every script in videos/ and the Duck army and Buried underwear scripts on their branches: clock, snooze, blanket and fake snoring are new. 'One lonely' is gone. Mild echo: a last line with something buried, as in Empty crossroads and Pisa, but there it is the mocker, here the clock."
+  ],
+  "S6": [
+   "pass",
+   "No named person; the professor is left out. All quotes belong to the invented farmer and neighbour; nobody dies."
+  ],
+  "S7": [
+   "pass",
+   "Line 16 'They're up!' answers line 6 and the mushroom mountain leads back to the promise of line 1. No subscribe."
+  ],
+  "EN-S1": [
+   "pass",
+   "The experiment is real (S4, S5, S6). sources.md lists farmer, neighbour, clock, blanket, their words and the one-then-fifty order as invented, for the description."
+  ],
+  "EN-S2": [
+   "fail",
+   "Counted 242 words; the range is 225-240. Fish plane had 240 and ran 76.1 s, so expect about 76 to 77 s, right at the longest accepted length."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: 'scientists fire lightning at a pile of logs, not to burn them, but to grow twice as many mushrooms'."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery 3, calm hero 4, stakes 5, gag 6, both piles 8 to 13, 'You see' with numbers 14, 'it's like' 15, gag back in 16."
+  ],
+  "EN-S5": [
+   "pass",
+   "'Why Scientists Zap Mushrooms With Lightning': Why shape, 6 plain words, reason not given."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S1",
+   "at": 18,
+   "what": "line 5 'that whole year is gone' overstates: S4's untreated logs fruited in later seasons. Say only what is true, e.g. 'and nobody can tell him when they'll pop out' or 'and all that time, he has nothing to sell'. Fix before the voice take",
+   "weight": "small"
+  },
+  {
+   "id": "EN-S2",
+   "at": 0,
+   "what": "242 words, 2 over the range; the shorter line 5 can bring it under 240",
+   "weight": "small"
+  },
+  {
+   "at": 58,
+   "what": "sources.md, line 14: S4 is not a second, independent test. Its first-season figures (2, 73, 153 g a log x 15 logs) are the same 30, 1,090 and 2,290 g as S5 and S6. It also says that over four seasons one pulse gave as much as fifty (322 against 317 g), so half/every is the first autumn only. The line may stay ('in a real forest test'); correct the table and say 'in the first season' in the description",
+   "weight": "small"
+  }
+ ],
+ "summary": "The story is clear, funny and drawable, and the bedtime, clock and blanket joke now runs from line 3 to the last word. The only claim that goes too far is the new stake in line 5: quiet logs fruit later, so the year is not gone; reword it and drop two words before the voice is recorded."
+}

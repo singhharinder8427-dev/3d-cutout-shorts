@@ -1,0 +1,84 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": true,
+ "time": "2026-12-27 06:51 UTC",
+ "subject": "script.txt",
+ "subject_sha": "630e2d4df80649f6fbaec1b528df583704dbfd8d2af4b4c87f797ec8b711c269",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Opened S1, S3, S4, S5, S6, S8, S9. Saying and that it led to the machine: S8, S9. 50 kV and 50 pulses: S4, S5, S6. Twice: S1, S3, S4. Line 14: S6 fig. 6 shows 7 of 15 logs bare after one pulse, none bare after 50. That figure is one team's single test, and the line says 'in a real forest test', so it claims no more."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 12 pass, 0 fail, 1 warning (251 words, see EN-S2)."
+  ],
+  "S3": [
+   "pass",
+   "All 16 lines have a picture: thundercheer, roll off the woodpile, clock, two piles, crack, foggy morning, buried clock. Weakest are 5 (hidden inside a log, needs a cutaway) and 15 (a house hitting snooze)."
+  ],
+  "S4": [
+   "pass",
+   "Read line by line: farmer, neighbour and scientists are each brought in before they act; the clock is hung in 6 and rings in 16; 'the quiet pile' in 12 is understood as the blanket pile of 8."
+  ],
+  "S5": [
+   "fail",
+   "Alarm clock, snooze and blanket are new in all scripts. But line 12 'one lonely mushroom' is Duck army's 'hers hold one lonely bunch', the same joke for the same losing side, in a film made this same day; Buried underwear also has 'one lonely sock'."
+  ],
+  "S6": [
+   "pass",
+   "No named person; the professor is left out, quotes belong to the invented farmer and neighbour and the anonymous old saying. No deaths."
+  ],
+  "S7": [
+   "pass",
+   "Line 16 'They're up!' answers line 6 and leads back to line 1, scientists firing lightning at logs. No subscribe."
+  ],
+  "EN-S1": [
+   "pass",
+   "True core confirmed in sources; sources.md lists farmer, neighbour, clock, blanket and the one-then-fifty order as invented staging for the description."
+  ],
+  "EN-S2": [
+   "fail",
+   "251 words against 225-240. Fish plane had 240 words and ran 76.1 s, Frozen fruit 226 and about 69 s, so this take is likely 77 to 80 s, over the longest accepted regular length."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: scientists fire lightning at logs, 'not to burn them, but to grow twice as many mushrooms'."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery line 3, calm hero 4, stakes 5, gag 6, both piles 8 to 13, number fact 14, It's like 15, gag returns 16."
+  ],
+  "EN-S5": [
+   "pass",
+   "'Why Scientists Zap Mushrooms With Lightning': Why shape, 6 plain words, the reason is not given."
+  ]
+ },
+ "faults": [
+  {
+   "id": "EN-S2",
+   "at": 0,
+   "what": "251 words, likely 77 to 80 s; cut at least 11 words before the voice take, since the take fixes the length (lines 7, 11 and 14 have the most slack)",
+   "weight": "small"
+  },
+  {
+   "id": "S5",
+   "at": 52,
+   "what": "line 12 'one lonely mushroom' repeats Duck army's 'one lonely bunch' for the losing side; use another picture of the poor pile",
+   "weight": "small"
+  },
+  {
+   "at": 6,
+   "what": "line 3: the neighbour mocks and tumbles off the woodpile, close to Cow eyes' neighbour who falls off his donkey laughing",
+   "weight": "small"
+  },
+  {
+   "at": 18,
+   "what": "line 5: 'he has nothing to sell' is a mild stake; nothing is lost if the lightning fails, unlike Frozen fruit's wiped-out harvest",
+   "weight": "small"
+  }
+ ],
+ "summary": "The facts hold up against the papers themselves and the story is clear, with a fresh clock gag that pays off in the last line. It passes, but trim about 11 words and replace 'one lonely mushroom' before the voice is recorded."
+}

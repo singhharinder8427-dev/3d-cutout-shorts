@@ -24,9 +24,9 @@ Pages opened and read on 27 Dec 2026 (S5 and S6 are PDFs, text and charts read).
 | Nearby scientists (7) | S5, S6, S8, S9: Iwate University is in Morioka, the logs were in Sotoyama forest park, Morioka |
 | A treated and an untreated group (8) | S4, S5, S6, S7 |
 | 50,000 volts (9) | S4, S5, S6 (50 kV group), S1, S2, S8 (50,000 to 100,000) |
-| Fifty pulses (11) | S4 (1 to 50 pulses: 73 g to 153 g), S5 and S6 (50 kV, 50 times) |
-| The quiet logs gave almost nothing (12) | S5 fig. 9 and S6 fig. 4: 30 g from 15 untreated logs, against 2,290 g after 50 pulses. In S4, over four seasons, the gap was about double |
-| One zap woke about half the logs, fifty woke every one (14) | S6 fig. 6 and text: 15 logs each; one pulse left 7 bare, so 8 of 15 fruited; after 50 pulses all 15 did. S4 agrees on the direction (more pulses, more mushrooms). One team's test, told as "a real forest test" |
+| Fifty pulses (11) | S4 (1 to 50 pulses: 73 g to 153 g in the first season), S5 and S6 (50 kV, 50 times) |
+| The quiet logs gave almost nothing, told as "a single sleepy cap" (12) | S5 fig. 9 and S6 fig. 4: 30 g from 15 untreated logs, against 2,290 g after 50 pulses. In S4, over four seasons, the gap was about double |
+| One zap woke about half the logs, fifty woke every one (14) | S6 fig. 6 and text: 15 logs each; one pulse left 7 bare, so 8 of 15 fruited; after 50 pulses all 15 did. S4 and S5 report the same experiment, so this is one team's single test, told as "a real forest test". **First autumn only** ("that autumn"): over four seasons one pulse gave about as much as fifty (S4: 322 g and 317 g a log). Say "in the first season" in the description |
 | In a forest (1, 14) | S5 (matured "in the woods"; photo "Sotoyama park"), S6 (report plans outdoor logs; same photo), S8 and S9 (forest park) |
 | Nobody is quite sure why (15) | S1, S2, S4, S8, S9; S3 (a shock-wave idea by the team, and an outside expert: "little understanding of the mechanism") |
 
