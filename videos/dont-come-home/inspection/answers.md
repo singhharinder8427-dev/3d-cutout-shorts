@@ -18,6 +18,16 @@ Picture, one-go check (what each LOOK is):
 - 28.97 / 29.23 his legs appear, jump: he gets up behind the table; until then his legs are drawn under the table on the seated card, hidden by it.
 - 29.67 him flips front to back: he turns round to walk to the door; the card swings in 0.15 s.
 - 41.90 you jumps: the lens pushes past you into the phone.
-- 50.00 / 50.70 legs jump: steps, seen from the floor while the phone falls.
+- 50.00 / 51.23 legs jump: Maa stepping back, seen from the falling phone, at the picture's edge.
 - The rooms change at 2.30, 19.08, 22.00, 31.50, 42.45 and 55.08: compare the two pictures of each in `joins_*.jpg`; the lens flies through the glass.
 - calm.json is unchanged (hindi.json); the phone's fall stays inside it.
+
+Picture, round 1 (sent back), every point repaired:
+- 36.95 Maa sat, then stood in one frame, other clothes: the embroidery was missing on the seated drawing; both now come from one drawing. She leans, dips and rises over 0.55 s (36.45 to 37.0), the skirt falling in steps; legs same white and width.
+- 39.0 your hand: on your cheek, no longer under the mouth. Maa's whispering hand is beside her mouth, her two hands at 51.1 on her cheeks.
+- 51.2: the lens is moved so his whole face is in the picture; his open hand comes into the middle of the picture, then closes round us.
+- 12.4 to 15.5: the lens stands further back, he is whole beside the phone.
+- 29.66: the turn no longer goes below 0.6 of the width.
+- 30.25 / 31.1 / table leg: the inner room is black until he opens it again at 45.2 (no photo, no lamp before Papa's death is told); he fades into that dark while walking in. The little table is now a dark cupboard without legs.
+- 26.0: Maa's face and eyes are turned to him while she asks. 11.2: her hand is at the earphone (one in each ear now).
+- The call's clock runs. Terror stays on both faces (yours until the call is cut). Long arms hang in a bow. The red captions still lie over the shirt's lower half: the caption's place is fixed, letters have a dark edge.

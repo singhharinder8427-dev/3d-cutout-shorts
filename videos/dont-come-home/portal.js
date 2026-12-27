@@ -35,7 +35,7 @@ export function phone(w, here, other, P, { name, timer, back = '#27406e' }) {
   const cam = other.eye, tiers = new Map(), win = V(...P.win), ry = P.yaw, loc = V(0, 0, 0), sz = new THREE.Vector2(), old = new THREE.Vector4(); let lit = true, px = 1;
   const me = { g, glass, u, busy: false,
     /** call after the phone is posed and the lens is set */
-    aim(T, on = 1, ring = 0) {
+    aim(T, on = 1, ring = 0) { u.ui.value = pic(P === PA ? 'a' : 'b', name, `00:${String(Math.floor(T)).padStart(2, '0')}`);
       lit = on > 0.01; u.on.value = on; u.ring.value = ring; g.updateWorldMatrix(true, true); const q = glassAt(T, P), k = P.k, C = (P === PA ? canonA : canonB)(T); loc.copy(w.camera.position); glass.worldToLocal(loc); u.uiK.value = 1 - sm(0.0, 0.55, q);
       const e = [lerp(C.e[0], loc.x * k, q), lerp(C.e[1], loc.y * k, q), Math.exp(lerp(Math.log(C.e[2]), Math.log(Math.max(0.05, loc.z * k)), q))], c = [lerp(C.c[0], 0, q), lerp(C.c[1], 0, q)], hw = Math.exp(lerp(Math.log(C.hw), Math.log(PHONE.w * k / 2), q)), hh = hw * PHONE.h / PHONE.w;
       cam.position.set(e[0], e[1], e[2]).applyAxisAngle(V(0, 1, 0), ry).add(win).add(other.off); cam.rotation.set(0, ry, 0, 'YXZ'); cam.near = 0.06; cam.far = 90; const s = cam.near / e[2]; cam.projectionMatrix.makePerspective((c[0] - hw - e[0]) * s, (c[0] + hw - e[0]) * s, (c[1] + hh - e[1]) * s, (c[1] - hh - e[1]) * s, cam.near, cam.far); cam.projectionMatrixInverse.copy(cam.projectionMatrix).invert(); cam.updateMatrixWorld(true); cam.fov = 2 * Math.atan(hh / e[2]) * 180 / Math.PI;
