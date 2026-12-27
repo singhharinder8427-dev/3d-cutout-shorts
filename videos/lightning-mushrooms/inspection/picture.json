@@ -1,0 +1,210 @@
+{
+ "gate": "picture",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-27 08:21 UTC",
+ "subject": "scene.js",
+ "subject_sha": "e221b51f51eb89a687749589b683f124a839d627785400057240010ee1c939eb",
+ "sources": "e458129bed38f44c0959b5d9676935cfef72ba131b33d3fd96f7c487c09042c1",
+ "items": {
+  "P1": [
+   "pass",
+   "report.md: all 16 beats pass at full run and qa.mjs camera re-run on a copy passes every line. The picture faults below pass those numbers"
+  ],
+  "P2": [
+   "pass",
+   "Looked at all 2163 frames in number and 360 in pictures: no bob or tremble; hardest jolt 112 (limit 420), tremble 0.29 deg"
+  ],
+  "P3": [
+   "pass",
+   "Full-size frames 5.10, 12.50, 34.30, 42.90, 66.30 s: faces sharp, no focus hunt. The stills carry no motion blur, so smear must be looked at on the film"
+  ],
+  "P4": [
+   "fail",
+   "29.00 to 29.03 s: the lead scientist with the print is simply there, one frame later, close to the lens beside the neighbour. 21.63 to 21.70 s and 22.60 to 22.67 s: the snow comes and goes in two frames. 23.10 s: big puddles appear in one frame"
+  ],
+  "P5": [
+   "fail",
+   "22.60 to 22.67 s: almost half the picture flips from white to green, brightness -43 of 255 in two frames. Nightfall at 71.1 to 71.5, dusk at 35.9 to 36.3 and fog at 45.4 to 46.0 s do glide"
+  ],
+  "P6": [
+   "pass",
+   "15.7 to 18.0 s farmer with the log, 4.83 to 5.17 s assistant, 33.2 to 33.6 s lead: legs alternate, feet planted"
+  ],
+  "P7": [
+   "pass",
+   "No one walks away in this film; the farmer 15.7 to 18.0 s walks across the picture, forwards"
+  ],
+  "P8": [
+   "pass",
+   "Only a toy-like tree frog (47.2 to 49.9 s), front and side: whole, clean face. It does not walk. It hovers, see also"
+  ],
+  "P9": [
+   "pass",
+   "Full size 5.10, 16.00, 24.60, 31.50, 34.30, 61.50 s: black line arms, round hands, joined; both on the rod, on the print, on the purse"
+  ],
+  "P10": [
+   "pass",
+   "Log 15.7 to 18.4, clock 26.1 to 27.0, dome 32.1 to 32.97, rod 33.3 to 34.4, blanket 35.2, dug mushrooms 67.3 to 67.9 s: a hand each time. The heap at 68.1 s slides by itself, as planned"
+  ],
+  "P11": [
+   "na",
+   "Nobody sits; the little mushrooms lie in beds"
+  ],
+  "P12": [
+   "pass",
+   "Nobody lies or falls. Ducking heads 37.5 to 38.5 s and the snore lean 16.8 to 17.2 s keep their shape"
+  ],
+  "P13": [
+   "fail",
+   "35.50 to 35.67 s: the blanket stands as a spike through the neighbour's nose and mouth. Small: 49.87 to 50.00 s the top of his head is out of the frame; 65.9 to 66.5 s both men are deadpan side by side"
+  ],
+  "P14": [
+   "pass",
+   "12.50, 34.30, 61.50, 66.30 s: soft shadows from the feet, same way, not black"
+  ],
+  "P15": [
+   "pass",
+   "Bolt 38.70, 38.90, 39.70 s: strike, glowing wood, steam. Flame 5.10, 5.50, 5.70 s: lit, blown out, wisp. Bubble 17.17, 17.23, 17.33 s: pop, drops, gone"
+  ],
+  "P16": [
+   "pass",
+   "Every 0.2 s looked at; the lens passes close to the blanket pile and two men at 49.9 to 50.1 s and to a fern at 61.5 s but goes through nothing"
+  ],
+  "P17": [
+   "pass",
+   "50,000 VOLTS 37.1 to 40.1, x 2 board 6.3 to 7.6, ZAPS 50 44.5 to 45.6, 1 ZAP 55.3 to 58.0, 50 ZAPS 58.7 to 60.4 s: right, whole, long enough"
+  ],
+  "P18": [
+   "pass",
+   "No headless coat, nothing that undoes the story. Small things behind the people: see also (sawn-off trunks 60.7 s, floating dome 53.3 s)"
+  ],
+  "P19": [
+   "pass",
+   "Fastest turn 66 deg/s at 50.1 s; no snap push seen"
+  ],
+  "P20": [
+   "pass",
+   "Log opens at 20.6 on 'hide', cap out at 48.4 on 'peeks', burst at 51.5 on 'burst', clock up at 68.2 s after 'buried'"
+  ],
+  "P21": [
+   "pass",
+   "Nearest is 40.9 to 41.5 s, glowing logs across the frame, and 65.5 to 65.8 s in transit; both full of detail"
+  ],
+  "P22": [
+   "pass",
+   "12.50 and 66.30 s full size: bark, moss, ferns, flowers, puddle mirrors, stone lantern, real clouds"
+  ],
+  "P23": [
+   "pass",
+   "Farmer 11.7 to 13.6, neighbour 14.1 to 15.5 and 28.0 to 28.9, farmer 70.3 to 70.6 s: mouth shapes change with the words. Judged by picture only, sound not heard"
+  ],
+  "P24": [
+   "fail",
+   "52.9 to 54.0 s: the board promises faces that squeeze, elbow and glare on 'shoving'; the lens is then so far back that the mushrooms are dots and the picture is people cheering. Seasons were to melt from the edges and do not. Rest is there"
+  ],
+  "P25": [
+   "pass",
+   "Last word ends 70.62 s, faces held to about 71.1; 72.10 against 0.00 s in the loop sheet: same people, same place, only the sparks differ"
+  ],
+  "P26": [
+   "pass",
+   "No emblem: a bolt on the switch box, plain hard hat, plain coat"
+  ],
+  "EN-P1": [
+   "pass",
+   "61.50 s: lead beige, assistant and farmer pale, neighbour fair; four different, none brown"
+  ],
+  "EN-P2": [
+   "pass",
+   "No red eyes. (An angry grin at 53.2 to 53.5 s, see also)"
+  ],
+  "EN-P4": [
+   "pass",
+   "pace.py run by me: travel 3.0 (the bare minimum), turning 14.0, 35.8 moves a minute, 7% still, no slow stretch"
+  ],
+  "EN-P5": [
+   "pass",
+   "cool.py run by me: balance -18.3, 0% warm; 0 to 3 s violet and blue. Warmest is 23.02 s, green summer rain at -4, still cold. Faces natural"
+  ],
+  "EN-P3": [
+   "pass",
+   "All seven camera numbers inside calm/english.json"
+  ]
+ },
+ "faults": [
+  {
+   "id": "P4",
+   "at": 29.03,
+   "what": "The lead scientist with the print pops into the picture in one frame, large, beside the talking neighbour (29.00 s empty, 29.03 s there). The report's people check missed it. She must not be shown until the pile is below the frame (about 29.5 s); at 29.07 s the neighbour's arm also snaps from his ear back to the clock",
+   "weight": "serious"
+  },
+  {
+   "id": "P5",
+   "at": 22.63,
+   "what": "Snow on the ground goes from full white to green grass in two frames (22.60 to 22.67 s) and comes as fast (21.63 to 21.70 s), over nearly half the picture: reads as a flash or a cut. Spread each over at least 0.3 s, melting in patches",
+   "weight": "serious"
+  },
+  {
+   "id": "P13",
+   "at": 35.57,
+   "what": "The thrown blanket pierces the neighbour's face: a cloth spike over his nose and mouth from 35.50 to 35.67 s, on the word the shot is about. Keep the cloth's near edge in his hands, in front of the chest",
+   "weight": "serious"
+  },
+  {
+   "id": "P4",
+   "at": 23.1,
+   "what": "The summer puddles, one a third of the width, appear in one frame",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 53.2,
+   "what": "On 'shoving each other aside' the mushrooms are too small to see any shoving; stay close about half a second longer before pulling back",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 49.93,
+   "what": "Neighbour's head cut off by the top of the frame for about 0.15 s as the lens passes from the blanket to the woodpile",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 66.1,
+   "what": "Farmer and neighbour both deadpan side by side for 0.6 s, before the funniest moment; the farmer could already be smiling",
+   "weight": "small"
+  },
+  {
+   "at": 60.9,
+   "what": "Two cedar trunks behind the shruggers end in a square, sawn-off top inside the picture (60.6 to 61.8 s)",
+   "weight": "small"
+  },
+  {
+   "at": 47.7,
+   "what": "The frog hovers over the blanket: its shadow lies clear below it (47.2 to 48.3 s)",
+   "weight": "small"
+  },
+  {
+   "at": 53.33,
+   "what": "Farmer and assistant flash an angry, wicked grin in the middle of happy cheering (53.2 to 53.5 s; farmer also 43.9 s)",
+   "weight": "small"
+  },
+  {
+   "at": 2.9,
+   "what": "The switch box's cable hangs exactly along the lead's leg and ends at her foot: she seems to have a third leg (0 to 3 s)",
+   "weight": "small"
+  },
+  {
+   "at": 53.3,
+   "what": "In the fog the university's blue dome floats above the trees like a saucer (53.0 to 53.8 s)",
+   "weight": "small"
+  },
+  {
+   "at": 42.9,
+   "what": "The moss on the fallen cedar stops at a straight vertical edge, a seam in the texture",
+   "weight": "small"
+  }
+ ],
+ "summary": "Strong, cold, detailed and readable film with a lively calm camera, but three things must go before the render: the scientist who pops in at 29.03 s, the snow that switches on and off in two frames at 21.7 and 22.6 s, and the blanket through the neighbour's face at 35.6 s. Ten small faults are listed too; I judged stills only (all 2163 frames at half size, 25 at full), heard nothing, and motion blur is untested."
+}

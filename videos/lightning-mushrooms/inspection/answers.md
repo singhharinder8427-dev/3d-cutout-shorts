@@ -42,3 +42,9 @@ The rows that are left, each looked at:
 - 32.77 s cable: she lifts the rod outside the left edge and the cable follows her.
 - 40.30 s and 44.07 s light: the lightning running into the wood, and the third bolt.
 - 29.0 s: the word "but" passes over the neighbour's hat for about five frames while the lens climbs past him to the university.
+
+# Picture, after round 1 (3 serious, 10 small): all repaired
+- 29.03 s: she is shown only from 29.56 s, when the woodpile has left the frame. The neighbour keeps his hand at his ear.
+- Snow: comes over about 0.8 s and melts over about 0.9 s in patches (own noise in the ground, not the soil picture); the moods glide with it.
+- Blanket: held further out; the part near him no longer flies up; it goes back over the pile before it goes sideways. Looked at 35.3 to 35.8 s.
+- Small: no summer puddles at all; the lens stays at the shoving caps until 53.0 s; the four come back behind the lens at 51 s, so nobody's head is cut at 49.9 s; the farmer smiles at 66 s; branches of the big cedars hang higher (they had hidden the trunks in a straight line); frog lowered onto the cloth; no more angry grins; the switch cable runs away from her leg; the university fades in the fog; the bark of the fallen cedar is mirrored, no seam.
