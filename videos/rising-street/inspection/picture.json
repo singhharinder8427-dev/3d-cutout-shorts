@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 1,
+ "round": 2,
  "passed": false,
- "time": "2026-12-27 08:42 UTC",
+ "time": "2026-12-27 08:55 UTC",
  "subject": "scene.js",
  "subject_sha": "9e4526ab07f3aa4946c84d093e1ecb316237c7e67e1a83f341e7893f2d13c861",
- "sources": "baff16ceb98dc8a578bbc9fc8a1d72e849b71cdfa038a151e4d0b6e39a583c49",
+ "sources": "9678e884cdfb4099ae104dc8172fb5705c544707f23b10ecb271a1a9ae94e335",
  "items": {
   "P1": [
    "pass",
@@ -20,8 +20,8 @@
    "faces sharp at 0.4, 25.8, 57.4, 71.0, 75.0 s full size; only the NO BOTTOM HERE board blurs for 2 frames as it passes the lens (24.63 s, 9.0 s). Stills have no motion blur, so smear cannot be judged yet"
   ],
   "P4": [
-   "fail",
-   "67.90 s and 72.20 s: a solid black rectangle flashes for one frame over the seller's feet/boots; reproducible, found by scanning every frame"
+   "pass",
+   "67.27-68.6 and 72.0-73.4 s drawn frame by frame: no black rectangle at 67.90, 72.20 or beside them; mud ring and drops start clean"
   ],
   "P5": [
    "pass",
@@ -32,8 +32,8 @@
    "50.4-50.8 s family and 67.3-69.2 s seller take real steps; socks and boots meet the mud"
   ],
   "P7": [
-   "fail",
-   "70.8-72.0 s: the seller goes back toward his boots, away from the lens, with his face to us: he walks backwards for over a second in the last gag"
+   "pass",
+   "69.4-72.0 s: seller stands on one spot in his socks, looks unhappy, no backward steps"
   ],
   "P8": [
    "pass",
@@ -41,11 +41,11 @@
   ],
   "P9": [
    "fail",
-   "39.8-40.5 s: coin man's hand is a black ball stuck on his cheek with no arm, bits of arm poke out of his shirt. 66.6 s: seller's left hand floats beside him without an arm"
+   "39.7-40.6 s coin man repaired: arm from shoulder to hand, coin clear of the face, then in the gap. But 66.5-66.63 s the seller's left hand still lies on the mud with no arm"
   ],
   "P10": [
-   "fail",
-   "30.0-30.2 s clay shoppers appear in the air above the boot's sole while its opening points the other way; 25.8 s crank floats off its post with the hand above it"
+   "pass",
+   "30.07-30.3 s clay shoppers fall out of the boot's opening; 25.6-26 s crank sits on its post"
   ],
   "P11": [
    "na",
@@ -53,11 +53,11 @@
   ],
   "P12": [
    "fail",
-   "2.13-2.45 s: seen from above, the front crawler's back end is a glossy white ball that covers the second man's eye"
+   "2.2-2.47 s: a pale grey-blue disc still pokes through the second man's face and covers his eye; only its colour changed"
   ],
   "P13": [
    "fail",
-   "0.2-0.9 s a grey anchor plate and rod cross the lady's face in the opening; 60-62.8 s the TUE and MON flags cover the eyes and mouth of the man behind the staff; 63-64.4 s two workers rage while the news is good"
+   "0.3-0.7 s lady's face is clear, 63.4-63.8 s workers smile; but at 60.0-60.2 s TUE and at 61.8 s WED still cover a face behind the staff"
   ],
   "P14": [
    "pass",
@@ -69,7 +69,7 @@
   ],
   "P16": [
    "fail",
-   "50.53-50.77 s: the blue lady's skirt hangs down through the sidewalk above our heads; 66.6-66.8 s ladder rails run through the seller's body. The lens itself hits nothing: 45.73 s it passes the shop door edge cleanly"
+   "50.47-50.87 s no skirt under the sidewalk any more. 66.5-66.63 s a grey rail still runs over the seller's mouth and apron"
   ],
   "P17": [
    "pass",
@@ -84,8 +84,8 @@
    "fastest turn 248 deg/s at 14.9 s; crossings 14.5-15.1 and 33.1-33.7 s are quick but over 0.3 s"
   ],
   "P20": [
-   "fail",
-   "60.0 s: the board already says 4 FEET 8, 0.9 s before '4' and 2 s before '8 inches'"
+   "pass",
+   "60.70 s no board; 4 FEET 8 flips open at 60.87 s, on the word 4"
   ],
   "P21": [
    "pass",
@@ -100,8 +100,8 @@
    "12.6-14.2, 31.4-32.9 s seller and 74.0-75.0 s lady open and close on the words; the seller's crying mouth starts at 74.8 s, after most of her line"
   ],
   "P24": [
-   "fail",
-   "promised and missing: the seller turns and wades back (71 s), a clay row with a zigzag crack that reads as shops (26.8 s shows blank boxes parting). A window washer replaces the maid at 65.6 s: not worse"
+   "pass",
+   "26.7-28.6 s clay street has windows, people and a black zigzag crack; the seller stays and does not wade back: listed in the answers and not worse"
   ],
   "P25": [
    "pass",
@@ -134,120 +134,39 @@
  },
  "faults": [
   {
-   "id": "P4",
-   "at": 67.9,
-   "what": "solid black rectangle, about 20% of the width, over the boot for one frame (frame 2037), just as the first mud splash starts. Likely the splash or ring drawn at zero size on its first frame",
-   "weight": "serious"
-  },
-  {
-   "id": "P4",
-   "at": 72.2,
-   "what": "the same black rectangle over the seller's feet for one frame (frame 2166), as the ring round his feet starts",
-   "weight": "serious"
-  },
-  {
-   "id": "P7",
-   "at": 71.0,
-   "what": "70.8-72.0 s: seller walks backwards to his boots, face to the lens; the storyboard says he turns. Show his back, or let him stay and only reach",
-   "weight": "serious"
-  },
-  {
-   "id": "P9",
-   "at": 40.0,
-   "what": "39.8-40.5 s, the point of the shot: the coin comes out through his face as a slice, the hand is a ball on his cheek without an arm, arm bits stick out of the shirt; the coin is in the gap only about 0.3 s before the lens leaves",
-   "weight": "serious"
-  },
-  {
    "id": "P12",
    "at": 2.3,
-   "what": "2.13-2.45 s, in the hook: the first crawler's behind shows as a glossy white ball over the second man's eye",
+   "what": "2.2-2.47 s, in the hook: the first crawler's back end still comes through the second man's face as a flat pale grey disc, up to about 40% of the face width, over his eye. It was recoloured, not removed. Hide that body part or move the two men apart in depth",
    "weight": "serious"
   },
   {
-   "id": "P16",
-   "at": 50.6,
-   "what": "50.53-50.77 s: blue skirt with its frill hangs through the sidewalk from above, at the top of the picture, 8 frames",
-   "weight": "small"
-  },
-  {
-   "id": "P16",
-   "at": 66.6,
-   "what": "66.5-66.9 s: ladder rails run through the seller's chest and apron as he comes up",
-   "weight": "small"
-  },
-  {
    "id": "P9",
-   "at": 66.6,
-   "what": "seller's left hand floats beside him with no arm",
+   "at": 66.55,
+   "what": "66.5-66.63 s: seller's left hand lies on the mud without an arm, about 5 frames",
+   "weight": "small"
+  },
+  {
+   "id": "P16",
+   "at": 66.55,
+   "what": "66.5-66.63 s: a grey rail runs from the seller's mouth down over his apron",
    "weight": "small"
   },
   {
    "id": "P13",
-   "at": 0.4,
-   "what": "0.2-0.9 s: anchor plate and rod of the sidewalk slide over the lady's chin and cheek in the first second",
+   "at": 60.1,
+   "what": "60.0-60.2 s TUE and 61.8 s WED flag cover the face of a small man far behind the staff",
    "weight": "small"
   },
   {
-   "id": "P13",
-   "at": 61.0,
-   "what": "60-62.8 s: day flags cover the face of the man behind the staff; move him aside",
+   "at": 66.65,
+   "what": "66.6-66.77 s: a big pale green whistle sinks into the seller's apron as he climbs, with no hand or cord",
    "weight": "small"
   },
   {
-   "id": "P13",
-   "at": 63.8,
-   "what": "63.0-64.4 s: two workers look furious under the good news; make them proud",
-   "weight": "small"
-  },
-  {
-   "id": "P20",
-   "at": 60.0,
-   "what": "4 FEET 8 is on the board 0.9 s before it is spoken",
-   "weight": "small"
-  },
-  {
-   "id": "P10",
-   "at": 30.0,
-   "what": "clay shoppers appear in the air at the sole end, not out of the boot's opening",
-   "weight": "small"
-  },
-  {
-   "id": "P10",
-   "at": 25.8,
-   "what": "the crank floats beside its post and the hand is above it, not on it",
-   "weight": "small"
-  },
-  {
-   "id": "P24",
-   "at": 26.8,
-   "what": "the clay row is blank boxes: no windows or doors, no crack line, so 'the walls crack' is hard to read",
-   "weight": "small"
-  },
-  {
-   "at": 71.0,
-   "what": "66.9-75.4 s: the lady's teal hem shows as a fringe under the sidewalk beam all through the last gag",
-   "weight": "small"
-  },
-  {
-   "at": 65.8,
-   "what": "the newsboy is at the bank at 64.6 s and beside the hat shop, without his paper, at 65.7 s",
-   "weight": "small"
-  },
-  {
-   "at": 59.6,
-   "what": "59.6-64 s: workers' arms make huge wire hoops up to the bars, longer than their bodies; at 5.8 and 23.8 s an arm line crosses an eye",
-   "weight": "small"
-  },
-  {
-   "at": 24.6,
-   "what": "the caption 'but if one' lies on the word HERE of the board for about 3 frames",
-   "weight": "small"
-  },
-  {
-   "at": 67.7,
-   "what": "67.6-68.2 s: the white umbrella hook lies over the seller's hat and forehead",
+   "at": 61.4,
+   "what": "one man in a purple cap still scowls among the happy workers, 60.7-61.6 s, and behind the seller 68.6-73.7 s",
    "weight": "small"
   }
  ],
- "summary": "Not ready to render: five serious faults, two of them a black rectangle flashing for one frame at 67.90 and 72.20 s; the others are the seller walking backwards at 71 s, the broken coin hand at 40 s and a white ball over a face in the hook at 2.3 s. The rest is rich, cold and lively and passes its numbers; judged from every frame at half size without motion blur or sound."
+ "summary": "Four of the five serious faults are gone: both black boxes, the backward walk and the broken coin hand; the disc over a man's eye in the hook at 2.2-2.47 s is still there in another colour, so the film goes back for that one. Judged only on the repaired seconds, from half-size stills without motion blur or sound."
 }
