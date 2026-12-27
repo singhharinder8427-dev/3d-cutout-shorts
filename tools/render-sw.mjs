@@ -159,6 +159,11 @@ if (has('audio-cues')) {
   state.provider = (() => { let sent = false; return () => (sent ? { type: 'done' } : (sent = true, { type: 'camera' })); })(); state.stats = [];
   await runWorkers(1, { timeoutS: 300 });
   const a = state.stats.find((s) => s.kind === 'camera')?.data || []; fs.writeFileSync(path.join(OUT, 'camera_path.json'), JSON.stringify(a)); console.log(`CAMERA: ${a.length} frames -> out/camera_path.json`);
+} else if (has('trace')) {      // every frame posed, nothing drawn (kit/trace.js); read by inspector/onego.mjs
+  const n = Math.round(info.duration * 30), N = parseInt(arg('workers', '3')), a = Math.round(parseFloat(arg('from', '0')) * 30), b = Math.min(n, Math.round(parseFloat(arg('to', '1e6')) * 30)), size = Math.max(60, Math.ceil((b - a) / N / 3)), jobs = [];
+  for (let k = a; k < b; k += size) jobs.push({ type: 'trace', from: Math.max(0, k - 1), to: Math.min(b, k + size) });      // each run starts one frame early, so nothing is missed at its edge
+  state.provider = () => jobs.shift() || { type: 'done' }; state.stats = []; await runWorkers(N, { timeoutS: 1500 });
+  const d = state.stats.filter((s) => s.kind === 'trace').map((s) => s.data).sort((p, q) => p.from - q.from); fs.writeFileSync(path.join(OUT, 'trace.json'), JSON.stringify(d)); console.log(`TRACE: ${b - a} frames -> out/trace.json`);
 } else if (has('anatomy')) {
   state.provider = (() => { let sent = false; return () => (sent ? { type: 'done' } : (sent = true, { type: 'anatomy' })); })(); state.stats = [];
   await runWorkers(1, { timeoutS: 300 });
