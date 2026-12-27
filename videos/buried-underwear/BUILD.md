@@ -13,3 +13,7 @@ One world, one camera curve, one timetable for every object. Storyboard: `storyb
 
 ## Learned
 - Render parts read the source files live: never edit them while a render runs. A render started with `nohup ... &` inside a tool call looked dead (the process list was searched for the wrong name) and blocked the port for the next one: start renders as background tasks and look for `render-sw`.
+
+## Finished (27 December)
+`final/why-farmers-bury-their-underwear.mp4`: 76.1 s, 1080x1920, 88 MB. Rebuild: `render.py final`, `tools/audio/mix.py` (with `--no-music` copied to `mix_effects.wav`), `finish.sh`, `finish.sh effects`.
+Left open (small): powder at 45.5-47.9 s looks like a beaded stick; captions on white pairs at 56.3-57.6 s; both farmers away from the open holes at 64-66 s; the volunteer's badge at 55-60 s is a red cross on white (kit pattern `cross`): make it a white cross on red if that part is ever rendered again.

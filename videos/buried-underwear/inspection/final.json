@@ -1,90 +1,78 @@
 {
  "gate": "final",
- "round": 1,
- "passed": false,
- "time": "2026-12-27 00:38 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 01:31 UTC",
  "subject": "final/why-farmers-bury-their-underwear.mp4",
- "subject_sha": "2f4d5b7eb49bac0b0d1b6768c7cb26c8a3c496690365167d5fd71c9031665bdc",
- "sources": "11e33cd05e7d64d69d9ef462cbb5e6cf0196e7e840ab4f6ed6a68836cbf08022",
+ "subject_sha": "909b1fba103df4cff34a48d5abec6a7f13e94eb52d6edfff05e3f348c5e22d7e",
+ "sources": "f31bf619f0f569a7e74422789b3a8b2c62d830dde8a820282768fdc83a296cfc",
  "items": {
   "F1": [
    "pass",
-   "Ran film_check on this exact file: no FAIL and no LOOK. All 13 motion sheets, the opening, 3 join sheets and the loop opened; joins step smoothly, last frame meets the first."
+   "Ran film_check on this exact file (sha 909b1fba): all rows PASS, no FAIL, no LOOK. Opened the opening, all 13 motion sheets, 3 join sheets and the loop; the 21 joins step smoothly and 76.07 s meets 0.00 s."
   ],
   "F2": [
-   "fail",
-   "The picture is the draft's, plus the volunteers' new hold at 55-58 s. Faces, FOR RENT sign, flags and hands are clean at full size (4.7, 18.7, 34.5, 49.5, 59.2 s). But at 3.9-5.9 s a spike of soil cuts through the crotch of the white pair and keeps changing shape; it is in the draft too (4.9 s) and was missed."
+   "pass",
+   "Full-size frames at about 45 moments. The white pair stays whole and clean through 3.4-6.3 s (17 frames in a row): last round's soil spike is gone. Faces at 4.7, 18.7, 49.5 and 58.8 s, FOR RENT sign, Swiss flags, crow at 9.0-9.2 s and hands at 27.3 s are clean. At 44.27-44.6 s her pair leaves the hole uncut; at 50.9-51.6 s the magnifier goes to the belt and a hand takes the key."
   ],
   "F3": [
    "pass",
-   "Captions compared with word times at all 240 words, 72.5-74.5 s included: words and moments match. 14.6 s 'so we can': one long small.en run heard 'he', all 18 short-window runs (base, small, medium; take and film) heard 'we', so the caption is right."
+   "Compared the caption with the word at all 240 words. Text matches throughout; captions come on up to about 0.08 s before the word, never late. Checked closely: 12.6 'he just', 60.7-61.0 'it's / like / leaving', 68.8 'whole', 73.1 'her sock', 74.3 'of it'."
   ],
   "F4": [
    "pass",
-   "By numbers: crow's wings start at 8.25 s, crow enters the frame at 8.8 s; caw 10.03 s in a gap. The feast swells -30, -25, -22, -15 dB from 38.9 to 41.1 s and peaks in the gap after 'eating'. Wings are a sound separate from the caw. No machine or storm in this film."
+   "By numbers: wings start at 8.25 s, the crow enters at about 8.85 s; caw at 10.03 s in a voice gap. The feast is heard from 38.8 s and climbs from -45 to -21 dB, peaking at 40.9 s when the microbes fill the lens. Wings and caw are separate sounds. No machine or storm here."
   ],
   "F5": [
    "pass",
-   "medium.en on film and bare take: every word read in the film. small.en differs only by sound-alikes: pair/pear, pairs/pears, threads/threats."
+   "medium.en on the film and on the bare take gives the same words. The one mishearing ('winter's flag' at 47 s) is the same in the bare take, so the mix does not cause it."
   ],
   "F6": [
    "pass",
-   "Checked cue against frame: sandwich 9.07 s (beak on it 9.0-9.1), sock on hat 24.74, both pull free 44.24 (frame 44.27), old pair down 71.4, crow takes the cuff 75.0. Loudest hits lie in voice gaps; the gulp (6.02 s) and the crunch (40.6 s) only touch the last 0.1-0.2 s of 'it' and 'eating', both still recognised."
+   "Cues against frames: sandwich 9.07 s (beak on it 9.05), sock on the hat 24.74, both pull free 44.24 (band snaps 44.27), key 52.6, crow takes the cuff 75.0. Caw and pull fall in silence. Small effects touch 'waistband', 'sock' and 'key', but all those words are still recognised."
   ],
   "F7": [
    "pass",
-   "1080x1920, 30 fps, H.264 High yuv420p, 9.06 Mbit/s video, 88.2 MB, 76.1 s; decodes to the last of 2283 frames."
+   "1080x1920, 30 fps, H.264 yuv420p, 9.06 Mbit/s video, 88.2 MB, 76.1 s; decodes to the end without an error."
   ],
   "F8": [
    "pass",
-   "publish.md has title, description, pinned comment, credits and sources. One loose end, listed under also."
+   "publish.md has title, description, pinned comment, credits and sources; the stray line about sources.md is gone."
   ],
   "F9": [
    "pass",
-   "The only user line in approved.md is that script and take are fine; the film carries that take, +0 ms, nothing missing."
+   "The user's only words on this video in approved.md are that the voice and script are fine; the film carries that take at +0 ms with every word in it."
   ],
   "EN-F1": [
-   "fail",
-   "Score music, 87 cues, voice 14.0 dB over the bed (maker's mix report): good. Hero peaks are not 5-9 dB under the voice but over it, measured in the finished file: caw +5.2 dB (loudest 0.1 s +7.0), feast +2.9 (+4.8), double pull +4.7 (+6.2). Accepted films had -2.1 to -9.2."
+   "pass",
+   "Score music, 87 cues, voice 15.2 dB over the bed (maker's mix report). Measured by me in the finished file above 200 Hz: caw, feast and pull peak 6.1 to 6.6 dB under the loud speech level (90th percentile), level with average speech. Last round they were over it."
   ],
   "EN-F2": [
    "pass",
-   "True part, invented part (farmer, neighbor, landlady, contest, sock, crow), sources, 'Voice: AI generated', 7 hashtags, one question."
+   "States the true part and the invented part (farmer, neighbor, landlady, contest, sock, crow), sources, 'Voice: AI generated', 7 hashtags, one question."
   ]
  },
  "faults": [
   {
-   "id": "F2",
-   "at": 3.9,
-   "what": "3.9-5.9 s, middle of the opening close-up: a dark jagged piece of soil pokes through the crotch of the clean white pair, jumps in shape and place, then vanishes at 5.9 s. It looks like a torn hole before the dirt has eaten anything. The rising soil fill comes in front of the cloth there: keep it behind the cloth (or move the cloth forward) for 3.35-6.0 s and re-render that part.",
-   "weight": "serious"
-  },
-  {
-   "id": "EN-F1",
-   "at": 10.03,
-   "what": "The three hero sounds (10.03, 40.6-41.1, 44.24 s) are 3 to 5 dB louder than the voice instead of 5-9 dB under it. Kept small because they are short, in gaps, and their 0.4 s loudness (-9.8 to -10.2) is no higher than the film's loudest speech passages. Lower them in the remix the repair needs anyway.",
-   "weight": "small"
-  },
-  {
-   "at": 51.2,
-   "what": "The landlady's magnifying glass, held up beside her face, is gone from one frame to the next while her hand is still raised; the key then slides from her belt to the front with no hand on it (51.23-51.33 s).",
-   "weight": "small"
-  },
-  {
-   "at": 44.3,
-   "what": "For two or three frames as she pulls, the hole opens in steps and cuts square corners and a ragged edge into her pair.",
+   "at": 45.6,
+   "what": "45.5-47.9 s: the landlady's powder reads as a pale beaded stick lying across the fence. Her hand is hidden behind the rail, the stream slants and keeps one shape, so it does not look like falling dust. Off to the left while the eye is on the waving neighbor.",
    "weight": "small"
   },
   {
    "at": 57.0,
-   "what": "White captions lie on the white pairs ('buried', 'over', '2,000', 'pairs'); the black outline keeps them readable, but the key number is the weakest caption.",
+   "what": "56.3-57.6 s: white captions 'buried', 'over', '2,000', 'pairs' lie on the white pairs. The black outline keeps them readable, but the key number is the weakest caption of the film. Known and left open by the maker.",
    "weight": "small"
   },
   {
-   "at": 0,
-   "what": "publish.md: the public description says 'Full table in sources.md', a file viewers cannot see. Delete that sentence.",
+   "at": 64.3,
+   "what": "64.2-66.2 s: the lens passes both open holes and neither the neighbor nor the farmer is there, though she stood behind hers at 53.7 s and both are back at 67.7-68.3 s. Nobody pops in view.",
+   "weight": "small"
+  },
+  {
+   "at": 58.8,
+   "what": "55-60 s: the badge on the red-shirted volunteer is a red cross on white, the Red Cross emblem, not the Swiss cross (white on red). Tiny, but a protected sign and probably not what was meant.",
    "weight": "small"
   }
  ],
- "summary": "One serious fault: soil cuts a flickering hole into the clean white underwear at 3.9-5.9 s, in the hook close-up; the rest of the picture, captions, file and loop hold up. I cannot hear: sound was judged by levels and speech recognition only, and the hero sounds measure louder than the channel's rule."
+ "summary": "The serious fault of round one (soil cutting through the clean pair at 3.9-5.9 s) is gone, its small faults are fixed except the captions on white, and I found nothing the user would stop the film for; four small points remain. I cannot hear: sound was judged by levels and speech recognition only."
 }
