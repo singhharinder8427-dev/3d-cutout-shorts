@@ -13,7 +13,7 @@ export const LN = { x: 17, y: 0.25, z: 0, w: 0 }, PT = { x: 0, y: 0, z: 0, w: 1 
     if (!C.lights_fragment_begin.includes(a) || !C.lights_fragment_begin.includes(b)) throw new Error('shade.js: three changed its light loop');
     C.lights_fragment_begin = C.lights_fragment_begin.replace('vec3 geometryNormal = normal;', 'vec3 geometryNormal = normal; vec3 wpU = cameraPosition + (vec4(geometryPosition, 0.0) * viewMatrix).xyz;')
       .replace(a, `${a}\n #if UNROLLED_LOOP_INDEX == 0\n { float ly = uLN.x + uLN.y * (wpU.z + 34.0), lk = smoothstep(ly - 0.35, ly + 0.35, wpU.y) * (1.0 - 0.86 * uLN.z); ${MASK} directLight.color *= mix(uSH * mix(vec3(1.0), vec3(0.95, 0.82, 0.55), mM), vec3(1.0), lk); }\n #endif`)
-      .replace(b, `${b}\n { ${MASK} gMM = mM; directLight.color *= mM; directLight.visible = mM > 0.001; }`);
+      .replace(b, `${b}\n { ${MASK} gMM = mM; float lyS = uLN.x + uLN.y * (wpU.z + 34.0), dayS = smoothstep(lyS - 0.35, lyS + 0.35, wpU.y), nearS = smoothstep(-17.0, -21.0, wpU.z); directLight.color *= mM * (1.0 - 0.72 * dayS) * (1.0 - 0.45 * nearS * (1.0 - dayS)); directLight.visible = mM > 0.001; }`);
     C.opaque_fragment = '#ifdef USE_LN\n outgoingLight *= mix(vec3(1.0), vec3(1.10, 1.04, 0.82), gMM);\n#endif\n' + C.opaque_fragment; C.lights_pars_begin = '#define USE_LN\n float gMM = 0.0; uniform vec4 uLN, uPT; uniform vec3 uSH, uDM;\n' + C.lights_pars_begin;
     for (const k of ['standard', 'lambert', 'phong', 'physical']) Object.assign(THREE.ShaderLib[k].uniforms, { uLN: { value: LN }, uPT: { value: PT }, uSH: { value: SH }, uDM: { value: null } });
   }
