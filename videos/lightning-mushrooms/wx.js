@@ -17,12 +17,12 @@ export const NAMES = Object.keys(MOOD);
 const PLAN = [[0, 'night'], [W(24) - 0.2, 'night'], [W(28), 'storm'], [W(59) + 0.1, 'storm'], [W(62), 'storm'], [W(67) + 0.2, 'clear'], [W(69) + 0.05, 'snow'], [W(71), 'snow'], [W(73), 'spring'], [W(75), 'spring'], [W(77), 'crisp'], [W(80) + 0.2, 'crisp'], [W(83), 'clear'], [W(96), 'clear'], [W(100), 'clear'], [W(104), 'clear'], [W(110) + 0.2, 'silver'], [W(120), 'silver'], [W(125), 'night'], [E(149) + 0.05, 'night'], [W(153) + 0.2, 'foggy'], [W(176), 'foggy'], [W(182), 'crisp'], [E(221), 'crisp'], [W(224), 'clear'], [END + 0.05, 'clear'], [LEN - 0.42, 'night'], [LEN, 'night']];
 export const weights = (T) => { const o = Object.fromEntries(NAMES.map((n) => [n, 0])); let i = 0; while (i < PLAN.length - 2 && PLAN[i + 1][0] <= T) i++; const [a, m] = PLAN[i], [b, n] = PLAN[i + 1], u = sm(a, b, T); o[m] += 1 - u; o[n] += u; return o; };
 /** Lightning: [T, strength, kind]. 'far' stands over the mountains, 'bolt' leaves the machine. */
-export const FLASH = [[EV.far0, 0.5, 'far'], [EV.bolt1, 0.85, 'bolt'], [EV.far1, 0.7, 'far'], [W(52) + 0.1, 0.4, 'far'], [EV.crack, 1.15, 'bolt'], [EV.z2, 0.75, 'bolt'], [EV.z3, 0.75, 'bolt'], [EV.z50, 1.0, 'bolt'], [EV.storm, 0.6, 'far'], [LEN - 0.36, 0.0, 'far']];
+export const FLASH = [[EV.far0, 0.5, 'far'], [EV.bolt1, 0.85, 'bolt'], [EV.far1, 0.8, 'far'], [W(52) + 0.1, 0.4, 'far'], [EV.crack, 1.15, 'bolt'], [EV.z2, 0.75, 'bolt'], [EV.z3, 0.75, 'bolt'], [EV.z50, 1.0, 'bolt'], [EV.storm, 0.6, 'far'], [LEN - 0.36, 0.0, 'far']];
 /** 0..about 1.1: how much lightning light is in the scene: up in two frames, down over half a second to a second. */
 export const flash = (T, kind) => { let s = 0; for (const [t, k, q] of FLASH) { if (kind && q !== kind) continue; const u = T - t; if (u > -0.034 && u < 1.6) s += k * (u < 0.034 ? sm(-0.034, 0.034, u) : Math.exp(-(u - 0.034) / (k > 1 ? 0.34 : 0.22))); } return s; };
 export const WX = {
   rain: track([[W(24), 0], [W(27), 1], [W(56), 1], [W(61), 0.25], [W(63), 0], [W(73), 0], [W(74), 0.55], [W(75), 0.5], [W(76), 0]]),
-  wet: track([[0, 0.75], [W(24), 0.75], [W(27), 1], [W(62), 0.9], [W(68), 0.4], [W(84), 0.15], [W(120), 0.2], [W(125), 0.75], [W(150), 0.8], [W(180), 0.6], [W(222), 0.35], [END, 0.35], [LEN - 0.3, 0.75]]),
+  wet: track([[0, 0.75], [W(24), 0.75], [W(27), 1], [W(62), 0.9], [W(66), 0.12], [W(73), 0.12], [W(75), 0.5], [W(82), 0.12], [W(120), 0.2], [W(125), 0.75], [W(150), 0.8], [W(156), 0.8], [W(164), 0.12], [W(222), 0.12], [END + 0.4, 0.12], [LEN - 0.3, 0.75]]),
   snow: track([[W(67) + 0.1, 0], [W(69), 1], [W(71) + 0.1, 1], [W(73) - 0.05, 0]]),
   flakes: track([[W(67) - 0.2, 0], [W(68), 1], [W(70), 1], [W(71), 0]]),
   petals: track([[W(71), 0], [W(72), 1], [W(73) + 0.2, 1], [W(74), 0]]),

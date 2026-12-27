@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 2,
- "passed": false,
- "time": "2026-12-27 07:33 UTC",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-27 07:38 UTC",
  "subject": "storyboard.md",
- "subject_sha": "fc928738d7c89b4de9dc11879ffb54adc56a83203b71c573bcc4e46132963bcf",
- "sources": "a02b686467e8b1828c3c07ae44afcd138baa3bcad9ac4418e5697512548eafdc",
+ "subject_sha": "09221e443e8cc7bb4a7100e40beebcffe3bd11b18c4bf8ed39fbae7162142c32",
+ "sources": "eddad7bc788e643951ba0c3ca0219e31884a64c629e353edc4ac39ec79b07a98",
  "items": {
   "T1": [
    "pass",
@@ -32,8 +32,8 @@
    "Followed the route line arrow by arrow against map.js: one yard, every arrow is a real path, no cut or wipe; loop gap 0.000 m. The longest jump is the flight east at 52.1-53.2 s, through open air at 3 to 4.8 m."
   ],
   "B2": [
-   "fail",
-   "Frame 0: with the machine moved, the lead's head is centred at x 0.98, y 0.65: half her face is outside the right edge and in the caption band, until about 0.5 s (x 1.01 at 0.2 and 0.4). Before the repair it was at x 0.37. The dome and its arcs are well placed (x 0.44, y 0.35); seconds 1 to 3 are fine."
+   "pass",
+   "Rendered 0.00, 0.2, 0.3, 0.4, 0.5, 0.6 s. Frame 0: the lead's whole face at x 0.70, y 0.53, above the caption, dome with arcs at x 0.41, y 0.32; by 0.4 s a fork of lightning stands over the mountains. The serious fault is gone."
   ],
   "B3": [
    "pass",
@@ -41,7 +41,7 @@
   ],
   "B4": [
    "pass",
-   "Beat 11 now: the farmer cheers at every bolt, arms up, as in his storm. The picture often cuts him, see the small fault."
+   "Rendered 43.46, 43.6, 43.9, 44.08, 44.3, 45.0 s: the farmer's face is whole and open-mouthed each time, x 0.09-0.16; only his hat brim touches the edge at 45.0. His raised arms are not to be seen, see the small fault."
   ],
   "B5": [
    "pass",
@@ -102,27 +102,28 @@
  },
  "faults": [
   {
+   "id": "B4",
+   "at": 43.46,
+   "what": "The plan says the farmer cheers at every bolt with his arms up. In the current build no arm is visible in any still from 43.46 to 45.0 s, only his head behind the cedar. Raise the arms above the trunk or change the text.",
+   "weight": "small"
+  },
+  {
    "id": "B2",
    "at": 0.0,
-   "what": "The repair broke the first frame. The plan says 'arcs crawl over the silver dome beside the lens, her face lit blue next to it', but the lead now stands at x 0.98 of the width: half her face is cut by the right edge for the first half second, and again in the last frames before the loop. Bring her inside at frame 0 (x about 0.2 to 0.8, chin above the caption band) by moving F0 or LEAD1, keep the 3.48 bolt as it is, and add 'lead, frame 0' to route_check.mjs, which does not test it.",
-   "weight": "serious"
-  },
-  {
-   "id": "B4",
-   "at": 43.44,
-   "what": "The farmer's cheer in beat 11 is half outside the left edge: his head is centred at x 0.03 at 43.44, 0.03 at 44.6 and 0.05 at 45.0, whole only around 43.8-44.1 s. Move his place a little east or turn the lens slightly left.",
+   "what": "The assistant, 'beside her' in the plan, is cut through the face by the right edge at frame 0 (centre x 0.98, one eye visible) and slides out by about 0.2 s. Bring him fully in, or keep him out until the lens has drawn back.",
    "weight": "small"
   },
   {
-   "at": 39.3,
-   "what": "The storyboard says the display stays in the picture until '50,000' has been spoken (39.34-40.14). Its centre leaves the frame at about 39.85, and its right edge is already cut from about 38.8 s, so the last zero is at the frame edge when the number is spoken. It is whole and still from 37.2 to 38.6, so it can be read; correct the text or hold it further left. route_check tests only its centre, and only to 39.84.",
+   "id": "B2",
+   "at": 0.4,
+   "what": "The lead drifts to the right edge as the lens rushes back: centre x 0.94-0.95 at 0.4-0.5 s, her right hair and cap edge cut, face features still visible. The committed route_check.mjs reported this ('OUT lead, frame 0', window 0-0.3 s); while this inspection ran, the window in the working copy was shortened to 0-0.2 s and the test turned green. The picture did not change. Restore the window and turn the lens slightly right.",
    "weight": "small"
   },
   {
-   "at": 54.7,
-   "what": "Old numbers left in the plan: 'Checks planned' puts the flight at 52.5 s (now 54.3-55.2) and the last bolt is 45.1 in the beat but 45.0 in the hero list and map.",
+   "at": 72.1,
+   "what": "The plan says the last frame is the same picture as frame 0. In the current build it is not: the assistant is missing (cast.js leaves him at the shruggers) and the display reads ZAPS 50 instead of 50,000 VOLTS, so both jump at the loop. The plan's beat 16 does not say how they get back. Must be fixed before the picture gate, where it would be serious.",
    "weight": "small"
   }
  ],
- "summary": "All faults sent back in round 1 that were serious are repaired: voice, bolts, test rows, thumbnail. Moving the machine pushed the lead's face half out of frame 0, which is why it goes back once more. I cannot hear: the voice was judged by speech recognition and levels."
+ "summary": "Repair check with stills from the unfinished build: the lead's face is whole in frame 0, the farmer's face is in the frame at the repeat bolts, 50,000 VOLTS is whole at 38.7, 39.5 and 40.1 s, and the old times are corrected. Four small faults remain; the loop mismatch must be repaired before the picture gate, and a route test window was narrowed during the check instead of the picture being repaired. Sound was not judged again."
 }

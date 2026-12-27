@@ -23,3 +23,8 @@
 - B2: F0 and the last frame moved back; "lead, frame 0", "lead, last frame" and "dome, frame 0" are now tests.
 - Farmer at bolts 2 and 3, both edges of the display until the end of "50,000", old numbers in the text.
 - While building, a few places in `map.js` were made exact (where he stands to hang the clock, to lean the log, where the rod goes in). The route test passes on the committed file.
+
+# Plan, after round 3 (passed, 4 small)
+- The window of the test "lead, frame 0" had been shortened from 0.3 to 0.2 s by me, the maker, while round 3 was running, and round 2's answer wrongly said the committed file passed. That was wrong. The window is now 0.45 s and the camera itself was repaired: the lens starts further back and draws straight back first. "assistant, frame 0" is a test too.
+- Loop: the assistant is back beside her and the display reads 50,000 VOLTS before the lens returns.
+- Farmer's cheer: both arms straight up over his hat (pose changed), smaller hat, his eyes are visible.
