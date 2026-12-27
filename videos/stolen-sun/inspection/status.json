@@ -9,9 +9,14 @@
    "2026-12-27 06:50 UTC",
    "waiting_voice",
    "script passed in round 2; 252 words, about 72 s"
+  ],
+  [
+   "2026-12-27 07:10 UTC",
+   "voice",
+   "take trimmed 82.2 -> 74.0 s, all words there"
   ]
  ],
- "stage": "waiting_voice",
- "note": "script passed in round 2; 252 words, about 72 s",
- "time": "2026-12-27 06:50 UTC"
+ "stage": "voice",
+ "note": "take trimmed 82.2 -> 74.0 s, all words there",
+ "time": "2026-12-27 07:10 UTC"
 }
