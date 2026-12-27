@@ -10,3 +10,10 @@ export const EV = {
   land: 0.16, sit: 1.75, push: W(20) + 0.1, pull: W(42), ask: W(49), coinOut: W(57), pay: W(58) + 0.2, laugh: W(64), lean: W(74), tap: W(82), all: W(87), wave: W(100), palm: W(107), tip: W(114), side: W(117), rise: W(129), tilt: W(141), out: W(144) + 0.05,
   shut: W(151), match: 44.1, lit: W(159) - 0.35, tug: W(172), down: W(183), wet: W(188), back: W(199), fog: W(202), ghat: W(212), new: W(217), say: W(221),
 };
+/** Where the boatman stands: [time, x, z]; between two entries he walks. He is always behind the lens when the lens looks down the boat. */
+export const BOATMAN = [[0, 0.35, 4.1], [12.25, 0.6, 4.1], [13.7, 0.76, 1.46], [21.0, 0.76, 1.46], [21.6, 0.72, 1.24], [33.2, 0.72, 1.24], [34.2, 0.5, 4.0], [42.3, 0.3, 4.0], [43.5, -0.5, 2.2], [44.65, -0.5, 2.2], [45.4, 0.35, 4.1], [55.0, 0.6, 4.1], [56.5, 0.76, 1.46], [57.9, 0.76, 1.46], [59.1, 0.35, 4.1], [END, 0.35, 4.1]];
+export const boatmanAt = (T) => { let i = 1; while (i < BOATMAN.length - 1 && T > BOATMAN[i][0]) i++; const a = BOATMAN[i - 1], b = BOATMAN[i], u = clamp01((T - a[0]) / (b[0] - a[0])); return [lerp(a[1], b[1], u), lerp(a[2], b[2], u)]; };
+/** You slide down the seat towards the stern to make room for the new man. */
+export const SEAT2 = [0.8, 1.38], MOVE = [59.3, 60.1], youAt = (T) => { const u = sm(...MOVE, T); return [lerp(SEAT.you[0], SEAT2[0], u), lerp(SEAT.you[1], SEAT2[1], u)]; };
+/** Your cloth bag: on your lap, thrown on your feet by the roll (40.7), pulled away by your own hand on "neeche dekhte ho". */
+export const BAG = { slide: [40.5, 40.95], pull: [52.0, 52.5], size: [0.5, 0.34] };
