@@ -49,9 +49,14 @@
    "2026-12-27 07:39 UTC",
    "build",
    "one go passed, picture gate next"
+  ],
+  [
+   "2026-12-27 08:30 UTC",
+   "render",
+   "full size, one go"
   ]
  ],
- "stage": "build",
- "note": "one go passed, picture gate next",
- "time": "2026-12-27 07:39 UTC"
+ "stage": "render",
+ "note": "full size, one go",
+ "time": "2026-12-27 08:30 UTC"
 }

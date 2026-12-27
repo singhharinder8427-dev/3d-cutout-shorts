@@ -52,3 +52,7 @@
 5. 36.95: a sad face, no closed happy eyes.
 6. The ring sits on the middle finger, thin silver band with a small red stone; the same on living and dead Nana.
 7. "Hours later": the bare wall fills the picture for about 0.35 s.
+
+## Picture, round 3 (passed; small ones repaired before the render)
+- 1.24-1.6: his left hand stays beside his chin, the arm no longer crosses his face. Ring band thicker and brighter. Tear track fainter.
+- Left as it is: the bare wall before midnight is 0.1-0.15 s (the note above said 0.35 s: wrong); the clock, the dark and the thunder tell the hour.
