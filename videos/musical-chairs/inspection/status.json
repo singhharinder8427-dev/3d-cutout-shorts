@@ -39,9 +39,14 @@
    "2026-12-27 08:52 UTC",
    "render",
    "picture gate passed in round 3; full-size render running"
+  ],
+  [
+   "2026-12-27 09:05 UTC",
+   "sound",
+   "film joined: 64.1 s, 51 MB; final gate running"
   ]
  ],
- "stage": "render",
- "note": "picture gate passed in round 3; full-size render running",
- "time": "2026-12-27 08:52 UTC"
+ "stage": "sound",
+ "note": "film joined: 64.1 s, 51 MB; final gate running",
+ "time": "2026-12-27 09:05 UTC"
 }
