@@ -11,3 +11,11 @@
 - B8: the pause after "barks" is opened to 0.55 s and the bark lies in it; the gate falls in the gap after "someone:".
 - Small ones: farmer's arm is up in frame 0; girl faces the lens; third flower colour; 9.1 to 10.4 s planned; the dog's whereabouts in beat 5; storm foxes' reason; gate side; last second.
 - T4: the cuts under 0.1 s sit in quiet spots, every word is still recognised.
+
+# Answers to the plan gate, round 2
+- B3 fox crossing: she is at 64-70% of the width from 18.7 to 19.6 (route_check "fox crosses"); the dog is not needed for her to freeze.
+- B3 "runs": the lens holds through the spin and swings with her (route_check "fox spins and bolts").
+- B3 "lonely": she lies, rises and looks from 46.1 to 47.6 in the middle of the picture; the run starts at 47.65 and stays in the frame.
+- B12 girl: she kneels beside a drawing 1 m wide; number and shell are within 0.75 m of her; face and number in the picture together.
+- B10: route_check has no problems, paw_check 0.001 m.
+- Small: rearing dog leans over him; both dogs in the frame to the end; burglar walks at 63.92 in map.js and on the board; the last second on the ute has its own path; hens and dog are one heap.
