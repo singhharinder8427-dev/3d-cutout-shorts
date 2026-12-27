@@ -12,3 +12,6 @@ Storyboard: `storyboard.md`. Everything runs on film time T; words come from `ba
 - **The lock caught a real mistake:** a speed-up that skipped fur on cows out of frame used the wrong index and stripped the fur everywhere. Always run `qa.mjs verify` after "harmless" optimisations.
 - `qa.mjs lock --beats` in three linked folders side by side, then join the three `lock.json` files: about 65 s for the whole film.
 - A costume piece on a card that gets mirrored must be drawn mirrored too (`cfg.flip`), and card textures are cached by `cfg.id`, so every variant (milk on the face) needs its own id.
+- **Look at the final render at full size where the lens is closest, and read every sign edge to edge:** a poster line ran off both sides, and colours set per mesh point looked saw-toothed on the nostrils in the last frame. Paint small sharp details per pixel (`NOSTRIL` in `coat()`), and never carve anything thinner than the mesh cells.
+- `tools/render-parts.sh` keeps finished parts: delete only the wrong ones and run the same command again. The parts from 0-18 s and 30-66 s of the film were rendered just before the nostril change (not visible there).
+- `qa.mjs` at 0.25 s steps flags beat 11 (lens 0.19 m from a cone): it is the lens backing out past the cow's teeth and lashes, clean in the film. At the 0.1 s step it passes.

@@ -42,4 +42,7 @@ Standing Order 20 itself is for both channels. The user (24 Dec 2026): "from the
 **Done:** people lying down were built on 24 Dec 2026 (`videos/manali-tent-1/people3d.js`), and a fall in real 3D was built for the faint in The Second Lamp (`solid()` in `videos/second-lamp/scene.js`, 26 Dec 2026). The user called the rest of that film perfect and did not single the fall out. Reuse it; nothing is waiting to be built.
 
 ## New Hindi rules (H1, H2, …)
-None yet.
+### H1. Try real 3D characters (user, 26 Dec 2026, Grandmother's Plate)
+Saved at the user's request, their words in Hindi, translated: when the family leaves for the wedding "they go backwards, still looking into the house; they do not turn round and go. Because our characters are not 3D yet. Once they are 3D this problem will not come ... in future we will also try 3D characters."
+**At the next Hindi video, remind the user of this and ask whether to try 3D characters in that one.** A test clip comes first; the approved look of the faces, hair and Indian clothes stays.
+Until then (our own working advice, not the user's words): a card that walks away from the lens is drawn from behind (`marks.back` with the `back` face, see `cast.js` and `people.js` in `videos/grandmothers-plate/`). It was used there for the student and Dadi, and wrongly not for the family at the gate.

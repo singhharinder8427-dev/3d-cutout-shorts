@@ -118,3 +118,19 @@ Only for English videos. Never apply these to a Hindi one. Moved here from `DIRE
 
 ## Elephant fence Short: skin tones (user, 26 Dec 2026)
 - **Skin tones (user, 26 Dec 2026, during the build):** "don't make the skin colour this dark, it is too much of brown, some make neutral, make variation". Give the people in a film clearly different tones, lighter and less orange than you think: the day grade darkens and saturates them.
+
+## Fish plane feedback (user, 26 Dec 2026). Finished
+- **The user, on the version with sound effects:** "great perfect i like the colors and the scenes near the pond you make the flowers in the grass and camera movements everything perfect".
+- **Praised by name, keep:** the colours, the scenes by the water, the flowers in the grass, the camera movements. How they were made: `videos/fish-plane/world.js` (light on film time, mirrored lake, `grassTufts` with three kinds of flowers), `route.js`.
+- **The plane's sound** was set 5 to 9 dB under the voice at its big moments (Standing Order 28); the user found nothing to change.
+
+## Cow magnets feedback (user, 26 Dec 2026). Finished
+- **The user, on the version with music and sound effects:** "Video is finished". No changes asked for and nothing singled out, so do not read more into it than that.
+- **Said on the way:** keep to the workflow in the repository and add nothing ("don't do anything okay just read the repo and proceed"); already in `START_HERE.md`, section 5.
+- **Hero sounds** (Standing Order 28) were set by what a phone speaker plays (above 180 Hz): mower, heartbeat, groan, clang. The user found nothing to change.
+
+## Elephant fence feedback (user, 26 Dec 2026). Finished
+- **The user, on the full version with sound effects:** "Perfect".
+- **On the first draft:** "it is not good too much jitter and shakes moreover abnormal blurs fix this first". Causes and fixes in `videos/elephant-fence/BUILD.md`: shakes added on purpose, about 130 small camera moves, focus that jumped, people vibrating faster than 30 frames a second can show, ground that flashed for single frames. Every older check had passed.
+- **On the picture board:** elephant legs "looking odd and crossed". On the voice: pauses like the Frozen fruit Short (about 0.2 s).
+- Which of these become rules for the channel: asked, not answered yet.
