@@ -57,5 +57,5 @@ Ghost army: Rhine camp, inflatable tank · Cow eyes: savanna valley, sunglasses 
 Turning office: 1930 street corner, coffee mug · Ice trucker: frozen lake road · Fake toll booth: highway booth · Frozen fruit: two strawberry farms, jugs · Pisa: Italian square, postcards, gelato · Clasped graves: Dutch cemetery, 1842 town · Storm fall: jet, thunderhead, pine wood ·
 Airship rope: airfield 1932 · Sea hand: sunken tug, quay · Elevator fall: skyscraper shaft 1945 · Cherry: two cherry orchards above a lake, hair dryer · Cow magnets: autumn farm, county fair, fridge magnets · Fish plane: mountain lake, mule, toy parachute · Elephant fence: two Kenyan farms, steel fence salesman.
 Buried underwear: two small farms on a cut bank, Swiss village, crow, sock, landlady · Duck army: Cape vineyard, duck cap, orange sauce.
-In work, batch english-1 (27 Dec 2026): Rjukan sun mirrors, Middle Island penguins and dog, Davos snow under sawdust, Chicago street raised 1860, Japanese lightning mushrooms.
+Batch english-1, all five finished 27 Dec 2026, user verdicts still to come (Chicago: "Leave Chicago as it is", said about two small points only): Rjukan sun mirrors, Middle Island penguins and dog, Davos snow under sawdust, Chicago street raised 1860, Japanese lightning mushrooms.
 In work elsewhere: ski-town cannons, chickens with glasses.

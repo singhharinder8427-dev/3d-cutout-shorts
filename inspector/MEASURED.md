@@ -80,3 +80,16 @@ Not measured: how the picture of the other 21 films would score, and anything by
 
 It cannot see: colours and reflections that jump, soil or cloth cutting through each other, shapes that are badly made, contact that misses by a little, shimmer. The pictures and the inspector are for those, and what still slips through is repaired in the finished film by rendering only those seconds.
 False alarms are normal (a prop changed behind something, a flip-book drawing): each is one look at one picture.
+
+## Batch english-1 (27 Dec 2026): the first films made with one go and with the cold rule E8
+| Film | Length s | Colour balance (`cool.py`) | Thumbnail | Plan rounds | Picture rounds | Final rounds |
+|---|---|---|---|---|---|---|
+| stolen-sun | 75.3 | -27.8 | -27.0 | 3 | 2 | 1 |
+| penguin-guard | 75.2 | -16.9 | -32.1 | 4 (extra one allowed by the user) | 2 | 1 |
+| sawdust-snow | 74.5 | -10.7 | -12.0 | 4 (extra one allowed by the user) | 2 | 2 |
+| rising-street | 76.3 | -16.8 | -19.5 | 2 | 3 | 1 |
+| lightning-mushrooms | 72.1 | -20.2 | -32.9 | 3 | 2 | 2 |
+
+Voices in at 07:05 UTC, films done between 09:42 and 10:49. Learned:
+- The trace misses instanced crowds: a row of penguins vanished in one frame and was not listed; an inspector saw it. Not fixed in `kit/trace.js` yet.
+- Sawdust snow was sent back after its full render (a coach who popped in, trembling 1.34 px); a camera change meant rendering the whole film again. Its pushed stage said "render running" for over an hour while it was repairing: look inside a chat whose stage does not move.
