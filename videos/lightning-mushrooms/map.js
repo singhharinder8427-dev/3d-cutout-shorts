@@ -7,7 +7,7 @@ import { curve } from './curve.js';
 export const HEAD = 1.36; const STEP0 = 0.222;
 export const FARM = [-7.6, -1.7], NEI = [-6.2, -1.35], STACK = [-4.2, -1.95], QUIET = [-2.9, -2.6], PILE = [0.4, -2.6], NCLOCK = [0.34, -1.72], STUB = [0.86, 1.06, -2.02], PURSE = [-4.35, -1.35], BOARD = [-1.27, -2.2], MACH = [2.8, -2.9], LEAD1 = [3.62, -1.75], ASSI1 = [4.24, -1.62], ASSIF = [1.98, -2.1];
 export const FALLEN = -4.15, LEADT = [1.46, -4.95], ASSIT = [2.12, -4.9], FARMT = [0.2, -4.92], NEIT = [0.84, -4.98];
-export const LEAD7 = [-0.35, -1.35], FARM7 = [-1.12, -1.6], ASSI7 = [3.46, -3.72], WALK8 = [0.8, -1.7], TUCK = [-1.95, -1.6], ROD = [1.55, 0.93, -2.64], LEAD8 = [2.02, -2.4];
+export const LEAD7 = [-0.35, -1.35], FARM7 = [-1.12, -1.6], ASSI7 = [3.88, -3.2], WALK8 = [0.8, -1.7], TUCK = [-1.95, -1.6], ROD = [1.55, 0.93, -2.64], LEAD8 = [2.02, -2.4];
 export const STUMP = [8.0, -2.3], SHRUG = [[12.0, -1.8], [12.85, -1.95], [13.7, -1.78]], ROW50 = { x: 16.6, z: -2.7 }, ROW1 = { x: 23.0, z: -2.7 }, STEP = 0.222, MIDROW = STEP0 * 7, SIGNY = 1.98;
 export const NEI16 = [-0.52, -1.2], FARM16 = [0.82, -1.05], CAMPUS = [17, -78];
 /** The moments of the film, all from the voice. */
