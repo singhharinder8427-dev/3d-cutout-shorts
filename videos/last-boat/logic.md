@@ -1,4 +1,4 @@
-# Logic: Everyone on the Last Boat Is Wet (script v1)
+# Logic: Everyone on the Last Boat Is Wet (script v2)
 Clue: line 6
 First scare: line 4
 Twist: line 15
@@ -8,7 +8,9 @@ Invented or real: invented
 **What wet feet mean, one meaning only:** this person has drowned and does not know. A splash is not a second explanation: line 16 settles it, the boatman takes a fare only from the living (line 5), so he gives yours back.
 **The loop:** line 1 is first said to you by the narrator. At the end it is what you say, puzzled, to the next living passenger. You are now one of the wet ones, and you do not see it.
 **The boatman:** he survived that night and is now very old; he knows, so he keeps the secret. He is not a passenger, so "everyone" in line 1 does not cover him. The picture keeps his feet inside the stern, out of sight.
-**Place:** one wide foggy river (Bengal/Assam), one ghat with a plank, one wooden country boat, one lantern. The far bank's lights are always seen and never get nearer: the picture's own hint.
+**Why he takes a living passenger at all:** he is poor and this fare is his only income; there is no other boat at night and he will not leave a person stranded. A living passenger he lands on the far bank as usual and they step off; only the drowned never get off, so for them the boat never arrives. For years nobody has stood up. He tells you only so that you keep quiet.
+**Not the ending of The House Is Full:** nobody takes your place and no deal is repeated. The picture is only feet and one coin: yours wet, the coin back in your hand, then one pair of dry shoes on the plank, and your own friendly, puzzled face.
+**Place:** one wide foggy river (Bengal/Assam), one ghat with a plank, one wooden country boat, one lantern. The far bank's lights come nearer up to line 11. After the dark of line 12 they are far away again and stay there: the picture's own hint.
 
 | Line | When and where | Who is there, and how they got there | What the person believes now | Why they do not leave or act yet |
 |---|---|---|---|---|
@@ -28,4 +30,4 @@ Invented or real: invented
 | 14 | same | the little girl beside you, there since the ghat | she must not find out; you look for something harmless to say | she says "our" feet, so you look down |
 | 15 | same | you, your own feet | what happened in the dark | too late |
 | 16 | same | the boatman puts your coin back in your hand | he takes no fare from the drowned | nothing left to do |
-| 17 | later, the fog opens on the ghat you left from | a new man steps over the dry plank; you sit among the wet ones | like them you have forgotten and think you are going home; his dry feet look odd to you | leads into line 1, which you say to him |
+| 17 | the next night, the last boat again; the fog opens on the ghat you left from | a new man steps over the dry plank; you sit among the wet ones | like them you have forgotten and think you are going home; his dry feet look odd to you | leads into line 1, which you say to him |

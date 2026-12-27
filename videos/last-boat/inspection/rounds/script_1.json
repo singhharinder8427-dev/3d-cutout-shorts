@@ -1,0 +1,111 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": true,
+ "time": "2026-12-27 06:34 UTC",
+ "subject": "script.txt",
+ "subject_sha": "f4e03673622c4152116fd3b59c1f4a886ffc8b81cbe9cb0ed66ad0abcff68241",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "Invented story, nothing told as fact; sources.md says so. The one period detail (a four-anna fare about forty years ago) is an old man's remark and plausible; I did not source it."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check with --max 70 (H4 limit): 12 pass, 2 warn, 0 fail, about 63 s. Without --max it fails on length only (55 s default), which H4 and the user's 'under 70 seconds' replace. Warnings: 17 lines (aim 10-14) and four 'you' words."
+  ],
+  "S3": [
+   "pass",
+   "All 17 lines checked: feet, plank, dripping, open hand, coin, whisper, old woman rising, lantern out, wet feet, coin back, new man. Lines 8 and 9 are the thinnest (whispered talk) but show the seated people and the feared tipping."
+  ],
+  "S4": [
+   "pass",
+   "Read line by line: uncle, old woman and girl are all introduced as they act, and the fare in line 5 sets up the coin in line 16. Two small snags, lines 4 and 17, are listed under faults."
+  ],
+  "S5": [
+   "pass",
+   "Compared with every other Hindi script in videos/ and a word search of the English ones and the four sister ideas: no other boat, wet feet, fare or coin. The 'now you are one of them' turn and the closing formula are close to The House Is Full; the twist was picked by the user, so listed as small."
+  ],
+  "S6": [
+   "pass",
+   "No real or named person. The deaths are forty years back, told in one plain sentence in line 7; your own is only implied by the dark in line 12 and the feet in line 15."
+  ],
+  "S7": [
+   "pass",
+   "Line 17 ends 'tum kehte ho,' and line 1 is exactly what you would say to the new man with dry feet; the meaning changes on the second hearing. No subscribe."
+  ],
+  "HI-S1": [
+   "pass",
+   "All Devanagari, everyday words throughout (kiraya, ghat, laltern, sikka); nothing bookish found in the 17 lines."
+  ],
+  "HI-S2": [
+   "pass",
+   "Said each line as talk; all sound natural except line 4, where 'par' stands before the wrong half of the sentence. Listed as small."
+  ],
+  "HI-S3": [
+   "pass",
+   "'Everyone on the Last Boat Is Wet': English, 7 words, one picture, and it does not give away your own feet. Rupees and annas only, no foreign units."
+  ],
+  "HI-S4": [
+   "pass",
+   "Script and title contain neither a claim that it happened nor a 'made up' note."
+  ],
+  "HI-S5": [
+   "pass",
+   "logic.md has 17 rows for 17 lines, with place, people, belief and reason to stay; deep water and no boat till morning hold. Not settled there: why the boatman takes a living passenger at all, and which night line 17 is. Both listed as small."
+  ],
+  "HI-S6": [
+   "pass",
+   "Four annas in line 6 and the fare asked only of you in line 5 both point one way, and by then you are mid-river and cannot act. Note: the four annas are explained one line later, so the clue that really pays at the end is line 5."
+  ],
+  "HI-S7": [
+   "pass",
+   "Wrong from line 1 (only your feet are dry), dripping that will not stop in line 4 at about 9 s, twist in line 15 at 82%. No YOU label planned in the script or logic table."
+  ],
+  "HI-S8": [
+   "pass",
+   "No family death. The batch hindi-1 exception covers the drowned: long past, not shown, no gore; your own fate is one second of dark."
+  ],
+  "HI-S9": [
+   "pass",
+   "About 63 s at 5.4 syllables a second by the tool, about 340 syllables, so at the upper edge of the target but under 70. Complete story, no part 2; the last line runs into line 1."
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series part; the batch asks for one complete story."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S4",
+   "at": 17,
+   "what": "Line 17: 'thodi der mein' puts the return on the same night, but line 3 says the next boat is in the morning and this was the last one. How does a new man board the 'last boat' a little later? 'Agli raat' (next night) for the return would close it. ('at' is the line number.)",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S2",
+   "at": 4,
+   "what": "Line 4: the contrast sits on the wrong half and 'pairon se' does not say whose feet. More natural: 'आधी नदी पार हो गई, पर इनके पैरों से पानी अब भी टपक रहा है।' ('at' is the line number.)",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S5",
+   "at": 7,
+   "what": "logic.md does not say why the boatman, who knows the danger, lets a living passenger on. A viewer may ask it at line 7. Give him a reason in the table and, if possible, in the picture. ('at' is the line number.)",
+   "weight": "small"
+  },
+  {
+   "id": "S5",
+   "at": 17,
+   "what": "Lines 15 to 17 follow the ending of The House Is Full: you have become one of them, then a newcomer arrives and '... se kehta hai,' leads into line 1. The user picked the twist, so keep it, but make the picture of the ending clearly different. ('at' is the line number.)",
+   "weight": "small"
+  },
+  {
+   "at": 8,
+   "what": "Lines 7 to 9 are three whispered explanations in a row, roughly 13 s without an event; the picture must carry them. If time is needed, this is the place to trim. ('at' is the line number.)",
+   "weight": "small"
+  }
+ ],
+ "summary": "A clear hook, a twist prepared by the fare and settled by the returned coin, and a last line that gives line 1 a new meaning: nothing here would make the user stop. Five small points, of which the same-night return in line 17 and the word order in line 4 are quick fixes; judged from text only, nothing was heard."
+}
