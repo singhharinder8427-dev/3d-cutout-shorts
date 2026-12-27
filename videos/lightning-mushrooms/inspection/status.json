@@ -9,9 +9,14 @@
    "2026-12-27 06:55 UTC",
    "waiting_voice",
    "script passed the gate: 241 words, about 69 s"
+  ],
+  [
+   "2026-12-27 07:06 UTC",
+   "voice",
+   "take received"
   ]
  ],
- "stage": "waiting_voice",
- "note": "script passed the gate: 241 words, about 69 s",
- "time": "2026-12-27 06:55 UTC"
+ "stage": "voice",
+ "note": "take received",
+ "time": "2026-12-27 07:06 UTC"
 }
