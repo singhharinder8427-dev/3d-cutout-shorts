@@ -14,10 +14,10 @@ export function hand({ left = false, r = 1 } = {}) {
 }
 const _x = V(0, 0, 0), _y = V(0, 0, 0), _z = V(0, 0, 0), _m = new THREE.Matrix4();
 /** Put a hand somewhere: centre of the hand, finger direction, palm direction, and the shoulder (ink hands) or elbow (hers); all world space. */
-export function pose(hd, at, fingers, palm, elbow, bend = null) {
+export function pose(hd, at, fingers, palm, elbow, bend = null, clear = null) {
   const u = hd.userData; _y.copy(fingers).normalize(); _z.copy(palm).addScaledVector(_y, -palm.dot(_y)).normalize(); _x.crossVectors(_y, _z); u.h.quaternion.setFromRotationMatrix(_m.makeBasis(_x, _y, _z));
   
-  u.h.position.copy(at); u.at = at.clone(); u.sh = elbow.clone(); const d = at.distanceTo(elbow), sag = 0.1 + 0.34 * Math.max(0, 0.62 - d), mid = at.clone().lerp(elbow, 0.5).add(bend ? bend.clone().multiplyScalar(2) : V(0, -sag * 2, 0)), q = new THREE.Quaternion(), up = V(0, 1, 0), P = (s) => at.clone().multiplyScalar((1 - s) ** 2).addScaledVector(mid, 2 * s * (1 - s)).addScaledVector(elbow, s * s);
+  u.h.position.copy(at); u.at = at.clone(); u.sh = elbow.clone(); const d = at.distanceTo(elbow), sag = 0.1 + 0.34 * Math.max(0, 0.62 - d), mid = at.clone().lerp(elbow, 0.5).add(bend ? bend.clone().multiplyScalar(2) : V(0, -sag * 2, 0)), q = new THREE.Quaternion(), up = V(0, 1, 0), P0 = (s) => at.clone().multiplyScalar((1 - s) ** 2).addScaledVector(mid, 2 * s * (1 - s)).addScaledVector(elbow, s * s), P = (s) => (clear && s > 0.02 && s < 0.99 ? clear(P0(s)) : P0(s));
   let p = P(0); u.pts = [p]; for (let i = 0; i < u.N; i++) { const n = P((i + 1) / u.N), v = n.clone().sub(p), l = Math.max(1e-4, v.length()); q.setFromUnitVectors(up, v.divideScalar(l)); u.arm.setMatrixAt(i, _m.compose(p.clone().add(n).multiplyScalar(0.5), q, V(1, l, 1))); p = n; u.pts.push(n); } u.arm.instanceMatrix.needsUpdate = true;
 }
 

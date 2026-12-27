@@ -7,4 +7,11 @@
 - **Boatman flips 57.97 (and 33.57):** he turns round to walk to his oar; the card narrows and widens over 0.2 s.
 - **Coin:** comes out of and goes back into your pocket inside the closed hand.
 - `calm.json` is the channel's, unchanged.
-- **parts_check.mjs** (legs, feet, hands, things against wood, bodies and legs, every 0.25 s): clean except three moments under 0.5 s: the bag at 0.3 and 0.8 while he sits down with it (mostly outside the picture), and 2% of your trouser cloth at the seat's edge while you slide (59.8).
+- **parts_check.mjs** (every cloth, foot, hand, arm line and held thing against wood, bodies and legs): clean except the bag 5% at 0.0-0.8 while he sits down with it (mostly outside the picture) and 1% of your trouser cloth at the seat's edge 59.8-63.3.
+
+## After picture round 1 (repairs)
+- **37.30 "cloth vanishes":** Amma's seated skirt becomes her drawn standing sari while she rises; it happens behind your head.
+- **37.77, 42.93, 55.60, 56.4-57.0, 59.53:** quick hand reaches and steps, as above.
+- **55.37 people:** the lens passes close to you; you do not change place.
+- **Direct tools/qa.mjs on all 17 beats:** all PASS. (`onego.mjs` can miss qa failures, because it looks for indented `- ` lines while qa prints `- FAIL` unindented; so qa was run directly.)
+- **Not repaired:** seen from outside the boat at 37.2-37.7 your legs are hidden behind the seat and look missing.
