@@ -1,0 +1,104 @@
+{
+ "gate": "script",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-27 06:37 UTC",
+ "subject": "script.txt",
+ "subject_sha": "e6f3b19a5f75fc93d8f1e1c805b94340f6df95a87b86a1e5e9844188a0120255",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "Invented story: none of the 16 lines states a real-world fact, and sources.md lists no sources to open."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check --max 70: 13 pass, 1 warn ('tum' in six lines), 0 fail."
+  ],
+  "S3": [
+   "pass",
+   "Lines 1 to 16 each have a picture: two standing at one empty chair (1), hand on switch and player (2), chairs carried off (7), wrists (9), lap (13), arms (14), empty photo (15). Line 3 is a rule, carried by the two left standing."
+  ],
+  "S4": [
+   "pass",
+   "The count holds: 7/6, 5/4, 3/2, 1/1, two standing in each of the first three rounds. Speakers are in the room before they speak. The one thing not brought in by words is the photo in line 15, listed as small."
+  ],
+  "S5": [
+   "pass",
+   "Searched videos/*/script*.txt for chair, birthday, bangles, lap, photo, garland, and read Cradle, Two Knocks, House Is Full, Second Lamp, Closet guest. The Cradle's lap is the real mother's; Two Knocks' ending is near in mood (a dead child wants to play) but not in device."
+  ],
+  "S6": [
+   "pass",
+   "Only Pinky is named and she is invented. The death is just the garland in line 15: no cause, nothing shown."
+  ],
+  "S7": [
+   "pass",
+   "Line 16 ends with the song starting by itself, line 1 is the next count: the game begins again. No subscribe."
+  ],
+  "HI-S1": [
+   "pass",
+   "All 16 lines in Devanagari with everyday words; light, out and store are the English people use."
+  ],
+  "HI-S2": [
+   "pass",
+   "Said each line in my head: all sayable. Line 5 is the least smooth, three loosely joined thoughts, listed as small. Line 3 with 'out' sounds like children."
+  ],
+  "HI-S3": [
+   "pass",
+   "'Seven Children, Six Chairs': English, four words, one picture, gives away neither lap nor photo. No units."
+  ],
+  "HI-S4": [
+   "pass",
+   "No line in 1 to 16 claims it is true, and there is no made-up note."
+  ],
+  "HI-S5": [
+   "pass",
+   "logic.md has rows 1 to 16 with place, people, belief and reason to stay. Its round table matches lines 1, 7, 8, 10 and 11, and it now explains why nobody knows the chair from the photo."
+  ],
+  "HI-S6": [
+   "pass",
+   "The clue is line 5 at 17 s: the old chair, out of the store today. Lines 4 and 9 say someone sits there, but not the lap, the shared birthday or the photo. Those who touched her are out, so nobody who knows plays on."
+  ],
+  "HI-S7": [
+   "pass",
+   "Wrong count in line 1, 'tum' opens line 2 at 3 s, first scare in line 4 at 12.8 s. Line 13 starts at 69%, but the lap is spoken at 74% and the birthday whisper follows from 75%: a hair early, not worth a rewrite."
+  ],
+  "HI-S8": [
+   "pass",
+   "The batch hindi-1 exception covers it: a girl long dead, known only from a garlanded photo in line 15, no cause, no gore."
+  ],
+  "HI-S9": [
+   "pass",
+   "345 syllables by the kit's counter: 64 s at 5.4 a second, 66 s at 5.2. Five over the guide of about 340, under 70 s. Whole story told; line 16 is a complete thought."
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series part: one complete film."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S2",
+   "at": 17.0,
+   "what": "Line 5 chains three thoughts with commas: the chair is empty, the house had only five, so this one came out today. By ear 'so' does not follow from 'empty'. A real stop after the word for empty in the voice take fixes it; no new words needed.",
+   "weight": "small"
+  },
+  {
+   "id": "S4",
+   "at": 53.3,
+   "what": "Line 15 is the first time anyone mentions the photo or 'the girl', and it explains who she is. A viewer who never noticed the photo gets a puzzle, not a chill. The storyboard must show it, girl inside, clearly in the first seconds and once more before line 13, then the same frame empty at line 15.",
+   "weight": "small"
+  },
+  {
+   "at": 43.9,
+   "what": "'Light jaati hai' in line 13 is what people say for a power cut, while in this game the brother switches it off. Harmless if his hand is seen on the switch; 'light band' would be exact.",
+   "weight": "small"
+  },
+  {
+   "at": 30.9,
+   "what": "Line 9 rests on nobody wearing bangles, at a birthday where girls would normally wear some. Bare wrists on every child, Pinky included, must be seen from the first shot on.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The count adds up in every round, each speaker is in the room before speaking, and the lap, the birthday whisper and the loop work; only four small points remain, mostly for the storyboard. Judged by reading and syllable count: there is no voice yet, so pace and sound are unchecked."
+}

@@ -1,0 +1,108 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": true,
+ "time": "2026-12-27 06:34 UTC",
+ "subject": "script.txt",
+ "subject_sha": "95a725431e10d3aa55fe2768b4a22b9446d50fc795806a7c9ea46b5c7f849347",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "Invented story; no line states a real-world fact, so there are no sources to open. sources.md says the same."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check with --max 70: 13 pass, 1 warn (tum in five lines), 0 fail. 16 lines against an aim of 10-14."
+  ],
+  "S3": [
+   "pass",
+   "All 16 lines can be drawn: two children at one empty chair (1), brother at the switch (2), plastic chairs carried off (7, 10), a lap in the dark (13), the empty photo (15). Line 3 is a rule, but counting faces carries it."
+  ],
+  "S4": [
+   "pass",
+   "Read line by line; the count works in every round: 7/6, 5/4, 3/2, then 1/1, always one too many standing. Every speaker is introduced first: the two losers in line 1, the brother in 2, the girl through lines 4 and 9. One loose object, the photo in line 15, is listed as small."
+  ],
+  "S5": [
+   "pass",
+   "Searched all videos/*/script.txt and read the Hindi ones: no children's party game, bangles or emptied photo. The Cradle has a lap in line 12, but there it is the real mother's and harmless."
+  ],
+  "S6": [
+   "pass",
+   "No real person. The only death is implied by the garland in line 15: no cause, nothing shown."
+  ],
+  "S7": [
+   "pass",
+   "Line 16 'the song starts playing by itself' runs into line 1 'seven children, six chairs': the game begins again. No subscribe."
+  ],
+  "HI-S1": [
+   "pass",
+   "All Devanagari, everyday words; 'out' and 'store' and 'light' are the English words people use. 'kursi daud' in line 2 is the school name of the game and the line explains it."
+  ],
+  "HI-S2": [
+   "fail",
+   "Line 5 stumbles when said aloud: 'the chair is empty, one was short, so it was taken out of the store today'. No subject for 'taken out', and 'one was short' confuses in a game where one is always short. Other lines sound spoken."
+  ],
+  "HI-S3": [
+   "pass",
+   "'Seven Children, Six Chairs': English, four words, one picture, does not hint at the lap or photo. No units in the script."
+  ],
+  "HI-S4": [
+   "pass",
+   "No line says it really happened and there is no made-up note."
+  ],
+  "HI-S5": [
+   "pass",
+   "logic.md has all 16 rows with place, people, belief and reason to stay; I checked its round table against lines 1, 7, 8, 10, 11 and it adds up. The weakest belief is yours in line 12, listed as small."
+  ],
+  "HI-S6": [
+   "pass",
+   "Clue is line 5, the old chair brought out today, about 18 s in, well before line 13. Lines 4 and 9 say someone sits there, but not that you land on her lap, that it is her birthday, or that she is in the photo."
+  ],
+  "HI-S7": [
+   "pass",
+   "Line 1 already has the wrong count; tum from line 2. First scare is line 4 at about 13 s. Line 13 starts at 71% and the lap itself lands at about 76%."
+  ],
+  "HI-S8": [
+   "pass",
+   "Batch hindi-1 exception applies: a girl long dead, shown only by a garlanded photo in line 15, no cause, no gore."
+  ],
+  "HI-S9": [
+   "pass",
+   "About 64 s at 5.4 syllables a second, about 345 syllables: just over the 340 guide, under 70 s even at 5.2. Whole story told, last line is a complete thought."
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series part; the story is complete in one film."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S2",
+   "at": 17.8,
+   "what": "Line 5 is hard to follow by ear: 'ek kam pad rahi thi' has no clear subject and clashes with a game where one chair is always short. Say plainly that the house had only five chairs, so this old one came out of the store today.",
+   "weight": "small"
+  },
+  {
+   "at": 55.9,
+   "what": "Line 15 says 'the garlanded photo' and 'the girl' as if we knew them, but no earlier line mentions a photo. The reveal of who she is rests on the picture alone: the photo, with the girl in it, must be clearly noticeable early, or a few words must plant it.",
+   "weight": "small"
+  },
+  {
+   "at": 43.3,
+   "what": "By line 12 six children have failed at that chair and one felt bangles, yet you sit down in the dark for a prize first mentioned there. The script never says you do not believe them. The prize must be seen from the start and your doubt shown on the face.",
+   "weight": "small"
+  },
+  {
+   "at": 55.9,
+   "what": "In line 15 everybody claps, including the children who swore someone was in that chair. Their faces should show relief, or it looks as if they forgot.",
+   "weight": "small"
+  },
+  {
+   "at": 60.9,
+   "what": "Line 16 'vo chhodti nahin' (she does not let go): no line has said she was holding you. Her arms must close round you in line 14.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The count holds in every round, the lap, the birthday whisper and the loop all work, and nothing here would make the user stop, so there are only small faults: one clumsy line (5) and four things the picture must make clear. Judged by reading and by syllable count only; no voice exists yet, so pace and sound are not checked."
+}

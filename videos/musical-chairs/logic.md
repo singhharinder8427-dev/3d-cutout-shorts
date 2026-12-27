@@ -1,4 +1,4 @@
-# Logic: Seven Children, Six Chairs (script v2)
+# Logic: Seven Children, Six Chairs (script v4)
 Clue: line 5
 First scare: line 4
 Twist: line 13
@@ -43,3 +43,13 @@ Without her exactly one child would be out each round. The two who lose carry th
 - *One child left means you have won, so why a last round?* Their rule: the winner has to sit on the last chair to get the prize (line 12).
 - *Is the twist given away?* Lines 4 and 9 say someone sits there. That you end up on her lap, that it is her birthday and that she counts as a player is not said before.
 - *The photo* hangs in the picture from the first seconds and nobody points at it until line 15.
+- *Why does nobody recognise the chair from the photo?* The photo is small, faded and high on the wall, the girl covers most of the chair and only the carved top of its back shows behind her. It has hung there all their lives, so nobody looks at it. The chair was under sacks in the store since before Pinky and her brother were born.
+
+**For the storyboard (from the script inspection)**
+- The photo, with the girl in it, and the red toy car are both easy to see in the first seconds.
+- At line 12 your face says you do not believe the others.
+- At line 14 her two arms close round you, and they stay closed to the end.
+- At line 15 the children who were out clap with relief: you sat down and nothing seems to have happened.
+- The photo is seen again, girl inside, once more between line 5 and line 13; at line 15 the same frame is empty.
+- Bhaiya's hand is on the switch each time the light goes off.
+- Every child's wrists are bare from the first shot, Pinky's too.
