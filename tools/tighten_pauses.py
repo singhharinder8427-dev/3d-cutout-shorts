@@ -2,7 +2,8 @@
 """Cut long pauses out of a voice take (never stretches speech): python3 tools/tighten_pauses.py videos/<slug>
 Reads take_original.wav + words.json (timed on the original take), keeps `--line` s (default 0.15) of breath between sentences and
 `--inner` s (default 0.12) inside a sentence where the gap is longer, cuts the middle of every longer gap with 10 ms crossfades,
-writes vo.wav (the tightened take) and tighten_cuts.json. Then re-time: python3 tools/asr_words.py videos/<slug>"""
+writes vo.wav (the tightened take) and tighten_cuts.json. `--hold 119:0.7,174:0.3` keeps up to that many seconds after those words
+(index in words.json), for pauses the story needs. Then re-time: python3 tools/asr_words.py videos/<slug>"""
 import json, sys, os, wave, numpy as np
 V = os.path.abspath(sys.argv[1]); a = sys.argv
 line = float(a[a.index('--line') + 1]) if '--line' in a else 0.15
@@ -17,6 +18,7 @@ off = float(a[a.index('--thr') + 1]) if '--thr' in a else 8   # dB above the noi
 thr = max(np.percentile(db, 5) + off, -52)
 quiet = db < thr
 ends = [(w_['end'], w_['w']) for w_ in ws if w_['w'].rstrip('"\u201d\u2019)')[-1:] in '.!?।']   # sentence ends from the script
+holds = [(ws[int(k)]['end'], float(v)) for k, v in (h.split(':') for h in a[a.index('--hold') + 1].split(','))] if '--hold' in a else []
 cuts = []; i = 0
 while i < nf:
     if not quiet[i]: i += 1; continue
@@ -27,6 +29,7 @@ while i < nf:
     mid = (r0 + r1) / 2
     sent = any(abs(mid - e) < 0.9 for e, _ in ends)
     keep = line if sent else inner
+    keep = next((v for e, v in holds if r0 - 0.25 < e < r1 + 0.05), keep)
     if r1 - r0 > keep + 0.04:
         cuts.append((round(r0 + keep / 2, 3), round(r1 - keep / 2, 3)))
 keepsegs, t0 = [], 0.0

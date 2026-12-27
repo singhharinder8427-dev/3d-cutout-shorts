@@ -9,7 +9,6 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 ## Being made in other chats: do not touch (Standing Order 30)
 Each belongs to the chat that is making it. Do not open its folder, use its notes or report on it, unless the user started this chat for that video. Its progress is in its own folder, not here.
 - Why Ski Towns Fired Cannons at Mountains: `videos/avalanche-cannon/`, listed 26 Dec 2026
-- Why Elephants Won't Cross This Fence: `videos/elephant-fence/`, listed 26 Dec 2026
 - Why Farmers Put Glasses on Chickens: `videos/chicken-glasses/`, listed 26 Dec 2026
 
 ## Open points on finished films
@@ -20,6 +19,13 @@ Each belongs to the chat that is making it. Do not open its folder, use its note
 **"The Elevator That Fell 75 Floors"** (`videos/elevator-fall/`, 23 Dec 2026): 51.8 s, 13 beats, final video rendered on the cloud; music and effects added on request (`audio.json`). **Verdict not given yet: ask.** See its `approved.md`.
 
 ## The last Short
+**"Why Elephants Won't Cross This Fence"** (`videos/elephant-fence/`, 26 Dec 2026, English, 73 s, 18 beats, 84 sound effects, no music; topic and title from the user, who asked for very realistic elephants). One camera along two Kenyan farms: hives on a wire, a steel fence that folds, the bees, sunrise and honey.
+Film: `final/why-elephants-wont-cross-this-fence.mp4`; title and description: `publish.md`. Rendered on the cloud without motion blur.
+- **The user's verdict (26 Dec 2026):** "Perfect", on the full version with sound effects. **FINISHED: change nothing.** Before that they stopped the first draft: "too much jitter and shakes moreover abnormal blurs".
+- **What was new:** solid elephants with planted feet (`sculpt/`, `elephant.js`, `walk.js`), a camera curve averaged over half a second (`SMOOTH` in `map.js`), steady nearly deep focus, an opt-in calm test (`calm.json`, `node tools/qa.mjs camera`), `--width 720` previews, elephant, bee and night sounds.
+- **What is still soft:** the sound was checked with numbers and speech recognition, not by ear; the wire and small bees shimmer a little.
+
+## The Short before it
 **"Why Farmers Feed Their Cows Magnets"** (`videos/cow-magnets/`, 26 Dec 2026, English, 72 s, 17 beats, music and 83 sound effects; the user's own idea). One camera over an autumn farm and a county fair, with three trips through a cow's mouth into her stomach.
 Rendered on the cloud (76 min after a half-size motion draft, then 16 min for two corrected stretches). Title and description: `publish.md`. Upload file 89 MB, sent in the chat, not in the repository.
 - **The user's verdict (26 Dec 2026):** "Video is finished", on the version with music and sound effects. No changes asked for, nothing singled out. **FINISHED: change nothing.**

@@ -28,7 +28,7 @@ Write it in spoken Hindi from the start; do not translate an English script line
   whether a clue would give the twist away or make people act sooner than the story lets them.
 - Before showing it, read every line as a person on the street would say it, and swap any word they would not use.
 
-Check: `node tools/script-check.mjs videos/<slug> --max 60`. It fails English letters and a list of heavy words (the list is not complete). The length
+Check: `node tools/script-check.mjs videos/<slug> --max 60` (up to 70 when the story needs it, `channels/hindi/RULES.md` H4). It fails English letters and a list of heavy words (the list is not complete). The length
 is estimated at 4.6 syllables a second (`SPS`, from the first real take, milk packet, with its pauses trimmed; as recorded it ran 3.9).
 
 ## Voice and word timing

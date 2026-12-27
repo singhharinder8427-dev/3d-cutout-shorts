@@ -234,3 +234,9 @@ Engine: `kit/gfx.js`, off by default. Turn on per film with `film({ tech: { pcss
 - **Hands:** nothing may move by itself. `reach()` draws a line arm from the card's shoulder to the thing it takes, pushes or points at.
 - **People who walk away are drawn from behind,** background people too.
 - A lathe profile that folds straight back on itself paints black squares through the depth blur (a zero normal).
+
+## Two Knocks build notes (26 Dec 2026)
+- **Check the camera in node first:** `time.js` holds the curve, the people's places and the events and draws nothing, so speed, bobbing, walls and heads in frame are tested in a second (`route_check.mjs`).
+- **A flat card near a wall is cut by it** when the lens looks along the wall. Keep the person far enough out, or the lens nearer to square on.
+- **A key word needs a real move:** a smooth, calm curve failed the check on most words; a 0.25 to 0.35 m push in the half second before the word fixed all of them without any bob.
+- **Found only in the draft:** a reaction that starts on the hit snaps the body in one frame; let it swell for 0.13 s before the hit (`heave`).

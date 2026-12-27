@@ -128,3 +128,9 @@ Only for English videos. Never apply these to a Hindi one. Moved here from `DIRE
 - **The user, on the version with music and sound effects:** "Video is finished". No changes asked for and nothing singled out, so do not read more into it than that.
 - **Said on the way:** keep to the workflow in the repository and add nothing ("don't do anything okay just read the repo and proceed"); already in `START_HERE.md`, section 5.
 - **Hero sounds** (Standing Order 28) were set by what a phone speaker plays (above 180 Hz): mower, heartbeat, groan, clang. The user found nothing to change.
+
+## Elephant fence feedback (user, 26 Dec 2026). Finished
+- **The user, on the full version with sound effects:** "Perfect".
+- **On the first draft:** "it is not good too much jitter and shakes moreover abnormal blurs fix this first". Causes and fixes in `videos/elephant-fence/BUILD.md`: shakes added on purpose, about 130 small camera moves, focus that jumped, people vibrating faster than 30 frames a second can show, ground that flashed for single frames. Every older check had passed.
+- **On the picture board:** elephant legs "looking odd and crossed". On the voice: pauses like the Frozen fruit Short (about 0.2 s).
+- **Rules from this video: none** (user, 27 Dec 2026: "Keep none", asked about calm camera, everything in focus, realistic animals, 0.2 s pauses, no motion blur). These are notes about this film only; do not apply them as rules.
