@@ -11,3 +11,10 @@
 # For the storyboard, from round 3
 - Line 11, "They fire again": the picture must show the scientists at the switch on "They", never the logs alone.
 - The description says "in the first season" for the half / every one result.
+
+# Plan, after round 1 (5 serious, 7 small): all repaired
+- T1, T4, T2: trimmed again (`trim.py`): threshold lower, quiet words protected, no cut under 0.1 s. Checked by hearing 9 overlapping pieces of the take against the same pieces of `vo.wav`: every word is there. words.json is new; all cues come from it.
+- B3: the machine stands beside the pile; dome and rod are both in the frame at every bolt (`route_check.mjs`, "bolt" lines).
+- B11: each test row and its sign are whole in the picture while the line speaks of them.
+- EN-B5: thumbnail 38.75 s described as it is: machine, bolt, wood; faces small.
+- Displays hold; board moved; lead closer; camera height one dip between the hum and the last bolt; neighbour's way to the cedar, the crate, the farmer's feeling in beat 11 written in.
