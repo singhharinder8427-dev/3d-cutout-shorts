@@ -13,3 +13,11 @@ Plan, round 1:
 - 4 pick-up: he starts at 48.3 during his own line; 3.5 m in 2.7 s, seen all the way; tested against table, door posts and Maa.
 - 5 the doorway is a double door 1.06 m wide; he stands right, photo and cup are left; the sight line is tested.
 - Small ones: all taken in; the phone glass is turned towards her (new section), the loop rings before frame 0.
+
+Picture, one-go check (what each LOOK is):
+- 28.97 / 29.23 his legs appear, jump: he gets up behind the table; until then his legs are drawn under the table on the seated card, hidden by it.
+- 29.67 him flips front to back: he turns round to walk to the door; the card swings in 0.15 s.
+- 41.90 you jumps: the lens pushes past you into the phone.
+- 50.00 / 50.70 legs jump: steps, seen from the floor while the phone falls.
+- The rooms change at 2.30, 19.08, 22.00, 31.50, 42.45 and 55.08: compare the two pictures of each in `joins_*.jpg`; the lens flies through the glass.
+- calm.json is unchanged (hindi.json); the phone's fall stays inside it.

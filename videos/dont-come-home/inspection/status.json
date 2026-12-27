@@ -24,9 +24,14 @@
    "2026-12-27 07:24 UTC",
    "build",
    "both rooms, the people and the glass crossings are built; first one-go check running"
+  ],
+  [
+   "2026-12-27 07:32 UTC",
+   "build",
+   "one-go check passes; going to the picture gate"
   ]
  ],
  "stage": "build",
- "note": "both rooms, the people and the glass crossings are built; first one-go check running",
- "time": "2026-12-27 07:24 UTC"
+ "note": "one-go check passes; going to the picture gate",
+ "time": "2026-12-27 07:32 UTC"
 }
