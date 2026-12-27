@@ -8,10 +8,10 @@ const INKM = () => (CLAW.ink ||= SD('#17151c', { roughness: 0.75 }));
 export function hand({ left = false, r = 1, thread = null, gold = null } = {}) {
   const k = INKM(), g = new THREE.Group(), h = new THREE.Group(), L = 0.0056 * r, F = []; h.add(M(new THREE.SphereGeometry(0.0215 * r, 20, 16), k));
   for (let i = 0; i < 5; i++) { const f = new THREE.Group(), len = (i === 1 ? 0.056 : i === 0 ? 0.034 : 0.046) * r; f.add(M(new THREE.CapsuleGeometry(L * 1.15, len, 5, 10).translate(0, len / 2, 0), k)); f.rotation.z = i === 0 ? -1.05 : -(2.5 - i) * 0.34; f.userData.len = len; h.add(f); F.push(f); } if (left) h.scale.x = -1;
-  if (thread) for (const y of [0, 0.007]) h.add(M(new THREE.TorusGeometry(0.0125 * r, 0.0042 * r, 8, 20).rotateX(Math.PI / 2).translate(0, (-0.026 + y) * r, 0), SD(thread, { roughness: 0.7 }))); if (gold) for (const y of [0, 0.011]) h.add(M(new THREE.TorusGeometry(0.0165 * r, 0.003 * r, 8, 24).rotateX(Math.PI / 2).translate(0, (-0.03 - y) * r, 0), SD('#e0a83a', { metalness: 0.6, roughness: 0.3, emissive: '#5a3a08', emissiveIntensity: 0.4 })));
+  const band = new THREE.Group(); h.add(band); if (thread) for (const y of [0, 0.007]) band.add(M(new THREE.TorusGeometry(0.0125 * r, 0.0042 * r, 8, 20).rotateX(Math.PI / 2).translate(0, (-0.026 + y) * r, 0), SD(thread, { roughness: 0.7 }))); if (gold) for (const y of [0, 0.011]) h.add(M(new THREE.TorusGeometry(0.0165 * r, 0.003 * r, 8, 24).rotateX(Math.PI / 2).translate(0, (-0.03 - y) * r, 0), SD('#e0a83a', { metalness: 0.6, roughness: 0.3, emissive: '#5a3a08', emissiveIntensity: 0.4 })));
   const N = 16, arm = new THREE.InstancedMesh(new THREE.CapsuleGeometry(L, 1, 4, 10), k, N); arm.frustumCulled = false; arm.castShadow = true; g.add(h, arm);
   const each = (c, th = 0.3) => { F.forEach((f, i) => { f.scale.y = lerp(1, 0.12, clamp01(i === 0 ? th : c[i - 1])); }); };      // a closed finger folds into the round hand
-  g.userData = { h, arm, N, F, r, ink: true, each, curl: (c, th = c) => each([c, c, c, c], th), tip: () => (0.056 + 0.006) * r }; g.userData.curl(0.9); return noRay(g);
+  g.userData = { band, h, arm, N, F, r, ink: true, each, curl: (c, th = c) => each([c, c, c, c], th), tip: () => (0.056 + 0.006) * r }; g.userData.curl(0.9); return noRay(g);
 }
 const UP = V(0, 1, 0);
 const _x = V(0, 0, 0), _y = V(0, 0, 0), _z = V(0, 0, 0), _m = new THREE.Matrix4();

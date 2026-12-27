@@ -19,9 +19,14 @@
    "2026-12-27 07:08 UTC",
    "storyboard",
    "storyboard v1 and camera route tested on paper; going to the plan gate"
+  ],
+  [
+   "2026-12-27 07:24 UTC",
+   "build",
+   "both rooms, the people and the glass crossings are built; first one-go check running"
   ]
  ],
- "stage": "storyboard",
- "note": "storyboard v1 and camera route tested on paper; going to the plan gate",
- "time": "2026-12-27 07:08 UTC"
+ "stage": "build",
+ "note": "both rooms, the people and the glass crossings are built; first one-go check running",
+ "time": "2026-12-27 07:24 UTC"
 }

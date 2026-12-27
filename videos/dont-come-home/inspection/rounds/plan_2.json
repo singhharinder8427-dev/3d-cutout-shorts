@@ -1,0 +1,140 @@
+{
+ "gate": "plan",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 07:16 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "9e6a2ec55dc12c3ffe939eea28f1142177e225407611f842c3553f0ea33a5aaf",
+ "sources": "057296900e9df476a41508eee69d24c4cfc7e9f84979085ade8c8cc323ea6ca7",
+ "items": {
+  "T1": [
+   "pass",
+   "Read words.json and both recognised texts: 226 words, last line 'तुम हो कहाँ' at 54.9-56.1 s; only पापा heard once as बापा."
+  ],
+  "T2": [
+   "pass",
+   "No wording differs from the take apart from that mishearing at 26.1 s, so script and captions follow the voice."
+  ],
+  "T3": [
+   "pass",
+   "tighten.py cuts pauses, adds 6 dB and a limiter; no tempo filter. 73.3 s to 56.1 s is cuts only."
+  ],
+  "T4": [
+   "pass",
+   "Measured all cuts of 0.1 s and more: the loudest 20 ms removed is 20 dB or more under the speech level. Cuts under 0.1 s are skipped in the code. By numbers, not by ear."
+  ],
+  "T5": [
+   "pass",
+   "Last lines 52.8-56.1 s run no faster than the film before them by my rough syllable count, and are fully recognised."
+  ],
+  "B1": [
+   "pass",
+   "Followed the route line and all six glass crossings in route_check: 0.000 m and 0.0 degrees at 2.3, 19.08, 22.0, 30.78, 42.45, 55.08 s. The path between the rooms is the phone's glass; no cuts or fades. Loop join of the picture is under also."
+  ],
+  "B2": [
+   "pass",
+   "Frame 0 fork in the air and eyes widening; 1 s into the phone; 2.3 s through the glass; 3 s he pushes rice into his mouth. Something happens in each second."
+  ],
+  "B4": [
+   "pass",
+   "Beats 1-20 read: you, Maa and him each have cause, action and feeling (Maa 12.8 s: smile freezes on कल because he is coming). No background people."
+  ],
+  "B6": [
+   "pass",
+   "Both room lists read: hostel with cot, rucksack, petha box, clothes line; flat with takht, fridge, temple, sewing machine, slippers. Nothing bare."
+  ],
+  "B7": [
+   "pass",
+   "Followed the phone (slip 49.97, crack 50.4, lies, picked up), the tag (swings, hangs), tears and the cup (steams in the inner room): each has contact and an aftermath on paper."
+  ],
+  "B9": [
+   "pass",
+   "route.js keys: lens at 1.12 m all film, one descent at 49.9 and one climb by 52.2 s."
+  ],
+  "HI-T1": [
+   "pass",
+   "By a rough count about 310-330 syllables in 56.1 s after trimming, 5.5 or a little over: fast, and it comes from the take itself."
+  ],
+  "HI-T2": [
+   "pass",
+   "Silence search on vo.wav at -32 dB finds four over 0.12 s: 18.3, 30.4, 44.9 and 52.4 s (0.21-0.40 s). Three are listed in approved.md; the 0.21 s one before काँप रहा है is hardly audible."
+  ],
+  "HI-B1": [
+   "pass",
+   "Shirt behind Maa in the small phone (1 s), him past Maa (3 s), wrong hand (23.8), look at the lens (27), shadow at the door (36.5), doorway (45.6), close face once (52.6). The viewer sees Papa's garland before the tea line."
+  ],
+  "HI-B2": [
+   "pass",
+   "A cup of tea for Papa: a mother's daily kindness at 25.8 s, a death test at 32.7, his answer at 46.5 s."
+  ],
+  "HI-B3": [
+   "pass",
+   "Half-packed bag shows you come tomorrow, tag shows the shirt is new, no photo in the dining room explains why he does not know; all are in the board."
+  ],
+  "HI-B4": [
+   "pass",
+   "Takht, thali, pressure cooker, small temple, tulsi, calendar, iron cot, steel trunk: Indian at a glance in both rooms."
+  ],
+  "HI-B7": [
+   "pass",
+   "Compared the cast table with the cast lists of Milk packet, Grandmother's Plate, Two Knocks, House Is Full, The Cradle: no yellow T-shirt youth, no lavender chikankari mother, no Papa like this. Clothes and food fit a north Indian town."
+  ],
+  "HI-B6": [
+   "pass",
+   "7.0-8.9 s, recomputed from calls.js and route.js: his head in Maa's phone is 29-32% of the picture's width, the one at the table 32-33%. Before it all three are in one picture (4.75-6 s, face in the phone 17%), after it the two face to face (55.3-57 s). It now reads as the same boy twice. Two small remarks on this picture are under also."
+  ],
+  "B11": [
+   "pass",
+   "37.3-40.3 s: Maa walks from z 0 to z 1.2 between 36.95 and 38.2 and the call closes in on her: her head goes from 22% to 27-28% of the picture and fills 86% of the glass on 'फुसफुसाती'. The whisper is visible."
+  ],
+  "B3": [
+   "pass",
+   "Exit: hand on the door at 30.12 with the phone's edge at 40% and him at 36-65%; he crosses the threshold at about 30.38 still mostly in view, on 'चला जाता है' (30.12-30.44). Doorway 46-48.2 s: photo 50-60%, cup 61%, his body from 64%, Maa to 46%: all four beside each other, nothing covered."
+  ],
+  "B10": [
+   "fail",
+   "The walk is repaired: from the door at 48.3 to the phone at 51.0 at no more than 1.7 m/s, seen behind Maa. route_check reports 0 problems. But the cut face at 21.1 s was not repaired: your face is still at -11 to 41% there, and the test was moved to 20.6 s with the phone taken off its list."
+  ],
+  "B12": [
+   "pass",
+   "Cup in his hand at 28.72, chair pushed as he rises at 28.86, walk from 29.02: board, props table and time.js agree."
+  ],
+  "B8": [
+   "pass",
+   "Stop at 44.86 lies in the breath 44.82-45.19, the hit at 48.85 in the breath 48.80-49.03. Only the crack at 50.5 falls on 'जाता' (50.27-50.61): keep it short and under the voice."
+  ],
+  "B5": [
+   "pass",
+   "Cast table: hair now parted on the left, his on the other side; cast.js draws the parting off the middle, so the sign can work."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B10",
+   "at": 21.1,
+   "weight": "small",
+   "what": "20.9-21.6 s, 'पुराने वीडियो में कैसे': your face leaves the picture on the left (-3 to 46% at 20.95, -11 to 41% at 21.1, -31 to 30% at 21.4) while the board wants your look from the tag to the phone and the cold doubt. The same fault as in round 1. route_check now looks at 20.6 s and no longer asks for the phone there. Let the lens wait until about 21.3 or stand 0.1-0.15 m further left, and put 21.1 s with face and phone back into the test."
+  },
+  {
+   "at": 30.5,
+   "weight": "small",
+   "what": "Maa's phone slides over him while he goes into the dark: it covers up to 47% of the picture at 30.4, 51% at 30.55, 55% at 30.7 and 60% at 30.85, he stands at about 37-62%. So 'the lens stays on him until the dark has taken him' is true only up to the threshold. Let her hold the phone lower or 0.1 m further left until 30.8. The test checks only the frame, not what stands in front of him."
+  },
+  {
+   "at": 8.0,
+   "weight": "small",
+   "what": "The key picture sits too far left: at 7.8-8.2 s the phone reaches from -4 to 35% and his face in it starts at 0%, so an ear touches the edge of the picture. The test looks at 7.0 and 8.9 only. Move the lens or its aim 0.05 m to the left. The glass is also said to be turned 20 degrees towards Maa, away from the lens: that would make this face about 15% narrower (27% against 33%). Turn it to the lens in this picture, and measure with the turn."
+  },
+  {
+   "at": 49.9,
+   "weight": "small",
+   "what": "His way to the phone passes x -0.07 at z 0, about 0.3 m from the middle of Maa's seat on the takht. The takht has no measured size anywhere and is not in the test: give it one (right edge no further than about x -0.25) so that he does not walk through its corner."
+  },
+  {
+   "at": 38.8,
+   "weight": "small",
+   "what": "The board says her face is 'as large as yours beside it'. It is 27%, yours 46-47%. It works because she fills her glass; correct the sentence, or stand the lens a little nearer the phone."
+  }
+ ],
+ "summary": "All five serious faults of round 1 are gone in the film's own numbers: the two of him are the same size, Maa comes close for the title line, his exit and the cup by the photo can be seen, and his walk to the phone is a real walk. Small framing faults remain, one of them (21.1 s) unrepaired with its test moved away; judged on paper only, nothing heard and nothing drawn yet."
+}

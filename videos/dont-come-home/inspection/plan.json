@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 1,
- "passed": false,
- "time": "2026-12-27 07:11 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 07:16 UTC",
  "subject": "storyboard.md",
- "subject_sha": "7d1fc122085c5950030869e35824dd2df1c5d9ffbfc6b20d1d4ee66a999c9e0a",
- "sources": "4112cae231d7cd4b3c69223937b3ed82733dca64223295bf12cd6bd40d7e1162",
+ "subject_sha": "9e6a2ec55dc12c3ffe939eea28f1142177e225407611f842c3553f0ea33a5aaf",
+ "sources": "057296900e9df476a41508eee69d24c4cfc7e9f84979085ade8c8cc323ea6ca7",
  "items": {
   "T1": [
    "pass",
@@ -80,114 +80,61 @@
    "Compared the cast table with the cast lists of Milk packet, Grandmother's Plate, Two Knocks, House Is Full, The Cradle: no yellow T-shirt youth, no lavender chikankari mother, no Papa like this. Clothes and food fit a north Indian town."
   ],
   "HI-B6": [
-   "fail",
-   "7.0-8.9 s, the film's key picture: the storyboard says the two of him are 'side by side, the same size'. By the film's own window numbers (PB.win, k 3.3) his head in Maa's phone is about 21% of the picture's width, the one at the table 37%: 1.8 times bigger. In the picture of all three before it (4.75-6 s) his face in the phone is only 13% wide, about 140 of 1080 px. On a phone the viewer sees one boy and a small face in a gadget, not 'the same boy twice'. Bring the lens nearer the phone, or him nearer the lens inside the phone, until both heads measure alike, and add both sizes to route_check."
+   "pass",
+   "7.0-8.9 s, recomputed from calls.js and route.js: his head in Maa's phone is 29-32% of the picture's width, the one at the table 32-33%. Before it all three are in one picture (4.75-6 s, face in the phone 17%), after it the two face to face (55.3-57 s). It now reads as the same boy twice. Two small remarks on this picture are under also."
   ],
   "B11": [
-   "fail",
-   "37.3-40.3 s: 'माँ फ़ोन के पास आकर फुसफुसाती है, तू घर मत आना' is the title line. The board promises her face 'until it fills' the phone, but the route puts her at z 0.5 with the window at z 1.756: her head is 13-14% of the picture and under half of the glass, hardly bigger than at frame 0 (11%). She does not come close and the whisper cannot be seen. She needs to stand about where he stands at the end (z near 1.4), or the lens goes to her."
+   "pass",
+   "37.3-40.3 s: Maa walks from z 0 to z 1.2 between 36.95 and 38.2 and the call closes in on her: her head goes from 22% to 27-28% of the picture and fills 86% of the glass on 'फुसफुसाती'. The whisper is visible."
   ],
   "B3": [
-   "fail",
-   "30.0-30.8 s, 'अंदर चला जाता है': his exit is hidden. While he pushes the door (30.15) the lens already dives at Maa's phone: at 30.2 the phone covers x 2-60% of the picture and the door is at 39-67%; at 30.6 the phone fills almost everything. 'Is gone in the dark' is never seen, yet the plot needs the viewer to know he left the room. The walk does not fit either: up at 29.3, off at 29.47, hand on the door at 30.15 leaves 0.7 s for about 1.3 m round his chair with a full cup. Start the move earlier or hold the lens on the door until he is through. | 45.6-49 s: 'in the dark room behind him: the cup, steaming, in front of Papa's photo'. The doorway spans about x 50-78%, his head alone 55-74%, and he stands in the middle of it, so cup and photo sit behind his body. No place for them is given, and route_check does not test them. Without them 'पापा कह रहे हैं' has no picture and the cup's exit is not shown. Put them beside him in the opening (he leans on one side) and test the sight line."
+   "pass",
+   "Exit: hand on the door at 30.12 with the phone's edge at 40% and him at 36-65%; he crosses the threshold at about 30.38 still mostly in view, on 'चला जाता है' (30.12-30.44). Doorway 46-48.2 s: photo 50-60%, cup 61%, his body from 64%, Maa to 46%: all four beside each other, nothing covered."
   ],
   "B10": [
    "fail",
-   "49.98-51.2 s: he stands in the inner door (0.25, -1.85) while Maa drops the phone, and his hand takes it at 51.2 (EV.pick says 50.9) with his head at (-0.47, 1.42). That is 3.3 m, past his chair, the table, the takht and Maa, in about 1 s, plus a bend. logic.md says 'two steps away'. It can only be a glide or a jump. Have him already walking during 'चाय में चीनी कम है', or stand nearer. | The storyboard says 52 heads, phones and photos are 'all inside the frame'. route_check.mjs prints 3 problems: opening second 0 under its own limit (0.50 m, 4 degrees), your face cut on the left at 21.1 s (x -12 to 42%) just as you look from the tag to the phone in doubt, Maa touching the left edge at 46 s. It also has no test for walls, furniture, walks or the sizes of faces inside the phones."
+   "The walk is repaired: from the door at 48.3 to the phone at 51.0 at no more than 1.7 m/s, seen behind Maa. route_check reports 0 problems. But the cut face at 21.1 s was not repaired: your face is still at -11 to 41% there, and the test was moved to 20.6 s with the phone taken off its list."
   ],
   "B12": [
-   "fail",
-   "The chair is pushed back 'by his legs' at 29.0, but he takes the cup at 29.2 and gets up at 29.3 (EV.up): the chair moves before he does."
+   "pass",
+   "Cup in his hand at 28.72, chair pushed as he rises at 28.86, walk from 29.02: board, props table and time.js agree."
   ],
   "B8": [
-   "fail",
-   "The breaths kept in the voice (about 44.8-45.2 and 52.2-52.8 s) are not where the loud moments are: the stop is written at 46.4, the hit after चीनी lands on 'कम है' (48.35-48.8), the phone's crack at 50.42 on 'जाता'. Move the stop to 44.8 and the hit to 48.8, and keep the crack short."
+   "pass",
+   "Stop at 44.86 lies in the breath 44.82-45.19, the hit at 48.85 in the breath 48.80-49.03. Only the crack at 50.5 falls on 'जाता' (50.27-50.61): keep it short and under the voice."
   ],
   "B5": [
-   "fail",
-   "Place, people and device are new against the used list, but: Cast table: thick hair 'parted in the middle', yet his double's hair 'parts the other way'. A middle parting has no other way. Set the parting clearly off centre or drop that sign."
+   "pass",
+   "Cast table: hair now parted on the left, his on the other side; cast.js draws the parting off the middle, so the sign can work."
   ]
  },
  "faults": [
   {
-   "id": "HI-B6",
-   "at": 7.0,
-   "what": "7.0-8.9 s, the film's key picture: the storyboard says the two of him are 'side by side, the same size'. By the film's own window numbers (PB.win, k 3.3) his head in Maa's phone is about 21% of the picture's width, the one at the table 37%: 1.8 times bigger. In the picture of all three before it (4.75-6 s) his face in the phone is only 13% wide, about 140 of 1080 px. On a phone the viewer sees one boy and a small face in a gadget, not 'the same boy twice'. Bring the lens nearer the phone, or him nearer the lens inside the phone, until both heads measure alike, and add both sizes to route_check.",
-   "weight": "serious"
-  },
-  {
-   "id": "B11",
-   "at": 39.0,
-   "what": "37.3-40.3 s: 'माँ फ़ोन के पास आकर फुसफुसाती है, तू घर मत आना' is the title line. The board promises her face 'until it fills' the phone, but the route puts her at z 0.5 with the window at z 1.756: her head is 13-14% of the picture and under half of the glass, hardly bigger than at frame 0 (11%). She does not come close and the whisper cannot be seen. She needs to stand about where he stands at the end (z near 1.4), or the lens goes to her.",
-   "weight": "serious"
-  },
-  {
-   "id": "B3",
-   "at": 30.2,
-   "what": "30.0-30.8 s, 'अंदर चला जाता है': his exit is hidden. While he pushes the door (30.15) the lens already dives at Maa's phone: at 30.2 the phone covers x 2-60% of the picture and the door is at 39-67%; at 30.6 the phone fills almost everything. 'Is gone in the dark' is never seen, yet the plot needs the viewer to know he left the room. The walk does not fit either: up at 29.3, off at 29.47, hand on the door at 30.15 leaves 0.7 s for about 1.3 m round his chair with a full cup. Start the move earlier or hold the lens on the door until he is through.",
-   "weight": "serious"
-  },
-  {
-   "id": "B10",
-   "at": 50.9,
-   "what": "49.98-51.2 s: he stands in the inner door (0.25, -1.85) while Maa drops the phone, and his hand takes it at 51.2 (EV.pick says 50.9) with his head at (-0.47, 1.42). That is 3.3 m, past his chair, the table, the takht and Maa, in about 1 s, plus a bend. logic.md says 'two steps away'. It can only be a glide or a jump. Have him already walking during 'चाय में चीनी कम है', or stand nearer.",
-   "weight": "serious"
-  },
-  {
-   "id": "B3",
-   "at": 46.5,
-   "what": "45.6-49 s: 'in the dark room behind him: the cup, steaming, in front of Papa's photo'. The doorway spans about x 50-78%, his head alone 55-74%, and he stands in the middle of it, so cup and photo sit behind his body. No place for them is given, and route_check does not test them. Without them 'पापा कह रहे हैं' has no picture and the cup's exit is not shown. Put them beside him in the opening (he leans on one side) and test the sight line.",
-   "weight": "serious"
-  },
-  {
    "id": "B10",
    "at": 21.1,
-   "what": "The storyboard says 52 heads, phones and photos are 'all inside the frame'. route_check.mjs prints 3 problems: opening second 0 under its own limit (0.50 m, 4 degrees), your face cut on the left at 21.1 s (x -12 to 42%) just as you look from the tag to the phone in doubt, Maa touching the left edge at 46 s. It also has no test for walls, furniture, walks or the sizes of faces inside the phones.",
-   "weight": "small"
+   "weight": "small",
+   "what": "20.9-21.6 s, 'पुराने वीडियो में कैसे': your face leaves the picture on the left (-3 to 46% at 20.95, -11 to 41% at 21.1, -31 to 30% at 21.4) while the board wants your look from the tag to the phone and the cold doubt. The same fault as in round 1. route_check now looks at 20.6 s and no longer asks for the phone there. Let the lens wait until about 21.3 or stand 0.1-0.15 m further left, and put 21.1 s with face and phone back into the test."
   },
   {
-   "id": "B12",
-   "at": 29.0,
-   "what": "The chair is pushed back 'by his legs' at 29.0, but he takes the cup at 29.2 and gets up at 29.3 (EV.up): the chair moves before he does.",
-   "weight": "small"
+   "at": 30.5,
+   "weight": "small",
+   "what": "Maa's phone slides over him while he goes into the dark: it covers up to 47% of the picture at 30.4, 51% at 30.55, 55% at 30.7 and 60% at 30.85, he stands at about 37-62%. So 'the lens stays on him until the dark has taken him' is true only up to the threshold. Let her hold the phone lower or 0.1 m further left until 30.8. The test checks only the frame, not what stands in front of him."
   },
   {
-   "id": "B8",
-   "at": 50.4,
-   "what": "The breaths kept in the voice (about 44.8-45.2 and 52.2-52.8 s) are not where the loud moments are: the stop is written at 46.4, the hit after चीनी lands on 'कम है' (48.35-48.8), the phone's crack at 50.42 on 'जाता'. Move the stop to 44.8 and the hit to 48.8, and keep the crack short.",
-   "weight": "small"
+   "at": 8.0,
+   "weight": "small",
+   "what": "The key picture sits too far left: at 7.8-8.2 s the phone reaches from -4 to 35% and his face in it starts at 0%, so an ear touches the edge of the picture. The test looks at 7.0 and 8.9 only. Move the lens or its aim 0.05 m to the left. The glass is also said to be turned 20 degrees towards Maa, away from the lens: that would make this face about 15% narrower (27% against 33%). Turn it to the lens in this picture, and measure with the turn."
   },
   {
-   "id": "B5",
-   "at": 0,
-   "what": "Cast table: thick hair 'parted in the middle', yet his double's hair 'parts the other way'. A middle parting has no other way. Set the parting clearly off centre or drop that sign.",
-   "weight": "small"
+   "at": 49.9,
+   "weight": "small",
+   "what": "His way to the phone passes x -0.07 at z 0, about 0.3 m from the middle of Maa's seat on the takht. The takht has no measured size anywhere and is not in the test: give it one (right edge no further than about x -0.25) so that he does not walk through its corner."
   },
   {
-   "at": 26.3,
-   "what": "On 'पापा को चाय' the board says Papa's photo 'fills the corner' of Maa's phone. It would be about 7% of the picture wide and cut by the right and top edge of the glass: nobody will read it there. The user's instructions note asks for it to be seen on the tea line.",
-   "weight": "small"
-  },
-  {
-   "at": 5.0,
-   "what": "Maa holds the phone with its glass towards the viewer (yaw 0, in front of her), so she talks to its back; and in your phone she is filmed from about 1.8 m away, not from her hand. In 42.5-49 s her arm 'reaching to us' must be 1.4 to 1.9 m long and grows as the lens pulls back. Turn the phone partly to her and keep the arm out of the frame when the lens is far.",
-   "weight": "small"
-  },
-  {
-   "at": 57.2,
-   "what": "Loop: the glass goes black at 56.7 and at frame 0 it is a running call with Maa already talking; the brightest thing in the picture changes in one frame. Your terror also has to become 'puzzled'. Plan the last half second: incoming call picture, then the live glass glides up.",
-   "weight": "small"
-  },
-  {
-   "at": 0.0,
-   "what": "At frame 0 the double in your phone is half cut by the edge of the glass until about 1 s, so the first glimpse is a slice of yellow. Shift the window a little so his whole head shows.",
-   "weight": "small"
-  },
-  {
-   "at": 24.0,
-   "what": "चाय printed backwards on his shirt sits at 64% of the height, on the edge of the caption band, just when it should be noticed. logic.md still says spoon and desk photo, the storyboard fork and wall photo: make them agree.",
-   "weight": "small"
+   "at": 38.8,
+   "weight": "small",
+   "what": "The board says her face is 'as large as yours beside it'. It is 27%, yours 46-47%. It works because she fills her glass; correct the sentence, or stand the lens a little nearer the phone."
   }
  ],
- "summary": "The idea, the rooms, the people and the flight through the glass are strong and the crossings are exact on paper. But five promised pictures do not come out of the film's own numbers: the two of him are not the same size, Maa does not come close for the title line, his exit and the cup behind him are hidden, and he covers 3.3 m in about a second. Voice judged by numbers and speech recognition only; I cannot hear it."
+ "summary": "All five serious faults of round 1 are gone in the film's own numbers: the two of him are the same size, Maa comes close for the title line, his exit and the cup by the photo can be seen, and his walk to the phone is a real walk. Small framing faults remain, one of them (21.1 s) unrepaired with its test moved away; judged on paper only, nothing heard and nothing drawn yet."
 }
