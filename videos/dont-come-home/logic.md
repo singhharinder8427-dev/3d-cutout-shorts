@@ -11,7 +11,7 @@ Maa knew at dinner, when it ate with the left hand. She plays along so that it s
 
 | Line | When and where | Who is there, and how they got there | What the person believes now | Why they do not leave or act yet |
 |---|---|---|---|---|
-| 1 | night, hostel room; the usual nightly video call home | you in the hostel, just trying on a new T-shirt, its price tag still on the sleeve; in the town flat Maa holds the phone, the other one at the dining table behind her since evening | something is odd on the screen | it is only a picture on a phone |
+| 1 | night, hostel room; the usual nightly video call home | you in the hostel, eating noodles with a spoon in your right hand, in a new T-shirt with the price tag still on the sleeve; in the town flat Maa holds the phone, the other one at the dining table behind her since evening | something is odd on the screen | it is only a picture on a phone |
 | 2 | the same second | the same | it is exactly you, down to the shirt you have on | you are staring |
 | 3 | the same call | you | Maa has put an old video of you behind her as the call's background: phones offer that, and she misses you | a sensible, warm, funny reason |
 | 4 | the flat | Maa, one earphone in, so the other one cannot hear who is calling; it sits too far back to see the small screen | Maa is carrying on the joke | she calls you "दीदी": she answers because an unanswered call would bring you home, and hides who is calling |
