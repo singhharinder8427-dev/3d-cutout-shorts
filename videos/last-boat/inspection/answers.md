@@ -29,3 +29,14 @@
 - **P7 43-44:** the boat rights itself in the dark and he trembles; 18-20 uncle laughs.
 - **S4 43.8, 0.58 s:** the planned hush in the dark before the match.
 - **HI-F5, bed under the voice in every 5 s (dB):** 13.6, 10.7, 11.3, 13.5, 10.8, 8.7, 7.3, 7.7, 5.3, 12.0, 13.1, 12.2, 11.6. Only 50.0-54.0 reaches 15.4, the planned near silence before he looks down. Whole film 10.1.
+
+## After final round 1 (repairs)
+- **Ghat behind you in mid-river (serious):** the ghat now falls far behind while the lens is on the floor (8 to 12.6 s). From 13.4 s there is only open water, and at 21.6 a faint line of palms more than 40 m away.
+- **Far bank's straight cut:** the hills run down to the water at both ends.
+- **Bag at 52.17:** a lower arc; it stays under your face.
+- **New man's arm 61.0-62.5, and your left arm 0.0-0.7:** the arm hangs and is not folded any more, so the stick and the rod across the girl are gone.
+- **Loop faces 63.27:** all five have their opening face from 61.4.
+- **Hip 0.2-0.6:** lower and behind the shirt.
+- **Rendered again whole:** the far bank is seen in nearly every part, so old and new parts would not join.
+- **Not repaired (small):** 37.2-37.7 no legs seen from outside; the hand on the 1986 plank at 24; the push-off hands behind the bag; your elbow 58.8-59.1.
+- One-go re-run in full: all 17 beats pass. parts_check: as before.
