@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 1,
+ "round": 2,
  "passed": false,
- "time": "2026-12-27 07:05 UTC",
+ "time": "2026-12-27 07:09 UTC",
  "subject": "storyboard.md",
- "subject_sha": "63d919bf75036e55066a006dd976230ba7af66029eb5b65a5467cb1c43a66c2d",
- "sources": "aa59169926cd0683807da247cad95edfd740b5c00d23da7d8d75b264825d86a1",
+ "subject_sha": "bfa5e99ab458c837d4f7caabba8d7af59525ebee99817d7c76fd60af47fe4c74",
+ "sources": "c59aa3fc2045f1bce636473e788dda18d91e0754667927861f418afaf43b726b",
  "items": {
   "T1": [
    "pass",
@@ -36,24 +36,24 @@
    "silences over 0.2 s are only 43.8-44.37 (dark) and 51.67-51.97 (before looking down), both listed in approved.md"
   ],
   "B1": [
-   "fail",
-   "one place and no cuts, but two arrows ('out over the side between you and the boatman', 'back in over the same side') go through the spot where the boatman stands: 34.2 s and 37.8 s"
+   "pass",
+   "34.0-34.6 and 37.0-38.1 s: the boatman is at (0.5, 4.0) by then, 2.4 m or more from the lens when it goes over the side and 2.8 m or more when it returns; you and the girl are clear too"
   ],
   "B2": [
    "pass",
    "0.0 slipper comes down with dust, 1.3-1.75 you turn and sit, 2.5-3.3 rise to the faces, 3.45 look over the shoulder"
   ],
   "B3": [
-   "fail",
-   "all 17 lines have action, result and word, but at 50.5 s the girl's lifted foot on 'पैर' falls at x 0.06, y 0.66: on the left edge and at the caption, so the action of the line is not seen"
+   "pass",
+   "50.5 s: the action on 'पैर' is now the girl looking down, her face at x 0.25, y 0.39, clear of edge and caption; you beside her at x 0.72"
   ],
   "B4": [
-   "fail",
-   "passengers and you have feeling and cause in every beat; the new man (59-63 s) has none: he only 'walks down the plank'"
+   "pass",
+   "58.3-61.9 s: the new man is out of breath from running, wipes his brow, beams because he caught the last boat; his face is in the picture then"
   ],
   "B5": [
-   "fail",
-   "river, ghat and boat are new, but the girl's age, hair, ribbons and frock are the sister of The House Is Full (see HI-B7)"
+   "pass",
+   "the girl is new: cropped hair with a fringe, violet ghaghra, knotted shawl, pith bird; no girl in the earlier Hindi cast files has these"
   ],
   "B6": [
    "pass",
@@ -64,24 +64,24 @@
    "drips, sole dust, lantern, match, roll water, push-off and mist each written to what they leave behind"
   ],
   "B8": [
-   "fail",
-   "hero sounds are named, but the tipping's loudest moment 41.4-42.0 is said to lie between 'बुझ जाती है' and 'और डर से'; words.json has बुझ 41.31-41.65 and जाती 41.65-41.99, so it sits on the words"
+   "pass",
+   "41.35 s has only the small glass strike; the loudest wave is moved to the kept pause 43.75-44.35, and words.json is empty from 43.74 to 44.37"
   ],
   "B9": [
    "fail",
-   "measured swings over 12 cm: 0.92 (35.5) to 1.30 (40.5) to 1.00 (43.1) to 1.40 (46.3) to 0.96 (51.5) to 1.50 (54.6) to 1.00 (56.5): six reversals in 21 s, not a few long ones"
+   "measured: 0.96 (35.5), 1.20 (40.5), 1.00 (44.7), 1.24 (46.3), 0.96 (51.5), 1.50 (55.1), 1.00 (57.8): climbs are lower, but the reversals are all still there"
   ],
   "B10": [
    "fail",
-   "ran route_check.mjs: it ends with 2 problems (amma 0.29 m at 16.9, uncle 0.40 m at 60.9) and its distance test covers only the six seats, never the boatman, whom the lens crosses at 34.2 and 37.8 s"
+   "ran route_check.mjs: the boatman and the 'feet not seen' test are in and clean, but it still ends with 1 problem: amma 0.33 m at 58.5 s (about 0.2 m from her head, behind the lens)"
   ],
   "B11": [
    "fail",
-   "line 1: on 'सूखे' (2.89-3.25) the lens has already pulled back; line 15: it leaves the feet at 53.75, before 'गीले' (53.91-54.23)"
+   "both key pictures now hold: your foot is 151 px at the end of 'सूखे' (3.25) and 160 px through 'गीले' (53.91-54.23). But at 62.4-62.9, 'तुम कहते हो', your speaking face is out of the picture (x 1.66 and more)"
   ],
   "B12": [
    "fail",
-   "most rows are complete, but Amma's pot goes from the seat to her lap 'changed in the dark' with no hand (44.4), and no table says where the boatman himself is between 33.5 and 41 s"
+   "pot now stays in Amma's arm and the boatman has a path, but that path has him at the stern (z 4.1) until 12.2 s while the plank row says he pulls it in with both hands at 6.0-7.0"
   ],
   "HI-B1": [
    "pass",
@@ -100,106 +100,60 @@
    "Assam / North Bengal river at a glance: tulsi stand, lal paar sari, topor and mukut, gamchha, lungi, painted eyes on the bow"
   ],
   "HI-B6": [
-   "fail",
-   "the connection is named plainly and has a before and an after, but the 'after' is given away: the camera shows your feet from 46.0 to about 49.4 s, before line 15"
+   "pass",
+   "44-52 s: the fallen bag stands between the lens and your feet, the check finds no open line of sight before 52.0; both ring pictures use the same lens place, before and after, 2.3 s and 1.9 s long"
   ],
   "HI-B7": [
-   "fail",
-   "the girl repeats the little sister of The House Is Full; the table calls her 'first small girl', which is untrue"
+   "pass",
+   "girl replaced; uncle now clean-shaven, no cap, umbrella or dhoti, with gamosa and hilsa; your slippers are now tan sandals. Compared with the cast files and storyboards of the seven earlier Hindi films"
   ]
  },
  "faults": [
   {
-   "id": "HI-B7",
-   "at": 27.8,
-   "what": "The girl (7, two plaits with red ribbons, yellow frock with a white collar) is the little sister of The House Is Full (storyboard line 35, cast.js 'sis': yellow frock, white collar, red ribbons, plaits). The user said not to reuse old characters. Give her other hair, dress and colour, and compare with every earlier film again",
-   "weight": "serious"
-  },
-  {
-   "id": "B5",
-   "at": 0,
-   "what": "Same fault as HI-B7: the girl is not new",
-   "weight": "serious"
-  },
-  {
-   "id": "HI-B6",
-   "at": 46.4,
-   "what": "Beat 13 promises the floor is not shown, but route.js puts the lens at (0, 1.4, 3.3) and YOUR feet are in the picture from about 46.0 to 49.4 s (at 46.4: x 0.68, y 0.57, above the caption, as large as in the ring picture). Wet, they give the twist away six seconds early; dry, they are a lie. Amma's pot is on the other side and cannot hide them. route_check needs a 'your feet NOT seen' test for 44-51.9 s",
+   "id": "B12",
+   "at": 6.0,
+   "what": "New with the repair: the plank has no hands. Beat 3 and the props table say the boatman draws it in with both hands at 6.0-7.0, but BOATMAN in time.js keeps him at (0.47, 4.1), behind the lens, from 0 to 12.2 s. The lens looks straight at that gunwale (z 0.3 to 0.95 at x 0.28-0.85, y 0.54-0.62), so the main action of the line is a plank sliding in by itself. Give him a timed place at the plank and a walk back to the pole, then test it against the lens; or let someone seated there pull it",
    "weight": "serious"
   },
   {
    "id": "B11",
-   "at": 2.9,
-   "what": "The key pair misses its words. 'सूखे' is spoken 2.89-3.25, when your 20 cm foot has shrunk from 157 to 88 px; in the large picture (0.95-2.0) you are still turning and sitting until 1.75, so wet and dry are never held still together. At 53.75 the lens leaves although the drop falls on 'गीले' (53.91-54.23). Hold the feet through 'सूखे' and through 'गीले', faces after",
-   "weight": "serious"
-  },
-  {
-   "id": "B10",
-   "at": 34.2,
-   "what": "The lens goes through the boatman: 0.14 m from his whisper spot (0.66, 1.16) at 34.2 s, 0.08 m at 37.8 s on the way back. He whispers there until 33.5 and nothing says he moves. Give him a timed path, add him to the distance test, and clear the 2 open problems (amma, uncle)",
-   "weight": "serious"
-  },
-  {
-   "id": "B1",
-   "at": 34.2,
-   "what": "Same fault as B10: the path over the side is not free",
-   "weight": "serious"
-  },
-  {
-   "id": "B3",
-   "at": 50.5,
-   "what": "The girl's lifted foot on 'पैर' is on the left edge under the caption; lift it higher or turn the lens",
+   "at": 62.4,
+   "what": "Beat 17 has you begin to speak on 'कहते हो' (62.48-62.90), but your face leaves the picture at 61.5 and the new man at 62.0. Start your lips on 'एक नए आदमी' (from 61.3 at the latest) or keep the face longer",
    "weight": "small"
   },
   {
-   "id": "B4",
-   "at": 60,
-   "what": "The new man has no feeling or reason (tired, relieved to catch the last boat?)",
-   "weight": "small"
-  },
-  {
-   "id": "B8",
-   "at": 41.4,
-   "what": "Loudest hit planned on 'बुझ जाती', not in a gap; the free gaps are 40.81-40.88 and the pause 43.75-44.37",
+   "id": "B11",
+   "at": 0.95,
+   "what": "The storyboard plants both feet at 0.95, but time.js still has EV.sit = 1.75. Built from that number, the first picture is unsettled again until 1.75",
    "weight": "small"
   },
   {
    "id": "B9",
-   "at": 40,
-   "what": "Six up-and-down reversals of 30 to 50 cm between 35.5 and 56.5 s; the user named up-and-down camera in Second Lamp. Drop at least the climbs to 1.4 (46.3) or 1.3 (40.5)",
-   "weight": "small"
-  },
-  {
-   "id": "B12",
-   "at": 44.4,
-   "what": "Amma's pot returns to her lap without a hand; the boatman's own place and walk are not listed",
-   "weight": "small"
-  },
-  {
-   "at": 35.6,
-   "what": "Your lone reflection, the only clue of beat 10, sits at y 0.68-0.80: under the caption (0.66-0.74) while 'चुप बैठे रहते हो' is on screen",
-   "weight": "small"
-  },
-  {
    "at": 46.3,
-   "what": "The boatman's feet are 'never shown', yet he walks across the open boards to the oar in the widest picture of the floor, towards the lens",
+   "what": "Six reversals of 20 to 54 cm between 35.5 and 57.8 s. The rises to the faces take 0.65 s (54.4-55.05) and 0.83 s (3.12-3.95), although the height plan says every move lasts a second or more",
    "weight": "small"
   },
   {
-   "at": 55.9,
-   "what": "The fastest move of the film (4.5 m/s, about 175 deg/s) falls on 'चुपचाप', the quietest line",
+   "id": "B10",
+   "at": 58.5,
+   "what": "One problem left in the route test: the lens passes about 0.2 m from Amma's head (she is behind it, so not seen). Move it out or the test never ends clean",
    "weight": "small"
   },
   {
-   "at": 63.2,
-   "what": "Loop: line 15 removes the dry patch, frame 0 needs it back under the new man's slipper; the plan does not say when it returns",
+   "at": 40.95,
+   "what": "The bag 'lands on your feet', but the visibility test puts it 24 cm nearer the lens. Built really on the feet, toes can show past it; use the tested place",
    "weight": "small"
   },
   {
-   "at": 18.4,
-   "what": "Uncle joins the landlord's black umbrella, dhoti and big pale moustache (The House Is Full) with Aman's monkey cap (Manali tent); the cast table calls the cap and moustache new. Your blue-white slippers are also those of Grandmother's Plate",
+   "at": 33.2,
+   "what": "The boatman, 80, walks back at 2.8 m/s, a run; about 0.15 s of it is in the picture, right after the palm turns over",
+   "weight": "small"
+  },
+  {
+   "at": 56.1,
+   "what": "Still 3.3 m/s and 137 deg/s on 'चुपचाप तुम्हारा', the quietest line (was 4.5 and 175)",
    "weight": "small"
   }
  ],
- "summary": "The idea is simple and strong and the voice is sound by numbers and speech recognition (I cannot hear it). Sent back: the girl is an old character, your feet are visible before the reveal, the wet/dry picture misses its two key words, and the lens passes through the boatman."
+ "summary": "Every serious fault of round 1 is gone: new girl, feet hidden until the reveal, both ring pictures held through their word, free way past the boatman. Sent back for one new conflict: the boatman's new path leaves the plank at 6 s sliding in without hands. Judged from the plan and its numbers; nothing is drawn yet."
 }
