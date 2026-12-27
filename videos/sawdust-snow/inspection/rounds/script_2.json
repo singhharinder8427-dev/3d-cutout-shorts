@@ -1,0 +1,87 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 06:50 UTC",
+ "subject": "script.txt",
+ "subject_sha": "57aba5291894ec0404541356ee6509f75865557a2000796bf07349afe7ffdeb9",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Opened the full Cryosphere paper, SLF, Swissinfo 2008, SRF 2016 and SRF 2024. Line 13: paper has 74% of snow volume, Davos 2015; Swissinfo 'around three-quarters', SRF about 30% and 20% lost. Line 14: paper 'absorbs the solar energy during the day... at night emitted', about two thirds, so 'most' holds; SLF says the same. Lines 7, 11: Swissinfo a fifth left under fleece, SRF 'quasi Totalverlust'. Line 1 April: SRF caption. Line 1 October: SRF 'Ende Oktober'. ProXCskiing (S7) did not open for me (bot wall), so line 5 'teams' rests on the paper alone in my check."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 12 pass, 1 warn, 0 fail. The warning is length: 248 words, about 71 s."
+  ],
+  "S3": [
+   "pass",
+   "All 16 lines have a picture: pile being buried, boy spitting wood, second layer, teams arriving, blanket and mop, stream against drip, torn hole, night shovelling, uncovering, mud with one snowball, white wall, sun and night heat on the sawdust, snowman in a coat, skiers and mop. Line 5 is the most talk-like but can be teams rolling in."
+  ],
+  "S4": [
+   "pass",
+   "Read cold, line after line: keeper line 1, boy line 2, ski boss brought in as he howls line 3, his 'own snow pile' introduced line 6, summer, August trouble, repair, October reveal, reason, payoff. Line 5 answers why October and why he competes."
+  ],
+  "S5": [
+   "pass",
+   "Compared with every script here and on all remote branches, including the batch scripts pushed so far (stolen-sun, penguin-guard). Hamster cage, spitting wood, mop, mud with one snowball are new; puddle and toy boat are not in this version. Echoes of wording and shape are listed under also, none is the same joke."
+  ],
+  "S6": [
+   "pass",
+   "Nobody is named; keeper, boy and boss are invented roles; Davos in line 13 has no quote. No deaths."
+  ],
+  "S7": [
+   "pass",
+   "Line 16 'race off on last winter's snow' answers line 1 'to ski on it in October', and runs back into 'In April'. No subscribe."
+  ],
+  "EN-S1": [
+   "pass",
+   "Practice and figure are real; line 13 says 'a hill like hers', which keeps the staged story apart from Davos. sources.md lists keeper, boy, boss, river, mop, storm, repair, same-second uncovering and quotes as invented, for the description."
+  ],
+  "EN-S2": [
+   "pass",
+   "248 words, 8 over the 225-240 aim, about 71 s estimated: not shorter, and under the accepted 76 s."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: the odd act (burying the snow pile in sawdust), then 'not to hide it, but to ski on it in October'."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery line 3, calm hero line 4, You see stakes line 5, mop lines 6 and 16, both hills tested lines 7-12, You see with 74% line 13, It's like line 15, gag in line 16."
+  ],
+  "EN-S5": [
+   "pass",
+   "'Why Ski Towns Bury Their Snow in Sawdust': Why shape, 8 plain words, makes the question and keeps the answer."
+  ]
+ },
+ "faults": [
+  {
+   "at": 0,
+   "what": "Line 1: 'buries ... not to hide it, but to' is word for word the hook of Buried underwear ('A farmer buries clean cotton underwear in his field, not to hide it, but to see...'), made the same week for the same channel. 'not to get rid of it, but to ski on it in October' would separate them.",
+   "weight": "small"
+  },
+  {
+   "at": 0,
+   "what": "Lines 6 and 16: the taunting gift that returns in the last line has the same shape as Frozen fruit (cone) and the sister film stolen-sun (sunscreen). The mop is a new object and fits the mud, so it is not a repeat, but the batch leans on one ending.",
+   "weight": "small"
+  },
+  {
+   "at": 0,
+   "what": "Lines 3 and 6: the boss howls from across the river, then tosses her a mop. The storyboard needs a narrow stream, a bridge or a real throw, or the mop will seem to jump over the water.",
+   "weight": "small"
+  },
+  {
+   "at": 0,
+   "what": "Line 8: a storm that melts the hill can be read as rain; the paper found extra rain made little difference. Draw wind tearing the sawdust and sun on the bare snow, as sources.md already says.",
+   "weight": "small"
+  },
+  {
+   "at": 0,
+   "what": "Line 15: the snowman belongs to Avalanche cannon too (taunt and flag, also a ski town). Here it is a comparison, not the joke; give it a different look.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The script passes: the facts hold against five opened sources, every house beat is there, and it reads clearly line by line with an ending that answers the hook. Five small notes, the most useful being that the hook repeats Buried underwear's 'buries, not to hide it, but to'."
+}

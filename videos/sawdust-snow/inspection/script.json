@@ -1,0 +1,72 @@
+{
+ "gate": "script",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-27 06:51 UTC",
+ "subject": "script.txt",
+ "subject_sha": "d117671ea9648814d0b7af3adf09e65429e3df7237d05a221d297da6ec75df45",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Opened the Cryosphere paper (page and PDF), SLF and Swissinfo 2008 myself. Line 13: 74% of volume, Davos, 2015; Swissinfo 'around three-quarters'. Line 14: paper 'absorbs the solar energy during the day', emitted at night, about two-thirds compensated, so 'most' holds; SLF says the same. Lines 7 and 11: Swissinfo a fifth left under fleece, paper 'nearly melted completely'. Line 5: paper 'training facility for professional athletes'. The new words in line 1 add no fact."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 12 pass, 1 warn, 0 fail. The warning is length, 248 words, about 71 s, accepted in approved.md."
+  ],
+  "S3": [
+   "pass",
+   "Read all 16 lines: each has a picture, from the buried pile in line 1 to the mop handed back in line 16. Line 5 needs teams arriving."
+  ],
+  "S4": [
+   "pass",
+   "Read as a stranger: keeper, boy and ski boss arrive as they act, 'his own snow pile' is introduced in line 6, then summer, storm, repair, reveal, reason. The new line 1 leads into the boy hitting the pile."
+  ],
+  "S5": [
+   "pass",
+   "Searched the scripts on all remote branches: 'not to melt it' and the mop appear in no other film. Buried underwear has 'not to hide it, but to see', so the word-for-word hook repeat is gone."
+  ],
+  "S6": [
+   "pass",
+   "Keeper, boy and boss are unnamed invented roles; line 13 names only Davos, no quote. No deaths."
+  ],
+  "S7": [
+   "pass",
+   "Line 16 'race off on last winter's snow' answers line 1 'to ski on it in October'. No subscribe."
+  ],
+  "EN-S1": [
+   "pass",
+   "Line 13 'a hill like hers' keeps the staged story apart from the real one; sources.md lists the invented roles, props, storm and quotes."
+  ],
+  "EN-S2": [
+   "pass",
+   "248 words, about 71 s estimated: 8 over the aim, inside the accepted 76 s."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: buries the biggest snow pile in sawdust, then 'not to melt it, but to ski on it in October'. The shape is intact."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery line 3, calm hero line 4, You see lines 5 and 13 (74%), mop lines 6 and 16, both hills tested lines 7-12, It's like line 15."
+  ],
+  "EN-S5": [
+   "pass",
+   "'Why Ski Towns Bury Their Snow in Sawdust': Why shape, 8 plain words, reason not given away."
+  ]
+ },
+ "faults": [
+  {
+   "at": 0,
+   "what": "Line 1: 'not to melt it' is a slightly thin contrast, since few people would guess that sawdust is there to melt snow; 'not to get rid of it' is nearer to what a stranger assumes. Optional.",
+   "weight": "small"
+  },
+  {
+   "at": 0,
+   "what": "Carried over for the storyboard, already noted in approved.md: a narrow stream so the mop can be thrown across, wind and then sun (never rain) in line 8, a new-looking snowman in line 15.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check: the only change since round 2 is 'hide' to 'melt' in line 1 (proved by hash), it removes the repeat of Buried underwear's hook and breaks nothing. Recorded as a full verdict because round 2 had passed, so --repair does not apply; all 12 checks were answered again."
+}
