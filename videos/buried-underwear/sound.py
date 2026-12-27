@@ -14,7 +14,7 @@ for i in range(4): c(EV['fill0'] + 0.12 + 0.52 * i, 'earth', -11 - (i % 2) * 2, 
 c(EV['gulp'] + 0.02, 'earth', -6, 0.4, dur=0.5); c(EV['gulp'] + 0.1, 'gulp', -4, False)
 # ---- 2-3: the gasp, the crow, the caw in the gap
 c(EV['gasp'] + 0.3, 'gasp', -16, pitch=280); c(8.25, 'wingbeat', -7, 0.62, dur=1.75, rate=5.2, vol=[[0, 0.35], [0.5, 0.8], [0.75, 1], [1.1, 0.8], [1.75, 0.4]]); c(EV['crow'] + 0.05, 'paper', -11, dur=0.2)
-c(EV['caw'], 'caw', 8, 0.5, n=1, len=0.27); c(E(39, 0.02), 'chuckle', -16, pitch=275)
+c(EV['caw'], 'caw', -3, 0.5, n=1, len=0.27); c(E(39, 0.02), 'chuckle', -16, pitch=275)
 # ---- 4: pats, the band snaps, the flag
 for i in range(2): c(W(41) + 0.24 * i, 'thud', -13, pitch=140)
 c(EV['snap'], 'boing', -10); c(EV['flag'], 'tick', -10); 
@@ -27,10 +27,10 @@ c(W(91, 0.12), 'squelch', -14); c(W(93) + 0.18, 'thud', -12, pitch=150);
 c(W(111, 0.1), 'bigyawn', -23); c(E(113, 0.05), 'pop', -17)
 # ---- 10: worms, threads, and the feast: it swells and is loudest in the gap after "eating"
 c(W(117) - 0.1, 'squelch', -11); c(W(118, 0.15), 'squelch', -12); c(EV['fungus'] - 0.1, 'grind', -20, dur=1.4); 
-a = EV['swarm'] - 0.1; peak = E(128, 0.04) - a; c(a, 'munch', -1, 0.62, dur=round(W(129) - a + 0.35, 2), rate=120, vol=[[0, 0.15], [0.7, 0.5], [peak - 0.5, 0.7], [peak, 1], [peak + 0.3, 1], [peak + 0.62, 0]])
+a = EV['swarm'] - 0.1; peak = E(128, 0.04) - a; c(a, 'munch', -9, 0.62, dur=round(W(129) - a + 0.35, 2), rate=120, vol=[[0, 0.15], [0.7, 0.5], [peak - 0.5, 0.7], [peak, 1], [peak + 0.3, 1], [peak + 0.62, 0]])
 
 # ---- 11: up; both pull; the double pop in the gap
-c(W(129), 'whoosh', -14, dur=0.7); c(W(136), 'creak', -13, dur=1.0); c(EV['pull'], 'pop', 0, False); c(EV['pull'] + 0.005, 'earth', -2, 0.7, dur=0.6); c(EV['pull'] + 0.09, 'pop', 1, False); c(EV['pull'] + 0.1, 'thud', -3, 0.6, pitch=95); 
+c(W(129), 'whoosh', -14, dur=0.7); c(W(136), 'creak', -13, dur=1.0); c(EV['pull'], 'pop', -10, False); c(EV['pull'] + 0.005, 'earth', -12, 0.7, dur=0.6); c(EV['pull'] + 0.09, 'pop', -9, False); c(EV['pull'] + 0.1, 'thud', -13, 0.6, pitch=95); 
 # ---- 12: the flag snaps, dust, a lonely cheer; a sad pinch of powder; he still tugs
 for i in range(2): c(W(146) + 0.98 * i, 'flop', -14)
 c(E(143, 0.02), 'cheer', -20, dur=1.2); 

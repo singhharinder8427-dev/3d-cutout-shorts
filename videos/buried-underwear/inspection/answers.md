@@ -28,3 +28,11 @@ Changed from the storyboard on purpose: she stands with her sandwich instead of 
 ## Picture gate, round 2 (passed; 6 small)
 Fixed before the full render: the sock's hole is already dug when the lens comes; no knock sound on the sign; the right-hand worm comes out of the soil instead of lying over the clover; the microbes that feed the carrot smile; the back rows hold their pairs out to the side, clear of body and face.
 Left open: the neighbor's walk to the tractor happens outside the frame (26.9-28.3 s); his eye through the ring is not shown.
+
+## Final gate, round 1 (1 serious, 5 small)
+1. Earth through the clean pair (3.9-5.9 s): the filling now stays 2 cm behind the cloth; checked on every buried pair. The whole film is rendered again.
+2. Hero sounds lowered by 8 to 11 dB: they peak under the voice, as EN-F1 asks.
+3. The landlady hangs the magnifying glass on her belt (50.8-51.2 s); only then does her hand take the key.
+4. Her pair rises out of the hole before it moves back, so no edge of the hole cuts it.
+5. `publish.md`: the sentence about sources.md is gone.
+Left open: at 56.3-57.6 s the captions lie on the white pairs; they keep their black outline and stay readable.

@@ -363,7 +363,7 @@
 "kind": "caw",
 "n": 1,
 "len": 0.27,
-"gain_db": 8,
+"gain_db": -3,
 "duck": 0.5
 },
 {
@@ -553,7 +553,7 @@
 0
 ]
 ],
-"gain_db": -1,
+"gain_db": -9,
 "duck": 0.62
 },
 {
@@ -580,25 +580,25 @@
 {
 "t": 44.24,
 "kind": "pop",
-"gain_db": 0
+"gain_db": -10
 },
 {
 "t": 44.245,
 "kind": "earth",
 "dur": 0.6,
-"gain_db": -2,
+"gain_db": -12,
 "duck": 0.7
 },
 {
 "t": 44.33,
 "kind": "pop",
-"gain_db": 1
+"gain_db": -9
 },
 {
 "t": 44.34,
 "kind": "thud",
 "pitch": 95,
-"gain_db": -3,
+"gain_db": -13,
 "duck": 0.6
 },
 {

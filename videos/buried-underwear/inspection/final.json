@@ -1,0 +1,90 @@
+{
+ "gate": "final",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-27 00:38 UTC",
+ "subject": "final/why-farmers-bury-their-underwear.mp4",
+ "subject_sha": "2f4d5b7eb49bac0b0d1b6768c7cb26c8a3c496690365167d5fd71c9031665bdc",
+ "sources": "11e33cd05e7d64d69d9ef462cbb5e6cf0196e7e840ab4f6ed6a68836cbf08022",
+ "items": {
+  "F1": [
+   "pass",
+   "Ran film_check on this exact file: no FAIL and no LOOK. All 13 motion sheets, the opening, 3 join sheets and the loop opened; joins step smoothly, last frame meets the first."
+  ],
+  "F2": [
+   "fail",
+   "The picture is the draft's, plus the volunteers' new hold at 55-58 s. Faces, FOR RENT sign, flags and hands are clean at full size (4.7, 18.7, 34.5, 49.5, 59.2 s). But at 3.9-5.9 s a spike of soil cuts through the crotch of the white pair and keeps changing shape; it is in the draft too (4.9 s) and was missed."
+  ],
+  "F3": [
+   "pass",
+   "Captions compared with word times at all 240 words, 72.5-74.5 s included: words and moments match. 14.6 s 'so we can': one long small.en run heard 'he', all 18 short-window runs (base, small, medium; take and film) heard 'we', so the caption is right."
+  ],
+  "F4": [
+   "pass",
+   "By numbers: crow's wings start at 8.25 s, crow enters the frame at 8.8 s; caw 10.03 s in a gap. The feast swells -30, -25, -22, -15 dB from 38.9 to 41.1 s and peaks in the gap after 'eating'. Wings are a sound separate from the caw. No machine or storm in this film."
+  ],
+  "F5": [
+   "pass",
+   "medium.en on film and bare take: every word read in the film. small.en differs only by sound-alikes: pair/pear, pairs/pears, threads/threats."
+  ],
+  "F6": [
+   "pass",
+   "Checked cue against frame: sandwich 9.07 s (beak on it 9.0-9.1), sock on hat 24.74, both pull free 44.24 (frame 44.27), old pair down 71.4, crow takes the cuff 75.0. Loudest hits lie in voice gaps; the gulp (6.02 s) and the crunch (40.6 s) only touch the last 0.1-0.2 s of 'it' and 'eating', both still recognised."
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264 High yuv420p, 9.06 Mbit/s video, 88.2 MB, 76.1 s; decodes to the last of 2283 frames."
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title, description, pinned comment, credits and sources. One loose end, listed under also."
+  ],
+  "F9": [
+   "pass",
+   "The only user line in approved.md is that script and take are fine; the film carries that take, +0 ms, nothing missing."
+  ],
+  "EN-F1": [
+   "fail",
+   "Score music, 87 cues, voice 14.0 dB over the bed (maker's mix report): good. Hero peaks are not 5-9 dB under the voice but over it, measured in the finished file: caw +5.2 dB (loudest 0.1 s +7.0), feast +2.9 (+4.8), double pull +4.7 (+6.2). Accepted films had -2.1 to -9.2."
+  ],
+  "EN-F2": [
+   "pass",
+   "True part, invented part (farmer, neighbor, landlady, contest, sock, crow), sources, 'Voice: AI generated', 7 hashtags, one question."
+  ]
+ },
+ "faults": [
+  {
+   "id": "F2",
+   "at": 3.9,
+   "what": "3.9-5.9 s, middle of the opening close-up: a dark jagged piece of soil pokes through the crotch of the clean white pair, jumps in shape and place, then vanishes at 5.9 s. It looks like a torn hole before the dirt has eaten anything. The rising soil fill comes in front of the cloth there: keep it behind the cloth (or move the cloth forward) for 3.35-6.0 s and re-render that part.",
+   "weight": "serious"
+  },
+  {
+   "id": "EN-F1",
+   "at": 10.03,
+   "what": "The three hero sounds (10.03, 40.6-41.1, 44.24 s) are 3 to 5 dB louder than the voice instead of 5-9 dB under it. Kept small because they are short, in gaps, and their 0.4 s loudness (-9.8 to -10.2) is no higher than the film's loudest speech passages. Lower them in the remix the repair needs anyway.",
+   "weight": "small"
+  },
+  {
+   "at": 51.2,
+   "what": "The landlady's magnifying glass, held up beside her face, is gone from one frame to the next while her hand is still raised; the key then slides from her belt to the front with no hand on it (51.23-51.33 s).",
+   "weight": "small"
+  },
+  {
+   "at": 44.3,
+   "what": "For two or three frames as she pulls, the hole opens in steps and cuts square corners and a ragged edge into her pair.",
+   "weight": "small"
+  },
+  {
+   "at": 57.0,
+   "what": "White captions lie on the white pairs ('buried', 'over', '2,000', 'pairs'); the black outline keeps them readable, but the key number is the weakest caption.",
+   "weight": "small"
+  },
+  {
+   "at": 0,
+   "what": "publish.md: the public description says 'Full table in sources.md', a file viewers cannot see. Delete that sentence.",
+   "weight": "small"
+  }
+ ],
+ "summary": "One serious fault: soil cuts a flickering hole into the clean white underwear at 3.9-5.9 s, in the hook close-up; the rest of the picture, captions, file and loop hold up. I cannot hear: sound was judged by levels and speech recognition only, and the hero sounds measure louder than the channel's rule."
+}

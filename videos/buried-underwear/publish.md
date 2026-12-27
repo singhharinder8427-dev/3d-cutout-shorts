@@ -12,7 +12,7 @@ Would you bury a pair in your garden? 👇
 #soil #farming #gardening #science #didyouknow #shorts #animation
 
 The farmer, the neighbor, the landlady, the contest for the field, the sock and the crow are invented; the underwear test is real. It is a simple check, not a lab test: cold or dry weather slows it too. The difference between plowed and covered ground comes from farmers' own trials with one pair per field; the Swiss study only backs the part about garden soil.
-Sources: University of Zurich and Agroscope (Plants, People, Planet, 2026), Oregon State University / Clackamas Soil and Water Conservation District, a USDA soil scientist's trial in Iowa, Manitoba Co-operator. Full table in sources.md.
+Sources: University of Zurich and Agroscope (Plants, People, Planet, 2026), Oregon State University / Clackamas Soil and Water Conservation District, a USDA soil scientist's trial in Iowa, Manitoba Co-operator.
 Voice: AI generated. Animation: three.js, code-built world. Music and sound effects made in code.
 
 **Pinned comment:** Be honest: what would your garden do to a pair of underwear in two months? 🪱
