@@ -10,19 +10,19 @@ export const MIR = [4.6, 8.95, 13.3].map((x) => [x, LEDGE + 2.75, -38]), MS = 4.
 export const PATCH = { x: 0, z: 0.8, a: 13.6, b: 11.6 };                                                                // the lit ellipse, about 500 m2
 export const HOUSES_N = [[2.0, -17.6], [6.3, -18.0], [14.1, -17.4]];                                                    // roofs the light slides over
 export const ROOF = [2.1, 6.62, -17.6], LINE = [[-0.3, 4.35, -14.3], [-6.7, 4.2, -13.5]];                                // the woman on the roof; the washing line with the six months
-export const BOOTH = [-9.35, -6.0], TABLE = { x0: 5.0, x1: 11.6, z: -8.6, y: 0.86 }, BAND = [[-0.55, -7.9], [0.75, -7.8]], CHAIR = [-4.35, -9.3], CHAIR2 = [-3.15, -9.3], KID = [3.5, -7.75], GRAN = [2.35, -7.6], FRONT = -7.4, BANNER = [4.7, 5.35, -14.2];
+export const BOOTH = [-9.35, -6.0], TABLE = { x0: 5.0, x1: 11.6, z: -8.6, y: 0.86 }, BAND = [[-0.55, -7.9], [0.75, -7.8]], CHAIR = [-4.25, -9.3], CHAIR2 = [-3.27, -9.3], LIGHTPOS = [8.95, 35, -38], KID = [3.5, -7.75], GRAN = [2.35, -7.6], FRONT = -7.4, BANNER = [4.7, 5.35, -14.2];
 /** Ground: flat square, snow slope up to the ledge, wall behind it, the south mountain, gentle valley floor east and west. */
 export const wob = (x, z) => Math.sin(x * 0.55 + z * 0.31) * 0.5 + Math.sin(x * 0.23 - z * 0.47 + 2) * 0.6 + Math.sin(x * 1.3 + 1) * Math.sin(z * 1.1) * 0.25;
-export const landY = (x, z) => {
+export const landY = (x, z0) => { const out = sm(21, 36, Math.abs(x)), z = z0 < FOOT ? Math.min(FOOT, z0 + out * (5.5 * Math.sin(x * 0.11) + 3 * Math.sin(x * 0.29 + 1) + 1.4 * Math.sin(x * 0.7))) : z0;
   let y = 0; if (z < FOOT) { const u = clamp01((FOOT - z) / (FOOT - EDGE)), s = LEDGE * (0.25 * u + 0.75 * u ** 2.6); y = s + wob(x, z) * 1.1 * sm(0.12, 0.4, u) * (1 - sm(0.8, 0.98, u)); }
   if (z < -41) y = LEDGE + 1.55 * (-41 - z) + 1.6 * wob(x * 0.7, z * 0.8) * sm(-41, -46, z);
   const side = sm(17, 24, x) + sm(-7, -14, x); if (z < EDGE + 1 && z >= -41) y = lerp(y, LEDGE + 0.55 * (EDGE - z) + 2.2 * side, clamp01(side) * 0.9);
   if (z > 27) y = 0.95 * (z - 27) * sm(27, 34, z) + 1.5 * wob(x * 0.6, z * 0.6) * sm(28, 40, z);
-  return y;
+  const end = Math.abs(x) - 105; if (end > 0) y += 0.62 * end * sm(0, 60, end) + 2.4 * wob(x * 0.3, z0 * 0.3) * sm(5, 50, end); return y;
 };
 // ---- the light line on the north wall: sunlit above y = l0 + l1 * (z + 34)
 export const EV = { up: [-0.55, W(5) + 0.3], solid: W(37), grab: W(15) + 0.04, lamp: W(45), jerk: W(145) + 0.02, stop: W(146) + 0.05, dang: W(148), blob: W(94) + 0.08, give: W(98) + 0.02, throwIt: E(98) + 0.22, land: W(102) + 0.28, sit: W(122) + 0.1, tear: W(155) + 0.05, turn0: W(161) - 0.05, turn1: W(163) + 0.1, spot0: W(164), roofs: W(173) + 0.1, lands: W(178) - 0.1, balls: W(209) + 0.15, drop: W(241) + 0.42, blob2: W(251) - 0.02 };
-export const LIGHTLINE = track([[W(56), 17], [W(65) + 0.2, 5.2], [W(69), 5.2], [W(75), 17]]);
+export const LIGHTLINE = track([[W(56), 17], [W(65) + 0.2, 8.7], [W(69), 8.7], [W(75), 17]]);
 export const lineAt = (T, z) => LIGHTLINE(T) + 0.25 * (z + 34);
 // ---- the cable car: 0 = valley station, 1 = top station
 const CA = [-12.6, 4.35, -10.6], CB = [-1.75, 23.2, -36.2]; export const HANG = 1.95;
@@ -44,7 +44,7 @@ const up = (p, dy = HEAD) => [p[0], LEDGE + dy, p[1]], mid = (a, b, u = 0.5) => 
 export const ARTP = [8.75, -37.62], ART0 = [8.2, -36.5], ART1 = [3.3, -36.55], ART7 = [0.22, -35.75], MAN7 = [-0.86, -35.75], HELP = [[7.85, -34.9], [10.05, -34.85]];
 const F0 = { pos: [9.1, 21.15, -29.3], look: [8.95, 22.3, -38], fov: 62, f: 5.6 };
 /** The petition roll in the air: thrown from the cabin window, down to the end of the table. */
-export const rollAt = (T) => { const u = clamp01((T - EV.throwIt) / (EV.land - EV.throwIt)), a = [-0.35, LEDGE + 1.25, -35.3], b = [TABLE.x1 - 0.5, TABLE.y + 0.1, TABLE.z]; const roll = 5.4 * (1 - (1 - clamp01((T - EV.land) / 1.7)) ** 2); return [lerp(a[0], b[0], u) - 9 * u * (1 - u) ** 2 - roll, lerp(a[1], b[1], u) + 9.5 * u * (1 - u), lerp(a[2], b[2], u)]; };
+export const rollAt = (T) => { const u = clamp01((T - EV.throwIt) / (EV.land - EV.throwIt)), a = [-0.35, LEDGE + 1.25, -35.3], b = [TABLE.x1 - 0.5, TABLE.y + 0.1, TABLE.z]; const roll = 5.4 * (1 - (1 - clamp01((T - EV.land) / 1.7)) ** 2); return [lerp(a[0], b[0], u) - 9 * u * (1 - u) ** 2 - roll, lerp(a[1], b[1], u) + 14 * u * (1 - u), lerp(a[2], b[2], u)]; };
 const chase = (T, pos, fov = 62) => K(T, pos, rollAt(T), fov, 8);
 const car = (T, d, l, fov = 58, f = 3.4) => { const c = carAt(T); return K(T, [c[0] + d[0], c[1] + d[1], c[2] + d[2]], [c[0] + l[0], c[1] + l[1], c[2] + l[2]], fov, f); };
 /** Keys that ride with the cabin, close together so the lens never lags behind it. */
@@ -53,15 +53,15 @@ export const ROUTE = [
   // 1: the great mirror swings up; he sees himself in it; he spins round and snatches at the sun; over the edge: the dark town
   { ...F0, T: 0 }, K(W(3), [9.15, 21.2, -29.7], [8.95, 22.2, -38], 62, 5.6), K(W(6), [9.25, 21.32, -30.0], [8.95, 22.05, -38], 62, 5), K(W(9) + 0.05, [10.75, 21.45, -32.85], [7.95, 21.42, -38], 57, 3.8), K(E(12), [10.7, 21.45, -32.9], [7.95, 21.42, -38], 57, 3.8), K(W(14) + 0.1, [9.6, 21.6, -31.9], [8.35, 21.35, -36.5], 58, 4.7), K(W(17) + 0.2, [9.1, 21.75, -31.5], [8.3, 21.35, -36.5], 58, 5), K(W(20) + 0.2, [2.4, 20.6, -28.6], [-5.6, 3.4, -5.6], 64, 22),
   // 2: down out of the sun into the blue shade, to the man with the soup
-  KH(W(25), [-6.0, 1.6, -7.1], BOOTH, 0.42, 57, 0.1), KH(W(31), [-6.05, 1.58, -7.0], BOOTH, 0.42, 57, 0.1), KH(W(34) + 0.05, [-6.95, 1.4, -6.45], [BOOTH[0], 1.18, BOOTH[1]], 0.41, 54, 0.12), KH(E(37) + 0.1, [-6.98, 1.4, -6.38], [BOOTH[0], 1.18, BOOTH[1]], 0.41, 54, 0.12),
+  KH(W(25), [-6.0, 1.6, -6.9], BOOTH, 0.42, 57, -0.22), KH(W(31), [-6.05, 1.58, -6.8], BOOTH, 0.42, 57, -0.22), KH(W(34) + 0.05, [-6.85, 1.45, -6.2], [BOOTH[0], 1.16, BOOTH[1]], 0.41, 55, -0.24), KH(W(37) - 0.08, [-6.86, 1.45, -6.2], [BOOTH[0], 1.16, BOOTH[1]], 0.41, 55, -0.2), KH(W(37) + 0.42, [-6.72, 1.45, -6.35], [BOOTH[0], 1.2, BOOTH[1]], 0.41, 55, 0.12), KH(W(38) - 0.1, [-6.7, 1.45, -6.3], [BOOTH[0], 1.2, BOOTH[1]], 0.41, 55, 0.12),
   // 3: his face on his words; the lamp
-  KH(W(39) + 0.1, [-6.6, 1.46, -5.6], BOOTH, 0.42, 55, 0.08), KH(W(42) + 0.25, [-6.62, 1.46, -5.5], BOOTH, 0.42, 55, 0.08), KH(W(44), [-7.0, 1.45, -5.0], BOOTH, 0.42, 55, 0.1), KH(E(46) + 0.14, [-7.0, 1.45, -4.96], BOOTH, 0.42, 55, 0.1),
+  KH(W(39) + 0.1, [-6.6, 1.46, -5.6], BOOTH, 0.42, 55, -0.16), KH(W(42) + 0.25, [-6.62, 1.46, -5.5], BOOTH, 0.42, 55, -0.16), KH(W(44), [-7.0, 1.45, -5.0], BOOTH, 0.42, 55, -0.14), KH(E(46) + 0.14, [-7.0, 1.45, -4.96], BOOTH, 0.42, 55, -0.14),
   // 4: up the slope to the ledge again, along the next mirror
   KH(W(50) + 0.17, [4.7, 21.5, -32.9], up(ART1), 0.42, 56, 0.35), KH(W(51) + 0.1, [4.72, 21.48, -32.95], up(ART1), 0.42, 56, 0.36), KH(E(53) - 0.1, [5.5, 21.45, -33.3], up(ART1), 0.42, 56, 0.5),
   // 5: back and up over the whole valley; down to the woman on the roof; along the six months
   K(W(57), [22.0, 25.2, -15.3], [-6, 7.5, -14], 66, 40), K(W(61) + 0.1, [21.8, 25.0, -15.0], [-6.2, 7.4, -14], 66, 40), K(W(64) + 0.1, [6.4, 8.0, -12.7], [1.75, 7.7, -18.2], 58, 5.8), K(W(68) + 0.05, [6.2, 7.95, -12.5], [1.72, 7.72, -18.1], 58, 5.6), K(W(70) + 0.05, [-3.4, 3.8, -2.1], [-3.45, 3.0, -13.8], 62, 11), K(W(73) + 0.1, [-3.6, 3.75, -2.5], [-3.55, 3.0, -13.8], 62, 11),
   // 6: beside the cabin, out of the shade into the sun
-  ...ride([[W(77), [4.4, 0.3, 2.4], [0.4, 0, 0], 60], [W(80), [4.35, 0.35, 0.9], [0.75, 0.2, -0.14], 57], [E(87) - 0.05, [4.3, 0.35, 0.8], [0.75, 0.2, -0.14], 57]]),
+  ...ride([[W(77), [4.4, 0.3, 2.4], [0.4, 0, 0], 60], [W(80), [4.35, 0.35, 0.9], [0.75, 0.2, -0.14], 57], [W(85) - 0.05, [4.2, 0.38, 1.3], [0.75, 0.2, -0.05], 57], [E(87) - 0.02, [3.1, 0.42, 3.1], [0.6, 0.2, 0.1], 57]]),
   // 7: round to the two of them; in on the nose
   KH(W(89) + 0.1, [1.75, 21.45, -32.6], up(mid(ART7, MAN7)), 0.42, 58, 0), KH(W(92), [1.72, 21.45, -32.63], up(mid(ART7, MAN7)), 0.42, 58, 0), KH(W(94) + 0.15, [1.45, 21.42, -32.95], up(mid(ART7, MAN7, 0.45)), 0.42, 57, 0), KH(W(95) - 0.05, [1.43, 21.42, -32.97], up(mid(ART7, MAN7, 0.45)), 0.42, 57, 0), KH(W(96), [1.05, 21.44, -32.55], up(mid(ART7, MAN7, 0.52)), 0.42, 57, 0), KH(E(98) + 0.4, [1.0, 21.45, -32.5], up(mid(ART7, MAN7, 0.52)), 0.42, 57, 0),
   // 8: down after the paper roll to the table, and along it
@@ -83,7 +83,7 @@ K(W(194) - 0.1, [4.3, 3.7, -1.6], [4.7, 5.3, -14.2], 60, 12.6), K(W(194) + 0.62,
   // 16: down to the girl with the watch; then up until the whole spot fits
   K(W(215) - 0.02, [2.4, 18.5, -25.5], [2.9, 1.5, -9.5], 60, 12), K(W(217) - 0.02, [2.8, 9.4, -13.9], [2.92, 1.3, -7.7], 58, 9), KH(W(218) + 0.02, [2.95, 1.45, -11.55], [2.92, 1.2, -7.65], 0.43, 57, 0), KH(E(221) - 0.1, [2.93, 1.43, -11.5], [2.92, 1.2, -7.65], 0.43, 57, 0), K(W(222) + 0.04, [2.6, 8.8, -13.0], [1.4, 0.6, -5.0], 60, 9), K(W(226), [1.5, 23.6, -34.2], [0, 0.2, 0.2], 65, 40), K(E(231), [1.5, 23.9, -34.6], [0, 0.2, 0.2], 65, 40),
   // 17: down the rope ladder; the last free chair
-  K(W(233), [1.6, 8.8, -14.3], [-8.3, 5.3, -20.9], 62, 12), K(E(235) - 0.02, [1.5, 8.4, -14.1], [-8.3, 5.0, -20.8], 62, 12), K(W(237) + 0.1, [0.2, 4.2, -11.3], [-3.6, 2.4, -12.0], 60, 6), K(W(240), [-4.1, 1.7, -12.9], [-4.0, 1.02, -9.3], 57, 4.1), K(W(241), [-4.05, 1.62, -12.75], [-3.95, 1.0, -9.3], 57, 4), K(W(244), [-4.2, 1.55, -12.75], [-3.8, 0.98, -9.3], 57, 3.7), K(W(246) + 0.05, [-4.15, 1.55, -12.7], [-3.8, 0.98, -9.3], 57, 3.6), K(W(248), [-3.35, 1.5, -12.55], [-3.72, 0.98, -9.3], 56, 3.35), K(W(250), [-3.3, 1.5, -12.5], [-3.72, 0.98, -9.3], 56, 3.3), K(W(251) + 0.05, [-3.75, 1.48, -12.75], [-3.76, 0.98, -9.3], 56, 3.5), K(END + 0.6, [-3.74, 1.48, -12.72], [-3.76, 0.98, -9.3], 56, 3.5), K(END + 0.88, [0.4, 6.4, -12.9], [2.6, 5.5, -20], 58, 9), K(END + 1.05, [4.6, 14.6, -19.8], [7.6, 16.5, -30], 60, 12), { ...F0, T: LEN },
+  K(W(233), [1.6, 8.8, -14.3], [-8.3, 5.3, -20.9], 62, 12), K(E(235) - 0.02, [1.5, 8.4, -14.1], [-8.3, 5.0, -20.8], 62, 12), K(W(237) + 0.1, [0.2, 4.2, -11.3], [-3.6, 2.4, -12.0], 60, 6), K(W(240), [-4.1, 1.7, -12.9], [-4.0, 1.02, -9.3], 57, 4.1), K(W(241), [-4.05, 1.62, -12.75], [-3.95, 1.0, -9.3], 57, 4), K(W(244), [-4.25, 1.55, -12.75], [-3.8, 0.98, -9.3], 57, 3.6), K(W(246) + 0.05, [-4.2, 1.55, -12.7], [-3.8, 0.98, -9.3], 57, 3.6), K(W(248), [-3.5, 1.5, -12.5], [-3.77, 0.98, -9.3], 57, 3.3), K(W(250), [-3.48, 1.5, -12.46], [-3.77, 0.98, -9.3], 57, 3.3), K(W(251) + 0.05, [-3.76, 1.48, -12.85], [-3.77, 0.98, -9.3], 57, 3.6), K(END + 0.6, [-3.75, 1.48, -12.82], [-3.77, 0.98, -9.3], 57, 3.6), K(END + 0.88, [0.4, 6.4, -12.9], [2.6, 5.5, -20], 58, 9), K(END + 1.05, [4.6, 14.6, -19.8], [7.6, 16.5, -30], 60, 12), { ...F0, T: LEN },
 ];
 /** [T, x, y, z, yaw, pitch, fov, metres to what the picture is about] */
 const CK = (() => { let py = 0; return ROUTE.map((k, i) => { const d = k.look.map((v, q) => v - k.pos[q]), h = Math.hypot(d[0], d[2]); let yaw = Math.atan2(-d[0], -d[2]); if (i) { while (yaw - py > Math.PI) yaw -= 2 * Math.PI; while (yaw - py < -Math.PI) yaw += 2 * Math.PI; } py = yaw; return [k.T, ...k.pos, yaw, Math.atan2(d[1], h), k.fov, k.f || Math.min(12, Math.hypot(...d))]; }); })();
