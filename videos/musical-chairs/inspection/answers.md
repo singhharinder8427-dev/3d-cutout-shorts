@@ -31,3 +31,6 @@ All 16 beats pass; pops, swaps, hands and light pass. The two LOOK rows, each op
 - The hand no longer flips at 59.87-60.0 s (the blend kept only one elbow; it now blends both). Her finger hand goes out to her side first and then up, so it does not cross her mouth.
 - 52.24 s: the shift is now her letting go: you were held to her side, the light comes on, and you swing back upright with a small overshoot, body lean included.
 - Left: captions brush a face for a few frames in four places; captions stay in one place by the user's rule.
+
+# Final file (film_check)
+No FAIL. The LOOK rows: P4, P5 and P8 (8.77-9.33 s) are the lamp going out and coming on (1.45, 2.38, 8.65, 9.3, 26.55, 27.47, 33.45, 34.98, 41.32, 52.2, 58.06, 59.02, 59.4, 61.17 s), and the girl goes with it. P7 (47.5-48 s) is you trembling in her arms close to the lens; the lens itself is calm (0.14 deg). Colours are converted once to bt709 at the join. Known and left: the three small points of picture round 3.
