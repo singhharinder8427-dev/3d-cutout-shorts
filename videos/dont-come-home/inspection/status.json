@@ -29,9 +29,14 @@
    "2026-12-27 07:32 UTC",
    "build",
    "one-go check passes; going to the picture gate"
+  ],
+  [
+   "2026-12-27 08:06 UTC",
+   "render",
+   "picture gate passed; full render running"
   ]
  ],
- "stage": "build",
- "note": "one-go check passes; going to the picture gate",
- "time": "2026-12-27 07:32 UTC"
+ "stage": "render",
+ "note": "picture gate passed; full render running",
+ "time": "2026-12-27 08:06 UTC"
 }
