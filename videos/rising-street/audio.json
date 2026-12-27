@@ -347,7 +347,7 @@
   {
    "file": "out/sfx/screws0.wav",
    "t": 5.03,
-   "gain_db": -14,
+   "gain_db": -21,
    "from": 0,
    "fade_in": 0.005,
    "fade_out": 0.05,
@@ -933,10 +933,11 @@
   {
    "file": "out/sfx/suck2.wav",
    "t": 72.48,
-   "gain_db": -2,
+   "gain_db": -3,
    "from": 0,
+   "dur": 0.47,
    "fade_in": 0.005,
-   "fade_out": 0.05,
+   "fade_out": 0.12,
    "duck": 0.8
   },
   {

@@ -19,4 +19,4 @@ Voice: AI generated. Animation: three.js, a world built in code. Music and most 
 
 **Pinned comment:** Your street goes up 4 feet by Friday. Do you stay in and shop, or stand outside and watch? 👇
 
-**Thumbnail:** thumbnail.png (second 47.9): two ladies ride up on the sidewalk, the gentleman on the road holds on to one hand. Cold blues, purple shop, no text needed.
+**Thumbnail:** thumbnail.png (second 47.95): two ladies ride up on the sidewalk, the gentleman on the road holds on to one hand. Cold blues, purple shop, no text needed.

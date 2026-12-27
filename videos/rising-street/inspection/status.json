@@ -34,9 +34,14 @@
    "2026-12-27 09:11 UTC",
    "render",
    "picture gate passed in round 3; full-size render running"
+  ],
+  [
+   "2026-12-27 09:51 UTC",
+   "sound",
+   "music and 95 effects mixed, all sound numbers pass; two parts rendered again; final gate next"
   ]
  ],
- "stage": "render",
- "note": "picture gate passed in round 3; full-size render running",
- "time": "2026-12-27 09:11 UTC"
+ "stage": "sound",
+ "note": "music and 95 effects mixed, all sound numbers pass; two parts rendered again; final gate next",
+ "time": "2026-12-27 09:51 UTC"
 }

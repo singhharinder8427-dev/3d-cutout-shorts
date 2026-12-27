@@ -23,3 +23,6 @@ New LOOKs after the repairs: 60.83 the "4 FEET 8" board flips open on the word; 
 ## Round 2: what was repaired
 2.2 s: the disc was the modelled back of a crawler poking through his flat face as the lens rises; the backs are now taken away at 1.55 s (first man) and 1.8 s (the others), while heads hide them. Climbing: he comes up beside the ladder with both hands on the edge, no rail over him; the whistle is put away before he is seen again; the lens now keeps him in the picture. The faces far back behind the day flags are gone; the scowling man in the purple cap is replaced by smiling ones.
 New LOOKs: 1.57 and 1.80 the backs taken away on purpose while a head covers them.
+
+## After the picture gate (small repairs; the final inspection answers P2, P3, P4, P9, P10, P13, P16 too)
+Goatee light brown instead of black, so it no longer reads as a second mouth. Nobody behind the day flags. The blonde lady kneels less, so her hem no longer hangs under the sidewalk (42-54 s rendered again). Left: 66.9-67.2 s, his line legs lie in front of his boots for 8 frames while he climbs out; 66.7 s the caption crosses his hat for 4 frames.

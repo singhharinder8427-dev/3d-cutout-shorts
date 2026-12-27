@@ -103,7 +103,7 @@ export function people(w, steps, api) {
   const FX = {
     him: (T, c, o) => { const y = o.y + (blowing(T) ? 0.03 * sm(0, 0.12, Math.min(...BLOW.filter((b) => T >= b - 0.02).map((b) => T - b + 0.02))) : 0); return { y, pose: hW(T) ? 'linkR' : o.pose, lean: -0.05 * sm(W(10) - 0.1, W(10) + 0.1, T) * (1 - sm(W(14), W(15), T)) }; },
     seller: (T, c, o) => { let lean = 0; if (T > Bi && T < Ja) lean = 0.045 * Math.sin(T * 15) * sm(Bi, Bi + 0.3, T); if (T > W(81) && T < W(87)) lean = 0.03 * Math.sin(T * 14); if (T > Up && T < Di - 0.2) lean = 0.05 * Math.sin((T - Up) * 9); if (T > W(218)) lean = 0.08 * sm(W(219), W(225), T) * (1 - sm(Hk, Ot, T)); return { lean }; },
-    aunt: (T, c, o) => (T > W(130) ? { y: o.y - 0.34 * (1 - sm(W(151), W(153), T)), lean: 0.13 } : { lean: 0.03 * Math.sin(T * 7) }),
+    aunt: (T, c, o) => (T > W(130) ? { y: o.y - 0.19 * (1 - sm(W(151), W(153), T)), lean: 0.13 } : { lean: 0.03 * Math.sin(T * 7) }),
     gent: (T, c, o) => ({ y: o.y + 0.035 * sm(W(144), W(148), T), lean: -0.05 * sm(W(144), W(148), T) }),
     lady: (T, c, o) => (T < W(150) ? { lean: 0.02 * Math.sin(T * 4) } : { lean: -0.16 * sm(W(224), Hk, T) * (1 - sm(Ot, W(231), T)) - 0.04 }),
     cop: (T, c, o) => ({ lean: T < W(60) ? -0.06 : -0.04 }),

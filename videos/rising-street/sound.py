@@ -15,7 +15,7 @@ f(2.3, 'murmur', -25, 0.5, dur=4.6, fi=0.6, fo=0.6); f(W(135), 'murmur', -25, 0.
 # ---- 1: the men on their hands, the row jumps up
 turn(0.13, 0, -9); f(0.1, 'groan', -16, 0.6, dur=2.4); f(0.42, 'gasp', -19, dur=0.7, frm=1, fi=0.05, fo=0.3)
 f(0.45, 'hands', -15)
-turn(1.33, 1, -17); c(W(8), 'whoosh', -20, dur=0.6); turn(4.03, 2, -18); turn(5.03, 0, -14)
+turn(1.33, 1, -17); c(W(8), 'whoosh', -20, dur=0.6); turn(4.03, 2, -18); turn(5.03, 0, -21)
 c(E(18, .02), 'clank', -19); c(W(24), 'squelch', -14, dur=0.6); c(E(25, .03), 'glug', -13, n=2)
 # ---- 2: he bites the boot; the boot is a jar
 c(W(26), 'whoosh', -19, dur=0.8); c(W(29, .1), 'chuckle', -19, pitch=250); c(BI - .02, 'chew', -13, dur=0.5); c(BI + .1, 'squeak', -17); c(E(38, .0), 'laugh', -16, pitch=235, n=4)
@@ -51,7 +51,7 @@ c(W(195), 'bell', -19); c(W(196), 'paper', -13); c(W(201), 'whoosh', -19, dur=0.
 # ---- 12: he runs home; one boot, two boots
 f(W(207), 'mudrun', -14); f(WEAR[0] - .29, 'suck0', -5, 0.72); f(WEAR[1] - .29, 'suck1', -3, 0.8); c(W(214), 'squelch', -18, dur=0.3); c(E(218, .02), 'gasp', -15, pitch=230); f(W(219), 'laugh', -21, 0.55, dur=2.4, frm=0.2)
 # ---- 13: the lady's umbrella; his own words come back
-c(HK, 'clicks', -11, n=1); f(OT - .30, 'suck2', -2, 0.8); c(W(231, .1), 'boing', -20); f(END - .02, 'laugh', -10, 0.6, dur=1.2, frm=0.3, fo=0.4); c(END + .12, 'sob', -19, pitch=230); f(LEN - .50, 'groan', -13, None, dur=0.5, fi=0.3, fo=0.02)
+c(HK, 'clicks', -11, n=1); f(OT - .30, 'suck2', -3, 0.8, dur=0.47, fo=0.12); c(W(231, .1), 'boing', -20); f(END - .02, 'laugh', -10, 0.6, dur=1.2, frm=0.3, fo=0.4); c(END + .12, 'sob', -19, pitch=230); f(LEN - .50, 'groan', -13, None, dur=0.5, fi=0.3, fo=0.02)
 music = {'style': 'score', 'loop': LEN, 'seed': 33, 'gain_db': -15.3, 'chords': ['Dm', 'Am', 'F', 'C', 'F', 'C', 'G', 'C', 'Am', 'F', 'C', 'G', 'F', 'Dm', 'C', 'F', 'G', 'C', 'F', 'C', 'Dm', 'Am', 'Dm', 'F', 'C', 'G', 'C', 'F', 'Dm', 'G', 'C', 'Am'], 'hits': [round(W(116), 2), round(W(134), 2), round(W(188), 2), round(OT, 2)], 'lead': [16, 20],
          'breaks': [[W(45), E(46) + .1, 0.2], [W(87), W(87) + .45, 0.15], [BLOW[0] - .2, W(114), 0.06], [E(130) - .1, W(131), 0.3], [W(165), W(171), 0.05], [W(178), E(182) + .3, 0.12], [WEAR[0] - .15, WEAR[1] + .2, 0.3], [HK, OT + .15, 0.1], [W(232), END + .2, 0.3]]}
 tension = [[0, 0.8], [W(9), 0.7], [W(16), 0.55], [W(26), 0.4], [W(39), 0.4], [W(47), 0.5], [W(56), 0.4], [W(68), 0.55], [W(78), 0.45], [W(86), 0.65], [W(95), 0.5], [W(111), 0.6], [W(116), 1.0], [W(126), 0.8], [W(131), 0.8], [W(135), 0.65], [W(144), 0.8], [W(151), 0.6], [W(158), 0.45], [W(171), 0.7], [W(178), 0.3], [W(183), 0.55], [W(188), 0.85], [W(200), 0.8], [W(204), 0.6], [W(215), 0.4], [W(224), 0.5], [OT, 0.8], [END, 0.6], [LEN, 0.8]]
