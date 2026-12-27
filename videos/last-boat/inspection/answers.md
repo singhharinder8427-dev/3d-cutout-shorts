@@ -15,3 +15,10 @@
 - **55.37 people:** the lens passes close to you; you do not change place.
 - **Direct tools/qa.mjs on all 17 beats:** all PASS. (`onego.mjs` can miss qa failures, because it looks for indented `- ` lines while qa prints `- FAIL` unindented; so qa was run directly.)
 - **Not repaired:** seen from outside the boat at 37.2-37.7 your legs are hidden behind the seat and look missing.
+
+## After picture round 2 (repairs)
+- **0.0-0.7, second leg:** the back foot now swings in earlier and is planted by 0.13, before it can be seen folded; every frame 0.0-0.8 looked at. The hip sits behind the shirt.
+- **Boatman's mouth 31.2-32.2:** he leans less; the whole mouth shows. **Palm:** one open hand at his side against the boat's rail, turning over on "palat". **Back view 57.95-58.2:** the body has its own back (no neckline or chain, the end of the gamchha over the shoulder).
+- **Elbow 58.3-59.1:** the arm's drop is capped.
+- **One-go re-run with the corrected onego.mjs:** all 17 beats pass.
+- **Not repaired (small):** 37.2-37.7 legs hidden seen from outside; the hand on the 1986 plank at 24.0-24.6 is hidden behind you (the plank reads at 42-43 and 60-62); the push-off hands at 5.8-6.4 are behind the bag.

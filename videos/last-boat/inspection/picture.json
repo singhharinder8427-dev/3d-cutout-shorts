@@ -1,15 +1,15 @@
 {
  "gate": "picture",
- "round": 1,
+ "round": 2,
  "passed": false,
- "time": "2026-12-27 08:13 UTC",
+ "time": "2026-12-27 08:29 UTC",
  "subject": "scene.js",
- "subject_sha": "b6d8d26b91312b7f782d9918ee961b5886fb3cf917b739958bd5c41ff9e728cf",
- "sources": "9e2e160de2ea073be11ce57d38a55bf25d790c2893d456c0bbb4aa6dc1c8f820",
+ "subject_sha": "b2d8561ef5a0236ee16303fe3b39b29a53201a03c8a6c685c584c629add76924",
+ "sources": "2650fb805275fce1bfc056c405853108f88279792cbe6aee2ffb56ac37032769",
  "items": {
   "P1": [
-   "fail",
-   "I ran qa.mjs myself on this scene: camera passes, but 10 of 17 beats FAIL (1,2,3,4,5,7,8,9,12,17): lens inside solid geometry, head cut (8,9,17), your chin in the caption band (7), camera still 1.81 s (9), dark face at 43.3 (12). onego/report.md says all 17 pass; that line is wrong."
+   "pass",
+   "ran tools/qa.mjs --all myself: all 17 beats pass, camera passes, peak 4.86 m/s at beat 10; matches the new report"
   ],
   "P2": [
    "pass",
@@ -29,7 +29,7 @@
   ],
   "P6": [
    "fail",
-   "0.30-0.55 s: as you turn to sit, the two trouser legs come apart from the body and run through each other; 61.4-62.05 s: the new man's legs cross in an X on the plank"
+   "61.0-62.4 s: the new man's legs no longer cross, each foot stays on its own side. But 0.27-0.47 s: your second leg swings out sideways from a ball hip, its thigh ends in an open cut edge, and between 0.433 and 0.467 the shin snaps from sideways to under you with a torn flap of cloth"
   ],
   "P7": [
    "pass",
@@ -40,24 +40,24 @@
    "no walking animal; only a pith toy bird and a dead fish on a string"
   ],
   "P9": [
-   "fail",
-   "5.95, 13.15, 16.7, 22.0, 33.6, 45.0, 50.8 s: your arms go into your thighs and come out as loose black sticks with a hand on the end; 59.1-59.3 a hand pokes out from under your leg"
+   "pass",
+   "5.95, 13.4, 16.7, 22.0, 31.9, 45.0, 50.8, 57.9 s: arms now lie on top of the thighs, joined at the shoulder; 59.1-59.3 the hand reaches the bag handle with the whole arm visible"
   ],
   "P10": [
-   "fail",
-   "57.8-58.7 s: the returned 10 coin floats in front of your scarf, clear of the hand below it"
+   "pass",
+   "57.85-58.6 s the coin sits against the fist and closes into it at 58.75-58.9"
   ],
   "P11": [
    "fail",
-   "37.2-37.7 s: seen from outside, your chest faces the lens while the legs point the other way, so a legless torso stands on the planks. Elsewhere (5.95, 13.15, 55.0) you sit on the seat, knees bent, nothing in the wood"
+   "37.2-37.7 s: from outside you are still a torso with a white oval in front and no legs; the maker says it is not repaired"
   ],
   "P12": [
-   "fail",
-   "57.93-57.97 s: the boatman turns edge-on and is a thin brown strip, head like a spear, in the open beside your face; again at 33.5"
+   "pass",
+   "57.93, 57.95, 57.97, 58.05 and 33.5 s: the boatman narrows to about two thirds and widens again, no thin strip"
   ],
   "P13": [
    "fail",
-   "61.0-61.75 s: the new man's wiping arm is a black line down across his eye and glasses while we meet him; 22.0-24.6 half the boatman's mouth is behind your head as he whispers"
+   "61.0-62.05 s the new man's face and glasses are clear, 23.8-24.45 the boatman's whole mouth shows; but 31.2-32.2 s half his speaking mouth is still behind your head"
   ],
   "P14": [
    "pass",
@@ -76,8 +76,8 @@
    "board reads correctly and rests whole 5.33-6.4 s; 1986 plate correct at 61.0"
   ],
   "P18": [
-   "fail",
-   "18.1-21 s and 41.9 s: the paan mark at uncle's mouth is a thin red trickle and reads as blood on a man who is about to be called dead"
+   "pass",
+   "18.5, 39.5 and 53.6 s: uncle has a small dark mole on the cheek, no red trickle"
   ],
   "P19": [
    "pass",
@@ -101,7 +101,7 @@
   ],
   "P24": [
    "fail",
-   "24.2-24.6 s: the promised hand on the 1986 plank at the word is not in the picture; 31.3-33.0 the palm that turns over like the boat is hidden behind your head; 5.95-6.7 the push-off with the plank cannot be read, the boatman is cut by the frame"
+   "31.2-32.7 s his hand is now in view but stays a black knot at the gamchha, no turning palm to read; 24.0-24.6 the arm goes behind your head, so no hand on the 1986 plank; 5.8-6.7 the boatman pushing off is out of the frame, only an arm end at the right"
   ],
   "P26": [
    "pass",
@@ -146,91 +146,44 @@
  },
  "faults": [
   {
-   "id": "P9",
-   "at": 16.7,
-   "what": "Your arms run into your thighs and come out as cut-off sticks with a hand on the end, whenever your hands rest on your knees (5.9-6.7, 13-14.6, 16.7, 22-25, 31-33.6, 43-45, 48-52, 57-61). It is the user's own complaint (things tucked inside the boy), in the same frame he named. parts_check does not measure arm lines.",
-   "weight": "serious"
-  },
-  {
-   "id": "P9",
-   "at": 59.2,
-   "what": "A hand sticks out from under your leg at the seat, not joined to anything visible; at 59.1 the elbow is a long V beside the leg.",
-   "weight": "serious"
-  },
-  {
    "id": "P6",
-   "at": 0.4,
-   "what": "First second: both trouser legs are separate tubes with closed ends beside the body, not joined to the hips, and pass through each other as you turn to sit (0.30-0.55).",
+   "at": 0.43,
+   "what": "First half second, large at the right: as you step in to sit, the second leg sticks out sideways from a ball-shaped hip, the thigh is an open cut-off tube, and in one frame (0.433 to 0.467) the shin snaps under you with a torn flap at the calf. The legs are joined to the hip now, but they still look broken, in the opening. Look at 0.267-0.50 frame by frame.",
    "weight": "serious"
-  },
-  {
-   "id": "P6",
-   "at": 61.75,
-   "what": "The new man's legs cross in an X while he walks down the plank towards us (61.4-62.05). The user has named crossed legs before.",
-   "weight": "serious"
-  },
-  {
-   "id": "P12",
-   "at": 57.95,
-   "what": "The boatman turns edge-on in clear view and becomes a thin strip beside the crying face (about 0.1-0.2 s); less so at 33.5.",
-   "weight": "small"
   },
   {
    "id": "P11",
    "at": 37.4,
-   "what": "Seen from outside you are a torso with no legs standing on the planks (37.2-37.7).",
-   "weight": "small"
-  },
-  {
-   "id": "P10",
-   "at": 58.3,
-   "what": "The coin hangs in front of the scarf, not touching the hand (57.8-58.7).",
+   "what": "From outside you are a torso with no legs (37.2-37.7), not repaired.",
    "weight": "small"
   },
   {
    "id": "P13",
-   "at": 61.4,
-   "what": "The new man's arm is a black line across his eye and glasses (61.0-61.75).",
-   "weight": "small"
-  },
-  {
-   "id": "P18",
-   "at": 18.5,
-   "what": "Uncle's paan mark reads as blood running from his mouth (18-21, 41.9).",
+   "at": 31.6,
+   "what": "Half the boatman's mouth is behind your head while he speaks (31.2-32.2).",
    "weight": "small"
   },
   {
    "id": "P24",
-   "at": 32.5,
-   "what": "The palm that turns over (31.3-33.0), the hand on the 1986 plank (24.2-24.6) and the push-off (5.95-6.7) are in the storyboard but cannot be seen.",
+   "at": 32.0,
+   "what": "The turning palm (31.2-32.7), the hand on the 1986 plank (24.0-24.6) and the push-off (5.8-6.7) still cannot be read in the picture.",
    "weight": "small"
   },
   {
-   "id": "P1",
-   "at": 22.9,
-   "what": "10 of 17 beats fail qa.mjs when run directly. onego.mjs looks for indented '- ' lines but qa.mjs prints '- FAIL' unindented, so it reported a pass. Most of these faults do not show in the pictures.",
+   "at": 58.6,
+   "what": "Your elbow hangs as a long sharp V down to the seat edge (58.3-59.1).",
    "weight": "small"
   },
   {
-   "at": 38.3,
-   "what": "Amma standing: her sari below the waist is a short tilted barrel with a black end, broken off from her body, under the pot (37.6-41.9). She is the subject of the shot and it lasts 4 s; it does not look like a woman in a sari.",
-   "weight": "serious"
-  },
-  {
-   "at": 54.2,
-   "what": "Your sweat drops hang on the girl's hair and cheek while your head is out of the picture (53.4-54.6), so she seems to sweat.",
+   "at": 58.0,
+   "what": "When the boatman turns his back, his body still shows the front: neckline, chain and gamchha (57.95-58.2).",
    "weight": "small"
   },
   {
-   "at": 0.3,
-   "what": "Your 'dry' sandal first lands in the pool, with a reflection under it, before the dry patch is there (0.2-0.6).",
-   "weight": "small"
-  },
-  {
-   "at": 36.6,
-   "what": "Your reflection is only a dim upside-down top of a head; that you alone are reflected is not noticed.",
+   "at": 62.0,
+   "what": "The new man's folded arm is two parallel sticks poking out from his side (61.0-62.4); the same on you at 0.2-0.6.",
    "weight": "small"
   }
  ],
- "summary": "Sent back: the bag and the legs are now clear of body and wood, but your arms still go into your thighs through most of the film, legs come apart at 0.4 s and cross at 61.7 s, and standing Amma's sari is a broken barrel. The wet-feet idea, faces, light and camera work; judged on stills only, no sound and no motion blur seen."
+ "summary": "Sent back for one thing: your leg in the first half second is still broken (cut tube, sideways shin, one-frame snap at 0.43-0.47). Arms on thighs, the new man's walk, Amma's standing sari, coin, paan mark, sweat drops, dry patch and reflection are repaired; judged on stills only, no sound or motion blur."
 }

@@ -114,7 +114,7 @@
 {"file":"out/sfx/drip_solo.wav","t":54.32,"gain_db":-5,"duck":0.3},
 {"file":"out/sfx/drip_solo.wav","t":57.47,"gain_db":-9,"duck":0.3},
 {"file":"out/sfx/sandal4.wav","t":0.13,"gain_db":-6,"duck":0.35,"pan":0.2},
-{"file":"out/sfx/sandal0.wav","t":0.49,"gain_db":-10,"duck":0.35,"pan":0.2},
+{"file":"out/sfx/sandal0.wav","t":0.11,"gain_db":-10,"duck":0.35,"pan":0.2},
 {"file":"out/sfx/sandal1.wav","t":0.72,"gain_db":-14,"duck":0.35,"pan":0.2},
 {"file":"out/sfx/sandal2.wav","t":0.9,"gain_db":-13,"duck":0.35,"pan":0.2},
 {"file":"out/sfx/creak4.wav","t":0.2,"gain_db":-13,"duck":0.4},
