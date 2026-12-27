@@ -34,3 +34,11 @@ All 16 beats pass; pops, swaps, hands and light pass. The two LOOK rows, each op
 
 # Final file (film_check)
 No FAIL. The LOOK rows: P4, P5 and P8 (8.77-9.33 s) are the lamp going out and coming on (1.45, 2.38, 8.65, 9.3, 26.55, 27.47, 33.45, 34.98, 41.32, 52.2, 58.06, 59.02, 59.4, 61.17 s), and the girl goes with it. P7 (47.5-48 s) is you trembling in her arms close to the lens; the lens itself is calm (0.14 deg). Colours are converted once to bt709 at the join. Known and left: the three small points of picture round 3.
+
+# Final gate, round 1: answers (sound remixed, picture untouched)
+- Serious (words after 45 s): every effect from 44 to 61.8 s now bows twice as far to the voice. The hits, stabs and bangles moved off the words into the gaps before "लड़की", "वो छोड़ती" and after "हुई"; the big bangles end before "चूड़ियों"; the whisper layers are 4.5 dB lower. Voice over effects per word: 11.3 dB before 45 s, 9.5 dB after (was 10.6 and 6.3).
+- First consonants, above 2 kHz, voice against effects: चू up to +26 dB, ग +11 to +14, the hiss of छ +10 to +25.
+- Speech recognition, same model and cuts: "चूड़ियों" is heard as "जूडियों" from the bare take too when the cut starts at 45.3 s, "गायब" as "खायब" from the bare take in every cut: that is the recogniser, not the mix. "हुए" for "हुई" also comes from the bare take.
+- Voice over the bed: 11.3 dB (was 9.7). Every second of the bed lies 7 to 15 dB under the voice except the planned near silence at 43 s.
+- 61.1 s: a choked gasp now follows the open mouth, in the gap after "हुई".
+- Left, small, in the picture: elbow at 46.33 s, caption on a face at 58.35 and 63.0 s, Bhaiya's eyes at 62.85 s.
