@@ -48,3 +48,5 @@ The rows that are left, each looked at:
 - Snow: comes over about 0.8 s and melts over about 0.9 s in patches (own noise in the ground, not the soil picture); the moods glide with it.
 - Blanket: held further out; the part near him no longer flies up; it goes back over the pile before it goes sideways. Looked at 35.3 to 35.8 s.
 - Small: no summer puddles at all; the lens stays at the shoving caps until 53.0 s; the four come back behind the lens at 51 s, so nobody's head is cut at 49.9 s; the farmer smiles at 66 s; branches of the big cedars hang higher (they had hidden the trunks in a straight line); frog lowered onto the cloth; no more angry grins; the switch cable runs away from her leg; the university fades in the fog; the bark of the fallen cedar is mirrored, no seam.
+- Found by me on the way: the machine, its crate, and the assistant now stand there from 28.0 s, the rod from 29.25 s, before the lens can see them (the machine used to appear at the lower edge at 29.4 s).
+- New LOOK rows in the report: 29.57 s old print (appears below the frame), 45.90 and 53.73 s university (last and first frame of its fade into the fog). The others are the same as before.

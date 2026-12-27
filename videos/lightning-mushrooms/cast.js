@@ -41,7 +41,7 @@ export const ACT = {
       [W(160), 'hips', 'worried', TL], [EV.burst + 0.2, 'cheer', 'laugh', TL], [W(190), 'hips', 'happy', TL], [EV.fifty + 0.35, 'cheer', 'laugh', TL], [W(200), 'headhold', 'laugh', TC], [W(202) - 0.02, 'stand', 'neutral', TR], [W(203), 'shrug', 'happy', TR], [W(230), 'hold', 'happy', TL]],
   },
   assistant: {
-    hide: [off(W(26), W(101)), off(34.4, 35.55), off(FOGOUT, FOGIN), off(54.36, 54.42), off(W(196) + 0.25, W(202)), off(W(207) + 0.2, END + 0.5)],
+    hide: [off(W(26), 28.0), off(34.4, 35.55), off(FOGOUT, FOGIN), off(54.36, 54.42), off(W(196) + 0.25, W(202)), off(W(207) + 0.2, END + 0.5)],
     at: [[0, ...ASSI1], [W(9) + 0.1, ...ASSI1], [W(14) + 0.05, ...ASSIF, GO], [W(60), ...ASSI7], [W(120), ...ASSIT], [48.5, 2.4, -1.75], [54.39, ROW1.x + MIDROW + 0.95, -3.55], [W(200), ...SHRUG[1]], [W(230), ...ASSI1], [H, ...ASSI1]],
     y: [[W(60) - 0.01, 0], [W(60), 0.51], [W(119), 0.51], [W(119) + 0.01, 0]],
     keys: [[0, 'headhold', 'shiver', TL], [W(6), 'headhold', 'ouch', TL], [EV.bolt1, 'headhold', 'scream', SWL], [W(9) + 0.1, 'headhold', 'scream', SWL], [W(14), 'stunned', 'scream', SWL], [W(15) - 0.02, 'hips', 'puffed', TL], [W(16) + 0.42, 'hips', 'happy', { turn: -0.2, sweat: 1 }], [W(18), 'thumb', 'happy', TL],
