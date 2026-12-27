@@ -12,7 +12,7 @@ Look, name and about text: `brand/small-tales/README.md`. How to write and time 
 - **Indian units in Hindi scripts, never US ones** (user, 23 Dec 2026): लीटर not गैलन, पेट्रोल not गैस (for fuel), किलोमीटर not मील, मीटर not फ़ुट, किलो not पाउंड, डिग्री सेल्सियस. **Convert the number too** (3 लाख US gallons is about 11 लाख लीटर).
 
 ## 17. Horror Shorts must sound like horror (user, 24 Dec 2026)
-Continuous horror music from first frame to last, an audible heartbeat that speeds up, screams, gasps, panicked breathing, a body falling when someone faints, a hit on every scare. Use recorded sounds, not code-made ones. The voice stays clear.
+Continuous horror music from first frame to last, an audible heartbeat that speeds up, screams, gasps, panicked breathing, a body falling when someone faints, a hit on every scare. Use recorded sounds, not code-made ones. The voice stays clear. **Where the recordings come from: H5.**
 
 ## 18. Hindi Shorts look Indian (user, 24 Dec 2026)
 Hairstyles, clothes (kurta, dhoti, saree, gamchha, turban), skin tones and props must read as Indian at a glance.
@@ -57,3 +57,9 @@ Found once, the whole film is checked for it, not only that frame. How we check 
 
 ### H4. A Hindi Short may run up to 70 seconds (user, 26 Dec 2026, The House Is Full; kept 27 Dec 2026)
 "Humari script fast hogi, tume pta hai na 70 sec tak ja sakte hai hum." Seventy seconds is the limit, not the target: rule 21 (fast voice, most Shorts under 60) still holds, and the extra time is for a story that needs it. Check with `node tools/script-check.mjs videos/<slug> --max 70`.
+
+### H5. Free (CC0) recordings are the standard for Hindi horror sound (user, 27 Dec 2026, Two Knocks)
+Asked "Should free recordings be the standard for Hindi horror from now on?", the user: "Make it a Hindi rule."
+- Use recordings marked CC0 (free for any use, commercial too, no credit needed): freesound.org with its CC0 filter, or bigsoundbank.com. Check the licence on each sound's own page and list every sound in the video's `sfx_sources.md`.
+- Do not use Epidemic Sound through Higgsfield for new Hindi horror films: Higgsfield's guide says that library needs a paid plan, and the user's is free. Finished films stay as they are.
+- How to find, measure and cut them: `guide/audio.md`, "Free recorded sounds". Model: `videos/two-knocks/`.

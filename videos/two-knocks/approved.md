@@ -13,3 +13,4 @@
 - 26 Dec 2026: the user: "Add horror sound" (picture approved as sent).
 - 26 Dec 2026: horror sound added: 115 cues, all recordings CC0 (`sfx_sources.md`), picture unchanged. -14.0 LUFS, voice 11.6 dB over the bed, 176 of 177 words read by speech recognition through the mix (one letter, चाल/जाल; it reads right on a shorter clip). Sent as two-knocks_sound.mp4, awaiting the verdict.
 - 26 Dec 2026, verdict on the film with sound: the user: "Finished, write them" (title and description in `publish.md`). FINISHED: do not change this video.
+- 27 Dec 2026: the user: "Make it a Hindi rule" (free CC0 recordings as the standard for Hindi horror sound). Saved as H5 in `channels/hindi/RULES.md`.
