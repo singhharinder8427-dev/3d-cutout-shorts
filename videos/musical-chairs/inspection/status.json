@@ -14,9 +14,14 @@
    "2026-12-27 06:55 UTC",
    "voice",
    "take fits the script word for word; 63.8 s after trimming"
+  ],
+  [
+   "2026-12-27 07:05 UTC",
+   "storyboard",
+   "storyboard v1 and camera route, plan gate next"
   ]
  ],
- "stage": "voice",
- "note": "take fits the script word for word; 63.8 s after trimming",
- "time": "2026-12-27 06:55 UTC"
+ "stage": "storyboard",
+ "note": "storyboard v1 and camera route, plan gate next",
+ "time": "2026-12-27 07:05 UTC"
 }
