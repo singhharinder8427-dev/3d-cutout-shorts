@@ -20,12 +20,16 @@ The House Is Full and The Cradle finished later (27 Dec 2026): their verdicts ar
 **HI-B2** *horror* One gesture means something harmless first and terrible later (one raised finger; two knocks). (Milk packet, Two Knocks)
 **HI-B3** *horror* A hole in the story is closed in the picture (unpacked boxes show you have just moved in). (Milk packet)
 **HI-B4** The place is Indian at a glance and lived in: bed, trunk with quilts, old TV, calendar, clothes on pegs, floor kitchen with chulha, rolling board and dough plate; outside a cycle, hand pump, washing. (user, Second Lamp, Grandmother's Plate)
+**HI-B6** *horror* The storyboard names the film's one scary connection in a plain sentence and shows both halves of it together in one large, held picture, with a before and an after. Someone who knows nothing about the story gets it with the sound off. (user, 27 Dec 2026, batch hindi-1): "this connection should be felt simply. Even a normal person can feel what we want to amplify there"
+**HI-B7** Every person is a new character: a cast table compares face, hair, build, age, clothes, shoes and jewellery with the people of all earlier Hindi films and the sister films. Clothes, food, objects and customs are Indian and true to the region. (user, 27 Dec 2026, batch hindi-1): "Don't reuse the same old characters. Use Indian attires, Indian culture"
 **HI-P1** People read as Indian at a glance: hair, clothes (kurta, dhoti, saree, gamchha), skin, jewellery. (user, Milk packet: "we need the characters that give Indian vibe")
 **HI-P2** *horror* Night looks like night: dark outside, one small warm light inside, faces still readable. (user, Manali tent)
 **HI-P3** *horror* The fear on faces is big: dread, then breathless or glance, then one shriek; hair on end, drained face. (user, horror test: "the character needs more scary expression")
 **HI-P4** *horror* Captions change colour with the fear when the caption plan was approved; red belongs to the ghost only. Otherwise white. (user, Manali tent)
 **HI-P5** Small real details that only an Indian home has are in the picture (rangoli, rusty lock, newspaper, the roti in the plate, chalk on the wall). (user praised exactly these: Milk packet, Grandmother's Plate)
 **HI-P6** Camera, measured: inside `calm/hindi.json`. If one number is over, look at that second in motion and say why it is right, or fail it.
+**HI-P7** *horror* Look only at the pictures of the key moment, no words: say what is wrong in one sentence. If you need the narration to understand it, it fails, and that is serious. (user, 27 Dec 2026, batch hindi-1)
+**HI-P8** Nobody looks like a person from an earlier film (open their boards or cast files and compare), and Indian clothes and culture are seen in every scene. (user, 27 Dec 2026, batch hindi-1)
 **HI-F1** *horror* Recorded sounds, not code-made ones, CC0 only, each with its page in `sfx_sources.md`. Continuous music from first to last frame, a heartbeat that speeds up, breaths, gasps, a hit on each scare, 90-125 cues. (user, rule 17; sources as in Two Knocks)
 **HI-F2** *horror* Near silence just before the biggest scare, and the scare is louder than the bed. (Manali tent, Two Knocks)
 **HI-F3** Voice 10 to 12 dB over the bed; every word still recognised, dialogue in another voice included. (Manali 10.3, Two Knocks 11.6, Second Lamp 12.2)
