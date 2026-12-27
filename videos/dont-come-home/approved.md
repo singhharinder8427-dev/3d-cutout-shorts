@@ -10,3 +10,7 @@
 > "whenever we are performing something horror ... like in the video where the mother is calling his son and the son is already sitting beside the mother eating his food, and the same son is on video call with her, this connection should be felt simply. Even a normal person can feel what we want to amplify there, and we need to make new characters. Don't reuse the same old characters. Use Indian attires, Indian culture based around it."
 - The voice take approves the script. Take: 73.3 s; pauses cut to 56.2 s (`tighten.py`), speech untouched; all 226 words match. A longer breath stays before "तुम्हारे हाथ" (0.30 s), "तभी पीछे से" (0.38 s) and "माँ ने बता दिया ना?" (0.42 s).
 - Captions change colour with the fear (rule 23), planned in `storyboard.md`.
+
+## After the film was delivered (27 Dec 2026)
+- In the maker chat, asked about the quiet horror music at 3 to 17 s and the drowned door creak at 45 s: "Fix both sounds".
+- In the parent chat, asked "Should I fix the sound in Don't Come Home?": "Fix the sound" (as passed on by the parent). The same new encode corrects the colours; no new render, no other repairs.

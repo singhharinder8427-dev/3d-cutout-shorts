@@ -44,7 +44,9 @@ Final film (`out/dont_come_home_hindi.mp4`), what each LOOK of film_check is:
 - P7 16.5: Maa opens her eyes after shutting them; the lens itself is calm.
 - Picture gate round 3 passed on this exact scene; its six small faults stay and go into the last message.
 
-After the final gate passed, the user said "Fix both sounds" (27 Dec 2026). New mix only; the video stream is copied bit for bit:
-- 3 to 17 s: the score is fuller while the two of him are found; bed 19-22 dB under the voice before, 9-14 dB now.
-- 45.2 s: the door creak starts at its loud part as the door moves; effects track -38 dB before, about -20 dB now, still 6 dB under the words.
-- Speech recognition: 222 of 226 words in the mix (220 in the bare voice).
+Version 2 (`out/dont_come_home_hindi_v2.mp4`), after the user said "Fix both sounds" / "Fix the sound" (27 Dec 2026). New mix and one new encode from the same rendered parts; no new pictures:
+- HI-F5, `bed_check.py`: the bed lies 5 to 15 dB under the voice in every 5 s (3 to 17 s before: 20 to 23 dB). No thin window. Average 10.1 dB.
+- 45.2 s: the door creak is heard as the door moves (effects track -38 dB before, -21 to -24 now) and is loudest at 46.1 to 46.4 (-14), gone when he says "माँ".
+- Speech recognition: 222 of 226 words in the mix, 219 in the bare voice.
+- Colours: bt601 to bt709 once, labelled bt709; closer to the engine's own still than before (mean error 2.5 against 3.5 of 255).
+- film_check LOOKs: the same moments as above, and 9.37, 32.47 and 41.37, where a face changes its expression.
