@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 2,
+ "round": 3,
  "passed": false,
- "time": "2026-12-27 07:25 UTC",
+ "time": "2026-12-27 07:29 UTC",
  "subject": "storyboard.md",
- "subject_sha": "f4950e9acae4a7cac7e3322290229c79286a5d6b2a4c6b7ba597dd99a28bac22",
- "sources": "5b6a472816007a626d1823ad6e38676c494cf626ce6602dd116e4142255036fb",
+ "subject_sha": "72dbd5d699b9ddcd79f2d5a613c4ffab62164184f0d86bc18fa97aa9cb399719",
+ "sources": "e8fe5845cce803f0cfc566c91881052604d8e8477daebe0568209ce237d2e953",
  "items": {
   "T1": [
    "pass",
@@ -69,11 +69,11 @@
   ],
   "B11": [
    "fail",
-   "43.4-44.2 s: both summits now in the frame (1-5% and 94-96%), about 60% of each pile. But 45.12-45.36 s: the bucket does not reach wood in the picture; digger cut by the left edge, driver at 5-8%."
+   "45.12-45.36 s: bite (15-18% x, 51% y, on the wood, nothing in front of it), driver (36-39%) and cloth corner (92-95%) now share the picture. But the digger that makes this possible stands half over the stream."
   ],
   "B12": [
    "pass",
-   "Track, bridge snow, snowman and front third of the pile have rows. Track edge z = -1.82, scientists, tripod and board now at z = -2.45 to -2.7: clear. Skis (-6.25, -2.1) and spout (-4.6, -2.72) apart, skis outside the cup close-up at 33.0-34.5 s. Small gaps listed."
+   "Skis: racer 3 takes them at 41-42 s, their spot is behind the lens then and outside the frame at 43-50 s. Cup: spot leaves the frame at about 34.6 s, storm place enters at 35.2 s, jacket and climb happen between. Both rows are complete."
   ],
   "EN-T1": [
    "pass",
@@ -104,32 +104,20 @@
   {
    "id": "B11",
    "at": 45.2,
-   "what": "Half of the 'same second' is still not in the picture. The route check tests the bucket at (-2.35, 1.0, -3.2), but that point is empty air, 1.24 m from the nearest wood of her pile (hillY = 0 there), so its 'ok, 9-19%' proves nothing. Measured at 45.12-45.36 s: the digger's body reaches from -18% to 30% of the width, so it is cut by the left edge; the driver's face is at 5-8%; the nearest visible wood he could bite is at about 7%, 2 m behind the digger's own body. The cloth on the right does work (88-92%). Pull the lens back or aim it further left on 'same second', or move digger and bite nearer the stream, and test the real bite point on the wood plus the driver's head.",
+   "what": "New with the repair: the digger stands half over the water in the key picture. DIG0 = (-1.72, -3.9), but the stream's west bank is at x = -1.32 there, so there is only 0.4 m of ground east of its middle. With the 1.3 m half length used in the route check, 0.9 m of it hangs over the stream (the bank is at 40% of the width, the digger reaches 52-54%); even 0.8 m half length hangs 0.4 m over. Dry ground at z = -3.9 is only 1.94 m wide (wood starts at -3.27). The still at 45.20 s shows open water exactly there. Fix: a small digger (tracks up to 1.7 m) at about x = -2.2, or a normal one at about (-2.45, -3.2) (2.2 m long: 9-41% of the width, driver 25-27%) with a longer arm. Put its size in the plan and test its tracks against stream and wood in the route check.",
    "weight": "serious"
   },
   {
-   "id": "B11",
-   "at": 43.6,
-   "what": "The storyboard says 'both whole piles, top to toe'. Measured at the widest moment: about 60% of each, outer toes at -26% and 127% of the width, summits right at the frame edges (5% and 94%). It reads as two hills, but not whole: go a little wider or higher, or correct the words.",
+   "id": "B4",
+   "at": 57.7,
+   "what": "The scientists' hug is still half outside the picture. She is inside only from about 57.4 to 58.0 s (12% to 99%), he is at 146-203% all that time, so 'both of them in front of the wall' is not true. On '74%' she is at -25% and he at 130%, although the text shows both reacting beside the board. Let him run to her while the lens is on the number, so the hug is at her place by 57.5 s, or move both; test both heads.",
    "weight": "small"
   },
   {
-   "id": "B12",
-   "at": 48.0,
-   "what": "The skis with the tag have no moment of leaving. They stand at (-6.25, -2.1), in the digger's way west (z = -2.35 to -2.9, 1.3 m half width), and if still there they stand in front of the wall at 50.4-51.6 s (6-64% of the width). Say who takes them and when, before 46 s or while the lens is with him.",
-   "weight": "small"
-  },
-  {
-   "id": "B12",
-   "at": 35.0,
-   "what": "From cup to storm: she holds the tin cup at 34.5 s and has both hands on the wood 1 m up the flank at 35.4 s, while her place stays in or at the edge of the frame (8-28% of the width). The cup 'leaves with her' has no hand or landing, the climb is not described, and her clothes in the August storm are not named (July shirt or jacket).",
-   "weight": "small"
-  },
-  {
-   "at": 56.5,
-   "what": "The scientists' joy on '74%' is planned (she hugs him, he drops the pen) but both are outside the frame from about 56.0 to 57.4 s; before that they sit at the edges (0-6% and 89-103%). Put them closer to the board or let the hug land at 57.6 s, when she is at 51%.",
+   "at": 47.8,
+   "what": "The ski boss goes from (4.75, -2.15) to his knees at (7.85, -4.95) between 47.4 and about 48.5 s: 4.2 m in 0.9 s of running, with a slip and the kneeling. That is a sprint of nearly 5 m/s in mud and can look like gliding. Start him closer or let him slide in on his knees.",
    "weight": "small"
   }
  ],
- "summary": "Five of the six serious faults are gone, checked by projecting the new places through the camera myself: poster, track history, scientists, skis and spout, her panic. The sixth is half repaired: both hills now share the wide picture, but on 'same second' the bucket's bite is still off or behind the cropped digger, and the route check hides this by testing a point in empty air. Sound was not judged again in this repair check."
+ "summary": "The sent-back fault is repaired as far as framing goes: bite, driver and cloth are together on 'same second', the wide picture is now described honestly, and skis and cup have a full history. But the digger's new place hangs half over the stream in exactly that picture, so it goes back for this one placement; the scientists' hug is still mostly out of frame (small). Checked by projecting the places through the camera; sound was not judged again."
 }

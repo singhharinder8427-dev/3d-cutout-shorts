@@ -26,3 +26,5 @@ export class Kit {
 }
 
 void clamp01; void hash; void lerp; void sm;
+/** Cheap smooth noise for props. */
+export const fbm2 = (x, y) => { const n = (a, b) => { const i = Math.floor(a), j = Math.floor(b), u = a - i, v = b - j, s = u * u * (3 - 2 * u), t = v * v * (3 - 2 * v); return lerp(lerp(hash(i, j), hash(i + 1, j), s), lerp(hash(i, j + 1), hash(i + 1, j + 1), s), t); }; return 0.6 * n(x, y) + 0.4 * n(x * 2.3 + 5, y * 2.3 + 3); };
