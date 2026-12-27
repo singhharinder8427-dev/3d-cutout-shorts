@@ -11,7 +11,15 @@ What the report may still list:
 - **spoon and bowl jump, 7.8, 9.3, 10.2**: he stirs fast, digs, and yanks the frozen bowl up on "solid": the hand is on the spoon the whole time.
 - **her hat, 19.4**: it slips off her head and falls. **Drumstick 34.4**: the drummer stops dead when the cloud comes. **Hand bell 38.2, 39.2**: he rings it, then puts it on the counter.
 - **sunglasses 53.9 to 54.4**: they go up from the hand onto the nose in a fifth of a second, one person after the other; then they are drawn on the face.
-- **tray and cocktail 56.0, 57.1; pA, pB, pC, waiter**: people running close past the lens, or the lens passing them. Their paths are unbroken; all of them have planted feet.
+- **man 71.6**: his hop before he drops into the chair. **tray and cocktail 56.0, 57.1; pA, pB, pC, waiter**: people running close past the lens, or the lens passing them. Their paths are unbroken; all of them have planted feet.
 - **artist flips front to back, 4.0**: the spin on "but to": he turns from the glass to us.
 - **beach chair 54.7**: swung open by the man who holds it.
 - **soup bowl 10.1 "by itself"**: that is the joke of the shot: it is frozen to the spoon, and the spoon is in his hand.
+
+# Answers to the picture inspection, round 1 (all six serious and all eight small points repaired)
+- P9/P10, 0 to 1.7: both helpers haul a rope hand over hand; it runs taut from the mirror's top edge through both fists. They let go on the lock and the ropes sag to the ground.
+- P16, 23.5: the cable rises over the lip of the cliff, so the cabin floor stays clear of the snow all the way (0.4 m at the tightest).
+- P7 and P4, 39 to 40.6: everybody runs with the back of the head to us and leaps over the cabin's side in one arc, no jump cut. They turn round once they are in. The report's "flips front to back" at 39.9 to 40.5 is that turn.
+- P6, 69.4: the three hang higher on the ladder and nobody goes below the ground.
+- P24 and small, 35.4: the artist pokes out of the cloud and fans it with his cloth. The billows are denser at the rim.
+- Small: a first dab stays on his nose at "sunscreen" and the big blob lands on "nose"; the captain keeps howling; the roll leaves past his ear; the ten rays are streaks; he hops up and drops into the seat, right in the chair; the flag goes back behind the coat.

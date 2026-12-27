@@ -28,7 +28,7 @@ export const lineAt = (T, z) => LIGHTLINE(T) + 0.25 * (z + 34);
 const CA = [-12.6, 4.35, -10.6], CB = [-1.75, 23.2, -36.2]; export const HANG = 1.95;
 export const STUCK = 0.4;
 export const CAR = (() => { const a = track([[W(74), 0.02], [W(87) + 0.35, 1], [W(100) + 0.6, 1], [W(116), 0], [E(140) - 0.05, 0], [LEN - 0.4, 0]]); return (T) => { if (T > E(140) - 0.05 && T < LEN - 0.5) { const t0 = E(140) - 0.05, v = (STUCK - 0.03) / (EV.jerk - t0 - 0.2); if (T < EV.jerk) { const u = T - t0; return u < 0.4 ? (v * u * u) / 0.8 : Math.min(STUCK - 0.03, v * (u - 0.2)); } return STUCK - 0.03 + 0.03 * clamp01((T - EV.jerk) / (EV.stop - EV.jerk)) ; } return a(T); }; })();
-export const cableAt = (s) => [lerp(CA[0], CB[0], s), lerp(CA[1], CB[1], s) - 1.1 * 4 * s * (1 - s) * 0.5, lerp(CA[2], CB[2], s)];
+export const cableAt = (s) => [lerp(CA[0], CB[0], s), lerp(CA[1], CB[1], s) - 1.1 * 4 * s * (1 - s) * 0.5 + 2.75 * sm(0.62, 0.86, s) * (1 - sm(0.90, 1.0, s)), lerp(CA[2], CB[2], s)];
 /** Centre of the cabin (its floor is 1.05 m lower), and how far it swings (radians, fore and aft). */
 export const carAt = (T) => { const p = cableAt(CAR(T)); return [p[0], p[1] - HANG, p[2]]; };
 export const swing = (T) => { const a = T - EV.jerk, b = T - EV.stop; let r = 0; if (a > 0 && a < 60) r += 0.16 * Math.exp(-a * 1.1) * Math.sin(a * 6.5); if (b > 0 && b < 60) r += -0.24 * Math.exp(-b * 0.55) * Math.sin(b * 3.6); return r; };
@@ -44,7 +44,7 @@ const up = (p, dy = HEAD) => [p[0], LEDGE + dy, p[1]], mid = (a, b, u = 0.5) => 
 export const ARTP = [8.75, -37.62], ART0 = [8.2, -36.5], ART1 = [3.3, -36.55], ART7 = [0.22, -35.75], MAN7 = [-0.86, -35.75], HELP = [[7.85, -34.9], [10.05, -34.85]];
 const F0 = { pos: [9.1, 21.15, -29.3], look: [8.95, 22.3, -38], fov: 62, f: 5.6 };
 /** The petition roll in the air: thrown from the cabin window, down to the end of the table. */
-export const rollAt = (T) => { const u = clamp01((T - EV.throwIt) / (EV.land - EV.throwIt)), a = [-0.35, LEDGE + 1.25, -35.3], b = [TABLE.x1 - 0.5, TABLE.y + 0.1, TABLE.z]; const roll = 5.4 * (1 - (1 - clamp01((T - EV.land) / 1.7)) ** 2); return [lerp(a[0], b[0], u) - 9 * u * (1 - u) ** 2 - roll, lerp(a[1], b[1], u) + 14 * u * (1 - u), lerp(a[2], b[2], u)]; };
+export const rollAt = (T) => { const u = clamp01((T - EV.throwIt) / (EV.land - EV.throwIt)), a = [-0.35, LEDGE + 1.25, -35.3], b = [TABLE.x1 - 0.5, TABLE.y + 0.1, TABLE.z]; const roll = 5.4 * (1 - (1 - clamp01((T - EV.land) / 1.7)) ** 2); return [lerp(a[0], b[0], u) - 9 * u * (1 - u) ** 2 * sm(0.03, 0.2, u) - roll, lerp(a[1], b[1], u) + 14 * u * (1 - u), lerp(a[2], b[2], u)]; };
 const chase = (T, pos, fov = 62) => { const r = rollAt(T); return K(T, pos, [r[0], r[1] - 0.7, r[2]], fov, 8); };
 const car = (T, d, l, fov = 58, f = 3.4) => { const c = carAt(T); return K(T, [c[0] + d[0], c[1] + d[1], c[2] + d[2]], [c[0] + l[0], c[1] + l[1], c[2] + l[2]], fov, f); };
 /** Keys that ride with the cabin, close together so the lens never lags behind it. */
