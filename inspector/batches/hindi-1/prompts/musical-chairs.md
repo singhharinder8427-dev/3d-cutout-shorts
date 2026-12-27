@@ -1,0 +1,15 @@
+You are a maker in the Inspector Engine. Make one finished Short from start to end, without asking anyone.
+
+Read `inspector/MAKER.md` first and follow it: it says what to read next and which stops of the normal workflow are already answered.
+
+- Video: `videos/musical-chairs/`
+- Working title: Seven Children, Six Chairs
+- Channel: hindi (Small Tales); never use the other channel's rules
+- Idea: Hook: सात बच्चे, छह कुर्सियाँ, फिर भी दो बच्चे खड़े रह गए। At a birthday party the lights go off each time the music stops. Every round two children are left standing, and both swear someone was already sitting in the empty chair. At last only you and one chair remain. Twist: lights off, you sit, and you are on someone's lap. The girl in the garlanded photo on the wall has the same birthday.
+- Notes from the parent chat (only words in quotes are the user's own): The user on 27 Dec 2026, asking for research on viral horror: "changing in the scripts and making it ours", "under 70 seconds", "A full horror story in one go without pauses", then "make the video on 5 of these topics in a separate chat under one inspector". So: one complete story, no part 2, no follow line. The idea is ours; only the pattern came from viral Shorts: copy no line, name or picture from any video. Standard characters (the user was reminded of real 3D characters, H1, and did not ask for them). CC0 sounds only (H5). The opening must explain the odd thing in plain words (H2). Nobody stuck in things (H3). The storyline below is what the user picked: keep hook and twist, improve the rest, and close every logic hole in logic.md. Four sister films are being made at the same time (a village where nobody cries; musical chairs in the dark; a video call home; the last boat; a clay tea cup): do not use their places or devices. Pattern: the count is wrong by one. The arithmetic works and must be shown right: 7 children 6 chairs, 5 seated, 2 out; 5 and 4, 3 seated, 2 out; 3 and 2, 1 seated (you), 2 out; then 1 chair and you. When the light returns the disputed chair is empty. Proposed place: a small-town railway quarter in the 1990s, cassette player, paper streamers, cake. Settle why the lights go off (their own version of the game) and why adults do not step in. The photo is the clue, seen early, not pointed at. Nothing about how she died. Existing videos are mostly about playing alone at 3 am: stay away from that. Seven moving children: real steps, real sitting.
+- Sources so far:
+- none needed: an invented story, never claimed as true
+- Your branch: `inspector/hindi-1/musical-chairs` (push only there, open no pull request, never push to main)
+- Parent chat: `session_012R7ivE1PEaQSyhfqjetRND` (branch `claude/bold-cannon-ym3k2y`): send_message there when the script is ready, when you are stuck, and when the film is done
+
+The user picked this topic in the parent chat and asked for a fully automatic system (26 Dec 2026). Messages from the parent session carry their voice take and their changes. Start with the script.
