@@ -19,9 +19,14 @@
    "2026-12-27 07:14 UTC",
    "storyboard",
    "v1, route tested in numbers"
+  ],
+  [
+   "2026-12-27 07:32 UTC",
+   "stuck",
+   "plan gate: 3 rounds used, last one had 1 serious fault (the girl could not reach her number). Repaired and measured, not inspected. Needs a go-ahead for a 4th plan check."
   ]
  ],
- "stage": "storyboard",
- "note": "v1, route tested in numbers",
- "time": "2026-12-27 07:14 UTC"
+ "stage": "stuck",
+ "note": "plan gate: 3 rounds used, last one had 1 serious fault (the girl could not reach her number). Repaired and measured, not inspected. Needs a go-ahead for a 4th plan check.",
+ "time": "2026-12-27 07:32 UTC"
 }

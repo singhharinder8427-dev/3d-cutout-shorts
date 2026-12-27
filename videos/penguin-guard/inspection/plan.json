@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 2,
+ "round": 3,
  "passed": false,
- "time": "2026-12-27 07:24 UTC",
+ "time": "2026-12-27 07:29 UTC",
  "subject": "storyboard.md",
- "subject_sha": "adb0f263c34f14b6afbfc745573b621b782c917831ac9f26125a6c90a22cfb56",
- "sources": "66a6c6beb9cd7610aa697d0842ffb4a0ab730a5131dc5dd20eafc6d4ef911dba",
+ "subject_sha": "b279696d5fa3a26c58471dce1d3a08b31b8b24b9b43204b3f6ab7d213354a7ed",
+ "sources": "184c29b268b0bc0e561f67481eb64bfba7dd09ecb2fb66457137a31f71ffe624",
  "items": {
   "T1": [
    "pass",
@@ -21,7 +21,7 @@
   ],
   "T4": [
    "fail",
-   "tighten_cuts.json still has the six cuts of 0.040 to 0.090 s (20.38, 22.31, 31.83, 36.26, 47.63, 74.30 in the take); quiet spots, no word clipped by the recognition, so small"
+   "tighten_cuts.json still has the six cuts of 0.040 to 0.090 s (20.38, 22.31, 31.83, 36.26, 47.63, 74.30 in the take); quiet spots, small as before"
   ],
   "T5": [
    "pass",
@@ -37,7 +37,7 @@
   ],
   "B3": [
    "fail",
-   "48.5: dog and hens are now both in the picture on 'chickens', but at 18.7 to 19.5 the crossing fox, at 41.4 the bolting fox and at 47.1 to 47.85 the homesick dog are outside the frame on their own words"
+   "All three serious ones are repaired: crossing fox at 64-70% of the width 18.7 to 19.5 on 'foxes can cross', spin and bolt inside 40.9 to 41.9 on 'runs', dog lying and looking in the middle 46.1 to 47.3 on 'lonely', then at 39-55% all the way into the hens (48.6 to 49.0). Small ones left: her face on 'drops' is pressed against the left edge, the freeze on 'cross' does not happen in beasts.js"
   ],
   "B4": [
    "pass",
@@ -64,12 +64,12 @@
    "2.8 height turns per 10 s against a limit of 3: close, but people scenes hold 1.40 to 1.44 m and the night stays low"
   ],
   "B10": [
-   "fail",
-   "Ran both checks: route_check.mjs ends with PROBLEMS 'dog runs home' (127% of the width), paw_check gives the hero a 0.059 m slip at 46.85; the board says every face inside and 0.000"
+   "pass",
+   "Ran both: route_check.mjs 'no problems found', paw_check largest slip 0.001 m; new rows cover crossing fox, bolting fox, girl and number to 58.7, dog home, the pair, third dog. The third dog's row tests a point that is not her head (small)"
   ],
   "B12": [
    "fail",
-   "Rows for number, shell, collars and bucket are there now, but the girl at (1.35, 0.42) must write at z 2.2, 1.8 m away across her own drawing: no hand reaches it"
+   "Girl now sits left of the drawing with her face in the picture, but by the map's own numbers the shell's place is 1.13 m and the last digit 1.20 m from her, not 0.6 and 0.75 as the board says: her hand cannot set the shell"
   ],
   "B11": [
    "pass",
@@ -102,71 +102,44 @@
  },
  "faults": [
   {
-   "id": "B3",
-   "at": 18.7,
-   "what": "'Foxes can cross to the island' has no fox in the picture. With the film's own camera and beasts.js the fox is at 101% of the width at 18.7, 104% at 18.9, 165% on 'cross' (19.2) and 295% at 19.5: at most her head shows at the right edge for a moment around 18.7. The dog who should shake herself and make her freeze is outside too (-55% at 19.0). Move her path 1.5 m further along the bar or hold the lens on her until 19.5, and add her to route_check.",
-   "weight": "serious"
-  },
-  {
-   "id": "B3",
-   "at": 47.1,
-   "what": "'Lonely' has no picture. The board wants a look over the water with a sigh on 'lonely' (46.96), but in beasts.js she leaves at 46.84 and already gallops 4.5 m/s at 47.0; she is at 112% of the width at 47.2, 127% at 47.4 and back inside only at 47.8. For 0.7 s, over the feeling the line is about, the lens shows an empty bar, not 'home beside her'. Give the sad look its time (from about 46.2) and keep her in the frame on the run.",
-   "weight": "serious"
-  },
-  {
    "id": "B12",
-   "at": 56.4,
-   "what": "The repaired writing cannot be done. She squats at z 0.42 behind the drawing (centre z 1.75), the number lies at z 2.2 and the shell goes on the south coast at about the same distance: 1.6 to 1.8 m from her, so the shell hand would need an arm of that length and the stick would cross the finished drawing, four digits in 0.7 s and upside down for her. Seat her beside the number (left or right of it), with everything in arm's reach.",
-   "weight": "serious"
-  },
-  {
-   "id": "B10",
-   "at": 47.2,
-   "what": "The board reports 'every face inside the frame' and 'a planted paw never moves (0.000 m)', but its own checks print a problem (dog runs home, 109% at 47.8, worse before the tested window) and a 0.059 m slip at 46.85. Both must be clean, and the tests must cover the crossing fox (beat 5), the bolting fox (beat 10), the girl to 58.7 and the third dog.",
+   "at": 56.3,
+   "what": "The shell still cannot be put down. GIRL is (0.72, 1.62) and the drawing runs from x 1.05 to 2.05: Warrnambool lies at about 72% of Australia's width on the south coast, (1.78, 2.02), 1.13 m from her; a kneeling child of 0.95 m reaches about 0.7 m leaning. The number tested at (1.5, 2.15) has its middle 0.94 m and its last digit about 1.20 m away, while the board and props table say shell 0.6 m, stick tip never more than 0.75 m. Simplest repair: seat her on the right (east) side of the drawing, about (2.3, 1.75), where Victoria is right at her knee, and put the number under the east half; or make drawing and number smaller and closer. Then print the distances girl to shell and girl to every digit in route_check and keep face and number in the frame.",
    "weight": "serious"
   },
   {
    "id": "B3",
-   "at": 41.4,
-   "what": "On 'runs' (41.44) the fox is outside the left edge (-54% at 41.4, -8% at 41.7); her spin is not seen, she only streaks through from 41.75 to 41.95. The lens leaves her at 40.95, too early.",
-   "weight": "serious"
+   "at": 40.4,
+   "what": "On 'drops its dinner' the lens aims at the ground under the fox's belly: her nose is at 1 to 5% of the width and her eye at 9 to 12% from 40.3 to 40.7, and the sardine falls at 5 to 9%. All just inside, but the jaw drop is the joke and it is squeezed against the left edge. route_check 'fox drops' tests (-5.1, -0.3), not her mouth (-5.42). Aim about 0.35 m further left until 40.8.",
+   "weight": "small"
+  },
+  {
+   "id": "B3",
+   "at": 19.2,
+   "what": "Board: on 'cross' she freezes, one paw up, until 19.6. In beasts.js she walks 1.8 to 2.3 m/s until 19.5 and stands only from about 19.65, when she is already leaving the frame. Walking on the word is fine; make board and path agree.",
+   "weight": "small"
   },
   {
    "id": "T4",
    "at": 22.31,
-   "what": "The six cuts under 0.1 s are still in the voice. Quiet, nothing seems clipped.",
+   "what": "Six cuts under 0.1 s are still in the voice; nothing seems clipped.",
    "weight": "small"
   },
   {
-   "at": 56.6,
-   "what": "The girl's head goes out over the top edge from 56.6 to 58.6 (0.95 m high: 2% at 56.6, -18% at 57.2), so her concentration while writing and her laugh with wet feet are never seen. Moving her beside the number may solve this too.",
+   "at": 73.0,
+   "what": "'Both dogs stay in the frame to the end' is not so: the third dog's nose is at 108 to 111% of the width from 72.5 to 74.2 (only her hind part at the edge), so her tilted head and the penguin between her paws are not seen. The route_check row tests (2.95, 0.8, -1.5); her head is at about (3.28, -1.84). Turn or move her about 0.5 m left.",
    "weight": "small"
   },
   {
-   "at": 72.7,
-   "what": "The second dog and the three penguins 'on the right' stand at 127 to 164% of the width from 71.7 to 74.4 and only fly by in the last swing; the rearing dog's body slides out on the left from 72.7 (-7 to -32%), so 'the dog wags' is not seen.",
+   "at": 72.6,
+   "what": "The rearing dog's mouth over his nose is now right (58% and 57% of the width), but her standing point is about 0.9 m from there and her tail end is at -11 to -45%, so the wag is not seen. Hind paws 0.3 m nearer the hatch would help both the stretch and the frame.",
    "weight": "small"
   },
   {
-   "at": 72.1,
-   "what": "Her mouth point (2.1, 1.45, -1.6) is 0.5 m beside and in front of his nose (2.42, 1.12, -1.98). For a straight drop she must lean over him, otherwise the sardine flies sideways.",
-   "weight": "small"
-  },
-  {
-   "at": 63.34,
-   "what": "The burglar starts walking at 63.34 ('burglar') in map.js, on the board he is frozen until 'just' (63.7) and walks at 64.0.",
-   "weight": "small"
-  },
-  {
-   "at": 74.4,
-   "what": "The first dog crouching on the ute's bed from 74.4 is on the board but beasts.js returns nothing for her after 50.1; she needs a path there so the last second runs into the leap.",
-   "weight": "small"
-  },
-  {
-   "at": 48.6,
-   "what": "'One heap in the middle' is at present two groups: dog at 25%, hens' spot at 75% of the width, and the hens are only inside from 48.4 to 49.0.",
+   "at": 47.4,
+   "what": "She already moves 2 to 3 m/s across the rock from 47.4; the board says the run starts at 47.65. The look on 'lonely' itself is not hurt.",
    "weight": "small"
   }
  ],
- "summary": "The number change, the sardine fall, the bark gap, the gate gap and the flowers are repaired. Not ready: the crossing fox, the bolting fox and the lonely dog are outside the frame on their own words, the girl cannot reach what she writes, and the board claims clean checks that are not clean. Sound judged by level measurement and word timings only, not by ear."
+ "summary": "The crossing fox, the bolting fox and the lonely dog are now in the picture on their words, both checks run clean, and burglar, hens, sardine drop and last second are repaired. One serious fault is left: by the map's own numbers the girl cannot reach the place of the shell (1.13 m) or the last digit (1.20 m). Judged by numbers from the film's camera and paths, no pictures exist yet; sound not heard."
 }

@@ -19,3 +19,8 @@
 - B12 girl: she kneels beside a drawing 1 m wide; number and shell are within 0.75 m of her; face and number in the picture together.
 - B10: route_check has no problems, paw_check 0.001 m.
 - Small: rearing dog leans over him; both dogs in the frame to the end; burglar walks at 63.92 in map.js and on the board; the last second on the ute has its own path; hens and dog are one heap.
+
+# Repairs after the plan gate, round 3 (not yet inspected: three rounds are used, the parent chat is asked)
+- B12: the girl kneels east of the drawing, Warrnambool at her knee. Printed by route_check.mjs: GIRL'S REACH shell 0.47 m; digits 0.79 0.65 0.55 0.48 m (farthest point of each); stick tip at most 0.78 m, at 56.0 s. Face, drawing and number stay in the picture together.
+- B3 40.4 s: the lens aims at the fox's mouth (route_check now follows the mouth). B3 19.2 s: board says she walks on "cross", as in beasts.js.
+- Third dog moved in front of the cage, her head tested; rearing dog 0.3 m nearer; the run starts at 47.8 on board and path.
