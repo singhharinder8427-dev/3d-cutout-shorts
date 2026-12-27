@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 1,
- "passed": false,
- "time": "2026-12-27 08:41 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 08:52 UTC",
  "subject": "scene.js",
- "subject_sha": "ec70e85e540f019dca7b029e58badd477d9671804b679677b09addf060f96827",
- "sources": "c92528f6e3ea7ed56295ac63a121e42d7d5d8080de79ed4cb20ee3ba3eb65e4b",
+ "subject_sha": "00c9e21059a87e8601d9ef8ea717aae4c3f41f98b7cadb09cbb05e92367e496c",
+ "sources": "be26ce8d980edb3042548b54907e0c139bc7e458716f1bbcced37361309b9e10",
  "items": {
   "P1": [
    "pass",
@@ -21,15 +21,15 @@
   ],
   "P4": [
    "fail",
-   "46.13 to 46.17 s: the whole row of penguins, two of them large in front, vanishes in one frame in a nearly still shot. 47.70 to 47.73: the dog's pose snaps."
+   "46.10-46.73 s, frame by frame from 46.50: the penguins now walk out over the lower and right edge, the last head leaves at about 46.70, nothing vanishes. 47.63-47.87: body pitch now turns over several frames. Three one-frame slips are left nearby, all small: head at 47.70, flank at 48.13, hen at 48.60."
   ],
   "P5": [
    "pass",
    "Grey to night 28.0-29.0, night to dawn 45.3-45.9, noon to night 61.2-62.0 and storm 64.6-65.2 all glide; lamp at 62.3 is a switch, on its word."
   ],
   "P6": [
-   "fail",
-   "47.73-47.80 s: the dog's front legs are gone inside the rock as she jumps off, chest resting on the stone. Burglar 63.9-64.6 and dogs 52.4-54.5 step properly."
+   "pass",
+   "47.60-48.10 s frame by frame: front paws lift at 47.63, tuck under the chest at 47.77-47.80 and reach forward from 47.83; hind paws push off the edge of the stone, no leg inside the rock; front paw lands on the sand at 48.00."
   ],
   "P7": [
    "pass",
@@ -44,8 +44,8 @@
    "Trapper 12.8, 13.2, 73.8, farmer 15.2 and 66.2, girl 56.6: line arms from the shoulder, round hands, in front of what they hold."
   ],
   "P10": [
-   "fail",
-   "24.57 s: the second sardine is already in his hand up at the top of the cage, one frame later the hand is down in the bucket. 57.47-57.50 s: stick stands alone with both the girl's hands in the air."
+   "pass",
+   "24.54 s the empty hand is at the bucket, 24.62 the fish shows there, 24.77 it is lifted in the hand; the arm comes down over 24.37-24.54. 57.43-57.57: the stick starts to tip in the same frame the hands leave it and falls without a stop."
   ],
   "P11": [
    "pass",
@@ -100,8 +100,8 @@
    "Trapper's mouth opens and closes 11.4-14.0 and 27.2-27.9; farmer's mouth stays shut at 14.4-14.9 while others are spoken of."
   ],
   "P24": [
-   "fail",
-   "5.5-6.6 s: the fox that should rise over the ridge licking its lips is a head about 1.5% of the picture high, and it stands there from 3.47; the last penguin crosses in 0.2 s and does not trip."
+   "pass",
+   "5.50 s nothing on the ridge, ears at 5.53, whole fox face by 5.63 and clear until 6.50, on 'save their lives'; still small but red on green and readable. The trip is not seen; the maker's answers list it as a change."
   ],
   "P25": [
    "pass",
@@ -135,54 +135,37 @@
  "faults": [
   {
    "id": "P4",
-   "at": 46.15,
-   "what": "All the penguins (about eight, two large in the foreground) vanish between 46.13 and 46.17 in a nearly still shot. birds.js line 57 switches the row off at W(149). onego did not list it. Let them walk out of the picture or into the burrows, or keep them until the lens has left them.",
-   "weight": "serious"
-  },
-  {
-   "id": "P6",
-   "at": 47.73,
-   "what": "The lonely dog jumps off the rock: from 47.70 to 47.73 her whole body snaps from upright to nose-down in one frame, and until 47.80 her front legs are inside the rock. She fills the picture. Blend the pitch over several frames and keep the paws on or above the stone.",
-   "weight": "serious"
-  },
-  {
-   "id": "P10",
-   "at": 24.57,
-   "what": "Second sardine appears in his hand at the top of the cage for one frame, then the arm jumps to the bucket. Show the fish only once the hand is in the bucket, and move the arm down over some frames.",
+   "at": 47.7,
+   "what": "One-frame turn of the dog's head: 47.67 looks towards us with the mouth nearly closed, 47.70 is in profile with mouth open and tail up. Left over from the snap; spread it over 4-5 frames.",
    "weight": "small"
   },
   {
-   "id": "P10",
-   "at": 57.47,
-   "what": "The girl's stick stands upright by itself for 2-3 frames with both her hands already up, then falls.",
+   "id": "P4",
+   "at": 48.13,
+   "what": "The dog's flank opens for one frame: a dark hole between hip and ribs, she looks cut in two. Older than the repair (the scene before the repair had it at 48.10 and 48.13) and missed in round 1.",
    "weight": "small"
   },
   {
-   "id": "P24",
-   "at": 5.8,
-   "what": "The fox on the ridge, the reason for 'save their lives', is too small to notice on a phone; the last penguin does not trip. Bring fox or lens closer, and let it rise on 'save' instead of standing there from 3.47.",
+   "id": "P4",
+   "at": 48.6,
+   "what": "The hen that lands on her back is not there at 48.57, hangs in the air before the dog's nose with legs down at 48.60 and is already on her back at 48.63. Older than the repair, missed in round 1. Give the hop 6-8 frames and let it start inside the picture.",
    "weight": "small"
   },
   {
-   "at": 66.2,
-   "what": "Storm water ends in a ruler-straight edge across the foreground between the dog's paws, 66.0-66.35, with a pale block with a square corner behind the dogs. The same straight cut in the foam strip at 1.7 and 16.2. Needs an irregular edge.",
-   "weight": "small"
-  },
-  {
-   "at": 51.2,
-   "what": "The two frightened penguins in the burrow are pushed into each other, with a flat seam down the middle; small on a phone they read as one odd white shape. Move them apart a little, turn them to each other.",
-   "weight": "small"
-  },
-  {
-   "at": 62.8,
-   "what": "Two glossy balls beside the cottage window hang on nothing, close to the burglar's sack. Add rope or net if they are fishing floats, or remove them.",
+   "at": 5.55,
+   "what": "A blurred penguin head, large at the bottom edge, crosses in about three frames (5.53-5.60) just as the fox rises, and pulls the eye off the fox.",
    "weight": "small"
   },
   {
    "at": 57.7,
-   "what": "The wave over the drawing is a flat white and pale blue pattern without thickness or shine, unlike the good water elsewhere.",
+   "what": "The wave's front now has a lip, light and shade, but behind it the water is still a flat white and pale blue blotch pattern, 57.64-57.90.",
+   "weight": "small"
+  },
+  {
+   "at": 66.2,
+   "what": "Water edge is curved now, no ruler line. The pale foam patch behind the dogs has a ragged side but still reads as a light block, 65.8-66.5.",
    "weight": "small"
   }
  ],
- "summary": "Strong, cold, detailed picture with a lively camera, but a row of penguins vanishes in one frame at 46.15 s and the hero dog's jump at 47.73 s snaps with her front legs inside the rock; both sit in the same emotional line. Judged from stills (every 0.1 s, single frames at ten places) without motion blur or sound; the beat QA was read from the maker's report, not re-run."
+ "summary": "Both serious faults are gone: the penguins walk out of the picture and the dog's leap no longer snaps her body or puts her legs in the rock; the smaller repairs (fish, stick, fox, burrow pair, floats, foam edges at 1.7 and 16.2) hold too, with six small things left, two of them older faults that round 1 missed. Judged from stills of the repaired seconds only, without motion blur or sound."
 }

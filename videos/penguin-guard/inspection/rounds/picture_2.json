@@ -1,0 +1,171 @@
+{
+ "gate": "picture",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 08:52 UTC",
+ "subject": "scene.js",
+ "subject_sha": "00c9e21059a87e8601d9ef8ea717aae4c3f41f98b7cadb09cbb05e92367e496c",
+ "sources": "be26ce8d980edb3042548b54907e0c139bc7e458716f1bbcced37361309b9e10",
+ "items": {
+  "P1": [
+   "pass",
+   "qa.mjs camera re-run by me: all PASS inside calm.json. Beat QA not re-run (my --step call measured nothing); qa_report.md and onego give all 18 beats as passing."
+  ],
+  "P2": [
+   "pass",
+   "Every 0.1 s frame drawn, 0.0-75.1: long sweeps, no shake; measured tremble 0.37 deg, jolt 81, 3.1 stops per 10 s."
+  ],
+  "P3": [
+   "pass",
+   "Full-size frames at 32.4, 43.4, 60.4, 62.8, 73.8: subjects sharp. These are stills without motion blur, so smear in the fast pans is still to be checked on the film."
+  ],
+  "P4": [
+   "fail",
+   "46.10-46.73 s, frame by frame from 46.50: the penguins now walk out over the lower and right edge, the last head leaves at about 46.70, nothing vanishes. 47.63-47.87: body pitch now turns over several frames. Three one-frame slips are left nearby, all small: head at 47.70, flank at 48.13, hen at 48.60."
+  ],
+  "P5": [
+   "pass",
+   "Grey to night 28.0-29.0, night to dawn 45.3-45.9, noon to night 61.2-62.0 and storm 64.6-65.2 all glide; lamp at 62.3 is a switch, on its word."
+  ],
+  "P6": [
+   "pass",
+   "47.60-48.10 s frame by frame: front paws lift at 47.63, tuck under the chest at 47.77-47.80 and reach forward from 47.83; hind paws push off the edge of the stone, no leg inside the rock; front paw lands on the sand at 48.00."
+  ],
+  "P7": [
+   "pass",
+   "4.8-5.2 s penguins turn their blue backs as they flee; fox 41.0-42.0 turns, then runs away from us; burglar walks side-on."
+  ],
+  "P8": [
+   "pass",
+   "Dog from the side 1.7, front 39.2, legs apart; fox front 33.4 and side 34.2; two dogs 54.2: four separate legs each, fur and faces good. Wet foxes at 67.2 look smooth but read as wet."
+  ],
+  "P9": [
+   "pass",
+   "Trapper 12.8, 13.2, 73.8, farmer 15.2 and 66.2, girl 56.6: line arms from the shoulder, round hands, in front of what they hold."
+  ],
+  "P10": [
+   "pass",
+   "24.54 s the empty hand is at the bucket, 24.62 the fish shows there, 24.77 it is lifted in the hand; the arm comes down over 24.37-24.54. 57.43-57.57: the stick starts to tip in the same frame the hands leave it and falls without a stop."
+  ],
+  "P11": [
+   "pass",
+   "Only the girl kneels, 55.4-57.4 s: knees bent on the sand, not sunk; nobody sits on a seat."
+  ],
+  "P12": [
+   "pass",
+   "Nobody lies or falls; trapper in the cage 69.2-71.0 and girl from above 56.0 keep their volume."
+  ],
+  "P13": [
+   "pass",
+   "Trapper smug 1.0, shocked 8.6, agony 10.6, outraged 13.8, crying 73.8; farmer deadpan 14.8, shouting 66.2; mayor 52.6 cheering; burglar caught 62.8. Bars cross his face only while entering, 69.0-69.3."
+  ],
+  "P14": [
+   "pass",
+   "Shadows start at the feet and fall right and back at 11.4, 14.8, 57.0; burglar's falls away from the lamp 62.8; soft, not black."
+  ],
+  "P15": [
+   "pass",
+   "Bucket 9.1, 9.3, 9.6; splash 16.3, 16.5, 17.2 with rings; bark breath 39.4, 39.6, 39.7; wave 57.5, 57.7, 58.2 leaves sand with 2016."
+  ],
+  "P16": [
+   "pass",
+   "0.1 s frames through every trip: lens stays clear of cage 25.1-25.3, ute 61.6-61.9, dog 74.4-74.7; nothing fills it."
+  ],
+  "P17": [
+   "pass",
+   "FOX TRAP whole and still 69.4-71.0; 2006 at 57.4; 2016 at rest 58.2-58.7, readable. The newspaper is only glimpsed."
+  ],
+  "P18": [
+   "pass",
+   "Behind the girl 57.7, the fox 32.4 and the trapper 73.8: cage, ute, shore; no empty coat or stray figure."
+  ],
+  "P19": [
+   "pass",
+   "Fastest camera turn 145 deg/s; fox spin 40.8-41.2 is about 180 degrees in 0.3-0.4 s, read from 0.2 s frames, not over the limit by eye."
+  ],
+  "P20": [
+   "pass",
+   "Dog is the boulder 35.2 but stands on her word 37.4; gate falls after someone at 70.93; 2016 only after the wave. Small fox head early, see also."
+  ],
+  "P21": [
+   "pass",
+   "Water-only frames 2.0-2.2, 7.0-7.2 and 66.6 are each under 0.4 s with rocks and reflections."
+  ],
+  "P22": [
+   "pass",
+   "Rippled sand, pebbles, weed, clouds, flowers and tussock 4.0, rusty ute 61.8, shingles 62.8, 200 penguins 60.4: level of the best films."
+  ],
+  "P23": [
+   "pass",
+   "Trapper's mouth opens and closes 11.4-14.0 and 27.2-27.9; farmer's mouth stays shut at 14.4-14.9 while others are spoken of."
+  ],
+  "P24": [
+   "pass",
+   "5.50 s nothing on the ridge, ears at 5.53, whole fox face by 5.63 and clear until 6.50, on 'save their lives'; still small but red on green and readable. The trip is not seen; the maker's answers list it as a change."
+  ],
+  "P25": [
+   "pass",
+   "Last word ends 73.90, face held to about 74.3, then pan to the ute; 75.13 meets 0.00 in the loop sheet."
+  ],
+  "P26": [
+   "pass",
+   "Mayor's chest 52.6, farmer, trapper, ute and sign: no cross, logo or real badge."
+  ],
+  "EN-P1": [
+   "pass",
+   "Trapper pale olive, farmer and mayor rosy, girl warmer, burglar grey-white at 1.0, 15.2, 52.6, 57.7, 62.8: all light and different."
+  ],
+  "EN-P2": [
+   "pass",
+   "Angry faces at 12.0, 13.4 and 66.2 have plain black eyes, no red glow."
+  ],
+  "EN-P3": [
+   "pass",
+   "All camera numbers inside the limits: height 2.8 of 3, tilt 4.1 of 7, jolt 81 of 420."
+  ],
+  "EN-P4": [
+   "pass",
+   "pace.py re-run, passes: 3.0 m/s, 13.9 deg/s, 29.6 moves a minute. Slowest to the eye is 35.4-37.0 on the lying dog, a wait before she stands."
+  ],
+  "EN-P5": [
+   "pass",
+   "cool.py re-run, balance -15.8; 0.0-3.0 s is steel blue and teal. Warmest measured 21.51 (green tussock); warmest to the eye 62.4-64.6, the lamp the line is about."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P4",
+   "at": 47.7,
+   "what": "One-frame turn of the dog's head: 47.67 looks towards us with the mouth nearly closed, 47.70 is in profile with mouth open and tail up. Left over from the snap; spread it over 4-5 frames.",
+   "weight": "small"
+  },
+  {
+   "id": "P4",
+   "at": 48.13,
+   "what": "The dog's flank opens for one frame: a dark hole between hip and ribs, she looks cut in two. Older than the repair (the scene before the repair had it at 48.10 and 48.13) and missed in round 1.",
+   "weight": "small"
+  },
+  {
+   "id": "P4",
+   "at": 48.6,
+   "what": "The hen that lands on her back is not there at 48.57, hangs in the air before the dog's nose with legs down at 48.60 and is already on her back at 48.63. Older than the repair, missed in round 1. Give the hop 6-8 frames and let it start inside the picture.",
+   "weight": "small"
+  },
+  {
+   "at": 5.55,
+   "what": "A blurred penguin head, large at the bottom edge, crosses in about three frames (5.53-5.60) just as the fox rises, and pulls the eye off the fox.",
+   "weight": "small"
+  },
+  {
+   "at": 57.7,
+   "what": "The wave's front now has a lip, light and shade, but behind it the water is still a flat white and pale blue blotch pattern, 57.64-57.90.",
+   "weight": "small"
+  },
+  {
+   "at": 66.2,
+   "what": "Water edge is curved now, no ruler line. The pale foam patch behind the dogs has a ragged side but still reads as a light block, 65.8-66.5.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Both serious faults are gone: the penguins walk out of the picture and the dog's leap no longer snaps her body or puts her legs in the rock; the smaller repairs (fish, stick, fox, burrow pair, floats, foam edges at 1.7 and 16.2) hold too, with six small things left, two of them older faults that round 1 missed. Judged from stills of the repaired seconds only, without motion blur or sound."
+}

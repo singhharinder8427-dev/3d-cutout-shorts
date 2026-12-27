@@ -40,3 +40,6 @@ Right as they are:
 - 24.57 and 57.47 (P10): the hand is in the bucket before the fish shows; the stick falls as she lets go.
 - 5.8 (P24): the fox starts below the grass, rises on "save" and stands closer to a closer lens. The last penguin's trip is hidden by the grass; written in BUILD.md as a difference.
 - 66.2, 1.7, 16.2: coast and bar have an uneven edge; breakers fade out before the land. 51.2: the two stand side by side. 62.8: floats hang on cords. 57.7: the wave has a raised lip, light and shade.
+
+# After the picture gate passed (round 2): small points repaired before the render
+- 47.70: the head turns over half a second. 48.13: a hind paw in the air no longer rises beside the hip (all legs share the repair; every pose looked at again). 48.60: the hen's hop takes 12 frames. 5.55: the lens is higher, so the last penguin crosses in full. 57.7, 66.2: more colour in the wave, less foam behind the dogs.
