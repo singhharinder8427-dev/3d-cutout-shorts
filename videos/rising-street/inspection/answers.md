@@ -26,3 +26,4 @@ New LOOKs: 1.57 and 1.80 the backs taken away on purpose while a head covers the
 
 ## After the picture gate (small repairs; the final inspection answers P2, P3, P4, P9, P10, P13, P16 too)
 Goatee light brown instead of black, so it no longer reads as a second mouth. Nobody behind the day flags. The blonde lady kneels less, so her hem no longer hangs under the sidewalk (42-54 s rendered again). Left: 66.9-67.2 s, his line legs lie in front of his boots for 8 frames while he climbs out; 66.7 s the caption crosses his hat for 4 frames.
+Looked at: 45.77 the shop front's edge passes the lens; 53.7 is the planned hush after the false whistle, in which it fails (its own sound fills it).
