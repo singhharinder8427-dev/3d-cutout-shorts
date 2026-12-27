@@ -48,3 +48,6 @@ Right as they are:
 - P3, P5, P8: every flagged frame is inside a fast pan (cage, sardine, dog or ute coming into the picture; calm sea and sky read as "soft"), the lamp switching on (62.27) or the bark's camera turn (39.63). Nothing pops.
 - S4: the one pause of 0.55 s at 39.30 is on the storyboard: the bark sits alone in it.
 - Speech recognition on the full mix: 239 of 239 words, one heard differently ("here" as "yeah").
+
+# After the final gate (passed): left open
+- Correction: at 55.87 to 56.0 and 56.47 to 56.63 the stick does slide from one hand to the other without a hand on it. My earlier answer was wrong. Left as it is, with the other small points in inspection/final.json.

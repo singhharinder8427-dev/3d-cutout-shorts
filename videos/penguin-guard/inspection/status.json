@@ -49,9 +49,14 @@
    "2026-12-27 09:34 UTC",
    "sound",
    "film and sound ready; final gate next"
+  ],
+  [
+   "2026-12-27 09:42 UTC",
+   "done",
+   "75 s, 65 MB; final gate passed, 9 small points open"
   ]
  ],
- "stage": "sound",
- "note": "film and sound ready; final gate next",
- "time": "2026-12-27 09:34 UTC"
+ "stage": "done",
+ "note": "75 s, 65 MB; final gate passed, 9 small points open",
+ "time": "2026-12-27 09:42 UTC"
 }
