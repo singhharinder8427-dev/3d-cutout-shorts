@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# One channel at a time, no film files (Standing Order 32). Switched on by npm install and inspector/setup.sh.
+exec python3 "$(git rev-parse --show-toplevel)/tools/channels.py" commit

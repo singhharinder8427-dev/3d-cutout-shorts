@@ -21,6 +21,10 @@ is making. After every Short, update its channel's `STATUS.md` and push it.
 2. `SKILL.md`: the step-by-step workflow and its STOP points.
 3. `DIRECTOR_NOTES.md` and `RENDER_PREFERENCES.md`: approved looks, feedback from past Shorts, what to push next.
 
+## Hard rule: Hindi and English never mix, only code goes to GitHub (Standing Order 32)
+Two channels, two sets of films, two sets of instructions. Never read, apply or save one channel's in the other; one commit touches one channel. Finished film files (mp4 and the like) are never committed, only the code.
+`git config core.hooksPath tools/hooks` switches the lock on (`npm install` does it too); `python3 tools/channels.py all` must say "separate" before a push to `main`.
+
 ## Save every change here
 The repository is the single source of truth. **While a Short is being made, commit and push to
 your own branch only, and do not pull `main`** (Standing Order 30); its feedback and instructions stay in its own folder. When the user calls

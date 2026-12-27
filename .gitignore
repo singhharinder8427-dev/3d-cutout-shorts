@@ -3,3 +3,8 @@ node_modules/
 videos/*/out/
 *.raw
 __pycache__/
+# finished films never go to GitHub, only their code (user, 27 Dec 2026)
+*.mp4
+*.mov
+*.webm
+*.mkv

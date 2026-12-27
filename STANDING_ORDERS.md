@@ -268,3 +268,11 @@ Approved in the user's words: "All five videos are finished, push them to main A
 - **In place of the user's stops:** four gates, each judged by an Inspector that did not make the film. No gate, no next step.
 - **No draft render, one go (user, 27 Dec 2026):** "From now on we need to implement this new plan. Save it for the QA checker. We don't need to draft render anything." A strict storyboard, the one-go check (`inspector/onego.mjs`), one full inspection, one full render; later repairs render only the parts they touch. This replaces the draft-first habit for this engine's films.
 - Every other rule here stands, and so does every rule of the video's own channel. Films made the normal way keep all their stops.
+
+## 32. Hindi and English never mix, and only code goes to GitHub: hard rule with a lock (user, 27 Dec 2026)
+"I don't want the finished video files to be on GitHub, just their codes. So for future, we can see them and reuse the codes." And: "keep the Hindi videos separately and English videos separately, and their instructions also separately. Don't mix match anything. Just hard code this rule. Never do this."
+- **Films:** a Hindi film's folder holds `lang.txt` with `hi`; every other film is English. `python3 tools/channels.py list` shows both sides. One film, one channel, for ever.
+- **Instructions:** English in `channels/english/`, `inspector/english.md`, `inspector/calm/english.json`, `inspector/MEASURED-english.md`; Hindi in the files of the same names for Hindi, `guide/hindi.md` and `guide/horror*.md`. Read, apply and write only the side of the film you are making. A batch is all one language.
+- **Reusing code:** start from finished films of the same channel. What both may use is the shared engine: `kit/`, `tools/`, the shared pages of `guide/` and `inspector/`.
+- **Every finished film is saved on `main` as code:** script, voice, storyboard, scene files, sound lists, `publish.md`, inspections. Never the film file; the user gets that in the chat.
+- **The lock:** `tools/channels.py` runs before every commit (`tools/hooks/`, switched on by `npm install` and `inspector/setup.sh`). It stops a commit that touches both channels and any new film file. Never go round it (`--no-verify`, `git add -f`); make two commits. Before a push to `main`: `python3 tools/channels.py all`.

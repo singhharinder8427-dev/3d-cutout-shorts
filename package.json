@@ -6,7 +6,8 @@
   "description": "Animated story Shorts: flat card characters in a code-built 3D world, rendered with three.js to a 1080x1920 mp4.",
   "scripts": {
     "setup": "node tools/setup.mjs",
-    "render": "node tools/render.mjs"
+    "render": "node tools/render.mjs",
+    "prepare": "git config core.hooksPath tools/hooks || true"
   },
   "dependencies": {
     "three": "0.187.0",

@@ -47,6 +47,7 @@ If you cannot list them, you have not read the files: go back to step 1.
 The choice also answers "Hindi or English?" (Standing Order 14).
 
 ## 4. The latest rules for both channels (newest first; full text in `STANDING_ORDERS.md`)
+- **32 (27 Dec 2026): Hindi and English never mix, and only code goes to GitHub.** Films and instructions stay on their own side; `tools/channels.py` stops a commit that breaks this.
 - **30 (26 Dec 2026): one chat, one video.** Running chats never read each other; progress and new instructions stay with the video until it is finished.
 - **29 (26 Dec 2026): two channels, two sets of instructions.** Hindi ones in `channels/hindi/`, English ones in `channels/english/`. Never mix them.
 - **28 (26 Dec 2026): the loud thing on screen must be heard.** A machine's arrival and its wind are sound events: heard first, swelling, loudest over the lens. Passing audio numbers do not prove it.

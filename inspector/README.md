@@ -22,7 +22,8 @@ INSPECTOR      a fresh pair of eyes at every [gate]: did not make the film, know
 | `onego.mjs` | the one-go check that replaced the draft render: every frame traced without drawing (`kit/trace.js`), all numbers, one set of small pictures |
 | `film_check.py` | measures the finished video file (picture and sound) and makes the sheets to look at |
 | `engine.py` | topics to chats, voices to films, and the gates: no verdict on this exact file, no next step |
-| `MEASURED.md` | the numbers of every finished film |
+| `MEASURED-english.md`, `MEASURED-hindi.md` | the numbers of every finished film, each channel apart |
+| `MEASURED.md` | what the tests themselves can and cannot see |
 
 ## How to use it
 Start any new chat on this repository and say, for example: **"Inspector Engine: 5 English ideas."**
