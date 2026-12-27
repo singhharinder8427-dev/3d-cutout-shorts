@@ -36,3 +36,4 @@ Boss holds the cloth with his own two hands; the boy's hood arm is short and in 
 - 71.05 to 72.9 s: the two stand nearer together; the planted mop is in her left fist, tips across her chest into her right one, slides out to him and turns down in his.
 - 39.03 s: the keeper is there from 38.75 s, outside the picture. 2.1-2.6 s: her face stays above the caption for longer. 52.35 s: the scanner line stops under the roof. 19.6 s: no snow flake at racer 12's nose.
 - Left: the snow on the bridge melts quickly at 29.35 s (summer in fast time).
+- Result on the new film file: film_check has 0 FAIL; P6 is 1.28 px (limit 1.3). The older P6 notes above are about the first render.
