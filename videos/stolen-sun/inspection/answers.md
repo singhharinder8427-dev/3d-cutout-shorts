@@ -23,3 +23,8 @@ What the report may still list:
 - P6, 69.4: the three hang higher on the ladder and nobody goes below the ground.
 - P24 and small, 35.4: the artist pokes out of the cloud and fans it with his cloth. The billows are denser at the rim.
 - Small: a first dab stays on his nose at "sunscreen" and the big blob lands on "nose"; the captain keeps howling; the roll leaves past his ear; the ten rays are streaks; he hops up and drops into the seat, right in the chair; the flag goes back behind the coat.
+
+# The finished film: the LOOK lines of the film check
+- One-frame and appear/vanish seconds (14.4, 28.5, 28.7, 29.1, 37.1, 38.4, 44.2, 61.6, 63.9, 64.4, 64.7, 66.5, 68.9): fast moves of the lens, or the paper roll flying past it. Nothing is switched on or off.
+- 42.0 s "trembles": the cable car jerks. 14.3 and 44.7 s "soft": plain snow during a fast climb, and fog.
+- 52.6 s, 0.64 s without voice: the cheer (see approved.md).
