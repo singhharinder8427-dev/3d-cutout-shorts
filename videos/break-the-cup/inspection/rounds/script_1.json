@@ -1,0 +1,121 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": true,
+ "time": "2026-12-27 06:34 UTC",
+ "subject": "script.txt",
+ "subject_sha": "42608050df19f6c62a1a66ab74d99dc2e2050a896f74476bf89096d4b96438ae",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "No line states a real-world fact: all 15 are story. sources.md says none needed, so there were no sources to open."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check --max 70: 12 pass, 2 warn (line 1 is 5.9 s, count of 'you'), 0 fail; --max 70 is listed in approved.md."
+  ],
+  "S3": [
+   "pass",
+   "Each of the 15 lines has a thing to draw: cup into bag, full cup on shelf, bed in the dark, wet rim, pens in a row, steam, shards, glass, run to the stall. The uncle in line 5 is only a thought but has a ceiling to look at."
+  ],
+  "S4": [
+   "pass",
+   "Read line by line: seller speaks in 1 and is there again in 3, 14, 15; uncle is brought in as a guess; the glass comes in line 12 before it sounds in 13. Weak spots are lines 2 and 14 (see faults), neither breaks the chain."
+  ],
+  "S5": [
+   "pass",
+   "Compared with the nine Hindi scripts present; no other script has a cup, slurp or tea seller. Nearest: Two Knocks line 10 also moves the sound to right beside you, and House Is Full also ends on the man repeating his warning; object and rule differ, and the user picked this twist."
+  ],
+  "S6": [
+   "pass",
+   "Nobody is named and nobody dies; the tea seller in lines 1, 3, 14 and 15 is invented."
+  ],
+  "S7": [
+   "pass",
+   "Line 15 ends 'इसीलिए सबसे कहता हूँ,' and line 1 opens with exactly what he tells everyone. No subscribe line."
+  ],
+  "HI-S1": [
+   "pass",
+   "All Devanagari; no bookish word in 15 lines. बैग, पेन, लाइन, स्टेशन are English words people use; साबुत is the least common word and is still ordinary."
+  ],
+  "HI-S2": [
+   "pass",
+   "Said all 15 aloud in my head: they sound spoken. Line 2 is the only one that needs a second hearing, because the thought starts without 'you think' (small fault under S4)."
+  ],
+  "HI-S3": [
+   "pass",
+   "'Break the Cup': three words, one picture, says the rule and not the glass. No units in the script."
+  ],
+  "HI-S4": [
+   "pass",
+   "No line claims it happened and none says it is made up."
+  ],
+  "HI-S5": [
+   "fail",
+   "logic.md has all 15 rows with place, people, belief and reason to stay. Row 7 is not quite sensible: sun and dew cancel each other, and dew would not wet only the rim of a cup indoors in a foggy winter."
+  ],
+  "HI-S6": [
+   "pass",
+   "The full cup on his shelf is in line 2, ordinary at a tea stall, and turns only at 'मैंने भी नहीं तोड़ा था' in line 15. It gives you no reason to act sooner."
+  ],
+  "HI-S7": [
+   "pass",
+   "'तुम' takes the cup in line 1 and the odd rule is spoken in about 2.5 s; slurp in line 4 at about 13 to 14.5 s; twist line 13 at 74% by the tool, one point under the range. No YOU label asked for."
+  ],
+  "HI-S8": [
+   "pass",
+   "No death in the family or anywhere else, no blood; the broken thing is a cup."
+  ],
+  "HI-S9": [
+   "pass",
+   "Tool: about 64 s and 346 syllables at 5.4 a second, under 70 but at the top of the range. Whole story in one film, no part 2, and line 15 is a complete thought that runs into line 1."
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series part: single film, no follow line."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S5",
+   "at": 25,
+   "weight": "small",
+   "what": "Line 7: 'warm from the sun, wet from the dew' contradicts itself (sun dries dew), and dew does not wet only the rim of a cup inside a window. The viewer may see through the excuse. One cause that explains both would hold better."
+  },
+  {
+   "id": "S4",
+   "at": 7,
+   "weight": "small",
+   "what": "Line 2: 'he has kept a whole cup too, full of tea' is a weak excuse, since every unused cup at a tea stall is whole and a full one is simply tea. The clue only works if we hear or see that this one is old and kept, not for sale; in the picture it must stand apart from the stacks of new cups."
+  },
+  {
+   "id": "HI-S9",
+   "at": 61,
+   "weight": "small",
+   "what": "About 346 syllables, over the 340 guide: 63 to 66.5 s at 5.5 to 5.2 a second, before any room for the two slurps. A slightly slow take passes 67 s. Line 14 is the longest and the place to trim."
+  },
+  {
+   "id": "HI-S7",
+   "at": 13.7,
+   "weight": "small",
+   "what": "No slack in the timing: the first slurp comes at about 13 to 14.5 s against a limit of 15, and the twist sits at 74% (aim 75 to 85). Trimming after line 13 moves the twist later; adding words in lines 1 to 3 would break the first."
+  },
+  {
+   "at": 53,
+   "weight": "small",
+   "what": "Line 14 says 'station' for the first time. Line 1 never says where the stall is, so the first picture must show a railway platform clearly."
+  },
+  {
+   "at": 61,
+   "weight": "small",
+   "what": "The end threat is soft: the seller did the same thing and is alive and selling tea, so 'it is after you now' has no visible cost. His face and the level dropping in his cup must carry the fear."
+  },
+  {
+   "at": 45,
+   "weight": "small",
+   "what": "Line 12: seconds after the steaming cup you lie down 'चैन से'. Believable only if the picture shows the relief after the smash; otherwise too calm."
+  }
+ ],
+ "summary": "The chain from cup to glass is clear, the rule is spoken plainly at the end and the last line runs cleanly into the first; nothing here would make the user stop. The weak points are the sun-and-dew excuse, the 'whole cup' clue in line 2 and a length with no slack. Judged from the text and estimated syllable timing only; no voice take exists yet."
+}

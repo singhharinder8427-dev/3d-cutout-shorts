@@ -1,0 +1,120 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 06:36 UTC",
+ "subject": "script.txt",
+ "subject_sha": "f9a0bb80e86c8b8bafd6c5892501b89970b114146b92ab13516ea3b512b9ed79",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "No line of the 15 states a real-world fact as true; sources.md says none needed, so there were no sources to open."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check with --max 70: no FAIL. Warnings only: line 1 lasts 5.9 s, and the count of 'तुम'. The --max 70 is written in approved.md (rule H4)."
+  ],
+  "S3": [
+   "pass",
+   "Every line has a thing to draw: cup into bag, old full cup on shelf, dark bed, ceiling (uncle), wet rim, kitchen steam at the window, pens in a cup, pens in a row, shards, glass, stall at night."
+  ],
+  "S4": [
+   "pass",
+   "Read lines 1 to 15 in order: the seller is there from line 1, the uncle and the kitchen come in as your guesses, the glass is used in line 12 before it sounds in 13. Only the jump from stall to room at line 4 is unspoken (small, under also)."
+  ],
+  "S5": [
+   "pass",
+   "Compared with the nine other Hindi scripts in videos/ and searched all scripts for cup, tea, sip, कुल्हड़, सुड़: only Ice trucker sips tea, as a calm-driver joke. Line 13 (sound now right beside you) is close to Two Knocks line 11, and the closing warning to House Is Full; the object and rule differ and the user picked this twist. Sister films' scripts are not in this checkout, so not compared."
+  ],
+  "S6": [
+   "pass",
+   "The tea seller and the uncle are unnamed and invented; nobody dies in any line."
+  ],
+  "S7": [
+   "pass",
+   "Line 15 ends 'इसीलिए सबसे कहता हूँ,' and line 1 opens with the very words he says to everyone. No subscribe line."
+  ],
+  "HI-S1": [
+   "pass",
+   "All 15 lines in Devanagari with everyday words; बैग, पेन, लाइन, स्टेशन are words people use. No bookish word found."
+  ],
+  "HI-S2": [
+   "pass",
+   "Read all 15 as speech: they sound told to a friend. Line 2 is clear now with 'पुराना कुल्हड़ संभालकर रखा है'. Line 14's first join is a little bare without 'तो' (small, under also)."
+  ],
+  "HI-S3": [
+   "pass",
+   "'Break the Cup': three English words, one picture, gives the rule and not the glass. No units or numbers to convert."
+  ],
+  "HI-S4": [
+   "pass",
+   "No line in 1 to 15 claims it really happened and none says it is invented."
+  ],
+  "HI-S5": [
+   "pass",
+   "logic.md has 15 rows with time, place, people, belief and reason to stay. The steam in line 7 explains both warm and wet, and moving the cup to the table in line 8 makes night two a fair test. Row 7's 'every morning' does not fit a tenant who has just moved in (small, under faults)."
+  ],
+  "HI-S6": [
+   "pass",
+   "The old full cup is in line 2, reads as the seller's own tea, and turns only at 'मैंने भी नहीं तोड़ा था' in line 15. It gives no reason to act sooner. That it is the only odd thing on the stall must be kept in the picture."
+  ],
+  "HI-S7": [
+   "pass",
+   "The odd order is the first thing heard and 'तुम' breaks it within line 1; line 4 starts at about 14.3 s at 5.4 syllables a second; twist line 13 at 48.0 of 63.7 s, 75%. No YOU label asked for."
+  ],
+  "HI-S8": [
+   "pass",
+   "No death, family loss or blood in any line; the only thing broken is the cup in line 11."
+  ],
+  "HI-S9": [
+   "pass",
+   "Counted 344 syllables: 63.7 s at 5.4 a second, 66.2 s at 5.2. Under 70 and inside 55 to 65 at the planned pace, but 4 over the 340 guide (small, under faults). Whole story, no part 2, and line 15 is a whole thought that runs into line 1."
+  ],
+  "HI-S10": [
+   "na",
+   "Single film, not a series part; no follow line in the script."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S9",
+   "at": 63.7,
+   "weight": "small",
+   "what": "344 syllables, still about 4 over the guide; the round 1 trims were used up by the longer line 2. 62.5 to 66.2 s at 5.5 to 5.2 syllables a second, before any extra room for the two slurps. The take must be fast."
+  },
+  {
+   "id": "HI-S7",
+   "at": 14.3,
+   "weight": "small",
+   "what": "First slurp starts at about 14.3 s against a limit of 15: at 5.2 syllables a second it starts at 14.9 s. No room for a pause in lines 1 to 3, or start the slurp sound under the end of line 3."
+  },
+  {
+   "id": "HI-S5",
+   "at": 24.3,
+   "weight": "small",
+   "what": "logic.md row 7 says you see the kitchen pipe steaming 'every morning', but you have just taken the room and this is the first morning after line 1. The script line is fine; the picture must show the pipe steaming right then."
+  },
+  {
+   "at": 14.3,
+   "weight": "small",
+   "what": "Line 4 jumps from the platform to your room without a word saying so, and the cup's place (window) is told only in line 7. The picture must show you at home and the cup in the window before or during the first slurp."
+  },
+  {
+   "at": 51.9,
+   "weight": "small",
+   "what": "Line 14: 'स्टेशन भागते हो, चायवाला कहता है' lost its 'तो' in the trim and now sounds like two notes side by side. 'भागते हो, तो चायवाला कहता है' is how one would say it, for one syllable."
+  },
+  {
+   "at": 44.3,
+   "weight": "small",
+   "what": "Line 12: right after a steaming cup and pens laid in a row you drink and lie down. It holds only if the relief is really acted (listen, long breath), as logic.md plans; the line itself does not say you think it is over."
+  },
+  {
+   "at": 58.5,
+   "weight": "small",
+   "what": "The seller made the same mistake and still sells tea, so 'अब वो तुम्हारे पीछे है' has no spoken cost. His face, the falling level in his cup and something behind you must carry the last fear."
+  }
+ ],
+ "summary": "Round 2 of the script: the steam excuse and the old kept cup close the two weak points of round 1, the rule is said plainly in line 14, and the last line runs into the first. Only small points remain, mostly timing without slack and things the picture must show. Judged from text and syllable counts only; there is no voice take and nothing was heard."
+}
