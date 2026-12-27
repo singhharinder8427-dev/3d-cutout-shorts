@@ -133,4 +133,4 @@ Only for English videos. Never apply these to a Hindi one. Moved here from `DIRE
 - **The user, on the full version with sound effects:** "Perfect".
 - **On the first draft:** "it is not good too much jitter and shakes moreover abnormal blurs fix this first". Causes and fixes in `videos/elephant-fence/BUILD.md`: shakes added on purpose, about 130 small camera moves, focus that jumped, people vibrating faster than 30 frames a second can show, ground that flashed for single frames. Every older check had passed.
 - **On the picture board:** elephant legs "looking odd and crossed". On the voice: pauses like the Frozen fruit Short (about 0.2 s).
-- Which of these become rules for the channel: asked, not answered yet.
+- **Rules from this video: none** (user, 27 Dec 2026: "Keep none", asked about calm camera, everything in focus, realistic animals, 0.2 s pauses, no motion blur). These are notes about this film only; do not apply them as rules.
