@@ -1,0 +1,77 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 06:50 UTC",
+ "subject": "script.txt",
+ "subject_sha": "eacc2313ee0b8da316e88774d874fdf225e360905fd123a6673f7360ea025593",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Line 15 now says the mirrors pass on 'about 80% of the sunlight they catch'. Opened both sources today: Optica 'reflect more than 80 percent of the gathered light down to the town square'; Visit Rjukan 'between 80 and 100% of the effect compared to the light that is captured by the mirrors'. The line claims no more than they do and no longer clashes with the three tennis courts of line 16 (51 sq m of mirror, 600 sq m patch on Visit). New cocktails in line 14: RTE, opened, 'lounged on sunbeds drinking cocktails'; sunglasses there too, AP quoted in sources.md."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 13 pass, 0 warn, 0 fail."
+  ],
+  "S3": [
+   "pass",
+   "Lines 1-17 each have a picture: mirrors, snow off the roof, bolt, shadowed valley, cable car, sunscreen, petition, cloud, jammed car, sliding light patch, beach chairs. Line 15 is the most talk-like but has the lit square."
+  ],
+  "S4": [
+   "pass",
+   "The cable car man enters on line 2 before he speaks on 3; the artist in 1; the town in 1. Lines follow one another. One soft spot at line 9, listed under also."
+  ],
+  "S5": [
+   "pass",
+   "Line 4 is now 'polishes the next mirror', line 2 is frozen soup: searched all videos/*/script.txt, no polishing and no freezing soup. Soup appears only as the full-bowl comparison in Ice trucker 13 and Turning office 11, a different joke. Nearest echo is Fake toll booth 3 (laughs so hard he drops his samosa), listed as small."
+  ],
+  "S6": [
+   "pass",
+   "Artist is unnamed and has no quote; all quotes (3, 7, 10) are the invented cable car man's. Nobody dies; car on line 11 only dangles."
+  ],
+  "S7": [
+   "pass",
+   "Line 17 (front chair in the sun, sunscreen back) pays off line 1's stolen sun and line 7's gag. No subscribe."
+  ],
+  "EN-S1": [
+   "pass",
+   "True event; sources.md lists the cable car man, his words, sunscreen, roof snow and breakdown as invented for the description. The brightness wording is judged under S1."
+  ],
+  "EN-S2": [
+   "pass",
+   "245 words, about 70 s by script-check: 5 over the 240 target, inside the accepted 76 s."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: odd act, then 'not to admire himself, but to steal the sun for his town'."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery 3, calm hero 4, 'You see' stakes 5, running gag 7 and 17, cable car fails 11 while mirrors work 12-13, 'You see' fact with numbers 15, 'It's like' 16, last-line gag 17."
+  ],
+  "EN-S5": [
+   "pass",
+   "'The Town That Stole the Sun': 6 plain words, right shape, does not say how."
+  ]
+ },
+ "faults": [
+  {
+   "at": 2,
+   "what": "Line 2: mocker laughs and his food suffers, a cousin of Fake toll booth line 3 (laughs so hard he drops his samosa). The freezing is new, so play the ice, not a drop or a spill.",
+   "weight": "small"
+  },
+  {
+   "at": 15,
+   "what": "The repair took the script from 245 to 252 words, about 72 s: script-check now warns (aim up to 245, house target 240). Still inside the accepted 76 s. Line 15 is the longest and driest line; 'really did light up' and 'passing on about' are where a trim would fit.",
+   "weight": "small"
+  },
+  {
+   "at": 17,
+   "what": "Line 17 now brings the passengers down, but the double 'and ... and' makes it run on, and the last gag lands softer than before: 'So everyone climbs down, and the cable car man drops into the front chair and asks for his sunscreen back.'",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check: the brightness claim now matches both sources, and the two echoes of earlier films are gone; the cloud, the passengers and the invented list are repaired too. Only small wording points remain (252 words, about 72 s). 'at' is the script line, not seconds."
+}

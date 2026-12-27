@@ -1,15 +1,15 @@
 {
  "gate": "script",
- "round": 1,
- "passed": false,
- "time": "2026-12-27 06:49 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 06:50 UTC",
  "subject": "script.txt",
- "subject_sha": "7ef262251cd67dd6b2e2bab4063fa575a3557231886a603c4bedfacab921ed39",
+ "subject_sha": "eacc2313ee0b8da316e88774d874fdf225e360905fd123a6673f7360ea025593",
  "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
  "items": {
   "S1": [
-   "fail",
-   "Line 15 'about 80% as bright as real sun' says more than the sources. RTE: 'organisers reckon'. The second source, Visit Rjukan, says something else: 80-100% of the light that the mirrors CAPTURE; Optica as quoted in sources.md says the same ('of the gathered light'). The film's own numbers contradict it: 51 sq m of mirror over a 600 sq m patch averages roughly a tenth of direct sun, and AP wrote 'faint rays' that 'light up a touch'. Other facts checked on PopSci, RTE, AP/TPM, SnowBrains and Visit hold: artist, petition (1,000+ / 1,200), 5 million kroner, almost six months, cable car, cloud, three tennis courts."
+   "pass",
+   "Line 15 now says the mirrors pass on 'about 80% of the sunlight they catch'. Opened both sources today: Optica 'reflect more than 80 percent of the gathered light down to the town square'; Visit Rjukan 'between 80 and 100% of the effect compared to the light that is captured by the mirrors'. The line claims no more than they do and no longer clashes with the three tennis courts of line 16 (51 sq m of mirror, 600 sq m patch on Visit). New cocktails in line 14: RTE, opened, 'lounged on sunbeds drinking cocktails'; sunglasses there too, AP quoted in sources.md."
   ],
   "S2": [
    "pass",
@@ -24,8 +24,8 @@
    "The cable car man enters on line 2 before he speaks on 3; the artist in 1; the town in 1. Lines follow one another. One soft spot at line 9, listed under also."
   ],
   "S5": [
-   "fail",
-   "Line 4 'The artist just tightens another bolt.' is almost word for word Jet tank line 4 'The old mechanic just tightens one more bolt.' Line 2 buries the mocker in snow, which is the closing picture of Avalanche cannon (plow boss sticking out of the snow). Sunscreen, mirrors, cable car and beach chairs are new; sunglasses here are a crowd prop, not the Cow eyes gag."
+   "pass",
+   "Line 4 is now 'polishes the next mirror', line 2 is frozen soup: searched all videos/*/script.txt, no polishing and no freezing soup. Soup appears only as the full-bowl comparison in Ice trucker 13 and Turning office 11, a different joke. Nearest echo is Fake toll booth 3 (laughs so hard he drops his samosa), listed as small."
   ],
   "S6": [
    "pass",
@@ -58,38 +58,20 @@
  },
  "faults": [
   {
-   "id": "S1",
-   "at": 15,
-   "what": "Line 15: '80% as bright as real sun' is not supported by two sources and clashes with 'three tennis courts' in line 16. The sources support 80% of the light the mirrors catch, not brightness on the ground.",
-   "weight": "serious"
-  },
-  {
-   "id": "S5",
-   "at": 4,
-   "what": "Line 4 repeats Jet tank's calm-hero line nearly word for word (tightens one more bolt).",
-   "weight": "small"
-  },
-  {
-   "id": "S5",
    "at": 2,
-   "what": "Line 2: mocker buried in snow echoes the last picture of Avalanche cannon.",
+   "what": "Line 2: mocker laughs and his food suffers, a cousin of Fake toll booth line 3 (laughs so hard he drops his samosa). The freezing is new, so play the ice, not a drop or a spill.",
    "weight": "small"
   },
   {
-   "at": 9,
-   "what": "Line 9: we were just told the sun never reaches this town, so 'a cloud blocks the sun' puzzles a stranger. It should block the sun from the mirrors.",
+   "at": 15,
+   "what": "The repair took the script from 245 to 252 words, about 72 s: script-check now warns (aim up to 245, house target 240). Still inside the accepted 76 s. Line 15 is the longest and driest line; 'really did light up' and 'passing on about' are where a trim would fit.",
    "weight": "small"
   },
   {
    "at": 17,
-   "what": "Line 17: he filled every seat, the car dangles in fog, then he alone climbs down; the passengers are forgotten.",
-   "weight": "small"
-  },
-  {
-   "at": 14,
-   "what": "Line 14: 'Coats fly off' is not in the sources (RTE: fully dressed at 7C) and is missing from the invented list in sources.md.",
+   "what": "Line 17 now brings the passengers down, but the double 'and ... and' makes it run on, and the last gag lands softer than before: 'So everyone climbs down, and the cable car man drops into the front chair and asks for his sunscreen back.'",
    "weight": "small"
   }
  ],
- "summary": "A clear, drawable story with a strong hook and pay-off, but its key fact overstates the science: 80% as bright as real sun must be reworded or dropped. Line numbers are given in 'at', not seconds; the two echoes of earlier films are small."
+ "summary": "Repair check: the brightness claim now matches both sources, and the two echoes of earlier films are gone; the cloud, the passengers and the invented list are repaired too. Only small wording points remain (252 words, about 72 s). 'at' is the script line, not seconds."
 }

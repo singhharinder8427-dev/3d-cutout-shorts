@@ -4,9 +4,14 @@
    "2026-12-27 06:47 UTC",
    "script",
    "script written, going to the gate"
+  ],
+  [
+   "2026-12-27 06:50 UTC",
+   "waiting_voice",
+   "script passed in round 2; 252 words, about 72 s"
   ]
  ],
- "stage": "script",
- "note": "script written, going to the gate",
- "time": "2026-12-27 06:47 UTC"
+ "stage": "waiting_voice",
+ "note": "script passed in round 2; 252 words, about 72 s",
+ "time": "2026-12-27 06:50 UTC"
 }
