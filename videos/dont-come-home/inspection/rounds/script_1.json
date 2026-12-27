@@ -1,0 +1,122 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-27 06:34 UTC",
+ "subject": "script.txt",
+ "subject_sha": "f99839432ca640ed3cfa1e6e03dea86bc76ab68a8cc9b39796dcef6d215f5abe",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "Invented story; sources.md says so and no line claims a real fact. There were no sources to open."
+  ],
+  "S2": [
+   "pass",
+   "script-check run with --max 70 (rule H4): 0 FAIL, 3 warnings (17 lines, 'you' words, loop), all listed in approved.md. The FAIL without --max is only the old 55 s limit; note the --max 70 in approved.md."
+  ],
+  "S3": [
+   "pass",
+   "All 17 lines have a picture (table behind Maa, shaking hand, wave, left hand, tea cup, falling phone). Line 12 is the most talk-like, but it can be two faces looking at each other with Papa's photo between them."
+  ],
+  "S4": [
+   "pass",
+   "Read as a stranger: Maa, the other one and Papa are each brought in before they act. 'दीदी' in line 4 puzzles for one line, and line 5 answers it. Line 16 is loose, see the small fault."
+  ],
+  "S5": [
+   "pass",
+   "Compared with the other Hindi scripts. The false family member plus phone call is near Second Lamp, and 'बिल्कुल तुम्हारी आवाज़' is near House Is Full line 13, but the coded tea order, the mother who stays on purpose and the closing question are new. The user picked the premise."
+  ],
+  "S6": [
+   "pass",
+   "No real person. Papa's death is one plain clause in line 11: five years ago, no cause, not shown."
+  ],
+  "S7": [
+   "pass",
+   "Line 17 asks 'तुम हो कहाँ?' and line 1 answers 'तुम हॉस्टल में हो': the narrator gives you away. No subscribe line."
+  ],
+  "HI-S1": [
+   "pass",
+   "All Devanagari, everyday words; हॉस्टल, वीडियो कॉल, फ़िल्टर, टी-शर्ट, स्क्रीन are what people say. No bookish word found in 17 lines."
+  ],
+  "HI-S2": [
+   "pass",
+   "Said line by line: 'पापा को चाय दे आना', 'चाय में चीनी कम है', 'ये तुझे ढूँढने निकलेगा' are natural speech. Line 7 is the clumsiest and has to be rewritten anyway for its logic."
+  ],
+  "HI-S3": [
+   "fail",
+   "English, 3 words, but 'Don't Come Home' is Maa's line 13 word for word, which logic.md itself names as the twist, and it is not a picture. No units in the script."
+  ],
+  "HI-S4": [
+   "pass",
+   "Nothing says it really happened, and there is no made-up note in the script."
+  ],
+  "HI-S5": [
+   "fail",
+   "There is a row for all 17 lines, but two beliefs do not hold: the wave test in line 7, and the double not knowing about Papa while his garlanded photo hangs in the same room."
+  ],
+  "HI-S6": [
+   "pass",
+   "Left hand in line 8, about 24 s in, before the tea test. Eating with it is odd at once to an Indian viewer, does not say what he is, and nobody is threatened before line 13. It is the only thing wrong with the copy."
+  ],
+  "HI-S7": [
+   "fail",
+   "You are in it from the first word and the double is there in line 1, so the first scare is at 0 s. But the twist line 13 starts at 68%, and lines 11-12 already give the code away at 56-68%, under the 75-85% asked for."
+  ],
+  "HI-S8": [
+   "pass",
+   "Batch hindi-1 exception applies: five years ago, no cause, never shown, no gore anywhere."
+  ],
+  "HI-S9": [
+   "pass",
+   "script-check says about 63 s; my own rough count is 342 syllables, so it sits right at the 340 limit with nothing to spare. Whole story, no part 2, last line is a complete question that runs into line 1."
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series part, one complete film."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S5",
+   "at": 20.2,
+   "what": "Line 7: the wave test proves nothing. A filter on Maa's phone changes what Maa's camera sees; it would never copy a hand waved in the hostel. So 'फ़िल्टर होता, तो पीछे वाला भी हिलाता' is false, and this is the line that is meant to kill the harmless explanation. Needs a test that really rules a filter out (for example he moves a real thing, or passes behind or in front of something), or a harmless belief that a wave can test. Row 7 and row 8 of logic.md rest on it.",
+   "weight": "serious"
+  },
+  {
+   "id": "HI-S5",
+   "at": 39.8,
+   "what": "Line 12 against logic.md: its one rule is 'it knows only what can be seen', yet Papa's garlanded photo hangs in the room where it has sat since evening, over the doorway it walks through with the tea. Every Indian viewer reads a garland as dead, so they will ask why it did not. Row 15 has it notice the photo only on the way back, with no reason why not before. Settle where the photo hangs and why it cannot see it until line 15 (behind its back, or on the side only the phone sees), and write it in the table.",
+   "weight": "serious"
+  },
+  {
+   "id": "HI-S7",
+   "at": 42.8,
+   "what": "Twist at 68% (asked 75-85%), and the tea code is already understood from line 11 at 56%. Finished films had 69% (House Is Full) and 72% (Two Knocks, Second Lamp), and line 15 at 80% is a second strong turn, so it would not be felt as a fault. Shortening lines 14-17 moves it later and also frees syllables.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S3",
+   "at": 0,
+   "what": "The title is the twist line 13 translated, and not a picture. It hides who the double is and why Maa knows, and it is the working title from the parent, so it is the parent's or user's call.",
+   "weight": "small"
+  },
+  {
+   "id": "S4",
+   "at": 54.8,
+   "what": "Line 16: 'स्क्रीन पर बस तुम्हारा ही चेहरा है' can be heard as your own small self-view after the phone fell, and nothing says the other one picked the phone up (he was last in the doorway). One verb such as 'वो फ़ोन उठाता है' or a very clear picture fixes it.",
+   "weight": "small"
+  },
+  {
+   "at": 9.3,
+   "what": "A viewer may ask why Maa did not simply send a message 'घर मत आना' instead of acting in front of it. Row 4 only explains why she picks up, not this. One reason in logic.md, shown in the picture, is enough.",
+   "weight": "small"
+  },
+  {
+   "at": 24.1,
+   "what": "Line 8: nothing says you eat with the right hand; a viewer could think you are left-handed. Show the hostel you holding a spoon or pen in the right hand before this line.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Strong hook, chilling tea line and a last question that line 1 really answers; the Hindi is natural. Sent back for two logic holes: the wave test cannot rule out a filter, and the double sits in a room with Papa's garlanded photo yet does not know he is dead. Judged from the text and the checker only; there is no voice yet."
+}
