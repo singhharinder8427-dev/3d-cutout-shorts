@@ -14,9 +14,14 @@
    "2026-12-27 07:06 UTC",
    "voice",
    "take received, timing the words"
+  ],
+  [
+   "2026-12-27 07:11 UTC",
+   "storyboard",
+   "take trimmed to 75.0 s without speed-up; the cake line is left out for length"
   ]
  ],
- "stage": "voice",
- "note": "take received, timing the words",
- "time": "2026-12-27 07:06 UTC"
+ "stage": "storyboard",
+ "note": "take trimmed to 75.0 s without speed-up; the cake line is left out for length",
+ "time": "2026-12-27 07:11 UTC"
 }
