@@ -1,5 +1,5 @@
 {"tail":0.965,"lufs":-14,"limit":0.8,"voice_margin":9.5,"max_density":250,"sfx":[
-{"file":"out/sfx/score.wav","t":0,"gain_db":-11,"duck":0.42,"fade_in":0.001,"fade_out":0.001},
+{"file":"out/sfx/score.wav","t":0,"gain_db":-9.5,"duck":0.42,"fade_in":0.001,"fade_out":0.001},
 {"file":"out/sfx/glass0.wav","t":1.88,"gain_db":-9.5,"duck":0.3},
 {"file":"out/sfx/glass1.wav","t":18.63,"gain_db":-9,"duck":0.3},
 {"file":"out/sfx/glass2.wav","t":21.52,"gain_db":-8.5,"duck":0.3},
@@ -20,8 +20,8 @@
 {"file":"out/sfx/clock.wav","t":42.45,"gain_db":-21,"dur":2.35,"fade_in":0.25,"fade_out":0.25,"duck":0.3,"from":0.45000000000000284},
 {"file":"out/sfx/clock_close.wav","t":44.8,"gain_db":-11.5,"dur":4.2,"fade_in":0.01,"fade_out":0.25,"duck":0.25,"from":0.8},
 {"file":"out/sfx/clock_close.wav","t":52.05,"gain_db":-14,"dur":2.95,"fade_in":0.25,"fade_out":0.25,"duck":0.25,"from":0.05},
-{"file":"out/sfx/ring.wav","t":56.94,"gain_db":-13,"dur":0.26,"fade_out":0.003},
-{"file":"out/sfx/ring.wav","t":0,"gain_db":-13,"dur":0.16,"fade_out":0.1,"from":0.26,"fade_in":0.003},
+{"file":"out/sfx/ring.wav","t":56.94,"gain_db":-17,"dur":0.26,"fade_out":0.003},
+{"file":"out/sfx/ring.wav","t":0,"gain_db":-17,"dur":0.16,"fade_out":0.1,"from":0.26,"fade_in":0.003},
 {"file":"out/sfx/buzz.wav","t":56.96,"gain_db":-17,"dur":0.24,"fade_out":0.003},
 {"file":"out/sfx/buzz.wav","t":0,"gain_db":-17,"dur":0.16,"from":0.24,"fade_in":0.003},
 {"file":"out/sfx/hangup.wav","t":56.54,"gain_db":-8},
