@@ -29,9 +29,14 @@
    "2026-12-27 07:41 UTC",
    "storyboard",
    "user allowed a 4th plan inspection"
+  ],
+  [
+   "2026-12-27 07:44 UTC",
+   "build",
+   "plan gate passed in round 4 (extra round allowed by the user)"
   ]
  ],
- "stage": "storyboard",
- "note": "user allowed a 4th plan inspection",
- "time": "2026-12-27 07:41 UTC"
+ "stage": "build",
+ "note": "plan gate passed in round 4 (extra round allowed by the user)",
+ "time": "2026-12-27 07:44 UTC"
 }
