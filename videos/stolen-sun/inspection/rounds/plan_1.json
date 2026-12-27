@@ -1,0 +1,195 @@
+{
+ "gate": "plan",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-27 07:23 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "ef8a19782deee836a05d05d9493909c312ba03a042e95dfd207f7dda91d9ea6e",
+ "sources": "3f0e7339020527fdca94e57cb0bf7199a0f72e38e410b63c5341a9d4c7ad0cf5",
+ "items": {
+  "T1": [
+   "pass",
+   "Speech-recognition record of the finished take (252-255 words heard): all 17 lines are there, last line whole, 'back.' 73.62-73.88. Read from saved recognition, not run again."
+  ],
+  "T2": [
+   "pass",
+   "Take and script agree word for word; captions come from words.json."
+  ],
+  "T3": [
+   "pass",
+   "trim.py only removes silence; no tempo change."
+  ],
+  "T4": [
+   "pass",
+   "82.24 -> 74.04 s, cuts lie inside silence under -41 dBFS with half the kept pause on each side. Five cuts take out less than 0.1 s (69.2, 81.7, 82.0 s of the raw take among them): the rule says leave those alone, but they are in silence."
+  ],
+  "T5": [
+   "pass",
+   "Last line 69.18-73.88, 20 words in 4.7 s: brisker than line 1, but it is the user's own tempo, untouched; 0.26 and 0.22 s pauses inside."
+  ],
+  "B1": [
+   "pass",
+   "Followed all arrows in map.js ROUTE: one curve, no cut, loop gap 0.001 m. Where the lens goes through things: see B10."
+  ],
+  "B2": [
+   "fail",
+   "Projected 0-2.6 s through camAt: both helpers stand at x 134-376% of the frame width, never in the picture; the artist is at -10 to -1% from 0.2 to 1.2 s. The mirror goes up with nobody seen pulling or pushing it, and the helpers' fall and laugh cannot be seen."
+  ],
+  "B3": [
+   "fail",
+   "Beats 2, 5 (roof), 6, 9-14, 16, 17 read without sound. Not beat 5b: the six sheets are never in the picture together. OCT is inside the frame 0.18 s, NOV 0.37 s, DEC 0.63 s."
+  ],
+  "B4": [
+   "pass",
+   "Read the cast and all beats: each named person has a feeling, a cause and an act (roof woman longing then slumps; boy thrilled while the others scream; crowd's shoulders sink, then roar)."
+  ],
+  "B5": [
+   "pass",
+   "Snowy Norwegian valley town, conductor, beret artist, sunscreen: none in the 'already used' list. The kit's glasses are not Cow eyes' gag."
+  ],
+  "B6": [
+   "pass",
+   "Plan of the valley: booth, station, bandstand, river, church, pines, washing line, banner, lamps, 300 people; ledge has station and helpers."
+  ],
+  "B7": [
+   "pass",
+   "Effects section: clunk/snow/line left; soup steam/frost/crumbs; blob stays; cloud sits/bounces/tears/thins; rays to holes and steam."
+  ],
+  "B8": [
+   "pass",
+   "Four hero sounds named; cheer in the held gap 52.44-53.48 (0.64 s of silence measured in the take)."
+  ],
+  "B9": [
+   "pass",
+   "16 height turns in 75 s = 2.1 per 10 s, limit 3; one height held inside each scene (1.4-1.6 at the booth, 21.4 on the ledge)."
+  ],
+  "B10": [
+   "fail",
+   "I ran route_check.mjs: it ends with PROBLEMS and ten entries, one of them 'in the banner at 64.8'. The storyboard says 'never in ... the banner'. The washing line is not tested at all: the lens passes 0.23 m from it at 74.45 s, through the sheets."
+  ],
+  "B11": [
+   "fail",
+   "'steal the sun' (4.22-5.1): the artist leaves the frame at 3.85 and is behind the lens from 4.3. 'admire himself' (2.94-3.7): his reflection falls in the 0.23 m gap between mirrors 1 and 2."
+  ],
+  "B12": [
+   "fail",
+   "Table has a hand for nearly everything, but two hand-overs cannot be seen: the paper roll's throw at 28.5 (thrower behind the lens) and the bottle's at 27.98 (frame gone by 28.1). No row says where the bottle is from 28.2 to 70.5."
+  ],
+  "EN-T1": [
+   "pass",
+   "Only one silence over 0.25 s at -35 dB: the planned cheer gap."
+  ],
+  "EN-B1": [
+   "pass",
+   "Winter town: flowers do not fit; coloured houses, river, light changing from blue shade to fog to torn cloud to gold spot."
+  ],
+  "EN-B4": [
+   "pass",
+   "Colour table covers every beat; warm things are only the patch from 48.1 s and the ten rays at 62 s; kit's cream, orange and brown replaced."
+  ],
+  "EN-B5": [
+   "pass",
+   "61.1 s: from the ledge, dark blue town, one gold spot (projected x 43-72%, y 51-55%); cold fallback at 47.4 s."
+  ],
+  "EN-B2": [
+   "pass",
+   "No mascot or branding figure in the plan."
+  ],
+  "EN-B3": [
+   "pass",
+   "Compared in numbers and features. Measured again: 7.1 m/s, 33 deg/s, 28 moves a minute, 26% still, against 3.3, 12, 37, 37%. Moves only just reach the floor of 28, but travel is twice as much and every line has one."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B2",
+   "at": 0.2,
+   "what": "Hook: the giant mirror rises by itself. Both helpers are outside the right edge from frame 0 to the end of the shot (x 134% and more), the artist outside the left edge 0.2-1.2 s. Bring at least one puller and his rope into the frame, or widen it.",
+   "weight": "serious"
+  },
+  {
+   "id": "B11",
+   "at": 4.2,
+   "what": "Hook: the 'steal the sun' snatch happens behind the camera. He leaves the frame at 3.85, the word is 4.22-5.1. Keep him in the picture until about 4.7, or have the lens pass him later.",
+   "weight": "serious"
+  },
+  {
+   "id": "B11",
+   "at": 2.9,
+   "what": "'Admire himself': by mirror geometry his reflected face (centre x 6.71-6.75) sits on the gap between mirror 1 (ends 6.66) and mirror 2 (starts 6.89), so the grin and the caught look have no glass under them. Move him or the lens about 1 m east.",
+   "weight": "serious"
+  },
+  {
+   "id": "B3",
+   "at": 19.7,
+   "what": "The six frozen sheets cannot be read: OCT is in frame 0.18 s (19.67-19.83), NOV 0.37 s, DEC 0.63 s, and OCT has gone before MAR enters. The plan promises all six in the picture for over 1 s. Hold further back or arrive earlier.",
+   "weight": "serious"
+  },
+  {
+   "id": "B10",
+   "at": 74.45,
+   "what": "The rise back to frame 0 goes through the washing line and its sheets (0.23 m from the line at x -3.3, y 2.9, z -13.4), 0.2 s after the last picture. Neither the plan nor route_check tests the washing line.",
+   "weight": "serious"
+  },
+  {
+   "id": "B10",
+   "at": 64.8,
+   "what": "The dive to the girl goes through the west end of the opening-day banner (x 1.9, y 5.9, z -14.15; banner's checked end is x 1.5). The route check reports it; the storyboard says it never happens. Same edge again at 66.2 s, just above it.",
+   "weight": "serious"
+  },
+  {
+   "id": "B12",
+   "at": 28.5,
+   "what": "The paper roll is thrown while the man is behind the lens (from 28.35), and the table is outside the frame until about 29.15; on a straight throw the roll is outside the frame nearly all the way and the lens overtakes it at 28.95. The viewer sees paper on a table, not a petition hurled down by him. Show the throw, then follow the roll.",
+   "weight": "serious"
+  },
+  {
+   "id": "B12",
+   "at": 28.0,
+   "what": "The sunscreen changes hands at 27.98 and the frame has swung off both men by 28.1-28.15. The last line ('his sunscreen back') needs us to see that the artist keeps the bottle. Hold about 0.3 s longer or hand it over on 'get'.",
+   "weight": "serious"
+  },
+  {
+   "id": "B12",
+   "at": 28.2,
+   "what": "No row says where the bottle is from 28.2 to 70.5, while the artist waves his beret, jumps, dusts a mirror and counts on his fingers.",
+   "weight": "small"
+  },
+  {
+   "at": 13.4,
+   "what": "The lamp clicks on at 13.3 and his face leaves the frame at 13.47: 0.17 s for the lit, triumphant face that is the punchline.",
+   "weight": "small"
+  },
+  {
+   "at": 29.6,
+   "what": "The grandmother in the blue fur hat rides up to the top in 6 (still there at 24-28 s) and signs at the table in the square at 29.6, before the cabin has gone down. Make the quill lady someone else.",
+   "weight": "small"
+  },
+  {
+   "at": 65.5,
+   "what": "The courts lie in the square from 64 s; its middle is at x about 80%, y 40% behind the grandfather at 65-66 s, so tennis players would show before 'three tennis courts' (67.7).",
+   "weight": "small"
+  },
+  {
+   "at": 67.7,
+   "what": "Front row (z -7.4), chairs (z -9.3) and the girl (z -8.5) stand inside the same ellipse that the three courts fill 'exactly'. The plan does not say who gives way, or whether players or crowd are behind the two men in 17.",
+   "weight": "small"
+  },
+  {
+   "at": 48.5,
+   "what": "The middle of the gold patch is under the caption band at 48.5-49.1 and 50.3-51.2 s (y 66-83%), on 'sunlight' and 'rooftops'; only its far third is clear. Tilt down a little.",
+   "weight": "small"
+  },
+  {
+   "at": 70.5,
+   "what": "The artist is on the ledge at 64 s and in a chair in the square at 70.9 s while the only cabin hangs dead. One word or a detail (skis, a sledge by the chair) would answer it.",
+   "weight": "small"
+  },
+  {
+   "at": 69.5,
+   "what": "The cabin leaves the top of the frame at 69.4 s, so the ladder hangs from nothing as they climb down.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The story, cast, colours, props table and effects are strong, but the camera route was not checked against the acting: in the hook, the petition and the six months the lens looks away from the thing the line is about, and it goes through the washing line and the banner although the plan says it touches nothing. All are route or placement repairs on paper, no new story needed; I judged by numbers projected through the maker's own camera and by saved speech recognition, and did not hear the voice."
+}
