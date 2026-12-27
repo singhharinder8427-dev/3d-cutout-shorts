@@ -8,7 +8,7 @@ export const HEAD = 1.36, LEDGE = 20, EDGE = -34, FOOT = -14.5;
 export const S = (() => { const v = [-0.35, 0.5, 0.8], l = Math.hypot(...v); return v.map((q) => q / l); })();          // toward the sun
 export const MIR = [4.6, 8.95, 13.3].map((x) => [x, LEDGE + 2.75, -38]), MS = 4.12;                                     // three mirrors of 17 square metres
 export const PATCH = { x: 0, z: 0.8, a: 13.6, b: 11.6 };                                                                // the lit ellipse, about 500 m2
-export const HOUSES_N = [[2.0, -17.6], [7.4, -18.0], [14.1, -17.4]];                                                    // roofs the light slides over
+export const HOUSES_N = [[2.0, -17.6], [6.3, -18.0], [14.1, -17.4]];                                                    // roofs the light slides over
 export const ROOF = [2.1, 6.62, -17.6], LINE = [[-0.3, 4.35, -14.3], [-6.7, 4.2, -13.5]];                                // the woman on the roof; the washing line with the six months
 export const BOOTH = [-9.35, -6.0], TABLE = { x0: 5.0, x1: 11.6, z: -8.6, y: 0.86 }, BAND = [[-0.55, -7.9], [0.75, -7.8]], CHAIR = [-4.35, -9.3], CHAIR2 = [-3.15, -9.3], KID = [3.5, -7.75], GRAN = [2.35, -7.6], FRONT = -7.4, BANNER = [4.7, 5.35, -14.2];
 /** Ground: flat square, snow slope up to the ledge, wall behind it, the south mountain, gentle valley floor east and west. */
@@ -65,7 +65,7 @@ export const ROUTE = [
   // 7: round to the two of them; in on the nose
   KH(W(89) + 0.1, [1.75, 21.45, -32.6], up(mid(ART7, MAN7)), 0.42, 58, 0), KH(W(92), [1.72, 21.45, -32.63], up(mid(ART7, MAN7)), 0.42, 58, 0), KH(W(94) + 0.15, [1.45, 21.42, -32.95], up(mid(ART7, MAN7, 0.45)), 0.42, 57, 0), KH(W(95) - 0.05, [1.43, 21.42, -32.97], up(mid(ART7, MAN7, 0.45)), 0.42, 57, 0), KH(W(96), [1.05, 21.44, -32.55], up(mid(ART7, MAN7, 0.52)), 0.42, 57, 0), KH(E(98) + 0.4, [1.0, 21.45, -32.5], up(mid(ART7, MAN7, 0.52)), 0.42, 57, 0),
   // 8: down after the paper roll to the table, and along it
-  ...Array.from({ length: 6 }, (_, i) => { const T = EV.throwIt + 0.42 + 0.08 * i, r = rollAt(T - 0.27); return chase(T, [r[0] + 0.4, r[1] + 1.7, r[2] - 0.8], 62); }), K(W(103) + 0.12, [10.0, 1.95, -12.6], [9.7, 1.08, -8.4], 60, 4.4), K(W(105) - 0.05, [9.6, 1.85, -12.5], [9.2, 1.08, -8.4], 60, 4.4), K(W(106) + 0.2, [7.2, 1.7, -12.2], [6.9, 1.06, -8.4], 58, 4), K(E(108) - 0.05, [7.1, 1.7, -12.2], [6.8, 1.06, -8.4], 58, 4),
+  ...Array.from({ length: 6 }, (_, i) => { const T = EV.throwIt + 0.42 + 0.08 * i, r = rollAt(T - 0.27); return chase(T, [r[0] + 0.95, r[1] + 1.7, r[2] - 0.8], 62); }), K(W(103) + 0.12, [10.0, 1.95, -12.6], [9.7, 1.08, -8.4], 60, 4.4), K(W(105) - 0.05, [9.6, 1.85, -12.5], [9.2, 1.08, -8.4], 60, 4.4), K(W(106) + 0.2, [7.2, 1.7, -12.2], [6.9, 1.06, -8.4], 58, 4), K(E(108) - 0.05, [7.1, 1.7, -12.2], [6.8, 1.06, -8.4], 58, 4),
   // 9: on along the square as the town pours in, to the band; then round and up to see what they see
   K(W(111) + 0.05, [2.6, 2.3, -12.3], [1.0, 1.5, -5], 62, 5), K(W(113), [0.6, 1.95, -12.2], [0.12, 1.12, -7.8], 60, 4.6), K(W(117) + 0.12, [0.45, 1.85, -12.0], [0.12, 1.14, -7.8], 60, 4.3), K(W(120) + 0.18, [3.6, 8.4, -9.8], [8.9, 21.0, -37], 56, 31), K(E(126), [4.0, 8.8, -10.8], [8.95, 20.9, -37], 55, 30),
   // 10: the bell; everybody runs for the car
