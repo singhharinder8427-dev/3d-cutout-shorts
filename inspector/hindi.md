@@ -1,7 +1,7 @@
 # Inspector, Hindi channel (Small Tales)
 
 **Only for Hindi videos.** Read with `shared.md`. Built 26 Dec 2026 from all 5 finished Hindi films, the parked Closet guest script (nine versions of feedback), their approval logs, logic tables and `channels/hindi/`.
-Not read, because other chats were still making them: The House Is Full, The Cradle. Checks marked *horror* or *series* apply only to those.
+The House Is Full and The Cradle finished later (27 Dec 2026): their verdicts are in `channels/hindi/NOTES.md`, rules H2 to H5 in `RULES.md`. Checks marked *horror* or *series* apply only to those.
 
 ## Extra checks for this channel
 **HI-S1** Script and captions in Devanagari, in easy everyday Hindi. No Sanskrit or bookish word (लेकिन, मदद, कोशिश). English words people really use are written in Devanagari. (user, 23 Dec)
@@ -11,8 +11,8 @@ Not read, because other chats were still making them: The House Is Full, The Cra
 **HI-S5** *horror* `logic.md` has a row for every line: when, where, who and how they got there, what they believe, why they do not leave or call for help. Each belief is sensible. (user, Closet guest: five holes)
 **HI-S6** *horror* The clue is planted early, is the ONLY thing out of place, and does not give the twist away or make a sensible person act sooner. (user, Closet guest: washed dishes would give her away)
 **HI-S7** *horror* It is happening to the viewer from the first word, something is already wrong in line 1, first scare by 15 s, twist at 75-85%. No "YOU" label or tag on screen. (user, Closet guest)
-**HI-S8** *horror* No story built on a death in the family: the user dropped one to play safe. Creepy, never gory. (user, Second Lamp ideas)
-**HI-S9** Under 55 s, at most about 290 syllables; a series part up to 60 s. The last line is a whole thought and runs into line 1. (user, Closet guest: a broken last line)
+**HI-S8** *horror* No story built on a death in the family: the user dropped one to play safe. Creepy, never gory. (user, Second Lamp ideas) **Exception (27 Dec 2026):** the user picked the five topics of batch `hindi-1` with the death written in the idea. There it is allowed: long past or peaceful old age, never shown happening, no cause dwelt on, told with care.
+**HI-S9** Under 70 s (user, 26 Dec 2026, H4; again 27 Dec 2026: "under 70 seconds. A full horror story in one go without pauses"); 70 is the limit, not the target, so about 55 to 65 s and at most about 340 syllables; a series part up to 60 s. A film that is not a series part tells its whole story: no "part 2". The last line is a whole thought and runs into line 1. (user, Closet guest: a broken last line)
 **HI-S10** *series* The part ends on a cliffhanger the picture has made fair, then asks for a comment and "follow for the next part". The whole story is planned before Part 1. (user, 24 Dec)
 **HI-T1** The read is fast: about 5.2 to 5.5 syllables a second after trimming (Manali 5.2, Two Knocks 5.2, Second Lamp 5.5, Grandmother's Plate 5.5; Milk packet's 4.9 was called "very slow"). (user, rule 21)
 **HI-T2** No audible pause except those the story needs, listed in `approved.md` (a knock waiting for its answer, breath held). `tighten_pauses.py --line 0.12 --inner 0.07 --thr 32`, then restore cuts under 0.1 s. (user, Grandmother's Plate)
@@ -46,4 +46,4 @@ Not read, because other chats were still making them: The House Is Full, The Cra
 
 ## Already used: do not repeat the place, the people or the device
 Milk packet: town house with rangoli, milkman with a cycle, rusty lock, one raised finger · Manali tent: snowy deodar forest, tent, four friends, echo, lantern · Second Lamp: village house, bearded father, oil lamp at the door, phone call · Grandmother's Plate: haveli with a yard, Dadi, plate, bolt on the inside, cat ·
-Two Knocks: Mumbai chawl room, boy of ten, knocking on the wall, thing under the bed · Closet guest (parked): food disappearing, someone in the closet. In work elsewhere: The House Is Full, The Cradle.
+Two Knocks: Mumbai chawl room, boy of ten, knocking on the wall, thing under the bed · Closet guest (parked): food disappearing, someone in the closet. The House Is Full: old rented house at half rent, line shouted at seven, four footprints in dust, your own voice from inside · The Cradle: round mud house in Kutch, cloth cradle, hand out of it, thoughts in mirrors, mother behind you.
