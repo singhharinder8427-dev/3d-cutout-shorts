@@ -55,3 +55,7 @@ The rows that are left, each looked at:
 - The neighbour's lips: laugh / happy, like the farmer's, so his eyes stay closed while he speaks. Both of his lines.
 - The switch cable now sags from the box into the side of the machine; it no longer reaches the ground.
 - The caption "but" over his hat for about four frames: left as it is; the lens climbs past him to the university on that word.
+
+# Picture, repair check after round 2 (0 serious; the engine could not record it, because round 2 had already passed)
+- The smug eyes that flashed where his two lines begin and end: his key poses there are "happy" now (cast.js).
+- These are small repairs after a passed gate, so the final inspection must also answer P2, P3, P4, P9, P10, P13 and P16 (the engine says so).

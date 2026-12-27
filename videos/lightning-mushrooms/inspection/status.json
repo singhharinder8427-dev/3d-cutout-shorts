@@ -24,9 +24,14 @@
    "2026-12-27 07:36 UTC",
    "build",
    "building; storyboard in repair check"
+  ],
+  [
+   "2026-12-27 08:51 UTC",
+   "render",
+   "full size, parts of 6 s"
   ]
  ],
- "stage": "build",
- "note": "building; storyboard in repair check",
- "time": "2026-12-27 07:36 UTC"
+ "stage": "render",
+ "note": "full size, parts of 6 s",
+ "time": "2026-12-27 08:51 UTC"
 }
