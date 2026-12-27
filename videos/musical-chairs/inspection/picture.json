@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 2,
- "passed": false,
- "time": "2026-12-27 08:41 UTC",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-27 08:51 UTC",
  "subject": "scene.js",
- "subject_sha": "75ee4e38510aafce5ffd35609f115b8e707cebc8c0d6e66bbf4fc649aeb165be",
- "sources": "5f78b3f8deddc527984538a4099d375b68d3e78fc18cf8d5fb63602324a4bae9",
+ "subject_sha": "f0bb67320beadfb9ecddbcb248bff0e47626caea644ec3b9b8666482927cc288",
+ "sources": "d32a80eeab949f121c0971b2bca686beffc380811fbe9527b7421b7dda7f0bdf",
  "items": {
   "P1": [
    "pass",
@@ -21,7 +21,7 @@
   ],
   "P4": [
    "fail",
-   "59.83 to 59.87 s: her lower hand drops and turns over in one frame; 59.97 to 60.0 s it turns back in one frame. New with the raised finger (the frames before the repair at the same seconds are steady). Listed as small."
+   "59.77-60.1 s frame by frame: the lower hand stays still, the flip is gone. But 46.30 to 46.33 s: the elbow of her other arm snaps from outside the armrest to inside it in one frame. Small."
   ],
   "P5": [
    "pass",
@@ -40,8 +40,8 @@
    "No animal appears in the stills from 0 to 64 s; the only one is the duck printed on Chhotu's sweater."
   ],
   "P9": [
-   "fail",
-   "46.8-52.2 and 58.5-61 s: the knot is gone, but her lower arm is now in plain view and is wrong. It runs as a straight rod from her shoulder through your shirt, past the hand, folds back, and the hand points back at her with the bangles on a stump outside it (full-size stills 48.8, 60.6 s). The upper hand and the raised finger are right."
+   "pass",
+   "48.8, 58.8, 60.7 s full size: her lower arm goes behind your back and comes in from your other side, bangles between elbow and hand, hand flat on your belly, no rod across the shirt. The other arm crosses from her own side. Small rest: at the back shoulder the arm ends in a blunt tip on her dress, just under the sleeve."
   ],
   "P10": [
    "pass",
@@ -56,8 +56,8 @@
    "Nobody lies, falls or faints; the high view at 0-3 s still shows full faces."
   ],
   "P13": [
-   "pass",
-   "The moustache mouth is gone: at 35.5, 36.05, 37.5, 38.8, 39.8, 42.4 and 44.3 s Tara, Pinky, Meenu, Golu and Jassi have an open red mouth with a tongue, or clenched pale teeth; it reads as fear. Your face is cut at the mouth only at 6.7 s and is out by 7.0 s. Captions still brush faces (small)."
+   "fail",
+   "58.35 s: caption lies over your eyes and upper teeth for a few frames as the lens passes. Known, brief, unchanged; small. Faces in the other repaired stills are clear."
   ],
   "P14": [
    "pass",
@@ -146,33 +146,22 @@
  },
  "faults": [
   {
-   "id": "P9",
-   "at": 60.6,
-   "what": "46.8-52.2 and 58.5-61 s: her lower arm is a straight rod that goes through your shirt, passes the wrist and folds back, so the hand points back towards her and the bangles sit on a stump on the outside. It is the hand of the line 'चूड़ियों वाले हाथ तुम्हें पकड़ लेते हैं', in the closest shots, for about 8 s; at 60-61 s nothing else covers it. The fold was there before the repair, hidden in the knot. Either bring the forearm round behind your back and in from your other side, with no rod across the shirt, or lay it over the shirt from her side with the hand pointing away from her and the bangles between hand and elbow.",
-   "weight": "serious"
-  },
-  {
    "id": "P4",
-   "at": 59.87,
-   "what": "The same lower hand flips in one frame at 59.87 s and back at 60.0 s, when 'hug' blends into 'tell'. Keep that hand on its fixed target through the blend.",
+   "at": 46.33,
+   "what": "Her upper arm's elbow jumps from outside the armrest to in front of her dress in one frame (46.30 to 46.33 s) while the hand travels smoothly; dark, one frame, your own hands fly up at the same moment.",
    "weight": "small"
   },
   {
    "id": "P13",
-   "at": 58.31,
-   "what": "Captions still brush faces for a few frames: 9.75, 58.31 (your eyes), 63.0, 63.6-63.8 s. Known and brief.",
+   "at": 58.35,
+   "what": "The caption still covers your lower eyes and upper teeth for a few frames as the lens passes; the other places listed in round 2 were not drawn again.",
    "weight": "small"
   },
   {
-   "at": 60.0,
-   "what": "On its way up her hand passes in front of her own mouth at 59.97-60.03 s, between two words.",
-   "weight": "small"
-  },
-  {
-   "at": 52.4,
-   "what": "52.24-52.6 s: you slide sideways to the middle of the seat with no push; slight, just after the light comes on.",
+   "at": 48.8,
+   "what": "46.8-52.2 and 58.5-61 s: the visible end of her arm behind you is a blunt tip on the dress side, a little below and away from the puffed sleeve, so it does not quite join the shoulder.",
    "weight": "small"
   }
  ],
- "summary": "The serious fault of round 1 is gone and so are the banner, bangle gesture, loop, player light and hem faults. One serious fault remains next to the repair: her lower arm in the hug is folded the wrong way and goes through your shirt, now that the knot no longer hides it. Judged from stills and numbers; motion blur, lip sync and sound were not judged."
+ "summary": "The serious arm fault is gone: she now holds you from both sides and nothing goes through the shirt. The hand flip, the hand across her mouth and the unexplained slide at 52.24 s are gone too; three small faults remain. Judged from stills and numbers only; motion blur, lip sync and sound were not judged."
 }

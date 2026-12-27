@@ -34,9 +34,14 @@
    "2026-12-27 08:12 UTC",
    "build",
    "one-go check: all beats pass, every LOOK answered; picture gate next"
+  ],
+  [
+   "2026-12-27 08:52 UTC",
+   "render",
+   "picture gate passed in round 3; full-size render running"
   ]
  ],
- "stage": "build",
- "note": "one-go check: all beats pass, every LOOK answered; picture gate next",
- "time": "2026-12-27 08:12 UTC"
+ "stage": "render",
+ "note": "picture gate passed in round 3; full-size render running",
+ "time": "2026-12-27 08:52 UTC"
 }
