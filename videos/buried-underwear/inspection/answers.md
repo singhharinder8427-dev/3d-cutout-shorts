@@ -26,5 +26,5 @@
 Changed from the storyboard on purpose: she stands with her sandwich instead of leaning on the rail (7-12 s), because the rail would hide the sandwich; she stands sweating, hands on her hips, instead of fanning herself with the scarf (29-31 s), because the scarf is painted on her card.
 
 ## Picture gate, round 2 (passed; 6 small)
-Fixed before the full render: the sock's hole is already dug when the lens comes; no knock sound on the sign; the right-hand worm comes out of the soil instead of lying over the clover; the microbes that feed the carrot smile; the crowd holds its pairs in front of the chest, farther from the body.
+Fixed before the full render: the sock's hole is already dug when the lens comes; no knock sound on the sign; the right-hand worm comes out of the soil instead of lying over the clover; the microbes that feed the carrot smile; the back rows hold their pairs out to the side, clear of body and face.
 Left open: the neighbor's walk to the tractor happens outside the frame (26.9-28.3 s); his eye through the ring is not shown.
