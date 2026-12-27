@@ -14,9 +14,19 @@
    "2026-12-27 06:35 UTC",
    "waiting_voice",
    "script v2 passed its gate (round 2), about 64 s; waiting for the user's take"
+  ],
+  [
+   "2026-12-27 06:51 UTC",
+   "voice",
+   "take received, 74.4 s"
+  ],
+  [
+   "2026-12-27 07:01 UTC",
+   "storyboard",
+   "take trimmed to 61.8 s, storyboard v1, route tested on paper"
   ]
  ],
- "stage": "waiting_voice",
- "note": "script v2 passed its gate (round 2), about 64 s; waiting for the user's take",
- "time": "2026-12-27 06:35 UTC"
+ "stage": "storyboard",
+ "note": "take trimmed to 61.8 s, storyboard v1, route tested on paper",
+ "time": "2026-12-27 07:01 UTC"
 }
