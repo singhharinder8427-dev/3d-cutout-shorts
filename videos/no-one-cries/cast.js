@@ -8,7 +8,7 @@ export const SIZE = { you: 0.7, small: 0.5, nana: 0.8, nani: 0.8, dadi: 0.84, hu
 const narrow = (a) => 1 - 0.13 * Math.cos(a) ** 2 + 0.09 * Math.max(0, Math.sin(a)) ** 3;
 const NANA = { nc: 'nana', body: '#efe3c8', cloth: '#f4eee0', skin: '#b3784c', hairColor: '#f2efe9', towel: ['#c8342c', '#f7ecd8'] }, DEADSKIN = '#8b9aa3';
 export const CAST = {
-  you: { id: 'nc-you', nc: 'you', body: '#2f4a9c', skin: '#c98d5f', hairColor: '#15100f', low: 'pyjama' },
+  you: { id: 'nc-you', nc: 'you', body: '#2f4a9c', skin: '#c98d5f', hairColor: '#15100f', low: 'none' },
   youSit: { id: 'nc-youS', nc: 'you', body: '#2f4a9c', skin: '#c98d5f', hairColor: '#15100f', low: 'cross', cloth: '#f1f0ea' },
   small: { id: 'nc-small', nc: 'you', body: '#2f4a9c', skin: '#d0966a', hairColor: '#15100f', low: 'cross', cloth: '#f1f0ea' },
   nana: { id: 'nc-nana', ...NANA, low: 'dhoti' },
@@ -23,12 +23,13 @@ export const CAST = {
   woman: { id: 'nc-woman', nc: 'woman', body: '#e9e2d6', sari: '#f3eee3', border: '#8a2a35', skin: '#a9704a', hairColor: '#8f8a8a', low: 'sari', veil: true },
   girl: { id: 'nc-girl', nc: 'girl', body: '#f2f1ee', cloth: '#f2f1ee', skin: '#c48a60', hairColor: '#17100f', low: 'cross' },
   oldman: { id: 'nc-oldman', nc: 'oldman', body: '#efe9da', cloth: '#f4efe2', skin: '#8f5d3c', hairColor: '#d9d5cd', low: 'cross' },
-  young: { id: 'nc-young', nc: 'young', body: '#f7f6f2', cloth: '#dfe0dd', skin: '#b1764c', hairColor: '#17110f', low: 'pyjama', beard: 'full' },
+  young: { id: 'nc-young', nc: 'young', body: '#f7f6f2', cloth: '#dfe0dd', skin: '#b1764c', hairColor: '#17110f', low: 'none', beard: 'full' },
   man: { id: 'nc-man', nc: 'man', body: '#f4f2ec', cloth: '#ece7da', skin: '#a66c46', hairColor: '#1c1513', low: 'cross', mustache: 'pencil' },
 };
 const X = (eyes, brow, mouth, o = {}) => ({ eyes, brow, mouth, ...o });
 Object.assign(EXPRESSIONS, {
   hold: X('oval', [-0.55, 10], 'bite'), holdW: X('wide', [-0.5, 14], 'bite'), upward: X('up', [-0.4, 14], 'bite'), stiff: X('oval', [-0.2, 4], 'press'), dryCheck: X('down', [-0.45, 8], 'bite'), relief: X('arc', [-0.3, 12], 'o'),
+  press2: X('oval', [-0.35, 4], 'press'), sawDrop: X('down', [-1.0, 14], 'dread'), uneasy: X('bulge', [-0.6, 10], 'wavy'), squint: X('squeeze', [0.1, 0], 'puff'),
   lost: X('oval', [-0.5, 8], 'frown'), hurt: X('brim', [-0.6, 12], 'wavy'), brim: X('brim', [-0.75, 14], 'frown'), brimHold: X('brim', [-0.8, 16], 'bite'), brimUp: X('brimUp', [-0.8, 18], 'bite'), dabbed: X('squeeze', [-0.4, 6], 'frown'),
   askA: X('wide', [-0.35, 14], 'talkS'), ask: X('oval', [-0.4, 12], 'wavy', { browUp: true }), doubt: X('oval', [-0.15, 8], 'wavy', { browUp: true }), polite: X('oval', [-0.25, 10], 'smirk'), pity: X('half', [-0.6, 8], 'smirk'), puzzled: X('oval', [-0.12, 8], 'wavy', { browUp: true }),
   slide: X('slideE', [-0.3, 8], 'smirk'), slideD: X('slideE', [-1.0, 10], 'dread'), comfort: X('closed', [-0.5, 10], 'smirk'), empty: X('wide', [-0.55, 10], 'press'), asleep: X('closed', [0, 0], 'o'),
@@ -75,6 +76,7 @@ EXTRA.under.push((c, g, m) => {
 const checks = (c, y0, y1, col, gap = 26, w = 4) => { for (let x = -250; x <= 250; x += gap) { c.beginPath(); c.moveTo(CX + x * 0.72, y0); c.lineTo(CX + x * 1.08, y1); stroke(c, w, col); } for (let y = y0; y <= y1; y += gap) { c.beginPath(); c.moveTo(0, y); c.quadraticCurveTo(CX, y + 12, 512, y); stroke(c, w, col); } };
 /** what covers the legs: cross-legged on a mat, on a chair, a long skirt, a dhoti, pyjama legs */
 function lower(c, g) {
+  if (g.low === 'none') return;
   const cloth = g.sari || g.cloth || g.body, y0 = BT + 160, w0 = 98, edge = g.border;
   if (g.low === 'pyjama') { for (const s of [-1, 1]) { c.beginPath(); c.moveTo(CX + s * 4, BB - 30); c.lineTo(CX + s * 12, 1176); c.quadraticCurveTo(CX + s * 38, 1192, CX + s * 62, 1176); c.quadraticCurveTo(CX + s * 92, BB + 90, CX + s * 100, BB - 30); c.closePath(); fill(c, '#f1f0ea', 7); for (let i = 0; i < 3; i++) { c.beginPath(); c.moveTo(CX + s * (18 + i * 14), 1132 + i * 12); c.quadraticCurveTo(CX + s * 40, 1146 + i * 10, CX + s * (62 - i * 3), 1128 + i * 13); stroke(c, 3, shade); } } return; }
   c.beginPath();

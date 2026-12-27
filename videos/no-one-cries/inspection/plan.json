@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 2,
- "passed": false,
- "time": "2026-12-27 07:11 UTC",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-27 07:16 UTC",
  "subject": "storyboard.md",
- "subject_sha": "0a1a8a5cf51eafed6b320ddf75d26cd920281916e48768a21c1d0f972d4c9445",
- "sources": "50e98d03efe1b4696ca333af510d908895a74497cb2623c06cff70617b26c03b",
+ "subject_sha": "56d14375d09fac6b7671a9810e3db3c1d8fa33239c1e1118c22db7608ed6d75a",
+ "sources": "901782f1a3552cdfb45d49be5b8be5028d1a670cc0c07dc10675e15e0d1a401a",
  "items": {
   "T1": [
    "pass",
@@ -37,7 +37,7 @@
   ],
   "B3": [
    "pass",
-   "Line 1 now shows a seated crowd at 2.2-3.0 s and line 3 a crowd turning at 8.6-9.5 s; I recomputed the places with route.js. Some of the heads hide each other, see the small fault"
+   "Recomputed the crowd every 0.2 s: at 2.4-2.8 s eight faces with 62-100 % seen, at 8.8-9.4 s eight faces with 62-100 % (mother 62, girl 79, young man 79-97). 'Everybody' and 'all turn' now read without sound. One cut-off figure at 6.4-7.8 s, see faults"
   ],
   "B4": [
    "pass",
@@ -69,11 +69,11 @@
   ],
   "B12": [
    "pass",
-   "51 s: Nana stays, nobody vanishes; Nani's bed leaves at the left at 51.4 and she comes in on the right at 51.7 with the tray. Our door is opened by Nani from 24.6 s, written down. The third cup's filling is missing, small"
+   "The third cup is settled: upside-down spare, turned upright, set down empty at 54.6, grey hand closes at 55.1 and keeps it; beats, props table and effects list agree. The door row has two hands and times, but the places given do not fit the drawn door, small, see faults"
   ],
   "B11": [
-   "fail",
-   "9 s is repaired. The last seconds are not: from 59.5 s to the end Nani's head stands in front of dead Nana while the voice says he comes back and never leaves"
+   "pass",
+   "Recomputed the last seconds with route.js and cover.mjs: Nana's face is 100 % seen from 58.4 to 61.2 s, x 0.54-0.61, y 0.39-0.44, through 'लौट' (59.6) and 'जाता' (60.8-61.2); it is covered only at 61.4 (17 %), after 'नहीं' has ended at 61.33. Nani, waiting at 0.9,-3.0, is out of the picture until 60.8"
   ],
   "HI-T1": [
    "pass",
@@ -104,35 +104,23 @@
    "Memory: Nana x 0.64, child x 0.21 at 12.9 s; night: Nana 0.74, you 0.34 at 48.5 s: same way round, photograph at x 0.58, y 0.15 above them. His face is out at 49.9 s and stays"
   ],
   "HI-B7": [
-   "fail",
-   "The cast table describes a new husband (combed-back hair, full white beard, no cap), but cast.js line 141 still draws a black cap and a moustache, and beat 15 still says black cap"
+   "pass",
+   "cast.js now draws the husband of the table: no cap, hair combed back in strands, full white beard to the chest, striped shirt under a dark waistcoat, broad head; beat 15 says the same. Read in code, not yet drawn"
   ]
  },
  "faults": [
   {
-   "id": "B11",
-   "at": 59.5,
-   "what": "Nani covers dead Nana in the pay-off. With the plan's own places (kneeling 0.74,-4.72 to the door 0.15,-3.0, 57.9-60.6 s; I took a straight walk) her head is about 1 m from the lens and 0.7 of the picture wide at 59-59.7 s. Nana's face is 56 % visible at 59.3, 21 % at 59.7 and 0 % from 60.0 to 61.2 s, so he is hidden as the stroke on 'लौट' (59.6) ends and all through 'फिर जाता नहीं' (60.4-61.4). route_check tests each head alone and stops testing him at 59.5. Let her shut the door from the side (one leaf, outside the line lens to Nana) or be at the door before the lens comes back, and test his face as uncovered to about 61.3 s",
-   "weight": "serious"
-  },
-  {
-   "id": "HI-B7",
-   "at": 56.0,
-   "what": "answers.md says the husband was redrawn, but cast.js line 141 draws a black cap and moustache without a beard, and beat 15 says 'a grey man in a black cap'. Only the cast table changed. Draw the man of the table and correct beat 15",
+   "id": "B12",
+   "at": 61.0,
+   "what": "Nani and the open door leaves are in the same place. In world.js the leaves open inwards by 109 degrees, so the right leaf stands from 0.53,-2.74 to 0.70,-3.24. She waits at 0.9,-3.0 and steps to 0.48 at the same depth: she goes straight through that leaf at 60.9-61.1 s (2 cm from its plane at 61.0), just as she enters the picture. At 61.4 'left hand on the left leaf' is impossible: that leaf's edge is about 0.8 m from her, so it would move by itself; at 61.7 both leaves sweep within 6 cm of her. The cover test does not know the door. Let her wait and step in behind the leaf ends (about z -3.4), or stand in the opening side with the right leaf already in her hand and reach the left one when it is near; add the leaves to the test. Also send her unseen walk (55.6-58) round behind the lens: the straight line from 0.74,-4.72 to 0.9,-3.0 goes through the lens, which stands at 0.9,-4.0",
    "weight": "small"
   },
   {
    "id": "B3",
-   "at": 8.9,
-   "what": "The rows stand one behind the other along the lens, so heads hide each other. Visible part of the head at 8.9 s: front-of-row man 37 %, woman 2 42 %, old man 51 %, girl 53 %, young bearded man 32 %; at 2.2-3.0 s man and woman 2 about 45 %. Mother, child, Nani, you and the elder are clear. 'Seven whole faces' in the paper test ignores this. Stagger the rows (for example x 0.55, 0.85, 1.0 from back to front) and count covered heads in route_check",
-   "weight": "small"
-  },
-  {
-   "id": "B12",
-   "at": 54.6,
-   "what": "The third cup is the empty spare, turned upright and set down; nobody fills it in the beats or the props table, yet 'Every effect finished' says it is poured and steams. The kettle is on the tray: give the pouring a hand and a time, or call the cup empty",
+   "at": 7.0,
+   "what": "New from the new places: woman 2 now stands close beside the seated mother, so from 6.4 to 7.8 s, while the child cries, she fills the left quarter of the picture with her head cut off by the top edge (head centre x -0.05, y 0.02, 24 % seen). A headless white sari next to the crying child. Move her a little out or back, or turn the lens slightly right",
    "weight": "small"
   }
  ],
- "summary": "Repair check: nine of the ten earlier faults are repaired in the plan (crowd in the picture, Nana stays, gesture the same way round, tear and falling rain visible); the husband is changed only in the table, not in his drawing. It goes back for one new fault made by the repair: Nani walks and stands in front of dead Nana from 59.5 s, exactly while the voice says he never leaves. Judged by arithmetic on route.js and by reading; nothing is drawn yet and I cannot hear the voice."
+ "summary": "Repair check: all four earlier faults are repaired in the plan, and dead Nana stays in full view until the voice has said he never leaves. Two small new faults come from the repair (Nani passes through the open door leaf at 61 s; a cut-off woman beside the child at 7 s), both to be cured by moving places and to be looked at in the picture gate. Judged by arithmetic on route.js, cover.mjs, world.js and by reading; nothing is drawn yet and I cannot hear the voice."
 }

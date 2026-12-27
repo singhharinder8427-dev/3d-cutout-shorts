@@ -39,9 +39,14 @@
    "2026-12-27 07:15 UTC",
    "storyboard",
    "storyboard v3 after round 2"
+  ],
+  [
+   "2026-12-27 07:18 UTC",
+   "build",
+   "plan gate open (round 3)"
   ]
  ],
- "stage": "storyboard",
- "note": "storyboard v3 after round 2",
- "time": "2026-12-27 07:15 UTC"
+ "stage": "build",
+ "note": "plan gate open (round 3)",
+ "time": "2026-12-27 07:18 UTC"
 }
