@@ -1,0 +1,190 @@
+{
+ "gate": "plan",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-27 07:17 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "0e6eee7a020ff88ff77abfe401c6f3cd557d0095c5edc9f986a1d1d95c52c150",
+ "sources": "7c2d2aeb3814b0e481ed0543e15794eea2a94c4c0596b34c01371feefbb4040c",
+ "items": {
+  "T1": [
+   "pass",
+   "Speech recognition of vo.wav (words.json, 239 words) has every word of script.txt, last word 'sardine' ends 73.52 s"
+  ],
+  "T2": [
+   "pass",
+   "Take and script agree word for word; the line left out of the film (four weeks) is out of script.txt too"
+  ],
+  "T3": [
+   "pass",
+   "cut_take.py only removes pieces, no tempo filter: 86.0 s to 73.8 s by one line and 35 pauses"
+  ],
+  "T4": [
+   "fail",
+   "Six cuts under 0.1 s in tighten_cuts.json; all in quiet places, no clipping seen in levels"
+  ],
+  "T5": [
+   "pass",
+   "Last line 67.96 to 73.52 s: 17 words in 5.6 s with gaps kept at 68.52, 70.58 and 70.96, not faster than the rest"
+  ],
+  "B1": [
+   "pass",
+   "Followed the route from ute to ute: one shore, every arrow crosses real sand, bar or water; loop gap 0.000; no cuts or fades"
+  ],
+  "B2": [
+   "fail",
+   "Frame 0 dog in mid leap, landing 0.36, run, flight, penguins by 3.4 s: never static; but the farmer's arm at 0.94 is outside the frame"
+  ],
+  "B3": [
+   "fail",
+   "Every line has an action and a word, but 'chickens' at 48.10 lands with the hens outside the picture"
+  ],
+  "B4": [
+   "pass",
+   "Read all 18 beats: trapper, farmer, mayor, burglar, dogs, foxes and penguins each have a feeling and its cause"
+  ],
+  "B5": [
+   "pass",
+   "Tidal island, dune cottage and this cast are not in the already-used list; the nearest is Fake toll booth's boss (fedora, thin mustache)"
+  ],
+  "B6": [
+   "pass",
+   "Tussock, 13 burrows, ute with crates, steel cage, trapper's box, cottage with a lane: every place is furnished"
+  ],
+  "B7": [
+   "fail",
+   "Sand, splash, wave and gate are planned to their end; the falling sardine at 71.69 to 72.06 is not physically possible"
+  ],
+  "B8": [
+   "fail",
+   "Heroes are named (bark, storm wave, gate), but the gate falls on 'catches' at 69.84, where there is no gap"
+  ],
+  "B9": [
+   "pass",
+   "2.8 height turns per 10 s against a limit of 3: close, but people scenes hold 1.40 to 1.44 m and the night stays low"
+  ],
+  "B10": [
+   "fail",
+   "Ran route_check.mjs: no problems (jolt 63, turn 149 deg/s), but the girl, hens and running dog are never tested and fall outside"
+  ],
+  "B12": [
+   "fail",
+   "Table covers most props with hands and exits; 2006 appears without a hand, shell and collars have no row"
+  ],
+  "B11": [
+   "fail",
+   "Pictures fit the words up to 57 s and in the last ten seconds; 'ten years later' fails, 2016 leaves the frame unread at 58.3"
+  ],
+  "EN-T1": [
+   "pass",
+   "Measured silences in vo.wav at -38 dB: longest 0.17 s; largest gap between words 0.54 s at 6.4 s with sounding tail"
+  ],
+  "EN-B1": [
+   "fail",
+   "Light changes from morning to storm, water has reflections and foam, but only one flower colour is named"
+  ],
+  "EN-B4": [
+   "pass",
+   "Colour table covers beats 1 to 18, base steel blue, teal, silver, indigo; warm things named (scarf, lamp, chain, bucket, combs, fox)"
+  ],
+  "EN-B5": [
+   "pass",
+   "Planned at 43.9 s: big white dog in moonlight, tiny penguins under her nose, white on blue"
+  ],
+  "EN-B2": [
+   "pass",
+   "No mascot or channel character anywhere in cast, beats or thumbnail"
+  ],
+  "EN-B3": [
+   "pass",
+   "Pace measured 3.02 m/s, 14.6 deg/s, 30 moves a minute, against Frozen fruit's 3.3, 12.1, 37; the comparison is a paragraph, not beat by beat"
+  ]
+ },
+ "faults": [
+  {
+   "id": "B11",
+   "at": 58.04,
+   "what": "The change from 2006 to 2016 cannot be seen. The wave is due at 58.04 (map.js starts it at 57.56), but the lens leaves the drawing at 58.2: its centre is at 67% of the width at 58.2, 86% at 58.3 and outside by 58.4. The number 2016 would be uncovered while flying out of frame, with no time to read it. Either the wave comes and goes by about 57.6 and 2016 rests 0.5 s, or the lens stays longer.",
+   "weight": "serious"
+  },
+  {
+   "id": "B3",
+   "at": 48.1,
+   "what": "The payoff of 'home to her chickens' is not in the picture. The hens' spot (2.75, 0.15) is at 131% of the width on 'chickens' (48.10), only touches the right edge (97 to 101%) at 48.3 to 48.5, then the lens whips back to the island. The bliss and the hen on her back get at most 0.2 s at the edge. The dog must also cover about 11 m between 46.9 and 48.32, after getting up and hopping down: about 8 m/s or more, called a 'lope' and said to arrive at 48.10. That will look like gliding. She needs an earlier start or a shorter way, and the lens must land on the hens.",
+   "weight": "serious"
+  },
+  {
+   "id": "B7",
+   "at": 71.69,
+   "what": "The last gag cannot happen as written. The sardine leaves the dog's mouth at 71.69 and lands on his nose at 72.06: 0.37 s of fall is about 0.67 m. His head is at 1.36 m, so her mouth would be at about 2 m, above the cage roof (1.98). A dog 0.75 m at the shoulder with her paws on a sill reaches roughly 1.4 m. The hatch, sill height, his crouch and which side she rears on (she may cover his face) are not planned.",
+   "weight": "serious"
+  },
+  {
+   "id": "B8",
+   "at": 69.84,
+   "what": "The gate crash is planned 'in the gap after catches', but there is no such gap: 'catches' runs 69.74 to 70.14 and 'someone' starts at 70.14. The crash at 69.84 falls on the key word. The real gap is after 'someone:' (70.58 to 70.80). Same trouble with the bark: her mouth opens at 38.82, on the word 'barks', while the hero sound is meant for the gap (39.22 to 39.46, only 0.24 s), so bark one is either silent or over the word.",
+   "weight": "serious"
+  },
+  {
+   "id": "B12",
+   "at": 56.74,
+   "what": "'On 2006 the number stands big under it': nobody writes it. The girl draws only until 56.0, so four big digits appear by themselves in the middle of the picture. No row in the props table for the number, the shell on the map, or the two collars the farmer holds and lets go in beat 14. The bucket row says it lies on its side until the night and also stands upright in beat 6.",
+   "weight": "serious"
+  },
+  {
+   "id": "B10",
+   "at": 55.0,
+   "what": "The storyboard says every face is inside the frame, but route_check.mjs never tests the girl, the hens, the dog running home, the pair of dogs or the storm foxes. Measured with the same camera: the girl's head is never inside, at 112% or more of the width when she 'jumps' (51.8) and at 101 to 167% while she draws (55.2 to 57). She would be a stick and a hand from outside the picture, and her spot is about 1.5 m from the drawing's centre. Add these points to the check.",
+   "weight": "small"
+  },
+  {
+   "id": "B2",
+   "at": 0.94,
+   "what": "The farmer's arm 'shoots out on sends' (0.94), but he has left the frame by 0.6 s (147% of the width at 1.0). The gesture that explains 'sends his dog' is not seen; give it to him in the first 0.5 s.",
+   "weight": "small"
+  },
+  {
+   "id": "T4",
+   "at": 22.31,
+   "what": "Six of the 35 cuts are under 0.1 s (0.040 to 0.090 s, in the take without the left-out line, at 20.38, 22.31, 31.82, 36.26, 47.63 and 74.30), which the rule says to leave alone. All are quiet (peaks -45 dB or lower, speech about -20 dB), so no word seems clipped.",
+   "weight": "small"
+  },
+  {
+   "id": "EN-B1",
+   "at": 54.5,
+   "what": "The only flowers named are pink pigface. The rule asks for small flowers in two or three colours; white and violet would fit the cold base.",
+   "weight": "small"
+  },
+  {
+   "at": 9.08,
+   "what": "The bucket hits his foot at 9.08, but he hops only on 'foot' at 10.76. For 1.7 s his reaction is not planned; write a frozen face or a slow swelling of pain, or it looks like a missed cue.",
+   "weight": "small"
+  },
+  {
+   "at": 17.3,
+   "what": "From 17.3 to 21 s the dog crosses the same bar the lens follows, while a fox steps onto it behind her. The board does not say where she is or whether she is seen, nor where that fox goes after 19.8.",
+   "weight": "small"
+  },
+  {
+   "at": 62.96,
+   "what": "Times in map.js and storyboard differ: the burglar walks on at 62.96 in map.js and at 63.64 on the board, the peck is 42.64 against 42.94, the fox's run 40.66 against 41.06, the wave 57.56 against 58.04. Pick one before building.",
+   "weight": "small"
+  },
+  {
+   "at": 66.5,
+   "what": "Two foxes swim a wild channel that two big dogs cannot cross. A viewer may ask why; a line of rocks or an ebbing moment would help.",
+   "weight": "small"
+  },
+  {
+   "at": 69.8,
+   "what": "The gate's side of the cage is not given. If he walks in from the south his back is to the lens and the 'mouth watering' is unseen.",
+   "weight": "small"
+  },
+  {
+   "at": 74.0,
+   "what": "The board says the first dog is not in the film after 49.5, yet the closing turn to frame 0 needs her in the ute with the farmer and hens. Give that last second a row.",
+   "weight": "small"
+  }
+ ],
+ "summary": "A strong, cold, lively plan with one connected place and a tested camera, but five beats do not work as written: 2016 leaves the frame unread, the hens are outside the picture on their word, the final sardine cannot fall that way, the gate crash sits on its key word, and 2006 writes itself. Sound and voice were judged by numbers and speech recognition only, not by ear."
+}

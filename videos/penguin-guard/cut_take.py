@@ -12,3 +12,6 @@ o=wave.open(T+'/take_original.wav','wb');o.setnchannels(1);o.setsampwidth(2);o.s
 json.dump([q if q['i']<73 else {**q,'start':q['start']-d,'end':q['end']-d} for q in ws if not 73<=q['i']<=81],open(T+'/words.json','w'))
 subprocess.run([sys.executable,R+'/tools/tighten_pauses.py',T,'--line','0.18','--inner','0.1','--thr','26'],check=True)
 subprocess.run(['ffmpeg','-v','error','-y','-i',T+'/vo.wav','-af','loudnorm=I=-15.5:TP=-1.2:LRA=11:linear=true','-ar','48000',V+'/vo.wav'],check=True);shutil.copy(T+'/tighten_cuts.json',V)
+# room for the bark: 0.38 s of the take's own room tone after "barks."
+w=wave.open(V+'/vo.wav');n=w.getframerate();z=np.frombuffer(w.readframes(w.getnframes()),'<i2').copy();w.close();q=int(39.16*n);e=range(q,int(39.44*n)-n//50,n//200);c=min(e,key=lambda i:np.mean(z[i:i+n//50].astype(float)**2))+n//100
+b=z[c-n//100:c+n//100].astype(float)*.5;r=np.tile(np.concatenate([b,b[::-1]]),40)[:int(.38*n)].astype('<i2');z=np.concatenate([z[:c],r,z[c:]]);o=wave.open(V+'/vo.wav','wb');o.setnchannels(1);o.setsampwidth(2);o.setframerate(n);o.writeframes(z.tobytes());o.close();print('bark gap opened at',c/n)
