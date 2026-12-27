@@ -50,3 +50,8 @@ The rows that are left, each looked at:
 - Small: no summer puddles at all; the lens stays at the shoving caps until 53.0 s; the four come back behind the lens at 51 s, so nobody's head is cut at 49.9 s; the farmer smiles at 66 s; branches of the big cedars hang higher (they had hidden the trunks in a straight line); frog lowered onto the cloth; no more angry grins; the switch cable runs away from her leg; the university fades in the fog; the bark of the fallen cedar is mirrored, no seam.
 - Found by me on the way: the machine, its crate, and the assistant now stand there from 28.0 s, the rod from 29.25 s, before the lens can see them (the machine used to appear at the lower edge at 29.4 s).
 - New LOOK rows in the report: 29.57 s old print (appears below the frame), 45.90 and 53.73 s university (last and first frame of its fade into the fog). The others are the same as before.
+
+# Picture, after round 2 (passed, 3 small)
+- The neighbour's lips: laugh / happy, like the farmer's, so his eyes stay closed while he speaks. Both of his lines.
+- The switch cable now sags from the box into the side of the machine; it no longer reaches the ground.
+- The caption "but" over his hat for about four frames: left as it is; the lens climbs past him to the university on that word.

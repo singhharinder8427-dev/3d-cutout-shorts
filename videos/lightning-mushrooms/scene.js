@@ -34,7 +34,7 @@ function folk(w) {
     w.early.push((T) => {
       let k = a.keys[0]; for (const q of a.keys) if (q[0] <= T) k = q; let [, pose, expr, marks] = k, i = 0, g = null, lean1 = 0; const vis = !(a.hide || []).some((h) => within(T, h)); while (i + 1 < a.at.length && a.at[i + 1][0] <= T) i++;
       const p = a.at[i], n = a.at[i + 1]; let x = p[1], z = p[2], y = yk(T) + heightOf(name, T); if (n && n[3]) { g = gait(T, p[0], n[0], [p[1], p[2]], [n[1], n[2]]); if (g) { x = g.x; z = g.z; y += g.bob; } }
-      const say = name === 'farmer' ? mouthAt(T, 36, 40, 'laugh', 'happy') || mouthAt(T, 239, 240, 'laugh', 'happy') : name === 'neighbour' ? mouthAt(T, 41, 45, 'laugh', 'smug') || mouthAt(T, 91, 96, 'laugh', 'smug') : null; if (say) expr = say;
+      const say = name === 'farmer' ? mouthAt(T, 36, 40, 'laugh', 'happy') || mouthAt(T, 239, 240, 'laugh', 'happy') : name === 'neighbour' ? mouthAt(T, 41, 45, 'laugh', 'happy') || mouthAt(T, 91, 96, 'laugh', 'happy') : null; if (say) expr = say;
       if (g) { marks = { ...marks, noLegs: true }; lean1 += (g.run ? -0.12 : -0.03) * Math.sign(g.dir[0] || 1); }
       lean1 += expr === 'scream' ? 0.014 * Math.sin(T * 10) : expr === 'laugh' && !say ? 0.026 * Math.sin(T * 9 + name.length) : expr === 'shiver' ? 0.010 * Math.sin(T * 14) : 0;
       if (name === 'farmer') { if ((T > W(30) && T < W(36) - 0.1) || (T > EV.burst + 0.25 && T < W(181)) || T > END + 0.62) y += 0.07 * Math.abs(Math.sin(T * 6.5)); if (T > W(59) - 0.06 && T < W(60)) lean1 += 0.05 * Math.sin((T - W(59)) * 16); if (T > W(238)) lean1 += 0.06 * sm(W(238) - 0.1, W(238) + 0.2, T); if (T > W(205) && T < W(207)) y += 0.03 * Math.sin(Math.PI * clamp01((T - W(205)) / 0.35)); if (within(T, [W(78), W(80) + 0.36])) lean1 += 0.05 * Math.sin((T - W(78)) * 17); }
