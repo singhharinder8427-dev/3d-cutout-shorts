@@ -14,9 +14,14 @@
    "2026-12-27 06:54 UTC",
    "voice",
    "take timed and trimmed: 63.2 s"
+  ],
+  [
+   "2026-12-27 07:01 UTC",
+   "storyboard",
+   "storyboard v1, going to the plan gate"
   ]
  ],
- "stage": "voice",
- "note": "take timed and trimmed: 63.2 s",
- "time": "2026-12-27 06:54 UTC"
+ "stage": "storyboard",
+ "note": "storyboard v1, going to the plan gate",
+ "time": "2026-12-27 07:01 UTC"
 }

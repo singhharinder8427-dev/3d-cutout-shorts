@@ -7,7 +7,7 @@ Invented or real: invented
 **The rule of the story, in one sentence.** Something thirsty at this station drinks from any used cup that is left whole; once it has taken one sip from your cup it is tied to you, not to the clay, so breaking the cup only helps before that first sip.
 **What the tea seller knows:** he once kept a cup himself. The one whole, full cup on his shelf is what it drinks from now. He never explains to customers, because nobody would believe him or buy tea; he only insists. He says it plainly to you when it is too late.
 **What the viewer sees and nobody mentions:** the ground is covered with shards; the full cup on his shelf goes down by a sip although nobody is near it.
-**Places:** a small foggy station in winter; your rented room is across the tracks, two minutes over the footbridge, and its window looks at the platform. You are a student who has just taken the room, so you do not know the stall. The stall is open all night because night trains stop here.
+**Places:** a small foggy station in winter; your rented upper-floor room is right beside the platform, across a narrow lane with an iron footbridge, and its window looks at the platform. You are a student who has just taken the room, so you do not know the stall. The stall is open all night because night trains stop here.
 
 | Line | When and where | Who is there, and how they got there | What the person believes now | Why they do not leave or act yet |
 |---|---|---|---|---|
@@ -34,3 +34,7 @@ Invented or real: invented
 - **Why your glass?** You drank from it, as you drank from the cup. Line 14 says it: it is after you now, not after the cup.
 - **Do you know about "one sip" too early?** No, the tea seller says it first in line 14.
 - **Not reused:** no food put out for a spirit as the solution (Grandmother's Plate): nothing here says that feeding it helps. No neighbour behind a wall, no knock, no locked door.
+
+## Settled with the storyboard
+- **The way home:** the platform lies on a bank, so your upper-floor room is level with it, across a narrow lane; an iron footbridge leads from the platform to your door. That is why you hear the station, why you run there in seconds, and why there is a kitchen below you.
+- **Night 2, the bulb stays on** after the smash: you would not sleep in the dark after that.
