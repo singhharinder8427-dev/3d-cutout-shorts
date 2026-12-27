@@ -28,8 +28,21 @@ Height and tilt = changes of direction per 10 s; wobbles = places of steady up-a
 | elephant-fence | "Perfect" (first draft: jitter) | 71.5 | 202 | 0.17 | 0.4 | 2.7 | 0 | 31 | 0.23 | 1.8 | 115 |
 
 **What it says.** The films before 26 Dec break today's height rule and many were loved anyway, so these numbers alone do not make a film good or bad. The user's rule 27 stands all the same, and the four newest films are all inside it; three of them (Cherry helicopter, Fish plane, Elephant fence) drew clear praise for the camera or the film.
-The rejected first draft of the Elephant fence measured jolt 239, tremble 0.76, stops 4.7; the "Perfect" version 31, 0.23, 1.8. `calm/english.json` is set between them: jolt 200, tremble 0.55, stops 3, turn 220.
-Cherry helicopter, Cow magnets and Fish plane go over one or more of these and were accepted: over the limit means *look at that second in motion*, not *always wrong*.
+The rejected first draft of the Elephant fence measured jolt 239, tremble 0.76, stops 4.7; the "Perfect" version 31, 0.23, 1.8. The first limits were set between them (jolt 200, tremble 0.55, stops 3, turn 220). **That was too tight: it made Buried underwear crawl** (user, 27 Dec 2026: "the camera is too slow").
+Now `calm/english.json` is the edge of Cherry helicopter, Cow magnets and Fish plane, whose cameras the user accepted: jolt 420, tremble 1.0, stops 5.5, turn 375. The rejected Elephant fence draft would pass these numbers; its shaking came from added shakes, vibrating people and jumping focus, which P2, P3 and `film_check.py` look for.
+
+### How lively is the camera (`pace.py`, 27 Dec 2026)
+| Film | Travel m/s | Turning deg/s | Clear moves a minute | Nearly still |
+|---|---|---|---|---|
+| **Frozen fruit (reference)** | 3.3 | 12.1 | 37 | 37% |
+| Cherry helicopter | 4.5 | 16.7 | 31 | 27% |
+| Fish plane | 5.4 | 10.7 | 20 | 16% |
+| Duck army (round 3) | 2.8 | 11.1 | 20 | 31% |
+| Cow magnets | 1.9 | 11.1 | 24 | 37% |
+| Elephant fence | 1.6 | 13.9 | 18 | 28% |
+| **Buried underwear, "too slow"** | 0.9 | 3.5 | 11 | 61% |
+
+Limits: at least 2.6, 9.5 and 20; at most 45% nearly still. Frozen fruit itself breaks the height rule (6.8 turns per 10 s): take its pace, not its bobbing.
 
 ## Hindi (Small Tales)
 | Film | The user | Length s | Words a min | Syll. a s | Longest silence s | Height | Tilt | Wobbles | Jolt | Tremble | Stops | Turn |
@@ -56,3 +69,14 @@ Only four finished films are kept in the repository as video (Airship rope, Cher
 | Telling voice takes apart | 6 of 6 right (3 English, 3 Hindi), and a foreign take was refused |
 
 Not measured: how the picture of the other 21 films would score, and anything by ear.
+
+## One go instead of drafts (27 Dec 2026)
+`onego.mjs` was tried on three versions whose faults were already known from inspected drafts, without drawing a film. A trace takes under a minute, the whole check with its pictures about 6 minutes; the drafts and their inspections took 2 h 17 min on Buried underwear.
+| Version | Serious faults the inspectors had found | Found by the trace | Missed |
+|---|---|---|---|
+| Duck army, round 1 | 9 | 5 (jar, newspaper, cap, basket in part, and the later card and hat) | dam changing colour; broken vacuum head; hero snap that misses; bucket in front of her: these need the pictures |
+| Duck army, round 3 | 2 | 2 (cap at 25.6 and 26.5, newspaper at 12.17) | none |
+| Buried underwear, round 1 | 3 | 3 (flag 13.93, sock 22.70, pair 70.70) | none; it also names the magnifying glass at 51.2, which two inspectors found only in the finished film |
+
+It cannot see: colours and reflections that jump, soil or cloth cutting through each other, shapes that are badly made, contact that misses by a little, shimmer. The pictures and the inspector are for those, and what still slips through is repaired in the finished film by rendering only those seconds.
+False alarms are normal (a prop changed behind something, a flip-book drawing): each is one look at one picture.

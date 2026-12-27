@@ -18,7 +18,7 @@ You talk to the user and run the makers. You do not write scripts, build or rend
 ## 3. Scripts and voices
 1. A maker messages you when its script has passed the script gate. When all are in (or after an hour, those that are), fetch their branches and show each: title, script, and nothing else but "Record these and send the files here, in any order."
 2. Changes the user wants: `send_message` to that maker with their exact words. **A voice take is the approval of its script** (as with Frozen fruit and Storm fall).
-3. Voices come as files in this chat: `python3 inspector/engine.py match <batch> <files...>` hears each and names its film. Anything it calls UNSURE you ask about. Commit, push, then message each maker: "Voice ready", the commit, and the path.
+3. Voices come in this chat, or straight in the film's own chat (both are fine; then check with `status` that it arrived). In this chat: `python3 inspector/engine.py match <batch> <files...>` hears each and names its film. Anything it calls UNSURE you ask about. Commit, push, then message each maker: "Voice ready", the commit, and the path.
 
 ## 4. While they work
 - Makers message you only when done or stuck. In between, check with `send_later` about once an hour while any is running: `python3 inspector/engine.py status <batch>`. A maker whose last turn failed or that has not moved for two hours gets one message; if that does not help, tell the user.

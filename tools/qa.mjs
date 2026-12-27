@@ -166,6 +166,8 @@ if (cmd === 'verify' || cmd === 'run') {
   } else if (cmd === 'verify') { console.log('no locked beats'); process.exit(0); }
   const todo = arg('beats', '') ? parseBeats([]) : has('all') ? allBeats() : allBeats().filter((b) => !lock.beats[b]);
   const bob = arg('beats', '') ? 0 : cameraCheck();      // the whole film's camera, on every full run
+  // a film whose scene.js is not written as `function b1(s)`, `b2(s)` ... has no beats this tool can find: never call that a pass (27 Dec 2026, duck army: it said "every beat is locked" and had measured nothing)
+  if (!todo.length && !Object.keys(lock.beats).length) { console.log('NOTHING MEASURED: no beats found in scene.js. Name them: --beats 1,2,3,... (every beat of the film)'); process.exit(1); }
   if (!todo.length) { console.log('every beat is locked'); process.exit(bob ? 1 : 0); }
   const data = metrics(todo);
   const nFail = report(data, data);

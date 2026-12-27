@@ -32,10 +32,11 @@ Gate letters: **S** script · **T** voice take · **B** storyboard · **P** pict
 **B8** The loud things are named (hero sounds), and the script leaves a gap near their loudest moment. (user, Cherry helicopter)
 **B9** The camera's height plan is a few long climbs and descents, one height through a scene. (user, Second Lamp)
 **B10** The route was tested in numbers before anything is built (`route_check.mjs` or like it): speed, turns, walls, heads in frame.
+**B12** The props table has a row for every thing anyone touches, from where it lies to where it ends, with a hand for every second it is off the ground. No "appears", no "is gone". (found: 7 of the 12 serious faults of trial 1's first drafts were props without a hand or without an exit)
 **B11** The picture on each beat is what the voice is saying then, the last ten seconds included. (user, Ghost army)
 
-## P: picture (the board, then the half-size draft watched as motion)
-Look at the draft's sheets, not only at stills: nearly every film since Iceland had faults that passed all numbers and showed only in motion.
+## P: picture (one go: the traced film and its set of small pictures, before the one full render)
+Nearly every film since Iceland had faults that passed all numbers and showed only in motion. The trace now follows every thing in every frame; judge each LOOK by its pictures.
 **P1** `tools/qa.mjs` passes on every beat at the 0.1 s step; `tools/qa.mjs camera` passes with the channel's `calm.json`. A fault in the picture that passes the numbers is still a fault.
 **P2** The camera does not bob, tremble, jolt or stop and go. No shake added "for weight". (user, Second Lamp: "jitters so much, moving up and down unnecessarily"; Elephant fence: "too much jitter and shakes")
 **P3** No abnormal blur: focus does not hunt or jump, faces and subjects are sharp, no motion smear on people. (user, Elephant fence: "abnormal blurs")
@@ -60,11 +61,12 @@ Look at the draft's sheets, not only at stills: nearly every film since Iceland 
 **P22** The detail level is at least the channel's best films: textured ground, real sky, plants, worn props. (user, every praise so far names "details")
 **P23** Mouths of quoted people follow the words; nobody else's mouth moves as if speaking. (user, Ghost army)
 **P24** Everything the approved storyboard promised is there, or the change is listed and is not worse.
+**P26** No protected or real emblems by accident: the red cross on white, real logos, real uniforms' badges. (found: Buried underwear, a volunteer's badge from the kit's `cross` pattern)
 **P25** The last picture is held about 0.4 s after the last word, then meets frame 0. (found: Empty crossroads)
 
 ## F: the finished film
 **F1** `inspector/film_check.py` on the exact file has no FAIL, and every LOOK it names was opened and judged.
-**F2** The picture is the inspected draft's picture. Closest faces, hands and signs read clean at full size. (found: Cow magnets' nostrils)
+**F2** This is the first time the film is seen moving: look for shaking, flicker, soil or water cutting through things, colours that jump. Closest faces, hands and signs read clean at full size. (found: Cow magnets' nostrils)
 **F3** Captions are exactly the spoken words, at the moment they are spoken. Check five places, two of them in the last ten seconds. (user)
 **F4** The hero sound is heard before it is seen, swells, and is loudest over the lens; its wind is a sound of its own. (user, Cherry helicopter, its only flaw)
 **F5** Every spoken word is still recognised in the full mix (run speech recognition on the film and on the bare take).
