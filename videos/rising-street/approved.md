@@ -11,3 +11,4 @@
 - Shot 1 shows the screws turning clearly, so the pickle jar joke lands.
 - If the trimmed take runs over 76 s, cut line 13 or the second half of line 9.
 - Silence in the voice the story needs: 53.7-54.2 s, after "whistle!": the false whistle squeaks and fails there (planned in storyboard.md).
+- User, 27 Dec 2026 (told by the parent chat), asked about the small points at 57.5 s and 58 to 59 s: "Leave Chicago as it is". The film stays unchanged. This is not a verdict on the whole film yet.
