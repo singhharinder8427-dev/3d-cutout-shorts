@@ -1,6 +1,6 @@
 // One person: a card for head and clothes, 3D ink arms whose hands go where the motion needs them, jointed legs that stand, run or bend over a seat (Standing Orders 5, 15, 16, 26).
 import * as THREE from 'three';
-import { Card, CARD_H, GEO, PX_M } from 'cutout';
+import { cardTextures, Card, CARD_H, GEO, PX_M } from 'cutout';
 import { M, noRay, SD, V } from './base.js';
 import { cardLight, LOOK } from './cast.js';
 import { hand, legs, pose } from './limbs.js';
@@ -8,6 +8,14 @@ import { lerp, SEAT, SIZE, sm } from './time.js';
 
 export const HIPY = (CARD_H - GEO.BODY_BOT) * PX_M, HEADY = (CARD_H - GEO.CY) * PX_M, HEADR = GEO.R * PX_M;
 const SOCK = { you: '#8d929c', pinky: '#f6f1ee', golu: '#5e3a22', meenu: '#6e472c', jassi: '#5a3a24', chhotu: '#d8622c', tara: '#6a4228', bhaiya: '#eef0f4', girl: '#8f98a4' };
+/** Every face is three large pictures the kit keeps for good, and this film paints about 300 of them: only the newest 36 stay, an older one is emptied and painted again (under a new key) when it comes back. */
+let CLOCK = 0; const FACES = new Map();
+function painted(c, cfg, expr, marks) {
+  const id = `${cfg.id}|${expr}|${JSON.stringify(marks)}`; let e = FACES.get(id); if (!e) FACES.set(id, (e = { n: 0, tex: null, used: 0 })); e.used = ++CLOCK;
+  const m = { ...marks, turn: (marks.turn ?? cfg.turn ?? 0.4) + e.n * 1e-7 }; e.tex = cardTextures(cfg, 'none', expr, m); c.set('none', expr, m);
+  const live = [...FACES.values()].filter((q) => q.tex).sort((p, q) => q.used - p.used); for (const q of live.slice(36)) { for (const k in q.tex) if (q.tex[k]) { q.tex[k].dispose(); if (q.tex[k].image?.getContext) q.tex[k].image.width = q.tex[k].image.height = 1; } q.tex = null; q.n++; }
+  return e;
+}
 export class Person {
   constructor(w, name) {
     this.w = w; this.name = name; const s = (this.s = SIZE[name]), girl = name === 'girl', c = (this.card = w.addCard(new Card(LOOK[name], { pose: 'none', expr: 'neutral', marks: { noLegs: true }, name, contact: false })));
@@ -22,7 +30,7 @@ export class Person {
   /** st: { show, extra, expr, marks, x, z, y, lean, back, sit 0..1, feet, dir, ground, dangle, hands: [spec, spec], light, spread } spec = { p: [x,y,z] on the card | w: Vector3, curl, each } */
   update(T, t, st) {
     const c = this.card, cam = this.w.camera, on = !!st.show; c.group.visible = on; for (const h of this.hands) h.visible = on; this.legs.visible = on; this.sh.visible = on && st.sit < 0.99; this.sh.material.opacity = 0.3 * (1 - (st.sit || 0)); if (this.bangles) for (const b of [...this.bangles, ...this.anklets]) b.visible = on; c.extra = !!st.extra; if (!on) return;
-    const cfg = st.back ? this.look.back : st.sit > 0.5 ? this.look.sit : this.look; if (c.cfg !== cfg) { c.cfg = cfg; c.pose = null; } c.lightNow = st.light; c.motion.lean = st.lean || 0; const marks = { noLegs: true, ...(st.marks || {}) }; if (st.back) delete marks.fear; const expr = st.back ? 'back' : st.expr, mk = JSON.stringify(marks); if (mk !== this.mk || c.expr !== expr || c.pose === null) { this.mk = mk; c.set('none', expr, marks); }
+    const cfg = st.back ? this.look.back : st.sit > 0.5 ? this.look.sit : this.look; if (c.cfg !== cfg) { c.cfg = cfg; c.pose = null; } c.lightNow = st.light; c.motion.lean = st.lean || 0; const marks = { noLegs: true, ...(st.marks || {}) }; if (st.back) delete marks.fear; const expr = st.back ? 'back' : st.expr, mk = JSON.stringify(marks); if (mk !== this.mk || c.expr !== expr || c.pose === null || !this.face?.tex) { this.mk = mk; this.face = painted(c, cfg, expr, marks); } if (this.face) this.face.used = ++CLOCK;
     c.group.position.set(st.x, st.y || 0, st.z); c.update(t); c.face(cam); c.group.updateMatrixWorld(true); const s = this.s, yaw = c.group.rotation.y, right = V(Math.cos(yaw), 0, -Math.sin(yaw)), toCam = V(Math.sin(yaw), 0, Math.cos(yaw)); this.right = right; this.toCam = toCam;
     for (let i = 0; i < 2; i++) { const sd = i ? 1 : -1, r = st.hands[i], q = r.w ? r.w.clone() : this.at(r.p[0], r.p[1], r.p[2] ?? 0.05), sh = this.at(sd * 0.118, 0.965, st.back ? -0.014 : 0.014), d = q.clone().sub(sh), len = d.length(), max = 0.66 * s; if (len > max && !r.far) q.copy(sh).addScaledVector(d, max / len); const dir = q.clone().sub(sh).normalize(), fg = r.f ? r.f.clone() : dir.clone().add(V(0, q.y > sh.y - 0.12 * s ? 0.55 : -0.15, 0)).normalize(), slack = Math.max(0, 0.5 * s - len);
       pose(this.hands[i], q, fg, toCam.clone().multiplyScalar(-1), sh, (r.bend && r.bend.lengthSq() > 0.012 ? r.bend.clone() : right.clone().multiplyScalar(sd * (0.05 + slack * 0.5)).add(V(0, -0.05 - slack * 0.45, 0)).addScaledVector(toCam, st.back ? -0.03 : 0.03))); if (r.each) this.hands[i].userData.each(r.each, r.th ?? 1); else this.hands[i].userData.curl(r.curl ?? 0.5);
