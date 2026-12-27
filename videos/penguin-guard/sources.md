@@ -30,12 +30,13 @@ Pages opened and read on 27 Dec 2026 unless marked. Real place: Middle Island, W
 | Lonely after a few weeks, she went home (13) | S2 (three weeks, loneliness, swam to shore), S5 (ran home), S13 (two weeks) |
 | Fox prints came back once she had left (14) | S4 (exact, from the scientist who ran the trial); S1, S9 (foxes return when no dog is there) |
 | Later dogs work in pairs so they are not lonely (15) | S3 (exact), S15 (pairs), S4 (sisters) |
+| The town went on with more dogs after the trial (15) | S7 (dogs back every year since the first four-week trial), S10 (successful trial), S4 (two more trained after the test) |
 | 2006 (16) | S1, S2, S4, S6, S7, S15 |
 | Nearly 200 ten years later (16) | S15 (nearly 200 by 2016), S12 (just under 200, Jan 2016), S8 (more than 200 by 2016-17) |
 | Bad weather kept the dogs away and foxes came back (18) | S3, S9, S15 (August 2017) |
 
 ## Invented staging (say so in the description)
-The fox trapper, his cage, the sardine, the chips and the gull, every quoted line, the single night with one fox, the farmer's whistle.
+The fox trapper, his cage, the sardine, the dropped bucket, every quoted line, the single night with one fox, the farmer's whistle.
 
 ## Caveats
 - **The danger is not over.** In August 2017 foxes killed about 140 penguins while the dogs were away; another attack came in 2019. By Sep 2026 no dog had stayed the night for two years (unsafe boardwalk, deep channel) and nobody knows how many penguins are left (S1, S8). So the script stays in the past ("there were nearly 200") and says the foxes came back. The description must say this plainly.

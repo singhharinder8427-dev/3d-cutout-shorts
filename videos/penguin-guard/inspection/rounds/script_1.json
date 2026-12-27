@@ -1,0 +1,86 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-27 06:48 UTC",
+ "subject": "script.txt",
+ "subject_sha": "e5f87b8bd40426d0464dfc201cb9e277990afc2ecc67a349e92f4a7da6032eb7",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "I read ABC 2019, ABC 2017, Audubon and Wikipedia. Fewer than 10 left, foxes at low tide, 2006, nearly 200 by 2016, pairs against loneliness, prints back once she left, 2017 attack in bad weather: all there. The four weeks I saw only in search extracts of several pages (S7 gave 403, S6 and S10 came back empty)."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 12 pass, 1 warn (length), 0 fail."
+  ],
+  "S3": [
+   "pass",
+   "Every line has a picture. Line 6 needs a sign or calendar for the four weeks; line 16 is the growing colony."
+  ],
+  "S4": [
+   "pass",
+   "Everyone is brought in before acting, and the order is clear. Two small stumbles, listed as faults: 'her' in line 7, and the bait in line 9 that nobody put in the cage."
+  ],
+  "S5": [
+   "fail",
+   "Line 2 repeats line 2 of Buried underwear: 'a crow steals her sandwich' is now 'a seagull steals his chips'. Line 3 repeats line 3 of Chicken glasses: 'What's next, tiny library cards?' is now 'What's next, a cat guarding fish?'"
+  ],
+  "S6": [
+   "pass",
+   "No real person is named or quoted; the trapper is invented; the 2017 deaths are only implied in line 18."
+  ],
+  "S7": [
+   "pass",
+   "The last line answers the sardine insult of line 7 and ends on a dog on duty, which leads back to a dog being sent. No 'subscribe'."
+  ],
+  "EN-S1": [
+   "pass",
+   "The core is true and sources.md lists the invented parts: trapper, cage, sardine, chips and gull, quotes, single fox night, whistle. The description must carry that list."
+  ],
+  "EN-S2": [
+   "fail",
+   "256 words, about 73 s by the tool. The aim is 225-240; five finished films I counted have 226 to 241. Still inside the 76 s once accepted, so small."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: the odd act (chicken dog sent to penguins), then 'not to chase them, but to save their lives'."
+  ],
+  "EN-S4": [
+   "pass",
+   "Quoted mockery (3), calm whistle (4), You see stakes (5), sardine gag (7, 9, 11, 19), cage against dog on one night (8-11), You see fact with numbers (16), It's like (17), gag last (19)."
+  ],
+  "EN-S5": [
+   "pass",
+   "'Why Penguins Hired a Chicken Farmer's Dog': Why shape, 7 plain words, does not say how it ends."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S5",
+   "what": "Lines 2 and 3 reuse two jokes of recent films on this channel. Line 2: a bird steals the mocker's snack, same gag in the same place as Buried underwear (crow, sandwich). Line 3: 'What's next, ...?' is the Chicken glasses insult, same place. Both need a new joke; the gull and chips must go, not just change species.",
+   "weight": "serious"
+  },
+  {
+   "id": "EN-S2",
+   "what": "256 words, 16 over the 225-240 aim. Cutting 15 or so would leave room for pauses and the bark.",
+   "weight": "small"
+  },
+  {
+   "id": "S4",
+   "what": "Line 7: 'throws her a smelly sardine' is the first time the dog is 'her', right after 'the trapper' and 'the town'. Say 'throws the dog'.",
+   "weight": "small"
+  },
+  {
+   "id": "S4",
+   "what": "Lines 7 and 9: the cage is set up and the sardine is thrown to the dog, then the fox takes 'the bait'. No bait was mentioned. Bait the cage with sardines in line 7.",
+   "weight": "small"
+  },
+  {
+   "what": "Line 6 sets a four-week deadline and nothing answers it: the dog goes home and new dogs come, but we never hear whether the town said yes. A few words in line 15 would close it.",
+   "weight": "small"
+  }
+ ],
+ "summary": "True, clear and well built, with a good last gag, but its second and third lines repeat jokes from Buried underwear and Chicken glasses, in the seconds that matter most. The rest is small: a little long, one unclear 'her', unmentioned bait, and a deadline left open."
+}
