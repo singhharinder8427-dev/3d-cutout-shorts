@@ -1,0 +1,141 @@
+{
+ "gate": "final",
+ "round": 1,
+ "passed": true,
+ "time": "2026-12-27 09:03 UTC",
+ "subject": "out/no-one-cries.mp4",
+ "subject_sha": "fbaa5bac0dd3117bc209f7514cc532c372cc98daa651f78ab4dcc03baba22cca",
+ "sources": "67ac023e27035f78c589ddc78b35b6e3e268c9dae000bdc75989e86eeb968939",
+ "items": {
+  "F1": [
+   "pass",
+   "film_check report carries this file's exact sha256 (fbaa5bac), 0 FAIL. All LOOKs opened: 6.13, 11.13, 11.63, 16.07, 43.83, 44.20, 55.53, 55.70, 57.97 are fast pans; 55.67-55.73 and 57.93-58.00 are only plain wall passing in a pan; 34.0 is the lens backing away while the boy walks"
+  ],
+  "F2": [
+   "pass",
+   "No shake, flicker or repeated frame: frame differences checked over all 1866 frames, smallest are in the held close-up at 21.6 s. Full-size frames at 7.9, 31.4, 38.2, 48.4, 50.8, 54.3, 57.0 s: faces, hands and photographs are clean. Restarted seconds at 6.0 and 18.0 s join without a jump"
+  ],
+  "F3": [
+   "pass",
+   "Read against word times: 1.33 'मरने पर' (1.24), 14.0 'रो' (13.90), 31.33 'पकड़' (31.34), 45.0 'जाती है' (45.04), 49.33 'रो' (49.335), 57.0 'रोई' (56.97), 59.0 'रो' (58.975), 61.67 'इसीलिए' (61.51). Spelling is the script's; voice offset 0 ms"
+  ],
+  "F4": [
+   "pass",
+   "By numbers only: rain fades in from 23.95 before it is seen thick at 24.7, swells before the stop at 44.8, then everything drops from about -22 to -30 dB, and the held rain crashes at 50.95 at -11.7 dB, the loudest effect of the film. Wind and rain are separate recordings"
+  ],
+  "F5": [
+   "pass",
+   "Speech recognition (large-v3-turbo) on film and bare take, eight pieces each: every spoken word comes back in the mix. Differences are spelling-level only ('आँगीली' for आँख गीली 5.7 s, 'हो लौट' for वो लौट 59.4 s, 'कपरक देती' for कप रख देती 54.6 s)"
+  ],
+  "F6": [
+   "pass",
+   "Grab hit at 31.32 and her hand closes on the cup at 31.30-31.37; third cup touches the tray about 54.5-54.57, sound 54.585; door leaves meet about 61.8, slam 61.82; rain falls at 50.95 with its crash. The grab and the cup share their second with 'पकड़' and 'कप', but both words are recognised in the mix"
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264 yuv420p bt709, 53 MB, decodes to the end without an error. 6.8 Mbit/s in all, a little under the 8-10 named, but no blocks or banding seen in the full-size frames"
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title, two other titles, description in the channel's shape, pinned comment and the CC0 credit line. sources.md says the story is invented, no fact to source"
+  ],
+  "F9": [
+   "pass",
+   "Tear-wiping hand is on the right in the memory (12.7-15 s), the photograph and the dark (47.5-51 s), same ring; two cups at 28-33 s, third at 54.5 s; no body, rite or cause shown; 62.2 s, under 70; clothes and home are Indian all through"
+  ],
+  "HI-F1": [
+   "pass",
+   "sfx_sources.md lists freesound CC0 recordings with ids; every id in used.txt is in the list. Score runs 0 to 62.2 s, breaths and gasps at 8.5, 32.1, 45.6, 48.0, 50.8 s, a hit on each scare (8.4, 31.3, 48.0, 50.95). Heart about 70 a minute at 19 s, 128 at 31 s, 132 at the end. 259 cues, more than 90-125, because heartbeats and footsteps are counted one by one"
+  ],
+  "HI-F2": [
+   "pass",
+   "Bed at 45.0-46.1 s falls to -30 to -36 dB after the rain is cut; just before the crash (50.4-50.6) it is about -25 to -27 dB, and the scare at 50.9-51.0 is -11.7 dB, some 14 dB louder"
+  ],
+  "HI-F3": [
+   "pass",
+   "Voice over bed while speaking: 10.6 dB measured by me from film minus take, 9.9 dB in the maker's audio report. Grandfather's lines at 14-15 and 49.3-50.9 s are recognised"
+  ],
+  "HI-F5": [
+   "fail",
+   "Measured in every 3 and 5 s. From 8 s on it is good (6 to 13.5 dB under the voice). In the opening it lies 15.3-16.2 dB under for about 0-5 s and 16.7 dB in 5-8 s, and through a phone-like filter (nothing below 200 Hz) 16-19 dB. That is just over the line for longer than 3 s, and it is the stretch that leads to the first scare at 8.4"
+  ],
+  "HI-F4": [
+   "pass",
+   "One Hindi line, one English question, the headphones line, six hashtags; nothing longer"
+  ],
+  "P2": [
+   "pass",
+   "Camera height stays between 1.0 and 1.1 m, seven slow reversals in 62 s; no tremble in the path at 33-35 s or anywhere. The steps that show at the beat changes are uneven sampling times in the path file, not in the film. Fast turns only at 11.2-11.5 and 15.4-15.6 s, into and out of the memory"
+  ],
+  "P3": [
+   "pass",
+   "Close faces at 7.9, 31.4, 48.4, 50.8 and 57.0 s are sharp at full size, no smear on people; only far backgrounds are soft (11.0 s, the boy behind the mother)"
+  ],
+  "P4": [
+   "fail",
+   "All 15 joins opened, before and after: clean. One snap: 51.73 to 51.77 s, in the full morning light, his shriek, standing hair, pale skin and sweat become a flat face with combed hair in a single frame, before Nani has fully come in"
+  ],
+  "P9": [
+   "pass",
+   "Black line arms and round hands joined to shoulders at 7.9, 17.6, 31.4, 33.6, 54.3 s; the dead men's are grey, same build. Garland at 1.2-1.6: both hands visible, left one beside his chin now. Umbrella, tiffin and cups are in the hand"
+  ],
+  "P10": [
+   "pass",
+   "Frame by frame: garland 1.20-1.66 (two hands), umbrella 24.1-24.7 (hand on the hook first), cup 31.2-31.8 (his and her hand), tiffin 33.4-33.8 (by its handle), tray 52.3-52.9, third cup 54.0-54.6 (her hand behind the rim, half hidden by steam and by the cup), door leaves 61.4 (her two arms). The gamchha and slippers gone from the chair at 46.3 s are the story"
+  ],
+  "P13": [
+   "fail",
+   "Faces are whole and above the captions, feelings read: pity 7, terror 9.7, calm menace 31.4, dread 36, horror 50.8, Nani's shock 52.9 then resignation 53.5. But in the morning the boy's face is in brown shade at 52.3 s, then a hard slanting shadow edge lies over his cheek and chin until about 55 s"
+  ],
+  "P16": [
+   "pass",
+   "Passed door frames at 27.3, 37.0, 39.2 and 61.0 s, the chair at 31 s and the window at 56 s: always through the opening or in front, never into a surface. The brick wall fills the picture at 38.9-39.0 s only, meant as the change to midnight, not touched by the lens"
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-F5",
+   "at": 0,
+   "what": "0-8 s: bed 15.3-16.7 dB under the voice (16-19 dB as a phone plays it), a little too thin before the first scare. Lift the score and wind about 2 dB up to 8 s; only the mix changes, no picture",
+   "weight": "small"
+  },
+  {
+   "id": "P4",
+   "at": 51.77,
+   "what": "Shriek, standing hair and pale skin turn into the flat morning face in one frame, in open view. A blink or two in-between frames would hide it",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 52.3,
+   "what": "52.3-55 s: the boy's face is first in brown shade, then cut by a slanting shadow edge over cheek and chin, beside two evenly lit faces",
+   "weight": "small"
+  },
+  {
+   "at": 56.7,
+   "what": "56-57.5 s: through the neighbour's window a burnt-out white strip shows between the top of the kitchen wall and the roof; it draws the eye above the dead husband",
+   "weight": "small"
+  },
+  {
+   "at": 53.0,
+   "what": "52.6-53.7 s: tea steam lies as pale patches on Nani's cheeks and looks like powder",
+   "weight": "small"
+  },
+  {
+   "at": 37.9,
+   "what": "25-26 and 37.4-38.6 s: the umbrella's shadow stops in a hard line at his chin",
+   "weight": "small"
+  },
+  {
+   "at": 27.1,
+   "what": "27.07-27.3 s: the drops shaken from the umbrella start as a level row of dots across the back of his head and drift slowly",
+   "weight": "small"
+  },
+  {
+   "at": 54.0,
+   "what": "52-60 s: the whole lower third of the picture is bare red floor while the people sit high in the frame",
+   "weight": "small"
+  }
+ ],
+ "summary": "The story reads without words: the wiping hand in the memory, in the photograph and in the dark, then the third cup; motion, joins, hands and camera are clean. Eight small faults, none that would stop the user. Sound was judged only by measurement and speech recognition, I cannot hear it."
+}
