@@ -24,3 +24,12 @@
 - B12: the girl kneels east of the drawing, Warrnambool at her knee. Printed by route_check.mjs: GIRL'S REACH shell 0.47 m; digits 0.79 0.65 0.55 0.48 m (farthest point of each); stick tip at most 0.78 m, at 56.0 s. Face, drawing and number stay in the picture together.
 - B3 40.4 s: the lens aims at the fox's mouth (route_check now follows the mouth). B3 19.2 s: board says she walks on "cross", as in beasts.js.
 - Third dog moved in front of the cage, her head tested; rearing dog 0.3 m nearer; the run starts at 47.8 on board and path.
+
+# Picture: every LOOK of onego, looked at one by one
+Repaired after the first run: mayor and farmer vanishing at 55.37 (now gone before the lens comes back); stick across the girl's face and the "6"; flat white wave (now broken foam); white block of spray in the storm; the newspaper that looked like a plank; dogs' heads outside the storm picture; hard-edged lamp light; penguins too small at "waddle home"; the shaking pair now sits in the burrow the lens stops at; straight scratches in the water (a texture seam); glowing blobs on wet sand at night.
+Right as they are:
+- Animals and fish "appear/vanish" (3.47, 16.33, 32.80, 39.27, 39.63, 47.70, 48.43, 48.60, 67.37 to 67.77): they are always there; the trace counts them in and out as the lens passes or a mesh is covered (grass, dog, cage bars, caption).
+- 9.27 and 10.47: the bucket covers the sardine in it; his hopping foot replaces the standing one (same place). 11.27: free arm for the drawn one, same hand.
+- 23.73, 23.80, 24.57, 24.60: the sardine goes from his hand to the hook, then the next one is lifted out of the bucket in his hand. 32.67: the fox carries it in its mouth. 40.27: it falls out of the open mouth. 45.13: the third penguin throws it up and swallows it. 71.33 to 72.37: the dog carries and drops it.
+- 55.80, 56.47, 56.80: the stick is in her hands all the time (it changes hands while she sets down the shell); the trace takes the other hand.
+- 57.23 to 58.60: the wave comes in from the left and drains away. 62.23, 62.27: the lamp flickers once and stays on. 68.50, 70.13: wire and hat of the trapper while he walks in and trips. 66.20: a change of face, not of light: the mayor shouts.

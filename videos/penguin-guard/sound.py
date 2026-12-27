@@ -64,7 +64,7 @@ for q in S:
     n = q.get('kind') or os.path.basename(q['file'])[:-4]
     if n in HERO or (n == 'breaker' and q['duck'] < 0.5): continue
     if q['t'] < 0.05 or n == 'paws' and q['t'] == 0: q['gain_db'] += 2.5; continue
-    q['gain_db'] = round(q['gain_db'] - (1.0 if not q.get('duck') or q['duck'] < 0.45 else 2.6), 1); q['duck'] = max(0.72, q.get('duck', 0)) if q.get('duck', 0) >= 0.45 else q.get('duck', 0.4)
+    q['gain_db'] = round(q['gain_db'] + (5.0 if 6 < q['t'] < 39 or 40.6 < q['t'] < 47.5 else 1.0) - (2.6 if n in ('sea', 'storm') and q['t'] > 45 else 0), 1); q['duck'] = max(0.72, q.get('duck', 0)) if q.get('duck', 0) >= 0.45 else q.get('duck', 0.4)
 # ---- the band
 music = {'style': 'score', 'loop': LEN, 'seed': 33, 'gain_db': -14.0, 'chords': ['C', 'G', 'Am', 'F', 'C', 'F', 'G', 'C', 'Am', 'F', 'C', 'G', 'Am', 'Dm', 'Am', 'E', 'C', 'G', 'F', 'G', 'Am', 'F', 'C', 'G', 'C', 'F', 'Am', 'Dm', 'Am', 'F', 'G', 'C'], 'hits': [round(EV['foot'], 2), round(EV['bark'], 2), round(EV['wave'], 2), round(EV['gate'], 2)], 'lead': [18, 22],
          'breaks': [[EV['foot'], E(35) + 0.3, 0.08], [E(44), W(46), 0.3], [E(48) - 0.05, W(50), 0.2], [EV['fall'], W(86), 0.2], [W(103), EV['snatch'] + 0.3, 0.12], [W(125), W(127), 0.0], [EV['peck'] - 0.1, W(141), 0.15], [W(151), W(154), 0.15], [E(209), W(210) + 0.05, 0.0], [EV['trip'], W(230), 0.03], [EV['let'], W(236), 0.2], [END + 0.02, END + 0.3, 0.1]]}

@@ -16,7 +16,7 @@ export const RELEASE = W(172) - 0.08, LEASH = [1.45, 0.12];
 /** at: [[T, x, z, 'go'?]], keys: [[T, pose, face, marks]], show: [[from, to]], crouch: T -> metres lower, arms: [[side, from, to, T -> [x, y, z]]]. */
 export const ACT = {
   farmer: {
-    show: [[-1, W(66)], [W(168), W(182)], [W(209) - 0.3, W(222) - 0.3], [LEN - 1.6, H]],
+    show: [[-1, W(66)], [W(168), E(178) + 0.08], [W(209) - 0.3, W(222) - 0.3], [LEN - 1.6, H]],
     at: [[0, ...FARMER], [W(168), 3.98, -0.28], [W(209) - 0.3, ...LEASH], [LEN - 1.6, ...FARMER], [H, ...FARMER]],
     keys: [[0, 'standNoL', 'shout', TL], [W(6), 'hips', 'smug', TL], [W(35), 'hips', 'neutral', TL], [W(48) - 0.24, 'hipsNoR', 'neutral', TC], [W(48) - 0.02, 'hipsNoR', 'sleepy', TC], [E(48) + 0.34, 'hipsNoR', 'happy', TL], [E(48) + 0.62, 'hips', 'happy', TL], [W(168), 'free', 'happy', TL], [RELEASE + 0.3, 'cheer', 'laugh', TL], [W(209) - 0.3, 'free', 'scream', TL], [W(214), 'free', 'shout', TL], [LEN - 1.6, 'hips', 'happy', TL], [LEN - 0.35, 'standNoL', 'shout', TL]],
     arms: [['R', W(48) - 0.24, E(48) + 0.62, (T) => { const u = sm(W(48) - 0.24, W(48) - 0.02, T) * (1 - sm(E(48) + 0.36, E(48) + 0.6, T)); return [FARMER[0] + lerp(0.2, 0.055, u), landY(...FARMER) + lerp(0.62, 1.145, u), FARMER[1] + lerp(0.12, 0.1, u)]; }], ['L', -1, W(6), (T) => { const u = sm(-0.35, 0.05, T); return [FARMER[0] - 0.62 * u - 0.1, 0.95 + 0.34 * u, FARMER[1] + 0.18]; }], ['L', LEN - 0.35, H, (T) => { const u = sm(-0.35, 0.05, T - LEN); return [FARMER[0] - 0.62 * u - 0.1, 0.95 + 0.34 * u, FARMER[1] + 0.18]; }], ['L', W(168), RELEASE + 0.3, (T, c) => c.collar(2, T)], ['R', W(168), RELEASE + 0.3, (T, c) => c.collar(3, T)], ['L', W(209) - 0.3, W(222), (T) => [LEASH[0] - 0.36 - 0.03 * Math.sin(T * 9), 0.92 + 0.02 * Math.sin(T * 7), LEASH[1] + 0.16]], ['R', W(209) - 0.3, W(222), (T) => [LEASH[0] - 0.20 - 0.03 * Math.sin(T * 9 + 1), 0.80 + 0.02 * Math.sin(T * 7 + 1), LEASH[1] + 0.2]]],
@@ -34,12 +34,12 @@ export const ACT = {
       ['L', EV.gate + 0.02, H, (T, c) => { const u = sm(EV.gate + 0.02, W(230), T); return [lerp(c.x - 0.3, HIM[0] - 0.29, u), lerp(1.2, HATCH.y0 + 0.055, u), lerp(c.z + 0.1, CAGE.z + CAGE.d / 2 + 0.035, u)]; }], ['R', EV.gate + 0.02, H, (T, c) => { const u = sm(EV.gate + 0.02, W(230), T); return [lerp(c.x + 0.3, HIM[0] + 0.29, u), lerp(1.2, HATCH.y0 + 0.055, u), lerp(c.z + 0.1, CAGE.z + CAGE.d / 2 + 0.035, u)]; }]],
   },
   mayor: {
-    show: [[W(168), W(182)], [W(209) - 0.3, W(222) - 0.3]],
+    show: [[W(168), E(178) + 0.08], [W(209) - 0.3, W(222) - 0.3]],
     at: [[0, 1.78, -0.62], [W(209) - 0.3, 2.3, -0.42], [H, 2.3, -0.42]],
     keys: [[0, 'wave', 'happy', TL], [W(172), 'wave', 'shout', TL], [W(174), 'wave', 'laugh', TL], [W(209) - 0.3, 'balance', 'scream', TL], [W(213), 'balance', 'worried', TL], [W(216), 'balance', 'shout', TL]], arms: [],
   },
   girl: {
-    show: [[W(168), W(176)], [W(178), W(200)]],
+    show: [[W(168), W(176)], [W(178), W(196) + 0.3]],
     at: [[0, 1.12, -0.88], [W(178), ...GIRL], [H, ...GIRL]],
     keys: [[0, 'cheer', 'laugh', TR], [W(178), 'free', 'neutral', { turn: -0.5 }], [E(183) - 0.1, 'free', 'happy', { turn: -0.5 }], [W(186) - 0.05, 'free', 'neutral', { turn: -0.35 }], [E(187) - 0.42, 'free', 'happy', TC], [EV.wave - 0.05, 'cheer', 'surprised', TL], [EV.wave + 0.34, 'cheer', 'laugh', TL], [W(191), 'cheer', 'laugh', { turn: 0.2 }]],
     crouch: (T) => (T > W(178) ? 0.27 * (1 - sm(EV.wave - 0.15, EV.wave + 0.08, T)) : 0),
