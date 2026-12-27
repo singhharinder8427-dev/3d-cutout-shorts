@@ -36,7 +36,7 @@ function world() {
   const OWN = {
     bhaiya: { switch: (T) => [lhand, { w: swP.clone().add(V(0.0, -0.045, 0.03)), each: ONE, f: V(0.1, 0.85, -0.5), far: true }], keyStop: (T) => [lhand, { w: key(1).add(V(-0.02, 0.05 + press(T, EV.stop), 0.03)), each: ONE, f: V(0.2, -0.9, -0.35), far: true }], keyPlay: (T) => [lhand, { w: key(2).add(V(-0.02, 0.05 + press(T, 23.3), 0.03)), each: ONE, f: V(0.2, -0.9, -0.35), far: true }], wristsB: (T) => [{ p: [-0.28, 1.05, 0.13], curl: 0.03, f: V(0, 1, 0) }, { p: [0.28, 1.05, 0.13], curl: 0.03, f: V(0, 1, 0) }] },
     chhotu: { tug: (T) => { const q = P.you.at(-0.17, 0.82, 0.05); return [{ p: [-0.18, 0.72, 0.08], curl: 0.6 }, { w: q.add(V(0.012 * Math.sin(T * 12), -0.01, 0)), curl: 0.9 }]; } },
-    girl: { hug: (T) => { const y = P.you, b = 0.006 * Math.sin(T * 2.2), r = P.girl.right.clone(); return [{ w: y.at(0.05, 0.8 + b, 0.115), curl: 0.35, far: true, f: r.clone(), bend: r.clone().multiplyScalar(-0.2).addScaledVector(P.girl.toCam, 0.12) }, { w: y.at(-0.03, 0.87 + b, 0.13), curl: 0.35, far: true, f: r.clone().negate(), bend: r.clone().multiplyScalar(0.2).addScaledVector(P.girl.toCam, 0.12) }]; } },
+    girl: { hug: (T) => { const y = P.you, b = 0.006 * Math.sin(T * 2.2), r = P.girl.right.clone(); return [{ w: y.at(0.05, 0.8 + b, 0.115), curl: 0.35, far: true, f: r.clone(), bend: r.clone().multiplyScalar(-0.2).addScaledVector(P.girl.toCam, 0.12) }, { w: y.at(-0.03, 0.87 + b, 0.13), curl: 0.35, far: true, f: r.clone().negate(), bend: r.clone().multiplyScalar(0.05).add(V(0, -0.2, 0)).addScaledVector(P.girl.toCam, 0.1) }]; } },
   };
   const lightOf = (who, T, x, z) => { const d = dark(T), c = CAM(T), dir = V(0.35, 0.8, 0.62), mo = V(0.75, 0.5, 0.3), D = dir.lerp(mo, d), side = Math.max(-0.9, Math.min(0.9, (D.x * c.r[0] + D.z * c.r[2]) * 1.5)); void x;
     if (who === 'girl') return { level: T < 12 ? 0.44 : T < 30 ? 0.6 : 0.8, tint: '#cfdcff', shade: '#5a6cb4', shadeK: 0.62, side: 0.5, cast: 9, rim: 0.5, rimTint: '#a8c0ff' };
@@ -54,7 +54,7 @@ function world() {
       if (k.c && u > 0) { const c = CH[k.c]; x = lerp(x, c[0] + Math.sin(c[2]) * 0.03, u); z = lerp(z, c[1] + Math.cos(c[2]) * 0.03, u); y = lerp(y, SEAT - HIPY * s1 + 0.012, u); face = V(Math.sin(c[2]), 0, Math.cos(c[2])); }
       if (mine) { x = lerp(x, -0.01, u) - 0.085 * sm(W(169) - 0.1, W(171) + 0.3, T); z += 0.15 * u; y += 0.125 * u; dangle = 0.055; out = 0.26; }
       // bodies: a drop into the seat, dancing, laughing, trembling, turning towards what they fear
-      const toC = V(cam.x - x, 0, cam.z - z).normalize(), dir = st.dir ? V(st.dir[0], 0, st.dir[1]) : null, far = dir && dir.dot(toC) < -0.45, scared = marks.fear ? tremble(T + s1 * 7, marks.fear * 0.55) : null, laugh = /glee|yGlee|relief|tease/.test(expr) && !st.feet && u > 0.9 ? 1 : 0; if (laugh) { y += 0.008 * Math.abs(Math.sin(T * 13 + s1 * 40)); lean += 0.03 * Math.sin(T * 6.5 + s1 * 50); } if (scared) { x += scared.dx * 0.6; lean += scared.lean * 0.6; }
+      const toC = V(cam.x - x, 0, cam.z - z).normalize(), dir = st.dir ? V(st.dir[0], 0, st.dir[1]) : null, far = u < 0.5 && backAt(who, T), scared = marks.fear ? tremble(T + s1 * 7, marks.fear * 0.55) : null, laugh = /glee|yGlee|relief|tease/.test(expr) && !st.feet && u > 0.9 ? 1 : 0; if (laugh) { y += 0.008 * Math.abs(Math.sin(T * 13 + s1 * 40)); lean += 0.03 * Math.sin(T * 6.5 + s1 * 50); } if (scared) { x += scared.dx * 0.6; lean += scared.lean * 0.6; }
       const dance = !st.feet && u < 0.05 && L > 23 && L < 26.6 && !['meenu', 'golu'].includes(who) ? 1 : 0; if (dance) { lean += 0.06 * Math.sin(T * 8.5 + s1 * 30); up = 0; }
       if (st.run && dir) lean -= 0.09 * st.env * Math.sign((dir.x * CAM(T).r[0] + dir.z * CAM(T).r[2]) || 1) * Math.min(1, Math.abs(dir.x * CAM(T).r[0] + dir.z * CAM(T).r[2]) * 1.5);
       if (L > 57 || (T > EV.on5 && T < AGAIN)) if (!mine && who !== 'girl' && who !== 'bhaiya' && T < AGAIN) { const j = Math.abs(Math.sin(T * 7 + s1 * 60)); up = 0.05 * j * (who === 'chhotu' ? 1.5 : 0.8); y += up; }
@@ -73,6 +73,14 @@ function world() {
   s.traverse((o) => { if (o.isInstancedMesh) o.userData.openings = true; }); w.P = P; w.chairs = chairs; return w;
 }
 // Every beat is a window on the same built world, so nothing can differ between beats and it is built once.
+/** Is this person seen from behind? One answer per frame for the whole film; a turn that lasts under a third of a second is left out, so nobody flickers. */
+const BACKS = {};
+function backAt(who, T) {
+  if (who === 'girl') return false; const n = Math.round(END * 30); if (!BACKS[who]) {
+    const raw = Array.from({ length: n }, (_, i) => { const st = state(who, i / 30); if (!st.dir) return 0; const p = CAM(i / 30).p, x = p[0] - st.x, z = p[2] - st.z; return (st.dir[0] * x + st.dir[1] * z) / (Math.hypot(x, z) || 1) < -0.45 ? 1 : 0; });
+    for (let len = 1; len <= 10; len++) for (let i = 1; i < n; ) { let j = i; while (j < n && raw[j] === raw[i]) j++; if (j < n && j - i === len && raw[i] !== raw[i - 1]) raw.fill(raw[i - 1], i, j); i = j; } BACKS[who] = raw; }
+  return !!BACKS[who][Math.min(n - 1, Math.max(0, Math.round(T * 30)))];
+}
 let BASE; class Beat extends World {
   constructor(from, to) { super(); BASE ||= world(); BASE.scene.clear = () => BASE.scene; Object.assign(this, { from, base: BASE, scene: BASE.scene, camera: BASE.camera, cards: [...BASE.cards], sun: BASE.sun, dof: BASE.dof, grade: BASE.grade }); this.asserts = checks(BASE, from, to); }
   update(t) { this.base.update(this.from + t); }
