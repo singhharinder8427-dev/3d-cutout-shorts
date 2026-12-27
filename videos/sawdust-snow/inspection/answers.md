@@ -20,3 +20,6 @@ Changed from the storyboard: frame 0 is seen from the west with a heap of sawdus
 - Snowball: a plain white lump until he skids into it; it turns round and shows its sad face on "one sad".
 - 9.3-10.3 s: two blue mittens stick out of the wood and wave; the boy wears them.
 - 65.4 s: he leans his head to the coat. 45.0-45.5 s: the bucket stays in the wood. 10.55 s: his face is clear of chips. 31.95 s: he wrings a twisted cloth. 57 s: the scanner line fades out with the count. The floating leaves and the grey church spire are gone. 73.9 s: longer empty gap in the swing; his side turns back to April after it has left the picture.
+
+# After picture round 2 (passed): the small faults repaired before the render
+Boss holds the cloth with his own two hands; the boy's hood arm is short and in front; her cup arm bends outwards; the mop turns inside her fist at 71.4 s and inside his at 72.7-72.9 s; the bucket bites into the wood; the white village walls behind the trees are grey-blue. Left: she leaves and comes back in the loop swing (73.85-74.0 s), which is the loop.
