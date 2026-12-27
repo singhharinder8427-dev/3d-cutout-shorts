@@ -37,3 +37,9 @@ After round 2 (passed), changed again: the one-go check had hidden failing beats
 - Lens 0.16 m over the floor at 50.5 to 51.2: now 0.25 m.
 - Heads cut at the edge: 0.6 s and 36 to 40 s the lens stands a little further back, so you are whole beside the phone. Where the lens passes somebody on its way to somebody else, that person counts as passing (`extra`): you 0.75 to 3.0 and 55.0 to 56.05 (into and out of your phone), Maa 3.96 to 4.62, 25.1 to 25.2, 42.4 to 42.95 (out of the glass) and 46.25 to 48.9 (past her to the door), him to 12.4 (behind her phone).
 - Round 2's small ones: the hand that picks us up opens in the middle, then goes round the lower edge (51.25 to 51.6). Maa's arm to the lens bows a little more but still looks nearly straight, since it runs towards the lens. The other three stay.
+
+Final film (`out/dont_come_home_hindi.mp4`), what each LOOK of film_check is:
+- P3 54.27: his lips between two words ("अब", "ये भी").
+- P5 4.33 and 25.0: the lens pulls back past Maa and her phone; 31.27: it dives into her phone; 50.0: the phone falls; 51.6: Maa's face goes from horror to crying; 56.6: the call is cut and the glass goes black.
+- P7 16.5: Maa opens her eyes after shutting them; the lens itself is calm.
+- Picture gate round 3 passed on this exact scene; its six small faults stay and go into the last message.
