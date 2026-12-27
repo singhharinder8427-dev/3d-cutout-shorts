@@ -1,92 +1,104 @@
 {
  "gate": "final",
- "round": 1,
+ "round": 2,
  "passed": true,
- "time": "2026-12-27 08:24 UTC",
- "subject": "out/dont_come_home_hindi.mp4",
- "subject_sha": "ca60b9658877a76b8a73bd450c507c95f713961eff3c7d9f84aa960bf45557f1",
+ "time": "2026-12-27 09:07 UTC",
+ "subject": "out/dont_come_home_hindi_v2.mp4",
+ "subject_sha": "a8dcaf7e028addb21250557bd0d0c5e3add2086cb707aa68fde16f5000729d84",
  "sources": "72c75ec660ad140766f436a87f09297415eabaf7b20d7c9f1b19dc61a4ed0278",
  "items": {
   "F1": [
    "pass",
-   "Report for this exact file has no FAIL. All 9 LOOKs opened: 54.27 lips between two words; 4.33 and 25.0 lens pulling back past Maa's phone; 31.27 dive into her phone; 50.0 and 51.6 Maa's face changes; 56.6 call cut, glass goes black; 16.5 Maa opens her eyes. Only 56.63 is a small fault (see faults)"
+   "Report is for this exact file (sha256 a8dcaf7e...): 0 FAIL. All 9 LOOKs opened: 4.33, 9.37, 25.0, 31.27 are the lens passing Maa or diving into her phone; 32.47 and 41.37 a change of expression; 50.0 Maa's horror face as the phone falls; 54.27 his lips between two words; 56.60 the call going dark (see F2, small)."
   ],
   "F2": [
    "pass",
-   "All motion sheets plus close strips at 17.3-18.3, 19.2-21.1, 23.6-24.3, 28.7-30.6, 36.4-38.7, 45.1-45.7, 48.3-52.3 s: no shaking lens (0.45 px), no flicker, no cutting through things. Full-size faces clean at 5.2, 8.0, 10.9, 33.6, 41.4, 53.4, 56.1 s; signs (chai, 299, timetable, Didi, Maa) spelled right. Six glass crossings match before and after. Walk away 29.7-30.6 s is seen from behind with stepping feet"
+   "All 10 motion sheets, the joins and the loop opened. No shake (0.45 px), the six flights through the glass match before/after (2.30, 19.07, 22.00, 31.50, 42.47, 55.07), nothing cuts through anything. Faces, shirt print, price tag and hands clean at full size at 9.0, 17.0, 23.1, 41.6, 53.8, 55.9 s. Small snaps and hand shapes are in the faults."
   ],
   "F3": [
    "pass",
-   "Checked against the word times: 11.0 haan, 23.8 ulte, 26.0 papa ko, 48.1 cheeni (word 48.09), 53.4 bata diya na (53.28-53.84), 56.1 kahan (55.66-56.12): right word on screen each time, spelled as in the script"
+   "Checked against words.json: 4.27 चेहरा (word 4.28), 20.0 आज ही ली (20.02), 33.5 पाँच (33.45), 45.33 पीछे से (45.41), 53.0 माँ ने (52.79), 55.9 कहाँ (55.66). Right words, on time; last two are in the last ten seconds."
   ],
   "F4": [
    "pass",
-   "By numbers only: rush through the glass starts about 0.4 s before each crossing (cue 1.88, crossing 2.30) and lifts the effects track from -31 to -24 dB at 2.0 s; phone on the floor cue 50.47, landing 50.50, loudest -3.5 dB in the report. No helicopter-like vehicle, so no separate wind needed"
+   "By numbers: the rush through the glass starts at 1.88 s, before the crossing at 2.30, swells from -27 to -21 dB at 2.2 s and is a recording of its own (glass0-5). Hero levels against the voice: loudest -7.4, -8.4, -4.1, -9.7 dB, all inside the limits."
   ],
   "F5": [
    "pass",
-   "large-v3-turbo on the finished film: 220 of 226 words, bare take 219 of 226; the misses are in the same lines in both"
+   "I ran hear.py on this mp4 itself: 222 of 226 words in the film, 219 of 226 in the bare take. His lines at 27.0, 46.5 and 52.8 s are recognised."
   ],
   "F6": [
    "pass",
-   "Cup cue 28.70 against hand on cup 28.72; drop 50.47 against landing 50.50; steps placed on the foot plants; hit 48.83 falls after 'hai' ends at 48.80, before 'phone' at 49.03. Shout layer at 41.65 lies over 'bhaago', still recognised"
+   "Door opens 45.13-45.5, creak starts 45.12; hit 48.83 in the breath after है, his grin appears 48.87; phone falls from 49.97, crack at 50.47 as it lies on the rug; cup lifted 28.7. Compared cue times with frames; the hits lie between the words."
   ],
   "F7": [
    "pass",
-   "1080x1920, 30 fps, H.264, yuv420p, 57.2 s, 45 MB. 6.0 Mbit/s video is under the usual 8 to 10, but full-size frames at 8.0 and 53.4 s show no blocks or banding"
+   "1080x1920, 30 fps, H.264 yuv420p, bt709, 47.7 MB, 57.2 s. 6.4 Mbit/s for the picture is under the usual 8-10, but full-size faces and red captions show no blocks."
   ],
   "F8": [
    "pass",
-   "publish.md has title and two others, description, pinned comment, sound credits (CC0), sources: none, invented story"
+   "publish.md has title, description, pinned comment, CC0 credits note and sources (invented story)."
   ],
   "F9": [
    "pass",
-   "User's line: the connection must be felt simply. 6.7-9.2 s: him laughing in the phone and him eating at the table, same size, side by side, same shirt; 55.7-56.5 s the two face to face. New people, kurta with dupatta, toran, thali, garlanded photo. 57.2 s, under 70"
+   "Both halves of the connection held large at 6.7-9.0 s and again at 55.7-56.5; new Indian characters, kurta and dupatta, garlanded photo, thali; 57.2 s, whole story. The requested sound fix is in: see HI-F5."
   ],
   "HI-F1": [
    "pass",
-   "147 cues in 57 s, 44 recordings all CC0 with ids and page pattern in sfx_sources.md; heartbeat slow 17.3, mid 27.0, fast 41.2 s; breaths, gasps, hits at papa, 48.83, 51.67. More cues than 90-125 (154 a minute) but every word is still recognised. Music runs throughout except the planned stops at 44.86 and 52.2 s"
+   "44 recordings listed by freesound number, all CC0, page address given; no code-made sound. Score 0 to 57.2 s, heartbeat slow 17.3 and 22.4, middle 27.0 and 34.4, fast 41.2, 48.9 and 55.1. 149 cues, above 90-125, but steps and ambience loops are counted and speech stays clear."
   ],
   "HI-F2": [
    "pass",
-   "Mix falls to -28 dB at 45.15 s before the voice from behind, and to about -24 dB at 52.2-52.8 s before his close face. The big hit at 48.83 is 7 to 10 dB over the effects just before it (-16 against -23 to -26); it comes after his line, not after silence, as storyboarded"
+   "The stop at 44.86 leaves only clock and thud tail, about -25 dB for the breath before तभी. The biggest hit at 48.83 reaches -14 dB against -23 to -24 just before it, about 10 dB louder. A riser runs into it, so that second is low but not silent."
   ],
   "HI-F3": [
    "pass",
-   "Voice 10.4 dB over the bed (audio report); his lines at 27.1, 46.5 and 52.8 s are fully recognised in the film"
+   "My own measure on the film: voice 10.7 dB over everything else while speaking (audio report 10.1). Words recognised, see F5."
+  ],
+  "HI-F5": [
+   "pass",
+   "bed_check.py: 5.2 to 14.9 dB under the voice in every 5 s window, none over 15. My stricter measure on the mp4: 11 to 15 dB from 3 to 17 s, thinnest 15.8-16.4 in the first 3 s and 15.2-15.4 near 19-23 s, borderline and not over a real scare. Door at 45.12: the 700-7000 Hz band jumps from about -45 to -30 dB as the leaves move and to about -17 to -20 at 46.1-46.4, so it stands clear of the bed."
   ],
   "HI-F4": [
    "pass",
-   "One Hindi line, one English question, headphones line, hashtags; no long Hindi text"
+   "One Hindi line, one English question, the headphones line, hashtags."
   ]
  },
  "faults": [
   {
    "id": "F2",
-   "at": 56.63,
-   "what": "You go from drained face, hair on end and sweat to the calm frame-0 face in one single frame as the call is cut; reads as a snap, though the glass going black hides part of it",
+   "at": 56.62,
+   "what": "Drained face, hair on end and sweat snap to the calm face in one frame as the call is cut; the glass going dark draws the eye away",
    "weight": "small"
   },
   {
-   "at": 45.2,
-   "what": "The door swinging open behind Maa cannot be heard: the effects track is at -38 dB from 45.2 to 45.6 s while the voice is at about -12, because the creak starts softly and is ducked. The first sight of him in the doorway has no sound of its own; the creak was planned",
-   "weight": "small"
-  },
-  {
+   "id": "F2",
    "at": 51.25,
-   "what": "His hand reaching for the phone is a black lump on his chest for about 0.2 s, hard to read as a hand",
+   "what": "His reaching hand is a black lump on his chest for about 0.2 s, hard to read as a hand",
    "weight": "small"
   },
   {
-   "at": 55.0,
-   "what": "The red caption lies on his chin and mouth edge for about 0.2 s as the lens leaves the phone; from 53 to 55 s red captions lie over the mirrored print on his shirt",
+   "id": "F2",
+   "at": 29.6,
+   "what": "As he gets up with the tea he turns from front to back within about 0.1 s and the cup shrinks to a grey wedge on his chest for a moment",
    "weight": "small"
   },
   {
-   "at": 19.9,
-   "what": "The price tag stands upright above the fork hand and grows when picked up; it is the other hand that should hold it, but both hands merge into one black ball",
+   "id": "F3",
+   "at": 53.0,
+   "what": "From 53 to 54.7 s the red captions lie on the mirrored print of his yellow shirt, and at 55.0 on his chin; still readable by their dark edge",
+   "weight": "small"
+  },
+  {
+   "at": 23.6,
+   "what": "His full cheek while chewing is drawn as a thin ring round the mole; close up it looks more like a mark than a mouthful of rice",
+   "weight": "small"
+  },
+  {
+   "at": 20.0,
+   "what": "The price tag stands upright above the fork hand and both hands merge into one black ball, so it is unclear which hand holds it",
    "weight": "small"
   }
  ],
- "summary": "Nothing here would make the user stop the film: the two-of-him picture reads at once, the crossings are seamless, movement and captions are clean. Sound was judged only by numbers and speech recognition, not heard; the one thing worth raising is the door creak at 45.2 s, which is drowned by the voice."
+ "summary": "The film passes: the two sound repairs are measurable (the bed is never more than 15 dB under the voice by the film's own check, and the door creak now stands out at 45.1 and 46.1 s) and the picture has only small slips that nobody would stop for. Sound was judged only by numbers and speech recognition; I cannot hear it."
 }

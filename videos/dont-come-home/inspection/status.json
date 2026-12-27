@@ -44,9 +44,14 @@
    "2026-12-27 09:04 UTC",
    "sound",
    "version 2: new mix, colours corrected; final gate next"
+  ],
+  [
+   "2026-12-27 09:08 UTC",
+   "done",
+   "version 2: 57.2 s, 48 MB, sound repaired, bt709, final gate passed"
   ]
  ],
- "stage": "sound",
- "note": "version 2: new mix, colours corrected; final gate next",
- "time": "2026-12-27 09:04 UTC"
+ "stage": "done",
+ "note": "version 2: 57.2 s, 48 MB, sound repaired, bt709, final gate passed",
+ "time": "2026-12-27 09:08 UTC"
 }
