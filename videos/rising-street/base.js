@@ -4,6 +4,7 @@ import { merge } from 'cutout';
 
 export * from './time.js';
 import { clamp01, hash, lerp, sm } from './time.js';
+export const rng1 = (seed) => { let a = seed * 9301 + 49297; return () => { a = (a * 9301 + 49297) % 233280; return a / 233280; }; };
 export const TAU = Math.PI * 2, UP = new THREE.Vector3(0, 1, 0);
 export const V = (x, y, z) => new THREE.Vector3(x, y, z);
 export const rgb = (h) => { const c = new THREE.Color(h).convertLinearToSRGB(); return [c.r * 255, c.g * 255, c.b * 255]; };

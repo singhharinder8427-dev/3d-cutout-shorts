@@ -19,9 +19,14 @@
    "2026-12-27 07:11 UTC",
    "storyboard",
    "take trimmed to 75.0 s without speed-up; the cake line is left out for length"
+  ],
+  [
+   "2026-12-27 07:26 UTC",
+   "build",
+   "plan gate passed in round 2; building"
   ]
  ],
- "stage": "storyboard",
- "note": "take trimmed to 75.0 s without speed-up; the cake line is left out for length",
- "time": "2026-12-27 07:11 UTC"
+ "stage": "build",
+ "note": "plan gate passed in round 2; building",
+ "time": "2026-12-27 07:26 UTC"
 }
