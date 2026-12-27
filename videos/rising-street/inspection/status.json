@@ -39,9 +39,14 @@
    "2026-12-27 09:51 UTC",
    "sound",
    "music and 95 effects mixed, all sound numbers pass; two parts rendered again; final gate next"
+  ],
+  [
+   "2026-12-27 09:58 UTC",
+   "done",
+   "76.3 s, 85 MB, final gate passed in round 1, 8 small points open"
   ]
  ],
- "stage": "sound",
- "note": "music and 95 effects mixed, all sound numbers pass; two parts rendered again; final gate next",
- "time": "2026-12-27 09:51 UTC"
+ "stage": "done",
+ "note": "76.3 s, 85 MB, final gate passed in round 1, 8 small points open",
+ "time": "2026-12-27 09:58 UTC"
 }

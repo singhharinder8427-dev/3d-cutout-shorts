@@ -1,0 +1,135 @@
+{
+ "gate": "final",
+ "round": 1,
+ "passed": true,
+ "time": "2026-12-27 09:58 UTC",
+ "subject": "out/rising-street.mp4",
+ "subject_sha": "8996c09472f5a929b58a149c23d93602af53bac4121384adbea929932480e790",
+ "sources": "11cf761199ba56b93a2e0a3f776081b193a8897ac4dd851a4abb10f28344c67f",
+ "items": {
+  "F1": [
+   "pass",
+   "Report for this file has no FAIL. Opened every LOOK: 45.77 shop front edge passing the lens; 7.63, 14.67, 15.07, 23.0, 24.63, 33.23, 33.67, 65.03, 66.87 fast pans; 42.83 face change after the whistle; 46.03 pull-back from the gentleman; 53.7 hush filled by the sour whistle; loop 76.3 to 0.0 goes on under the row."
+  ],
+  "F2": [
+   "pass",
+   "No shake or flicker of surfaces. Builder at 16.5 and 35.0, lady at 45.1, newspaper at 64.2, staff at 61.1 read clean large. Puddle reflections steady 18-21 s. Small: a man's legs and feet sink into the screw's timber block at 58.2 and 59.27."
+  ],
+  "F3": [
+   "pass",
+   "Read on frames against words.json and against recognition of the film: 5.2 'screws,', 26.8 'crack,', 45.1 'shopping,', 61.1 '4', 68.2 'and the muddy', 72.5 'hooks them', 74.7 'these!'. All the spoken words, on time."
+  ],
+  "F4": [
+   "pass",
+   "By numbers, not by ear: screws start at 0.13 with the picture in the opening; builder's whistle 33.9-34.9 peaks -3.1 dB to the voice, 6,000 screws -5.2, sour whistle -2.5 as a phone plays them. No flying hero or wind of its own in this story."
+  ],
+  "F5": [
+   "pass",
+   "faster-whisper small.en on the film and on the bare take gave the same word list with no difference, including 'whistle' at 53.3 and 'these' at 32.7."
+  ],
+  "F6": [
+   "pass",
+   "Cue times against frames: bite 10.24 / teeth on boot 10.26; crack 26.83 / crack open 26.8; boots clap 32.78 / touch 32.8; finger pop 57.16 / finger up 57.13; second boot off about 68.26 / 68.26. The clap and the sour whistle fall on 'these' and 'whistle', but that is the contact and both words are recognised."
+  ],
+  "F7": [
+   "pass",
+   "ffprobe: 1080x1920, 30 fps, h264, 8.6 Mbit/s, 84.6 MB, 76.3 s."
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title, description, pinned comment, sources, voice and CC0 credits, thumbnail second."
+  ],
+  "F9": [
+   "pass",
+   "Cold throughout (blue 80%, warm 0%). No wall cracks for real, only the clay model at 26.8; nobody turns at 57-59; no rollers, drinks or office staff."
+  ],
+  "EN-F1": [
+   "fail",
+   "Voice 13.3 dB over the bed, score music, 95 effects (target 70-90). Hero peaks are louder than the 5 to 9 dB target: broadband -3.7 (sour whistle, 54.0), -4.6 (boot off, 68.3), -4.7 (whistle, 34.7); phone band -2.5 to -5.4. Every word still recognised, so small."
+  ],
+  "EN-F3": [
+   "pass",
+   "cool.py passes on film (-16.8) and thumbnail (-19.5). Thumbnail matches the frame at 47.93-47.97 without caption; three big faces and a purple shop; publish.md names 47.95."
+  ],
+  "EN-F2": [
+   "pass",
+   "True, invented and good-to-know parts, sources, 'Voice: AI generated', 7 hashtags, one question in the description."
+  ],
+  "P2": [
+   "pass",
+   "Trembling 0.60 px (max 1.3); no jolts or wobble in the camera report. Strips at 1.9-2.7, 34.97-35.9, 54.0-55.1, 75.3-76.2 glide in one direction. Pace passes too."
+  ],
+  "P3": [
+   "pass",
+   "No soft stretches measured; builder 35.03, seller 32.6-33.0, lady 72.33 sharp; no smear on people in the pans at 14.7 and 33.3."
+  ],
+  "P4": [
+   "pass",
+   "All 13 joins opened, before and after match (8.40, 12.30, 14.63, 17.10, 24.23, 29.00, 33.33, 41.10, 48.63, 54.23, 59.13, 66.20, 70.50). Small: a pale post top crosses the bottom left for two frames at 54.23-54.27."
+  ],
+  "P9": [
+   "pass",
+   "Black line arms with round hands: whistle hand 16.5 and 34.7, hat hand 45.1, held hands 47.95, umbrella 72.33. Small: the raised arm of the builder is lit grey on a grey background at 57.2-57.8 and nearly disappears; the finger itself reads."
+  ],
+  "P10": [
+   "pass",
+   "Boot to teeth 10.03-10.26 with the hand; boot grabbed by hand 29.23-29.37; hat 44.67-45.1; boots hang on the umbrella hook 73.0-75.3. Boots stay in the mud when he steps out 67.8-68.3. The clay people sliding at 28-29 are on a tilted board."
+  ],
+  "P13": [
+   "pass",
+   "Seller laughing 14.3, menacing 32.8, ashamed 74.2, crying 75.0; builder calm 57.4, puffing 34.7; aunt shocked 2.0, worried 7.0; gentleman worried 47.95. Small: workers' own raised arms draw a dark line across their faces at 5.2, 24.0, 37.9."
+  ],
+  "P16": [
+   "pass",
+   "34.97-35.4 lens swings beside the builder's head, 57.87-58.07 beside a worker and a screw, 22.9-23.6 through the open sewer, 45.77 past the shop front: none is entered. 58.0 screw stands over a face for about 3 frames in the turn."
+  ]
+ },
+ "faults": [
+  {
+   "id": "EN-F1",
+   "at": 54.0,
+   "what": "hero sounds peak 1 dB or so louder than the 5-9 dB target (sour whistle -3.7 broadband) and 95 effects instead of 70-90; words still recognised",
+   "weight": "small"
+  },
+  {
+   "id": "F2",
+   "at": 58.2,
+   "what": "angry worker in the green cap stands inside the screw's timber block: one foot missing, the other pokes out of its front; again at 59.27",
+   "weight": "small"
+  },
+  {
+   "id": "P4",
+   "at": 54.25,
+   "what": "pale top of a post crosses the bottom left corner for two frames",
+   "weight": "small"
+  },
+  {
+   "id": "P9",
+   "at": 57.5,
+   "what": "the builder's raised arm is grey on grey, so hand and finger look loose beside his head",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 37.9,
+   "what": "raised arms draw a dark line across the workers' faces, like a crack (also 5.2 and 24.0)",
+   "weight": "small"
+  },
+  {
+   "at": 32.7,
+   "what": "the seller's outlined brown goatee still reads as a second open mouth, also 72.5 and 74.2",
+   "weight": "small"
+  },
+  {
+   "at": 42.0,
+   "what": "two nights pass in 2 s (42.0 and 43.4): the picture dims by a third twice; it glides, but some may take it for flicker",
+   "weight": "small"
+  },
+  {
+   "at": 54.8,
+   "what": "after the false whistle several men nearby still smile broadly, which weakens the danger",
+   "weight": "small"
+  }
+ ],
+ "summary": "Nothing serious: the story reads at every line, the camera is lively and steady, all joins hold and the picture is cold; eight small faults are listed. Sound was judged only by numbers, cue times and speech recognition, not heard."
+}
