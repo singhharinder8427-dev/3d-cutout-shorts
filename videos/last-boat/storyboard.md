@@ -64,7 +64,7 @@ They stay ordinary, kind people. No blood, no wounds, no drowning shown; they ar
 | 14 | 48.08 | बच्ची, "भैया, हमारे **पैर सूखते क्यों** नहीं?" | she pulls your sleeve twice, looks up with big honest eyes, her lips say the line; on **पैर** she looks down at the floor. Your laugh stops; you look for an answer | she says "our" and looks at YOUR feet | you and her | her voice, one drip |
 | 15 | 51.97 | **नीचे** देखते हो, **तुम्हारे पैर भी गीले** | **THE picture again:** your eyes go down, the lens goes with them, **your hand takes the bag by its strap and pulls it away (52.0-52.5)**. Its bottom is soaked; under it no dry patch: your hem dark and dripping, feet shining, sandals black with water, the pool all round. A drop swells at your hem and falls on **गीले**. The picture stays on the feet to 54.4 s; as the lens comes up the others are looking at you kindly, as at one of their own; your face is white, mouth open without a sound (horror) | - | down to the feet, held | one drop, alone, then the hit |
 | 16 | 54.52 | चुपचाप **सिक्का लौटा** देता है | the same palm comes from the side, turns over: your coin. He lays it in your hand and closes your fingers on it with both of his; his eyes are wet. You look at the coin and understand (tears) | palm, third meaning | in to you and him | coin on skin |
-| 17 | 57.69 | **अगली रात**, **याद नहीं**, उसी **घाट**, **नए आदमी** से **कहते** हो, | mist rolls by behind you, the full moon in it is now a day thinner. Your face empties, then grows friendly and a little sleepy: you have forgotten; the coin is gone in your closed fist, into your pocket. The same ghat and the same board come out of the mist. The new man comes down the plank with his trunk, out of breath from running, wiping his brow, beaming: he has caught the last boat (relief). You slide down the seat towards the stern to make room (59.3-60.1), look at his feet, puzzled, and speak to him, smiling, lips moving from "एक नए आदमी से" (60.7) to 61.4 while your face is in the picture; on **कहते हो** the lens is already on his step. His dry sandal comes down = frame 0 | the board again | past you to the ghat, down with his step | plank, dust, drips |
+| 17 | 57.69 | **अगली रात**, **याद नहीं**, उसी **घाट**, **नए आदमी** से **कहते** हो, | mist rolls by behind you, the full moon in it is now a day thinner. Your face empties, then grows friendly and a little sleepy: you have forgotten; the coin is gone in your closed fist, into your pocket. The same ghat and the same board come out of the mist. The new man comes down the plank with a bag like yours, out of breath from running, wiping his brow, beaming: he has caught the last boat (relief). You slide down the seat towards the stern to make room (59.3-60.1), look at his feet, puzzled, and speak to him, smiling, lips moving from "एक नए आदमी से" (60.7) to 61.4 while your face is in the picture; on **कहते हो** the lens is already on his step. His dry sandal comes down = frame 0 | the board again | past you to the ghat, down with his step | plank, dust, drips |
 
 **The dark and the water answer the logic:** nobody is thrown out and nothing is explained. Water climbs to the edge but does not splash your feet, so a splash can not be the reason.
 **The loop:** the last picture shows only feet and the hem of cream pajamas, so his step and yours are the same frame. You have slid towards the stern, so you and your wet feet are outside the picture on the right; between you and the girl a place is free, with a pale dry patch where nobody sat: the pool ran to the low side when the boat turned in to the ghat (59-61, out of the picture). That is the state of frame 0.
@@ -83,7 +83,7 @@ They stay ordinary, kind people. No blood, no wounds, no drowning shown; they ar
 | Match | box in his lungi fold | boatman's right hand, out of the picture | flame seen only as light; hand shakes it out 44.7 out of the picture, drops it in the river | - | - |
 | Your muffler end | round the neck | your left hand pulls it, 8.6 | 8.6-9.2 | let go | neck |
 | Girl's tug | your sleeve | her right hand, 48.3 and 48.8 | 48.2-49.1 | lets go | - |
-| New man's trunk | in his left hand on the ghat | left hand | to the end | stays in hand, out of the last picture | hand |
+| New man's bag | on his shoulder on the ghat | strap on the shoulder, no hand | worn to the end, like yours in frame 0 | - | shoulder |
 | Gunwale, bench edges | fixed | all hands, 40.2-41.9 | the tipping | let go in the dark | - |
 
 ## Effects, to their end (B7)
@@ -97,3 +97,9 @@ Night: one lantern, front-left of the faces; cool moon and mist behind. In the d
 
 ## Not repeated
 The House Is Full ends on a landlord's line to a new family at a gate and runs from a house. Here nobody hands anything on: the last picture is feet, a coin has come back, and the speaker is you, kind and unaware. Lamp at a door, hands out of things, echoes and mirrors of earlier films are not used.
+
+## Changed while building (27 Dec 2026), none of it in the story
+- The boatman walks up to stand closer to you (z 1.17), leaves only after his last word (33.55) and goes round the port side to his oar, so the lens can go over the side behind you without passing your face.
+- The new man carries a cloth bag like yours instead of a trunk: the last frame and frame 0 are then the same picture.
+- The five have no reflection in the pool either; after the dark, neither do you.
+- The ghat is really gone after line 8 and comes back only out of the mist of line 17.

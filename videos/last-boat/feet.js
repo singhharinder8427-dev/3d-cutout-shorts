@@ -29,7 +29,7 @@ export function feet({ skin = '#b9784d', alta = false, sandal = null, anklet = n
     f.scale.setScalar(size); g.add(f); P.push({ f, m, lm });
   }
   const leather = sandal ? new THREE.Color(sandal) : null;
-  g.userData.set = (i, at, yaw, pitch = 0, wet = 0) => { const { f, m, lm } = P[i]; f.position.copy(at); f.rotation.set(pitch, yaw, 0, 'YXZ'); m.color.copy(dry).lerp(wetC, wet); m.roughness = lerp(0.85, 0.3, wet); m.clearcoat = wet; if (lm) { lm.color.copy(leather).multiplyScalar(lerp(1, 0.34, wet)); lm.roughness = lerp(0.8, 0.28, wet); lm.clearcoat = wet * 0.8; } };
+  g.userData.set = (i, at, yaw, pitch = 0, wet = 0) => { const { f, m, lm } = P[i]; f.position.copy(at); f.rotation.set(pitch, yaw, 0, 'YXZ'); m.color.copy(dry).lerp(wetC, wet); m.roughness = lerp(0.85, 0.3, wet); m.clearcoat = wet; if (lm) { lm.color.copy(leather).multiplyScalar(lerp(1, 0.34, wet)); lm.roughness = lerp(0.8, 0.62, wet); lm.clearcoat = wet * 0.12; } };
   g.userData.size = size; return g;
 }
 

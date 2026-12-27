@@ -12,12 +12,12 @@ export const CAST = {
   girl: { id: 'lb-girl', lb: 'girl', body: '#6a3f96', skin: '#9c6540', hairColor: '#17100d' },
   bride: { id: 'lb-bride', lb: 'bride', body: '#a81525', skin: '#c98f62', hairColor: '#120c0b' },
   groom: { id: 'lb-groom', lb: 'groom', body: '#efe3c2', skin: '#b57a4e', hairColor: '#120c0b' },
-  boatman: { id: 'lb-boatman', lb: 'boatman', body: '#6b4a36', skin: '#80502f', hairColor: '#d9d6cf', skirt: 'lungi' },
+  boatman: { id: 'lb-boatman', lb: 'boatman', body: '#6b4a36', skin: '#80502f', hairColor: '#80502f', skirt: 'lungi' },
   newman: { id: 'lb-new', lb: 'newman', body: '#a8472a', skin: '#b87c50', hairColor: '#1a1210' },
 };
 Object.assign(EXPRESSIONS, {
   puzzled: { eyes: 'oval', brow: [-0.12, 8], browUp: true, mouth: 'wavy' }, fond: { eyes: 'oval', brow: [-0.36, 10], mouth: 'smirk', cheeks: true }, kind: { eyes: 'oval', brow: [-0.38, 11], mouth: 'smirk', cheeks: true }, relief: { eyes: 'arc', brow: [-0.3, 12], mouth: 'o', cheeks: true },
-  shy: { eyes: 'closed', brow: [-0.3, 8], mouth: 'smirk', cheeks: true }, stiff: { eyes: 'oval', brow: [-0.75, 12], mouth: 'grin' }, uneasy: { eyes: 'bulge', brow: [-0.6, 10], mouth: 'wavy' }, lost: { eyes: 'oval', brow: [-0.6, 8], mouth: 'frown' }, empty: { eyes: 'half', brow: [-0.1, 2], mouth: 'smirk' }, tightShut: { eyes: 'squeeze', brow: [-0.7, 6], mouth: 'clench' }, oneEye: { eyes: 'wink1', brow: [-0.6, 10], mouth: 'wavy' }, teary: { eyes: 'wet', brow: [-1.0, 8], mouth: 'quiver' },
+  shy: { eyes: 'closed', brow: [-0.3, 8], mouth: 'smirk', cheeks: true }, stiff: { eyes: 'oval', brow: [-0.75, 12], mouth: 'grin' }, uneasy: { eyes: 'bulge', brow: [-0.6, 10], mouth: 'wavy' }, lost: { eyes: 'oval', brow: [-0.6, 8], mouth: 'frown' }, empty: { eyes: 'oval', brow: [-0.05, 5], mouth: 'smirk' }, tightShut: { eyes: 'squeeze', brow: [-0.7, 6], mouth: 'clench' }, oneEye: { eyes: 'wink1', brow: [-0.6, 10], mouth: 'wavy' }, teary: { eyes: 'wet', brow: [-1.0, 8], mouth: 'quiver' },
   laughA: { eyes: 'arc', brow: [-0.2, 12], mouth: 'shout', cheeks: true }, laughO: { eyes: 'arc', brow: [-0.2, 12], mouth: 'o', cheeks: true }, laughM: { eyes: 'arc', brow: [-0.18, 10], mouth: 'smirk', cheeks: true },
   crossA: { eyes: 'oval', brow: [0.18, 2], mouth: 'talkS' }, crossO: { eyes: 'oval', brow: [0.18, 4], mouth: 'o' }, crossM: { eyes: 'oval', brow: [0.18, 0], mouth: 'frown' },
   askA: { eyes: 'oval', brow: [-0.5, 14], mouth: 'talkS' }, askO: { eyes: 'oval', brow: [-0.5, 14], mouth: 'o' }, askM: { eyes: 'oval', brow: [-0.5, 12], mouth: 'smirk' },
