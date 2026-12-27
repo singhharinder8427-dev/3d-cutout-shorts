@@ -9,9 +9,14 @@
    "2026-12-27 06:34 UTC",
    "script",
    "script v2 after round 1"
+  ],
+  [
+   "2026-12-27 06:35 UTC",
+   "waiting_voice",
+   "script v2 passed its gate (round 2), about 64 s; waiting for the user's take"
   ]
  ],
- "stage": "script",
- "note": "script v2 after round 1",
- "time": "2026-12-27 06:34 UTC"
+ "stage": "waiting_voice",
+ "note": "script v2 passed its gate (round 2), about 64 s; waiting for the user's take",
+ "time": "2026-12-27 06:35 UTC"
 }

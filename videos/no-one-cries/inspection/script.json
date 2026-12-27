@@ -1,10 +1,10 @@
 {
  "gate": "script",
- "round": 1,
- "passed": false,
- "time": "2026-12-27 06:33 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 06:35 UTC",
  "subject": "script.txt",
- "subject_sha": "c86e6def39c194a376c50c988bebb8c8bd9637ff896642ec0edcc58c18b16a6c",
+ "subject_sha": "205093149f908c04adba49e0b66717fe1824100d09a1faaee417c2267ddd3604",
  "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
  "items": {
   "S1": [
@@ -13,19 +13,19 @@
   ],
   "S2": [
    "pass",
-   "I ran script-check with --max 70: 13 pass, 1 warn (four lines use tum/tumhare, all natural), 0 fail, about 61 s"
+   "Ran script-check with --max 70 on v2: 13 pass, 1 warn (four tum words, all natural), 0 fail, about 64 s"
   ],
   "S3": [
    "pass",
-   "Every line has a picture: dry eyes in the courtyard, two cups, hand on wrist, empty chair, hand on cheek, third cup. Line 15 is the weakest (only 'now you find out'), drawable as the neighbour's window with two cups"
+   "The new lines 3, 10 and 11 can be drawn: heads turning and a palm over a mouth, a woman facing an empty chair, the walk home in rain. Line 15 is drawable as the neighbour in her window with two cups, as logic.md plans"
   ],
   "S4": [
-   "fail",
-   "Lines 1-14 follow one another and everyone is brought in before acting. Line 15 says 'whose cup it was, now you find out', but no line ever mentions that the neighbour lost or cried for anyone"
+   "pass",
+   "Line 11 now brings in the neighbour's dead husband and line 15 says she too once cried, so the second cup (8) and the empty chair (10) are answered before line 16 gives the rule. The child and mother in line 3 are among the people in the courtyard of line 2"
   ],
   "S5": [
    "pass",
-   "Searched all videos/*/script.txt: no other script has a tear, 'ro mat' or a second cup. Nearest: the ice-cold hand in Second Lamp line 8 and the voice from behind in The Cradle line 11; the use here is different"
+   "Searched the other scripts for the new images (hand over a crying mouth, empty chair, cup, husband): no other script uses them as this one does"
   ],
   "S6": [
    "pass",
@@ -33,15 +33,15 @@
   ],
   "S7": [
    "pass",
-   "'...phir kabhi jaata nahin, isiliye' runs cleanly into line 1 'is gaon mein kisi ke marne par koi rota nahin'. No subscribe line"
+   "Line 16 'phir jaata nahin, isiliye' still runs straight into line 1 'is gaon mein kisi ke marne par koi rota nahin'"
   ],
   "HI-S1": [
    "pass",
-   "All 16 lines in Devanagari with everyday words; the hardest is takleef in line 6, which everyone says"
+   "All 16 lines are in Devanagari; the new words (palatna, muh dabana, guzre hue) are everyday ones"
   ],
   "HI-S2": [
-   "fail",
-   "Lines 1-14 sound spoken. Line 15 'pados wali dadi ka doosra cup kiska tha' puts two owners on one cup and nobody would say it so; line 16 'pehli raat' does not say the first night of what"
+   "pass",
+   "The clumsy 'doosra cup kiska tha' line is gone; line 15 'pados wali dadi bhi ek baar roi thin' is how anyone would say it. Line 16 now says which night; 'maut ki raat' is understood at once but a little stiff (see the small fault)"
   ],
   "HI-S3": [
    "pass",
@@ -53,15 +53,15 @@
   ],
   "HI-S5": [
    "pass",
-   "logic.md has 16 rows for 16 lines with time, people, belief and reason to stay. Checked the hard ones: Nani's half-truth (6), errand for food (7), Nani asleep in view so the hand is not hers (13)"
+   "logic.md is updated to v2, 16 rows for 16 lines; the new rows 3, 10, 11 and 15 each give place, people, belief and reason to stay, and the crying child is covered (they take no chances)"
   ],
   "HI-S6": [
    "pass",
-   "Two cups at line 8 (44%), explained away in line 10 by an expected guest; nothing ties it to the dead yet, and a sensible person would not act on it"
+   "Two cups at line 8, and lines 10-11 explain them as a lonely widow. Some viewers will guess the husband is there, but nothing links him to crying before line 15, and you have no reason to act"
   ],
   "HI-S7": [
-   "fail",
-   "Wrong thing in line 1 and it happens to 'you': good. But the declared first scare (line 4, about 12 s) is a grandmother wiping an eye with a shaking hand: tender, not frightening. First real scare is lines 12-13, about 43 s. Twist starts at 72%, under the 75-85% aim"
+   "pass",
+   "Line 3 (about 7 s by script-check): a child starts to cry, the whole courtyard turns in fear and the mother covers its mouth. That is a frightening sight and does not say why. Line 10, the old woman talking to an empty chair, is the second chill before midnight. Twist at line 13 is 74%, one point under the aim"
   ],
   "HI-S8": [
    "pass",
@@ -69,7 +69,7 @@
   ],
   "HI-S9": [
    "pass",
-   "About 61 s by the checker; my own rough count is 352 syllables, 64 s at 5.5 a second, so near the 340 guide but under 70 s. Whole story told, no part 2, last line is a whole thought into line 1"
+   "About 64 s by script-check, 3 s longer than v1 and under 70 s; near the top of the 55-65 s range, so the voice must be fast. Whole story, no part 2"
   ],
   "HI-S10": [
    "na",
@@ -79,38 +79,21 @@
  "faults": [
   {
    "id": "HI-S7",
-   "at": 12.2,
-   "what": "No scare by 15 s: line 4 is only a trembling hand wiping an eye, and nothing frightens until the rain stops and the hand comes at about 43 s. Lines 5-10 are a warning, an errand and tea. One frightening sound or sight is needed by 15 s (it must not give away the return), and a second small one before midnight; the user asked for more tension on Closet guest",
-   "weight": "serious"
-  },
-  {
-   "id": "HI-S7",
-   "at": 45.5,
-   "what": "Twist starts at 72%, aim is 75-85%; about 14 s of explaining follow it. Shortening lines 14-16 fixes this",
-   "weight": "small"
-  },
-  {
-   "id": "S4",
-   "at": 54.9,
-   "what": "The only clue is paid off without its answer: line 15 announces that you now know whose cup it was, but her husband, or anyone she cried for, is never mentioned. Most viewers will work it out from line 16, some will not. Say it plainly, for example that she too once cried on the first night",
+   "at": 47.4,
+   "what": "Twist starts at 74%, one point under the 75-85% aim (was 72%). Can be left; a few words off lines 14-16 would close it",
    "weight": "small"
   },
   {
    "id": "HI-S2",
-   "at": 54.9,
-   "what": "Line 15 'दादी का दूसरा कप किसका था' is clumsy aloud, and line 16 'पहली रात' leaves open the first night of what",
+   "at": 59,
+   "what": "Line 16 'maut ki raat jiske liye ro do' is clear but slightly stiff aloud; 'jis raat koi mare, us raat uske liye ro do, to wo laut aata hai' is closer to speech, if the length allows",
    "weight": "small"
   },
   {
-   "at": 16.4,
-   "what": "Line 5 lets you cry your fill in the morning, while line 1 says nobody cries when someone dies. Line 16 mostly settles it, but the loop back into line 1 states it too broadly",
-   "weight": "small"
-  },
-  {
-   "at": 43.1,
-   "what": "Line 12 stops a rain that no earlier line mentioned. It works only if rain is clearly seen and heard from line 7 on; one word of rain in line 7 would secure it",
+   "at": 38,
+   "what": "Line 11 names the dead husband straight after the empty chair, so a sharp viewer may guess he is sitting there. The hand in line 13 still surprises; in the picture keep the chair plainly empty and nothing moving near it",
    "weight": "small"
   }
  ],
- "summary": "The hook, the tear wiped twice with the same sentence, and the loop are strong, and the logic holds. It goes back because nothing frightens before about 43 s, although a scare is due by 15 s; the end also explains the second cup without saying whose it was."
+ "summary": "The serious fault is gone: a whole courtyard turning in fear at a crying child is a real scare at about 7 s, and the talk to the empty chair adds a second one. The neighbour's cup is now answered, rain is set up in line 7, and only small wording and timing points remain. Judged by reading and by script-check; no voice exists yet."
 }

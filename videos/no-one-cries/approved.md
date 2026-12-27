@@ -7,3 +7,4 @@
 - Length limit 70 s (rule H4 and this batch): `node tools/script-check.mjs videos/no-one-cries --max 70`.
 - 16 lines instead of 10 to 14: several are very short.
 - A peaceful death of old age is in the idea the user picked (exception in HI-S8). No body, no rites, no cause.
+- Script v2 passed the script gate in round 2 (27 Dec 2026). Small points kept for the storyboard: her empty chair stays plainly empty, nothing moves near it.
