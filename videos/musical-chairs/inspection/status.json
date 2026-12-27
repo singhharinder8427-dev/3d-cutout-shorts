@@ -44,9 +44,14 @@
    "2026-12-27 09:05 UTC",
    "sound",
    "film joined: 64.1 s, 51 MB; final gate running"
+  ],
+  [
+   "2026-12-27 09:30 UTC",
+   "done",
+   "64.1 s, 51 MB; final gate passed round 2, small points listed in inspection/final.json"
   ]
  ],
- "stage": "sound",
- "note": "film joined: 64.1 s, 51 MB; final gate running",
- "time": "2026-12-27 09:05 UTC"
+ "stage": "done",
+ "note": "64.1 s, 51 MB; final gate passed round 2, small points listed in inspection/final.json",
+ "time": "2026-12-27 09:30 UTC"
 }

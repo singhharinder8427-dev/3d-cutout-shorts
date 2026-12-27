@@ -42,3 +42,5 @@ No FAIL. The LOOK rows: P4, P5 and P8 (8.77-9.33 s) are the lamp going out and c
 - Voice over the bed: 11.3 dB (was 9.7). Every second of the bed lies 7 to 15 dB under the voice except the planned near silence at 43 s.
 - 61.1 s: a choked gasp now follows the open mouth, in the gap after "हुई".
 - Left, small, in the picture: elbow at 46.33 s, caption on a face at 58.35 and 63.0 s, Bhaiya's eyes at 62.85 s.
+
+Correction to the round 1 answer: that "चूड़ियों" and "गायब" are misheard only by the recogniser holds for the small model. With a larger model the bare take is right, so the mix blurs their first consonant slightly. Left as a small fault.
