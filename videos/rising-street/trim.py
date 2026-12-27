@@ -3,7 +3,8 @@
 Silence is measured on the waveform (soft breaths included; half the kept pause stays on each side)."""
 import json, wave, numpy as np, os
 V = os.path.dirname(os.path.abspath(__file__)); LINE, INNER, THR = 0.20, 0.10, -39
-HOLD = {113: 0.62, 130: 0.3, 131: 0.2, 132: 0.22, 133: 0.2, 134: 0.2, 168: 0.6}      # after these words (index in words_take.json)
+GAP = {113: 0.72}      # room tone from the take itself is added here: the whistle needs a free half second
+HOLD = {113: 0.72, 130: 0.3, 131: 0.2, 132: 0.22, 133: 0.2, 134: 0.2, 168: 0.6}      # after these words (index in words_take.json)
 w = wave.open(f'{V}/take_original.wav'); sr = w.getframerate(); x = np.frombuffer(w.readframes(w.getnframes()), '<i2').astype(np.float32)
 ws = json.load(open(f'{V}/words_take.json')); ws = ws['words'] if isinstance(ws, dict) else ws
 f = int(.005 * sr); n = len(x) // f; db = 20 * np.log10(np.sqrt((x[:n * f].reshape(n, f) ** 2).mean(1)) / 32768 + 1e-6)
@@ -27,6 +28,9 @@ for a, b in m:
     mid = (a + b) / 2; h = [v for e, v in hold.items() if a - 0.12 < e < b + 0.12 and b - a > 0.15]; k = h[0] if h else LINE if min(abs(mid - e) for e in ends) < 0.45 and b - a > 0.15 else INNER
     if (a, b) == GA: out.append(x[int(t * sr):int((a + LINE / 2) * sr)]); t = GB[1] - LINE / 2; log.append((round(a + LINE / 2, 3), round(t, 3), 'line cut')); continue
     if GA[0] < a <= GB[0]: continue
+    g = [v for e, v in ((between(q), v) for q, v in GAP.items()) if a - 0.12 < e < b + 0.12]
+    if g and b - a < g[0]:
+        out.append(x[int(t * sr):int(b * sr)]); tone = x[int((a + .03) * sr):int((b - .03) * sr)]; need = int((g[0] - (b - a)) * sr); out.append(np.concatenate([tone, tone[::-1]] * 9)[:need]); t = b; log.append((round(a, 3), round(b, 3), 'room tone added')); continue
     if b - a <= k + 0.02: continue
     out.append(x[int(t * sr):int((a + k / 2) * sr)]); t = b - k / 2; log.append((round(a + k / 2, 3), round(b - k / 2, 3), k))
 out.append(x[int(t * sr):]); y = out[0]; xf = int(.008 * sr); r = np.linspace(0, 1, xf)
