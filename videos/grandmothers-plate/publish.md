@@ -11,4 +11,4 @@ Then who eats it every night?
 #horrorstory #hindihorror #horrorshorts #bhootkikahani #shorts #SmallTales
 
 **Pinned comment:** वो पूरी वीडियो में कितनी बार दिखा? ध्यान से गिनकर बताओ... 👀
-**Video:** `grandmothers-plate_sound.mp4` (55 s, with horror music and 178 sound cues). **Still open:** whether the Epidemic Sound recordings may be used on YouTube with the user's free Higgsfield plan (`sfx_sources.md`); the user has been told.
+**Video:** `grandmothers-plate_sound.mp4` (55 s, with horror music and 178 sound cues). The user keeps the Epidemic Sound recordings, knowing a claim is possible (27 Dec 2026, `sfx_sources.md`).

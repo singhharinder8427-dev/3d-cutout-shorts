@@ -1,6 +1,6 @@
 # Recorded sounds used (Epidemic Sound, through the user's Higgsfield connection; downloaded 26 Dec 2026 for this video)
 Files sit in `out/sfx/` and are not committed. A new version sent to the user needs its own downloads.
-**Licence, checked 26 Dec 2026:** not settled. The connection is on Higgsfield's free plan. Epidemic Sound says its own free trial does not allow commercial use on YouTube; Higgsfield's pages disagree about commercial use on the free plan and say nothing about these recordings. The user has been told.
+**Licence, checked 26 Dec 2026:** not settled. The connection is on Higgsfield's free plan. Epidemic Sound says its own free trial does not allow commercial use on YouTube; Higgsfield's pages disagree about commercial use on the free plan and say nothing about these recordings. Another chat noted that Higgsfield's guide asks for a paid plan for this library. The user was told, was offered CC0 recordings (`guide/audio.md`), and chose "Keep these sounds" (27 Dec 2026).
 
 | file | id (epidemic_sound:) | file | id |
 |---|---|---|---|

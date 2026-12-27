@@ -21,7 +21,7 @@ Reuse: `time.js` + `route_check.mjs` (one camera curve checked in node before an
 
 ## Before that
 **"Grandmother's Plate"** (`videos/grandmothers-plate/`, 26 Dec 2026, Hindi horror, Small Tales, 55 s): an old haveli with an open yard, a curly-haired student, Dadi, a family of six, a sculpted cat, and a tall black thing seen in glimpses.
-**Verdict: "absolutely perfect", "detailing is A class".** One thing missed: the family walks out of the gate backwards, still facing the lens. FINISHED: change nothing. Horror music and effects were added afterwards at the user's request (178 recorded cues; verdict: "Sound is perfect"). Open: YouTube rights of the Epidemic Sound recordings on the free Higgsfield plan (`sfx_sources.md`). Title and description: `publish.md`.
+**Verdict: "absolutely perfect", "detailing is A class".** One thing missed: the family walks out of the gate backwards, still facing the lens. FINISHED: change nothing. Horror music and effects were added afterwards at the user's request (178 recorded cues; verdict: "Sound is perfect"). The user was told a copyright claim is possible (free Higgsfield plan), was offered CC0 recordings, and chose "Keep these sounds" (27 Dec 2026). Title and description: `publish.md`.
 **Remind the user at the next Hindi video:** try real 3D characters (`RULES.md`, H1).
 Reuse: `haveli.js` techniques (static parts merged by material and shared by all beats), `aim.mjs` and `route_test.mjs` (framing and camera checked in a second, no render), `reach()` in `scene.js` (arms that really touch things), `hourAt` (light that glides between times of day), `cat.js`.
 
