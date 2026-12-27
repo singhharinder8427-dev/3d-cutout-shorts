@@ -3,7 +3,7 @@
 Read this and **your own channel's file** (`english.md` or `hindi.md`), never the other one (Standing Order 29).
 Only rules the user gave or confirmed for both channels are here, plus craft faults that any film could repeat.
 Each check: what must be true, then where it comes from. **(user)** = the user said it. **(found)** = we caught it ourselves after the older tests had passed.
-Gate letters: **S** script · **T** voice take · **B** storyboard · **P** picture (board and moving draft) · **F** finished film.
+Gate letters: **S** script · **T** voice take · **B** storyboard · **P** picture (one-go check, no draft) · **F** finished film.
 
 ## S: script
 **S1** Every fact told as true has two independent sources in `sources.md`, and the line does not say more than they do. (user, script generator)
