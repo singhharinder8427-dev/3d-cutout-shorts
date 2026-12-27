@@ -8,7 +8,7 @@ const F = (name, t, gain_db, o = {}) => { if (t < 0) t += END; const d = o.dur ?
 const bed = (n, a, b, g, o = {}) => F(n, a, g, { dur: +(b - a).toFixed(3), from: a, fade_in: 0.4, fade_out: 0.4, duck: 0.5, ...o });
 const DARK = [43.75, 44.33];
 // ================================================================ music and the river: from the first frame to the last; both hold their breath in the dark
-F('score', 0, -11, { duck: 0.42, fade_in: 0.001, fade_out: 0.001 });
+F('score', 0, -11, { duck: 0.38, fade_in: 0.001, fade_out: 0.001 });
 bed('river', 0, 41.2, -19, { fade_in: 0.001, fade_out: 0.3 }); bed('river', 44.5, END, -21, { fade_in: 0.6, fade_out: 0.001 });
 bed('crickets', 0, 13, -27, { fade_in: 0.001, fade_out: 5 }); bed('frogs', 0, 10, -33, { fade_in: 0.001, fade_out: 4 }); bed('crickets', 58.5, END, -27, { fade_in: 2, fade_out: 0.001 }); bed('frogs', 58.8, END, -33, { fade_in: 2, fade_out: 0.001 });
 // ================================================================ the hero sound: drops. Loud when the floor is seen, alone in the gaps, silent only in the dark
@@ -24,13 +24,13 @@ F('cloth1', 11.45, -16, { duck: 0.4 });
 // ================================================================ the fare and uncle
 F('cloth2', EV.coinOut - 0.35, -16, { duck: 0.4 }); F('coin', EV.pay - 0.01, -8, { duck: 0.35 }); F('laugh', EV.laugh - 0.2, -13, { dur: 1.3, fade_out: 0.3, duck: 0.5, pan: -0.25 }); F('laugh', WE(71) + 0.02, -14, { from: 0.9, dur: 0.9, fade_in: 0.02, fade_out: 0.4, duck: 0.5, pan: -0.3 }); F('giggle', 19.35, -21, { duck: 0.5, pan: 0.4 });
 // ================================================================ the whisper: the night goes quiet, the heart begins (24.5) and runs until the dark
-F('cloth3', 21.0, -17, { duck: 0.4 }); F('tap', EV.tap, -11, { duck: 0.35, pan: 0.3 }); F('heart', 24.4, -11, { dur: +(DARK[0] - 24.4).toFixed(3), fade_in: 1.2, fade_out: 0.02, duck: 0.6 }); F('hit_low', W(83), -13, { dur: 3, fade_out: 1.6, duck: 0.6 }); F('gasp0', WE(84) + 0.02, -13, { duck: 0.5 }); F('stab', W(88) - 0.05, -16, { duck: 0.6 });
+F('cloth3', 21.0, -17, { duck: 0.4 }); F('tap', EV.tap, -11, { duck: 0.35, pan: 0.3 }); F('heart', 24.4, -12.5, { dur: +(DARK[0] - 24.4).toFixed(3), fade_in: 1.2, fade_out: 0.02, duck: 0.6 }); F('hit_low', W(83), -13, { dur: 3, fade_out: 1.6, duck: 0.6 }); F('gasp0', WE(84) + 0.02, -13, { duck: 0.5 }); F('stab', W(88) - 0.05, -16, { duck: 0.6 });
 F('giggle', 27.1, -20, { duck: 0.5, pan: 0.3 }); F('shimmer', 27.0, -22, { duck: 0.4 }); F('cloth1', 29.1, -18, { duck: 0.4, pan: -0.3 });
 F('hit_low', EV.tip - 0.02, -11, { dur: 3, fade_out: 1.6, duck: 0.6 }); F('breath', 32.4, -17, { from: 0.4, dur: 3.6, fade_in: 0.4, fade_out: 0.4, duck: 0.6 }); F('wave', 33.7, -17, { dur: 3.4, fade_in: 0.6, fade_out: 1, duck: 0.45, pan: 0.2 }); F('stab', 35.35, -14, { duck: 0.65 }); F('gasp1', 36.05, -14, { duck: 0.5 });
 // ================================================================ Amma stands; the boat goes over
 F('groan', EV.rise - 0.25, -11, { duck: 0.45, dur: 3 }); F('step1', EV.rise + 0.1, -13, { duck: 0.4, pan: -0.2 }); F('step3', EV.rise + 0.45, -13, { duck: 0.4, pan: -0.2 }); F('bangles', EV.rise + 0.5, -20, { duck: 0.4, pan: -0.2 }); F('riser', EV.out - 2.6, -11, { from: len('riser') - 2.6, fade_in: 0.8, fade_out: 0.02, duck: 0.6 });
-F('groan', 39.45, -6.5, { duck: 0.5 }); F('wave', 39.6, -7, { duck: 0.5, from: 0.2, dur: 3.6, fade_in: 0.4, fade_out: 0.8, pan: 0.3 }); F('gasps', 40.25, -10, { duck: 0.55 }); F('cloth0', 40.3, -13, { duck: 0.4 }); F('plank', BAG.slide[1] - 0.03, -9, { dur: 0.6, fade_out: 0.3, duck: 0.4, pan: 0.2 });
-F('strike', EV.out - 0.02, -4, { duck: 0.45, pan: -0.3 }); F('hiss', EV.out + 0.05, -15, { duck: 0.45, pan: -0.3 }); F('hit', EV.out + 0.02, -4.5, { duck: 0.68 }); F('stab', EV.out + 0.05, -9, { duck: 0.68 }); F('gasp2', 41.95, -12, { duck: 0.55 }); F('gasp0', 42.45, -11, { duck: 0.55 }); F('wave', 41.4, -8, { from: 0.8, dur: 2.9, fade_in: 0.3, fade_out: 0.6, duck: 0.5 });
+F('groan', 39.45, -8, { duck: 0.68 }); F('wave', 39.6, -9, { duck: 0.68, from: 0.2, dur: 3.6, fade_in: 0.4, fade_out: 0.8, pan: 0.3 }); F('gasps', 40.25, -10, { duck: 0.68 }); F('cloth0', 40.3, -13, { duck: 0.4 }); F('plank', BAG.slide[1] - 0.03, -9, { dur: 0.6, fade_out: 0.3, duck: 0.4, pan: 0.2 });
+F('strike', EV.out - 0.02, -4, { duck: 0.45, pan: -0.3 }); F('hiss', EV.out + 0.05, -15, { duck: 0.45, pan: -0.3 }); F('hit', EV.out + 0.02, -4.5, { duck: 0.72 }); F('stab', EV.out + 0.05, -9, { duck: 0.68 }); F('gasp2', 41.95, -12, { duck: 0.55 }); F('gasp0', 42.45, -11, { duck: 0.55 }); F('wave', 41.4, -10, { from: 0.8, dur: 2.9, fade_in: 0.3, fade_out: 0.6, duck: 0.68 });
 F('under', DARK[0] - 0.1, -22, { dur: 1.3, fade_in: 0.1, fade_out: 0.6, duck: 0.35 });
 // ================================================================ light again. No heart from here on
 F('match', EV.match - 0.05, -9, { duck: 0.4, pan: -0.5 }); F('creak0', 45.2, -17, { duck: 0.4 }); F('sigh', WE(165) - 0.05, -13, { duck: 0.45 }); F('laugh', WE(171) + 0.01, -19, { from: 1.2, dur: 0.6, fade_in: 0.03, fade_out: 0.3, duck: 0.5 });
