@@ -8,22 +8,22 @@ import { SY } from './cast.js';
 export const BED = P.head, STAND = [6.72, -0.14], TBL = [6.74, -0.22], SMASH = [7.02, -0.42];
 // ================================================================ where they are
 export const GO = {
-  you: walker([{ at: 14.2, to: BED }, { at: 20.45, to: [7.45, -0.62] }, [20.6, 21.35, [7.45, -0.62], STAND], [27.4, 27.75, STAND, TBL], [29.8, 30.25, TBL, [6.76, 0.42]], { at: 30.6, to: BED }, { at: 40.55, to: SMASH }, { at: 44.35, to: BED }, { at: 52.45, to: [7.75, -0.36] }, [52.45, 53.05, [7.75, -0.36], [7.9, 1.42], 1], { at: 53.3, to: [5.4, 1.88] }, [53.32, 53.72, [5.4, 1.88], [4.55, 1.5], 1], [53.72, 54.2, [4.55, 1.5], [3.0, 0.85], 1], [54.2, 54.85, [3.0, 0.85], P.you, 1], { at: 61.2, to: P.you }], P.you),
+  you: walker([{ at: 14.2, to: BED }, { at: 20.62, to: [7.78, -0.6] }, [20.64, 21.4, [7.78, -0.6], STAND], [27.4, 27.75, STAND, TBL], [29.8, 30.25, TBL, [6.76, 0.42]], { at: 30.6, to: BED }, { at: 40.55, to: SMASH }, { at: 44.35, to: BED }, { at: 52.45, to: [7.75, -0.36] }, [52.45, 53.05, [7.75, -0.36], [7.9, 1.42], 1], { at: 53.2, to: [5.0, 1.72] }, [53.22, 53.5, [5.0, 1.72], [4.15, 1.12], 1], [53.5, 54.05, [4.15, 1.12], [2.75, 0.66], 1], [54.05, 54.8, [2.75, 0.66], P.you, 1], { at: 61.2, to: P.you }], P.you),
   porter: walker([[2.4, 3.1, P.coolie, [-1.12, -0.12]], { at: 20, to: [-0.86, 0.3] }, [54.45, 55.1, [-0.86, 0.3], [-1.3, 0.12]], { at: 57, to: P.coolie }], P.coolie),
 };
 /** bed: 0 out of it .. 1 in it; and how far you lie down (0 sitting up .. 1 on the pillow) */
-export const inBed = (T) => (T < 14.2 ? 0 : T < 20.45 ? 1 : T < 30.6 ? 0 : T < 40.15 ? 1 : T < 40.55 ? 1 - sm(40.15, 40.55, T) : T < 43.95 ? 0 : T < 44.35 ? sm(43.95, 44.35, T) : T < 52.08 ? 1 : 1 - sm(52.08, 52.45, T));
+export const inBed = (T) => (T < 14.2 ? 0 : T < 20.62 ? 1 : T < 30.6 ? 0 : T < 40.15 ? 1 : T < 40.55 ? 1 - sm(40.15, 40.55, T) : T < 43.95 ? 0 : T < 44.35 ? sm(43.95, 44.35, T) : T < 52.08 ? 1 : 1 - sm(52.08, 52.45, T));
 export const lie = track([[33.95, 1], [34.45, 0], [EV.lie + 0.05, 0], [EV.lie + 0.62, 1], [EV.see + 0.1, 1], [EV.see + 0.5, 0.45], [52.0, 0.45], [52.1, 0]]);
 const OFF = { a: [40.15, 40.55, BED, SMASH], b: [43.95, 44.35, SMASH, BED], c: [52.08, 52.45, BED, [7.75, -0.36]] };
 /** where you are while you get in or out: a short hop over the edge */
-export const youAt = (T) => { if (T > 34.95 && T < 40.15) { const u = sm(34.95, 35.5, T) * (1 - sm(39.35, 39.75, T)); return { x: BED[0] + 0.34 * u, z: BED[1] + 0.06 * u, feet: null, dir: null, bob: 0, hop: 0 }; } for (const k in OFF) { const [a, b, p, q] = OFF[k]; if (T > a && T < b) { const u = sm(a, b, T); return { x: lerp(p[0], q[0], u), z: lerp(p[1], q[1], u), feet: null, dir: null, bob: 0, hop: 4 * u * (1 - u) }; } } return { ...GO.you(T), hop: 0 }; };
+export const youAt = (T) => { if (T > 34.8 && T < 40.15) { const u = sm(34.8, 35.7, T) * (1 - sm(39.35, 39.75, T)); return { x: BED[0] + 0.34 * u, z: BED[1] + 0.06 * u, feet: null, dir: null, bob: 0, hop: 0 }; } for (const k in OFF) { const [a, b, p, q] = OFF[k]; if (T > a && T < b) { const u = sm(a, b, T); return { x: lerp(p[0], q[0], u), z: lerp(p[1], q[1], u), feet: null, dir: null, bob: 0, hop: 4 * u * (1 - u) }; } } return { ...GO.you(T), hop: 0 }; };
 export const bedY = 0.5 - HIPY * SY;
 export const SEEN = { you: () => true, it: (T) => T > 57.3 && T < 60.4 };
 /** it comes gliding out of the fog from the right */
 export const itAt = (T) => { const u = sm(57.4, 58.38, T); return [lerp(2.75, P.it[0], u), lerp(-0.75, P.it[1], u)]; };
 
 // ================================================================ the quilt's rim over you
-export const Q = { edge: track([[14, 0.66], [19.55, 0.66], [19.95, 0.72], [20.5, 0.72], [30.5, 0.72], [34.0, 0.72], [34.5, 0.7], [39.4, 0.68], [40.2, 0.56], [44.3, 0.56], [46.6, 0.6], [47.15, 0.67], [EV.see + 0.1, 0.67], [EV.see + 0.5, 0.76], [52.0, 0.76], [52.25, 0.56]]), up: (T) => (T < 20.45 ? 1 : T < 30.6 ? 0 : T < 40.2 ? 1 : T < 44.3 ? 1 - sm(40.0, 40.4, T) : T < 52 ? sm(44.3, 47.1, T) : 1 - sm(52.0, 52.25, T)), aside: (T) => (T < 20.45 ? 0 : T < 30.6 ? 1 : T < 40 ? 0 : T < 46.4 ? sm(40.0, 40.45, T) : T < 52 ? 1 - sm(46.4, 47.1, T) : sm(52.0, 52.3, T)) };
+export const Q = { edge: track([[14, 0.66], [19.55, 0.66], [19.95, 0.72], [20.5, 0.72], [30.5, 0.72], [34.0, 0.72], [34.5, 0.7], [39.4, 0.68], [40.2, 0.56], [44.3, 0.56], [46.6, 0.6], [47.15, 0.67], [EV.see + 0.1, 0.67], [EV.see + 0.5, 0.76], [52.0, 0.76], [52.25, 0.56]]), up: (T) => (T < 20.62 ? 1 : T < 30.6 ? 0 : T < 40.2 ? 1 : T < 44.3 ? 1 - sm(40.0, 40.4, T) : T < 52 ? sm(44.3, 47.1, T) : 1 - sm(52.0, 52.25, T)), aside: (T) => (T < 20.62 ? 0 : T < 30.6 ? 1 : T < 40 ? 0 : T < 46.4 ? sm(40.0, 40.45, T) : T < 52 ? 1 - sm(46.4, 47.1, T) : sm(52.0, 52.3, T)) };
 const rim = (sd, dy = 0) => ({ f: (T) => V(BED[0] + 0.24, Q.edge(T) + 0.03 + dy, BED[1] - 0.03 - sd * 0.12) });
 const wob = (x, y, z, ax, ay, hz, az = 0) => ({ f: (T, c) => c.local(x + ax * Math.sin(T * hz), y + ay * Math.sin(T * hz * 1.13 + 1), z + az * Math.sin(T * hz + 0.7)) });
 const at = (p, dx = 0, dy = 0, dz = 0) => ({ w: [p[0] + dx, p[1] + dy, p[2] + dz] });
