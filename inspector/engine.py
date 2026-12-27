@@ -7,7 +7,7 @@ Parent:    engine.py new <batch> --channel english|hindi --parent <session id> -
 Maker:     engine.py stage videos/<slug> <stage> ["note"]
            engine.py gate videos/<slug> script|plan|picture|final      exit 0 = open
 Inspector: engine.py items videos/<slug> <gate>
-           engine.py verdict videos/<slug> <gate> verdict.json --subject <file>"""
+           engine.py verdict videos/<slug> <gate> verdict.json --subject <file> [--repair]"""
 import datetime, glob, hashlib, json, os, re, shutil, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 GATES = {'script': 'S', 'plan': 'TB', 'picture': 'P', 'final': 'F'}; ORDER = list(GATES)
@@ -131,8 +131,25 @@ def film_report(V, film):
     return None if r['draft'] == ('--draft' in film_report.mode) else 'draft and final checks are mixed up'
 film_report.mode = ''
 
+def scene_sha(V):
+    h = hashlib.sha256()
+    for q in sorted(q for q in os.listdir(V) if q.endswith('.js')): h.update(q.encode() + open(f'{V}/{q}', 'rb').read())
+    return h.hexdigest()
+def onego_report(V, repair):
+    p = f'{V}/out/onego/report.json'
+    if not os.path.exists(p): return 'no one-go check: node inspector/onego.mjs videos/<slug>'
+    r = load(p)
+    if r['scene'] != scene_sha(V): return 'the scene changed after its one-go check: run it again (--at <seconds> after repairs)'
+    if not r['full'] and not repair: return 'the first picture inspection needs the full one-go check, not --at'
+    return 'one-go check fails: ' + '; '.join(q['text'] for q in r['rows'] if q['s'] == 'FAIL') if r['fails'] else None
+
 def verdict():
-    V, g, f = video(sys.argv[2]), sys.argv[3], load(sys.argv[4]); sub = os.path.abspath(opt('--subject')); need = needed(V, g); got = f.get('items', {}); bad = []
+    V, g, f = video(sys.argv[2]), sys.argv[3], load(sys.argv[4]); sub = os.path.abspath(opt('--subject')); need = needed(V, g); got = f.get('items', {}); bad = []; last = f'{V}/inspection/{g}.json'; repair = '--repair' in sys.argv
+    if repair:      # after repairs: only what failed is judged again, everything that passed stays
+        if not os.path.exists(last) or load(last)['passed']: sys.exit('--repair needs an earlier inspection that sent the film back')
+        old = load(last); redo = sorted({q['id'] for q in old['faults'] if q.get('id') in need} | {i for i, a in old['items'].items() if a[0] == 'fail'}); miss = [i for i in redo if i not in got]
+        if miss: sys.exit('VERDICT NOT ACCEPTED\n  still to answer: ' + ', '.join(miss))
+        got = {**{i: a for i, a in old['items'].items() if i in need}, **got}
     if not os.path.exists(sub): sys.exit(f'no such file: {sub}')
     for i in need:
         a = got.get(i)
@@ -142,9 +159,9 @@ def verdict():
     bad += [f'fault without "what" and "weight" (serious / small): {q}' for q in F if not q.get('what') or q.get('weight') not in ('serious', 'small')]
     bad += [f'{i} fails but is not under faults' for i, a in got.items() if a and a[0] == 'fail' and i not in [q.get('id') for q in f.get('faults', [])]]
     if g in ('picture', 'final'):
-        film_report.mode = '--draft' if g == 'picture' else ''; w = film_report(V, sub)
-        if w and not w.startswith('film check fails'): bad.append(w)
-        elif w: F.append({'id': 'film_check', 'what': w, 'weight': 'serious'})
+        w = onego_report(V, repair) if g == 'picture' else film_report(V, sub)
+        if w and not w.startswith(('film check fails', 'one-go check fails')): bad.append(w)
+        elif w: F.append({'id': 'measured', 'what': w, 'weight': 'serious'})
     if bad: sys.exit('VERDICT NOT ACCEPTED\n  ' + '\n  '.join(bad))
     p = f'{V}/inspection/{g}.json'; n = load(p)['round'] + 1 if os.path.exists(p) else 1; passed = not any(q['weight'] == 'serious' for q in F)
     d = dict(gate=g, round=n, passed=passed, time=now(), subject=os.path.relpath(sub, V), subject_sha=sha(sub), sources=sources(V), items=got, faults=F, summary=f.get('summary', '')); save(p, d); save(f'{V}/inspection/rounds/{g}_{n}.json', d)

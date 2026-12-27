@@ -69,3 +69,14 @@ Only four finished films are kept in the repository as video (Airship rope, Cher
 | Telling voice takes apart | 6 of 6 right (3 English, 3 Hindi), and a foreign take was refused |
 
 Not measured: how the picture of the other 21 films would score, and anything by ear.
+
+## One go instead of drafts (27 Dec 2026)
+`onego.mjs` was tried on three versions whose faults were already known from inspected drafts, without drawing a film. A trace takes under a minute, the whole check with its pictures about 6 minutes; the drafts and their inspections took 2 h 17 min on Buried underwear.
+| Version | Serious faults the inspectors had found | Found by the trace | Missed |
+|---|---|---|---|
+| Duck army, round 1 | 9 | 5 (jar, newspaper, cap, basket in part, and the later card and hat) | dam changing colour; broken vacuum head; hero snap that misses; bucket in front of her: these need the pictures |
+| Duck army, round 3 | 2 | 2 (cap at 25.6 and 26.5, newspaper at 12.17) | none |
+| Buried underwear, round 1 | 3 | 3 (flag 13.93, sock 22.70, pair 70.70) | none; it also names the magnifying glass at 51.2, which two inspectors found only in the finished film |
+
+It cannot see: colours and reflections that jump, soil or cloth cutting through each other, shapes that are badly made, contact that misses by a little, shimmer. The pictures and the inspector are for those, and what still slips through is repaired in the finished film by rendering only those seconds.
+False alarms are normal (a prop changed behind something, a flip-book drawing): each is one look at one picture.
