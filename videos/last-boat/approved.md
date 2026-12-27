@@ -12,3 +12,6 @@
 - Our connection (parent chat's reading): everyone's wet feet and your dry ones in one picture; at the end the same picture with yours wet.
 - The take (82.2 s as recorded) approves the script.
 - Voice: 82.2 s trimmed to 62.8 s by shortening pauses only, no speed-up; cuts under 0.1 s were put back. Two pauses are kept because the story needs them: the dark after the lantern dies (after line 12) and the breath before you look down (after line 14). No line was cut.
+## The user, 27 Dec 2026, in this chat, on the pictures (before the full render)
+"At frame 16.70 and other similar frames of the same boy and some other people. The bag is tucked inside the boy. His leg is inside the wood. Please fix that."
+- Applies to the whole film (H3): every person's cloth, feet and hands against the seat, and every held thing against every body. Tested by `parts_check.mjs`.

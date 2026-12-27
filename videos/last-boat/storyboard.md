@@ -103,3 +103,4 @@ The House Is Full ends on a landlord's line to a new family at a gate and runs f
 - The new man carries a cloth bag like yours instead of a trunk: the last frame and frame 0 are then the same picture.
 - The five have no reflection in the pool either; after the dark, neither do you.
 - The ghat is really gone after line 8 and comes back only out of the mist of line 17.
+- **After the user's note (27 Dec 2026): nothing is inside wood, a body or a leg.** The seat is cut square behind every sitter's knees and thighs lie on top of it; your bag stands on the seat beside you (not on your lap) and is thrown on your feet by the roll at 41.6-42.0; Amma's pot stands beside her under her hand and rises with her; uncle holds the hilsa out over the floor; you slide to z 1.6. Measured by `parts_check.mjs` on every cloth, foot, hand and thing.

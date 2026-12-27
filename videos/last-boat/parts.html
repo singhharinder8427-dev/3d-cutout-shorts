@@ -1,0 +1,21 @@
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/","cutout":"/kit/index.js"}}</script><script type="module">
+// Is any leg, foot, hand or held thing inside wood, a body or a leg? (user, 27 Dec 2026: "The bag is tucked inside the boy. His leg is inside the wood.")
+import * as THREE from 'three'; import { SEATPOLY, HALF, GUN } from '/video/boat.js';
+const q = new URLSearchParams(location.search), A = +q.get('a'), B = +q.get('b'), ST = +q.get('s'), cv = document.createElement('canvas'); cv.width = 54; cv.height = 96;
+const sc = await (await import('/video/scene.js')).default(cv, { width: 54, height: 96, blur: 'off', present: false, look: 'lit' }), w = sc.world(0), v = new THREE.Vector3(), out = {}, P = w.people, TH = w.things;
+const inPoly = (x, z) => { let c = false; for (let i = 0, j = SEATPOLY.length - 1; i < SEATPOLY.length; j = i++) { const [xi, zi] = SEATPOLY[i], [xj, zj] = SEATPOLY[j]; if (zi > z !== zj > z && x < ((xj - xi) * (z - zi)) / (zj - zi) + xi) c = !c; } return c; };
+const verts = (o, fn, step = 1) => o.traverse((m) => { if (!m.isMesh || m.isInstancedMesh || !m.visible) return; const p = m.geometry.attributes.position; for (let i = 0; i < p.count; i += step) fn(v.fromBufferAttribute(p, i).applyMatrix4(m.matrixWorld)); });
+const wood = (p) => { if (inPoly(p.x, p.z) && p.y > 0.188 && p.y < 0.235) return ['seat', Math.min(0.239 - p.y, p.y - 0.18)]; if (Math.abs(p.z) < 4 && p.y < GUN(p.z) - 0.02 && p.y > 0 && Math.abs(p.x) > HALF(p.z) * 0.965 && Math.abs(p.x) < HALF(p.z) * 1.06) return ['side', Math.abs(p.x) - HALF(p.z) * 0.95]; if (p.y < -0.006 && Math.abs(p.x) < 1) return ['floor', -p.y]; return null; };
+const say = (k, T, n) => { if (n) (out[k] ||= []).push([T, n]); };
+for (let T = A; T < B; T += ST) {
+  w.update(T); w.scene.updateMatrixWorld(true);
+  for (const n in P) { const o = P[n]; if (!o.card.group.visible) continue;
+    for (const [part, g] of [['cloth', o.cloth], ['feet', o.feet], ['hand L', o.hands[0].userData.h], ['hand R', o.hands[1].userData.h]]) { if (!g || !g.visible) continue; let c = 0, all = 0, who = {}; verts(g, (p) => { all++; const h = wood(p); if (h) { c++; who[h[0]] = Math.max(who[h[0]] || 0, h[1]); } }, part === 'cloth' ? 1 : 3); if (c / all > 0.004) say(`${n} ${part} in ${Object.keys(who)}`, T, c / all); } }
+  // things against bodies, legs and wood
+  for (const k in TH) { const g = TH[k]; if (!g.visible) continue; const pts = []; verts(g, (p) => pts.push(p.clone()), k.startsWith('bag') ? 1 : 4);
+    { let c = 0; for (const p of pts) if (wood(p)) c++; if (c / pts.length > 0.01 && k !== 'bag2') say(`${k} in wood`, T, c / pts.length); }
+    for (const n in P) { const o = P[n]; if (!o.card.group.visible) continue; let f = 0, b = 0; for (const p of pts) { const l = o.card.pivot.worldToLocal(p.clone()); const body = l.y > 0.6 && l.y < 1.06 && Math.abs(l.x) < 0.17, head = l.y > 1.03 && Math.hypot(l.x, l.y - 1.349) < 0.32; if (!body && !head) continue; if (l.z > 0.012) f++; else if (l.z < -0.012) b++; } if (Math.min(f, b) / pts.length > 0.012) say(`${k} THROUGH ${n}`, T, Math.min(f, b) / pts.length);
+      if (o.cloth?.visible) { let c = 0; o.cloth.children.forEach((m) => { const p = m.geometry.attributes.position, NS = 26, NA = p.count / (NS + 1) - 1, rows = []; for (let j = 1; j <= NS; j += 2) { const ce = new THREE.Vector3(); let r = 9; for (let i = 0; i < NA; i++) ce.add(v.fromBufferAttribute(p, j * (NA + 1) + i)); ce.multiplyScalar(1 / NA); for (let i = 0; i < NA; i++) r = Math.min(r, v.fromBufferAttribute(p, j * (NA + 1) + i).distanceTo(ce)); rows.push([ce, r]); } for (const q2 of pts) for (const [ce, r] of rows) if (q2.distanceTo(ce) < r * 0.9) { c++; break; } }); if (c / pts.length > 0.01) say(`${k} in the legs of ${n}`, T, c / pts.length); } } }
+}
+for (const [k, l] of Object.entries(out)) console.log(`${l[0][0].toFixed(1)}-${l[l.length - 1][0].toFixed(1)}s x${l.length} max ${(Math.max(...l.map((e) => e[1])) * 100).toFixed(0)}%  ${k}`); console.log('done', A, B); window.DONE = 1;
+</script>

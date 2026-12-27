@@ -7,3 +7,4 @@
 - **Boatman flips 57.97 (and 33.57):** he turns round to walk to his oar; the card narrows and widens over 0.2 s.
 - **Coin:** comes out of and goes back into your pocket inside the closed hand.
 - `calm.json` is the channel's, unchanged.
+- **parts_check.mjs** (legs, feet, hands, things against wood, bodies and legs, every 0.25 s): clean except three moments under 0.5 s: the bag at 0.3 and 0.8 while he sits down with it (mostly outside the picture), and 2% of your trouser cloth at the seat's edge while you slide (59.8).
