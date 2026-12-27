@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 1,
- "passed": false,
- "time": "2026-12-27 07:46 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 07:56 UTC",
  "subject": "scene.js",
- "subject_sha": "d39f35a156353c2b2f8e56bf0ff11aad486281374f6e7582b2afc8655b220ccc",
- "sources": "4421aef06007add5d2afa3c3a2f59e4c0f9418ddea86ada64a7bd04674affa01",
+ "subject_sha": "a9868cee23dc908008a6030f349d6b7c6572369170a50514d69558ae4afb804c",
+ "sources": "309ca87eafc03fe133fbb39216d0c21f6cf3cf66915aacbf0329e794a3ae2227",
  "items": {
   "P1": [
    "pass",
@@ -20,8 +20,8 @@
    "Focus moves with the subject: 18.0 s phone sharp and Maa soft, 47.5 s him sharp; no smear or hunting in the stills (drawn without motion blur)"
   ],
   "P4": [
-   "fail",
-   "36.93 to 36.97 s, in your phone: Maa goes from sitting to standing in one frame and her plain kurta becomes a flowered one. The six glass crossings themselves are clean"
+   "pass",
+   "36.43 to 37.07 s frame by frame in your phone: Maa dips, then rises, the skirt narrows in small steps; same flowered lilac kurta and white legs before and after. The six joins in the new sheets are clean"
   ],
   "P5": [
    "pass",
@@ -40,8 +40,8 @@
    "no animals in the film"
   ],
   "P9": [
-   "fail",
-   "39.0 to 40.3 s: your raised hand sits on the chin under the mouth and reads as a black goatee; 51.1 to 51.55 s Maa's two hands read as a moustache over bared teeth. Other hands are joined and hold their things"
+   "pass",
+   "39.0 to 40.3 s: your hand lies on your cheek, mouth free, no goatee; 51.1 to 51.9 s Maa's hands are beside her cheeks, teeth and mouth clear. All hands joined to arms"
   ],
   "P10": [
    "pass",
@@ -52,12 +52,12 @@
    "5.75 s Maa on the takht with knees over the edge, him behind the table on his chair, you behind the desk: nobody is stuck in the furniture"
   ],
   "P12": [
-   "fail",
-   "29.60 to 29.70 s: he turns round by being squeezed to a thin paper strip, about four frames, in the middle of the picture"
+   "pass",
+   "29.57 to 29.77 s: the turn stays at more than half his width, front at 29.63, back at 29.67; no paper strip any more"
   ],
   "P13": [
-   "fail",
-   "51.2 to 51.75 s: his face is cut by the right edge while he picks up the phone; 12.4 to 15.5 s his face is half behind the phone or cut by the edge"
+   "pass",
+   "51.1 to 51.6 s: his eyes and grin are whole, only hair and cheek edge touch the frame; 12.4 to 15.4 s both his eyes, nose and mouth are clear beside the phone"
   ],
   "P14": [
    "pass",
@@ -76,16 +76,16 @@
    "Shirt, price tag (299, new), timetable, Maa and Didi on the phones are spelled right and inside their edges; his shirt is mirrored on purpose"
   ],
   "P18": [
-   "fail",
-   "30.3 to 31.1 s and 45.6 to 48.5 s: the brown leg of the inner table stands right under him beside his black legs and looks like a wooden leg"
+   "pass",
+   "30.25 to 31.2 s and 45.6 to 48.6 s: under him only darkness and his own two legs, no wooden leg"
   ],
   "P19": [
    "pass",
    "Fastest turn 61 degrees a second at 51.7 s; pushes into the phones last about 0.7 s"
   ],
   "P20": [
-   "fail",
-   "30.25 s: the opening door shows Papa's garlanded photo lit in red 2.5 s before the words say he is dead at 32.7 s"
+   "pass",
+   "30.1 to 31.2 s: the open door shows a black room, no photo, no lamp. The hostel's garlanded photo is in the approved storyboard from line 1"
   ],
   "P21": [
    "pass",
@@ -100,8 +100,8 @@
    "Maa's lips move at 10.9 to 12.75, 25.9 to 26.9, 39.1 to 40.2, 43 to 44.8 s, his at 27.1, 46.6 to 48.7, 52.85 s on; still during narration at 28 s"
   ],
   "P24": [
-   "fail",
-   "26.0 to 26.8 s Maa speaks to him facing us, not turned to him; 31.1 s he still stands lit in the doorway though the dark should have taken him; 11.2 s her hand stops at her waist, not at the earphone"
+   "pass",
+   "25.9 to 26.8 s Maa's face and eyes are turned to him while she speaks; 30.6 to 31.1 s the dark takes him to a silhouette; 11.4 to 12.5 s her hand is up at the earphone"
   ],
   "P26": [
    "pass",
@@ -146,91 +146,33 @@
  },
  "faults": [
   {
+   "id": "P13",
+   "at": 15.6,
+   "what": "15.55 to about 15.8 s: as the lens moves in on Maa the phone slides over one of his eyes and the frame cuts his other side; brief, and Maa is the subject",
+   "weight": "small"
+  },
+  {
+   "id": "P9",
+   "at": 51.5,
+   "what": "51.4 to 51.62 s, new with the repair: the hand that picks us up is a large lumpy black blob with no finger lines, and it passes right in front of his shorts; the hand reads only from its outline",
+   "weight": "small"
+  },
+  {
    "id": "P4",
-   "at": 36.95,
-   "what": "Maa pops from sitting to standing in one frame, no rising. At the same frame her plain shiny lilac kurta (2 to 36.9 s) becomes a white-flowered one (37 to 55 s) and her white churidar turns beige: she changes clothes in the middle of one call. Give both looks the same cloth and legs, and let her rise",
-   "weight": "serious"
-  },
-  {
-   "id": "P9",
-   "at": 39.0,
-   "what": "39.0 to 40.3 s, on the title line: your black hand rests on the chin below the mouth and reads as a goatee. Cover the mouth, or put the hand on cheek or head",
-   "weight": "serious"
-  },
-  {
-   "id": "P9",
-   "at": 51.1,
-   "what": "51.1 to 51.55 s: Maa's two black hands over bared teeth look like a moustache",
+   "at": 36.47,
+   "what": "36.43 to 36.50 s: at the start of the rise Maa's outlined legs with shoes are swapped for plain grey-white ones without outline; tiny, behind the call buttons",
    "weight": "small"
   },
   {
-   "id": "P13",
-   "at": 51.2,
-   "what": "51.2 to 51.75 s: his face is cut by the right edge, and the hand that picks us up is only a dark ball in the bottom corner, so 'he picks it up' is hardly seen",
+   "at": 43.0,
+   "what": "42.5 to 50 s: Maa's arm to the lens still looks like a straight black pole, although it was meant to hang in a bow",
    "weight": "small"
   },
   {
-   "id": "P13",
-   "at": 12.4,
-   "what": "12.4 to 15.5 s: he is half hidden behind the phone, his face cut by the picture's edge",
-   "weight": "small"
-  },
-  {
-   "id": "P12",
-   "at": 29.6,
-   "what": "29.60 to 29.70 s: his turn is a flat card squeezed to a strip",
-   "weight": "small"
-  },
-  {
-   "id": "P18",
-   "at": 30.3,
-   "what": "30.3 to 31.1 and 45.6 to 48.5 s: the inner table's brown leg looks like a wooden leg under him; move it or darken it",
-   "weight": "small"
-  },
-  {
-   "id": "P20",
-   "at": 30.25,
-   "what": "Papa's garlanded photo shows in the inner room 2.5 s before his death is spoken",
-   "weight": "small"
-  },
-  {
-   "id": "P24",
-   "at": 26.0,
-   "what": "Maa says her line to him while looking at us; she only glances sideways before it, though the words say she turns",
-   "weight": "small"
-  },
-  {
-   "id": "P24",
-   "at": 31.1,
-   "what": "He still stands lit in the doorway when the lens leaves; the storyboard has the dark take him first",
-   "weight": "small"
-  },
-  {
-   "id": "P24",
-   "at": 11.2,
-   "what": "Maa's hand stops at her waist instead of touching the earphone",
-   "weight": "small"
-  },
-  {
-   "at": 0.5,
-   "what": "The call timer reads 00:12 at 1, 20, 36 and 56 s: it never runs",
-   "weight": "small"
-  },
-  {
-   "at": 56.38,
-   "what": "Your white face and hair on end turn calm in one frame while he still grins at you; Maa does the same at 51.58 s. The last scare deflates",
-   "weight": "small"
-  },
-  {
-   "at": 42.5,
-   "what": "Maa's arm to the lens (42.5 to 50 s), then his (52 to 55 s), is a dead straight black pole across the picture",
-   "weight": "small"
-  },
-  {
-   "at": 19.1,
-   "what": "The caption lies on the shirt while the words are about the shirt; at 52.8 to 55 s red captions lie on his mirrored print and are harder to read",
+   "at": 52.8,
+   "what": "52.8 to 55 s: red captions still lie on his mirrored shirt print; left as it is by the maker, who says the caption place is fixed",
    "weight": "small"
   }
  ],
- "summary": "The key picture, the same boy in the phone and at the table, is clear without words, and the six flights through the glass and the loop are clean. Sent back for Maa's one-frame stand-up with a change of clothes and for the hand that reads as a goatee on the title line; judged from stills without motion blur, and sound was not judged."
+ "summary": "Both serious faults are gone: Maa rises in the same clothes, and your hand is on your cheek on the title line; the small ones sent back are repaired too, except the straight arm and the captions over the shirt. Judged from stills without motion blur, only the repaired seconds and the new LOOKs; sound was not judged."
 }

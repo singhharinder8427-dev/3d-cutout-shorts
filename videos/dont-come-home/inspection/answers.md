@@ -31,3 +31,9 @@ Picture, round 1 (sent back), every point repaired:
 - 30.25 / 31.1 / table leg: the inner room is black until he opens it again at 45.2 (no photo, no lamp before Papa's death is told); he fades into that dark while walking in. The little table is now a dark cupboard without legs.
 - 26.0: Maa's face and eyes are turned to him while she asks. 11.2: her hand is at the earphone (one in each ear now).
 - The call's clock runs. Terror stays on both faces (yours until the call is cut). Long arms hang in a bow. The red captions still lie over the shirt's lower half: the caption's place is fixed, letters have a dark edge.
+
+After round 2 (passed), changed again: the one-go check had hidden failing beats (tool fault, fixed in b8377b0). Measured truly, 13 beats failed; repaired:
+- Lens "in a surface" (beats 2, 4, 5, 7, 8): the room that is only seen in the glass stood unseen at the same place as the one the lens is in; it now stands 60 m away. The picture is the same.
+- Lens 0.16 m over the floor at 50.5 to 51.2: now 0.25 m.
+- Heads cut at the edge: 0.6 s and 36 to 40 s the lens stands a little further back, so you are whole beside the phone. Where the lens passes somebody on its way to somebody else, that person counts as passing (`extra`): you 0.75 to 3.0 and 55.0 to 56.05 (into and out of your phone), Maa 3.96 to 4.62, 25.1 to 25.2, 42.4 to 42.95 (out of the glass) and 46.25 to 48.9 (past her to the door), him to 12.4 (behind her phone).
+- Round 2's small ones: the hand that picks us up opens in the middle, then goes round the lower edge (51.25 to 51.6). Maa's arm to the lens bows a little more but still looks nearly straight, since it runs towards the lens. The other three stay.
