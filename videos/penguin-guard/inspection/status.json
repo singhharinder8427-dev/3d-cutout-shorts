@@ -9,9 +9,19 @@
    "2026-12-27 06:49 UTC",
    "waiting_voice",
    "script gate passed in round 2"
+  ],
+  [
+   "2026-12-27 07:06 UTC",
+   "voice",
+   "take received"
+  ],
+  [
+   "2026-12-27 07:14 UTC",
+   "storyboard",
+   "v1, route tested in numbers"
   ]
  ],
- "stage": "waiting_voice",
- "note": "script gate passed in round 2",
- "time": "2026-12-27 06:49 UTC"
+ "stage": "storyboard",
+ "note": "v1, route tested in numbers",
+ "time": "2026-12-27 07:14 UTC"
 }

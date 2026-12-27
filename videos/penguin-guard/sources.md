@@ -24,7 +24,7 @@ Pages opened and read on 27 Dec 2026 unless marked. Real place: Middle Island, W
 | Tiny penguins: the smallest species, about 33 cm (1) | S14, Wikipedia "Little penguin" (30 to 33 cm) |
 | Foxes cross at low tide (5, 8) | S3 (on the sand at low tide), S5, S14, S15 |
 | Fewer than ten penguins left (5) | S7, S10, S11, S14; S15 says ten breeding pairs |
-| A four-week trial agreed with the town council (6) | S6, S7; S10 (council agreed to a trial) |
+| (Line left out of the film after the take: a four-week trial agreed with the town council) | S6, S7; S10 (council agreed to a trial) |
 | Foxes stay off when a big dog is there (10, 11, 17) | S1 ("never been a fox attack while a maremma dog was on the island"), S4 (no fox prints at all while she was there) |
 | The penguins were not scared off by the dog (12) | S4, S5 (one walked straight up to her and went for her nose) |
 | Lonely after a few weeks, she went home (13) | S2 (three weeks, loneliness, swam to shore), S5 (ran home), S13 (two weeks) |
@@ -44,7 +44,7 @@ The fox trapper, his cage, the sardine, the dropped bucket, every quoted line, t
 - Not said, no source: that dogs were banned from the island; that people laughed at the idea (S4: the scientist's team first thought it "crazy"; S13: "doubters").
 - Who had the idea differs (the farmer, or a student who worked for him): the script only says the farmer sends his dog, which both versions share. No real person is named or quoted.
 - First dog: a female, so "she" (S2, S13). On screen the later pair are two different dogs from her; one of them brings the sardine at the end.
-- "Two weeks" (S13), "three weeks" (S2), "four-week trial" (S6, S7): the script says "a few weeks later".
+- "Two weeks" (S13), "three weeks" (S2), "four-week trial" (S6, S7): the script says "weeks later".
 - The two dogs of 2006-07 had trouble too (S5: young dogs played too roughly); the script does not say every dog worked.
 - Traps: nothing here claims cage traps never work; this trapper is a cartoon.
 - The 2015 feature film about this dog: nothing copied from it, its name is not used in the script.
