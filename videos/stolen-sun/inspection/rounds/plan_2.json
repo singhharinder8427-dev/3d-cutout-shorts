@@ -1,0 +1,138 @@
+{
+ "gate": "plan",
+ "round": 2,
+ "passed": false,
+ "time": "2026-12-27 07:29 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "0ddb9123dbcd65e75cb0a2bed805ee7519554824479a7d00bc7a4b64de4c7d0f",
+ "sources": "1736ec070c51de91f95b19a2da5b180188fafc4bf7bb64d8a434282464620509",
+ "items": {
+  "T1": [
+   "pass",
+   "Speech-recognition record of the finished take (252-255 words heard): all 17 lines are there, last line whole, 'back.' 73.62-73.88. Read from saved recognition, not run again."
+  ],
+  "T2": [
+   "pass",
+   "Take and script agree word for word; captions come from words.json."
+  ],
+  "T3": [
+   "pass",
+   "trim.py only removes silence; no tempo change."
+  ],
+  "T4": [
+   "pass",
+   "82.24 -> 74.04 s, cuts lie inside silence under -41 dBFS with half the kept pause on each side. Five cuts take out less than 0.1 s (69.2, 81.7, 82.0 s of the raw take among them): the rule says leave those alone, but they are in silence."
+  ],
+  "T5": [
+   "pass",
+   "Last line 69.18-73.88, 20 words in 4.7 s: brisker than line 1, but it is the user's own tempo, untouched; 0.26 and 0.22 s pauses inside."
+  ],
+  "B1": [
+   "pass",
+   "Followed all arrows in map.js ROUTE: one curve, no cut, loop gap 0.001 m. Where the lens goes through things: see B10."
+  ],
+  "B2": [
+   "pass",
+   "Projected 0-2.2 s through camAt: left helper x 14-29%, right helper x 78-90%, artist x 32-39%, mirror between them. All three are in the picture from frame 0 and the pull, clunk and fall can be seen."
+  ],
+  "B3": [
+   "pass",
+   "19.83-20.7 s: all six sheets together, line ends at x 6-9% and 89-92%, lens nearly still at 11-12 m, on 'six months' (19.88-20.62). OCT leaves from 20.8, so about 0.9 s, not the 21.0 s the plan says; enough for six three-letter signs."
+  ],
+  "B4": [
+   "pass",
+   "Read the cast and all beats: each named person has a feeling, a cause and an act (roof woman longing then slumps; boy thrilled while the others scream; crowd's shoulders sink, then roar)."
+  ],
+  "B5": [
+   "pass",
+   "Snowy Norwegian valley town, conductor, beret artist, sunscreen: none in the 'already used' list. The kit's glasses are not Cow eyes' gag."
+  ],
+  "B6": [
+   "pass",
+   "Plan of the valley: booth, station, bandstand, river, church, pines, washing line, banner, lamps, 300 people; ledge has station and helpers."
+  ],
+  "B7": [
+   "pass",
+   "Effects section: clunk/snow/line left; soup steam/frost/crumbs; blob stays; cloud sits/bounces/tears/thins; rays to holes and steam."
+  ],
+  "B8": [
+   "pass",
+   "Four hero sounds named; cheer in the held gap 52.44-53.48 (0.64 s of silence measured in the take)."
+  ],
+  "B9": [
+   "pass",
+   "16 height turns in 75 s = 2.1 per 10 s, limit 3; one height held inside each scene (1.4-1.6 at the booth, 21.4 on the ledge)."
+  ],
+  "B10": [
+   "pass",
+   "Ran route_check.mjs on commit 53c6658: 'no problems found'. (The check I first ran, on cb0e3d5, still said 'in a house at 29.5'; fixed by the maker meanwhile.) Measured myself: line and sheets 0.79 m away at 74.63, passed on the south side and then over the top; banner 0.85 m at 64.79. Second house at 29.53: only 2 cm outside the tested box, see small fault."
+  ],
+  "B11": [
+   "fail",
+   "'Admire himself' is repaired: his reflection falls at glass x 8.7-8.8, the middle of mirror 2 (6.89-11.01), in the picture at x 71%, y 51%, 2.8-3.7 s. 'Steal the sun' is not: the snatch is written on 'sun' (4.8), and his head reaches the frame edge at 4.90 and is out by 4.96; the hug afterwards is never seen."
+  ],
+  "B12": [
+   "pass",
+   "Bottle: both men still at x 29% and 76% from 27.7 to 28.2, bottle at x 75%, y 52%, artist in frame to about 28.4; new rows cover 28.5-70. Roll: man in frame from taking it (28.2) to release (28.48, x 71%), roll in frame again from 28.95 at x 24-49% through the landing at 29.45."
+  ],
+  "EN-T1": [
+   "pass",
+   "Only one silence over 0.25 s at -35 dB: the planned cheer gap."
+  ],
+  "EN-B1": [
+   "pass",
+   "Winter town: flowers do not fit; coloured houses, river, light changing from blue shade to fog to torn cloud to gold spot."
+  ],
+  "EN-B4": [
+   "pass",
+   "Colour table covers every beat; warm things are only the patch from 48.1 s and the ten rays at 62 s; kit's cream, orange and brown replaced."
+  ],
+  "EN-B5": [
+   "pass",
+   "61.1 s: from the ledge, dark blue town, one gold spot (projected x 43-72%, y 51-55%); cold fallback at 47.4 s."
+  ],
+  "EN-B2": [
+   "pass",
+   "No mascot or branding figure in the plan."
+  ],
+  "EN-B3": [
+   "pass",
+   "Compared in numbers and features. Measured again: 7.1 m/s, 33 deg/s, 28 moves a minute, 26% still, against 3.3, 12, 37, 37%. Moves only just reach the floor of 28, but travel is twice as much and every line has one."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B11",
+   "at": 4.8,
+   "what": "Hook: the snatch at the sun still happens as the lens swings away. He is steady at x 43-46% from 4.2 to 4.66, but the plan has him only spin round then, and snatch at 4.8; he is at x 81% by 4.90 and gone by 4.96, so the grab is seen for about 0.1 s in a whip and the hugged fist not at all. The route can stay: spin on 'but to' (3.94-4.2), grab on 'steal' (4.25-4.5), fist hugged to his chest by 4.6. Or hold the lens 0.3 s longer. route_check passes it because it forgives 0.15 s at the end of a window and does not know when the grab happens.",
+   "weight": "serious"
+  },
+  {
+   "id": "B10",
+   "at": 29.53,
+   "what": "The lens passes the second house at x 8.82, y 6.8, z -16.0. The tested box ends at x 8.8, and that box was narrowed from 2.7 to 2.5 m half width in the same commit. The first two houses are also only 4.3 m apart, less than two such boxes. Safe only if the house with its eaves and snow is at most about 4.2 m wide; write that width in map.js and build to it.",
+   "weight": "small"
+  },
+  {
+   "at": 0.2,
+   "what": "The artist 'pushes from below with both palms on its lower edge', but he stands at z -36.5 and the mirror at z -38: 1.5 m of air between palms and glass. Start him at the mirror and let him step back to his place after the clunk, or give him a pole. A mirror that lies back would also need lifting from behind, not pushing from the front.",
+   "weight": "small"
+  },
+  {
+   "at": 28.48,
+   "what": "The release falls when the man is already at x 71-90% in a fast turn, and the roll dives under the lens (nearest about 0.2-0.4 m in front of the picture plane at 28.6), not 'over our heads'. Release 0.1 s earlier and throw it higher, so that the throw reads.",
+   "weight": "small"
+  },
+  {
+   "at": 3.2,
+   "what": "The right helper sits 2.1 m from the lens during the reflection (seated head about x 77%, y 83%, a third of the frame wide). It clears his reflected face at y 51% but fills the caption band; if she or he falls sitting higher or throws up an arm, it covers the grin. Let that helper fall to the east.",
+   "weight": "small"
+  },
+  {
+   "at": 73.5,
+   "what": "The two men in the last picture sit at x 18% and 81% with heads about 34% of the frame wide: both faces come within about 2% of the edges, under the Shorts buttons on the right. Move the chairs or the lens a little.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check: seven of the eight serious faults are gone, and the earlier small ones I followed (lamp, grandmother, courts, patch under captions, sledge, hanging cabin) are answered too. One remains in the hook: the grab at the sun on 'sun' is still lost in the camera's swing, although moving the gesture about 0.4 s earlier fixes it without touching the route. Judged by numbers projected through the maker's camera at commit 53c6658; nothing was heard or drawn."
+}
