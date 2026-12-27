@@ -13,4 +13,4 @@ One evening, they forgot. So who said it from inside?
 **Pinned comment:** आधे किराए में ऐसा घर मिले, तो आप लोगे? सच बताना... 👀
 
 **File to upload:** `out/house-is-full_sound.mp4` (not in the repository; the user has it from the chat).
-**Still open:** whether the Epidemic Sound recordings may be used on YouTube with the user's free Higgsfield plan; the user has been told.
+**Still open:** whether the Epidemic Sound recordings may be used on YouTube with the user's free Higgsfield plan; the user has been told. Two Knocks avoided this with CC0 recordings from freesound.org (`guide/audio.md` on main); offered to the user 27 Dec 2026.
