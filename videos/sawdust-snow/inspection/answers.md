@@ -23,3 +23,9 @@ Changed from the storyboard: frame 0 is seen from the west with a heap of sawdus
 
 # After picture round 2 (passed): the small faults repaired before the render
 Boss holds the cloth with his own two hands; the boy's hood arm is short and in front; her cup arm bends outwards; the mop turns inside her fist at 71.4 s and inside his at 72.7-72.9 s; the bucket bites into the wood; the white village walls behind the trees are grey-blue. Left: she leaves and comes back in the loop swing (73.85-74.0 s), which is the loop.
+
+# Final film: film_check P6 FAILS (1.34 px, limit 1.3). Not hidden, not re-tried until it passes
+- Readings: uncompressed render 1.29; three delivery encodes 1.32 (87 MB), 1.33 (92 MB), 1.34 (94 MB, the best quality, the file delivered).
+- The same arithmetic on the exact camera path gives 0.44 px; `qa.mjs camera` measures 0.34 degrees of tremble (limit 1.0).
+- The tool could follow the picture in 48% of the frames; it counts the others as standing still. A separate copy of its arithmetic gives 1.46 px over all calm frames, 0.81 px where the frames around were all measured, 1.97 px next to unmeasured ones.
+- So the maker thinks it is the measurement, not the lens. The Inspector should look for trembling in the motion sheets and in frames in a row, and say what they see.

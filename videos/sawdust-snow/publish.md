@@ -18,4 +18,4 @@ Voice: AI generated. Animation: three.js, code-built world. Music and all sound 
 
 **Pinned comment:** The boy on the sled would like everyone to know that wood does not taste like snow. What would you bury until October? 🪵❄️
 
-**Thumbnail:** `thumbnail.png`, the frame at about 52.6 s: the white wall under its sawdust roof, the keeper with her arms up.
+**Thumbnail:** `thumbnail.png`, the frame at about 53.1 s: the white wall under its sawdust roof, the keeper with her arms up.
