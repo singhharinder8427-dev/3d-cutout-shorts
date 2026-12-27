@@ -10,3 +10,9 @@
 7. Door and Nani 24-39 s: written down ("Who is where").
 8. Husband like the landlord: redrawn (long combed-back hair, full white beard, striped shirt, wool waistcoat, no cap).
 9. Nani's walk: 2.7 s for 2.0 m; she gets up while the lens is at the window.
+
+## Plan, round 2 (repaired in storyboard v3)
+1. Nani hid dead Nana at the end: she now waits beside the door out of the picture and steps in at 60.8 from the right; `route_check.mjs` measures his face as uncovered to 61.25 s (cover test, `cover.mjs`).
+2. Husband: redrawn in `cast.js` (it had only been changed on paper) and in beat 15.
+3. Heads hiding each other: the villagers' places were searched for with the cover test (some stand, some sit).
+4. Third cup: it is empty, on purpose; nobody pours.

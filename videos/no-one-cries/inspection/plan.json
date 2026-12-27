@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 1,
+ "round": 2,
  "passed": false,
- "time": "2026-12-27 07:05 UTC",
+ "time": "2026-12-27 07:11 UTC",
  "subject": "storyboard.md",
- "subject_sha": "528d722e9b43156e2cb0925b0addbb3daa2fbf0a915905b5610f597036b94625",
- "sources": "ebbc53f15e7bfad879955480ee749adda3c0f4c415d988e295c0acfb279d7116",
+ "subject_sha": "0a1a8a5cf51eafed6b320ddf75d26cd920281916e48768a21c1d0f972d4c9445",
+ "sources": "50e98d03efe1b4696ca333af510d908895a74497cb2623c06cff70617b26c03b",
  "items": {
   "T1": [
    "pass",
@@ -32,12 +32,12 @@
    "Followed all arrows in route.js: yard, veranda, lane, her door, back, our door, room, door, portrait; both doors are crossed inside their frames, no cut. At the window (55.5-57.4) the lens looks through and stays at x 0.92, it does not go to her table as the route line says"
   ],
   "B2": [
-   "fail",
-   "0-1.4 s is fine: garland in the elder's hands, landing on मरने. From 1.4 to 3.0 s the lens looks at the door; the seated crowd that should bite lips and look up is outside the picture, so only an elder folding his hands at the left edge is left"
+   "pass",
+   "0-1.4 s the garland lands on the portrait, 1.4-2.2 s the lens backs down the yard and people enter from both sides (man at x 0.13 at 1.8), 2.2-3.0 s elder, Nani, you, mother and child are whole; something new every second"
   ],
   "B3": [
-   "fail",
-   "Line 1 (रोता नहीं, 2.2-2.8 s) and line 3 (पलटते, 8.9-9.3 s) do not show their action: the seated rows are outside the frame at 0-3 s and only two adults are in frame at the turn. Lines 5, 7-13 have a clear action on the word"
+   "pass",
+   "Line 1 now shows a seated crowd at 2.2-3.0 s and line 3 a crowd turning at 8.6-9.5 s; I recomputed the places with route.js. Some of the heads hide each other, see the small fault"
   ],
   "B4": [
    "pass",
@@ -52,8 +52,8 @@
    "Room, yard and her kitchen are listed: bed, trunk, radio, pendulum clock, copper pots, coconut scraper, tulsi, fishing net, cycle, stove and tins"
   ],
   "B7": [
-   "fail",
-   "Garland, tyre, tea, umbrella and door are finished. Two are not: the held rain falls at 50.95 with the window outside the picture (x 4.9), and the tear is planned to land on the floor at 43.18 although a quilt lies over your knees, at y 0.94 of the picture"
+   "pass",
+   "Tear lands on the clasped hand at x 0.50, y 0.59 at 43.08 s, clear of the captions; the back-wall opening is at x 0.10, y 0.13 at 50.95 s, so the drops are seen falling"
   ],
   "B8": [
    "pass",
@@ -68,12 +68,12 @@
    "Ran route_check.mjs: 36.4 m, 3.1 m/s, 170 deg/s, walls clear, one edge touch at 8.0 s. It does not test the crowd, which is how the empty opening slipped through"
   ],
   "B12": [
-   "fail",
-   "51.0-51.9 s: dead Nana is in the middle of the picture and the table has him in the chair from 51.5 with no way out of the frame. Nani holds the tray from 51.3 but is asleep until 51.4. Our door is opened by you at 24.1 while you are in full view taking the umbrella"
+   "pass",
+   "51 s: Nana stays, nobody vanishes; Nani's bed leaves at the left at 51.4 and she comes in on the right at 51.7 with the tray. Our door is opened by Nani from 24.6 s, written down. The third cup's filling is missing, small"
   ],
   "B11": [
    "fail",
-   "At 2.2-2.8 s the voice says nobody weeps and the picture is a door and an elder; at 8.9-9.3 s it says everyone turns and two women are seen. The last ten seconds match: neighbour on पड़ोस, stroke on लौट, door on इसीलिए"
+   "9 s is repaired. The last seconds are not: from 59.5 s to the end Nani's head stands in front of dead Nana while the voice says he comes back and never leaves"
   ],
   "HI-T1": [
    "pass",
@@ -100,73 +100,39 @@
    "Bedroll, trunk, quilt, radio, calendar, pegs, clay stove, brass tins; outside cycle, washing line, tulsi. Reads as an Indian village home"
   ],
   "HI-B6": [
-   "fail",
-   "Named in one plain sentence, with before and after, and hand plus photograph are held 3.3 s. But it is not 'from the same side': in the memory Nana is on the LEFT (x 0.28) and the child right (0.76), at night you are left (0.29) and he is right (0.69), so the photo of 'exactly that moment' is the mirror image of the pair under it"
+   "pass",
+   "Memory: Nana x 0.64, child x 0.21 at 12.9 s; night: Nana 0.74, you 0.34 at 48.5 s: same way round, photograph at x 0.58, y 0.15 above them. His face is out at 49.9 s and stays"
   ],
   "HI-B7": [
-   "pass",
-   "Compared with cast files of the earlier Hindi films and break-the-cup's table: Nana, Nani, you, neighbour are new. Of the sister films only break-the-cup has a cast on its branch yet. The grey husband has no comparison in the table"
+   "fail",
+   "The cast table describes a new husband (combed-back hair, full white beard, no cap), but cast.js line 141 still draws a black cap and a moustache, and beat 15 still says black cap"
   ]
  },
  "faults": [
   {
-   "id": "B3",
-   "at": 2.2,
-   "what": "The crowd is never in the opening picture. With the rows where route_check.mjs puts them (x 1.28, z 0.55 and 1.25; men about x -1.2, z 0.9) every seated person is outside the frame or behind the lens from 0 to 3.25 s (woman 2 at x 1.54 at best, men at -0.4 at best). The hook 'nobody cries' has no people in it. The men are then only whipped past at 15.7-16.0 s at 170 deg/s, so the old man, bearded man, girl and man 2 are never really seen. Move rows back to about z -1.2 or start further out, and add the crowd to route_check",
-   "weight": "serious"
-  },
-  {
-   "id": "B2",
-   "at": 1.5,
-   "what": "Same cause: 1.4 to 3.0 s shows only an elder folding his hands and sliding out at the left edge, you and Nani coming in at the right from 2.25 s. Repaired when the crowd is in the picture",
-   "weight": "small"
-  },
-  {
    "id": "B11",
+   "at": 59.5,
+   "what": "Nani covers dead Nana in the pay-off. With the plan's own places (kneeling 0.74,-4.72 to the door 0.15,-3.0, 57.9-60.6 s; I took a straight walk) her head is about 1 m from the lens and 0.7 of the picture wide at 59-59.7 s. Nana's face is 56 % visible at 59.3, 21 % at 59.7 and 0 % from 60.0 to 61.2 s, so he is hidden as the stroke on 'लौट' (59.6) ends and all through 'फिर जाता नहीं' (60.4-61.4). route_check tests each head alone and stops testing him at 59.5. Let her shut the door from the side (one leaf, outside the line lens to Nana) or be at the door before the lens comes back, and test his face as uncovered to about 61.3 s",
+   "weight": "serious"
+  },
+  {
+   "id": "HI-B7",
+   "at": 56.0,
+   "what": "answers.md says the husband was redrawn, but cast.js line 141 draws a black cap and moustache without a beard, and beat 15 says 'a grey man in a black cap'. Only the cast table changed. Draw the man of the table and correct beat 15",
+   "weight": "small"
+  },
+  {
+   "id": "B3",
    "at": 8.9,
-   "what": "'सब डरकर पलटते हैं' is the first scare and needs a crowd turning. The lens looks right from (-0.62, 0.9): only woman 2 (x 0.18) and the mother (x 0.63) are in frame, the men's row with the bearded man who half rises is behind the lens. The five heads that snap round cannot be seen. Give places to all five inside the frame, and test them",
-   "weight": "serious"
-  },
-  {
-   "id": "B12",
-   "at": 51.0,
-   "what": "Dead Nana has no way out after the scare. His place (0.25, -5.3) stays in the picture without a break from 47 to 53.7 s (x 0.66 at 51.0, 0.54 at 51.5), and the storyboard has him in the chair from 51.5 (chair outside the frame until about 53): he vanishes in full view while the sun comes up. At the same moment Nani must leave her bed at the left edge, fetch a tray at the hearth and kneel at the right by 51.9, and the storyboard says both 'tray in both hands from 51.3' and 'asleep, rises 51.4-51.9'. Plan how he goes (draws back into the dark before the light, or the lens leaves him) and when and from which side she comes",
-   "weight": "serious"
-  },
-  {
-   "id": "HI-B6",
-   "at": 47.6,
-   "what": "The memory and the night are mirrored (Nana left in the memory, right at night), so the photograph cannot be both that moment and the same pose from the same side. Swap Nana and the child in the memory so gesture, photo and night match at a glance. Also, his face is there for only 0.85 s (50.13 to dawn at 50.98): let it stay a full second if the voice gap allows",
-   "weight": "small"
-  },
-  {
-   "id": "B7",
-   "at": 43.18,
-   "what": "The tear's landing is a hero moment but the floor under your chin is at y 0.92-0.94, under the captions and the phone's own buttons, and the quilt over your knees (from 39.4) lies where it should fall. Let it land higher in the picture, for instance on your hand or the quilt, or fold the quilt back",
-   "weight": "small"
-  },
-  {
-   "id": "B7",
-   "at": 50.95,
-   "what": "'All drops fall at once' is only heard: the window is far outside the picture from 46.2 s to the morning. Someone without sound never sees the rain start again. Show its light or shadow on the wall behind you, or accept it as a sound and say so",
+   "what": "The rows stand one behind the other along the lens, so heads hide each other. Visible part of the head at 8.9 s: front-of-row man 37 %, woman 2 42 %, old man 51 %, girl 53 %, young bearded man 32 %; at 2.2-3.0 s man and woman 2 about 45 %. Mother, child, Nani, you and the elder are clear. 'Seven whole faces' in the paper test ignores this. Stagger the rows (for example x 0.55, 0.85, 1.0 from back to front) and count covered heads in route_check",
    "weight": "small"
   },
   {
    "id": "B12",
-   "at": 24.1,
-   "what": "The table says you open the house door at 24.1 off screen, but you are in full view at x 0.6 taking the umbrella at 24.2, and the door is partly in the picture until 24.4. time.js keeps it shut until 30 s. Settle one: Nani goes in and opens it, which also says where she is from 24 to 39 s (not written anywhere)",
-   "weight": "small"
-  },
-  {
-   "at": 56.5,
-   "what": "The grey husband (thin, old, black cap, moustache) is close to the landlord of The House Is Full (thin, old, black cap, white moustache), and his 'not like' cell is empty. Give him another head covering or none",
-   "weight": "small"
-  },
-  {
-   "at": 59.4,
-   "what": "Nani is kneeling at 59.3 and at the door by 60.5: getting up and walking 2 m in 1.2 s is a run for a woman of 72 and will look like gliding. Let her start earlier or stand nearer the door",
+   "at": 54.6,
+   "what": "The third cup is the empty spare, turned upright and set down; nobody fills it in the beats or the props table, yet 'Every effect finished' says it is poured and steams. The kettle is on the tray: give the pouring a hand and a time, or call the cup empty",
    "weight": "small"
   }
  ],
- "summary": "The heart of the film is strong: one gesture, one ring, two cups, and the route itself is smooth and safe by the numbers. It goes back because the frightened crowd is outside the picture in both places where it is the whole point (0-3 s and 9 s), and because dead Nana disappears in full view at 51 s while Nani is asleep and carrying the tray at once. The voice was judged by speech recognition and level measurements only; I cannot hear it."
+ "summary": "Repair check: nine of the ten earlier faults are repaired in the plan (crowd in the picture, Nana stays, gesture the same way round, tear and falling rain visible); the husband is changed only in the table, not in his drawing. It goes back for one new fault made by the repair: Nani walks and stands in front of dead Nana from 59.5 s, exactly while the voice says he never leaves. Judged by arithmetic on route.js and by reading; nothing is drawn yet and I cannot hear the voice."
 }
