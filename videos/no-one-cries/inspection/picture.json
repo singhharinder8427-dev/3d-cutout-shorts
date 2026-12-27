@@ -1,0 +1,257 @@
+{
+ "gate": "picture",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-27 07:58 UTC",
+ "subject": "scene.js",
+ "subject_sha": "9f1d9762d25a98d8e2bd540710cdd6b300d4b53db2423ae1f856e39ae08f4736",
+ "sources": "06ea28c20311fa194d5e74bd1a186131289fe74be9dd709688cba3cf8416932e",
+ "items": {
+  "P1": [
+   "fail",
+   "I ran tools/qa.mjs myself: beats 4, 8, 9, 10, 12, 13, 14, 15, 16 FAIL 'camera inside solid geometry' (10 to 66 samples). It is the bounding box of the merged roof/house/yard meshes (8.7x2.1x3.6 m, 14.4x1.1x4.6 m), not a real hit: nearest surface is 0.32 m or more and no picture is cut. The old onego report said 'all 16 pass' because of the tool bug fixed in b8377b0. Mark those meshes userData.openings and run it again. The camera check passes, calm.json equals hindi.json."
+  ],
+  "P2": [
+   "pass",
+   "Camera numbers: height changes 0.5 per 10 s, tremble 0.56, stops 1.4 per 10 s; stills every 0.4 s over the whole film show smooth travel, checked closely at 24-28 s and 46.7-50 s"
+  ],
+  "P3": [
+   "pass",
+   "Faces sharp in full-size frames at 9.05, 14.6, 31.4, 48.9, 54.2. The neighbour is soft at 34.6-35.4 and sharp by 35.6 as she speaks: a focus pull, not hunting"
+  ],
+  "P4": [
+   "pass",
+   "Both sides of all 15 joins in joins_01/02 match; towel and slippers go while out of view (44.2 there, 46.2 gone); the umbrella and 'you jumps' looks are a pass-by at the lens. Hour change at 38.7-38.9 is covered by the wall"
+  ],
+  "P5": [
+   "pass",
+   "Evening falls gradually 24.2-25.0; sunrise climbs evenly in 0.1 s steps 51.0-51.8; no patch jumps"
+  ],
+  "P6": [
+   "pass",
+   "Boy walks with planted, bending legs 24.5-28.3, 33.9-35.2 and 37.1-38.5; Nani steps in 51.8-52.3 and 60.87-61.4"
+  ],
+  "P7": [
+   "pass",
+   "26.7-28.3 the boy goes into her house seen from behind; 34-38.5 he walks toward the lens. Nobody walks backwards"
+  ],
+  "P8": [
+   "na",
+   "no animals in the pictures"
+  ],
+  "P9": [
+   "pass",
+   "Black line arms joined to shoulders at 10.7 (mother), 31.47 (grab), 52.4 (tray), 54.2 (cup); both dead men have grey hands by design"
+  ],
+  "P10": [
+   "fail",
+   "0.0-1.25 s and again 61.75-62.2 s, frame 0 included: the marigold garland is broken into two pieces, a short bar on top and a separate stiff U below with open gaps at both corners. One hand is at the middle of the bar and the other only near the strand, so the U hangs in the air on nothing. It also covers half of Nana's face in the portrait. Make it one closed loop held at its two upper ends."
+  ],
+  "P11": [
+   "pass",
+   "Seated villagers rest on the mats at 2.6 and 9.05, neighbour on her chair 29.3, boy on his mat 39.5"
+  ],
+  "P12": [
+   "fail",
+   "The boy turns round in plain view as a flat card and is a paper-thin strip for 2-3 frames at 28.40-28.47 (alone against a bright wall, fully visible), and again at 26.53-26.6 under the umbrella. Hide the edge-on frames behind a narrower, quicker flip or a swap."
+  ],
+  "P13": [
+   "fail",
+   "12.7-15.2 s, the tender memory everything rests on: living Nana has half-shut black lids and a sideways smirk, so he looks sly or sleepy, not loving; it is the same eye shape as the creepy neighbour's. The same face is in the wall photograph during the twist (47-51 s). Give him open warm eyes or soft smiling arcs, in the memory and in the photo."
+  ],
+  "P14": [
+   "pass",
+   "Shadows start at the feet and fall one way in the yard (2.6, 9.05) and in the room (39.5); shade is soft"
+  ],
+  "P15": [
+   "pass",
+   "Tear: runs 42.6, lands with a small crown 43.15-43.4, wet mark after. Tea slops at 31.41-31.47 and spots stay at 31.8. Rain hangs at 44.9 and falls again at 50.8"
+  ],
+  "P16": [
+   "pass",
+   "Looked at every 0.4 s: doors passed inside the frame at 27.3-27.9, 39.0 and 61.0; palm trunk passes beside the lens 11.6-11.8; nothing is cut open"
+  ],
+  "P17": [
+   "pass",
+   "No signs. The clock reads twelve at 39.5; photo and portrait are whole; Hindi captions are spelled as in the script"
+  ],
+  "P18": [
+   "pass",
+   "Nothing headless. The chair with the towel reads as an empty chair at 41.0"
+  ],
+  "P19": [
+   "pass",
+   "Fastest turn 196 degrees a second at 11.4 s; shortest push about 0.6 s at 31 s"
+  ],
+  "P20": [
+   "fail",
+   "46.88-47.05 s: before 'ठंडा हाथ' a pure black cut-out of Nana stands hard-edged at the right edge, then leaves, and only then the hand comes. It looks like an unlit model and gives the figure away 0.5 s early. Keep him out of the picture until the hand, or let him melt into the dark."
+  ],
+  "P21": [
+   "pass",
+   "Shortest empty spots: wall at 38.75-38.85 and yard at 11.2-11.6, each a moving pass of under 0.4 s"
+  ],
+  "P22": [
+   "pass",
+   "Laterite blocks, moss, patchwork quilt, tins, brass, puddles with rings and stained lime walls at 9.05, 25.8, 39.5: level with the best films"
+  ],
+  "P23": [
+   "pass",
+   "Nana 14.2-15.1, Nani 18.9-20.2 and 22.2-22.7, boy 21.0, neighbour 32.2-32.6 and 35.7-36.6, ghost 49.6-50.6 speak on their words; the others stay shut or gasp"
+  ],
+  "P24": [
+   "fail",
+   "The third cup, the point of beat 14, is hidden when it matters: from 54.4 it is set down behind the kettle and the two full cups, and the captions 'कप / रख / देती हैं' sit exactly on it. The dead man's hand closing on it (55.0-55.3) is completely under the caption. Put the cup in front on his side of the tray, or raise the framing, so cup and grey hand are clear of words and kettle."
+  ],
+  "P26": [
+   "pass",
+   "No red cross, logos or badges; the boy's kurta has four-petal flowers, not crosses"
+  ],
+  "P25": [
+   "pass",
+   "Last word ends 61.77, film ends 62.2: 0.43 s; 62.17 and 0.00 match in loop_01"
+  ],
+  "HI-P1": [
+   "pass",
+   "Pallu, bindi, topi, turban, dhoti, nose ring, chin tattoo, checked gamcha at 2.6, 9.05 and 21.1"
+  ],
+  "HI-P2": [
+   "pass",
+   "39.4-50.9: blue dark outside, one small lantern, faces readable"
+  ],
+  "HI-P3": [
+   "pass",
+   "47.5 dread, 49.6 fear, 50.2 teeth, 50.8 shriek with hair on end and drained face"
+  ],
+  "HI-P4": [
+   "pass",
+   "White captions, as the approved storyboard says"
+  ],
+  "HI-P5": [
+   "pass",
+   "Slippers at the step, steel tiffin, chulha, brass tins, godhadi quilt, enamel cups, coconut broom"
+  ],
+  "HI-P6": [
+   "pass",
+   "All seven camera numbers pass; calm.json is the same as inspector/calm/hindi.json"
+  ],
+  "HI-P7": [
+   "pass",
+   "49.8-50.9 without words: a dead grey grandfather wipes the boy's cheek exactly as in the photograph above them. Understood at once"
+  ],
+  "HI-P8": [
+   "pass",
+   "Compared with fresh boards of seven earlier films (Plate, House Is Full, Manali, Milk packet, Second Lamp, Cradle, Two Knocks): fringe boy, moustached Nana, high-knot Nani, long-plait neighbour and bearded husband are all new; Indian clothes in every scene"
+  ]
+ },
+ "faults": [
+  {
+   "id": "P1",
+   "at": 11.05,
+   "what": "I ran tools/qa.mjs myself: beats 4, 8, 9, 10, 12, 13, 14, 15, 16 FAIL 'camera inside solid geometry' (10 to 66 samples). It is the bounding box of the merged roof/house/yard meshes (8.7x2.1x3.6 m, 14.4x1.1x4.6 m), not a real hit: nearest surface is 0.32 m or more and no picture is cut. The old onego report said 'all 16 pass' because of the tool bug fixed in b8377b0. Mark those meshes userData.openings and run it again. The camera check passes, calm.json equals hindi.json.",
+   "weight": "small"
+  },
+  {
+   "id": "P10",
+   "at": 0.0,
+   "what": "0.0-1.25 s and again 61.75-62.2 s, frame 0 included: the marigold garland is broken into two pieces, a short bar on top and a separate stiff U below with open gaps at both corners. One hand is at the middle of the bar and the other only near the strand, so the U hangs in the air on nothing. It also covers half of Nana's face in the portrait. Make it one closed loop held at its two upper ends.",
+   "weight": "serious"
+  },
+  {
+   "id": "P12",
+   "at": 28.43,
+   "what": "The boy turns round in plain view as a flat card and is a paper-thin strip for 2-3 frames at 28.40-28.47 (alone against a bright wall, fully visible), and again at 26.53-26.6 under the umbrella. Hide the edge-on frames behind a narrower, quicker flip or a swap.",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 13.0,
+   "what": "12.7-15.2 s, the tender memory everything rests on: living Nana has half-shut black lids and a sideways smirk, so he looks sly or sleepy, not loving; it is the same eye shape as the creepy neighbour's. The same face is in the wall photograph during the twist (47-51 s). Give him open warm eyes or soft smiling arcs, in the memory and in the photo.",
+   "weight": "serious"
+  },
+  {
+   "id": "P13",
+   "at": 35.5,
+   "what": "35.45-35.9 s: on 'पी लो', the creepy line, the boy goes from terror to a small smile and back to terror. It kills the fear for half a second. Sideways eyes need a tight or trembling mouth.",
+   "weight": "serious"
+  },
+  {
+   "id": "P13",
+   "at": 37.5,
+   "what": "37.45-38.6 s and 23.7-24.25 s: the boy has half-shut lids and a smirk while he pities the widow, and right after 'नाना को तकलीफ़ होगी'. Reads smug, not sad or doubtful. Use open eyes with a sad mouth.",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 10.6,
+   "what": "10.45-11.1 s: behind the frightened mother the woman in the white sari has happy closed eyes (^ ^), right over a child being silenced. Relief reads as joy.",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 61.4,
+   "what": "61.27-61.6 s: a hard door-frame shadow cuts Nani's face down the middle, half brown and half grey, in her last look at us",
+   "weight": "small"
+  },
+  {
+   "id": "P20",
+   "at": 46.93,
+   "what": "46.88-47.05 s: before 'ठंडा हाथ' a pure black cut-out of Nana stands hard-edged at the right edge, then leaves, and only then the hand comes. It looks like an unlit model and gives the figure away 0.5 s early. Keep him out of the picture until the hand, or let him melt into the dark.",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 54.6,
+   "what": "The third cup, the point of beat 14, is hidden when it matters: from 54.4 it is set down behind the kettle and the two full cups, and the captions 'कप / रख / देती हैं' sit exactly on it. The dead man's hand closing on it (55.0-55.3) is completely under the caption. Put the cup in front on his side of the tray, or raise the framing, so cup and grey hand are clear of words and kettle.",
+   "weight": "serious"
+  },
+  {
+   "id": "P24",
+   "at": 15.0,
+   "what": "The little boy should stop crying and laugh. He frowns until 15.0 and the laugh shows for about 0.1 s at the picture's edge. Start it at about 14.6.",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 29.0,
+   "what": "The small garlanded photograph of her husband promised on the neighbour's kitchen wall is not visible anywhere at 27.8-37 s or 44.5-46 s, and the change is not listed",
+   "weight": "small"
+  },
+  {
+   "at": 45.2,
+   "what": "44.8-46 s: the hanging rain is small round white dots spread evenly, so it reads as snow or stars, also in the little window at 47-50 s. Drop shapes, or streaks that shrink and freeze, would say 'rain stopped'.",
+   "weight": "small"
+  },
+  {
+   "at": 56.8,
+   "what": "56-57.4 s: the reveal of the grey husband sits small in the upper half; the lower 45 % of the picture is plain blue wall. Tilt up or go closer.",
+   "weight": "small"
+  },
+  {
+   "at": 25.8,
+   "what": "24.2-26.4 and 37.2-38.5 s: rain streaks fall on the roofed veranda and across the boy's face under his umbrella",
+   "weight": "small"
+  },
+  {
+   "at": 25.2,
+   "what": "The open umbrella rests on his head, cuts off his hair, and its stick runs down over his cheek",
+   "weight": "small"
+  },
+  {
+   "at": 43.4,
+   "what": "42.4-48.6 s: the tear track is a jagged bright white line that looks like a scar or a crack; make it softer and more see-through",
+   "weight": "small"
+  },
+  {
+   "at": 38.8,
+   "what": "The boy walks out of the rain and 0.3 s later sits in bed in the same camera move; with only 0.15 s of plain wall between, 'hours later' may be missed",
+   "weight": "small"
+  },
+  {
+   "at": 48.9,
+   "what": "The photograph's frame overlaps the frame of the small barred window beside it",
+   "weight": "small"
+  }
+ ],
+ "summary": "The twist reads without words and the place, the people and the camera are strong, but 4 faults must go back: the broken floating garland in frame 0, living Nana's sly face in the memory and photo, the boy's smile in the middle of the creepy line, and the third cup hidden behind the kettle and captions. Judged from about 430 stills and the numbers; sound was not part of this gate."
+}

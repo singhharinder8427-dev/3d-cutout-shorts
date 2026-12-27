@@ -29,3 +29,17 @@
 - 31.43 cup 2: her hand snatches your wrist and the cup drops 8 cm to the table: the start is meant.
 - 26.97 umbrella: folded and swung down beside you as you step in at the door, over half a second.
 - 38.50 and 38.73 umbrella: the lens passes him close by, then he is out of the picture for the change of hour.
+
+## Picture, round 1 (all repaired in one go)
+1. Garland (0-1.25, 61.75-62.2): one closed loop, flowers spaced along its real length; one hand holds its top corner over the portrait, the other its left side; the portrait's face shows inside the loop.
+2. Nana's face in the memory and in the photograph: soft closed smile (arc eyes, wide smile); open eyes when he speaks.
+3. "पी लो" (35.45): sideways eyes with a trembling mouth; the same face replaces the small smile at 43.5 and 49.05.
+4. Third cup: set down at the front of the tray, nearest the lens; the framing is lifted so that the tray stands above the caption; his grey hand closes on it in plain view.
+5. Beats 4, 8-10, 12-16 "camera inside solid": the house and its furniture are drawn as one mesh per material, so their outer box always holds the lens. They are marked as rooms, and a stricter test replaces it (scene.js `rooms`, checks "the lens is never inside a wall" and "that test finds a point that is inside the wall").
+6. Turning round (26.56, 28.45): twice as quick, never thinner than a third.
+7. Pity (23.7, 37.5): open eyes, sad mouth. Woman and young man after the hush: they swallow, no happy eyes.
+8. Nani's last look: the door leaves throw no shadow on her.
+9. No black cut-out: Nana comes in only with his hand (47.12, outside the picture).
+10. Little you laughs from 14.35. The neighbour's husband: garlanded photograph on her wall, 27.8-37 s.
+11. Held rain: long drops with a short tail. No rain near the lens, under the umbrella or between the lens and your face. Umbrella held higher, its stick beside the head.
+12. The grey husband: the lens goes right up to the window (56-57.4). Photograph moved clear of the small window. Tear track softer. The plain wall before "hours later" fills the picture 0.1 s longer, with thunder over it.
