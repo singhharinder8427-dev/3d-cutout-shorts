@@ -1,15 +1,15 @@
 {
  "gate": "picture",
- "round": 2,
- "passed": false,
- "time": "2026-12-27 08:18 UTC",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-27 08:26 UTC",
  "subject": "scene.js",
- "subject_sha": "79f43a39c6fdd8b85f8a627c80b2bae3bb1a695c826426a3eb4d13ff7e7d3416",
- "sources": "12b4930674c8e447b8d8e4903903f425b41029015843ec69d4ca10e09468c378",
+ "subject_sha": "5e97b617797458c4accb20c7c1eba3529ae16debc8ed8a27f9ec9978e5483feb",
+ "sources": "67806cf9fd2b58584f6278cedb1da1a158cb744141ed0e435ee00e911187bf55",
  "items": {
   "P1": [
    "pass",
-   "I ran tools/qa.mjs myself: all 16 beats PASS, including 4, 8-10 and 12-16 that failed before; the camera numbers in the new one-go report all pass"
+   "ran tools/qa.mjs again after the repair: all 16 beats PASS; all seven camera numbers pass in the new one-go report"
   ],
   "P2": [
    "pass",
@@ -40,12 +40,12 @@
    "no animals in the pictures"
   ],
   "P9": [
-   "pass",
-   "Black line arms joined to shoulders at 10.7 (mother), 31.47 (grab), 52.4 (tray), 54.2 (cup); both dead men have grey hands by design"
+   "fail",
+   "1.24-1.6 s: the garland man's raised left arm is a black line across his beard and mouth that ends in his face, the hand is hidden in the head until 1.67. Elsewhere hands are right: ring on a finger 14.45 and 48.05, cup held 54.57"
   ],
   "P10": [
    "pass",
-   "0.0, 0.6 and 61.75-62.17 s full size: one closed loop, one hand on the top corner, the other on its left side, Nana's face shows inside it; 62.17 meets 0.00. A small slip while it lands is listed"
+   "1.10-1.47 s, every frame: the left corner now rises together with his left arm, and the right hand stays on the top edge until the garland hangs; the left hand itself is hidden at his head from 1.24 (listed under P9). Third cup 53.8-54.7 has her hand on it from lift to landing"
   ],
   "P11": [
    "pass",
@@ -56,8 +56,8 @@
    "26.53-26.57 and 28.43-28.47 s: the turn now takes two frames and never gets thinner than about a third of his width; 28.40 and 28.50 are full cards"
   ],
   "P13": [
-   "fail",
-   "Fixed: Nana's warm smile 12.4-15.2 and in the photograph, terror held through 35.1-36.6 on 'पी लो', sad open eyes 23.7-26 and 37.6-38.6, the woman behind the mother at 10.6-11.0, Nani's face evenly lit 61.27-61.6. New from the repair: while Nana says his line (13.87-15.17 s, every frame drawn) his eyes switch between closed arcs and big black open eyes with every syllable: open 13.90-14.10, 14.40 (a single frame), 14.53-14.60, 15.03-15.13. His largest close shot twitches"
+   "pass",
+   "13.80-15.20 s, every frame drawn: Nana keeps the same smiling arc eyes through all three lip shapes, only the mouth moves, no flip at 14.40 any more. The boy on 'क्यों?' 20.80-21.40 keeps the same eyes too; 36.97-37.7 he goes from terror to a sad open-eyed face"
   ],
   "P14": [
    "pass",
@@ -101,7 +101,7 @@
   ],
   "P24": [
    "pass",
-   "Third cup in front on the tray from 54.45, above the caption, grey hand on it 55.0-55.3 and 58.6; little you laughs from 14.37 to 15.1; the husband's garlanded photograph hangs on her wall 28.3-36.6"
+   "53.8-54.73 s: Nani lifts the third cup and sets it in front on the tray, fingers over the far rim, nothing pokes through the front; caption clear of it"
   ],
   "P26": [
    "pass",
@@ -146,43 +146,26 @@
  },
  "faults": [
   {
-   "id": "P13",
-   "at": 14.4,
-   "what": "13.87-15.17 s, 'रो मत बेटा, मैं आ गया': living Nana's eyes flip between smiling arcs and big black open eyes with every syllable, four times in 1.3 s and once for a single frame (14.40). The shapes warmA/warmO have open eyes, 'warm' has arcs. It reads as a twitch on the biggest face of the tender memory. Keep the same eyes in all three lip shapes and move only the mouth.",
-   "weight": "serious"
-  },
-  {
-   "id": "P10",
-   "at": 1.27,
-   "what": "1.23-1.33 s: the garland's upper left corner rises to the frame's corner by itself while his left hand stays halfway down the side",
+   "id": "P9",
+   "at": 1.3,
+   "what": "1.24-1.6 s, new from the garland repair: his left arm crosses his own beard and mouth as a black line and ends inside his face with no hand to be seen; at 1.67 the hand comes out beside his mouth. He is small and the camera is already pulling back to the mourners. Lead the hand past the right side of his head, or keep it in front",
    "weight": "small"
   },
   {
-   "id": "P24",
-   "at": 54.55,
-   "what": "54.45-54.7 s: Nani's hand is inside the third cup and pokes through its front as a black spot; put it on the rim or the handle",
+   "at": 48.05,
+   "what": "47.5-50.9 s: the ring now sits on the finger, but the band is hardly seen; it reads as a red bead. Better than before",
    "weight": "small"
   },
   {
-   "at": 42.8,
-   "what": "42.5-48.5 s: the tear track is still a jagged, glowing white line; only slightly softer than before",
+   "at": 42.6,
+   "what": "42.4-48.6 s: the tear track is smooth now, still a rather solid pale line on the cheek",
    "weight": "small"
   },
   {
-   "at": 37.2,
-   "what": "37.0-37.4 s: straight after the terror the boy has happy closed eyes (^ ^) on 'शायद'; meant as a sigh of relief, but it looks cheerful until 37.6",
-   "weight": "small"
-  },
-  {
-   "at": 48.0,
-   "what": "47.5-50.9 s: the ring reads as a loose red ball and a glassy hoop above the hand, not as a ring on a finger",
-   "weight": "small"
-  },
-  {
-   "at": 38.8,
-   "what": "The plain wall between rain and midnight still fills the picture only from about 38.8 to 38.95 s; the clock at 39.0 helps, but 'hours later' may be missed",
+   "at": 38.95,
+   "what": "The bare wall between rain and midnight fills the picture for only about 0.1-0.15 s (38.90-39.00); the clock at 39.15 tells the hour",
    "weight": "small"
   }
  ],
- "summary": "Repair check: all four serious faults of round 1 are gone and the small ones are repaired or milder, but the new warm face made one new serious fault: Nana's eyes flip open and shut with every syllable at 13.9-15.2 s. Judged from the repair sheets and about 180 fresh stills, 20 of them full size, plus my own qa run; sound was not part of this gate."
+ "summary": "Repair check: the serious fault is gone, Nana's eyes hold still while he speaks, and the third cup, the boy's face at 37 s, tear and ring are better; the garland repair left one small new slip, an arm across the man's face at 1.24-1.6 s. Judged from the six repair sheets, about 130 fresh stills and my own qa run; the sound changes made in the same repair were not judged."
 }
