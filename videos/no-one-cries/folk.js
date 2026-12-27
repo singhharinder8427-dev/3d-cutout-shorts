@@ -18,7 +18,7 @@ export function walker(moves, start, slide) {
       if (T < m.t0) break; dir = m.dir; if (T >= m.t1) { p = m.b; continue; }
       const k = Math.min(m.n, Math.floor((T - m.t0) / m.tau)), s = clamp01((T - m.t0 - k * m.tau) / m.tau), after = (j) => { const u = [0, 0]; for (let i = 0; i < j; i++) { if (i < m.n) u[i % 2] = m.L * (i + 1); else u[m.n % 2] = m.d; } return u; }, A = after(k), B = after(k + 1);
       const feet = [0, 1].map((f) => { const mv = A[f] !== B[f], u = mv ? lerp(A[f], B[f], sm(0.04, 0.96, s)) : A[f], o = (f ? 1 : -1) * 0.06; return [m.a[0] + m.dir[0] * u - m.dir[1] * o, mv ? (m.run ? 0.15 : 0.075) * Math.sin(Math.PI * s) : 0, m.a[1] + m.dir[1] * u + m.dir[0] * o]; }), mid = lerp((A[0] + A[1]) / 2, (B[0] + B[1]) / 2, s);
-      return { x: m.a[0] + m.dir[0] * mid, z: m.a[1] + m.dir[1] * mid, feet, dir: m.dir, run: !!m.run, bob: (m.run ? 0.05 : 0.02) * (Math.sin(Math.PI * s) - 0.5) };
+      return { x: m.a[0] + m.dir[0] * mid, z: m.a[1] + m.dir[1] * mid, feet, dir: m.dir, run: !!m.run, bob: (m.run ? 0.036 : 0.016) * Math.sin(Math.PI * s) };
     }
     return { x: p[0], z: p[1], feet: null, dir, run: false, bob: 0 };
   };
@@ -33,7 +33,7 @@ export class Person {
     this.w = w; this.name = name; this.look = look; this.s = scale; const c = this.card = w.addCard(new Card(CAST[look], { pose: 'none', expr: 'neutral', marks: { noLegs: true }, name, contact: false })); c.motion.rock = c.motion.bob = 0; c.group.scale.setScalar(scale); cardLight(c); c.behind = true;
     c.headCenter = (v = V(0, 0, 0)) => { c.pivot.updateWorldMatrix(true, false); return c.pivot.localToWorld(v.set(0, HEADY, 0)); }; c.headRadius = () => HEADR * scale; c.bodyPoint = (v) => c.headCenter(v).lerp(c.group.position, 0.4);
     this.hands = [hand({ left: true, r: handR * scale * 1.05, color: ink, arm }), hand({ r: handR * scale * 1.05, color: ink, arm })]; for (const h of this.hands) { h.traverse((o) => { o.frustumCulled = false; o.name = `${name} hand`; }); w.scene.add(h); }
-    this.legs = legs({ r: 0.0066 * legR * scale / 0.8, ...(leg ? { color: leg } : {}), len: legLen ?? HIPY * scale * 1.03, shoe }); w.scene.add(this.legs); this.sh = new THREE.Mesh(new THREE.CircleGeometry(0.2 * scale / 0.8, 28).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ color: '#120804', transparent: true, opacity: 0.34, depthWrite: false })); this.sh.position.y = 0.012; w.scene.add(noRay(this.sh));
+    this.legs = legs({ r: 0.0066 * legR * scale / 0.8, ...(leg ? { color: leg } : {}), len: legLen ?? HIPY * scale * 1.03, shoe }); w.scene.add(this.legs); this.sh = new THREE.Mesh(new THREE.CircleGeometry(0.2 * scale / 0.8, 28).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ color: '#120804', transparent: true, opacity: 0.34, depthWrite: false })); this.sh.position.y = 0.012; this.sh.name = 'shade at the feet'; this.sh.userData.flies = this.sh.userData.popOk = 'shade'; w.scene.add(noRay(this.sh));
   }
   /** st: { show, extra, look, expr, marks, x, z, y, lean, feet, dir, seat, hem, hands: [L, R] from reach(), light, arms } */
   update(T, t, st) {

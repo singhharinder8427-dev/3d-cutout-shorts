@@ -8,7 +8,7 @@ const INKM = () => (CLAW.ink ||= SD('#17151c', { roughness: 0.75 }));
 export function hand({ left = false, r = 1, color = null, arm: thick = 1 } = {}) {
   const k = color ? SD(color, { roughness: 0.6 }) : INKM(), g = new THREE.Group(), h = new THREE.Group(), L = 0.0056 * r, F = []; h.add(M(new THREE.SphereGeometry(0.0215 * r, 20, 16), k));
   for (let i = 0; i < 5; i++) { const f = new THREE.Group(), len = (i === 1 ? 0.056 : i === 0 ? 0.034 : 0.046) * r; f.add(M(new THREE.CapsuleGeometry(L * 1.15, len, 5, 10).translate(0, len / 2, 0), k)); f.rotation.z = i === 0 ? -1.05 : -(2.5 - i) * 0.34; f.userData.len = len; h.add(f); F.push(f); } if (left) h.scale.x = -1;
-  const N = 16, arm = new THREE.InstancedMesh(new THREE.CapsuleGeometry(L * thick, 1, 4, 10), k, N); arm.frustumCulled = false; arm.castShadow = true; g.add(h, arm);
+  const N = 16, arm = new THREE.InstancedMesh(new THREE.CapsuleGeometry(L * thick, 1, 4, 10), k, N); arm.frustumCulled = false; arm.castShadow = true; g.add(h, arm); h.traverse((o) => { if (o.isMesh) o.userData.isHand = true; });
   const each = (c, th = 0.3) => { F.forEach((f, i) => { f.scale.y = lerp(1, 0.12, clamp01(i === 0 ? th : c[i - 1])); }); };      // a closed finger folds into the round hand
   g.userData = { h, arm, N, F, r, ink: true, each, curl: (c, th = c) => each([c, c, c, c], th), tip: () => (0.056 + 0.006) * r }; g.userData.curl(0.9); return noRay(g);
 }
@@ -27,6 +27,7 @@ export function legs({ r = 0.0054, len = 0.66, color = '#1c1a22', shoe = null } 
   const k = SD(color, { roughness: 0.75 }), sk = shoe ? SD(shoe, { roughness: 0.6 }) : k, g = new THREE.Group(), seg = new THREE.CylinderGeometry(r, r, 1, 8), ball = new THREE.SphereGeometry(r * 1.25, 10, 8), sh = new THREE.SphereGeometry(1, 16, 10).scale(0.026, 0.021, 0.05).translate(0, 0.018, 0.018);
   const L = [0, 1].map(() => { const o = { a: M(seg, k), b: M(seg, k), n: M(ball, k), f: M(sh, sk) }; for (const m of Object.values(o)) { m.frustumCulled = false; g.add(m); } return o; }), q = new THREE.Quaternion();
   const span = (m, p, t) => { const d = t.clone().sub(p), l = Math.max(1e-4, d.length()); m.position.copy(p).addScaledVector(d, 0.5); m.quaternion.copy(q.setFromUnitVectors(UP, d.divideScalar(l))); m.scale.set(1, l, 1); };
+  g.traverse((o) => { o.name = 'walking leg'; o.userData.flies = 'legs carry the body'; o.userData.popOk = 'legs'; });
   g.userData.update = (hips, feet, forward, size = 1, reach = len) => {
     const half = (reach * size) / 2;
     for (let i = 0; i < 2; i++) {
