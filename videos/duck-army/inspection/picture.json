@@ -1,195 +1,190 @@
 {
  "gate": "picture",
- "round": 2,
+ "round": 3,
  "passed": false,
- "time": "2026-12-26 23:28 UTC",
+ "time": "2026-12-27 00:27 UTC",
  "subject": "out/draft.mp4",
- "subject_sha": "5018dedf10e4bffe5aa1ec759d3440fcad718fabc1ee5b8d8234bdf31f159777",
- "sources": "f722ce0e83711d7b79f427bbf137001b742006bd58812f72fe2db306d080e453",
+ "subject_sha": "9c717317ab23422327800c3c83ea2f4ce2af1c48fbf55d63df52d8e139e56430",
+ "sources": "e85fd1ad26b97d62969f2df56581c1daacfa003bb7eefaf96e7e9293a3059ca2",
  "items": {
   "P1": [
    "pass",
-   "I re-ran qa.mjs by beat numbers 1-18 at the 0.1 s step: all PASS, float max 0.06 m, nearest surface 0.63 m; camera test passes too. Note: with --all the tool finds no beats in this scene.js and prints 'every beat is locked' having measured nothing"
+   "Ran qa.mjs myself on all 18 beats against the current scene.js: every beat PASS, float at most 0.03 m; qa.mjs camera: all 7 lines PASS."
   ],
   "P2": [
    "pass",
-   "camera path: hardest jolt 61 m/s2 at 36.8 s, tremble 0.21 deg, 2.3 height changes per 10 s; motion sheets 0-73 s glide, no shake at the charge 43.6-45 s"
+   "Camera path: hardest jolt 61 m/s2 at 36.8 s, tremble 0.21 deg, 2.6 stops per 10 s; frame rows at 23-29 s and 69-72 s glide without bob. The 69-71 s tremble numbers are the walking ducks."
   ],
   "P3": [
    "pass",
-   "film check finds no suddenly soft second; faces at 9.0, 24.3, 28.9, 34.0, 53.3 and 69.4 s are sharp, only grass at the lens is soft"
+   "Faces at 12.0, 28.6, 53.4, 69.4 s and the neck at 47.5 s are sharp; no soft seconds in the report; blurred grass only at the very edge at 1.0 and 5.6 s."
   ],
   "P4": [
    "fail",
-   "34.33 s (frame 1029 to 1030): she is laughing at the lens, one frame later she is all back hair. 30.13 s (frame 903 to 904): basket and spider on his vine vanish in one frame. Other joins on the three join sheets are clean"
+   "12.20 s: the rolled newspaper in her hand is there in one frame and gone in the next, face large in the middle; 11.40 s open paper becomes a roll in one frame; 39.53 s big hat swaps for a half-size one; 72.53 s pencil becomes a flag; 68.43 s the turned card vanishes. The 17 joins themselves are clean."
   ],
   "P5": [
    "pass",
-   "blue to rain grey glides 29.7-30.3 s, green to gold 50.0-51.0 s, gold to noon 53.9-55.0 s; no patch jumps in the frames I stepped"
+   "Rain comes over 29.7-30.5 s, gold over 50.0-51.0 s, back to blue 54.0-55.2 s: gradual in every sampled frame, shadows stay put."
   ],
   "P6": [
    "pass",
-   "0.9-2.1 s winemaker, 2.8-3.2 s farm hand, 29.7-30.2 s both running, 68.6-71.8 s rival and boy: legs step with planted feet; ducks at 1.0-1.6 s plant each foot"
+   "Farm hand 2.8-3.2 s, both running 29.8-30.2 s, rival marching 68.7-72.0 s: legs step and shoes plant; duck feet planted at 0.2, 8.0 and 45 s."
   ],
   "P7": [
    "pass",
-   "ducks going into the alley at 20.3-21.0 s and 45.4 s are seen from behind; the rival and winemaker run off sideways at 29.8-30.2 s, nobody goes backwards"
+   "29.9-30.3 s he and she run off sideways, not backwards from the lens; ducks going up the rows at 20-21 s show their backs."
   ],
   "P8": [
    "pass",
-   "ducks from the front 1.0-1.6 s and 72.5-73.0 s, from the back 20.3 s and 45.4 s: bottle bodies, webbed feet, legs on their own side; the feet only overlap in passing because of the angle at 1.27 s"
+   "Ducks from the front 0.2 and 44.7 s, from behind 20.7 s, side 57.6 s: necks, bills, webbed feet right, each leg on its own side. Snails 17-19 s have feelers, foot and shell."
   ],
   "P9": [
-   "fail",
-   "68.7-72.1 s, the closing close-up: no hand on the big sauce jar and none on the white duck. Her arm lines go behind them, one hand dot sits on her own chest at 71.4 s; both props hang in front of her. At 27.3-29.6 s the same jar does have a hand on it"
+   "pass",
+   "Hands are black round hands on line arms: 12.7 s spread fingers, 27.5 s on the jar, 52.4 s on the basket handle, 69.4 s on jar and duck. At 33.3-34.2 s they are only hidden behind her hair while she throws. The cap without a hand is under P10."
   ],
   "P10": [
    "fail",
-   "23.9-24.1 s the white duck rises from the ground to her chest while her hand is up at the left, not on it; 25.70-25.83 s the cap leaves his hand and sails onto her head; 43.80-43.93 s the straw hat lifts off the ducks by itself and flies up out of the picture to him"
+   "25.63-25.93 s the duckbill cap flies from his belt up onto her head while his hand stays down at the fence post; 26.60-26.87 s it flies from her head to his chest while her hands stay at her hair and then go to her hips. Also 23.9-24.0 s the white duck rises with no hand on it, and 43.77-43.87 s his hat rises from the pond by itself."
   ],
   "P11": [
    "na",
-   "nobody sits on a seat in this film; the deckchairs at 63-65 s are empty or far away"
+   "Nobody sits on a chair in this film; only empty deckchairs at 63-65 s."
   ],
   "P12": [
-   "na",
-   "no person lies, falls or faints; all people are upright and face the lens, seen from slightly above at 30.0 s without looking thin"
+   "pass",
+   "Nobody lies or falls; her turn at 34.2-34.5 s is edge-on for about two frames, the normal card turn."
   ],
   "P13": [
-   "fail",
-   "68.5-69.2 s the winemaker's face goes behind her head just as he reacts, and 69.35-69.5 s the boy's head covers his mouth. Other faces are whole, clear of the captions, and have clear feelings (smug, shocked, worried, crying at 53.7 s)"
+   "pass",
+   "Read each face: 7.5 sleepy, 9.5 shocked, 10.5 outraged, 23.8 startled/greedy, 26.7 furious, 29.3 gleeful/shocked, 41 desperate, 53.6 crying, 65.3 gritted, 71 defeated. Even light. Only a 0.2 s crossing of his face behind the caption at 54.2 s, listed as small."
   ],
   "P14": [
    "pass",
-   "shadows of ducks at 1.2 s, wall people at 58.6 s and winemaker at 67.3 s start at the feet and fall the same way; shade is soft brown, never black"
+   "Shadows start at the feet and fall the same way at 0.2, 45.0, 58.5 and 61.7 s; soft brown, never black."
   ],
   "P15": [
-   "fail",
-   "64.9-65.6 s: the duck pecks three times but its beak stops well above the bowl each time (frames 1947, 1956, 1965), and the grapes vanish in three chunks with no contact. Splashes at 39.8-41.5 s, buds at 17.6-19 s and the snail snap at 48.4 s do have contact and aftermath"
+   "pass",
+   "Dive: ducks leave the bank 39.6 s, crowns and drops 40.0-40.3 s, foam and rings 41-42 s, drops on the charge 43.6 s. Bud: bitten 17.6, half 18.3, gone 19.0 s and stays gone."
   ],
   "P16": [
    "pass",
-   "nearest surface 0.63 m by numbers; gate pillar at 62.33 and 66.33 s, post at 45.6 s and vine post at 50.2 s pass beside the lens, not through it"
+   "Post at 16.3-16.4 s, prop pole at 45.6 s and gate pillar at 62.3 and 66.3 s pass beside the lens, none is entered; QA clearance never under 0.6 m."
   ],
   "P17": [
    "pass",
-   "ORANGE SAUCE rests 27.4-29.5 s, WORKERS 1,000 at 67.3-68.2 s, 1,001 at 68.4-69.0 s, years 1990 to 2026 at 57.0-58.7 s, MORNING NEWS / SNAILS AHEAD at 8.6-10 s: spelled right and inside their edges"
+   "WORKERS 997/999/1,000/1,001, ORANGE SAUCE, MORNING NEWS / SNAILS AHEAD, STAFF, POISON and 1990/2002/2014/2026 are spelled right, inside their edges and readable at 15.3, 27.5, 57.3, 68.5 s."
   ],
   "P18": [
    "pass",
-   "behind the couple at 22-29 s only vines and trees; at 58.6 s the poison barrel with flowers reads clearly; no empty clothes anywhere"
+   "Behind the couple at 22-29 s only vines and trees; behind her at 69-72 s the wall and pictures. No empty clothes to misread."
   ],
   "P19": [
    "pass",
-   "fastest camera turn 95 deg/s at 16.2 s (limit 220); quickest pushes at 36.4 and 66.0-66.6 s last over 0.3 s. The one-frame flip of her card is under P4"
+   "Fastest camera turn 95 deg/s at 16.2 s; pushes at 13, 27 and 53 s take well over 0.3 s; whip back 72.1-72.9 s has one direction."
   ],
   "P20": [
-   "pass",
-   "1,001 flips at 68.3 s on the word; rival enters after it; rain starts at 29.6 s on 'One wet'; heads pop at 42.6 s on 'up'; jar appears at 27.13 s on 'waves a jar'"
+   "fail",
+   "68.6-69.3 s: her whole face, duckbill cap and jar are in the picture, but 'rival' is spoken at 69.40 s: the last joke is shown about 0.8 s before the word."
   ],
   "P21": [
    "pass",
-   "emptiest places are 36.3 s (0.15 s of lane and vines) and 62.6 s (sand and low wall while panning); both still show the farm"
+   "Emptiest frames are the lane at 36.3 s and yard wall at 62.8 s; both still hold vines, trees or umbrellas and last under 0.4 s."
   ],
   "P22": [
    "pass",
-   "0-6 s, 37-45 s and 57-59 s: feathers, leg rings, textured lane, flowers in three colours, puddle reflections, thatch, mountains; level with the best films"
+   "Hundreds of ducks in five coats, flowers in several colours, bark, thatch, puddles with reflections, dam with rings and parasols: at the level of the channel's best at 3, 37, 42 and 64 s."
   ],
   "P23": [
    "pass",
-   "rival's mouth flaps on 11.4-13.2 s and 28.85-29.4 s inside her two quotes; the winemaker's shout at 29.7-30.3 s and 40-41.5 s is acting, not speech"
+   "Rival's mouth opens and closes over 11.43-13.0 s and 28.87-29.4 s and rests between; his mouth keeps its worried line during her quote at 28.6-29.1 s."
   ],
   "P24": [
    "fail",
-   "missing and not listed as changed: the farm hand with the whistle at 39.9-41.5 s; the boy polishes no picture, he only holds his arms up at 58.3-60 s; the bare stalk at 65.0-65.7 s is half hidden behind the winemaker's ear"
+   "Storyboard beat 8: the lane empties and he takes the ducks away. At 30.0-31.1 s the lane is still full of marching ducks and his rows are full of ducks while the voice says both vineyards crawl with snails. Not on the list of changes."
   ],
   "P25": [
    "pass",
-   "last word ends 71.54 s, she is held to about 72.0 s, then the lens glides to the gate; frame 73.0 matches frame 0 in place and ducks"
+   "Last word ends 71.54 s, she is held until about 72.0 s, then the swing back; 73.00 s matches frame 0 closely (difference 14)."
   ],
   "EN-P1": [
    "pass",
-   "rosy winemaker at 24.3 s, light olive rival at 28.9 s, pale farm hand at 3.0 s, tan boy at 58.6 s: light and all different"
+   "Him light rosy, her light olive, boy tan-peach, farm hand pink: all light and different at 22, 58.7 and 61.7 s; red only when she is angry at 26.7 s."
   ],
   "EN-P2": [
    "pass",
-   "angry faces at 10.6, 26.6, 40.3 and 69.4 s have plain black eyes, no red glow"
+   "Angry faces at 10.5, 26.7, 40.3 and 69.4 s have plain black eyes, no red glow."
   ],
   "EN-P3": [
    "pass",
-   "jolt 61 of 200, tremble 0.21 of 0.55, stop-and-go 2.6 of 3, turn 95 of 220: inside calm/english.json"
+   "All camera numbers inside the limits: jolt 61, tremble 0.21, stops 2.6, turn 95 deg/s, height 2.3 changes per 10 s."
   ]
  },
  "faults": [
   {
-   "id": "P9",
-   "at": 68.7,
-   "what": "Last gag, 3.4 s close-up: the sauce jar and the white duck hang in front of her with no hand on either. Put a round black hand on the jar and one round the duck, drawn in front of them",
-   "weight": "serious"
-  },
-  {
-   "id": "P15",
-   "at": 64.9,
-   "what": "The duck eats the grapes without touching them: beak stops well above the bowl at all three pecks while grapes vanish in chunks. This is the picture of 'they'd eat those too'",
+   "id": "P10",
+   "at": 25.63,
+   "what": "The duckbill cap flies onto her head by itself (25.63-25.93 s) and flies back to him by itself (26.60-26.87 s). His hand stays at the fence, hers at her hair, then hips. It is the main gag, in the middle of a close two-shot.",
    "weight": "serious"
   },
   {
    "id": "P4",
-   "at": 34.33,
-   "what": "The rival flips from laughing face to back of head in a single frame, in the middle of the picture; she needs a visible turn",
+   "at": 12.2,
+   "what": "The rolled newspaper vanishes from her hand in one frame (there at 12.17, gone at 12.20 s) as the arms change pose, in a close shot of the only person on screen. At 11.40 s the open sheet also turns into a tied roll in one frame.",
    "weight": "serious"
   },
   {
    "id": "P4",
-   "at": 30.13,
-   "what": "Basket with spider on his vine vanishes in one frame, left of centre, while the lens rises in the rain",
+   "at": 39.53,
+   "what": "His hat is swapped for one about half as wide in one frame; for one frame both hats are on his head. It stays tiny while it flies to the pond.",
+   "weight": "small"
+  },
+  {
+   "id": "P4",
+   "at": 72.53,
+   "what": "In the swing back to frame 0 the pencil in his hand becomes the big orange flag, with another arm pose, in one frame while he is fully in the picture.",
+   "weight": "small"
+  },
+  {
+   "id": "P4",
+   "at": 68.43,
+   "what": "The number card swings up, covers WORKERS with a blank tan back for two frames, then vanishes in one frame.",
    "weight": "small"
   },
   {
    "id": "P10",
-   "at": 23.93,
-   "what": "White duck floats up from the ground before her hand is on it (frames 716-722)",
-   "weight": "small"
-  },
-  {
-   "id": "P10",
-   "at": 25.7,
-   "what": "Cap flies from his hand to her head on its own for about 4 frames; reads as a toss",
+   "at": 23.9,
+   "what": "The white duck rises from the ground to her chest with no hand on it; until about 24.3 s her hands rest on her own belly beside it, so it hangs in the air instead of being hugged.",
    "weight": "small"
   },
   {
    "id": "P10",
    "at": 43.8,
-   "what": "Straw hat lifts off the ducks by itself and flies out at the right edge; 0.4 s later he wears it",
+   "what": "His hat rises out of the pond into the air by itself at the right edge and is on his head at 44.2 s; the storyboard had it come back on a duck's head.",
    "weight": "small"
   },
   {
-   "id": "P13",
-   "at": 68.5,
-   "what": "Winemaker's face is covered by the passing rival, then his mouth by the boy's head",
+   "id": "P20",
+   "at": 68.6,
+   "what": "The rival with the cap is fully visible about 0.8 s before the word 'rival' (69.40 s).",
    "weight": "small"
   },
   {
    "id": "P24",
-   "at": 40.0,
-   "what": "No whistling farm hand at the pond, boy does not polish the picture (58.3 s), bare stalk hidden behind his ear (65.3 s); not in the list of changes",
+   "at": 30.5,
+   "what": "Lane and his rows stay full of ducks during 'One wet morning, both vineyards are crawling with snails'; the storyboard empties the lane. It weakens the story: his ducks are already at work there.",
    "weight": "small"
   },
   {
-   "at": 73.0,
-   "what": "Loop: the last frame has the grape bowl on the wall at the right edge and no orange flag at the left; frame 0 has the flag and no bowl",
+   "at": 54.2,
+   "what": "In the climb his face passes behind the caption 'you see / a real' for about 0.2 s.",
    "weight": "small"
   },
   {
-   "at": 51.6,
-   "what": "No hands visible on his giant bunch of grapes; arms go behind it",
-   "weight": "small"
-  },
-  {
-   "at": 58.3,
-   "what": "The boy holds the same pose, arms up, for almost two seconds",
+   "at": 53.0,
+   "what": "'One lonely bunch' is three or four big loose balls on a post beside her; at phone size it reads as plums, not a bunch of grapes.",
    "weight": "small"
   }
  ],
- "summary": "Rich, calm and funny film with real-looking ducks, but three things in the middle of the picture break it: nobody holds the jar and duck in the last gag, the duck eats grapes without touching them, and the rival flips front to back in one frame. I cannot hear; this gate was judged on the picture only, and the draft carries the voice alone."
+ "summary": "Sent back for two things in close shots: the duckbill cap flies between the two people with no hand on it (25.6 and 26.6 s), and the newspaper vanishes from her hand in one frame (12.2 s). Camera, ducks, light, feet, signs and joins hold up; qa.mjs passes on all 18 beats. Sound was not judged at this gate: I cannot hear, I only saw the report's numbers."
 }

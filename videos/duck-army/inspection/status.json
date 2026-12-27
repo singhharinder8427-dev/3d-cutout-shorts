@@ -29,9 +29,14 @@
    "2026-12-26 21:12 UTC",
    "draft",
    "motion draft rendering"
+  ],
+  [
+   "2026-12-27 00:28 UTC",
+   "stuck",
+   "picture gate, round 3: the duck cap flies with no hand on it (25.6 and 26.6 s); the rolled newspaper vanishes in one frame (12.2 s)"
   ]
  ],
- "stage": "draft",
- "note": "motion draft rendering",
- "time": "2026-12-26 21:12 UTC"
+ "stage": "stuck",
+ "note": "picture gate, round 3: the duck cap flies with no hand on it (25.6 and 26.6 s); the rolled newspaper vanishes in one frame (12.2 s)",
+ "time": "2026-12-27 00:28 UTC"
 }
