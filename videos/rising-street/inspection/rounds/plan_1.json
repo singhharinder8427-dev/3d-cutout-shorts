@@ -1,0 +1,196 @@
+{
+ "gate": "plan",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-27 07:19 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "05893cdc03dbcde3f1283418e0fae86829286894b8d440d7be109697f1ae978f",
+ "sources": "601e63127c4b70f0afebec4f43f09703b10df389182c5a7cd9d46c78dfa1eea8",
+ "items": {
+  "T1": [
+   "pass",
+   "Speech recognition of the trimmed take (out/heard_*.json) compared with script.txt: every word there, last line included; the only differences are 'custom'/'customer' in some passes and number spelling"
+  ],
+  "T2": [
+   "pass",
+   "Take and script say the same words; the cake line is out of both script.txt and vo.wav"
+  ],
+  "T3": [
+   "pass",
+   "trim.py and tighten_cuts.json only shorten pauses, no tempo change; 91.6 s became 75.0 s"
+  ],
+  "T4": [
+   "pass",
+   "Cuts listed in tighten_cuts.json sit in pauses and recognition still finds every word on both sides of them; judged by numbers, not by ear"
+  ],
+  "T5": [
+   "pass",
+   "Last line 70.22 to 74.60 s: 17 words in 4.4 s, slower than the film's average of about 3.1 words a second plus pauses; no rush in the word times"
+  ],
+  "B1": [
+   "pass",
+   "Followed the route arrow by arrow in map.js: trench, mud, porch, builder, roofs, gutter, sewer, table, trench, front, coin, shop front, ramp, pit, staff, windows, road: one connected street, no cut (what the lens passes through is under B10)"
+  ],
+  "B2": [
+   "pass",
+   "Frame 0: men crawl at the lens, bars turned at 0.15; second 1 bump and wince; 2 to 3 s out and up 6.3 m; lift at 3.72"
+  ],
+  "B3": [
+   "fail",
+   "Most lines have action, result and word. But the first 'Whistle' (40.80 to 41.00) is blown off screen: builder at 192% of the width at 40.8, 120% at 40.9, 88% at 41.0. The one-corner crank (24.56 to 25.22) starts while the lens is still flying; the table is in the picture steadily only from 25.05"
+  ],
+  "B4": [
+   "pass",
+   "Read the beat table: each named person and the groups (crawlers, customer on the bench, families, maid, newsboy) have a feeling with a cause and an act"
+  ],
+  "B5": [
+   "pass",
+   "Compared with the already-used list in english.md: 1860 Lake Street, boot seller, whistle, umbrella and clay model are all new; clothes and hair listed per person"
+  ],
+  "B6": [
+   "pass",
+   "Map and beats: flower stall, lamp posts, window boxes, bricks and lumber on the lot, sunk wagon with horse, hat shop with counter, stands, mirror"
+  ],
+  "B7": [
+   "fail",
+   "Mud, dust, clay and drips are planned to their end. The row's own way back to frame 0 is not planned or mentioned: map.js drops it 1.42 m between 75.23 and 75.73 s while the lens looks at it"
+  ],
+  "B8": [
+   "pass",
+   "Four hero sounds named with seconds; gaps measured in vo.wav: 53.3 to 53.85 s is 0.54 s silent; the first gap is really 34.36 to 34.68 (0.32 s), not 34.2 to 34.8"
+  ],
+  "B9": [
+   "pass",
+   "Height plan matches the route: 1.8 changes of direction per 10 s, one height through 9.6 to 17 s, 25 to 33 s and 49 to 58 s"
+  ],
+  "B10": [
+   "fail",
+   "I ran route_check.mjs: it ends with PROBLEMS (builder in the days, gent), the storyboard says every named face is inside. It skips the last 0.7 s, where the lens goes below the road surface, and it never tests people: the lens passes 14 cm from the coin man at 36.88 s"
+  ],
+  "B12": [
+   "fail",
+   "Row by row: the six clay shoppers are in boot B when he waves it over his head at 29.7, dips it, claps it, wears it and loses it, with no word on what happens to them. The umbrella has no place before 70.8 ('not shown'). The gentleman's hand-hold cannot reach"
+  ],
+  "B11": [
+   "pass",
+   "Went line by line against words.json, last ten seconds too: runs/boot in at 66.86, both boots at 68.6 to 69.3, hooks at 71.82, out at 72.38, her words 73.66: picture and voice agree"
+  ],
+  "EN-T1": [
+   "pass",
+   "silencedetect at -35 dB: sentence pauses 0.18 to 0.22 s; only the two planned whistle gaps are longer (0.32 and 0.54 s)"
+  ],
+  "EN-B1": [
+   "pass",
+   "Violets, snowdrops, hyacinths at the stall, crocus and snowdrops in lot and porches, puddles with sky, light from dawn to noon; street of mud is named as such"
+  ],
+  "EN-B4": [
+   "pass",
+   "Colour table covers beats 1 to 14, base slate, cobalt, teal; warm things named: lanterns, red cuffs, one shop lamp, each with its reason"
+  ],
+  "EN-B5": [
+   "pass",
+   "Planned at 47.7 s, risen sidewalk against blue; both ladies and the gentleman are in the frame there (gent at 30%, ladies 52 to 75%); it depends on the hand-hold in B12"
+  ],
+  "EN-B2": [
+   "pass",
+   "No mascot or branding figure anywhere in the storyboard"
+  ],
+  "EN-B3": [
+   "pass",
+   "Compared with frozen-fruit/storyboard.md; numbers reproduced by route_check: travel 3.1, turning 26.6, 34 moves a minute, 24% nearly still; a move on nearly every line"
+  ]
+ },
+ "faults": [
+  {
+   "id": "B7",
+   "at": 75.4,
+   "what": "The loop drops the whole row 1.42 m in half a second in full view (H key 75.23 to 75.73; the sill of the row is on screen from 75.3 to the end). After a film about lifting it without a crack, the street falls down in the last picture. The storyboard says nothing about it. Hide the change behind something solid (the lens under the mud edge or a beam close by) or make it a planned move",
+   "weight": "serious"
+  },
+  {
+   "id": "B10",
+   "at": 75.6,
+   "what": "The final dive goes through the ground: at 75.55 the lens is at x 2.43, y 0.22, z -0.19, at 75.65 at y -0.04, z -0.72, so inside the mud road and the causeway (x 2.1 to 4.5) by the check's own limits. route_check.mjs skips everything after LEN - 0.7, and the storyboard claims 'the lens never in mud'",
+   "weight": "serious"
+  },
+  {
+   "id": "B10",
+   "at": 36.88,
+   "what": "The 9 m rush along the trench goes through the coin man: COINER stands at (-5.86, -1.5), the lens passes at z -1.36, y -0.12, 14 cm from his middle at 36.88 s. Give him a place or an arrival, and add people to route_check",
+   "weight": "serious"
+  },
+  {
+   "id": "B12",
+   "at": 46.4,
+   "what": "The gentleman cannot hold her hand: he is on the road at z -0.75, she at z -2.45 on the other side of the open 1.1 m trench, and 0.95 to 1.3 m higher. Shoulder to shoulder that is about 2.0 m at 46 s and 2.2 m at 48 s, against kit arms of roughly 0.35 m each. This is the joke of the beat and the thumbnail (47.7 s). Bring both to a place where they can touch, and let the hands part when it no longer reaches",
+   "weight": "serious"
+  },
+  {
+   "id": "B12",
+   "at": 45.7,
+   "what": "The same lady is in two places: at 45.2 s she stands in the hat shop with the new hat (LADY, z -6.3), and at 45.75 s, on one unbroken camera, she is on the sidewalk 5.7 m away in mid-chat with her hand in the gentleman's (cast list: the umbrella lady, with her friend, wears the hat from beat 9). Make the shopper upstairs or the lady outside someone else, or show the way out",
+   "weight": "serious"
+  },
+  {
+   "id": "B10",
+   "at": 41.0,
+   "what": "The storyboard reports the route as tested with every named face inside the frame; the committed check prints PROBLEMS for 'builder, days' and 'gent'. The gent only leaves with the lens at 48.0 s, but correct the claim or the windows",
+   "weight": "small"
+  },
+  {
+   "id": "B3",
+   "at": 40.85,
+   "what": "The first 'Whistle' of beat 9 happens off screen: the builder enters the picture at 40.95, when the word is nearly over. Land about 0.2 s earlier",
+   "weight": "small"
+  },
+  {
+   "id": "B3",
+   "at": 24.7,
+   "what": "'One corner': he starts winding at 24.56, the table swings through and settles only at 25.05. Start the visible turn when the lens has landed",
+   "weight": "small"
+  },
+  {
+   "id": "B12",
+   "at": 29.7,
+   "what": "Six clay shoppers lie in boot B while he waves it over his head, dips it, claps it and later wears it. Let them drop out on the wave, or use another boot",
+   "weight": "small"
+  },
+  {
+   "id": "B12",
+   "at": 70.8,
+   "what": "The umbrella has no origin: the row says 'in 9 is not shown'. Show it on her arm in 7 or 9, or leaning by the hat stand",
+   "weight": "small"
+  },
+  {
+   "at": 38.2,
+   "what": "The front is seen going up 9 cm (H 0.352 to 0.44, 36.8 to 38.6 s) while no screw turns and the voice says 'the thickness of a coin'; the real quarter turn moves it 1.2 cm. The coin then contradicts what was just shown",
+   "weight": "small"
+  },
+  {
+   "at": 65.2,
+   "what": "'Not one window': the lens passes the panes at about 20 m/s, a pane is on screen about 0.6 s and moving all the time; the polishing maid and the cat will not be read unless they sit near x 4 to 5, where the move ends (65.4 to 66.0)",
+   "weight": "small"
+  },
+  {
+   "at": 66.9,
+   "what": "'Runs for home' is about one metre (boots at z -1.4, stuck at z -0.45), and how he gets from the pit floor 0.95 m up onto the causeway is not said; the only ramp is at the far east end",
+   "weight": "small"
+  },
+  {
+   "at": 72.0,
+   "what": "The hook has to reach about 2 m from her shoulder (2.2 m high when kneeling) to the boot loops; umbrella plus kit arm is about 1.25 m. She must lie or bend far down, and then her head is no longer where the check put it",
+   "weight": "small"
+  },
+  {
+   "at": 34.5,
+   "what": "The gap for the builder's whistle is 0.32 s of silence (34.36 to 34.68), not 0.6; the word '6,000' is already heard from about 34.7, so time the whistle and the caption to that",
+   "weight": "small"
+  },
+  {
+   "at": 45.0,
+   "what": "The lens never goes 'in through' the open shop front: it stops at z -3.1, 0.9 m outside the facade. Fine as a picture, but keep the flower stall, awning and passers-by out of x 2.5 to 3, z -0.7 to -3",
+   "weight": "small"
+  }
+ ],
+ "summary": "A rich, clear and lively plan with a clean take, but its geometry breaks in five places: the row falls 1.42 m in view in the loop, the last dive goes through the road, the trench rush goes through the coin man, the gentleman's hand cannot reach the lady, and that lady is in the shop and on the sidewalk half a second apart. The take was judged by numbers and speech recognition only, not heard."
+}

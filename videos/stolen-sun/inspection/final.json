@@ -1,0 +1,114 @@
+{
+ "gate": "final",
+ "round": 1,
+ "passed": true,
+ "time": "2026-12-27 10:47 UTC",
+ "subject": "out/the-town-that-stole-the-sun.mp4",
+ "subject_sha": "6b2b745bf7bff916ee55a6f0306b83297c6944f3a0d5f4bbf884392fbb468988",
+ "sources": "843071dbb29b7af1be3a2af020e246a274cd238a7fd778cb87593227007c0282",
+ "items": {
+  "F1": [
+   "pass",
+   "film_check re-run by me on this exact file (written 10:41, report 10:44): no FAIL. All LOOKs opened: 14.43/64.67 and 28.5-68.9 s are fast lens moves or the paper roll passing (28.47 s); 42.0 s is the cabin jerk; 14.3 and 44.7 s are plain snow and fog in a fast climb; 52.6 s is the cheer."
+  ],
+  "F2": [
+   "pass",
+   "All motion sheets plus 18 strips of near-consecutive frames: no trembling (0.64 px), no flicker, no colour jump at the joins; full size at 10.3, 26.3, 27.0, 33.6, 38.0, 56.6, 57.0, 65.5, 72, 74.0 s faces, noses and signs read clean. Small cuts-through only: ladder rungs over faces 69.2-70.2 s, two rays cut square at 63.6 s, caps through the cabin roof 40.0-40.4 s."
+  ],
+  "F3": [
+   "pass",
+   "Captions against speech recognition of the film: 9.3 'his soup', 28.7 '1,000', 47.3 'turn.', 60.7 'rjukan,', 67.2 'as big', 72.1 'chair,', 73.3 'his sunscreen', 73.6 'back.': same words, within about 0.1 s."
+  ],
+  "F4": [
+   "pass",
+   "By numbers, not by ear: mirror creak and winch run from 0 s and peak on the lock at 1.70 s; brass band starts 32.06 s, before the drummer is in frame (32.3 s); cabin hum from 40.7 s, bang at 41.96 s. Peaks -6.6 to -8.3 dB against the voice. Wind is its own track. Nothing roars over the lens in this film."
+  ],
+  "F5": [
+   "fail",
+   "Speech recognition, film against bare take: everything matches except 'it' in 'it jerks' (41.86 s): clear in the take (0.96-0.98), lost or heard as 'the' in the film, under the cabin bang at 41.96 s. 'soup' and 'Rjukan' are misheard in the bare take too, so that is the voice, not the mix."
+  ],
+  "F6": [
+   "fail",
+   "On the frame: mirror lock 1.70, cabin bang 41.96, petition roll 29.45, cream on his nose 26.58 s. Off: the chair flop starts at 71.64 s while he is still standing in the air; he reaches the seat at 71.80 s. The last squelch (73.84 s) comes about 0.08 s after the blob is on the nose (73.75 s)."
+  ],
+  "F7": [
+   "pass",
+   "ffprobe: 1080x1920, 30 fps, H.264, 8.35 Mbit/s video, 80.6 MB, 75.33 s, AAC 48 kHz."
+  ],
+  "F8": [
+   "pass",
+   "publish.md read in full: title, description, pinned comment, credits (voice, three.js, music), seven named sources, thumbnail second."
+  ],
+  "F9": [
+   "pass",
+   "approved.md: cold look kept, the only warm thing is the patch of sun (48.3 s on); title as chosen; every script word in the captions; pause at 52.6 s as listed."
+  ],
+  "EN-F1": [
+   "pass",
+   "audio report: voice 13.3 dB over the bed (limit 13), score music with a tension curve, 279 cues, which is far above 70-90 but many are strings of one effect (ticks, drum, pens) and inside the density limit. Hero peaks -6.6 to -8.3 dB; the cheer (+0.6) sits in the voice's pause. Numbers only."
+  ],
+  "EN-F3": [
+   "pass",
+   "cool.py passes on film (balance -27.8, warmest 66.0 s) and thumbnail (-27.0). Thumbnail is the frame at 61.1 s, named in publish.md; at 160 px the gold disc in the blue town reads, the people do not."
+  ],
+  "EN-F2": [
+   "pass",
+   "True and invented parts both named (cable car man, frozen soup, sunscreen, breakdown invented), sources, 'Voice: AI generated', 7 hashtags, one question in the description."
+  ]
+ },
+ "faults": [
+  {
+   "id": "F5",
+   "at": 41.9,
+   "what": "'it' in 'it jerks' disappears under the cabin bang (slam + clang + screech at 41.96 s). A slightly deeper dip or 0.05 s later would free it.",
+   "weight": "small"
+  },
+  {
+   "id": "F6",
+   "at": 71.65,
+   "what": "The flop of the chair sounds about 0.15 s before he sits (sound 71.64, seat 71.80 s). Move flop and creak to 71.80; move the last squelch from 73.84 to 73.76 s.",
+   "weight": "small"
+  },
+  {
+   "at": 2.0,
+   "what": "1.93-5.0 s: the slack ropes fold with sharp corners like bent metal rods, and one stands stiffly beside the artist through the hook line. Known from the picture gate, not repaired. It is in the first seconds, but the eye is on the face and the reflection.",
+   "weight": "small"
+  },
+  {
+   "at": 69.6,
+   "what": "69.2-70.2 s, 'everyone climbs down': the ladder's rail and rungs cross the faces of the woman, the boy and the man; hands do not hold it, and they barely move while only the captain walks away.",
+   "weight": "small"
+  },
+  {
+   "at": 63.6,
+   "what": "The two lost rays are cut off square by the ground and the mirror's base as they sink (63.55-63.75 s).",
+   "weight": "small"
+  },
+  {
+   "at": 40.1,
+   "what": "39.8-40.45 s: the hat and the cap go through the cabin roof as they leap in; still there from the picture gate.",
+   "weight": "small"
+  },
+  {
+   "at": 73.8,
+   "what": "The small spiral 'surprise' mark beside the cap lies on the tennis player's cheek (73.72-73.95 s) and looks like a stray scribble; the same mark floats alone at 10.3 and 66.0 s.",
+   "weight": "small"
+  },
+  {
+   "at": 28.8,
+   "what": "28.7-29.4 s: the petition unrolls as a blank blue ribbon; without writing it is not clear what flies there until it lies on the table.",
+   "weight": "small"
+  },
+  {
+   "at": 64.6,
+   "what": "The crowd that filled the sunny patch at 61.3 s stands in a ring around an empty floor at 64.6 s, unexplained; the lens was away for 3 s.",
+   "weight": "small"
+  },
+  {
+   "at": 61.1,
+   "what": "Thumbnail: the caption word 'norway,' is baked in and there is no big face or single figure; the disc of light alone must carry it.",
+   "weight": "small"
+  }
+ ],
+ "summary": "No serious fault: the film holds one unbroken camera, faces and signs read clean, the cold look and the one patch of sun work, and the sunscreen gag closes the story. Ten small faults, of which the early chair flop (71.65 s) and the bang over 'it' (41.9 s) can be fixed in the mix without a new render. I cannot hear: sound was judged by levels, cue times and speech recognition only."
+}

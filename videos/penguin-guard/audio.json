@@ -1,0 +1,1289 @@
+{
+ "tail": 1.005,
+ "lufs": -14,
+ "limit": 0.8,
+ "voice_margin": 13,
+ "max_density": 170,
+ "music": {
+  "style": "score",
+  "loop": 75.15,
+  "seed": 33,
+  "gain_db": -14.0,
+  "chords": [
+   "C",
+   "G",
+   "Am",
+   "F",
+   "C",
+   "F",
+   "G",
+   "C",
+   "Am",
+   "F",
+   "C",
+   "G",
+   "Am",
+   "Dm",
+   "Am",
+   "E",
+   "C",
+   "G",
+   "F",
+   "G",
+   "Am",
+   "F",
+   "C",
+   "G",
+   "C",
+   "F",
+   "Am",
+   "Dm",
+   "Am",
+   "F",
+   "G",
+   "C"
+  ],
+  "hits": [
+   9.08,
+   39.27,
+   57.48,
+   70.93
+  ],
+  "lead": [
+   18,
+   22
+  ],
+  "breaks": [
+   [
+    9.08,
+    11.38,
+    0.08
+   ],
+   [
+    14.08,
+    14.5,
+    0.3
+   ],
+   [
+    15.489999999999998,
+    15.86,
+    0.2
+   ],
+   [
+    25.96,
+    27.16,
+    0.2
+   ],
+   [
+    32.24,
+    32.89999999999999,
+    0.12
+   ],
+   [
+    38.42,
+    39.78,
+    0.0
+   ],
+   [
+    43.22,
+    43.92,
+    0.15
+   ],
+   [
+    46.8,
+    47.76,
+    0.15
+   ],
+   [
+    64.62,
+    65.03,
+    0.0
+   ],
+   [
+    70.12,
+    71.18,
+    0.03
+   ],
+   [
+    72.09,
+    72.58,
+    0.2
+   ],
+   [
+    73.92,
+    74.2,
+    0.1
+   ]
+  ]
+ },
+ "tension": [
+  [
+   0,
+   0.8
+  ],
+  [
+   1.94,
+   0.7
+  ],
+  [
+   3.44,
+   0.45
+  ],
+  [
+   5.52,
+   0.6
+  ],
+  [
+   6.96,
+   0.5
+  ],
+  [
+   10.44,
+   0.45
+  ],
+  [
+   14.32,
+   0.5
+  ],
+  [
+   16.26,
+   0.65
+  ],
+  [
+   17.7,
+   0.45
+  ],
+  [
+   20.34,
+   0.5
+  ],
+  [
+   21.92,
+   0.4
+  ],
+  [
+   23.2,
+   0.5
+  ],
+  [
+   27.98,
+   0.3
+  ],
+  [
+   31.22,
+   0.4
+  ],
+  [
+   33.28,
+   0.45
+  ],
+  [
+   35.18,
+   0.6
+  ],
+  [
+   38.02,
+   0.9
+  ],
+  [
+   39.78,
+   0.85
+  ],
+  [
+   41.8,
+   0.6
+  ],
+  [
+   43.92,
+   0.4
+  ],
+  [
+   45.78,
+   0.25
+  ],
+  [
+   47.76,
+   0.6
+  ],
+  [
+   48.78,
+   0.6
+  ],
+  [
+   49.26,
+   0.35
+  ],
+  [
+   51.92,
+   0.6
+  ],
+  [
+   53.82,
+   0.75
+  ],
+  [
+   55.26,
+   0.45
+  ],
+  [
+   58.34,
+   0.6
+  ],
+  [
+   59.92,
+   0.9
+  ],
+  [
+   61.48,
+   0.3
+  ],
+  [
+   64.24,
+   0.35
+  ],
+  [
+   65.3,
+   0.9
+  ],
+  [
+   67.72,
+   0.7
+  ],
+  [
+   68.44,
+   0.5
+  ],
+  [
+   71.18,
+   0.7
+  ],
+  [
+   73.9,
+   0.6
+  ],
+  [
+   75.15,
+   0.8
+  ]
+ ],
+ "sfx": [
+  {
+   "file": "out/sfx/sea.wav",
+   "t": 0,
+   "gain_db": -11.5,
+   "from": 2,
+   "dur": 7.2,
+   "fade_in": 0.01,
+   "fade_out": 0.8,
+   "duck": 0.45
+  },
+  {
+   "file": "out/sfx/sea.wav",
+   "t": 6.6,
+   "gain_db": -16.0,
+   "from": 0,
+   "dur": 21.0,
+   "fade_in": 0.6,
+   "fade_out": 0.6,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/sea.wav",
+   "t": 27.2,
+   "gain_db": -15.0,
+   "from": 1,
+   "dur": 19.0,
+   "fade_in": 0.5,
+   "fade_out": 0.6,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/sea.wav",
+   "t": 45.7,
+   "gain_db": -17.6,
+   "from": 3,
+   "dur": 15.9,
+   "fade_in": 0.5,
+   "fade_out": 0.5,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/sea.wav",
+   "t": 61.2,
+   "gain_db": -28.6,
+   "from": 5,
+   "dur": 3.8,
+   "fade_in": 0.4,
+   "fade_out": 0.3,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/storm.wav",
+   "t": 64.28,
+   "gain_db": -15.6,
+   "from": 2,
+   "dur": 4.34,
+   "fade_in": 0.35,
+   "fade_out": 0.7,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/sea.wav",
+   "t": 68.22,
+   "gain_db": -19.6,
+   "from": 4,
+   "dur": 6.93,
+   "fade_in": 0.5,
+   "fade_out": 0.01,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/paws.wav",
+   "t": 0,
+   "gain_db": -0.5,
+   "from": 0,
+   "dur": 2.4,
+   "fade_in": 0.004,
+   "fade_out": 0.02,
+   "duck": 0.35
+  },
+  {
+   "file": "out/sfx/paws.wav",
+   "t": 14,
+   "gain_db": -4.0,
+   "from": 14,
+   "dur": 14,
+   "fade_in": 0.004,
+   "fade_out": 0.02,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/paws.wav",
+   "t": 28,
+   "gain_db": -3.0,
+   "from": 28,
+   "dur": 10.8,
+   "fade_in": 0.004,
+   "fade_out": 0.02,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/paws.wav",
+   "t": 39.75,
+   "gain_db": -7.0,
+   "from": 39.75,
+   "dur": 7.55,
+   "fade_in": 0.004,
+   "fade_out": 0.02,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/paws.wav",
+   "t": 47.3,
+   "gain_db": -1.0,
+   "from": 47.3,
+   "dur": 2.1,
+   "fade_in": 0.004,
+   "fade_out": 0.02,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/paws.wav",
+   "t": 51.5,
+   "gain_db": -7.0,
+   "from": 51.5,
+   "dur": 10.5,
+   "fade_in": 0.004,
+   "fade_out": 0.02,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/paws.wav",
+   "t": 65,
+   "gain_db": -8.0,
+   "from": 65,
+   "dur": 10.15,
+   "fade_in": 0.004,
+   "fade_out": 0.02,
+   "duck": 0.72
+  },
+  {
+   "t": 0,
+   "kind": "whoosh",
+   "dur": 0.45,
+   "gain_db": -14.5,
+   "duck": 0.6
+  },
+  {
+   "file": "out/sfx/hen_alarm.wav",
+   "t": 0.02,
+   "gain_db": -10.5,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.5,
+   "pan": 0.4
+  },
+  {
+   "file": "out/sfx/pant.wav",
+   "t": 0.36,
+   "gain_db": -16.0,
+   "from": 0,
+   "dur": 1.9,
+   "fade_in": 0.01,
+   "fade_out": 0.4,
+   "duck": 0.72
+  },
+  {
+   "t": 0.36,
+   "kind": "thud",
+   "pitch": 120,
+   "gain_db": -12.0,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/cluck0.wav",
+   "t": 1.35,
+   "gain_db": -14.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.72,
+   "pan": 0.4
+  },
+  {
+   "file": "out/sfx/peng1.wav",
+   "t": 4.0,
+   "gain_db": -10.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.72,
+   "pan": -0.3
+  },
+  {
+   "file": "out/sfx/peng3.wav",
+   "t": 4.26,
+   "gain_db": -14.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.72,
+   "pan": 0.3
+  },
+  {
+   "file": "out/sfx/hut.wav",
+   "t": 4.78,
+   "gain_db": -14.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/peng0.wav",
+   "t": 5.08,
+   "gain_db": -11.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.72,
+   "pan": 0.2
+  },
+  {
+   "t": 5.32,
+   "kind": "downer",
+   "dur": 0.9,
+   "gain_db": -20.0,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/tremble.wav",
+   "t": 6.47,
+   "gain_db": -8.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.4,
+   "pan": -0.2
+  },
+  {
+   "t": 6.67,
+   "kind": "whoosh",
+   "dur": 0.8,
+   "gain_db": -12.0,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/pant.wav",
+   "t": 7.92,
+   "gain_db": -16.0,
+   "from": 0,
+   "dur": 0.8,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.72
+  },
+  {
+   "t": 9.08,
+   "kind": "clang",
+   "gain_db": -4.0,
+   "duck": 0.72
+  },
+  {
+   "t": 9.1,
+   "kind": "thud",
+   "pitch": 140,
+   "gain_db": -5.0,
+   "duck": 0.72
+  },
+  {
+   "t": 9.24,
+   "kind": "flop",
+   "gain_db": -10.0,
+   "duck": 0.72
+  },
+  {
+   "t": 9.38,
+   "kind": "flop",
+   "pan": 0.3,
+   "gain_db": -11.0,
+   "duck": 0.72
+  },
+  {
+   "t": 9.58,
+   "kind": "pail",
+   "gain_db": -12.0,
+   "duck": 0.72
+  },
+  {
+   "t": 11.06,
+   "kind": "yell",
+   "pitch": 190,
+   "gain_db": -9.0,
+   "duck": 0.72
+  },
+  {
+   "t": 11.88,
+   "kind": "laugh",
+   "pitch": 175,
+   "n": 4,
+   "gain_db": -11.0,
+   "duck": 0.72
+  },
+  {
+   "t": 14.1,
+   "kind": "laugh",
+   "pitch": 175,
+   "n": 4,
+   "gain_db": -10.0,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/pant.wav",
+   "t": 15.98,
+   "gain_db": -16.0,
+   "from": 0,
+   "dur": 1.0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/wading.wav",
+   "t": 16.21,
+   "gain_db": -6.0,
+   "from": 6,
+   "dur": 2.94,
+   "fade_in": 0.05,
+   "fade_out": 0.6,
+   "duck": 0.72
+  },
+  {
+   "t": 16.28,
+   "kind": "splash",
+   "gain_db": -9.0,
+   "duck": 0.72
+  },
+  {
+   "t": 16.66,
+   "kind": "splash",
+   "pan": 0.2,
+   "gain_db": -9.0,
+   "duck": 0.72
+  },
+  {
+   "t": 17.1,
+   "kind": "splash",
+   "pan": -0.2,
+   "gain_db": -5.0,
+   "duck": 0.72
+  },
+  {
+   "t": 17.7,
+   "kind": "water_rush",
+   "dur": 2.4,
+   "gain_db": -14.0,
+   "duck": 0.72
+  },
+  {
+   "t": 17.8,
+   "kind": "wind",
+   "dur": 8.0,
+   "gain_db": -20.0,
+   "duck": 0.72
+  },
+  {
+   "t": 18.7,
+   "kind": "riser",
+   "dur": 0.9,
+   "gain_db": -18.0,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/hut.wav",
+   "t": 21.0,
+   "gain_db": -9.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.72,
+   "pan": -0.2
+  },
+  {
+   "file": "out/sfx/hut.wav",
+   "t": 21.64,
+   "gain_db": -10.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.72,
+   "pan": 0.2
+  },
+  {
+   "file": "out/sfx/peng2.wav",
+   "t": 22.62,
+   "gain_db": -5.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.72,
+   "pan": -0.1
+  },
+  {
+   "t": 23.8,
+   "kind": "clang",
+   "pitch": 1.3,
+   "gain_db": -11.0,
+   "duck": 0.72
+  },
+  {
+   "t": 24.58,
+   "kind": "clank",
+   "gain_db": -8.0,
+   "duck": 0.72
+  },
+  {
+   "t": 25.05,
+   "kind": "whoosh",
+   "dur": 0.85,
+   "gain_db": -11.0,
+   "duck": 0.72
+  },
+  {
+   "t": 25.96,
+   "kind": "flop",
+   "gain_db": -5.0,
+   "duck": 0.72
+  },
+  {
+   "t": 26.88,
+   "kind": "snuffs",
+   "gain_db": -10.0,
+   "duck": 0.4
+  },
+  {
+   "t": 27.98,
+   "kind": "laugh",
+   "pitch": 175,
+   "n": 3,
+   "gain_db": -11.0,
+   "duck": 0.72
+  },
+  {
+   "t": 27.98,
+   "kind": "downer",
+   "dur": 1.0,
+   "gain_db": -15.0,
+   "duck": 0.72
+  },
+  {
+   "t": 28.28,
+   "kind": "crickets",
+   "dur": 6.3,
+   "gain_db": -22.0,
+   "duck": 0.4
+  },
+  {
+   "t": 29.06,
+   "kind": "sting_dark",
+   "gain_db": -15.0,
+   "duck": 0.72
+  },
+  {
+   "t": 30.95,
+   "kind": "drip",
+   "gain_db": -12.0,
+   "duck": 0.72
+  },
+  {
+   "t": 31.96,
+   "kind": "clicks",
+   "n": 1,
+   "gain_db": -6.0,
+   "duck": 0.72
+  },
+  {
+   "t": 32.6,
+   "kind": "twang",
+   "gain_db": -8.0,
+   "duck": 0.72
+  },
+  {
+   "t": 32.72,
+   "kind": "clicks",
+   "n": 2,
+   "gain_db": -8.0,
+   "duck": 0.72
+  },
+  {
+   "t": 33.01,
+   "kind": "flop",
+   "gain_db": -12.0,
+   "duck": 0.72
+  },
+  {
+   "t": 33.94,
+   "kind": "chime",
+   "gain_db": -16.0,
+   "duck": 0.72
+  },
+  {
+   "t": 35.84,
+   "kind": "rumble",
+   "dur": 2.2,
+   "gain_db": -17.0,
+   "duck": 0.72
+  },
+  {
+   "t": 37.0,
+   "kind": "riser",
+   "dur": 1.7,
+   "gain_db": -12.0,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/bark.wav",
+   "t": 39.258,
+   "gain_db": -12.5,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.5
+  },
+  {
+   "t": 39.27,
+   "kind": "boom",
+   "gain_db": -24
+  },
+  {
+   "file": "out/sfx/bark2.wav",
+   "t": 39.71,
+   "gain_db": -14.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.5,
+   "duck": 0.35
+  },
+  {
+   "file": "out/sfx/yip.wav",
+   "t": 39.94,
+   "gain_db": -10.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.72
+  },
+  {
+   "t": 40.24,
+   "kind": "pop",
+   "gain_db": -14.0,
+   "duck": 0.72
+  },
+  {
+   "t": 40.44,
+   "kind": "flop",
+   "gain_db": -10.0,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/yip.wav",
+   "t": 40.97,
+   "gain_db": -5.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.4
+  },
+  {
+   "t": 41.02,
+   "kind": "whoosh",
+   "dur": 0.6,
+   "gain_db": -11.0,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/wading.wav",
+   "t": 41.12,
+   "gain_db": -8.0,
+   "from": 9,
+   "dur": 1.5,
+   "fade_in": 0.05,
+   "fade_out": 0.6,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/hut.wav",
+   "t": 42.18,
+   "gain_db": -10.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.72,
+   "pan": 0.3
+  },
+  {
+   "file": "out/sfx/peng0.wav",
+   "t": 42.44,
+   "gain_db": -11.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.72,
+   "pan": 0.3
+  },
+  {
+   "t": 43.32,
+   "kind": "clicks",
+   "n": 1,
+   "gain_db": -6.0,
+   "duck": 0.72
+  },
+  {
+   "t": 43.34,
+   "kind": "pop",
+   "gain_db": -8.0,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/peng3.wav",
+   "t": 44.34,
+   "gain_db": -9.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.72,
+   "pan": 0.2
+  },
+  {
+   "t": 45.46,
+   "kind": "gulp",
+   "gain_db": -5.0,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/peng2.wav",
+   "t": 45.68,
+   "gain_db": -8.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.4,
+   "pan": 0.2
+  },
+  {
+   "t": 45.78,
+   "kind": "wind",
+   "dur": 2.6,
+   "gain_db": -20.0,
+   "duck": 0.72
+  },
+  {
+   "t": 47.34,
+   "kind": "howl",
+   "dur": 0.7,
+   "gain_db": -11.0,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/pant.wav",
+   "t": 47.76,
+   "gain_db": -15.0,
+   "from": 0,
+   "dur": 1.8,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/hens.wav",
+   "t": 48.2,
+   "gain_db": -13.0,
+   "from": 0,
+   "dur": 2.0,
+   "fade_in": 0.4,
+   "fade_out": 0.5,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/hen_alarm.wav",
+   "t": 48.58,
+   "gain_db": -12.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.72,
+   "pan": 0.2
+  },
+  {
+   "file": "out/sfx/cluck2.wav",
+   "t": 48.81,
+   "gain_db": -8.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.4,
+   "pan": -0.3
+  },
+  {
+   "file": "out/sfx/bark_one.wav",
+   "t": 48.98,
+   "gain_db": -11.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.4
+  },
+  {
+   "t": 49.26,
+   "kind": "wind",
+   "dur": 2.9,
+   "gain_db": -22.0,
+   "duck": 0.72
+  },
+  {
+   "t": 49.7,
+   "kind": "downer",
+   "dur": 1.0,
+   "gain_db": -19.0,
+   "duck": 0.72
+  },
+  {
+   "t": 50.0,
+   "kind": "sting_dark",
+   "gain_db": -19.0,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/tremble.wav",
+   "t": 51.4,
+   "gain_db": -9.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.4
+  },
+  {
+   "file": "out/sfx/bark_one.wav",
+   "t": 52.33,
+   "gain_db": -8.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.72,
+   "pan": -0.2
+  },
+  {
+   "file": "out/sfx/bark2.wav",
+   "t": 52.66,
+   "gain_db": -9.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.72,
+   "pan": 0.2
+  },
+  {
+   "t": 53.58,
+   "kind": "splash",
+   "gain_db": -13.0,
+   "duck": 0.72
+  },
+  {
+   "t": 53.82,
+   "kind": "splash",
+   "pan": 0.2,
+   "gain_db": -13.0,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/wading.wav",
+   "t": 53.58,
+   "gain_db": -13.0,
+   "from": 12,
+   "dur": 2.2,
+   "fade_in": 0.1,
+   "fade_out": 0.6,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/bark_one.wav",
+   "t": 54.53,
+   "gain_db": -10.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.4
+  },
+  {
+   "t": 56.3,
+   "kind": "sweep_broom",
+   "dur": 0.35,
+   "gain_db": -16.0,
+   "duck": 0.72
+  },
+  {
+   "t": 57.12,
+   "kind": "sweep_broom",
+   "dur": 0.35,
+   "gain_db": -16.0,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/breaker.wav",
+   "t": 57.13,
+   "gain_db": -8.0,
+   "from": 0,
+   "fade_in": 0.1,
+   "fade_out": 0.9,
+   "duck": 0.72
+  },
+  {
+   "t": 58.06,
+   "kind": "water_rush",
+   "dur": 1.2,
+   "gain_db": -17.0,
+   "duck": 0.72
+  },
+  {
+   "t": 58.82,
+   "kind": "chime",
+   "gain_db": -19.0,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/colony.wav",
+   "t": 59.3,
+   "gain_db": -11.0,
+   "from": 0,
+   "dur": 2.9,
+   "fade_in": 0.6,
+   "fade_out": 0.7,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/peng2.wav",
+   "t": 61.2,
+   "gain_db": -8.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.4
+  },
+  {
+   "t": 61.6,
+   "kind": "crickets",
+   "dur": 3.2,
+   "gain_db": -22.0,
+   "duck": 0.4
+  },
+  {
+   "t": 62.2,
+   "kind": "clicks",
+   "n": 1,
+   "gain_db": -6.0,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/breaker.wav",
+   "t": 64.51,
+   "gain_db": -15,
+   "from": 0,
+   "fade_in": 0.03,
+   "fade_out": 0.8,
+   "duck": 0.45
+  },
+  {
+   "t": 64.58,
+   "kind": "boom",
+   "gain_db": -24
+  },
+  {
+   "t": 64.78,
+   "kind": "rain",
+   "dur": 3.339999999999989,
+   "gain_db": -19.0,
+   "duck": 0.72
+  },
+  {
+   "t": 65.3,
+   "kind": "thunder",
+   "gain_db": -13.0,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/breaker.wav",
+   "t": 65.69,
+   "gain_db": -8.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.9,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/bark_one.wav",
+   "t": 66.51,
+   "gain_db": -14.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.4
+  },
+  {
+   "file": "out/sfx/yip.wav",
+   "t": 67.28,
+   "gain_db": -13.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.72
+  },
+  {
+   "t": 67.46,
+   "kind": "dogshake",
+   "gain_db": -14.0,
+   "duck": 0.72
+  },
+  {
+   "t": 68.08,
+   "kind": "sting_dark",
+   "gain_db": -13.0,
+   "duck": 0.4
+  },
+  {
+   "t": 70.12,
+   "kind": "twang",
+   "gain_db": -10.0,
+   "duck": 0.72
+  },
+  {
+   "file": "out/sfx/gate.wav",
+   "t": 70.92,
+   "gain_db": -14,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.35,
+   "duck": 0.3
+  },
+  {
+   "t": 70.93,
+   "kind": "impact",
+   "gain_db": -22,
+   "duck": 0.3
+  },
+  {
+   "t": 71.48,
+   "kind": "gasp",
+   "pitch": 180,
+   "gain_db": -13.0,
+   "duck": 0.4
+  },
+  {
+   "file": "out/sfx/pant.wav",
+   "t": 71.61,
+   "gain_db": -17.0,
+   "from": 0,
+   "dur": 1.8,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.72
+  },
+  {
+   "t": 71.76,
+   "kind": "clank",
+   "gain_db": -14.0,
+   "duck": 0.72
+  },
+  {
+   "t": 72.09,
+   "kind": "pop",
+   "gain_db": -16.0,
+   "duck": 0.72
+  },
+  {
+   "t": 72.37,
+   "kind": "flop",
+   "gain_db": -8.0,
+   "duck": 0.72
+  },
+  {
+   "t": 73.46,
+   "kind": "gulp",
+   "gain_db": -14.0,
+   "duck": 0.72
+  },
+  {
+   "t": 73.9,
+   "kind": "sob",
+   "pitch": 180,
+   "gain_db": -16.0,
+   "duck": 0.3
+  },
+  {
+   "file": "out/sfx/peng1.wav",
+   "t": 74.02,
+   "gain_db": -8.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.3,
+   "pan": -0.2
+  },
+  {
+   "file": "out/sfx/bark_one.wav",
+   "t": 74.35,
+   "gain_db": -9.0,
+   "from": 0,
+   "fade_in": 0.01,
+   "fade_out": 0.05,
+   "duck": 0.2,
+   "pan": 0.2
+  },
+  {
+   "t": 74.7,
+   "kind": "whoosh",
+   "dur": 0.45,
+   "gain_db": -16.0,
+   "duck": 0.72
+  }
+ ]
+}

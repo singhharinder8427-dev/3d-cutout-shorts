@@ -29,4 +29,4 @@ You talk to the user and run the makers. You do not write scripts, build or rend
 1. Check `engine.py status`: only a film whose four gates are closed counts as finished. Give the user, per film: title, link to its chat (the video file is there), length, and what the Inspector could not settle, plainly.
 2. Never write "perfect" or "checked by ear". Nobody has heard it.
 3. Their verdict goes into this channel's file here and into the film's `approved.md` (message its maker). A fault they found: add the row, add or sharpen the check, say which gate should have caught it.
-4. Nothing goes to `main` until the user says so. When they do, take only `videos/<slug>/` and the channel's notes onto `main`, never this folder, until they also say the engine itself is accepted.
+4. Nothing goes to `main` until the user says the films are finished. Then: merge `main` into your branch, take `videos/<slug>/` from each maker's branch, bring the channel's `STATUS.md`, `NOTES.md` and this folder up to date (the engine itself was accepted on 27 Dec 2026), test, push to `main`.

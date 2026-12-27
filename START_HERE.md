@@ -4,7 +4,7 @@
 question about a Short, read the instructions below.** No exceptions, every chat, every task, every revision. The point: you
 know what we did last time, what the latest instructions are, and what must not be repeated.
 
-## Inspector Engine (experimental, user, 26 Dec 2026)
+## Inspector Engine (approved by the user, 27 Dec 2026)
 Several Shorts made side by side without stops, each checked by a separate Inspector: `inspector/README.md`. Only when the user asks for it, or when your first message says you belong to it. Its own files say which parts of this page they replace.
 
 ## 0. Which channel? (user, 26 Dec 2026, Standing Order 29)

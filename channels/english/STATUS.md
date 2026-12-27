@@ -18,7 +18,22 @@ Each belongs to the chat that is making it. Do not open its folder, use its note
 
 **"The Elevator That Fell 75 Floors"** (`videos/elevator-fall/`, 23 Dec 2026): 51.8 s, 13 beats, final video rendered on the cloud; music and effects added on request (`audio.json`). **Verdict not given yet: ask.** See its `approved.md`.
 
-## The last Short
+## The last Shorts: batch english-1, five films made side by side by the Inspector Engine
+All English, 27 Dec 2026, 1080x1920, music and sound effects, cold colours (rule E8), voices recorded by the user. **The user's verdict (27 Dec 2026): "All five videos are finished ... Everything is perfect." FINISHED: change nothing.** Nothing was singled out, so do not read more into it.
+Film files are in each film's chat; title and description in each folder's `publish.md`, open small points in `inspection/final.json`. Numbers of the batch: `inspector/MEASURED.md`.
+| Film | Folder | Length | Place |
+|---|---|---|---|
+| The Town That Stole the Sun | `videos/stolen-sun/` | 75.3 s | Rjukan, Norway: a blue valley, mirrors, a cable car |
+| Why Penguins Hired a Chicken Farmer's Dog | `videos/penguin-guard/` | 75.2 s | Middle Island, Australia: dusk shore, foxes, white dogs |
+| Why Ski Towns Bury Their Snow in Sawdust | `videos/sawdust-snow/` | 74.5 s | a high summer valley with two snow piles and a river |
+| The Street That Rose While Everyone Shopped | `videos/rising-street/` | 76.3 s | Chicago, 1860: mud, 6,000 screws, a boot seller |
+| Why Scientists Zap Mushrooms With Lightning | `videos/lightning-mushrooms/` | 72.1 s | a Japanese forest at night, a lightning machine |
+
+- **Still to come from the user:** YouTube numbers, to see whether cold colours and thumbnails bring more views.
+- **What is still soft:** the sound was checked with numbers and speech recognition; the user has not said anything about it by itself.
+- Two earlier films of the same engine, Buried underwear and Duck army, are on their own branches (`inspector/trial-1/...`), not on `main`.
+
+## The Short before it
 **"Why Elephants Won't Cross This Fence"** (`videos/elephant-fence/`, 26 Dec 2026, English, 73 s, 18 beats, 84 sound effects, no music; topic and title from the user, who asked for very realistic elephants). One camera along two Kenyan farms: hives on a wire, a steel fence that folds, the bees, sunrise and honey.
 Film: `final/why-elephants-wont-cross-this-fence.mp4`; title and description: `publish.md`. Rendered on the cloud without motion blur.
 - **The user's verdict (26 Dec 2026):** "Perfect", on the full version with sound effects. **FINISHED: change nothing.** Before that they stopped the first draft: "too much jitter and shakes moreover abnormal blurs".

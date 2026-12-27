@@ -1,0 +1,62 @@
+{
+ "history": [
+  [
+   "2026-12-27 06:46 UTC",
+   "script",
+   "researched and written, going to the gate"
+  ],
+  [
+   "2026-12-27 06:49 UTC",
+   "waiting_voice",
+   "script gate passed in round 2"
+  ],
+  [
+   "2026-12-27 07:06 UTC",
+   "voice",
+   "take received"
+  ],
+  [
+   "2026-12-27 07:14 UTC",
+   "storyboard",
+   "v1, route tested in numbers"
+  ],
+  [
+   "2026-12-27 07:32 UTC",
+   "stuck",
+   "plan gate: 3 rounds used, last one had 1 serious fault (the girl could not reach her number). Repaired and measured, not inspected. Needs a go-ahead for a 4th plan check."
+  ],
+  [
+   "2026-12-27 07:41 UTC",
+   "storyboard",
+   "user allowed a 4th plan inspection"
+  ],
+  [
+   "2026-12-27 07:44 UTC",
+   "build",
+   "plan gate passed in round 4 (extra round allowed by the user)"
+  ],
+  [
+   "2026-12-27 08:25 UTC",
+   "draft",
+   "one-go check passes; picture gate next"
+  ],
+  [
+   "2026-12-27 08:56 UTC",
+   "render",
+   "picture gate open; small points repaired; numbers, then the one full render"
+  ],
+  [
+   "2026-12-27 09:34 UTC",
+   "sound",
+   "film and sound ready; final gate next"
+  ],
+  [
+   "2026-12-27 09:42 UTC",
+   "done",
+   "75 s, 65 MB; final gate passed, 9 small points open"
+  ]
+ ],
+ "stage": "done",
+ "note": "75 s, 65 MB; final gate passed, 9 small points open",
+ "time": "2026-12-27 09:42 UTC"
+}

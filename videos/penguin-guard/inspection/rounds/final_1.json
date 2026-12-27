@@ -1,0 +1,136 @@
+{
+ "gate": "final",
+ "round": 1,
+ "passed": true,
+ "time": "2026-12-27 09:42 UTC",
+ "subject": "out/film/why-penguins-hired-a-chicken-farmers-dog.mp4",
+ "subject_sha": "6eb7b5e0778fecf5503cdb2a97259c4cc6bbf97f8d5723181b602c5d20c1c8c8",
+ "sources": "2b9ba928d0d25053918be44dadbeb0fdbf2fc67cb314b8861ef819ae3187bc18",
+ "items": {
+  "F1": [
+   "pass",
+   "Report's sha256 matches this file: no FAIL. Every LOOK opened: 15.70, 18.40, 23.23, 25.27, 27.00, 28.27, 51.93, 59.00, 61.83, 65.00, 74.53 are things entering or leaving in a fast pan; 39.63 the camera leaving the bark; 62.27 one lamp flicker; 70.17 the trapper's face changing. Soft frames are calm sea or sky. The 0.55 s pause at 39.3 holds the bark."
+  ],
+  "F2": [
+   "pass",
+   "All motion sheets and full-size frames: farmer 0.0, penguins 3.7-4.7, dog 37.8 and 47.1, fox 40.6, storm 65.4, trapper 73.1-74.0. No flicker, no ground or water cutting through bodies, sign FOX TRAP clean at 70.0. Small texture faults are under also."
+  ],
+  "F3": [
+   "pass",
+   "Caption against recognised speech in the film at 9.3 'a bucket', 38.9 'barks', 57.2 '2006', 66.1 'the dogs', 70.2 'catches', 72.1 'drops him', 73.5 'sardine': same words, on the word. 68.5 'the trapper?' as in the script."
+  ],
+  "F4": [
+   "pass",
+   "By numbers, not by ear: four named hero sounds peak -6.2 to -8.0 dB against the voice (limit -10). The storm starts at 64.28 and its breaker at 64.51, before the farmer and dogs come in at about 65.2; the wind is its own cue at 64.78. The bark is alone in the 39.3 gap."
+  ],
+  "F5": [
+   "pass",
+   "small.en on the film and on vo.wav: 239 words each, one differs: 'Here' (27.16) is heard as 'yeah' in the mix."
+  ],
+  "F6": [
+   "pass",
+   "Cue times against frames: bucket clang 9.08, bucket on the foot in the 9.10 frame, before the word at 9.28; sardine lands 25.96; bark 39.26 with the open mouth at 39.33; fish on sand 40.44; gate 70.92 in the gap after 'someone'."
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264, 65 MB. Video 6.7 Mbit/s, a little under the 8 to 10 named, frames are clean."
+  ],
+  "F8": [
+   "pass",
+   "Title, description, pinned comment, sound credits, sources and thumbnail second are all in publish.md."
+  ],
+  "F9": [
+   "pass",
+   "Trapper looks surprised at 8.33 before the bucket falls at 8.9; film is 75.2 s; the description says the danger is not over; cold colours."
+  ],
+  "EN-F1": [
+   "pass",
+   "By numbers: score-style music with a tension line, voice 13.7 dB over the bed, hero peaks 6.2 to 8.0 dB under the voice. 127 cues, more than the usual 70 to 90, yet every word but one is recognised."
+  ],
+  "EN-F3": [
+   "pass",
+   "cool.py passes on film (balance -16.9, 1% orange-brown) and thumbnail (-32.1). Thumbnail is the 43.4 s frame, named in publish.md; at 120 px wide the white dog and the penguin still read."
+  ],
+  "EN-F2": [
+   "pass",
+   "True part, invented part, sources, 'Voice: AI generated', 7 hashtags, one question ('Would your dog take this job?')."
+  ],
+  "P2": [
+   "pass",
+   "Shake 0.86 px a frame while slow (max 1.3), no trembling second. Bark push 38.7-39.6 and penguin walk 43-45.5 move evenly from frame to frame."
+  ],
+  "P3": [
+   "pass",
+   "Faces sharp at 0.0, 13.3, 40.6, 57.9, 73.1; no focus jump, no smear on people in the pans at 14.3 and 15.6. Only the foam at 57.7-58.0 is soft (under also)."
+  ],
+  "P4": [
+   "pass",
+   "All 19 joins opened, before and after: nothing appears or goes. 45.67 night to dusk and 61.37 day to night fade over many frames."
+  ],
+  "P9": [
+   "pass",
+   "Thin arm, black hand, fingers, joined at the shoulder: farmer 0.0, whistle 15.2, trapper 24.7 and 71.1, child 57.9, leash hands 65.4. The hand stays in front of the fish at 24.9."
+  ],
+  "P10": [
+   "fail",
+   "55.87-56.0 s and 56.47-56.63 s: the child's stick crosses from one hand to the other through her body with no hand on it, and from 56.0 to 56.45 it stands upright just under an open hand. The maker's answer says it is in her hands all the time; the frames show it is not."
+  ],
+  "P13": [
+   "pass",
+   "Farmer eager 0.0, calm 14.7; trapper smug 1.0, pain 9.3, mocking 13.3, shock 70.3, crying 73.7; mayor cheering 52.7, alarmed 65.4; child happy 57.9; burglar shocked 63.3. Two part-covered moments are under also."
+  ],
+  "P16": [
+   "pass",
+   "Cage at 23.3 and 27.0, grass at 64.9, ute and rocks pass beside the lens; qa clearance is at least 0.42 m in every beat. Nothing fills the lens."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P10",
+   "at": 55.9,
+   "what": "The child's stick slides from hand to hand through her body with no hand on it (55.87-56.0, back at 56.47-56.63) and stands by itself under an open hand between. She is small in the picture and the eye is on the shell and the number, so it is a quick prop slip.",
+   "weight": "small"
+  },
+  {
+   "at": 54.0,
+   "what": "On 'in pairs' (53.9-54.5) the near dog turns her head away from the lens: one dog face over two bodies, on the very word for two. Her purple collar is half buried in fur and looks like a loose tube.",
+   "weight": "small"
+  },
+  {
+   "at": 57.55,
+   "what": "The finished 2006 is clear of the stick for only about 0.1 s before the wave covers it; the caption carries the year.",
+   "weight": "small"
+  },
+  {
+   "at": 57.8,
+   "what": "The foam covering half the picture is soft and blotchy at full size, plainer than the rest of the film (about 0.4 s).",
+   "weight": "small"
+  },
+  {
+   "at": 8.8,
+   "what": "His hand jumps off the bucket in one frame and the bucket hangs in the air for about 0.1 s before it falls.",
+   "weight": "small"
+  },
+  {
+   "at": 73.3,
+   "what": "The trapper's right cheek and hat edge go behind the cage post for about 0.6 s in the last joke; eyes, fish and mouth stay clear.",
+   "weight": "small"
+  },
+  {
+   "at": 65.7,
+   "what": "The farmer's head covers half the mayor's face for about 0.5 s.",
+   "weight": "small"
+  },
+  {
+   "at": 4.6,
+   "what": "Regular thin grey lines run across the white penguin bellies close up; at speed they pass for feathers.",
+   "weight": "small"
+  },
+  {
+   "at": 38.0,
+   "what": "Standing in the moonlight, the dog's neck is long and thick, a little like an alpaca; the bark makes her a dog again.",
+   "weight": "small"
+  }
+ ],
+ "summary": "No serious fault: the story reads, the camera is lively without trembling, nothing pops at the joins, and the opening, bark and last joke work. Nine small things are listed, the clearest being the child's stick moving without a hand at 55.9 s and the second dog's hidden face on 'in pairs'. Sound was judged only by numbers and speech recognition; nobody has listened to it here."
+}

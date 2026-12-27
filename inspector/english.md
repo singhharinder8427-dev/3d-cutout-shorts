@@ -49,6 +49,7 @@ Not read, because other chats were still making them: Avalanche cannon, Chicken 
 | Elephant fence | First draft: "not good, too much jitter and shakes, abnormal blurs". Board: legs "odd and crossed". Skin "too much of brown". Final: "Perfect" | The user stopped it although every test had passed | P2 P3 P8 EN-P1 |
 | Buried underwear (27 Dec, first film of this engine) | "Daang mindblowing details in one frame", "but one thing the camera is too slow" | **User: camera too slow.** The gates only had upper limits, so all inspectors praised it as "calm". Found: soil through the clean cloth in the hook, seen only at the final gate | EN-B3 EN-P4 |
 | Duck army (27 Dec) | "Better than this farmer film", camera "good" and "smooth" "but not fast enough", "we don't need to change anything, it looks good" | **User: camera still not fast enough.** The user accepted it with two faults the Inspector called serious: a cap flying without a hand (25.6 s), a newspaper gone in one frame (12.2 s) | EN-P4, limits raised |
+| Stolen sun, Penguin guard, Sawdust snow, Rising street, Lightning mushrooms (27 Dec, one batch) | "All five videos are finished", "Everything is perfect". About two small points in Rising street: "Leave Chicago as it is" | Accepted with 5 to 11 small points each (stiff ropes, a blank paper, a mop held by nobody for two frames): `small` was the right weight for these | E8 kept |
 
 **Keep, because the user praised it again and again:** details (9 films), camera movement (6), colours and land (2), acting and expressions (1), storyboard (1).
 
@@ -57,5 +58,5 @@ Ghost army: Rhine camp, inflatable tank · Cow eyes: savanna valley, sunglasses 
 Turning office: 1930 street corner, coffee mug · Ice trucker: frozen lake road · Fake toll booth: highway booth · Frozen fruit: two strawberry farms, jugs · Pisa: Italian square, postcards, gelato · Clasped graves: Dutch cemetery, 1842 town · Storm fall: jet, thunderhead, pine wood ·
 Airship rope: airfield 1932 · Sea hand: sunken tug, quay · Elevator fall: skyscraper shaft 1945 · Cherry: two cherry orchards above a lake, hair dryer · Cow magnets: autumn farm, county fair, fridge magnets · Fish plane: mountain lake, mule, toy parachute · Elephant fence: two Kenyan farms, steel fence salesman.
 Buried underwear: two small farms on a cut bank, Swiss village, crow, sock, landlady · Duck army: Cape vineyard, duck cap, orange sauce.
-Batch english-1, all five finished 27 Dec 2026, user verdicts still to come (Chicago: "Leave Chicago as it is", said about two small points only): Rjukan sun mirrors, Middle Island penguins and dog, Davos snow under sawdust, Chicago street raised 1860, Japanese lightning mushrooms.
+Batch english-1, all five finished 27 Dec 2026, user: "Everything is perfect": Rjukan sun mirrors, Middle Island penguins and dog, Davos snow under sawdust, Chicago street raised 1860, Japanese lightning mushrooms.
 In work elsewhere: ski-town cannons, chickens with glasses.

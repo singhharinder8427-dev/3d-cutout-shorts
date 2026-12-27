@@ -261,7 +261,8 @@ Offer the open part of a series, a new Hindi Short or a new English Short (`STAR
 - **Finishing:** when the user calls the video finished, merge the latest `main` into your branch, check shared kit changes, then push to `main`: the video's folder, the kept rules, the feedback in `NOTES.md`, and in `STATUS.md` the line moved from the list to the finished films.
 - **A chat that is not making a video** (rules, branding, results) pushes its change to `main` directly and leaves every running video alone.
 
-## 31. The Inspector Engine (user, 26 Dec 2026). Experimental: not on `main`
+## 31. The Inspector Engine (user, 26 Dec 2026). Approved and on `main` since 27 Dec 2026
+Approved in the user's words: "All five videos are finished, push them to main And also approve this inspector engine. Everything is perfect." Two trial films and five English films came before that.
 "I think build a fully automatic system, don't push it to main yet, make a separate branch out of it ... if it get success then we will merge it into main and we will add this at the top level of our main engine that we will call the Inspector engine." And: "check every video that we have made so far, separate for English videos and separate for Hindi videos, based on the QAs, based on the instructions on every video that I fed you."
 - **Only for films started by it** (`inspector/PARENT.md`): the user picks the topics and records the voices. Consent to render (§1), the storyboard and board stops, "cloud or PC?" (§7, always cloud) and sound (§11, always) count as answered. The claim on `main` in §30 is not made.
 - **In place of the user's stops:** four gates, each judged by an Inspector that did not make the film. No gate, no next step.

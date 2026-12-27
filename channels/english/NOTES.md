@@ -134,3 +134,8 @@ Only for English videos. Never apply these to a Hindi one. Moved here from `DIRE
 - **On the first draft:** "it is not good too much jitter and shakes moreover abnormal blurs fix this first". Causes and fixes in `videos/elephant-fence/BUILD.md`: shakes added on purpose, about 130 small camera moves, focus that jumped, people vibrating faster than 30 frames a second can show, ground that flashed for single frames. Every older check had passed.
 - **On the picture board:** elephant legs "looking odd and crossed". On the voice: pauses like the Frozen fruit Short (about 0.2 s).
 - **Rules from this video: none** (user, 27 Dec 2026: "Keep none", asked about calm camera, everything in focus, realistic animals, 0.2 s pauses, no motion blur). These are notes about this film only; do not apply them as rules.
+
+## Batch english-1: five films by the Inspector Engine (user, 27 Dec 2026). Finished
+- **The user:** "All five videos are finished, push them to main And also approve this inspector engine. Everything is perfect." No changes asked for and no film singled out.
+- **Asked for at the start:** cold colours instead of orange, thumbnails too (now E8); never an idea twice (now E9).
+- **On the way:** one extra plan inspection was allowed for the two films that had used three ("Only the two paused"); two small faults in the Chicago film were left on purpose ("Leave Chicago as it is").

@@ -1,0 +1,78 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": true,
+ "time": "2026-12-27 06:48 UTC",
+ "subject": "script.txt",
+ "subject_sha": "dc7c07bb40b20cb6c930818d92f06e5d4d51622c2fdecce87bef5583f7a35b10",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Opened S1 (abstract page and full PDF), S2, S3, S4. Line 13: S1 has 74% of volume, Davos, 2015; S3 'around three-quarters'. Line 14: S1 'absorbs the solar energy during the day... at night emitted', about two-thirds, so 'most' holds; S2 agrees. Lines 7, 11, 12: S3 a fifth left under fleece, S4 almost all melted. Line 1 April: S4. October: S2. Line 4 (blowing it on) rests on one photo, but it is staging."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 13 pass, 0 warn, 0 fail, 245 words, about 70 s."
+  ],
+  "S3": [
+   "pass",
+   "All 16 lines have a picture: buried pile, sled boy spitting wood, blanket and swim ring, stream, torn hole, night shovelling, mud against white wall. Line 5 can be teams arriving on skis, line 14 sun and night heat, line 15 the snowman in a coat."
+  ],
+  "S4": [
+   "pass",
+   "Read line by line: keeper, boy, ski boss are each brought in before or as they act, and stakes, rival test, trouble, repair and reveal follow. One loose join at line 6 (his pile was never mentioned), listed under also."
+  ],
+  "S5": [
+   "fail",
+   "Searched all scripts. Lines 6 and 16 reuse the running gag of dutch-waterline: there the general calls the water a puddle, offers a toy boat ('Nice puddle, Dutchman! Want a boat for your lake?') and ends stuck in it, boat in hand. Hamster cage and spitting wood are new."
+  ],
+  "S6": [
+   "pass",
+   "Nobody is named; keeper, boy and boss are invented roles, only Davos is named, in line 13, without a quote. No deaths."
+  ],
+  "S7": [
+   "pass",
+   "Line 16 'last winter's snow' and the teams skiing answer line 1 'to ski on it in October'; no subscribe."
+  ],
+  "EN-S1": [
+   "pass",
+   "Practice and numbers are real; sources.md names keeper, boss, boy, swim ring, storm, repair and quotes as invented staging, ready for the description."
+  ],
+  "EN-S2": [
+   "pass",
+   "245 words, 5 over the 225-240 target, about 70 s estimated; inside the accepted 76 s and not short."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: odd act (burying the snow pile in sawdust), then 'not to hide it, but to ski on it in October'."
+  ],
+  "EN-S4": [
+   "pass",
+   "Quoted mockery line 3, calm hero line 4, You see stakes line 5, swim ring lines 6 and 16, both hills tested lines 7-12, You see with 74% line 13, It's like line 15, gag in the last line."
+  ],
+  "EN-S5": [
+   "pass",
+   "'Why Ski Towns Bury Their Snow in Sawdust': Why shape, 8 plain words, the reason is not given away."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S5",
+   "at": 0,
+   "what": "Lines 6 and 16: the 'puddle' taunt with a water toy, and the mocker ending in the water with it, is the same joke as dutch-waterline (toy boat, 'Nice puddle'). Changing the word puddle in the quote or the prop would separate them.",
+   "weight": "small"
+  },
+  {
+   "at": 0,
+   "what": "Line 6: 'his pile' appears from nowhere; nothing has said the ski boss also saved snow or wants the teams. 'his own snow pile' would do it.",
+   "weight": "small"
+  },
+  {
+   "at": 0,
+   "what": "Line 9: 'meltwater pours out' through a hole during a storm is stronger than physics or the sources suggest (S1: without rain the pile melts more). It is invented staging; draw wind tearing the layer and a trickle, not rain melting the hill.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The facts hold against four opened sources, all house beats are there and the story follows line by line. Three small notes: the puddle and water-toy gag echoes Dutch waterline, his pile is not introduced, and the August meltwater is overstated."
+}

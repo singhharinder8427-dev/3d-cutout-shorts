@@ -1,0 +1,127 @@
+{
+ "gate": "plan",
+ "round": 4,
+ "passed": true,
+ "time": "2026-12-27 07:43 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "49a4b71dbbbe4dd812ac19f01ac920175b292576f0e25fac3eca11419f960812",
+ "sources": "2a674a873e09a570e60c4a12fea8586f8f87999561cb9142599fce72dd57fe93",
+ "items": {
+  "T1": [
+   "pass",
+   "Speech recognition of vo.wav (words.json, 239 words) has every word of script.txt, last word 'sardine' ends 73.52 s"
+  ],
+  "T2": [
+   "pass",
+   "Take and script agree word for word; the line left out of the film (four weeks) is out of script.txt too"
+  ],
+  "T3": [
+   "pass",
+   "cut_take.py only removes pieces, no tempo filter: 86.0 s to 73.8 s by one line and 35 pauses"
+  ],
+  "T4": [
+   "fail",
+   "tighten_cuts.json still has the six cuts of 0.040 to 0.090 s (20.38, 22.31, 31.83, 36.26, 47.63, 74.30 in the take); unchanged, small as before"
+  ],
+  "T5": [
+   "pass",
+   "Last line 67.96 to 73.52 s: 17 words in 5.6 s with gaps kept at 68.52, 70.58 and 70.96, not faster than the rest"
+  ],
+  "B1": [
+   "pass",
+   "Followed the route from ute to ute: one shore, every arrow crosses real sand, bar or water; loop gap 0.000; no cuts or fades"
+  ],
+  "B2": [
+   "pass",
+   "0.0 to 0.5 s: farmer's head at 72 to 93% of the width, his arm already out; dog in mid leap, lands 0.36; hens behind"
+  ],
+  "B3": [
+   "pass",
+   "Test stills: 40.4 the fox's whole head and the ground under her jaw are clear of the edge (nose 28-35% of the width 40.2-40.5); 41.0 she spins in the middle; 18.9 and 19.3 fox walks over the bar at 64-70% as the board now says; 47.0 dog stands looking over the water, 47.7 the leap begins"
+  ],
+  "B4": [
+   "pass",
+   "Read all 18 beats: trapper, farmer, mayor, burglar, dogs, foxes and penguins each have a feeling and its cause"
+  ],
+  "B5": [
+   "pass",
+   "Tidal island, dune cottage and this cast are not in the already-used list; the nearest is Fake toll booth's boss (fedora, thin mustache)"
+  ],
+  "B6": [
+   "pass",
+   "Tussock, 13 burrows, ute with crates, steel cage, trapper's box, cottage with a lane: every place is furnished"
+  ],
+  "B7": [
+   "pass",
+   "72.09 to 72.37: cage 1.62 m, sill 0.74, mouth 1.45, nose about 1.15: 0.3 m in 0.25 s is a true fall; hatch, gate side and his crouch are written down"
+  ],
+  "B8": [
+   "pass",
+   "Measured vo.wav: silence 39.31 to 39.86 s (0.55 s, -62 dB) for the bark; gate at 70.93 in the dip 70.94 to 71.17 after 'someone' (-30 to -46 dB)"
+  ],
+  "B9": [
+   "pass",
+   "2.8 height turns per 10 s against a limit of 3: close, but people scenes hold 1.40 to 1.44 m and the night stays low"
+  ],
+  "B10": [
+   "pass",
+   "Ran both: route_check.mjs 'no problems found', paw_check largest slip 0.001 m; new rows cover crossing fox, bolting fox, girl and number to 58.7, dog home, the pair, third dog. The third dog's row tests a point that is not her head (small)"
+  ],
+  "B12": [
+   "pass",
+   "Computed from map.js and draw.js: the girl at (2.13, 1.78) is 0.47 m from the shell's place and 0.79/0.65/0.55/0.48 m from the farthest point of each digit, inside arm plus 0.45 m stick. Test stills 56.3, 57.2, 58.3: she is right (east) of the map, the number lies in front of her, face at 60-64% of the width, nothing covers face or digits"
+  ],
+  "B11": [
+   "pass",
+   "57.1 to 58.75: 2006 is whole at 57.12, foam 57.5 to 58.1, 2016 lies at 50% of the width until 58.5 and leaves after 58.75, just as 'ten years' is said"
+  ],
+  "EN-T1": [
+   "pass",
+   "Measured silences in vo.wav at -38 dB: longest 0.17 s; largest gap between words 0.54 s at 6.4 s with sounding tail"
+  ],
+  "EN-B1": [
+   "pass",
+   "Light table, beats 14-15: pink pigface, white daisies, violet sea-lavender on island and dune all film long"
+  ],
+  "EN-B4": [
+   "pass",
+   "Colour table covers beats 1 to 18, base steel blue, teal, silver, indigo; warm things named (scarf, lamp, chain, bucket, combs, fox)"
+  ],
+  "EN-B5": [
+   "pass",
+   "Planned at 43.9 s: big white dog in moonlight, tiny penguins under her nose, white on blue"
+  ],
+  "EN-B2": [
+   "pass",
+   "No mascot or channel character anywhere in cast, beats or thumbnail"
+  ],
+  "EN-B3": [
+   "pass",
+   "Pace measured 3.02 m/s, 14.6 deg/s, 30 moves a minute, against Frozen fruit's 3.3, 12.1, 37; the comparison is a paragraph, not beat by beat"
+  ]
+ },
+ "faults": [
+  {
+   "id": "T4",
+   "at": 22.31,
+   "what": "Six cuts under 0.1 s are still in the voice (unchanged; judged by the cut list, not heard).",
+   "weight": "small"
+  },
+  {
+   "at": 56.4,
+   "what": "New with the repair: the west end of Australia runs out of the picture on the left (drawing's west tip at -3 to -6% of the width from 56.4 to 58.5, stills 57.2 and 58.3), just after the word 'Australia'; the board says the drawing is in the picture the whole time. The complete outline is seen until 56.3. Aim about 0.12 m further left or stand 0.3 m further back; route_check tests only the drawing's centre, test its west tip too.",
+   "weight": "small"
+  },
+  {
+   "at": 73.4,
+   "what": "The third dog's head is now in the frame (72-95% of the width) and clear of the trapper's face, but she is seen straight from behind (yaw 3.0) and her back and rump fill the lower right of the picture from 72.5 to 74.2. The board says half turned away, looking up at him: her face will not be seen, and the penguin beside her paws is likely hidden behind her. Turn her about 40 degrees towards him and put the penguin on her left, in the gap between the two dogs.",
+   "weight": "small"
+  },
+  {
+   "at": 56.3,
+   "what": "The shell is in her left hand, but facing us with the drawing on her right-hand side she must reach across her body, past the stick arm, to set it down. Reachable (0.47 m), but it needs its own pose so that the arms do not cross oddly.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The last serious fault is gone: the girl reaches shell and number, and the fox's jaw, the walk on 'cross', the start of the run and the third dog's head are repaired too; four small things are left, two of them new from the repair. Judged by route and paw numbers and twelve test-stage stills with a stand-in girl and dogs not yet rearing or acting; sound not heard."
+}

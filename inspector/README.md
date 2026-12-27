@@ -1,7 +1,7 @@
-# The Inspector Engine (experimental)
+# The Inspector Engine
 
 Sits on top of the Shorts engine. The user picks topics and records voices; everything between is made, checked and corrected without them.
-**Status: experimental, on the branch `experimental/inspector-engine` only.** It goes to `main` when the user says it has worked (26 Dec 2026: "if it get success then we will merge it into main").
+**Status: approved by the user on 27 Dec 2026** ("All five videos are finished, push them to main And also approve this inspector engine. Everything is perfect.") and on `main`. Built on 26 Dec 2026 on the branch `experimental/inspector-engine`, which is no longer needed for new films.
 
 ```
 YOU            pick topics ───────────── record voices ─────────────────────────────────── watch the finished films
@@ -25,7 +25,7 @@ INSPECTOR      a fresh pair of eyes at every [gate]: did not make the film, know
 | `MEASURED.md` | the numbers of every finished film |
 
 ## How to use it
-Start a chat on the branch `experimental/inspector-engine` and say, for example: **"Inspector Engine: 5 English ideas."**
+Start any new chat on this repository and say, for example: **"Inspector Engine: 5 English ideas."**
 
 ## When it learns
 When the user says anything about a finished film, the parent writes it into that channel's file (the table and, if it is new, a check) in the same turn. A fault the user finds is a fault the Inspector missed: it gets a check, and a number if one can be measured.

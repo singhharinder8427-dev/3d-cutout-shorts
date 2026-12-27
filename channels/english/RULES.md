@@ -43,7 +43,7 @@ Unused ideas for both are in `NOTES.md` in this folder.
 - **Warm is an accent, small and earned:** one lamp, one coat, the payoff. Never the whole frame, never an orange dusk or a golden field as the film's look. Light may change through the story inside the cold family (steel dawn, clear noon, blue evening, moon).
 - **Skin stays light and natural (E3):** do not paint faces blue.
 - **The kit itself leans orange:** cream key on people, orange edge light, brown ground bounce. Change them for the film at the top of its `scene.js`, never in `kit/`: `LIT.card.rim`, `LIT.card.cream`, `LIT.interiorCard.key`, `LIT.daylight.hemiGround`, the `sun` colour of `addDaylight`, and `LIT.grades.<grade>.mul` (night uses 0.95, 0.98, 1.06). Starting points, to be judged by eye and by the meter.
-- **Measure:** `/home/user/venv/bin/python inspector/cool.py <film, picture or folder>`: balance at most 0, orange-brown at most 30%, blue at least as much as orange-brown. The limits are ours until the user judges the first films.
+- **Measure:** `/home/user/venv/bin/python inspector/cool.py <film, picture or folder>`: balance at most 0, orange-brown at most 30%, blue at least as much as orange-brown. First judged on batch english-1 (27 Dec 2026, balance -11 to -28): "Everything is perfect". Whether cold really brings more views is still to be seen in YouTube's numbers.
 - **Thumbnail:** every film delivers `thumbnail.png`, a full-size frame of the film itself that is clearly cold, with one big readable subject, and `publish.md` names its second (a Short's cover is picked from its frames).
 
 ## E9. Never offer or make an idea twice (user, 27 Dec 2026)

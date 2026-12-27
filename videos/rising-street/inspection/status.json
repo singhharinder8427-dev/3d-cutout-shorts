@@ -1,0 +1,52 @@
+{
+ "history": [
+  [
+   "2026-12-27 06:49 UTC",
+   "script",
+   "script written, going to the script gate"
+  ],
+  [
+   "2026-12-27 06:52 UTC",
+   "waiting_voice",
+   "script passed the gate in round 2, waiting for the voice take"
+  ],
+  [
+   "2026-12-27 07:06 UTC",
+   "voice",
+   "take received, timing the words"
+  ],
+  [
+   "2026-12-27 07:11 UTC",
+   "storyboard",
+   "take trimmed to 75.0 s without speed-up; the cake line is left out for length"
+  ],
+  [
+   "2026-12-27 07:26 UTC",
+   "build",
+   "plan gate passed in round 2; building"
+  ],
+  [
+   "2026-12-27 08:18 UTC",
+   "build",
+   "whole film checked in one go, all numbers pass, every LOOK repaired or answered; picture gate next"
+  ],
+  [
+   "2026-12-27 09:11 UTC",
+   "render",
+   "picture gate passed in round 3; full-size render running"
+  ],
+  [
+   "2026-12-27 09:51 UTC",
+   "sound",
+   "music and 95 effects mixed, all sound numbers pass; two parts rendered again; final gate next"
+  ],
+  [
+   "2026-12-27 09:58 UTC",
+   "done",
+   "76.3 s, 85 MB, final gate passed in round 1, 8 small points open"
+  ]
+ ],
+ "stage": "done",
+ "note": "76.3 s, 85 MB, final gate passed in round 1, 8 small points open",
+ "time": "2026-12-27 09:58 UTC"
+}

@@ -1,0 +1,160 @@
+{
+ "gate": "picture",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 09:47 UTC",
+ "subject": "scene.js",
+ "subject_sha": "2ed79e99a06ba6ce4de41cf491d0f8ba6e887cdcff329c63a57393ead0d2dea5",
+ "sources": "843071dbb29b7af1be3a2af020e246a274cd238a7fd778cb87593227007c0282",
+ "items": {
+  "P1": [
+   "pass",
+   "report.md: all 17 beats, camera and pace pass the numbers. Not re-run by me (I read the report). The picture faults below all got past these numbers."
+  ],
+  "P2": [
+   "pass",
+   "camera numbers inside limits (height changes 2.4/10 s, tremble 0.97 of max 1, no jolts); frames at 0-5, 14-16, 28.3-29.9, 57-61 s follow one path without bob. Tremble and stop-and-go (5.2 of 5.5) are close to the limit."
+  ],
+  "P3": [
+   "pass",
+   "faces sharp at 7.8, 12.0, 26.5, 39.1, 53.9, 57.1, 72.1 s; softness only in the mirror reflections."
+  ],
+  "P4": [
+   "pass",
+   "39.63 to 40.60 s: each passenger is seen in the air between the steps and the cabin (39.80, 39.83, 39.87, 39.90, 39.97, 40.00, 40.05 s) and comes down on the bench; no one-frame jump. The captain leaps in from 40.10 to 40.50 s and no longer rises through the floor. The report lists no pops. New small fault: two heads cut the roof on the way in."
+  ],
+  "P5": [
+   "pass",
+   "48.4-52.0 s the gold patch grows and glides over slope, roofs and crowd; 34.3-35.2 s overcast fades in; no jump at the joins."
+  ],
+  "P6": [
+   "pass",
+   "69.20 to 70.35 s: grandmother, boy and bowler man stay on the rungs, the bowler man's feet clear of the snow in every frame; the captain walks off with steps (69.5, 69.7, 69.9, 70.1 s)."
+  ],
+  "P7": [
+   "pass",
+   "38.90 to 40.00 s: grandmother, boy and bowler man show only the backs of their heads as they run in; the captain too from 39.80 to 40.43 s. Faces turn to us only inside the cabin."
+  ],
+  "P8": [
+   "na",
+   "no animals in the film"
+  ],
+  "P9": [
+   "pass",
+   "0.10 to 1.70 s, enlarged at 0.30 and 1.60 s: both helpers' arms reach the rope and the fists sit on it; hands open only when they let go at 1.73 s."
+  ],
+  "P10": [
+   "pass",
+   "0.10 to 1.70 s: a taut rope runs from the mirror's top edge through each helper's fists while the mirror rises; it sags to the snow after the lock (1.93 to 2.20 s)."
+  ],
+  "P11": [
+   "pass",
+   "55.2 s, 56.6 s and 71.95-73.9 s: bodies on the seats, legs over the front edge. Weak: the captain's body ends below the seat's front bar and his legs are nearly straight (see also)."
+  ],
+  "P12": [
+   "pass",
+   "nobody lies or faints; 5.0 s the helper sits in the snow and 69.5 s the climbers from behind read well."
+  ],
+  "P13": [
+   "pass",
+   "captain laughing 7.8, puzzled 10.1, furious 12.0, smug 13.6; artist surprised 26.4; signers cross 29.9; riders terrified 42.6; crowd glad 53; captain amazed 72.1 s. Faces whole and evenly lit when they matter."
+  ],
+  "P14": [
+   "pass",
+   "shadows start at the feet and fall one way in each light: 2.5, 33.4, 53.9, 69.6 s; blue, not black."
+  ],
+  "P15": [
+   "pass",
+   "mirror clunk and powder 1.65-3.2 s; soup steam, frost, solid 7.8-10.2 s; cream on the nose from 26.5 s on; cloud splits and drifts off 45.2-46.1 s; two rays sink 63.2-63.7 s. First squirt leaves no trace (see also)."
+  ],
+  "P16": [
+   "pass",
+   "21.80 to 24.25 s: the cabin floor stays above the snow with its shadow below it at 23.70 to 23.85 s; all riders visible to the waist. The ride at 40.8 to 42.8 s on the changed cable is clean as well."
+  ],
+  "P17": [
+   "pass",
+   "TO THE SUN 7.3 s, months 19.8-20.8 s, SUN CREAM 50 26.5 s, NO TO THE MIRRORS 29.9-31.2 s, OPENING DAY 30 OCT 2013 58.0 s: spelled right and readable."
+  ],
+  "P18": [
+   "pass",
+   "behind the subjects at 12, 26.5, 53.9 and 73 s only houses, crowd and courts; empty chair at 71.1 s reads as the free chair."
+  ],
+  "P19": [
+   "pass",
+   "fastest turn 307 deg/s at 74.6 s; 28.4-29.0 and 57.1-57.7 s are quick but readable."
+  ],
+  "P20": [
+   "pass",
+   "no gold before 48.4 s; soup still steams at 8.1 s; courts are drawn at 67.3-68.4 s with the words."
+  ],
+  "P21": [
+   "pass",
+   "snow slope fills most of the frame at 14.4-14.6 s and 74.8 s, under 0.3 s each and with rock in it."
+  ],
+  "P22": [
+   "pass",
+   "textured snow and rock, snowy pines, icicles, planks, 300 people: 6.3, 33.4, 41.3, 61.1 s. The cloud is below that level (see also)."
+  ],
+  "P23": [
+   "pass",
+   "captain's mouth moves at 11.1-13.4 and 37.4-37.8 s and closes between words; the artist never speaks."
+  ],
+  "P24": [
+   "pass",
+   "36.00 to 36.70 s: the artist in his beret stands out of the cloud, mouth open, fanning with the blue cloth, a crying helper beside him. Tiny in the picture, but there. The ropes in beat 1 are there too."
+  ],
+  "P25": [
+   "pass",
+   "last word 73.88 s, picture still on the two white noses at 74.2 s, then up the slope; 75.30 s meets 0.00 s."
+  ],
+  "P26": [
+   "pass",
+   "cap badges are a plain anchor and a star; the only real emblem is the Norwegian flag, meant."
+  ],
+  "EN-P1": [
+   "pass",
+   "different light skins at 29.9, 53.9, 56.6 s; the teacher at 30.3 s is the darkest and still natural."
+  ],
+  "EN-P2": [
+   "pass",
+   "angry faces at 12.0, 30.3, 39.1 s have black eyes, no red."
+  ],
+  "EN-P4": [
+   "pass",
+   "pace.py run by me: travel 7.0, turning 35.1, 29.5 clear moves a minute, still 18%; no slow stretch."
+  ],
+  "EN-P5": [
+   "pass",
+   "cool.py run by me: -26.4, 81% blue, 0% warm. Warmest 64.93 s, the sunlit square: that is the stolen sun. First 3 s are ice blue."
+  ],
+  "EN-P3": [
+   "pass",
+   "report.md: all camera numbers inside the channel's limits."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P4",
+   "at": 40.0,
+   "what": "39.97-40.05 s the bowler man's hat and 40.37-40.43 s the captain's cap go through the cabin roof as they leap in: the cap is cut with a square notch at 40.40 s. About 0.1 s each, far from the lens. A lower arc would clear it.",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 35.4,
+   "what": "35.37-35.80 s: the cloud is solid now, but faint darker discs still show in the middle of a few balls.",
+   "weight": "small"
+  },
+  {
+   "at": 2.0,
+   "what": "1.93-4.05 s: the slack ropes bend like stiff rods, with sharp corners on the snow, not like soft rope.",
+   "weight": "small"
+  },
+  {
+   "at": 43.45,
+   "what": "43.45-43.95 s: the captain now screams throughout, but the boy beside him is laughing in the same shot; he was screaming at 42.0 s. It can pass as a child enjoying it.",
+   "weight": "small"
+  }
+ ],
+ "summary": "All six serious faults are gone and the small ones are repaired or much reduced: sunscreen dab stays, captain keeps screaming, roll passes his ear, flag goes behind the coat, he hops and drops into the seat, rays read as light. The repairs left only small marks, chiefly two heads cutting the cabin roof for about 0.1 s. Judged from the nine repair sheets, the new LOOKs and about 80 extra half-size stills, not in motion and without judging sound."
+}

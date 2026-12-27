@@ -1,0 +1,71 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 06:49 UTC",
+ "subject": "script.txt",
+ "subject_sha": "e21f98abb40b79c152c164e61d57dfc56ffd5bac3c65465f857972152d68767c",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Only line 15 carries a new claim. Audubon confirms two more maremmas were trained after the first test and that prints returned once she left; Wikipedia confirms pairs and lists a city council page for the project. That the town itself sent them rests on S7 and S10 in sources.md, which I did not open."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 12 pass, 1 warn (length), 0 fail."
+  ],
+  "S3": [
+   "pass",
+   "Every line has a picture. Line 6 needs a sign or calendar for the four weeks; line 16 is the growing colony."
+  ],
+  "S4": [
+   "pass",
+   "Line 7 now baits the cage and says 'tosses the dog', so the fox's bait in line 9 and 'she' in line 13 are clear. Line 15, 'So the town sends more dogs', answers the four weeks. No new gap between lines."
+  ],
+  "S5": [
+   "pass",
+   "Gull, chips and 'What's next' are gone. Searched every videos/*/script.txt on all fetched branches: no other sardine, own-foot or 'sending the foxes a friend' joke. Pisa tower line 2 also has the mocker drop something (a tray of towers), but the object, the foot and the insult differ."
+  ],
+  "S6": [
+   "pass",
+   "No real person is named or quoted; the trapper is invented; the 2017 deaths are only implied in line 18."
+  ],
+  "S7": [
+   "pass",
+   "The last line answers the sardine insult of line 7 and ends on a dog on duty, which leads back to a dog being sent. No 'subscribe'."
+  ],
+  "EN-S1": [
+   "pass",
+   "The core is true and sources.md lists the invented parts: trapper, cage, sardine, chips and gull, quotes, single fox night, whistle. The description must carry that list."
+  ],
+  "EN-S2": [
+   "fail",
+   "248 words, about 71 s by script-check. Down from 256, still 8 over the 225-240 aim, inside the 76 s once accepted."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: the odd act (chicken dog sent to penguins), then 'not to chase them, but to save their lives'."
+  ],
+  "EN-S4": [
+   "pass",
+   "Quoted mockery (3), calm whistle (4), You see stakes (5), sardine gag (7, 9, 11, 19), cage against dog on one night (8-11), You see fact with numbers (16), It's like (17), gag last (19)."
+  ],
+  "EN-S5": [
+   "pass",
+   "'Why Penguins Hired a Chicken Farmer's Dog': Why shape, 7 plain words, does not say how it ends."
+  ]
+ },
+ "faults": [
+  {
+   "id": "EN-S2",
+   "what": "248 words, 8 over the 225-240 aim. Inside the length accepted before; trim only if the voice take runs long.",
+   "weight": "small"
+  },
+  {
+   "what": "Line 2: the dropped bucket has no stated cause now that the laugh is gone. The picture must show him seeing the dog first, then dropping it.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Both reused jokes are replaced by new ones, and the bait, the unclear 'her' and the open four-week deadline are fixed without breaking the lines around them. What is left is small: 8 words over the aim, and a bucket drop whose cause the picture must show."
+}

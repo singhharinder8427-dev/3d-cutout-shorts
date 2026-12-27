@@ -1,0 +1,154 @@
+{
+ "gate": "picture",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 08:42 UTC",
+ "subject": "scene.js",
+ "subject_sha": "8b60176c9b5df785ae860ffd6f7b692d9713855fafda9a0690c7f038ef19a7bc",
+ "sources": "d0621412b0aafa1da27cbecd09447d688f6ca7061482b7680276e374e8b41e1d",
+ "items": {
+  "P1": [
+   "pass",
+   "report.md: all 16 beats pass at full run and qa.mjs camera re-run on a copy passes every line. The picture faults below pass those numbers"
+  ],
+  "P2": [
+   "pass",
+   "Looked at all 2163 frames in number and 360 in pictures: no bob or tremble; hardest jolt 112 (limit 420), tremble 0.29 deg"
+  ],
+  "P3": [
+   "pass",
+   "Full-size frames 5.10, 12.50, 34.30, 42.90, 66.30 s: faces sharp, no focus hunt. The stills carry no motion blur, so smear must be looked at on the film"
+  ],
+  "P4": [
+   "pass",
+   "28.90 to 29.50 s, every frame: no scientist beside the neighbour any more, his hand stays at his ear; the machine slides in from the right edge with the lens. 21.4 to 21.9 and 22.4 to 22.8 s: snow comes and melts in patches. 23.0 to 23.3 s: no puddles"
+  ],
+  "P5": [
+   "pass",
+   "22.47 to 22.83 s, every frame measured: the melt is spread over about ten frames, largest step -9.6 of 255 (was -43 in two frames); snowfall 21.5 to 21.8 s, largest step +8.4"
+  ],
+  "P6": [
+   "pass",
+   "15.7 to 18.0 s farmer with the log, 4.83 to 5.17 s assistant, 33.2 to 33.6 s lead: legs alternate, feet planted"
+  ],
+  "P7": [
+   "pass",
+   "No one walks away in this film; the farmer 15.7 to 18.0 s walks across the picture, forwards"
+  ],
+  "P8": [
+   "pass",
+   "Only a toy-like tree frog (47.2 to 49.9 s), front and side: whole, clean face. It does not walk. It hovers, see also"
+  ],
+  "P9": [
+   "pass",
+   "Full size 5.10, 16.00, 24.60, 31.50, 34.30, 61.50 s: black line arms, round hands, joined; both on the rod, on the print, on the purse"
+  ],
+  "P10": [
+   "pass",
+   "Log 15.7 to 18.4, clock 26.1 to 27.0, dome 32.1 to 32.97, rod 33.3 to 34.4, blanket 35.2, dug mushrooms 67.3 to 67.9 s: a hand each time. The heap at 68.1 s slides by itself, as planned"
+  ],
+  "P11": [
+   "na",
+   "Nobody sits; the little mushrooms lie in beds"
+  ],
+  "P12": [
+   "pass",
+   "Nobody lies or falls. Ducking heads 37.5 to 38.5 s and the snore lean 16.8 to 17.2 s keep their shape"
+  ],
+  "P13": [
+   "pass",
+   "35.10 to 36.10 s, every frame: the blanket flies left of him, his face is free all the time. 49.83 to 50.30 s: nobody in the frame, no cut head. 66.10 s: farmer smiles beside the smug neighbour"
+  ],
+  "P14": [
+   "pass",
+   "12.50, 34.30, 61.50, 66.30 s: soft shadows from the feet, same way, not black"
+  ],
+  "P15": [
+   "pass",
+   "Bolt 38.70, 38.90, 39.70 s: strike, glowing wood, steam. Flame 5.10, 5.50, 5.70 s: lit, blown out, wisp. Bubble 17.17, 17.23, 17.33 s: pop, drops, gone"
+  ],
+  "P16": [
+   "pass",
+   "Every 0.2 s looked at; the lens passes close to the blanket pile and two men at 49.9 to 50.1 s and to a fern at 61.5 s but goes through nothing"
+  ],
+  "P17": [
+   "pass",
+   "50,000 VOLTS 37.1 to 40.1, x 2 board 6.3 to 7.6, ZAPS 50 44.5 to 45.6, 1 ZAP 55.3 to 58.0, 50 ZAPS 58.7 to 60.4 s: right, whole, long enough"
+  ],
+  "P18": [
+   "pass",
+   "No headless coat, nothing that undoes the story. Small things behind the people: see also (sawn-off trunks 60.7 s, floating dome 53.3 s)"
+  ],
+  "P19": [
+   "pass",
+   "Fastest turn 66 deg/s at 50.1 s; no snap push seen"
+  ],
+  "P20": [
+   "pass",
+   "Log opens at 20.6 on 'hide', cap out at 48.4 on 'peeks', burst at 51.5 on 'burst', clock up at 68.2 s after 'buried'"
+  ],
+  "P21": [
+   "pass",
+   "Nearest is 40.9 to 41.5 s, glowing logs across the frame, and 65.5 to 65.8 s in transit; both full of detail"
+  ],
+  "P22": [
+   "pass",
+   "12.50 and 66.30 s full size: bark, moss, ferns, flowers, puddle mirrors, stone lantern, real clouds"
+  ],
+  "P23": [
+   "pass",
+   "Farmer 11.7 to 13.6, neighbour 14.1 to 15.5 and 28.0 to 28.9, farmer 70.3 to 70.6 s: mouth shapes change with the words. Judged by picture only, sound not heard"
+  ],
+  "P24": [
+   "pass",
+   "52.8 to 53.1 s: the lens stays on the pile through 'shoving', mushroom faces readable at 53.00 s full size; people come in from 53.1 s. The shoving itself stays mild"
+  ],
+  "P25": [
+   "pass",
+   "Last word ends 70.62 s, faces held to about 71.1; 72.10 against 0.00 s in the loop sheet: same people, same place, only the sparks differ"
+  ],
+  "P26": [
+   "pass",
+   "No emblem: a bolt on the switch box, plain hard hat, plain coat"
+  ],
+  "EN-P1": [
+   "pass",
+   "61.50 s: lead beige, assistant and farmer pale, neighbour fair; four different, none brown"
+  ],
+  "EN-P2": [
+   "pass",
+   "No red eyes. (An angry grin at 53.2 to 53.5 s, see also)"
+  ],
+  "EN-P4": [
+   "pass",
+   "pace.py run by me: travel 3.0 (the bare minimum), turning 14.0, 35.8 moves a minute, 7% still, no slow stretch"
+  ],
+  "EN-P5": [
+   "pass",
+   "cool.py run by me: balance -18.3, 0% warm; 0 to 3 s violet and blue. Warmest is 23.02 s, green summer rain at -4, still cold. Faces natural"
+  ],
+  "EN-P3": [
+   "pass",
+   "All seven camera numbers inside calm/english.json"
+  ]
+ },
+ "faults": [
+  {
+   "id": "P23",
+   "at": 28.4,
+   "what": "While the neighbour says 'Tell me when they wake up' his whole face swaps, not only the mouth: closed laughing eyes and blush against half-shut smug eyes, about seven times in 0.9 s, so the eyes flicker. Not new, seen while checking the repair next to it. The farmer's pair (laugh / happy) keeps its eyes; the same for him would cure it",
+   "weight": "small"
+  },
+  {
+   "at": 2.9,
+   "what": "The switch cable now runs away from the lead's leg, but it is a stiff black line ending on the grass beside her foot and can still be taken for a stick or leg",
+   "weight": "small"
+  },
+  {
+   "at": 29.0,
+   "what": "The caption 'but' lies across the neighbour's face and hat for about four frames as the lens climbs",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check: all three serious faults are gone (scientist popping in at 29.0 s, snow switching in two frames, blanket through the face) and the repairs broke nothing next to them. The sent-back small ones are repaired too, except that the cable at 0 to 3 s is only better; I judged fresh half-size stills of the repaired seconds plus nine full-size frames, without motion blur, and heard nothing."
+}

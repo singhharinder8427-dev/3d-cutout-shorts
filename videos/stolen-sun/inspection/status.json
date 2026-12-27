@@ -1,0 +1,57 @@
+{
+ "history": [
+  [
+   "2026-12-27 06:47 UTC",
+   "script",
+   "script written, going to the gate"
+  ],
+  [
+   "2026-12-27 06:50 UTC",
+   "waiting_voice",
+   "script passed in round 2; 252 words, about 72 s"
+  ],
+  [
+   "2026-12-27 07:10 UTC",
+   "voice",
+   "take trimmed 82.2 -> 74.0 s, all words there"
+  ],
+  [
+   "2026-12-27 07:18 UTC",
+   "storyboard",
+   "route tested in numbers"
+  ],
+  [
+   "2026-12-27 07:54 UTC",
+   "build",
+   "all beats drawn, repairing before the one-go check"
+  ],
+  [
+   "2026-12-27 09:12 UTC",
+   "build",
+   "one-go check clean, picture inspector next"
+  ],
+  [
+   "2026-12-27 09:47 UTC",
+   "render",
+   "picture gate passed, 4 small points; full render running"
+  ],
+  [
+   "2026-12-27 10:32 UTC",
+   "sound",
+   "film rendered, joining and checking"
+  ],
+  [
+   "2026-12-27 10:40 UTC",
+   "sound",
+   "film joined and measured, final inspector next"
+  ],
+  [
+   "2026-12-27 10:48 UTC",
+   "done",
+   "final gate passed: 75.3 s, 81 MB; small points in final.json"
+  ]
+ ],
+ "stage": "done",
+ "note": "final gate passed: 75.3 s, 81 MB; small points in final.json",
+ "time": "2026-12-27 10:48 UTC"
+}

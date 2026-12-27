@@ -1,0 +1,177 @@
+{
+ "gate": "picture",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 08:40 UTC",
+ "subject": "scene.js",
+ "subject_sha": "a512c056681fe541c6d9f854615edb68f155581b2eb4a578b7873f5ca41e580b",
+ "sources": "ff379ec9502bc6465706c379f273a65691bb0051b939fda5635c040899203d34",
+ "items": {
+  "P1": [
+   "pass",
+   "One-go report: all 16 beats and every camera number pass; I judged the picture separately on all 17 sheets plus about 310 stills of my own."
+  ],
+  "P2": [
+   "pass",
+   "Report: no wobble, no jolt over 74 m/s2, trembling 0.34 deg. Stills every 0.1 s at 11.8-13.9 and 45.3-47.0 s glide evenly."
+  ],
+  "P3": [
+   "pass",
+   "Faces sharp in full-size frames at 31.95, 33.60, 64.55, 71.75 s. Judged on stills without motion blur."
+  ],
+  "P4": [
+   "pass",
+   "All 16 join pairs match. The listed pops are leg hand-overs, chips and the last bridge snow (29.53 s). Laser line gone in one frame at 58.90 s, tiny."
+  ],
+  "P5": [
+   "pass",
+   "Noon to dusk to night 60.9-62.2 s and night to noon 63.25-63.85 s glide; the storm darkens evenly 34.8-35.6 s."
+  ],
+  "P6": [
+   "pass",
+   "He runs into the mud with bent, planted steps 47.0-47.8 s; she runs down the pile 36.9-37.4 s; racers skate on skis 68.8-70.6 s."
+  ],
+  "P7": [
+   "pass",
+   "28.7-29.1 s both leave sideways along the bank with steps; she comes down towards the lens 36.9-37.4 s. Nobody walks backwards."
+  ],
+  "P8": [
+   "pass",
+   "Only animal: the wagtail on the mop, 32.9 and 34.76 s, a small whole bird."
+  ],
+  "P9": [
+   "fail",
+   "The two poles are gone: 63.7-64.67 s and 33.1-34.3 s both arms are thin lines with an elbow, joined at the shoulder, no loose dot. Small leftovers: at 31.95 s the boss has four fists, two on the cloth and his own two at his chest; at 64.7-65.0 s the boy's arm is long and straight and passes behind his head."
+  ],
+  "P10": [
+   "fail",
+   "71.45-72.70 s her fist closes round the handle end, full size 71.75 s: the floating mop is gone. Left: 71.35-71.42 s it swings beside her open hand, and 72.72-72.90 s it flips upright with no hand on it, each under 0.2 s; at 73.20 s his hand is at the handle."
+  ],
+  "P11": [
+   "na",
+   "Nobody sits on a seat; the digger driver sits inside his cab at 42.6 s."
+  ],
+  "P12": [
+   "pass",
+   "8.62-8.80 s the boy tips over head first and sinks into the wood; 48.2-49.6 s the boss kneels with bent legs."
+  ],
+  "P13": [
+   "pass",
+   "Clear feelings: 14.5 laughing, 16.5 deadpan, 21.6 staring, 36.4 terror, 49.2 sobbing, 72.9 crying. Mop strings cross his mouth for about 0.15 s at 25.97 s."
+  ],
+  "P14": [
+   "pass",
+   "Soft blue shadows fall right and back from the feet at 12.5, 33.6 and 64.05 s."
+  ],
+  "P15": [
+   "pass",
+   "Sled hit 8.47, chips 8.8, rain 9.3 s; wall skin breaks 51.35, slides 51.65, heap stays 52.3 s; hole tears 36.0, open 36.8, beads 39.0 s."
+  ],
+  "P16": [
+   "pass",
+   "Closest passes: blower chute 11.40 s and her head 11.49 s, neither entered; mop top 32.9 s is large but clear."
+  ],
+  "P17": [
+   "pass",
+   "50.3-54.9 s the board shows '?' over an empty outline; counts 2% at 55.2, 36% at 55.8, 64% at 56.2, 74% at 57.4 s, drawing rises with it. Spelling and edges fine."
+  ],
+  "P18": [
+   "pass",
+   "50.3 s: '?' beside the worried scientist now reads as suspense, not as a bad result."
+  ],
+  "P19": [
+   "pass",
+   "Fastest turn 97 deg/s at 11.4 s."
+  ],
+  "P20": [
+   "pass",
+   "46.67-48.27 s only a plain white lump without a face; it turns and shows the sad face 48.30-48.40 s, on 'one'."
+  ],
+  "P21": [
+   "pass",
+   "Mittens are out from 9.2 s and wave until 10.25 s, sled stays whole in the picture to about 10.1 s; bare wood only for about 0.2 s at 8.9 s and 0.1 s at 10.35 s."
+  ],
+  "P22": [
+   "pass",
+   "Textured wood and snow, flowers, stones, crocus meadow, tracks, chalets; the wall with its overhang at 52.3 s is strong."
+  ],
+  "P23": [
+   "pass",
+   "11.8-13.9 and 27.0-28.2 s his mouth opens and shuts with the words, laugh and smug as in Frozen fruit; nobody else speaks."
+  ],
+  "P24": [
+   "fail",
+   "Mittens are there (9.2-10.25 s) and he leans his head to the coat (65.47-65.9 s). The digger's bucket at 45.0-45.55 s is lower with crumbs under it, but full size at 45.35 s it still hangs in front of the pile, not in it."
+  ],
+  "P26": [
+   "pass",
+   "No emblem or logo on clothes, poster, board or machines; checkered flag is neutral."
+  ],
+  "P25": [
+   "pass",
+   "Last word ends 73.04 s, picture held to about 73.45 s; 74.47 s matches 0.00 s."
+  ],
+  "EN-P1": [
+   "pass",
+   "Light fair skins at 1.0, 12.2, 42.4 s; coach and racers clearly different, mid tones not muddy."
+  ],
+  "EN-P2": [
+   "pass",
+   "No glowing eyes at 14.0, 22.1 or 68.0 s."
+  ],
+  "EN-P4": [
+   "pass",
+   "pace.py: 3.1 m/s, 16.5 deg/s, 33.9 moves a minute, 2.2% still. No drifting stretch."
+  ],
+  "EN-P5": [
+   "pass",
+   "cool.py: balance -10.9, 0% warm. First three seconds blue and white. Warmest 33.29 s (+5): pale sawdust in July sun, right for the summer. Faces natural."
+  ],
+  "EN-P3": [
+   "pass",
+   "All numbers inside the limits; closest is height changing direction, 2.6 of 3."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P9",
+   "at": 31.95,
+   "what": "31.7-32.1 s: the boss has four hands: two fists on the twisted cloth and his own two fists at the end of his arms just above it. Hide the extra pair or bring the cloth up to his real hands",
+   "weight": "small"
+  },
+  {
+   "id": "P9",
+   "at": 64.75,
+   "what": "64.7-65.05 s: pulling the hood, the boy's arm is very long and straight and goes behind his head, a short stub shows under his chin",
+   "weight": "small"
+  },
+  {
+   "id": "P10",
+   "at": 72.74,
+   "what": "72.72-72.90 s: the mop flips upright between them with no hand on it; also 71.35-71.42 s it swings free beside her hand. Both under 0.2 s inside the gag",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 45.35,
+   "what": "The digger's bucket still hangs in front of the pile instead of biting into it; small and far away in the picture",
+   "weight": "small"
+  },
+  {
+   "at": 34.42,
+   "what": "34.36-34.48 s: as she lifts the cup her arm folds into a narrow black V on her shirt, about 0.1 s",
+   "weight": "small"
+  },
+  {
+   "at": 71.75,
+   "what": "71.4-73.6 s: white jagged scraps show between the trees behind them, probably snow on the far village, look like torn paper",
+   "weight": "small"
+  },
+  {
+   "at": 73.9,
+   "what": "Loop swing: she leaves on the right at 73.85 s and is back on the left by 74.02 s; the empty gap helps but is short",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check: all five serious faults are gone (both pole arms, the 0% board and its contradiction, the mop floating short of her hand) and nothing serious broke beside them. Small leftovers only: four fists on the boss at 31.95 s, the long hood arm, two very short unheld mop swings, the bucket not in the wood. Judged on stills without motion blur; sound was not judged."
+}
