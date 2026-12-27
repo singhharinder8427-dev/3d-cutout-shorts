@@ -11,6 +11,7 @@ What the report may still list:
 - **spoon and bowl jump, 7.8, 9.3, 10.2**: he stirs fast, digs, and yanks the frozen bowl up on "solid": the hand is on the spoon the whole time.
 - **her hat, 19.4**: it slips off her head and falls. **Drumstick 34.4**: the drummer stops dead when the cloud comes. **Hand bell 38.2, 39.2**: he rings it, then puts it on the counter.
 - **sunglasses 53.9 to 54.4**: they go up from the hand onto the nose in a fifth of a second, one person after the other; then they are drawn on the face.
-- **tray and cocktail 56.0, 57.1; pA, pB, pC, man, waiter, players**: people running close past the lens, or the lens passing them. Their paths are unbroken; all of them have planted feet.
+- **tray and cocktail 56.0, 57.1; pA, pB, pC, waiter**: people running close past the lens, or the lens passing them. Their paths are unbroken; all of them have planted feet.
 - **artist flips front to back, 4.0**: the spin on "but to": he turns from the glass to us.
 - **beach chair 54.7**: swung open by the man who holds it.
+- **soup bowl 10.1 "by itself"**: that is the joke of the shot: it is frozen to the spoon, and the spoon is in his hand.
