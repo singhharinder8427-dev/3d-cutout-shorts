@@ -80,3 +80,5 @@ Not measured: how the picture of the other 21 films would score, and anything by
 
 It cannot see: colours and reflections that jump, soil or cloth cutting through each other, shapes that are badly made, contact that misses by a little, shimmer. The pictures and the inspector are for those, and what still slips through is repaired in the finished film by rendering only those seconds.
 False alarms are normal (a prop changed behind something, a flip-book drawing): each is one look at one picture.
+
+**Fault in the tool, fixed 27 Dec 2026 (found by the Break the Cup maker):** `onego.mjs` never saw the lines `- FAIL ...` of `tools/qa.mjs` and could report "all beats pass the numbers" when beats had failed. One-go reports made before this fix prove nothing about the beats: run it again. A non-zero exit without a readable line now counts as a FAIL too.
