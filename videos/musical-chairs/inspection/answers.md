@@ -13,3 +13,13 @@ All 16 beats pass; pops, swaps, hands and light pass. The two LOOK rows, each op
 - **flips front to back**: a flat figure running round a ring turns its back when it runs away from the lens. A turn shorter than a third of a second is now left out (Meenu 23.3 s and Jassi 24.7 s flickered; repaired).
 - **jassi jumps 26.77, you jumps 33.60**: both run for a chair in the dark at full speed (about 4 m/s); the frames before and after are continuous.
 - Repaired after looking: the girl's near arm stuck out like a rod at 47-53 s and 58-61 s; it now bends at the elbow.
+
+# Picture gate, round 1: answers
+- Serious (fear mouths): the black crescent is gone from every face. Fear is now an open red mouth with a tongue and teeth, or a pale row of clenched teeth (`fearK`, `gritK` in `cast.js`).
+- The lens passes 0.2 m higher over you: at 6.7 s it is still mid-move over your face, from 7.2 s only a tuft of hair is left, and it is out in the dark.
+- Her hands are apart: one low, one on your chest. On "आउट नहीं हुई" the upper one lets go and lifts one finger beside her cheek.
+- The banner hangs lower and the back streamers sag less, so पिंकी is free. Chhotu now holds up one wrist in front of your light shirt and rings it with the other hand.
+- Bhaiya calms down and grins before the last frame, so the loop is closed. The player's red light sits on the player.
+- Legs come out under the hem for Pinky, Meenu, Tara and Golu while they stand or run.
+- 52.2-57 s: in the light you sit in the middle of the seat, so the air between you and the cane is seen from the front.
+- Left: captions brush a face for a few frames at 9.75, 58.31, 63.0 and 63.7 s while the lens or a runner passes. Captions stay in one place by the user's rule.

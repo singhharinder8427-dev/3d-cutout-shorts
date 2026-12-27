@@ -1,0 +1,207 @@
+{
+ "gate": "picture",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-27 08:26 UTC",
+ "subject": "scene.js",
+ "subject_sha": "7389e3f761865c7aeece105643ce6b8b50a77ea78ba664b71c49f6ffe73855ec",
+ "sources": "d22dbaa66abd46550d6b963c7be809a188018240ffc3f182de67afe1059ab9eb",
+ "items": {
+  "P1": [
+   "pass",
+   "I ran qa.mjs on beats 1-16: all PASS; qa.mjs camera: all 7 rows PASS."
+  ],
+  "P2": [
+   "pass",
+   "Camera numbers: tilt changes 2.5 per 10 s, tremble 0.14 deg, no jolts; stills at 0.1 s through 53.3-54.1, 57.9-58.6 and 62.4-63.9 s travel evenly."
+  ],
+  "P3": [
+   "pass",
+   "Subjects sharp in full-size stills at 12.4, 24.4, 31.0, 34.3, 44.3, 48.8, 60.9 s; only the back row is softened at 30-31 s. Stills carry no motion blur, so smear must be judged in the film."
+  ],
+  "P4": [
+   "pass",
+   "Both frames of all 15 joins opened: continuous. The girl changes only with the lamp (1.50, 2.43, 26.6, 27.53, 33.5, 35.03, 41.4, 52.23, 59.07, 59.47 s). The loop's one face change is under P25."
+  ],
+  "P5": [
+   "pass",
+   "Lamp off at 1.50 and on at 2.40-2.43 s follow the bulb; 58.0-58.3 s sag glides over several frames; no jumping patches."
+  ],
+  "P6": [
+   "pass",
+   "Running 25.6-26.0 and 40.4-41.3 s and your walk 36.2-37.0 s show alternating steps on the floor; Meenu walks the chair away 22.3-24.4 s."
+  ],
+  "P7": [
+   "pass",
+   "Meenu 22.3-24.4 s, Jassi and Chhotu 32.5-33.4 s, you 41.8-42.35 s, runners at the far turn: all from behind."
+  ],
+  "P8": [
+   "na",
+   "No animal appears in the stills from 0 to 64 s; the only one is the duck printed on Chhotu's sweater."
+  ],
+  "P9": [
+   "pass",
+   "Arms are joined in full-size stills at 8.6 (switch), 12.4, 24.4 (Meenu's hand on the chair), 31.0, 46.8, 48.8 s. The girl's grey hands are deliberate. Her crossed hands at 46.8-52 s make a knot, listed as small."
+  ],
+  "P10": [
+   "pass",
+   "White chair has Meenu's hand on it at 24.4 s. The PLAY key sinks alone at 61.85-61.95 s, which is the story."
+  ],
+  "P11": [
+   "pass",
+   "You on the red chair 4-6 s, on the yellow one at 31.0 and 34.3 s: on the seat, knees bent. At 52.2-53.5 s you hover on purpose; see the small note."
+  ],
+  "P12": [
+   "na",
+   "Nobody lies, falls or faints; the high view at 0-3 s still shows full faces."
+  ],
+  "P13": [
+   "fail",
+   "35.4-41.3 s: the scared mouth is a black drooping crescent under the nose. On Tara, Pinky, Meenu, Golu and Jassi it reads as a moustache, three of them girls. Smaller: captions cross faces at 9.75, 58.31, 63.0 and 63.6 s."
+  ],
+  "P14": [
+   "pass",
+   "Soft shadows at the feet at 12.4, 31.0, 37.0-38.6 s, all under the one bulb; not black."
+  ],
+  "P15": [
+   "pass",
+   "Lamp: glow, orange filament, blue dark at 1.47-1.76 s. Drag lines stay on the floor at 31.0 and 58.6 s. The shirt stays creased at 52.8 s."
+  ],
+  "P16": [
+   "pass",
+   "Nearest passes: your face 53.8-54.1 and 58.2-58.35 s, Tara's head 63.2-63.5 s. Close, but the lens goes through nobody; qa clearance is at least 0.79 m."
+  ],
+  "P17": [
+   "pass",
+   "Banner reads जन्मदिन मुबारक पिंकी complete at 36.05 s; जन्म 12 नवंबर complete at 57.3 s; calendar November with 12 ringed; cassette पिंकी के गाने. Streamers cover part of पिंकी at 0-2.5 s: small."
+  ],
+  "P18": [
+   "pass",
+   "Back row and photo checked in every half-second still from 4 to 64 s: nothing undoes the story; no headless coat."
+  ],
+  "P19": [
+   "pass",
+   "Fastest turn 50 deg/s at 40.1 s; camera moves last longer than 0.3 s."
+  ],
+  "P20": [
+   "pass",
+   "She is on the chair at 1.5, 26.7, 33.5 and 41.4 s as approved, so the viewer knows before the child does. The empty photo is large only at 55 s."
+  ],
+  "P21": [
+   "pass",
+   "55.7-57.7 s is wall, but holds the photo that is the subject. No blank stretch in the half-second stills."
+  ],
+  "P22": [
+   "pass",
+   "Peeling two-colour wall, cobweb and cane on the chair, alpana, calendar, clock, photo with garland at 12.4 and 57.3 s: level with the earlier films I drew for comparison."
+  ],
+  "P23": [
+   "pass",
+   "Golu and Meenu open and close at 14.25-16.25 s, Chhotu at 30.75-31.3 s, the girl at 49.75-51.25 and 59.6-60.9 s. Shape only: sync was not judged in motion."
+  ],
+  "P24": [
+   "pass",
+   "All 16 beats are there. Not readable: Chhotu's finger ring round his wrist (31.0 s), her raised finger at नहीं हुई (60.9 s). Neither is needed for the story; listed as small."
+  ],
+  "P26": [
+   "pass",
+   "Duck, railway calendar, plain player: no emblem in the full-size stills."
+  ],
+  "P25": [
+   "pass",
+   "Last word ends 63.64 s, film ends 64.1 s: 0.46 s. People and chairs match frame 0. Bhaiya's face does not: small."
+  ],
+  "HI-P1": [
+   "pass",
+   "Tilak, bindi, patka, kurta, salwar-kameez with dupatta, ghagra-choli, maang tikka and jasmine at 12.4 and 36.05 s."
+  ],
+  "HI-P2": [
+   "pass",
+   "34.3, 44.3 s: blue dark, red eye of the player, faces readable."
+  ],
+  "HI-P3": [
+   "pass",
+   "Your face: 44.3 s dread, 47.75 s teeth, 48.8 s glance, 50.25 s gasp, 60.9 s shriek; hair on end and drained from 47.75 s. The onlookers' fear mouth fails under P13."
+  ],
+  "HI-P4": [
+   "pass",
+   "White captions throughout, as the storyboard says."
+  ],
+  "HI-P5": [
+   "pass",
+   "Alpana, garlanded photo, samosas (39.8 s), wired switchboard, railway calendar, water pot and sacks."
+  ],
+  "HI-P6": [
+   "pass",
+   "qa camera with calm.json (same numbers as calm/hindi.json): nothing over."
+  ],
+  "HI-P7": [
+   "pass",
+   "From the pictures alone at 44.3-51.9 s: the boy has sat on a dead girl and she has her arms round him. Light on at 52.2 s: nobody there. Understood without words."
+  ],
+  "HI-P8": [
+   "pass",
+   "Five stills each of Milk packet, Manali 1, Second Lamp, Grandmother's Plate, Two Knocks, House Is Full and The Cradle drawn and compared: no repeated person. Indian dress or room detail in every scene."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P13",
+   "at": 35.4,
+   "what": "35.4-41.3 s (Jassi also 42.4-44.3 s): the scared mouth, a black drooping crescent with a thin strip of teeth, reads as a moustache on Tara, Pinky, Meenu, Golu and Jassi. It stays 6 s, just as the fear should build, beside Bhaiya who has a real moustache, and turns it comic. Give the small faces another fear mouth (the round o, the wavy line or clenched teeth), or show red/tongue inside.",
+   "weight": "serious"
+  },
+  {
+   "id": "P13",
+   "at": 9.75,
+   "what": "Captions cross faces: Golu's cheek 9.75, your eyes 58.31, Pinky 63.0, Tara 63.6-63.8 s. Each is brief.",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 6.7,
+   "what": "The lens rises past you: your face is cut at the mouth at 6.7 s, then the top of your hair sits at the bottom edge until about 9.4 s.",
+   "weight": "small"
+  },
+  {
+   "id": "P9",
+   "at": 46.8,
+   "what": "46.8-52 and 58.5-61 s: her two hands and bangles cross into one knot on your belly; hard to read as two hands holding you.",
+   "weight": "small"
+  },
+  {
+   "id": "P17",
+   "at": 0.0,
+   "what": "0-2.5 s: streamers hang over पिंकी on the banner.",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 31.0,
+   "what": "चूड़ियाँ: Chhotu's hands lie on the duck, not round his wrist; the bangle gesture is not readable. Her raised finger at 60.9 s is missing too.",
+   "weight": "small"
+  },
+  {
+   "id": "P25",
+   "at": 64.07,
+   "what": "Bhaiya is wide-eyed with a hand up in the last frame and calm in frame 0: his face changes in one frame at the loop, at the left edge.",
+   "weight": "small"
+  },
+  {
+   "at": 24.4,
+   "what": "While the song plays, the player's red light hangs on the wall to the right of the player instead of on it (also 0.0, 62.8, 64.07 s).",
+   "weight": "small"
+  },
+  {
+   "at": 12.4,
+   "what": "Black legs are drawn over Meenu's skirt, Tara's ghagra (36.05 s) and Golu's kurta instead of coming out under the hem. The House Is Full had the same and the user did not object.",
+   "weight": "small"
+  },
+  {
+   "at": 52.8,
+   "what": "52.2-53.5 s: from this side you seem to perch on the front left corner by the arm post; the gap of air under you is hard to see.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The film tells its scare in pictures and the camera, joins, light and key moment hold; one serious fault: for six seconds the frightened children, girls included, look as if they have moustaches. Judged from stills only: motion blur, lip sync and sound were not judged."
+}

@@ -29,8 +29,9 @@ Object.assign(EXPRESSIONS, {
   teaseA: { eyes: 'arc', brow: [-0.2, 12], mouth: 'shout', cheeks: true }, teaseO: { eyes: 'arc', brow: [-0.2, 12], mouth: 'o', cheeks: true }, teaseM: { eyes: 'arc', brow: [-0.18, 10], mouth: 'smirk', cheeks: true },
   whisA: { eyes: 'bulge', brow: [-0.62, 14], mouth: 'talkS' }, whisO: { eyes: 'bulge', brow: [-0.62, 14], mouth: 'o' }, whisM: { eyes: 'bulge', brow: [-0.6, 12], mouth: 'wavy' },
   uneasyK: { eyes: 'bulge', brow: [-0.6, 10], mouth: 'wavy' }, peep: { eyes: 'bulge', brow: [-0.5, 14], mouth: 'o' },
-  slide: { eyes: 'corner', brow: [-1.0, 10], mouth: 'dread' }, down: { eyes: 'lowered', brow: [-0.5, 14], mouth: 'o' }, downGrin: { eyes: 'lowered', brow: [-0.3, 12], mouth: 'gap' },
+  slide: { eyes: 'corner', brow: [-1.0, 10], mouth: 'fearK' }, down: { eyes: 'lowered', brow: [-0.5, 14], mouth: 'o' }, downGrin: { eyes: 'lowered', brow: [-0.3, 12], mouth: 'gap' },
   proud: { eyes: 'half', brow: [-0.3, 12], browUp: true, mouth: 'smirk' }, look: { eyes: 'oval', brow: [-0.1, 6], mouth: 'smirk' }, whistle: { eyes: 'arc', brow: [-0.2, 12], mouth: 'o', cheeks: true }, relief: { eyes: 'arc', brow: [-0.42, 14], mouth: 'laugh', cheeks: true },
+  dread: { eyes: 'bulge', brow: [-0.95, 10], mouth: 'fearK' }, terror: { eyes: 'pin', brow: [-0.6, 20], mouth: 'gritK' },
   photo: { eyes: 'soft', brow: [-0.08, 4], mouth: 'smirk' }, she: { eyes: 'deep', brow: [-0.08, 4], mouth: 'smirk' }, sheA: { eyes: 'deep', brow: [-0.1, 6], mouth: 'talkS' }, sheO: { eyes: 'deep', brow: [-0.1, 6], mouth: 'o' }, sheWide: { eyes: 'deep', brow: [-0.2, 10], mouth: 'thinSmile' },
 });
 void B;
@@ -39,6 +40,10 @@ const P = (c, pts, close = true) => { c.beginPath(); pts.forEach((p, i) => (i ==
 const ink = (c, fill, w = 7) => { c.fillStyle = fill; c.fill(); if (w) stroke(c, w); };
 const line = (c, pts, w, col) => { P(c, pts, false); stroke(c, w, col); };
 Object.assign(EXTRA.mouths, {
+  /** afraid, mouth open: red inside with a tongue (the kit's black crescent read as a moustache on small faces) */
+  fearK(c, mx, my) { const w = R * 0.21, y = my + R * 0.06, path = () => { c.beginPath(); c.moveTo(mx - w, y + R * 0.1); c.bezierCurveTo(mx - w * 1.05, y - R * 0.16, mx + w * 1.05, y - R * 0.16, mx + w, y + R * 0.1); c.bezierCurveTo(mx + w * 0.8, y + R * 0.2, mx - w * 0.8, y + R * 0.2, mx - w, y + R * 0.1); c.closePath(); }; path(); c.fillStyle = '#a3202c'; c.fill(); c.save(); path(); c.clip(); c.beginPath(); c.ellipse(mx, y + R * 0.19, w * 0.7, R * 0.11, 0, 0, TAU); c.fillStyle = '#f0808a'; c.fill(); c.fillStyle = '#fffaf0'; c.fillRect(mx - w, y - R * 0.16, w * 2, R * 0.085); c.restore(); path(); stroke(c, 6); },
+  /** afraid, teeth together: a pale row of teeth */
+  gritK(c, mx, my) { const w = R * 0.2, h = R * 0.085, y = my + R * 0.06; c.beginPath(); c.roundRect(mx - w, y - h, w * 2, h * 2, h * 0.8); c.fillStyle = '#fffaf0'; c.fill(); stroke(c, 6); for (let i = 1; i < 5; i++) { const x = mx - w + (i * 2 * w) / 5; c.beginPath(); c.moveTo(x, y - h); c.lineTo(x, y + h); stroke(c, 3); } c.beginPath(); c.moveTo(mx - w, y); c.lineTo(mx + w, y); stroke(c, 3); },
   talkS(c, mx, my) { E2(c, mx, my + 4, R * 0.15, R * 0.1, '#3a0f12'); stroke(c, 7); E2(c, mx, my + 12, R * 0.08, R * 0.04, '#c95a5a'); },
   gap(c, mx, my) { const w = R * 0.4, D = () => P(c, [[mx - w, my - R * 0.06], [mx, my + R * 0.06, mx + w, my - R * 0.06], [mx + w * 0.8, my + R * 0.34, mx, my + R * 0.35], [mx - w * 0.8, my + R * 0.34, mx - w, my - R * 0.06]]); D(); c.fillStyle = '#4a1216'; c.fill(); c.save(); D(); c.clip(); c.fillStyle = '#fffdf4'; c.fillRect(mx - w, my - R * 0.1, w * 2, R * 0.2); c.fillStyle = '#4a1216'; c.fillRect(mx + 4, my - R * 0.1, 24, R * 0.24); for (const x of [-46, -22, 4, 28, 52]) { c.beginPath(); c.moveTo(mx + x, my - R * 0.1); c.lineTo(mx + x, my + R * 0.1); stroke(c, 2.5, 'rgba(60,30,20,0.5)'); } E2(c, mx, my + R * 0.32, R * 0.18, R * 0.09, '#d9686a'); c.restore(); D(); stroke(c, 7); },
   tongue(c, mx, my) { P(c, [[mx - R * 0.26, my - 4], [mx, my + R * 0.16, mx + R * 0.26, my - 4]], false); stroke(c, 8); P(c, [[mx - 20, my + 12], [mx - 24, my + R * 0.36, mx, my + R * 0.37], [mx + 24, my + R * 0.36, mx + 20, my + 12]]); ink(c, '#e0676c', 6); },

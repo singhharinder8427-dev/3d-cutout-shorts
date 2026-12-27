@@ -7,6 +7,7 @@ import { hand, legs, pose } from './limbs.js';
 import { lerp, SEAT, SIZE, sm } from './time.js';
 
 export const HIPY = (CARD_H - GEO.BODY_BOT) * PX_M, HEADY = (CARD_H - GEO.CY) * PX_M, HEADR = GEO.R * PX_M;
+const HEMS = { pinky: 1, meenu: 1, tara: 1, golu: 1 };
 const SOCK = { you: '#8d929c', pinky: '#f6f1ee', golu: '#5e3a22', meenu: '#6e472c', jassi: '#5a3a24', chhotu: '#d8622c', tara: '#6a4228', bhaiya: '#eef0f4', girl: '#8f98a4' };
 /** Every face is three large pictures the kit keeps for good, and this film paints about 300 of them: only the newest 36 stay, an older one is emptied and painted again (under a new key) when it comes back. */
 let CLOCK = 0; const FACES = new Map();
@@ -37,7 +38,7 @@ export class Person {
       if (this.bangles) { const p = this.hands[i].userData.pts, a = p[1], b = p[4], g = this.bangles[i]; g.position.copy(a); g.quaternion.setFromUnitVectors(V(0, 1, 0), b.clone().sub(a).normalize()); } }
     this.sh.position.x = st.x; this.sh.position.z = st.z;
     // legs: standing or running on planted feet; or thighs over the front edge of the seat, knees bent, feet down
-    const u = st.sit || 0, b = toCam.clone().multiplyScalar(-0.02), hipY = (st.y || 0) + HIPY * s + (st.bob || 0) * 0; let hips = [-1, 1].map((k) => V(st.x, hipY, st.z).addScaledVector(right, k * 0.07 * s).add(b)), feet, fwd = right.clone().multiplyScalar(0.15).add(toCam).normalize();
+    const u = st.sit || 0, b = toCam.clone().multiplyScalar(HEMS[this.name] && !u ? -0.085 : -0.02), hipY = (st.y || 0) + HIPY * s + (st.bob || 0) * 0; let hips = [-1, 1].map((k) => V(st.x, hipY, st.z).addScaledVector(right, k * 0.07 * s).add(b)), feet, fwd = right.clone().multiplyScalar(0.15).add(toCam).normalize();
     if (st.feet) { fwd = V(st.dir[0], 0, st.dir[1]); feet = st.feet.map((f) => V(...f).add(b)); if (hips[0].distanceTo(feet[0]) + hips[1].distanceTo(feet[1]) > hips[0].distanceTo(feet[1]) + hips[1].distanceTo(feet[0]) + 0.02) feet.reverse(); } else { if (st.back) fwd.negate(); feet = [-1, 1].map((k) => V(st.x, st.up || 0, st.z).addScaledVector(right, k * 0.09 * s).add(b)); }
     let reach = HIPY * s * 1.04; if (u > 0.01) { const f = st.face || toCam, side = V(f.z, 0, -f.x), sp = st.spread ?? 0.075, sh = [-1, 1].map((k) => V(st.x, (st.y || 0) + HIPY * s + 0.025, st.z).addScaledVector(side, k * sp * 0.8).addScaledVector(f, 0.05)), kick = st.kick || [0, 0], sf = [-1, 1].map((k, i) => V(st.x, (st.dangle || 0) + kick[i] * 0.05, st.z).addScaledVector(side, k * sp).addScaledVector(f, (st.out ?? 0.27) + kick[i] * 0.05)); hips = hips.map((h, i) => h.lerp(sh[i], u)); feet = feet.map((q, i) => q.lerp(sf[i], u)); fwd = fwd.lerp(f.clone().add(V(0, 0.75, 0)).normalize(), u).normalize(); reach = lerp(reach, st.legLen || 0.56, u); }
     this.legs.userData.update(hips, feet, fwd, Math.max(0.8, s * 1.25), reach / Math.max(0.8, s * 1.25)); if (this.anklets) feet.forEach((f, i) => { this.anklets[i].position.copy(f).add(V(0, 0.04, 0)); });
