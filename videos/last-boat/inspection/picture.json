@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 2,
- "passed": false,
- "time": "2026-12-27 08:29 UTC",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-27 08:40 UTC",
  "subject": "scene.js",
- "subject_sha": "b2d8561ef5a0236ee16303fe3b39b29a53201a03c8a6c685c584c629add76924",
- "sources": "2650fb805275fce1bfc056c405853108f88279792cbe6aee2ffb56ac37032769",
+ "subject_sha": "e89959b5fe45bbd2934403f040f1c3ab99d6a8911de1c1d210b995bb281b792e",
+ "sources": "24aef07e5394ee5aa23c3e48a286a02d9720a290dca4a333670cb9d30f80f70b",
  "items": {
   "P1": [
    "pass",
@@ -28,8 +28,8 @@
    "light goes out in one frame at 41.37 on the word; it returns gradually 43.9, 44.6, 45.0, 46.0"
   ],
   "P6": [
-   "fail",
-   "61.0-62.4 s: the new man's legs no longer cross, each foot stays on its own side. But 0.27-0.47 s: your second leg swings out sideways from a ball hip, its thigh ends in an open cut edge, and between 0.433 and 0.467 the shin snaps from sideways to under you with a torn flap of cloth"
+   "pass",
+   "0.00-0.70 s frame by frame: both sandals come down, the second is planted by 0.13 and stays put to 0.70; no sideways shin, no snap at 0.433-0.467, no torn flap. 61.0-62.4 the new man still steps foot by foot. A ball hip still shows, listed as small"
   ],
   "P7": [
    "pass",
@@ -49,15 +49,15 @@
   ],
   "P11": [
    "fail",
-   "37.2-37.7 s: from outside you are still a torso with a white oval in front and no legs; the maker says it is not repaired"
+   "37.2-37.5 s: from outside you are still a torso with a white oval in front and no legs below; not repaired, the maker says so"
   ],
   "P12": [
    "pass",
    "57.93, 57.95, 57.97, 58.05 and 33.5 s: the boatman narrows to about two thirds and widens again, no thin strip"
   ],
   "P13": [
-   "fail",
-   "61.0-62.05 s the new man's face and glasses are clear, 23.8-24.45 the boatman's whole mouth shows; but 31.2-32.2 s half his speaking mouth is still behind your head"
+   "pass",
+   "31.2, 31.4, 31.8, 32.0, 32.2, 32.4 s: the boatman's whole mouth is clear of your head; also whole at 23.0-24.3"
   ],
   "P14": [
    "pass",
@@ -101,7 +101,7 @@
   ],
   "P24": [
    "fail",
-   "31.2-32.7 s his hand is now in view but stays a black knot at the gamchha, no turning palm to read; 24.0-24.6 the arm goes behind your head, so no hand on the 1986 plank; 5.8-6.7 the boatman pushing off is out of the frame, only an arm end at the right"
+   "31.4-32.6 s the open palm now reads beside him and turns over at 32.8-33.0; but 24.0-24.6 his arm still ends behind you, no hand on the plank, and 5.8-6.6 the push-off still shows only an arm end over the bag"
   ],
   "P26": [
    "pass",
@@ -147,43 +147,37 @@
  "faults": [
   {
    "id": "P6",
-   "at": 0.43,
-   "what": "First half second, large at the right: as you step in to sit, the second leg sticks out sideways from a ball-shaped hip, the thigh is an open cut-off tube, and in one frame (0.433 to 0.467) the shin snaps under you with a torn flap at the calf. The legs are joined to the hip now, but they still look broken, in the opening. Look at 0.267-0.50 frame by frame.",
-   "weight": "serious"
+   "at": 0.4,
+   "what": "0.23-0.6 s: where the near thigh meets the hip there is still a round ball with a raised rim, like a doll's joint, large at the right. The leg itself is whole and planted now.",
+   "weight": "small"
   },
   {
    "id": "P11",
    "at": 37.4,
-   "what": "From outside you are a torso with no legs (37.2-37.7), not repaired.",
-   "weight": "small"
-  },
-  {
-   "id": "P13",
-   "at": 31.6,
-   "what": "Half the boatman's mouth is behind your head while he speaks (31.2-32.2).",
+   "what": "From outside you are a torso with no legs (37.2-37.5), not repaired.",
    "weight": "small"
   },
   {
    "id": "P24",
-   "at": 32.0,
-   "what": "The turning palm (31.2-32.7), the hand on the 1986 plank (24.0-24.6) and the push-off (5.8-6.7) still cannot be read in the picture.",
+   "at": 24.3,
+   "what": "The hand on the 1986 plank (24.0-24.6) and the boatman's push-off (5.8-6.6) still cannot be read in the picture.",
    "weight": "small"
   },
   {
-   "at": 58.6,
-   "what": "Your elbow hangs as a long sharp V down to the seat edge (58.3-59.1).",
+   "at": 0.4,
+   "what": "Your folded arm is still a doubled stick: the elbow points past the hand across the girl's cheek and lap (0.1-0.7), so it looks as if you hold a rod at her.",
    "weight": "small"
   },
   {
-   "at": 58.0,
-   "what": "When the boatman turns his back, his body still shows the front: neckline, chain and gamchha (57.95-58.2).",
+   "at": 58.9,
+   "what": "Your elbow is higher than before but is still a straight double stick pointing down to the right (58.5-59.1).",
    "weight": "small"
   },
   {
    "at": 62.0,
-   "what": "The new man's folded arm is two parallel sticks poking out from his side (61.0-62.4); the same on you at 0.2-0.6.",
+   "what": "The new man's folded arm is still a stick poking out from his side (61.8-62.4), not repaired.",
    "weight": "small"
   }
  ],
- "summary": "Sent back for one thing: your leg in the first half second is still broken (cut tube, sideways shin, one-frame snap at 0.43-0.47). Arms on thighs, the new man's walk, Amma's standing sari, coin, paan mark, sweat drops, dry patch and reflection are repaired; judged on stills only, no sound or motion blur."
+ "summary": "The one serious fault is gone: in the first second the second leg now lands and stays planted, with no snap or torn cloth. The boatman's mouth, turning palm and back are repaired and nothing beside them broke; what remains is small (ball hip, stick elbows, hidden legs at 37 s, two hands out of view). Judged on stills only: no sound, no motion blur, and there were no repaired_ sheets, so I drew 72 stills myself."
 }
