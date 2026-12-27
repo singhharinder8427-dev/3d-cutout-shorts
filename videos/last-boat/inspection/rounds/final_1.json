@@ -1,0 +1,100 @@
+{
+ "gate": "final",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-27 09:01 UTC",
+ "subject": "out/last-boat.mp4",
+ "subject_sha": "b2573458a4fa3415fcd800a1f629bcc243ab46733b8e6c4c995d0ab81a9c6bdb",
+ "sources": "24aef07e5394ee5aa23c3e48a286a02d9720a290dca4a333670cb9d30f80f70b",
+ "items": {
+  "F1": [
+   "pass",
+   "Report of this file has no FAIL. Opened every sheet and judged each LOOK: 13.0, 17.77, 21.17, 25.1, 30.13, 30.5-30.8, 33.9-34.33, 55.0 and 61.8 are the lens sweeping past people or open river; 41.37 the lantern dies; 42.87 eyes snap shut; 39.03 only Amma's lips and the caption change; the voice gap at 43.8 is the planned dark, listed in approved.md."
+  ],
+  "F2": [
+   "pass",
+   "Frame rows at 0-1.0, 34.4-35.4, 37.0-38.0, 41.3-42.8, 43.4-43.5, 52.1-52.3 and 58.9-60.4 s: no flicker, no trembling lens, no water or wood cutting through people. Closest faces (12.9, 42.7, 55.3), feet (2.8, 54.0, 61.7) and the ghat board (5.2, 62.1) are clean at full size."
+  ],
+  "F3": [
+   "pass",
+   "Compared with the word times at 13.05 (tabhi), 52.60, 52.80 (ab), 52.97 (tumhare, 0.08 s early), 56.50 (sikka), 58.55 (kuchh), 62.35 (tum), 62.60 (kehte ho): right word, right moment."
+  ],
+  "F4": [
+   "pass",
+   "By numbers, not by ear: drops start at 0.12 s, single drops in the gaps are 8-9 dB under the voice; wood and wave start 39.45, about 2 s before the lantern strikes at 41.37, bed rises from about -22 to -18 dB there, loudest -5.6 dB against the voice. Wind does not apply."
+  ],
+  "F5": [
+   "pass",
+   "Large speech model on the film: all 17 lines come back in order, including uncle, Amma, the girl and the whisper; differences from the bare take are spellings, and the film was heard more completely than the take."
+  ],
+  "F6": [
+   "pass",
+   "Cue times against frames: coin 16.71 as it reaches the palm (16.70), lantern strike 41.34 (dark at 41.37), bag lands 41.97 (on the floor by 42.0), coin back 56.9 (hands meet 56.87). The hit at 53.98 starts under the word 'geele', but it is ducked and the word is still recognised."
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264, 44 MB. Picture 5.3 Mbit/s, lighter than the usual 8-10, and full-size frames show no blocks."
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title, description, pinned comment, credits (CC0, none needed) and sources (invented story)."
+  ],
+  "F9": [
+   "pass",
+   "The user's note on 16.70: at 14.0, 16.4, 16.7 and 17.0 the bag stands on the seat behind him, clear of his body, and his legs hang in front of the seat, not in the wood. Same at 22, 32, 48 and 57 s. Wet and dry feet are one picture at 2.8 and 54.0."
+  ],
+  "HI-F1": [
+   "pass",
+   "sfx_sources.md lists 46 recordings with id, author, CC0 and the page pattern; no tone generator found in sound_prep.py. I did not open the web pages. Score runs 0-63.3 s; heartbeat gaps shrink from 0.94 to 0.44 s; gasps, breaths and hits are there. 282 cues, above 90-125, because single drops and steps are counted."
+  ],
+  "HI-F2": [
+   "pass",
+   "Before the reveal the bed falls to about -32 dB (52.1-52.9) and rises to -18 at 54.4. In the dark it falls to -37 at 44.3. The lantern hit has a riser before it, not a hush, and is above the bed."
+  ],
+  "HI-F3": [
+   "pass",
+   "Audio report 10.1 dB over the bed while speaking; my own voice-removed measure gives 9.6 dB as an average of seconds. All words, other voices included, recognised."
+  ],
+  "HI-F5": [
+   "pass",
+   "My measure per 5 s: 13.2, 11.1, 11.1, 13.0, 10.1, 8.8, 6.4, 7.6, 6.3, 10.2, 13.4, 11.6 dB under the voice. Seconds over 15 dB: 3, 4, 17, 19, 48, 52, never more than 2 s in a row; 52 is the planned hush. First scare (24.4 s): 6 to 8 dB. The boatman's steps at 11.9-13.7 are lifted."
+  ],
+  "HI-F4": [
+   "pass",
+   "One Hindi line, one English question, headphones line, hashtags."
+  ]
+ },
+ "faults": [
+  {
+   "at": 13.4,
+   "what": "The voice has just said 'aadhi nadi paar ho gayi' (half the river is crossed, 9.3-10.4 s), but from 13.3 to 17.3 s the ghat is right behind you: its stone steps touch the boat's side at 13.4, its tin roof and lamp fill the top left until 17.2, and roof and palms are still near at 21.6-24.6. The boat looks tied up while the fare is asked in mid-river. ghatZ in river.js moves the ghat only about 1 m/s, so it is some 7-10 m away. The storyboard has it slide away on line 3. It should be gone, or a faint far line in the mist, before 12.9.",
+   "weight": "serious"
+  },
+  {
+   "at": 45.8,
+   "what": "The far bank's dark hills end in a straight vertical cut in the middle of the river (30.3, 45.8, 48-52, 52.1); it looks like the end of a painted strip.",
+   "weight": "small"
+  },
+  {
+   "at": 52.17,
+   "what": "The bag flies up across your face for about 0.15 s when it is pulled away; hand on the strap, so quick it reads as a swing.",
+   "weight": "small"
+  },
+  {
+   "at": 37.6,
+   "what": "From outside you are a torso without legs on the planks (37.2-37.7), known and not repaired.",
+   "weight": "small"
+  },
+  {
+   "at": 62.2,
+   "what": "The new man's folded arm is still a stick pointing out from his side (61.6-62.5); yours at 58.8-59.1 too.",
+   "weight": "small"
+  },
+  {
+   "at": 63.27,
+   "what": "At the loop the bride's eyes and the girl's smile change in one frame.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Sent back for one thing: after 'half the river is crossed' the ghat still stands right behind you from 13.3 to 17.3 s, so the picture contradicts the voice. The wet-feet connection, faces, captions, loop and the user's bag-and-leg note are good; sound was judged only by numbers and speech recognition, not heard."
+}

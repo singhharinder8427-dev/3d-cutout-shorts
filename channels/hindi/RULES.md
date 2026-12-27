@@ -63,3 +63,7 @@ Asked "Should free recordings be the standard for Hindi horror from now on?", th
 - Use recordings marked CC0 (free for any use, commercial too, no credit needed): freesound.org with its CC0 filter, or bigsoundbank.com. Check the licence on each sound's own page and list every sound in the video's `sfx_sources.md`.
 - Do not use Epidemic Sound through Higgsfield for new Hindi horror films: Higgsfield's guide says that library needs a paid plan, and the user's is free. Finished films stay as they are.
 - How to find, measure and cut them: `guide/audio.md`, "Free recorded sounds". Model: `videos/two-knocks/`.
+
+### H6. The scary connection is felt at once; new Indian characters every time (user, 27 Dec 2026, batch hindi-1)
+"whenever we are performing something horror ... this connection should be felt simply. Even a normal person can feel what we want to amplify there, and we need to make new characters. Don't reuse the same old characters. Use Indian attires, Indian culture based around it. I need this."
+- Our reading: both halves of the one scary connection stand together in one large, held picture, with a before and an after, clear with the sound off. Full text and the five examples: `inspector/batches/hindi-1/user_instructions.md`; checks HI-B6, HI-B7, HI-P7, HI-P8.

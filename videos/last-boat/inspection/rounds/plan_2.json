@@ -1,0 +1,159 @@
+{
+ "gate": "plan",
+ "round": 2,
+ "passed": false,
+ "time": "2026-12-27 07:09 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "bfa5e99ab458c837d4f7caabba8d7af59525ebee99817d7c76fd60af47fe4c74",
+ "sources": "c59aa3fc2045f1bce636473e788dda18d91e0754667927861f418afaf43b726b",
+ "items": {
+  "T1": [
+   "pass",
+   "own speech recognition on the trimmed vo.wav (7 pieces, 0 to 63.1 s): every line heard, last words 'एक नए आदमी से तुम कहते हो' included; differences are only spellings (नाओ, चुकती for झुकती)"
+  ],
+  "T2": [
+   "pass",
+   "words.json equals script.txt and nothing different was heard in the take that captions would need to follow"
+  ],
+  "T3": [
+   "pass",
+   "82.17 s to 63.1 s through 41 listed cuts in tighten_cuts.json; tighten.py has no tempo filter, so no speed-up"
+  ],
+  "T4": [
+   "pass",
+   "cuts lie in the gaps; checked the join at 43.8-44.35 s: level drops to -60 dB and the next word starts clean; shortest cut 0.105 s; no word lost in recognition"
+  ],
+  "T5": [
+   "pass",
+   "53-63 s runs at 5.48 syllables a second against 5.30 in the first 30 s and 5.64 in the middle; all last words recognised"
+  ],
+  "HI-T1": [
+   "pass",
+   "343 syllables, 5.45 a second over the whole take (kit/lang.js count)"
+  ],
+  "HI-T2": [
+   "pass",
+   "silences over 0.2 s are only 43.8-44.37 (dark) and 51.67-51.97 (before looking down), both listed in approved.md"
+  ],
+  "B1": [
+   "pass",
+   "34.0-34.6 and 37.0-38.1 s: the boatman is at (0.5, 4.0) by then, 2.4 m or more from the lens when it goes over the side and 2.8 m or more when it returns; you and the girl are clear too"
+  ],
+  "B2": [
+   "pass",
+   "0.0 slipper comes down with dust, 1.3-1.75 you turn and sit, 2.5-3.3 rise to the faces, 3.45 look over the shoulder"
+  ],
+  "B3": [
+   "pass",
+   "50.5 s: the action on 'पैर' is now the girl looking down, her face at x 0.25, y 0.39, clear of edge and caption; you beside her at x 0.72"
+  ],
+  "B4": [
+   "pass",
+   "58.3-61.9 s: the new man is out of breath from running, wipes his brow, beams because he caught the last boat; his face is in the picture then"
+  ],
+  "B5": [
+   "pass",
+   "the girl is new: cropped hair with a fringe, violet ghaghra, knotted shawl, pith bird; no girl in the earlier Hindi cast files has these"
+  ],
+  "B6": [
+   "pass",
+   "ghat, shed, board, tulsi stand, lift net, hyacinth, far lamps; in the boat cycle, betel baskets, net, bell, bailing tin, marigolds"
+  ],
+  "B7": [
+   "pass",
+   "drips, sole dust, lantern, match, roll water, push-off and mist each written to what they leave behind"
+  ],
+  "B8": [
+   "pass",
+   "41.35 s has only the small glass strike; the loudest wave is moved to the kept pause 43.75-44.35, and words.json is empty from 43.74 to 44.37"
+  ],
+  "B9": [
+   "fail",
+   "measured: 0.96 (35.5), 1.20 (40.5), 1.00 (44.7), 1.24 (46.3), 0.96 (51.5), 1.50 (55.1), 1.00 (57.8): climbs are lower, but the reversals are all still there"
+  ],
+  "B10": [
+   "fail",
+   "ran route_check.mjs: the boatman and the 'feet not seen' test are in and clean, but it still ends with 1 problem: amma 0.33 m at 58.5 s (about 0.2 m from her head, behind the lens)"
+  ],
+  "B11": [
+   "fail",
+   "both key pictures now hold: your foot is 151 px at the end of 'सूखे' (3.25) and 160 px through 'गीले' (53.91-54.23). But at 62.4-62.9, 'तुम कहते हो', your speaking face is out of the picture (x 1.66 and more)"
+  ],
+  "B12": [
+   "fail",
+   "pot now stays in Amma's arm and the boatman has a path, but that path has him at the stern (z 4.1) until 12.2 s while the plank row says he pulls it in with both hands at 6.0-7.0"
+  ],
+  "HI-B1": [
+   "pass",
+   "dripping feet (0), patch 1986 (24.2), missing reflection (35.5), five grey moonlit faces turned to you (41.4), your own wet feet (52.4); the close face is used once at 43 s"
+  ],
+  "HI-B2": [
+   "pass",
+   "the boatman's open palm: fare at 14, the boat turning over at 32.9, the coin given back at 56.8"
+  ],
+  "HI-B3": [
+   "pass",
+   "1986 patch explains forty years, the fare in annas is explained by the uncle, the board 'आख़िरी नाव रात 10 बजे' explains why there is no other boat"
+  ],
+  "HI-B4": [
+   "pass",
+   "Assam / North Bengal river at a glance: tulsi stand, lal paar sari, topor and mukut, gamchha, lungi, painted eyes on the bow"
+  ],
+  "HI-B6": [
+   "pass",
+   "44-52 s: the fallen bag stands between the lens and your feet, the check finds no open line of sight before 52.0; both ring pictures use the same lens place, before and after, 2.3 s and 1.9 s long"
+  ],
+  "HI-B7": [
+   "pass",
+   "girl replaced; uncle now clean-shaven, no cap, umbrella or dhoti, with gamosa and hilsa; your slippers are now tan sandals. Compared with the cast files and storyboards of the seven earlier Hindi films"
+  ]
+ },
+ "faults": [
+  {
+   "id": "B12",
+   "at": 6.0,
+   "what": "New with the repair: the plank has no hands. Beat 3 and the props table say the boatman draws it in with both hands at 6.0-7.0, but BOATMAN in time.js keeps him at (0.47, 4.1), behind the lens, from 0 to 12.2 s. The lens looks straight at that gunwale (z 0.3 to 0.95 at x 0.28-0.85, y 0.54-0.62), so the main action of the line is a plank sliding in by itself. Give him a timed place at the plank and a walk back to the pole, then test it against the lens; or let someone seated there pull it",
+   "weight": "serious"
+  },
+  {
+   "id": "B11",
+   "at": 62.4,
+   "what": "Beat 17 has you begin to speak on 'कहते हो' (62.48-62.90), but your face leaves the picture at 61.5 and the new man at 62.0. Start your lips on 'एक नए आदमी' (from 61.3 at the latest) or keep the face longer",
+   "weight": "small"
+  },
+  {
+   "id": "B11",
+   "at": 0.95,
+   "what": "The storyboard plants both feet at 0.95, but time.js still has EV.sit = 1.75. Built from that number, the first picture is unsettled again until 1.75",
+   "weight": "small"
+  },
+  {
+   "id": "B9",
+   "at": 46.3,
+   "what": "Six reversals of 20 to 54 cm between 35.5 and 57.8 s. The rises to the faces take 0.65 s (54.4-55.05) and 0.83 s (3.12-3.95), although the height plan says every move lasts a second or more",
+   "weight": "small"
+  },
+  {
+   "id": "B10",
+   "at": 58.5,
+   "what": "One problem left in the route test: the lens passes about 0.2 m from Amma's head (she is behind it, so not seen). Move it out or the test never ends clean",
+   "weight": "small"
+  },
+  {
+   "at": 40.95,
+   "what": "The bag 'lands on your feet', but the visibility test puts it 24 cm nearer the lens. Built really on the feet, toes can show past it; use the tested place",
+   "weight": "small"
+  },
+  {
+   "at": 33.2,
+   "what": "The boatman, 80, walks back at 2.8 m/s, a run; about 0.15 s of it is in the picture, right after the palm turns over",
+   "weight": "small"
+  },
+  {
+   "at": 56.1,
+   "what": "Still 3.3 m/s and 137 deg/s on 'चुपचाप तुम्हारा', the quietest line (was 4.5 and 175)",
+   "weight": "small"
+  }
+ ],
+ "summary": "Every serious fault of round 1 is gone: new girl, feet hidden until the reveal, both ring pictures held through their word, free way past the boatman. Sent back for one new conflict: the boatman's new path leaves the plank at 6 s sliding in without hands. Judged from the plan and its numbers; nothing is drawn yet."
+}

@@ -1,0 +1,136 @@
+{
+ "gate": "final",
+ "round": 1,
+ "passed": true,
+ "time": "2026-12-27 08:48 UTC",
+ "subject": "out/break-the-cup.mp4",
+ "subject_sha": "c1572b17f930ecd00400fa2f608052ab005c77fdcd6b1aa7379946c205704562",
+ "sources": "a1678099812be913f597078ef48a1bb212fb87d4419788f23e33728c99bee306",
+ "items": {
+  "F1": [
+   "pass",
+   "film_check report is for this exact file (sha c1572b17) and has no FAIL. All its sheets opened; LOOKs judged: 34.23 s is the bulb being switched on, 2.23/3.3/15.9/16.73/16.93/29.9 s are fast pans, 35.20 s a face change on 'pen', 40.37 s the hop out of bed, 52.33/52.67/59.6 s the lens passing his face"
+  ],
+  "F2": [
+   "pass",
+   "motion sheets 0 to 63.5 s plus full-size frames at 2.67, 6.6, 24.1, 45.4, 58.9, 61.6, 63.4 s: closest faces, hands and the signs (Dhundhpur board, stall board at 54.6 s, clock) are clean; leftover shake 0.25 px. Day to night glides at 20.2-20.9 and 29.7-30.6 s"
+  ],
+  "F3": [
+   "pass",
+   "captions against word times and recognition: 2.67 'jana', 17.5 'pi raha hai', 28.5 'pen', 54.6 'chaiwala', 58.9 'pichhe hai', 61.6 'toda tha', 63.4 'kehta hoon': same words, right moment"
+  ],
+  "F4": [
+   "pass",
+   "by numbers only: the sip is hinted at 10.8 s, first full sip 15.15 s is -4 dB against the voice, the sip from the glass (47.93 s) -0.2 dB, the one behind you (58.6 s) +1.0 dB. The cup rises just before its sound; there is no approaching machine here"
+  ],
+  "F5": [
+   "fail",
+   "recognition run on the bare take and on the film: all lines come through except 'dete ho' at 41.03-41.3 s, right in the smash: heard in the take, lost or garbled in the film in all three cuts. 'patak' before it is heard, the picture and caption carry it"
+  ],
+  "F6": [
+   "pass",
+   "smash sound 41.04 s, cup bursts 41.07 s; first smash 0.29 / 0.30 s; bulb click 34.2 s with the light at 34.23 s; pens 28.4-28.6 s. The smash covers only the helper verb 'dete ho', not a key word"
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264, yuv420p, 38.9 MB for 63.6 s, about 4.9 Mbit/s: lighter than the usual 8 to 10, and no blocks or smearing in the full-size dark frames at 14.9, 17.5 and 32.9 s"
+  ],
+  "F8": [
+   "pass",
+   "publish.md read: title and two spares, description, pinned comment, sound credit line with sfx_sources.md, sources line (invented story)"
+  ],
+  "F9": [
+   "pass",
+   "approved.md: under 70 s (63.6), told in one go, new characters in Indian clothes, the connection of empty cup and own glass shown by the same tipping at 15.4, 32.9 and 49.7 s with the drinking shadow"
+  ],
+  "HI-F1": [
+   "pass",
+   "sfx_sources.md gives an id for every clip and says CC0; I did not open the pages. Score runs 0 to 63.6 s, heartbeat slow then fast (30.4, 32.9 s), breaths, gasps, hits at 41, 51, 58.5 s. 172 cues, 136 without footsteps: a little over 90-125"
+  ],
+  "HI-F2": [
+   "pass",
+   "sound under the voice drops to 16-20 dB below it at 46.5-47.9 s, then the sip at 48.0 s is 4 dB below and the hit at 51 s 4 dB below; behind you 58.5 s: 2 dB below, louder than the bed (about 13)"
+  ],
+  "HI-F3": [
+   "fail",
+   "measured on the film: voice 9.7 dB over everything else on the whole (maker's report 9.5), just short of 10; 12.8 over the middle level of the bed, so it is the loud hits that pull it down. Words lost only at 41.0-41.3 s (F5)"
+  ],
+  "HI-F4": [
+   "pass",
+   "one Hindi line, 'Then who was drinking from it at night?', headphones line, hashtags"
+  ],
+  "HI-F5": [
+   "pass",
+   "own measure on the mp4 in half seconds and bed_check.py in 5 s windows: worst 5 s window 14.0 dB. Longest stretch wider than 15 dB is about 1.5 s (6.0-7.5 s: 15-17); 46.5-47.9 s is the planned hush, 62.0-63.1 s 20-21 dB for about a second"
+  ],
+  "P2": [
+   "pass",
+   "camera check run again: height never changes direction, no wobble, jolt 23 (max 105), tremble 0.44, stops 2.4, fastest turn 256 deg/s at 16.8 s; film itself 0.25 px"
+  ],
+  "P3": [
+   "pass",
+   "faces sharp at 6.6, 24.1, 35.0, 41.5, 58.9, 61.6 s; no sudden soft frame; people behind the window are softly out of focus on purpose"
+  ],
+  "P4": [
+   "fail",
+   "joins sheets clean. One pop: in his leap out of bed the glass is seen in front of his face and mouth at 52.20-52.27 s and is gone behind his head at 52.30 s. Three frames inside a very fast move"
+  ],
+  "P9": [
+   "pass",
+   "5.6 s hand pushing the cup into the bag, 22.2 s cup carried, 28.5 s pens, 45.4 s glass, 58.9 s both hands at the cheeks: thin line arms from the shoulder, round black hands in front of what they hold"
+  ],
+  "P10": [
+   "pass",
+   "5.0-5.9, 21.8-22.4, 28.1-29.6, 40.0-40.9 and 63.4 s: a hand on every carried thing. Cup, glass and pens in the air at 15, 31-33, 48-52 and 61 s are the ghost"
+  ],
+  "P13": [
+   "pass",
+   "smug 5.0, uneasy 23.7, relieved 44.6, terror 49.7 and 58.9, tea seller tired with a tear 61.6 s; whole and above the captions. The tea seller's cup hides only the tip of his beard; the drinking glass at 45.4 s covers the mouth as it must"
+  ],
+  "P16": [
+   "pass",
+   "15.9-16.1 and 53.7-54.0 s the lens goes through the open window over the sill, clear of the frame; 52.5 s his face comes close but is not entered"
+  ]
+ },
+ "faults": [
+  {
+   "id": "F5",
+   "at": 41.1,
+   "what": "'dete ho' is swallowed by the smash (recognised in the take, not in the film)",
+   "weight": "small"
+  },
+  {
+   "id": "HI-F3",
+   "at": 0,
+   "what": "voice 9.5 to 9.7 dB over all other sound, the range asked for is 10 to 12",
+   "weight": "small"
+  },
+  {
+   "id": "P4",
+   "at": 52.27,
+   "what": "glass drawn in front of his face for three frames of the leap, then gone behind his head in one frame",
+   "weight": "small"
+  },
+  {
+   "at": 25.6,
+   "what": "the end of the window sill pokes through the curtain as two brown squares, about 25.3 to 26.4 s and again at 53.1 to 53.6 s",
+   "weight": "small"
+  },
+  {
+   "at": 26.0,
+   "what": "the kitchen steam in the window burns out to pure white and looks more like a blaze than steam",
+   "weight": "small"
+  },
+  {
+   "at": 44.17,
+   "what": "standing to sitting cross-legged takes about 0.2 s; legs fold through a strange shape at 44.13-44.27 s",
+   "weight": "small"
+  },
+  {
+   "at": 14.9,
+   "what": "seen from outside, the cup hangs exactly on the sleeper's forehead and for a moment looks like a hat",
+   "weight": "small"
+  }
+ ],
+ "summary": "No serious fault: the film moves smoothly, the sip from the empty cup and then from your own glass is clear in pictures alone, and the face behind you lands. Small points only (one helper verb lost under the smash, voice 0.3 dB short of the range, a glass popping for three frames in a leap, sill through curtain). Sound was judged by measurement and speech recognition only; I cannot hear."
+}

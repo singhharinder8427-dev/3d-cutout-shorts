@@ -1,0 +1,42 @@
+{
+ "history": [
+  [
+   "2026-12-27 06:32 UTC",
+   "script",
+   "v1 written"
+  ],
+  [
+   "2026-12-27 06:36 UTC",
+   "waiting_voice",
+   "script gate open, waiting for the user's take"
+  ],
+  [
+   "2026-12-27 06:51 UTC",
+   "voice",
+   "take received, timing the words"
+  ],
+  [
+   "2026-12-27 07:02 UTC",
+   "storyboard",
+   "written, going to the plan gate"
+  ],
+  [
+   "2026-12-27 07:12 UTC",
+   "build",
+   "plan gate open"
+  ],
+  [
+   "2026-12-27 08:41 UTC",
+   "render",
+   "full size, blur off"
+  ],
+  [
+   "2026-12-27 09:22 UTC",
+   "done",
+   "63.3 s, 49 MB"
+  ]
+ ],
+ "stage": "done",
+ "note": "63.3 s, 49 MB",
+ "time": "2026-12-27 09:22 UTC"
+}

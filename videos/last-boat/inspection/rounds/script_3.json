@@ -1,0 +1,93 @@
+{
+ "gate": "script",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-27 06:36 UTC",
+ "subject": "script.txt",
+ "subject_sha": "84effa01cb3b638d097ea4a3f5e54493dc7542b0446fbaada802326552c86596",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "Invented story, nothing told as fact; sources.md says so. The four-anna fare in line 6 is an old man's remark, not sourced."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check --max 70 on the current file: 12 pass, 2 warn, 0 fail, about 64 s. Warnings: 17 lines and four 'you' lines, both explained in approved.md."
+  ],
+  "S3": [
+   "pass",
+   "Read all 17 lines: each has something to draw. Line 17 still shows the boat at the ghat and a new man; the whispers in lines 8 and 9 are the thinnest."
+  ],
+  "S4": [
+   "pass",
+   "Line 17 'agli raat tak' now reads as time passing until the next night, and agrees with 'agli naav subah' in line 3. Lines 15, 16, 17 and 1 follow one another."
+  ],
+  "S5": [
+   "pass",
+   "Word search of all scripts for boat, coin, wet: no other Hindi one. Read The House Is Full beside it: the closing formula is alike, but this ending is feet and a coin; the difference must show at the plan gate."
+  ],
+  "S6": [
+   "pass",
+   "No real or named person. The drowning is one sentence in line 7, forty years back; yours is only implied in lines 12 and 15."
+  ],
+  "S7": [
+   "pass",
+   "Line 17 ends 'tum kehte ho,' and line 1 is what you then say to the new man. No subscribe."
+  ],
+  "HI-S1": [
+   "pass",
+   "All Devanagari by the tool; the one new word, 'tak' in line 17, is everyday Hindi."
+  ],
+  "HI-S2": [
+   "pass",
+   "Repaired: 'agli raat tak kuch yaad nahin rehta' in line 17 is how one would say it, and the rest of the line is unaffected. Read the other lines as talk too, nothing stiff."
+  ],
+  "HI-S3": [
+   "pass",
+   "'Everyone on the Last Boat Is Wet': 7 English words, one picture, your own feet not given away. Rupees and annas only."
+  ],
+  "HI-S4": [
+   "pass",
+   "Neither script nor title claims it is true or says it is made up."
+  ],
+  "HI-S5": [
+   "pass",
+   "17 rows for 17 lines. Repaired: logic.md now says a living passenger is landed on the far bank and only the drowned never get off. One leftover sentence about the far lights is under faults, table only."
+  ],
+  "HI-S6": [
+   "pass",
+   "Fare asked only of you in line 5, four annas in line 6: both mid-river, so nobody could act sooner. Untouched by the repair."
+  ],
+  "HI-S7": [
+   "pass",
+   "Wrong from line 1, dripping that will not stop in line 4 at about 9 s, twist in line 15 at 82 percent. No YOU label planned."
+  ],
+  "HI-S8": [
+   "pass",
+   "No family death; the drowned are forty years back and nothing is gory. The batch hindi-1 exception covers it."
+  ],
+  "HI-S9": [
+   "pass",
+   "About 64 s by the tool (63 before), so roughly 345 syllables: a touch over the 'about 340' guide, inside 55 to 65 s and under 70. Complete story, last line runs into line 1. No room to add words."
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series part; the batch asks for one complete story."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S5",
+   "at": 4,
+   "weight": "small",
+   "what": "logic.md, Place: 'the far bank's lights never get nearer' now clashes with the new sentence that a living passenger is landed there as usual; you are still alive until line 12. Let the lights come nearer up to line 11 and stop, or go back, after line 12: that would also be a better hint. Table and picture only, not the script. ('at' is the line number.)"
+  },
+  {
+   "at": 8,
+   "weight": "small",
+   "what": "Carried over from rounds 1 and 2: lines 7 to 9 are three whispered explanations in a row, roughly 13 s. approved.md leaves it to the storyboard to give each its own event; check at the plan gate. ('at' is the line number.)"
+  }
+ ],
+ "summary": "Repair check of the script after round 2: the line 17 wording and the living passenger's way home are both fixed, and the only script change is one word that breaks nothing. Two small points remain, neither in the script text. Recorded as a full round because --repair is refused after a passed verdict; judged from text only, nothing was heard."
+}

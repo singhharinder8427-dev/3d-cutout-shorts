@@ -1,0 +1,136 @@
+{
+ "gate": "plan",
+ "round": 2,
+ "passed": false,
+ "time": "2026-12-27 07:19 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "08a5ca0fa626cdfc1d0fb43d584f8f2a4ba7ffdbf94726d480dbfbf351cc54fe",
+ "sources": "9bcb3b0a3aaf6f2573b26407c0e2ed1c7740154faabb5c764b3ce889c052f051",
+ "items": {
+  "T1": [
+   "pass",
+   "Speech recognition run by me on the trimmed vo.wav, in slices where the first pass skipped (33-44 s): every line of the script is heard, the last one 'gaana apne aap bajne lagta hai' ends at 63.7 s."
+  ],
+  "T2": [
+   "pass",
+   "Script, words.json and the take agree in all 226 words; tighten.py stops if captions and script differ."
+  ],
+  "T3": [
+   "pass",
+   "tighten.py only cuts silence (79.19 to 63.81 s); there is no tempo filter in it."
+  ],
+  "T4": [
+   "pass",
+   "Cuts read from tighten_cuts.json: all 0.15 s or longer and each about as long as a measured silence in the take; every word beside a cut is still recognised."
+  ],
+  "T5": [
+   "pass",
+   "54 to 64 s is about 5.0 syllables a second against about 6 in the middle: the ending is not rushed, and it is recognised whole."
+  ],
+  "B1": [
+   "pass",
+   "I projected every head, body and chair at 62.42-62.5 s, old and new places: none is in the picture at the jump at 62.45; the first child (Pinky) enters from the lower right edge at about 62.8 s, already running. Only Bhaiya, who does not jump, is there."
+  ],
+  "B2": [
+   "pass",
+   "Frame 0: seven children running round six chairs; 1.45 dark, dive; 2.4 light with two standing; 3.7 down to you wriggling."
+  ],
+  "B3": [
+   "fail",
+   "Beat 16, 61.6-62.5 s: the picture that ends the film cannot show what the beat says. Bhaiya's raised hands are left of the frame the whole time; only a huge slice of his head is in."
+  ],
+  "B4": [
+   "pass",
+   "Beat 8 now has Meenu clutching her hands and Bhaiya frowning, beat 10 Bhaiya no longer laughing, beat 11 names only those really at the wall and gives Tara and Pinky their own reaction."
+  ],
+  "B5": [
+   "pass",
+   "Railway-quarter front room with a birthday game: not in the used list. Clothes compared with the cast files of the seven Hindi films; the one near repeat is under HI-B7."
+  ],
+  "B6": [
+   "pass",
+   "Room plan and 'Lived in' paragraph: takht, TV under crochet, showcase, trunk, railway calendar and coat, water pot, shoes by the door, plates and cake."
+  ],
+  "B7": [
+   "pass",
+   "'Every effect finished' covers light off and on, chair thump, drag lines that stay, bulb sag, creased sweater."
+  ],
+  "B8": [
+   "pass",
+   "I measured vo.wav: a silence of 0.25 s now stands at 45.19-45.44 s, right before 'chudiyon' (45.455). The clicks at 1.45 and 8.65 s fall on words, but on the words they illustrate."
+  ],
+  "B9": [
+   "pass",
+   "route.js: 2.2 m down to 0.9 m at 45.4 s, then up to 2.2 m; 1.65-1.67 m from 7 to 28 s; three height turns in the whole film."
+  ],
+  "B10": [
+   "pass",
+   "I ran route_check.mjs: 0 problems, 36.4 m, 4.8 m/s, 48 deg/s, nearest head 0.60 m, and it now tests the jump. It does not test Golu at 24.5-25.2 or Bhaiya at 61.6-62.5, where I found the two faults below."
+  ],
+  "B11": [
+   "fail",
+   "24.6-25.0 s 'haath nahi': Golu now stands at the right place at the right time, but you run between him and the lens exactly then."
+  ],
+  "B12": [
+   "pass",
+   "Rows for the five chairs' return and for PLAY at 23.3, 32.5 and 39.8 s are there; chair a's row and Golu's path agree with time.js (25.4-26.25 s)."
+  ],
+  "HI-T1": [
+   "pass",
+   "The maker counts 5.4 syllables a second, my own rougher count gives 5.7: fast, inside or just above the wanted pace."
+  ],
+  "HI-T2": [
+   "pass",
+   "Silences left in vo.wav: 0.38 s before 'par neeche', 0.25 before 'kisi ki god', 0.23 before 'aaj mera bhi', all listed; all others 0.22 s or less."
+  ],
+  "HI-B1": [
+   "pass",
+   "Dim shape 1.45, clear girl 26.55, big beside you 33.95, lap 43.6, arms 46.4, face 48. The dark at 41.4 also shows her waiting on the chair before you sit."
+  ],
+  "HI-B2": [
+   "pass",
+   "21.2-22.0 s: you sit front left with nothing before you, head at x 0.27 y 0.41, lap at y 0.56 above the caption, Golu beside you at x 0.6. In round 3 her lap is at x 0.21 y 0.55, equally clear."
+  ],
+  "HI-B3": [
+   "pass",
+   "Why nobody takes the chair away (losers carry, and fear it), why no grown-up comes (shadows on the lit curtain), where the chair came from (drag marks from the store door) are all drawn."
+  ],
+  "HI-B4": [
+   "pass",
+   "Takht with bolsters, TV under crochet, trunk with quilts, calendar, peg rail with railway coat, alpana, samosas, Hindi banner: Indian at a glance."
+  ],
+  "HI-B6": [
+   "pass",
+   "Round 3: you are seated from 33.9 s, the two heads equally large (15 % of the height) at x 0.22 and 0.81 until the light at 34.98, about 1 s. Lap picture 43.7-45.3 s: lap at y 0.49, feet at 0.66, legs clear of the caption."
+  ],
+  "HI-B7": [
+   "pass",
+   "Powder-blue safari suit instead of the sweater: searched the other videos, no Hindi film has one. The other rows are unchanged."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B3",
+   "at": 62.0,
+   "weight": "serious",
+   "what": "New with the repaired ending. The storyboard says the picture 'holds only the player' and that Bhaiya's 'both hands are in the air' while the key sinks. By route.js and time.js the lens comes to 1.2-1.6 m from him: a cut-off piece of his head fills about the left third of the picture and more than half its height from 61.8 to 62.5 s (right edge x 0.24-0.37), against the edge of the player, and his hands (x about -0.1 to -0.4) are never in. The last scare gets a giant sliced face instead of the proof that nobody pressed the key. Either he stands clear of this picture, or he is far enough in that face and both empty hands are seen beside the player; add him to the test for 61.6-62.5 s."
+  },
+  {
+   "id": "B11",
+   "at": 24.7,
+   "weight": "small",
+   "what": "You run past close to the lens (1.6-1.8 m, head a quarter of the picture high): at 24.7 s your head covers x 0.17-0.61, y 0.42-0.66, at 24.9 s x 0.36-0.76. Golu's hand on the carved post is at x 0.50 y 0.42, so the reach and the recoil are behind your hair and body on 'haath nahi'. Start your run about half a second later or send you behind; test Golu's hand and the chair back for 24.5-25.2 s."
+  },
+  {
+   "at": 34.4,
+   "weight": "small",
+   "what": "'Until 34.7 nobody but the two of you in the picture' is not so: Pinky stands small behind you at x 0.73 from 33.8 and is in the gap between the two of you (x 0.57 to 0.53) from 34.4 s, while she pats her lap; Meenu is at the wall at x 0.38. They are smaller and farther back, so the pair still reads, but Pinky could wait outside until 34.7."
+  },
+  {
+   "at": 46.4,
+   "weight": "small",
+   "what": "Left over from the old outfit: 'Every effect finished' still says the sweater creases under her arms, and cast.js still draws the knitted sweater over a white shirt in mustard. The build must follow the new cast table."
+  }
+ ],
+ "summary": "Repair check: the three serious faults of round 1 are gone (round 3 picture, lap joke, jump to frame 0) and nearly all small ones. The new close look at the player cuts a giant slice of Bhaiya's head into the last picture and leaves his empty hands outside, and Golu's recoil is hidden by you running past. Judged from the film's own numbers and silence measurements; I did not hear it."
+}

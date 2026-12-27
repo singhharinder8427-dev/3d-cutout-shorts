@@ -1,0 +1,179 @@
+{
+ "gate": "plan",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-27 07:04 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "88be25f04adeb221b0be274519950e8fcf8f3b1460b40c6316b3076d0a5ac462",
+ "sources": "2cb487e6eb34be9416ed28435269ecf5b501fa0a8ee8d95edbfcbb4de7aa14af",
+ "items": {
+  "T1": [
+   "pass",
+   "Speech recognition of the take (out/heard_*.json) carries every script word incl. the last line to 'सबसे कहता हूँ'; 223 timed words equal the script's 223; only spelling differs."
+  ],
+  "T2": [
+   "pass",
+   "I compared the heard text with script.txt line by line: nothing said differs from script or captions."
+  ],
+  "T3": [
+   "pass",
+   "tighten.py only cuts and joins, then sets level; there is no tempo filter. 75.9 s to 63.2 s comes from pauses alone."
+  ],
+  "T4": [
+   "pass",
+   "Measured the level inside all cuts of 0.1 s or more: none contains sound above -38 dB (speech averages -21), so no word is clipped; shorter cuts are skipped by the script."
+  ],
+  "T5": [
+   "pass",
+   "Judged by numbers and recognition: from 52.7 s the read is about a third quicker than before (about 7.2 against 5.8 by the same count), but that is the user's own read, untouched, and the recogniser caught it, with one word split ('कुल्हड़' at 60.0). No further trimming there."
+  ],
+  "B1": [
+   "pass",
+   "Followed the arrows in route.js: stall, platform, over the lane, window, room, out of the same window, platform, stall. One connected curve, first key equals last key."
+  ],
+  "B2": [
+   "pass",
+   "Frame 0: the cup is in the air at (0.38, 0.84), smash at 0.3; then the pour to 1.1, pointing at 1.2, wagging finger at 2.3, you by 4.0."
+  ],
+  "B3": [
+   "fail",
+   "16.3 to 17.8 s: neither the cup nor your face is in the picture while the voice says 'कोई चाय पी रहा है'; the planned action on पी (an eye opens, 17.52) is behind the lens. Other lines land."
+  ],
+  "B4": [
+   "pass",
+   "Read every beat: you, tea seller, porter (satisfied, later backs away) and sleeper each have a feeling with a cause and an act."
+  ],
+  "B5": [
+   "pass",
+   "Platform tea stall and rented room beside a station are not in the channel's used list; clothes and shoes are listed for each. People are judged in HI-B7."
+  ],
+  "B6": [
+   "pass",
+   "Stall: stove, kettle, cup stacks in straw, jars, marigold, matka. Room: trunk, calendar, Saraswati print, rope line, cooker, bucket. Lane and station wall are furnished too."
+  ],
+  "B7": [
+   "pass",
+   "The 'Every effect finished' list gives contact, reaction and remains for smash, pour, steam, drop, sip and fog; shards stay to the end."
+  ],
+  "B8": [
+   "pass",
+   "Heroes named: sip and smash. The twist sip has a measured quiet of 0.94 s at 49.18; the second smash (41.05) has its gap only at 42.88, after the shards."
+  ],
+  "B9": [
+   "pass",
+   "Lens height is 1.18 m in every key of route.js, no climbs."
+  ],
+  "B10": [
+   "pass",
+   "Ran route_check.mjs: 37.7 m, 4.1 m/s, 230 deg/s, jolt 9, no problems. Its list of sights has no entry between 15.7 and 18.0 s, which is why it missed the hole in B3."
+  ],
+  "B11": [
+   "fail",
+   "17.07 to 17.93 s 'कोई चाय पी रहा है': the lens sweeps the far wall of the dark room, heading 127 to 285 degrees; no cup, no drinker, no you."
+  ],
+  "B12": [
+   "fail",
+   "No row for the porter's cup that he slurps from in beats 2-3 and holds to his chest at 54-59, nor for the half-filled cup the tea seller holds at 11.2."
+  ],
+  "HI-T1": [
+   "pass",
+   "Counted about 320 to 365 syllables (depends on silent vowels) in 63.2 s: 5.1 to 5.8 a second with pauses, in the range of the approved films."
+  ],
+  "HI-T2": [
+   "pass",
+   "Measured quiet stretches of 0.25 s or more at 13.8, 14.9, 16.1, 29.8, 33.5, 42.9, 44.3, 47.0, 49.2, 52.4, 54.0, 57.4, 58.9; the story pauses are listed in approved.md."
+  ],
+  "HI-B1": [
+   "pass",
+   "Falling tea, drinking cup, wet lip mark, shadow, shadow with glass, then itself once at 58 to 59.3; you see it before the person each time."
+  ],
+  "HI-B2": [
+   "pass",
+   "The sip is first the uncle upstairs (18.0), then beside the ear (32.6), then your own glass (48.0), one motion and one recording."
+  ],
+  "HI-B3": [
+   "pass",
+   "Chimney steaming under the window at 26.6 and the footbridge explain the excuse and the quick run back. The open winter window is noted under also."
+  ],
+  "HI-B4": [
+   "pass",
+   "Bed, trunk, calendar, rope line, stove with cooker, lota, bucket, broom listed for the room; gamchha, kulhads, matka and lemon-chillies at the stall."
+  ],
+  "HI-B6": [
+   "fail",
+   "The sentence is plain and the held picture works: at 48 to 51 s glass (0.35, 0.35), your face (0.65, 0.38) and shards (0.2, 0.75) are all in frame. But the first 'before' is not seen as promised: the cup leaves the frame at 16.0 and next shows at 17.9, already sinking."
+  ],
+  "HI-B7": [
+   "fail",
+   "The porter (0.0 s) has a thick handlebar moustache, a head cloth, kurta and dhoti: the same set as Milk packet's finished milkman in cast.js (orange turban, handlebar, kurta, dhoti). The table compares with an old design (brown cap, maroon sweater) that is not in that film."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B3",
+   "at": 16.3,
+   "weight": "serious",
+   "what": "First scare: the cup leaves the frame at 16.0 and your face at 16.2; until 17.8 only dark room goes by in the film's fastest turn (230 deg/s). The eye that opens on पी (17.52) cannot be seen. Let the lens reach the 'same picture' (you right, cup left) by about 17.0, or stay with the drinking cup until पी."
+  },
+  {
+   "id": "B11",
+   "at": 17.1,
+   "weight": "serious",
+   "what": "Same hole: 'कोई चाय पी रहा है' is said over an empty wall. The words must land on the cup drinking."
+  },
+  {
+   "id": "HI-B6",
+   "at": 15.0,
+   "weight": "serious",
+   "what": "Same hole: the 'before' (cup in the air 15.2 to 18.0) is visible for only about 0.8 s from a moving lens, then again as it sinks. Show night one's second sip in the same framing as nights two and three, so the glass is recognised at once. Add cup and face at 16.5, 17.1, 17.5 to route_check."
+  },
+  {
+   "id": "HI-B7",
+   "at": 0.0,
+   "weight": "serious",
+   "what": "The porter in the very first picture repeats the milkman of Milk packet: handlebar moustache, cloth on the head, kurta and dhoti. The user asked for no old characters. Give him another face, hair and lower garment (the red coolie shirt and brass armband can stay), and check the table against each film's finished cast.js, sister films too."
+  },
+  {
+   "id": "B12",
+   "at": 6.2,
+   "weight": "small",
+   "what": "Add rows: porter's cup in beats 2-3 (his first one is smashed at 0.3) and at 54-59, joined to the 59-63 row that has him take it from the tray; the tea seller's half-filled cup at 11.2, from where to where."
+  },
+  {
+   "at": 57.9,
+   "weight": "small",
+   "what": "The thing is switched on at 57.9 while its place is already in the frame (its left side from about 57.3), so it would pop in. Have it there before the lens turns, or move it further right."
+  },
+  {
+   "at": 58.44,
+   "weight": "small",
+   "what": "The tea seller is out of frame from 58.2, so 'on पीछे his eyes go over your shoulder' is not seen; put the look at 57.9. It also stands beside the counter end (z -0.95), not on the line behind you as he sees you."
+  },
+  {
+   "at": 36.0,
+   "weight": "small",
+   "what": "The row of pens is centred at z -1.15 and the steel glass stands at z -1.06 on the same table: they overlap. Separate them."
+  },
+  {
+   "at": 26.0,
+   "weight": "small",
+   "what": "You are out of the picture from 25.7 to 27.0, so waving the steam away on भाप is not seen; you return at 27.1. Keep the laugh and nod for 27.3 to 28."
+  },
+  {
+   "at": 20.1,
+   "weight": "small",
+   "what": "Clothes are changed from 20.1, but your face is still at the right edge until about 20.3. Start the change at 20.4."
+  },
+  {
+   "at": 53.6,
+   "weight": "small",
+   "what": "On भागते you are off screen: the bed leaves at 52.4 and the lens is in the window at 53.8. The run over the bridge is not in the picture; give your path in numbers so that you enter from the side running, not appear."
+  },
+  {
+   "at": 18.0,
+   "weight": "small",
+   "what": "You sleep with the window open in January fog. One small reason in the picture (a shutter that does not close, a missing pane) closes the question."
+  }
+ ],
+ "summary": "Clear story and a strong held twist picture, but the first scare's words fall on an empty dark wall, and the porter in frame 0 looks like the milkman of Milk packet. The voice was judged by numbers and speech recognition only; I cannot hear it."
+}

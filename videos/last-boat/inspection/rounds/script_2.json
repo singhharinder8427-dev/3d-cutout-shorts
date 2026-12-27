@@ -1,0 +1,99 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 06:35 UTC",
+ "subject": "script.txt",
+ "subject_sha": "64bad55b9ea44d7753699602b980d9bb0aee067790b71f0a9ee878be8ba571a0",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "Invented story, nothing told as fact; sources.md says so. The four-anna fare is an old man's remark, not sourced."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check --max 70 on v2: 12 pass, 2 warn, 0 fail, about 63 s. Warnings: 17 lines, and 'you' words in four lines; both explained in approved.md."
+  ],
+  "S3": [
+   "pass",
+   "All 17 lines read: each has a thing to draw. New line 17 has the boat at the ghat and a new man; lines 8 and 9 stay the thinnest (whispered talk)."
+  ],
+  "S4": [
+   "pass",
+   "Repaired: line 17 now says 'agli raat', so it no longer clashes with 'agli naav subah' in line 3. Lines 16, 17 and 1 follow each other."
+  ],
+  "S5": [
+   "pass",
+   "Word search of all scripts: no other Hindi one has a boat, coin or wet feet. The ending was compared with The House Is Full: logic.md now fixes a different picture (wet feet, coin back, dry shoes on the plank). To be seen at the plan gate."
+  ],
+  "S6": [
+   "pass",
+   "No real or named person. The drowning is one sentence in line 7, forty years back; yours is only implied in lines 12 and 15."
+  ],
+  "S7": [
+   "pass",
+   "New line 17 still ends 'tum kehte ho,' and line 1 is what you then say to the new man. No subscribe."
+  ],
+  "HI-S1": [
+   "pass",
+   "All Devanagari by the tool; the new words in lines 4 and 17 (inke, agli raat, khadi hai) are everyday ones."
+  ],
+  "HI-S2": [
+   "pass",
+   "Line 4 repaired: 'par' now stands at the contrast and 'inke' says whose feet. Line 17 is understandable, with one small wording point under faults."
+  ],
+  "HI-S3": [
+   "pass",
+   "'Everyone on the Last Boat Is Wet': 7 English words, one picture, your own feet not given away. Rupees and annas only."
+  ],
+  "HI-S4": [
+   "pass",
+   "Neither the script nor the title claims it is true or says it is made up."
+  ],
+  "HI-S5": [
+   "pass",
+   "17 rows for 17 lines. The boatman's reason to take a living passenger is now written (poor, no other night boat, nobody stood up for years) and row 17 is the next night. One small gap from the new reason is under faults."
+  ],
+  "HI-S6": [
+   "pass",
+   "Lines 5 and 6: fare asked only of you, then four annas. Both come mid-river, so a sensible person could not act sooner. Unchanged by the repair."
+  ],
+  "HI-S7": [
+   "pass",
+   "Wrong from line 1, dripping that will not stop in line 4 at about 9 s, twist in line 15 at 82 percent. No YOU label is planned."
+  ],
+  "HI-S8": [
+   "pass",
+   "No family death. The drowned are forty years back, nothing gory; the batch hindi-1 exception covers it."
+  ],
+  "HI-S9": [
+   "pass",
+   "About 63 s by the tool, so about 340 syllables: at the upper edge, under 70. Complete story, no part 2, last line runs into line 1."
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series part; the batch asks for one complete story."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S2",
+   "at": 17,
+   "weight": "small",
+   "what": "Line 17: 'agli raat kuch yaad nahin rehta' sounds slightly off; 'अगली रात तक कुछ याद नहीं रहता' (by the next night) is how one would say it. One word. ('at' is the line number.)"
+  },
+  {
+   "id": "HI-S5",
+   "at": 7,
+   "weight": "small",
+   "what": "The new reason says living passengers' fares are the boatman's income, but logic.md also says the boat never arrives and the far lights never get nearer. Add how an ordinary living passenger gets home, e.g. he lands them and only the drowned never get off. Table only, not the script. ('at' is the line number.)"
+  },
+  {
+   "at": 8,
+   "weight": "small",
+   "what": "Not repaired, carried over from round 1: lines 7 to 9 are three whispered explanations in a row, roughly 13 s. approved.md leaves it to the storyboard to give each its own event; check at the plan gate. ('at' is the line number.)"
+  }
+ ],
+ "summary": "Repair check of v2: the four faults sent for repair in round 1 (line 4 word order, line 17 same night, the boatman's reason, the ending's picture) are answered and nothing next to them broke; three small points remain. Recorded as a full round because --repair is only accepted after a sent-back verdict and round 1 had passed; judged from text only, nothing was heard."
+}

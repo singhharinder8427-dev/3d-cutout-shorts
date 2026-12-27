@@ -1,0 +1,103 @@
+{
+ "gate": "final",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 09:29 UTC",
+ "subject": "out/musical-chairs.mp4",
+ "subject_sha": "30112818494b3f5d3f185052d2fde9047e8486fb4ac4784a9bb163ae49efb5f2",
+ "sources": "d32a80eeab949f121c0971b2bca686beffc380811fbe9527b7421b7dda7f0bdf",
+ "items": {
+  "F1": [
+   "pass",
+   "film_check on this exact file: no FAIL. Opened every LOOK: 1.53, 2.43, 8.73, 9.33, 27.53, 35.03, 41.40, 52.23, 59.07, 59.47 are all the lamp going out or on, with the girl appearing and vanishing on the same frame; 8.77-9.33 'soft' is only the dark; 47.5-48.0 'tremble' is the boy shivering, wall clock and calendar stay calm."
+  ],
+  "F2": [
+   "pass",
+   "Picture not touched by the repair (only cues.mjs and audio.json changed). Repaired seconds 57.70-58.33 and 60.80-61.43 s opened frame by frame, look-here sheets 26.6-59.5 s: clean. The one-frame elbow jump at 46.33 s is still there, small."
+  ],
+  "F3": [
+   "pass",
+   "Against word times: 8.2 रोकते ही, 26.55 चार, 34.2 दो, 57.2 गायब है, 60.3 अभी, 61.1 हुई, 62.5 आप, 63.0 बजने: right word, right moment, spelled as in the script."
+  ],
+  "F4": [
+   "pass",
+   "By numbers only, after the remix: STOP and switch -9.0 dB, bangles in the second dark -9.0, bangles before चूड़ियों at 45.2 s -4.9 (still the loudest effect), song at 61.9 s -8.0 dB against the voice."
+  ],
+  "F5": [
+   "fail",
+   "large-v3-turbo, same cuts on bare take and film. Repaired: छोड़ती right in every cut, हुई right in most (हुए in the two shortest cuts and the whole-film run). Still different: 45.45 चूड़ियों is जूडियों in every film cut and चूडियों in every bare cut; 57.10 गायब is घायब/खायब in 5 of 6 film cuts, right in every bare cut; 61.40 गाना is काना in 2 of 6. Each time only the first consonant changes; the rest of every word is right."
+  ],
+  "F6": [
+   "fail",
+   "The hits are off गायब, छोड़ती and हुई now: 56.35, 57.81, 59.40, 61.1 s, in the gaps. But the hit and stab for the lamp's first dip now start at 57.81 s, while the picture is still the bright wall with the smiling boy; the lamp drops at 58.10-58.13 s, about 0.3 s later. The second dip at 59.40 s is on its frame."
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264, 64.1 s, 50.8 MB. Picture 6.1 Mbit/s, under the usual 8 to 10, but the dark at 44-50 s shows no blocks at full size."
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title, description, pinned comment, credits (CC0, own tune) and sources (invented story)."
+  ],
+  "F9": [
+   "pass",
+   "64.1 s, under 70; one whole story; new Indian characters; standard characters; CC0 only; chair empty in light and taken in dark is shown large at 33.6-35.9 s and the emptied photo is held 55.7-57.7 s."
+  ],
+  "HI-F1": [
+   "pass",
+   "sfx_sources.md lists CC0 freesound clips with ids and the page pattern; every id used in sound_prep.py is listed. 138 cues without footsteps, 402 with. Score runs 0 to 64.1 s; heartbeat slow 27.6, mid 33.45, fast 44.4 s; gasps, breaths, a hit on each scare."
+  ],
+  "HI-F2": [
+   "pass",
+   "43.1-43.9 s lies 19 to 29 dB under the voice, then the lap at 44.2-44.6 s at -10 to -13 dB, bangles at 45.1-45.4 s -5 dB and the grab at 46.5 s -7 dB."
+  ],
+  "HI-F3": [
+   "pass",
+   "Voice over everything else in the finished file, measured by me: 11.8 dB on the whole (audio_report 11.3), inside 10 to 12. Per word 11.1 dB before 45 s and 9.0 after (was 5.8); चूड़ियों 18.3, गायब 4.3, छोड़ती 8.8, हुई 9.4 dB. The recognition remainder is under F5."
+  ],
+  "HI-F5": [
+   "pass",
+   "Every second measured: 7.5 to 15 dB under the voice from first to last; only 43.0-43.9 s is lower (-21.5), the planned near silence."
+  ],
+  "HI-F4": [
+   "pass",
+   "One Hindi line, one English question 'Would you sit on the last chair?', the headphones line, hashtags."
+  ]
+ },
+ "faults": [
+  {
+   "id": "F5",
+   "at": 45.45,
+   "what": "First consonant of चूड़ियों (heard as जूडियों), गायब (57.10, घायब) and at times गाना (61.40, काना) is still changed by the bed for the recogniser, though चूड़ियों stands 18 dB over it. Low tones (under 500 Hz) fill the short stop before च. The bare take is right with large-v3-turbo in every cut, so it is the mix, not the recogniser as answers.md says (that holds for the small model). Small: one consonant, the caption shows the word, the rest is clear. If remixed again: dip the low bed for about 0.1 s before these words.",
+   "weight": "small"
+  },
+  {
+   "id": "F6",
+   "at": 57.81,
+   "what": "Hit and stab come about 0.3 s before the lamp dips (58.10-58.13 s), over the smiling boy on the bright wall. Moved there to free छोड़ती; may read as an early sting.",
+   "weight": "small"
+  },
+  {
+   "id": "F2",
+   "at": 46.33,
+   "what": "Known and left: her elbow jumps from the armrest side to the front of her dress in one frame, in the dark.",
+   "weight": "small"
+  },
+  {
+   "at": 44.2,
+   "what": "The lap hit is softer after the remix: second 44 is now 12.3 dB under the voice (was 8.6), about the level of the ordinary bed. It still stands out because the second before is nearly silent.",
+   "weight": "small"
+  },
+  {
+   "at": 58.27,
+   "what": "Known and left: the caption वो छोड़ती lies across his eyes and teeth for some frames; बजने on Pinky's face at 63.0 s.",
+   "weight": "small"
+  },
+  {
+   "at": 62.85,
+   "what": "Known and left: Bhaiya's terrified eyes turn into a plain worried face in one frame.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check: the remix cleared the serious fault. छोड़ती and हुई are free of the hits, the voice stands 11.8 dB over the rest, and what remains is one blurred first consonant in चूड़ियों and गायब for speech recognition and a sting 0.3 s early at 57.8 s, both small. Sound was judged by numbers and speech recognition, not by ear."
+}

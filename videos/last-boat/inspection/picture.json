@@ -1,0 +1,183 @@
+{
+ "gate": "picture",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-27 08:40 UTC",
+ "subject": "scene.js",
+ "subject_sha": "e89959b5fe45bbd2934403f040f1c3ab99d6a8911de1c1d210b995bb281b792e",
+ "sources": "24aef07e5394ee5aa23c3e48a286a02d9720a290dca4a333670cb9d30f80f70b",
+ "items": {
+  "P1": [
+   "pass",
+   "ran tools/qa.mjs --all myself: all 17 beats pass, camera passes, peak 4.86 m/s at beat 10; matches the new report"
+  ],
+  "P2": [
+   "pass",
+   "camera check: tremble 0.39 of 1.25, no wobble, hardest jolt 19 of 105 at 35.5 s; stills 34.0-34.6 and 52.0-52.6 move one way only"
+  ],
+  "P3": [
+   "pass",
+   "faces sharp at 13.15, 18.14, 38.06, 55.0, 61.9; only far background and near floor are soft (stills have no motion blur, so smear is for the final check)"
+  ],
+  "P4": [
+   "pass",
+   "join pairs 3.34/3.37 to 57.57/57.60 match; the only one-frame change is the lantern dying at 41.37, which is the story"
+  ],
+  "P5": [
+   "pass",
+   "light goes out in one frame at 41.37 on the word; it returns gradually 43.9, 44.6, 45.0, 46.0"
+  ],
+  "P6": [
+   "pass",
+   "0.00-0.70 s frame by frame: both sandals come down, the second is planted by 0.13 and stays put to 0.70; no sideways shin, no snap at 0.433-0.467, no torn flap. 61.0-62.4 the new man still steps foot by foot. A ball hip still shows, listed as small"
+  ],
+  "P7": [
+   "pass",
+   "57.93-58.2 s: the boatman turns and leaves showing his back, bald back of head and gamchha"
+  ],
+  "P8": [
+   "na",
+   "no walking animal; only a pith toy bird and a dead fish on a string"
+  ],
+  "P9": [
+   "pass",
+   "5.95, 13.4, 16.7, 22.0, 31.9, 45.0, 50.8, 57.9 s: arms now lie on top of the thighs, joined at the shoulder; 59.1-59.3 the hand reaches the bag handle with the whole arm visible"
+  ],
+  "P10": [
+   "pass",
+   "57.85-58.6 s the coin sits against the fist and closes into it at 58.75-58.9"
+  ],
+  "P11": [
+   "fail",
+   "37.2-37.5 s: from outside you are still a torso with a white oval in front and no legs below; not repaired, the maker says so"
+  ],
+  "P12": [
+   "pass",
+   "57.93, 57.95, 57.97, 58.05 and 33.5 s: the boatman narrows to about two thirds and widens again, no thin strip"
+  ],
+  "P13": [
+   "pass",
+   "31.2, 31.4, 31.8, 32.0, 32.2, 32.4 s: the boatman's whole mouth is clear of your head; also whole at 23.0-24.3"
+  ],
+  "P14": [
+   "pass",
+   "shadows start at the feet at 14.0, 57.3, 61.9 and fall away from the lantern; soft blue, not black"
+  ],
+  "P15": [
+   "pass",
+   "lantern: lit 41.33, red wick 41.37 and 41.52, smoke 41.8-41.9; drips fall and ring at 11.0 and 39.6"
+  ],
+  "P16": [
+   "pass",
+   "no picture shows the lens in a thing; nearest is the bag at 34.2-34.4 and 37.7, large but not filling. The numeric solid hits (beats 1-5, 17) show nothing in the pictures I opened"
+  ],
+  "P17": [
+   "pass",
+   "board reads correctly and rests whole 5.33-6.4 s; 1986 plate correct at 61.0"
+  ],
+  "P18": [
+   "pass",
+   "18.5, 39.5 and 53.6 s: uncle has a small dark mole on the cheek, no red trickle"
+  ],
+  "P19": [
+   "pass",
+   "fastest turn 143 deg/s at 34.4 s, limit 345"
+  ],
+  "P20": [
+   "pass",
+   "wet feet are given in line 1; your own feet are behind the bag 42.0-52.1 and nothing shows them early"
+  ],
+  "P21": [
+   "pass",
+   "emptiest pictures 17.6, 21.2, 30.8, 45.4 s are short pans that still hold deck, river or a face edge"
+  ],
+  "P22": [
+   "pass",
+   "planks, patched hull, betel baskets, hyacinth, lift net, stubble, wet cloth sheen at 11.0 and 34.9"
+  ],
+  "P23": [
+   "pass",
+   "uncle's lips move 19.2-20.0, boatman's 31.8-33.0, amma's 38.3, girl's 50.2, yours 61.0-61.4; others stay shut"
+  ],
+  "P24": [
+   "fail",
+   "31.4-32.6 s the open palm now reads beside him and turns over at 32.8-33.0; but 24.0-24.6 his arm still ends behind you, no hand on the plank, and 5.8-6.6 the push-off still shows only an arm end over the bag"
+  ],
+  "P26": [
+   "pass",
+   "no emblem or logo seen; red cloth at the bow is plain, gamchha is a check"
+  ],
+  "P25": [
+   "pass",
+   "63.27 and 0.00 are the same picture with the sandal coming in at the right"
+  ],
+  "HI-P1": [
+   "pass",
+   "sari with red border, topor, mukut, lungi, gamosa, kurta, kajal and bindi at 2.5, 18.1, 38.1"
+  ],
+  "HI-P2": [
+   "pass",
+   "dark river, one warm lantern, faces readable at 4.0 and even in the dark at 41.9 and 42.6"
+  ],
+  "HI-P3": [
+   "pass",
+   "dread 24.6, shriek with hair on end 41.3 and 42.6, drained face 55.0"
+  ],
+  "HI-P4": [
+   "pass",
+   "captions are white in every picture opened, as in the storyboard"
+  ],
+  "HI-P5": [
+   "pass",
+   "hilsa on a string, clay pot of sweets, alta on the bride's feet, pith bird, marigold at the bow"
+  ],
+  "HI-P6": [
+   "pass",
+   "all camera numbers inside calm/hindi.json, seven of seven"
+  ],
+  "HI-P7": [
+   "pass",
+   "2.90 against 53.9 s, same place: my feet were dry in pale trousers on a dry patch, now hem is dark, feet shine and the pool is round them"
+  ],
+  "HI-P8": [
+   "pass",
+   "compared with three stills each of seven earlier Hindi films: moustache and muffler, topor pair, bald boatman and cropped girl are in none; Indian dress in every scene"
+  ]
+ },
+ "faults": [
+  {
+   "id": "P6",
+   "at": 0.4,
+   "what": "0.23-0.6 s: where the near thigh meets the hip there is still a round ball with a raised rim, like a doll's joint, large at the right. The leg itself is whole and planted now.",
+   "weight": "small"
+  },
+  {
+   "id": "P11",
+   "at": 37.4,
+   "what": "From outside you are a torso with no legs (37.2-37.5), not repaired.",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 24.3,
+   "what": "The hand on the 1986 plank (24.0-24.6) and the boatman's push-off (5.8-6.6) still cannot be read in the picture.",
+   "weight": "small"
+  },
+  {
+   "at": 0.4,
+   "what": "Your folded arm is still a doubled stick: the elbow points past the hand across the girl's cheek and lap (0.1-0.7), so it looks as if you hold a rod at her.",
+   "weight": "small"
+  },
+  {
+   "at": 58.9,
+   "what": "Your elbow is higher than before but is still a straight double stick pointing down to the right (58.5-59.1).",
+   "weight": "small"
+  },
+  {
+   "at": 62.0,
+   "what": "The new man's folded arm is still a stick poking out from his side (61.8-62.4), not repaired.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The one serious fault is gone: in the first second the second leg now lands and stays planted, with no snap or torn cloth. The boatman's mouth, turning palm and back are repaired and nothing beside them broke; what remains is small (ball hip, stick elbows, hidden legs at 37 s, two hands out of view). Judged on stills only: no sound, no motion blur, and there were no repaired_ sheets, so I drew 72 stills myself."
+}

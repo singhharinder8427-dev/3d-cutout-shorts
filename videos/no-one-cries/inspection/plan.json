@@ -1,0 +1,126 @@
+{
+ "gate": "plan",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-27 07:16 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "56d14375d09fac6b7671a9810e3db3c1d8fa33239c1e1118c22db7608ed6d75a",
+ "sources": "901782f1a3552cdfb45d49be5b8be5028d1a670cc0c07dc10675e15e0d1a401a",
+ "items": {
+  "T1": [
+   "pass",
+   "Ran asr_words.py on a copy of vo.wav: 224 of 224 script words matched, the last word इसीलिए included. Three near-misses of the recogniser only (पोंछ/पूँचते, देती/दी, हुए/वे)"
+  ],
+  "T2": [
+   "pass",
+   "words.json is word for word the script and the recogniser found no real difference between take and script"
+  ],
+  "T3": [
+   "pass",
+   "tighten.py only removes pauses, adds 3 dB and a limiter; there is no tempo filter"
+  ],
+  "T4": [
+   "pass",
+   "74.4 s to 62.2 s with 37 cuts, the shortest 0.11 s. Loudest 10 ms inside any cut is -41 dB against speech at -21 dB, so no word is cut; the words round each cut are still recognised"
+  ],
+  "T5": [
+   "pass",
+   "57.4 to 61.8 s: every word of the last line recognised, pauses of 0.25 s after रात and 0.18 s before इसीलिए remain. Judged by numbers, not by ear"
+  ],
+  "B1": [
+   "pass",
+   "Followed all arrows in route.js: yard, veranda, lane, her door, back, our door, room, door, portrait; both doors are crossed inside their frames, no cut. At the window (55.5-57.4) the lens looks through and stays at x 0.92, it does not go to her table as the route line says"
+  ],
+  "B2": [
+   "pass",
+   "0-1.4 s the garland lands on the portrait, 1.4-2.2 s the lens backs down the yard and people enter from both sides (man at x 0.13 at 1.8), 2.2-3.0 s elder, Nani, you, mother and child are whole; something new every second"
+  ],
+  "B3": [
+   "pass",
+   "Recomputed the crowd every 0.2 s: at 2.4-2.8 s eight faces with 62-100 % seen, at 8.8-9.4 s eight faces with 62-100 % (mother 62, girl 79, young man 79-97). 'Everybody' and 'all turn' now read without sound. One cut-off figure at 6.4-7.8 s, see faults"
+  ],
+  "B4": [
+   "pass",
+   "Each person has a feeling and an act in the beats (woman 2 checks a dry fingertip at 5.5, old man looks up, mother rocks the child at 11). Whether they are in the picture is judged under B3"
+  ],
+  "B5": [
+   "pass",
+   "Laterite houses in Konkan rain, not in the already-used list; new clothes and hair for all named people. See HI-B7 for one likeness"
+  ],
+  "B6": [
+   "pass",
+   "Room, yard and her kitchen are listed: bed, trunk, radio, pendulum clock, copper pots, coconut scraper, tulsi, fishing net, cycle, stove and tins"
+  ],
+  "B7": [
+   "pass",
+   "Tear lands on the clasped hand at x 0.50, y 0.59 at 43.08 s, clear of the captions; the back-wall opening is at x 0.10, y 0.13 at 50.95 s, so the drops are seen falling"
+  ],
+  "B8": [
+   "pass",
+   "Four hero sounds are named with times; measured gaps in vo.wav: 45.50-45.92 s after the rain stops and 50.70-51.07 s for the falling rain"
+  ],
+  "B9": [
+   "pass",
+   "route.js: 1.10 m by day, 1.00 in the memory, 1.10 in the rain, 1.00 all night, 1.10 out; five gentle changes of 10 cm, one height through each scene"
+  ],
+  "B10": [
+   "pass",
+   "Ran route_check.mjs: 36.4 m, 3.1 m/s, 170 deg/s, walls clear, one edge touch at 8.0 s. It does not test the crowd, which is how the empty opening slipped through"
+  ],
+  "B12": [
+   "pass",
+   "The third cup is settled: upside-down spare, turned upright, set down empty at 54.6, grey hand closes at 55.1 and keeps it; beats, props table and effects list agree. The door row has two hands and times, but the places given do not fit the drawn door, small, see faults"
+  ],
+  "B11": [
+   "pass",
+   "Recomputed the last seconds with route.js and cover.mjs: Nana's face is 100 % seen from 58.4 to 61.2 s, x 0.54-0.61, y 0.39-0.44, through 'लौट' (59.6) and 'जाता' (60.8-61.2); it is covered only at 61.4 (17 %), after 'नहीं' has ended at 61.33. Nani, waiting at 0.9,-3.0, is out of the picture until 60.8"
+  ],
+  "HI-T1": [
+   "pass",
+   "About 5.5 to 5.9 syllables a second over 61.8 s by my count (368 with every silent vowel counted), at or a little over the target and not sped up"
+  ],
+  "HI-T2": [
+   "pass",
+   "Silence over 0.2 s in vo.wav: 45.50 (0.42), 49.09 (0.20), 50.70 (0.37). All three are scare pauses named at the top of the storyboard; they should also be copied into approved.md"
+  ],
+  "HI-B1": [
+   "pass",
+   "Empty chair 40.8, chair rocking without towel and slippers 46.5, hand 47.1, face 50.1; the viewer sees the chair before you do and the close grey face comes once"
+  ],
+  "HI-B2": [
+   "pass",
+   "The thumb wiping a cheek: loving at 12.9 s, terrible at 48.5 s, with the same sentence. The poured second cup does the same job"
+  ],
+  "HI-B3": [
+   "pass",
+   "Nani asleep in the same picture closes 'whose hand is it': her bed is at the left edge from 47.2 to about 50 s (x 0.08 to 0.01), half cut, so keep her face on the inner side"
+  ],
+  "HI-B4": [
+   "pass",
+   "Bedroll, trunk, quilt, radio, calendar, pegs, clay stove, brass tins; outside cycle, washing line, tulsi. Reads as an Indian village home"
+  ],
+  "HI-B6": [
+   "pass",
+   "Memory: Nana x 0.64, child x 0.21 at 12.9 s; night: Nana 0.74, you 0.34 at 48.5 s: same way round, photograph at x 0.58, y 0.15 above them. His face is out at 49.9 s and stays"
+  ],
+  "HI-B7": [
+   "pass",
+   "cast.js now draws the husband of the table: no cap, hair combed back in strands, full white beard to the chest, striped shirt under a dark waistcoat, broad head; beat 15 says the same. Read in code, not yet drawn"
+  ]
+ },
+ "faults": [
+  {
+   "id": "B12",
+   "at": 61.0,
+   "what": "Nani and the open door leaves are in the same place. In world.js the leaves open inwards by 109 degrees, so the right leaf stands from 0.53,-2.74 to 0.70,-3.24. She waits at 0.9,-3.0 and steps to 0.48 at the same depth: she goes straight through that leaf at 60.9-61.1 s (2 cm from its plane at 61.0), just as she enters the picture. At 61.4 'left hand on the left leaf' is impossible: that leaf's edge is about 0.8 m from her, so it would move by itself; at 61.7 both leaves sweep within 6 cm of her. The cover test does not know the door. Let her wait and step in behind the leaf ends (about z -3.4), or stand in the opening side with the right leaf already in her hand and reach the left one when it is near; add the leaves to the test. Also send her unseen walk (55.6-58) round behind the lens: the straight line from 0.74,-4.72 to 0.9,-3.0 goes through the lens, which stands at 0.9,-4.0",
+   "weight": "small"
+  },
+  {
+   "id": "B3",
+   "at": 7.0,
+   "what": "New from the new places: woman 2 now stands close beside the seated mother, so from 6.4 to 7.8 s, while the child cries, she fills the left quarter of the picture with her head cut off by the top edge (head centre x -0.05, y 0.02, 24 % seen). A headless white sari next to the crying child. Move her a little out or back, or turn the lens slightly right",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check: all four earlier faults are repaired in the plan, and dead Nana stays in full view until the voice has said he never leaves. Two small new faults come from the repair (Nani passes through the open door leaf at 61 s; a cut-off woman beside the child at 7 s), both to be cured by moving places and to be looked at in the picture gate. Judged by arithmetic on route.js, cover.mjs, world.js and by reading; nothing is drawn yet and I cannot hear the voice."
+}

@@ -6,7 +6,17 @@ Only Hindi videos. Update after every Hindi Short. Moved here from `START_HERE.m
 Each belongs to the chat that is making it. Do not open its folder, use its notes or report on it, unless the user started this chat for that video. Its progress is in its own folder, not here.
 - None right now.
 
-## The last Short
+## The last Shorts: batch hindi-1, five horror films made side by side by the Inspector Engine
+All Hindi, 27 Dec 2026, one whole story each, recorded CC0 sound, voices by the user. All four gates passed. Code saved on `main` at the user's request (27 Dec 2026). **No verdict from the user on the films yet: ask.** Film files are only in each film's chat, never on GitHub. Lessons: `inspector/batches/hindi-1/result.md`.
+| Film | Folder | Length |
+|---|---|---|
+| Break the Cup | `videos/break-the-cup/` | 63.6 s |
+| Don't Come Home (version 2; the user: "Fix the sound", done) | `videos/dont-come-home/` | 57.2 s |
+| No One Cries in This Village | `videos/no-one-cries/` | 62.2 s |
+| Everyone on the Last Boat Is Wet | `videos/last-boat/` | 63.3 s |
+| Seven Children, Six Chairs | `videos/musical-chairs/` | 64.1 s |
+
+## The Short before it
 **"Who Is Rocking the Cradle?"** (`videos/the-cradle/`, 27 Dec 2026, Hindi horror, Small Tales, 57.0 s, 15 beats): a round mud house in Kutch, a curly-haired boy, his mother, grandmother and baby brother; a grey hand that comes out of the cradle. The user's own idea.
 **Verdict: "The Cradle is finished".** Script, storyboard, board, picture and sound all accepted without a change; nothing singled out, so do not read more into it. FINISHED: change nothing. Film: `final/the-cradle.mp4`; title and description: `publish.md`.
 **Sound:** 51 recordings, all public domain (CC0), no Epidemic Sound (`sfx_sources.md`, `sound_prep.py`, `cues.mjs`).

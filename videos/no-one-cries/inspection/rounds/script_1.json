@@ -1,0 +1,116 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-27 06:33 UTC",
+ "subject": "script.txt",
+ "subject_sha": "c86e6def39c194a376c50c988bebb8c8bd9637ff896642ec0edcc58c18b16a6c",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "Invented story; I went through all 16 lines and none states a real place, date, case or custom as fact, so sources.md rightly has no source to open"
+  ],
+  "S2": [
+   "pass",
+   "I ran script-check with --max 70: 13 pass, 1 warn (four lines use tum/tumhare, all natural), 0 fail, about 61 s"
+  ],
+  "S3": [
+   "pass",
+   "Every line has a picture: dry eyes in the courtyard, two cups, hand on wrist, empty chair, hand on cheek, third cup. Line 15 is the weakest (only 'now you find out'), drawable as the neighbour's window with two cups"
+  ],
+  "S4": [
+   "fail",
+   "Lines 1-14 follow one another and everyone is brought in before acting. Line 15 says 'whose cup it was, now you find out', but no line ever mentions that the neighbour lost or cried for anyone"
+  ],
+  "S5": [
+   "pass",
+   "Searched all videos/*/script.txt: no other script has a tear, 'ro mat' or a second cup. Nearest: the ice-cold hand in Second Lamp line 8 and the voice from behind in The Cradle line 11; the use here is different"
+  ],
+  "S6": [
+   "pass",
+   "Nobody real is named. Line 2 only says 'Nana nahi rahe'; no cause, no body, no dying shown"
+  ],
+  "S7": [
+   "pass",
+   "'...phir kabhi jaata nahin, isiliye' runs cleanly into line 1 'is gaon mein kisi ke marne par koi rota nahin'. No subscribe line"
+  ],
+  "HI-S1": [
+   "pass",
+   "All 16 lines in Devanagari with everyday words; the hardest is takleef in line 6, which everyone says"
+  ],
+  "HI-S2": [
+   "fail",
+   "Lines 1-14 sound spoken. Line 15 'pados wali dadi ka doosra cup kiska tha' puts two owners on one cup and nobody would say it so; line 16 'pehli raat' does not say the first night of what"
+  ],
+  "HI-S3": [
+   "pass",
+   "'No One Cries in This Village': English, 6 words, one picture, does not reveal the hand or the return. No units in the script"
+  ],
+  "HI-S4": [
+   "pass",
+   "No line claims it is true and no line says it is made up; no real village named in lines 1-16"
+  ],
+  "HI-S5": [
+   "pass",
+   "logic.md has 16 rows for 16 lines with time, people, belief and reason to stay. Checked the hard ones: Nani's half-truth (6), errand for food (7), Nani asleep in view so the hand is not hers (13)"
+  ],
+  "HI-S6": [
+   "pass",
+   "Two cups at line 8 (44%), explained away in line 10 by an expected guest; nothing ties it to the dead yet, and a sensible person would not act on it"
+  ],
+  "HI-S7": [
+   "fail",
+   "Wrong thing in line 1 and it happens to 'you': good. But the declared first scare (line 4, about 12 s) is a grandmother wiping an eye with a shaking hand: tender, not frightening. First real scare is lines 12-13, about 43 s. Twist starts at 72%, under the 75-85% aim"
+  ],
+  "HI-S8": [
+   "pass",
+   "A death in the family, but this is one of the five hindi-1 topics the exception covers: peaceful old age, not shown, no cause, told with care in lines 2-3"
+  ],
+  "HI-S9": [
+   "pass",
+   "About 61 s by the checker; my own rough count is 352 syllables, 64 s at 5.5 a second, so near the 340 guide but under 70 s. Whole story told, no part 2, last line is a whole thought into line 1"
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series part; a single complete story"
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S7",
+   "at": 12.2,
+   "what": "No scare by 15 s: line 4 is only a trembling hand wiping an eye, and nothing frightens until the rain stops and the hand comes at about 43 s. Lines 5-10 are a warning, an errand and tea. One frightening sound or sight is needed by 15 s (it must not give away the return), and a second small one before midnight; the user asked for more tension on Closet guest",
+   "weight": "serious"
+  },
+  {
+   "id": "HI-S7",
+   "at": 45.5,
+   "what": "Twist starts at 72%, aim is 75-85%; about 14 s of explaining follow it. Shortening lines 14-16 fixes this",
+   "weight": "small"
+  },
+  {
+   "id": "S4",
+   "at": 54.9,
+   "what": "The only clue is paid off without its answer: line 15 announces that you now know whose cup it was, but her husband, or anyone she cried for, is never mentioned. Most viewers will work it out from line 16, some will not. Say it plainly, for example that she too once cried on the first night",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S2",
+   "at": 54.9,
+   "what": "Line 15 'दादी का दूसरा कप किसका था' is clumsy aloud, and line 16 'पहली रात' leaves open the first night of what",
+   "weight": "small"
+  },
+  {
+   "at": 16.4,
+   "what": "Line 5 lets you cry your fill in the morning, while line 1 says nobody cries when someone dies. Line 16 mostly settles it, but the loop back into line 1 states it too broadly",
+   "weight": "small"
+  },
+  {
+   "at": 43.1,
+   "what": "Line 12 stops a rain that no earlier line mentioned. It works only if rain is clearly seen and heard from line 7 on; one word of rain in line 7 would secure it",
+   "weight": "small"
+  }
+ ],
+ "summary": "The hook, the tear wiped twice with the same sentence, and the loop are strong, and the logic holds. It goes back because nothing frightens before about 43 s, although a scare is due by 15 s; the end also explains the second cup without saying whose it was."
+}

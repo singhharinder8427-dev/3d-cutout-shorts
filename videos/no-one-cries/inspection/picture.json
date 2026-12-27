@@ -1,0 +1,171 @@
+{
+ "gate": "picture",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-27 08:26 UTC",
+ "subject": "scene.js",
+ "subject_sha": "5e97b617797458c4accb20c7c1eba3529ae16debc8ed8a27f9ec9978e5483feb",
+ "sources": "67806cf9fd2b58584f6278cedb1da1a158cb744141ed0e435ee00e911187bf55",
+ "items": {
+  "P1": [
+   "pass",
+   "ran tools/qa.mjs again after the repair: all 16 beats PASS; all seven camera numbers pass in the new one-go report"
+  ],
+  "P2": [
+   "pass",
+   "Camera numbers: height changes 0.5 per 10 s, tremble 0.56, stops 1.4 per 10 s; stills every 0.4 s over the whole film show smooth travel, checked closely at 24-28 s and 46.7-50 s"
+  ],
+  "P3": [
+   "pass",
+   "Faces sharp in full-size frames at 9.05, 14.6, 31.4, 48.9, 54.2. The neighbour is soft at 34.6-35.4 and sharp by 35.6 as she speaks: a focus pull, not hunting"
+  ],
+  "P4": [
+   "pass",
+   "Both sides of all 15 joins in joins_01/02 match; towel and slippers go while out of view (44.2 there, 46.2 gone); the umbrella and 'you jumps' looks are a pass-by at the lens. Hour change at 38.7-38.9 is covered by the wall"
+  ],
+  "P5": [
+   "pass",
+   "Evening falls gradually 24.2-25.0; sunrise climbs evenly in 0.1 s steps 51.0-51.8; no patch jumps"
+  ],
+  "P6": [
+   "pass",
+   "Boy walks with planted, bending legs 24.5-28.3, 33.9-35.2 and 37.1-38.5; Nani steps in 51.8-52.3 and 60.87-61.4"
+  ],
+  "P7": [
+   "pass",
+   "26.7-28.3 the boy goes into her house seen from behind; 34-38.5 he walks toward the lens. Nobody walks backwards"
+  ],
+  "P8": [
+   "na",
+   "no animals in the pictures"
+  ],
+  "P9": [
+   "fail",
+   "1.24-1.6 s: the garland man's raised left arm is a black line across his beard and mouth that ends in his face, the hand is hidden in the head until 1.67. Elsewhere hands are right: ring on a finger 14.45 and 48.05, cup held 54.57"
+  ],
+  "P10": [
+   "pass",
+   "1.10-1.47 s, every frame: the left corner now rises together with his left arm, and the right hand stays on the top edge until the garland hangs; the left hand itself is hidden at his head from 1.24 (listed under P9). Third cup 53.8-54.7 has her hand on it from lift to landing"
+  ],
+  "P11": [
+   "pass",
+   "Seated villagers rest on the mats at 2.6 and 9.05, neighbour on her chair 29.3, boy on his mat 39.5"
+  ],
+  "P12": [
+   "pass",
+   "26.53-26.57 and 28.43-28.47 s: the turn now takes two frames and never gets thinner than about a third of his width; 28.40 and 28.50 are full cards"
+  ],
+  "P13": [
+   "pass",
+   "13.80-15.20 s, every frame drawn: Nana keeps the same smiling arc eyes through all three lip shapes, only the mouth moves, no flip at 14.40 any more. The boy on 'क्यों?' 20.80-21.40 keeps the same eyes too; 36.97-37.7 he goes from terror to a sad open-eyed face"
+  ],
+  "P14": [
+   "pass",
+   "Shadows start at the feet and fall one way in the yard (2.6, 9.05) and in the room (39.5); shade is soft"
+  ],
+  "P15": [
+   "pass",
+   "Tear: runs 42.6, lands with a small crown 43.15-43.4, wet mark after. Tea slops at 31.41-31.47 and spots stay at 31.8. Rain hangs at 44.9 and falls again at 50.8"
+  ],
+  "P16": [
+   "pass",
+   "Looked at every 0.4 s: doors passed inside the frame at 27.3-27.9, 39.0 and 61.0; palm trunk passes beside the lens 11.6-11.8; nothing is cut open"
+  ],
+  "P17": [
+   "pass",
+   "No signs. The clock reads twelve at 39.5; photo and portrait are whole; Hindi captions are spelled as in the script"
+  ],
+  "P18": [
+   "pass",
+   "Nothing headless. The chair with the towel reads as an empty chair at 41.0"
+  ],
+  "P19": [
+   "pass",
+   "Fastest turn 196 degrees a second at 11.4 s; shortest push about 0.6 s at 31 s"
+  ],
+  "P20": [
+   "pass",
+   "46.5-47.4 s: only chair, wall and boy; no black cut-out. The hand comes in at 47.47 on 'ठंडा हाथ', his body at 49.27 on 'रो'"
+  ],
+  "P21": [
+   "pass",
+   "Shortest empty spots: wall at 38.75-38.85 and yard at 11.2-11.6, each a moving pass of under 0.4 s"
+  ],
+  "P22": [
+   "pass",
+   "Laterite blocks, moss, patchwork quilt, tins, brass, puddles with rings and stained lime walls at 9.05, 25.8, 39.5: level with the best films"
+  ],
+  "P23": [
+   "pass",
+   "Nana 14.2-15.1, Nani 18.9-20.2 and 22.2-22.7, boy 21.0, neighbour 32.2-32.6 and 35.7-36.6, ghost 49.6-50.6 speak on their words; the others stay shut or gasp"
+  ],
+  "P24": [
+   "pass",
+   "53.8-54.73 s: Nani lifts the third cup and sets it in front on the tray, fingers over the far rim, nothing pokes through the front; caption clear of it"
+  ],
+  "P26": [
+   "pass",
+   "No red cross, logos or badges; the boy's kurta has four-petal flowers, not crosses"
+  ],
+  "P25": [
+   "pass",
+   "Last word ends 61.77, film ends 62.2: 0.43 s; 62.17 and 0.00 match in loop_01"
+  ],
+  "HI-P1": [
+   "pass",
+   "Pallu, bindi, topi, turban, dhoti, nose ring, chin tattoo, checked gamcha at 2.6, 9.05 and 21.1"
+  ],
+  "HI-P2": [
+   "pass",
+   "39.4-50.9: blue dark outside, one small lantern, faces readable"
+  ],
+  "HI-P3": [
+   "pass",
+   "47.5 dread, 49.6 fear, 50.2 teeth, 50.8 shriek with hair on end and drained face"
+  ],
+  "HI-P4": [
+   "pass",
+   "White captions, as the approved storyboard says"
+  ],
+  "HI-P5": [
+   "pass",
+   "Slippers at the step, steel tiffin, chulha, brass tins, godhadi quilt, enamel cups, coconut broom"
+  ],
+  "HI-P6": [
+   "pass",
+   "All seven camera numbers pass; calm.json is the same as inspector/calm/hindi.json"
+  ],
+  "HI-P7": [
+   "pass",
+   "49.8-50.9 without words: a dead grey grandfather wipes the boy's cheek exactly as in the photograph above them. Understood at once"
+  ],
+  "HI-P8": [
+   "pass",
+   "Compared with fresh boards of seven earlier films (Plate, House Is Full, Manali, Milk packet, Second Lamp, Cradle, Two Knocks): fringe boy, moustached Nana, high-knot Nani, long-plait neighbour and bearded husband are all new; Indian clothes in every scene"
+  ]
+ },
+ "faults": [
+  {
+   "id": "P9",
+   "at": 1.3,
+   "what": "1.24-1.6 s, new from the garland repair: his left arm crosses his own beard and mouth as a black line and ends inside his face with no hand to be seen; at 1.67 the hand comes out beside his mouth. He is small and the camera is already pulling back to the mourners. Lead the hand past the right side of his head, or keep it in front",
+   "weight": "small"
+  },
+  {
+   "at": 48.05,
+   "what": "47.5-50.9 s: the ring now sits on the finger, but the band is hardly seen; it reads as a red bead. Better than before",
+   "weight": "small"
+  },
+  {
+   "at": 42.6,
+   "what": "42.4-48.6 s: the tear track is smooth now, still a rather solid pale line on the cheek",
+   "weight": "small"
+  },
+  {
+   "at": 38.95,
+   "what": "The bare wall between rain and midnight fills the picture for only about 0.1-0.15 s (38.90-39.00); the clock at 39.15 tells the hour",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check: the serious fault is gone, Nana's eyes hold still while he speaks, and the third cup, the boy's face at 37 s, tear and ring are better; the garland repair left one small new slip, an arm across the man's face at 1.24-1.6 s. Judged from the six repair sheets, about 130 fresh stills and my own qa run; the sound changes made in the same repair were not judged."
+}

@@ -1,0 +1,72 @@
+{
+ "history": [
+  [
+   "2026-12-27 06:32 UTC",
+   "script",
+   "script v1 written"
+  ],
+  [
+   "2026-12-27 06:34 UTC",
+   "script",
+   "script v2 after round 1"
+  ],
+  [
+   "2026-12-27 06:35 UTC",
+   "waiting_voice",
+   "script v2 passed its gate (round 2), about 64 s; waiting for the user's take"
+  ],
+  [
+   "2026-12-27 06:51 UTC",
+   "voice",
+   "take received, 74.4 s"
+  ],
+  [
+   "2026-12-27 07:01 UTC",
+   "storyboard",
+   "take trimmed to 61.8 s, storyboard v1, route tested on paper"
+  ],
+  [
+   "2026-12-27 07:09 UTC",
+   "storyboard",
+   "storyboard v2 after round 1: crowd in the picture, he never leaves"
+  ],
+  [
+   "2026-12-27 07:09 UTC",
+   "storyboard",
+   "storyboard v2 after round 1"
+  ],
+  [
+   "2026-12-27 07:15 UTC",
+   "storyboard",
+   "storyboard v3 after round 2"
+  ],
+  [
+   "2026-12-27 07:18 UTC",
+   "build",
+   "plan gate open (round 3)"
+  ],
+  [
+   "2026-12-27 07:39 UTC",
+   "build",
+   "one go passed, picture gate next"
+  ],
+  [
+   "2026-12-27 08:30 UTC",
+   "render",
+   "full size, one go"
+  ],
+  [
+   "2026-12-27 08:54 UTC",
+   "sound",
+   "film joined, final gate next"
+  ],
+  [
+   "2026-12-27 09:18 UTC",
+   "done",
+   "62.2 s, 53 MB, final gate passed"
+  ]
+ ],
+ "stage": "done",
+ "note": "62.2 s, 53 MB, final gate passed",
+ "time": "2026-12-27 09:18 UTC"
+}

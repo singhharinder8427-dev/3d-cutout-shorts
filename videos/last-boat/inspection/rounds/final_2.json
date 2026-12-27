@@ -1,0 +1,126 @@
+{
+ "gate": "final",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 09:22 UTC",
+ "subject": "out/last-boat.mp4",
+ "subject_sha": "06d917c7fe88ea2f150c6a9cf67f96898277795efd7c6994110f447873b73157",
+ "sources": "a4c8ae8fad0b66c4bdcdbdc55258d116c33c61485e5369c4d7d6af4dd24750df",
+ "items": {
+  "F1": [
+   "pass",
+   "New report matches this file (sha 06d917c7) and has no FAIL. Every sheet opened. LOOKs 13.0, 13.2, 17.77, 25.2, 30.17, 30.5, 30.7, 34.0 are the lens sweeping past people or open river; 34.33 is a small water switch (P4); 39.03 only lips and caption; 41.37 the lantern dies; 42.87 eyes snap shut."
+  ],
+  "F2": [
+   "pass",
+   "Frame rows at 29.7-30.5, 51.9-52.6 and 62.6-63.3 s, plus full frames at 14.6, 17.2 and 21.0 s: no flicker or trembling, faces clean, 1986 plank and ghat board readable at 62.2 s."
+  ],
+  "F3": [
+   "pass",
+   "Compared with the word times at 13.05 (tabhi), 52.60, 52.80 (ab), 52.97 (tumhare, 0.08 s early), 56.50 (sikka), 58.55 (kuchh), 62.35 (tum), 62.60 (kehte ho): right word, right moment."
+  ],
+  "F4": [
+   "pass",
+   "By numbers, not by ear: drops start at 0.12 s, single drops in the gaps are 8-9 dB under the voice; wood and wave start 39.45, about 2 s before the lantern strikes at 41.37, bed rises from about -22 to -18 dB there, loudest -5.6 dB against the voice. Wind does not apply."
+  ],
+  "F5": [
+   "pass",
+   "Large speech model on the film: all 17 lines come back in order, including uncle, Amma, the girl and the whisper; differences from the bare take are spellings, and the film was heard more completely than the take."
+  ],
+  "F6": [
+   "pass",
+   "Cue times against frames: coin 16.71 as it reaches the palm (16.70), lantern strike 41.34 (dark at 41.37), bag lands 41.97 (on the floor by 42.0), coin back 56.9 (hands meet 56.87). The hit at 53.98 starts under the word 'geele', but it is ducked and the word is still recognised."
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264, 49 MB, 6.2 Mbit/s in all: lighter than 8-10, no blocks seen at 14.6 and 21.0 s."
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title, description, pinned comment, credits (CC0, none needed) and sources (invented story)."
+  ],
+  "F9": [
+   "pass",
+   "The user's note on 16.70: at 14.0, 16.4, 16.7 and 17.0 the bag stands on the seat behind him, clear of his body, and his legs hang in front of the seat, not in the wood. Same at 22, 32, 48 and 57 s. Wet and dry feet are one picture at 2.8 and 54.0."
+  ],
+  "HI-F1": [
+   "pass",
+   "sfx_sources.md lists 46 recordings with id, author, CC0 and the page pattern; no tone generator found in sound_prep.py. I did not open the web pages. Score runs 0-63.3 s; heartbeat gaps shrink from 0.94 to 0.44 s; gasps, breaths and hits are there. 282 cues, above 90-125, because single drops and steps are counted."
+  ],
+  "HI-F2": [
+   "pass",
+   "Before the reveal the bed falls to about -32 dB (52.1-52.9) and rises to -18 at 54.4. In the dark it falls to -37 at 44.3. The lantern hit has a riser before it, not a hush, and is above the bed."
+  ],
+  "HI-F3": [
+   "pass",
+   "Audio report 10.1 dB over the bed while speaking; my own voice-removed measure gives 9.6 dB as an average of seconds. All words, other voices included, recognised."
+  ],
+  "HI-F5": [
+   "pass",
+   "My measure per 5 s: 13.2, 11.1, 11.1, 13.0, 10.1, 8.8, 6.4, 7.6, 6.3, 10.2, 13.4, 11.6 dB under the voice. Seconds over 15 dB: 3, 4, 17, 19, 48, 52, never more than 2 s in a row; 52 is the planned hush. First scare (24.4 s): 6 to 8 dB. The boatman's steps at 11.9-13.7 are lifted."
+  ],
+  "HI-F4": [
+   "pass",
+   "One Hindi line, one English question, headphones line, hashtags."
+  ],
+  "P2": [
+   "pass",
+   "Measured tremble 0.49 px a frame (max 1.3), no jolt or wobble in the one-go check; the frame rows at 7.0-8.5, 29.7-30.5 and 62.6-63.3 s glide evenly. I judged frames, not playback."
+  ],
+  "P3": [
+   "pass",
+   "Soft frames at 25.2, 30.5, 30.7 and 34.0 s are open river during sweeps; faces at 13.0, 14.6, 21.0 and 58.8 s are sharp, no smear."
+  ],
+  "P4": [
+   "fail",
+   "34.30 to 34.33 s: the river brightens and the far bank's reflection with its lamps switches on in one frame, during the fast swing over the rail. The ghat's move at 7.5-12.6 s and its reset at 30.0 s are not visible as a pop; the loop faces now match at 63.27 and 0.00 s."
+  ],
+  "P9": [
+   "fail",
+   "The new man's arm at 60.3-62.3 s now hangs properly from his shoulder. Yours at 58.3-59.1 s is still a straight black stick pointing out past your knee."
+  ],
+  "P10": [
+   "pass",
+   "Coin 16.3-17.2 and 56.7-58.7 s is in or between hands; the bag at 52.0-52.3 s rises with the hand at its handle; the lantern at 40-41.4 s swings with the tilting boat."
+  ],
+  "P13": [
+   "fail",
+   "52.17-52.23 s: the bag's handle and top still cross your mouth for about three frames; the eyes stay clear. Other faces read: worried you 13.0, laughing uncle 18.3, terrified you 24.7, frowning Amma 38.7, relieved you 47.7 s."
+  ],
+  "P16": [
+   "pass",
+   "Swings at 13.0, 17.7, 25.2, 30.5, 34.3, 45.3 and 55.3 s pass beside heads, bag and rail, never through them; the closest face at 55.3 s fits the picture."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P4",
+   "at": 34.33,
+   "what": "The river brightens and the far bank's reflection and lamps switch on in one frame while the lens swings over the rail.",
+   "weight": "small"
+  },
+  {
+   "id": "P9",
+   "at": 58.8,
+   "what": "Your left arm is a straight stick pointing out past your knee at 58.3-59.1 s; known and not repaired.",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 52.17,
+   "what": "The bag's handle and top still cross your mouth for about 0.1 s; lower than before, not wholly under the face as the maker's answer says.",
+   "weight": "small"
+  },
+  {
+   "at": 37.6,
+   "what": "From outside you are still a torso without legs on the planks (37.2-37.7), known and not repaired.",
+   "weight": "small"
+  },
+  {
+   "at": 29.97,
+   "what": "The groom's two black hands slide down over his eyes and nose for about 0.15 s as he lets go of his hat, at the edge of the shot.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The serious fault is gone: after 'half the river is crossed' there is only open water behind you, with faint palms and a tiny lamp far off at 14-21 s; the far bank's cut, the new man's arm and the loop faces are repaired too. The bag still brushes the mouth and only small faults remain; the sound answers are carried over from round 1 (the film check's sound measures pass again), and nothing was heard by ear."
+}

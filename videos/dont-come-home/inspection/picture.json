@@ -1,0 +1,183 @@
+{
+ "gate": "picture",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-27 08:06 UTC",
+ "subject": "scene.js",
+ "subject_sha": "b494d3e0cb92a9fe3852779c847d048c47f6cea4875f9ed910fae3f9b87dc10f",
+ "sources": "72c75ec660ad140766f436a87f09297415eabaf7b20d7c9f1b19dc61a4ed0278",
+ "items": {
+  "P1": [
+   "pass",
+   "08:04 QA report on the changed scene: all 20 beats pass, camera passes; I looked at the pictures of the repaired seconds as well"
+  ],
+  "P2": [
+   "pass",
+   "Report: height 0.2 and tilt 3.0 changes per 10 s, tremble 0.16; 35.2 to 41.05 s and 50.05 to 52.2 s in close stills the lens glides, no step"
+  ],
+  "P3": [
+   "pass",
+   "0.3 to 0.8 s and 36 to 41 s: you are sharp beside the phone; 48.2 s him sharp; 51 to 52.2 s him sharp. Stills have no motion blur"
+  ],
+  "P4": [
+   "pass",
+   "All 19 joins compared before and after, all clean; 36.45 to 36.95 s Maa rises in the same kurta. The tiny change of leg drawing at 36.45 to 36.55 s stays, small"
+  ],
+  "P5": [
+   "pass",
+   "Joins at 2.3, 19.08, 22.0, 31.5, 42.45, 55.08 s: same light before and after, although the unseen room moved 60 m away"
+  ],
+  "P6": [
+   "pass",
+   "29.0 to 30.9 s he leaves and 48.3 to 51 s he comes: alternating legs, feet on the tiles and rug, no glide seen at 0.07 to 0.1 s steps [carried from round 2: not touched by the change; nothing against it on the new sheets]"
+  ],
+  "P7": [
+   "pass",
+   "29.7 to 31.1 s he goes through the door seen from behind [carried from round 2: not touched by the change; nothing against it on the new sheets]"
+  ],
+  "P8": [
+   "na",
+   "no animals in the film [carried from round 2: not touched by the change; nothing against it on the new sheets]"
+  ],
+  "P9": [
+   "pass",
+   "39 to 40.1 s hand on the cheek, mouth free; 51.10 to 51.37 s the picking hand is joined to its arm but is a black lump on his chest, small"
+  ],
+  "P10": [
+   "pass",
+   "51.1 to 51.7 s his hand goes to the lens's edge before the lens rises; 50.05 to 50.2 s it falls as Maa's hand opens; cup, fork and tag stay in hands"
+  ],
+  "P11": [
+   "pass",
+   "5.75 s Maa on the takht with knees over the edge, him behind the table on his chair, you behind the desk: nobody is stuck in the furniture [carried from round 2: not touched by the change; nothing against it on the new sheets]"
+  ],
+  "P12": [
+   "pass",
+   "29.57 to 29.77 s: the turn stays at more than half his width, front at 29.63, back at 29.67; no paper strip any more [carried from round 2: not touched by the change; nothing against it on the new sheets]"
+  ],
+  "P13": [
+   "pass",
+   "0.6 s and 36 to 40.1 s you are whole now, with only an ear at the edge at 36.45; 51.4 to 51.6 s only his hair touches the edge. 15.6 s the phone still covers an eye, small"
+  ],
+  "P14": [
+   "pass",
+   "4 s, 29.4 s, 45.8 s: shadows start at the feet, soft, one way within each room [carried from round 2: not touched by the change; nothing against it on the new sheets]"
+  ],
+  "P15": [
+   "pass",
+   "Phone drop: 50.05 hand opens, 50.52 low over the rug, 51.0 still lying, 51.7 rising. Contact and after are all there"
+  ],
+  "P16": [
+   "pass",
+   "50.5 to 51.2 s the lens is now 0.25 m over the rug; 46.7 to 47.0 s and 50.2 to 50.5 s it passes beside Maa; nothing fills the lens"
+  ],
+  "P17": [
+   "pass",
+   "Shirt, price tag (299, new), timetable, Maa and Didi on the phones are spelled right and inside their edges; his shirt is mirrored on purpose [carried from round 2: not touched by the change; nothing against it on the new sheets]"
+  ],
+  "P18": [
+   "pass",
+   "30.25 to 31.2 s and 45.6 to 48.6 s: under him only darkness and his own two legs, no wooden leg [carried from round 2: not touched by the change; nothing against it on the new sheets]"
+  ],
+  "P19": [
+   "pass",
+   "Report: fastest turn 54 degrees a second at 51.7 s; pushes into the phones unchanged"
+  ],
+  "P20": [
+   "pass",
+   "30.1 to 31.2 s: the open door shows a black room, no photo, no lamp. The hostel's garlanded photo is in the approved storyboard from line 1 [carried from round 2: not touched by the change; nothing against it on the new sheets]"
+  ],
+  "P21": [
+   "pass",
+   "50.8 to 51.3 s has about 40 percent plain ceiling, with him large and Maa beside him; no blank stretch"
+  ],
+  "P22": [
+   "pass",
+   "Hostel: cracks, timetable, fairy lights, city lights; flat: cracked paint, chipped tiles, toran, calendar, fridge magnets, thali. Level of the best films [carried from round 2: not touched by the change; nothing against it on the new sheets]"
+  ],
+  "P23": [
+   "pass",
+   "Maa's lips move at 10.9 to 12.75, 25.9 to 26.9, 39.1 to 40.2, 43 to 44.8 s, his at 27.1, 46.6 to 48.7, 52.85 s on; still during narration at 28 s [carried from round 2: not touched by the change; nothing against it on the new sheets]"
+  ],
+  "P24": [
+   "pass",
+   "25.9 to 26.8 s Maa's face and eyes are turned to him while she speaks; 30.6 to 31.1 s the dark takes him to a silhouette; 11.4 to 12.5 s her hand is up at the earphone [carried from round 2: not touched by the change; nothing against it on the new sheets]"
+  ],
+  "P26": [
+   "pass",
+   "19.8 s tag, 0 s timetable and calendar, 4 s fridge: no crosses, logos or badges [carried from round 2: not touched by the change; nothing against it on the new sheets]"
+  ],
+  "P25": [
+   "pass",
+   "56.0 to 56.6 s faces held after the last word, 56.7 dark phone, 57.17 and 0.00 are the same picture on the loop sheet"
+  ],
+  "HI-P1": [
+   "pass",
+   "Maa: kurta, dupatta, churidar, bindi, nose stud, bangles; you: Hindi print and thread; garlanded photo of Papa [carried from round 2: not touched by the change; nothing against it on the new sheets]"
+  ],
+  "HI-P2": [
+   "pass",
+   "0 s and 19 s: dark window with city lights, one warm lamp; flat dark behind the inner door; all faces readable [carried from round 2: not touched by the change; nothing against it on the new sheets]"
+  ],
+  "HI-P3": [
+   "pass",
+   "41.05 s drained face with hair on end, 50.05 s Maa's horror, 51.7 s her cry, 56.0 s you breathless"
+  ],
+  "HI-P4": [
+   "pass",
+   "Red only on his words at 27.1, 46.5 to 48.9 and 52.75 to 56.6 s; pale blue on the shaking and cold hands; the rest white [carried from round 2: not touched by the change; nothing against it on the new sheets]"
+  ],
+  "HI-P5": [
+   "pass",
+   "Toran on the door 3 s, steel thali with roti 23.5 s, diya and garland 33 s, cloth on the fridge, takht with bolsters [carried from round 2: not touched by the change; nothing against it on the new sheets]"
+  ],
+  "HI-P6": [
+   "pass",
+   "calm.json equals inspector/calm/hindi.json; jolt 62 of 105, tremble 0.16 of 1.25, stops 3.7 of 4.2, turn 54 of 345"
+  ],
+  "HI-P7": [
+   "pass",
+   "6.3, 7.71 and 8.06 s without words: the same boy is in the phone and at the table beside it"
+  ],
+  "HI-P8": [
+   "pass",
+   "Compared with stills I drew of House, Cradle, Plate, Two Knocks, Milk packet, Second Lamp, and Manali's board: centre-parted curtain hair, yellow tee and lavender kurta are new; Indian things in both rooms [carried from round 2: not touched by the change; nothing against it on the new sheets]"
+  ]
+ },
+ "faults": [
+  {
+   "id": "P9",
+   "at": 51.2,
+   "what": "51.10 to 51.37 s: the repair did not cure it. The picking hand is still a lumpy black blob without finger lines, now on his chest over the shirt print beside the caption; it reads as a hand on the heart, then drops to the corner at 51.4. About 0.3 s, face free",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 15.6,
+   "what": "15.55 to 15.8 s: the phone still slides over one of his eyes while the frame cuts his other side; Maa is the subject",
+   "weight": "small"
+  },
+  {
+   "id": "P4",
+   "at": 36.5,
+   "what": "36.45 to 36.55 s: Maa's outlined legs with shoes still change to plain grey-white ones; tiny, behind the call buttons",
+   "weight": "small"
+  },
+  {
+   "at": 46.0,
+   "what": "42.5 to 50 s: Maa's arm to the lens still looks like a straight black pole",
+   "weight": "small"
+  },
+  {
+   "at": 54.0,
+   "what": "52.8 to 55.2 s: red captions still lie on his mirrored shirt print",
+   "weight": "small"
+  },
+  {
+   "at": 51.5,
+   "what": "50.6 to 51.7 s: the hanging lamp is hidden behind his head and only its cord shows, like a single wire standing up from his hair",
+   "weight": "small"
+  }
+ ],
+ "summary": "Check of the changes made after round 2 (lens positions, the unseen room moved away, the picking hand, arm bow): all numbers now pass, you are whole beside the phone, nothing next to the repairs broke. Six small faults remain, among them the hand at 51.2 s that the repair did not cure; judged from stills without motion blur, items marked 'carried from round 2' were not searched again, sound not judged."
+}

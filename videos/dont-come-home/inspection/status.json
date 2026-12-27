@@ -1,0 +1,57 @@
+{
+ "history": [
+  [
+   "2026-12-27 06:32 UTC",
+   "script",
+   "script v1 written, going to the script gate"
+  ],
+  [
+   "2026-12-27 06:36 UTC",
+   "waiting_voice",
+   "script v2 passed the script gate; waiting for the user's take"
+  ],
+  [
+   "2026-12-27 06:51 UTC",
+   "voice",
+   "take received, timing the words"
+  ],
+  [
+   "2026-12-27 07:08 UTC",
+   "storyboard",
+   "storyboard v1 and camera route tested on paper; going to the plan gate"
+  ],
+  [
+   "2026-12-27 07:24 UTC",
+   "build",
+   "both rooms, the people and the glass crossings are built; first one-go check running"
+  ],
+  [
+   "2026-12-27 07:32 UTC",
+   "build",
+   "one-go check passes; going to the picture gate"
+  ],
+  [
+   "2026-12-27 08:06 UTC",
+   "render",
+   "picture gate passed; full render running"
+  ],
+  [
+   "2026-12-27 08:25 UTC",
+   "done",
+   "57.2 s, 45 MB, all four gates passed"
+  ],
+  [
+   "2026-12-27 09:04 UTC",
+   "sound",
+   "version 2: new mix, colours corrected; final gate next"
+  ],
+  [
+   "2026-12-27 09:08 UTC",
+   "done",
+   "version 2: 57.2 s, 48 MB, sound repaired, bt709, final gate passed"
+  ]
+ ],
+ "stage": "done",
+ "note": "version 2: 57.2 s, 48 MB, sound repaired, bt709, final gate passed",
+ "time": "2026-12-27 09:08 UTC"
+}

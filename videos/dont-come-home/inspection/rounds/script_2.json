@@ -1,0 +1,99 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 06:35 UTC",
+ "subject": "script.txt",
+ "subject_sha": "4895599441b697a093b54b75d6885999e8817548feb632b655b73105591c449b",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "Invented story; sources.md says so and no line claims a real fact. There were no sources to open."
+  ],
+  "S2": [
+   "pass",
+   "script-check run with --max 70 (rule H4): 0 FAIL, 3 warnings (17 lines, 'you' words, loop), all listed in approved.md. The FAIL without --max is only the old 55 s limit; note the --max 70 in approved.md."
+  ],
+  "S3": [
+   "pass",
+   "Reworded lines can be drawn: line 3 you laughing at the screen, line 7 your sleeve with the price tag beside the same shirt on the phone, line 8 the left hand eating, line 16 the fallen phone picked up."
+  ],
+  "S4": [
+   "pass",
+   "Line 16 now says 'और उसे उठाता है वो', so the speaker of line 17 is clear. New line 7 answers 'टी-शर्ट भी वही' from line 2 and 'पुराना वीडियो' from line 3; line 8 'पीछे वाला' picks up from line 1."
+  ],
+  "S5": [
+   "pass",
+   "Compared with the other Hindi scripts. The false family member plus phone call is near Second Lamp, and 'बिल्कुल तुम्हारी आवाज़' is near House Is Full line 13, but the coded tea order, the mother who stays on purpose and the closing question are new. The user picked the premise."
+  ],
+  "S6": [
+   "pass",
+   "No real person. Papa's death is one plain clause in line 11: five years ago, no cause, not shown."
+  ],
+  "S7": [
+   "pass",
+   "Line 17 asks 'तुम हो कहाँ?' and line 1 answers 'तुम हॉस्टल में हो': the narrator gives you away. No subscribe line."
+  ],
+  "HI-S1": [
+   "pass",
+   "New words in lines 3, 7, 8 and 16 (पुराना वीडियो, आज ही ली है, पीछे वाला, उठाता है) are all everyday Hindi in Devanagari."
+  ],
+  "HI-S2": [
+   "pass",
+   "Said aloud: 'और ये टी-शर्ट तो तुमने आज ही ली है, पुराने वीडियो में कैसे आई?' is how a friend would say it and is better than the old wave line. 'उसे उठाता है वो' turns the order round for effect, still natural in speech."
+  ],
+  "HI-S3": [
+   "fail",
+   "Title unchanged: three English words, but they are Maa's line 13 translated and not a picture. The maker says the user picked the topic under this title and has offered 'Give Papa His Tea' to the parent."
+  ],
+  "HI-S4": [
+   "pass",
+   "Nothing says it really happened, and there is no made-up note in the script."
+  ],
+  "HI-S5": [
+   "pass",
+   "17 rows for 17 lines, and both holes are closed. Line 7: a shirt bought today cannot be in an old video, which really rules out the belief of line 3. Papa's only photo in the flat now hangs in the closed inner room, so the double can find it only when the tea sends it there (row 15). The missing message is also explained: the phone lay in front of it."
+  ],
+  "HI-S6": [
+   "pass",
+   "Left hand in line 8, about 24 s in, before the tea test. Eating with it is odd at once to an Indian viewer, does not say what he is, and nobody is threatened before line 13. It is the only thing wrong with the copy."
+  ],
+  "HI-S7": [
+   "fail",
+   "The double is there in line 1, so the first scare is at 0 s. Line 13 now starts at about 70-71% by the checker and my syllable count (was 68%), still under the 75-85% asked for. Line 15 at about 83% is the second strong turn."
+  ],
+  "HI-S8": [
+   "pass",
+   "Batch hindi-1 exception applies: five years ago, no cause, never shown, no gore anywhere."
+  ],
+  "HI-S9": [
+   "pass",
+   "script-check --max 70 says about 63 s (0 FAIL), about 340 syllables: the end got shorter but line 3 got longer, so the total did not drop. At the limit, nothing to spare. Whole story, and line 17 is a full question that runs into line 1."
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series part, one complete film."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S7",
+   "at": 44.3,
+   "what": "Twist line 13 at about 70% (asked 75-85%). Better than 68% and level with the finished films (69-72%), with line 15 at about 83% as a second turn. Would not be felt as a fault.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S3",
+   "at": 0,
+   "what": "Title is still the warning of line 13 in English and not a picture. Open question for the parent or the user, not for the maker.",
+   "weight": "small"
+  },
+  {
+   "at": 0,
+   "what": "logic.md rows 1 and 8 do not fit together: row 1 has you just trying on the new T-shirt, row 8 says you have held a spoon in the right hand since line 1. Settle one opening picture in the storyboard (for example eating in the new shirt, price tag still on), or the right-hand clue and the price tag will get in each other's way.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check: both serious logic holes are gone, line 16 is clear, and the new lines broke nothing beside them. Left are three small points: twist at 70%, the title (parent's or user's call), and one mismatch between rows 1 and 8 of logic.md. Judged from the text and the checker only; there is no voice yet."
+}

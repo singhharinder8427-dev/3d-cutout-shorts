@@ -1,0 +1,134 @@
+{
+ "gate": "final",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 09:17 UTC",
+ "subject": "out/no-one-cries.mp4",
+ "subject_sha": "4cc87b6b0403650f4cf2ab15538f0973cebb41b99a627cb20c02bc0acafc0acc",
+ "sources": "629d71e4bf2c4008868add8bce9ad328e7da8ba47384521a33eac76875d6081f",
+ "items": {
+  "F1": [
+   "pass",
+   "Report carries this file's sha256 (4cc87b6b), 0 FAIL. Opened every LOOK: 6.13, 11.13, 11.63, 16.07, 43.83, 44.20, 55.53, 55.70, 57.97, 58.27 are fast pans; 55.67-55.73 is plain wall in a pan; 34.0 is the lens backing away from the walking boy"
+  ],
+  "F2": [
+   "pass",
+   "All motion sheets opened. Re-rendered part (48-62 s): enters at 47.98-48.05 without a jump, no flicker at 50.95-51.05 where the shadow switch sits; faces and hands at 51.7, 51.8, 52.2, 53.0, 54.5 s clean at full size"
+  ],
+  "F3": [
+   "pass",
+   "Read on the sheets against words.json: 0.33 'इस गाँव में', 31.33 'पकड़', 51.07 'सुबह' (51.065), 52.0 'चेहरा' (52.035), 57.0 'रोई' (56.97), 59.0 'रो' (58.975), 61.67 'इसीलिए' (61.51). Voice offset 0 ms"
+  ],
+  "F4": [
+   "pass",
+   "Numbers only: everything but the voice falls from about -20 to -30 dB when the rain stops at 44.8-45.2 s; the held rain falls at 50.7-50.9 s at -8 dB, the loudest moment of the bed. Hero sounds pass film_check S5"
+  ],
+  "F5": [
+   "pass",
+   "large-v3-turbo on film and bare take in overlapping pieces: all sentences come back in the mix. Differences are spelling or endings only ('आंगीली' 5.7 s, 'कपरक देती' 54.6 s, 'जाते हैं' for जाते हो in one of two passes at 26.7 s)"
+  ],
+  "F6": [
+   "pass",
+   "Picture timing of the contacts is unchanged by the repair; the third cup still touches down at about 54.5 s. Rest carried from round 1, not measured again: Grab hit at 31.32 and her hand closes on the cup at 31.30-31.37; third cup touches the tray about 54.5-54.57, sound 54.585; door leaves meet about 61.8, slam 61.82; rain falls at 50.95 with its crash. The grab and the cup share their second with 'पकड़' and 'कप', but both words are recognised in the mix"
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264 yuv420p bt709, 53 MB, 6.8 Mbit/s, 1866 frames decoded to the end without an error"
+  ],
+  "F8": [
+   "pass",
+   "publish.md read: title, two other titles, description, pinned comment, CC0 line; sources.md accepted in round 1 (invented story)"
+  ],
+  "F9": [
+   "pass",
+   "approved.md read: the wiping hand in the memory (13 s), the photograph and the dark (48-51 s); two cups 28-33 s, third 54.5 s; no body, rite or cause; 62.2 s; Indian clothes and home all through"
+  ],
+  "HI-F1": [
+   "pass",
+   "Every id in used.txt is in sfx_sources.md, headed CC0; the repair only changed levels. Rest carried from round 1, not measured again: sfx_sources.md lists freesound CC0 recordings with ids; every id in used.txt is in the list. Score runs 0 to 62.2 s, breaths and gasps at 8.5, 32.1, 45.6, 48.0, 50.8 s, a hit on each scare (8.4, 31.3, 48.0, 50.95). Heart about 70 a minute at 19 s, 128 at 31 s, 132 at the end. 259 cues, more than 90-125, because heartbeats and footsteps are counted one by one"
+  ],
+  "HI-F2": [
+   "pass",
+   "Bed about -27 to -33 dB at 45.0-46.1 s after the rain stops; -21 to -23 dB just before the crash, -8 dB at 50.9 s, some 13 dB louder"
+  ],
+  "HI-F3": [
+   "pass",
+   "Voice over bed while speaking 9.8 dB by my measure, 10.0 dB in the audio report: at the low edge of 10-12. Grandfather's lines at 14 and 49.3 s are recognised"
+  ],
+  "HI-F5": [
+   "pass",
+   "Repaired enough: film minus fitted voice gives 14.5 dB at 0-3 s, 12.6 at 3-6, 11.8 at 6-9; 13.7 for 0-5 and 11.0 for 5-10. No 3 s window of the film is over 15. That is less lift than the 11 dB written in answers.md, and with nothing below 200 Hz (a phone) 0-3 s is still 17.5"
+  ],
+  "HI-F4": [
+   "pass",
+   "One Hindi line, one English question, the headphones line, six hashtags in publish.md"
+  ],
+  "P2": [
+   "pass",
+   "Camera files unchanged since round 1; film_check tremble 0.28 px (max 1.3); the pull-back at 51.0-52.5 s and pans at 55.5 and 58 s run on evenly on the frame strips"
+  ],
+  "P3": [
+   "pass",
+   "Faces sharp at full size at 51.7, 52.2, 53.0 and 54.5 s; no smear on people in any motion sheet; the only soft frame, 55.70 s, is bare wall"
+  ],
+  "P4": [
+   "fail",
+   "All 15 joins clean, and the join into the new part at 48.0 s too. The shock now fades in steps (51.5, 51.73, 52.0, 52.45 s), but standing hair, pale skin and sweat still go to combed hair and brown skin in one frame, 51.70 to 51.73 s. Much softer than before, as the face stays shocked"
+  ],
+  "P9": [
+   "pass",
+   "Boy's, Nani's and Nana's hands at 51.7, 53.0, 54.5 s joined to shoulders, fingers whole; garland at 0-1.3 s, saree end at 17.3-18.3 s, umbrella at 25-26 s and tiffin at 34-38 s in the hand"
+  ],
+  "P10": [
+   "pass",
+   "54.0-54.5 s: her arm reaches the third cup, half hidden behind it, until it stands; tray 52.3-52.7 s in her hands; umbrella 24.3 s and cup 30.7-31.3 s have a hand on them. The empty chair at 46.3 s is the story"
+  ],
+  "P13": [
+   "pass",
+   "Repaired: the boy's face is evenly lit at 51.8, 52.2, 53.0 and 54.5 s, no shadow edge on cheek or chin, no light jump when it switches at 51.0 s. Boy: terror 51.6, unease 52.2, numb 53; Nani: fear 52.2, shock 53.0, sorrow 54.5"
+  ],
+  "P16": [
+   "pass",
+   "Door frames at 27.3, 37.0, 39.3 and 61.0 s and window at 56 s passed through the opening or in front; the wall at 39.0 s is the change to midnight and is not touched"
+  ]
+ },
+ "faults": [
+  {
+   "id": "P4",
+   "at": 51.73,
+   "what": "Standing hair, pale skin and sweat still turn to combed hair and brown skin in one frame, though the face stays shocked now. Can be left",
+   "weight": "small"
+  },
+  {
+   "at": 0,
+   "what": "0-3 s: through a phone-like filter the bed is still 17.5 dB under the voice, though 14.5 in full",
+   "weight": "small"
+  },
+  {
+   "at": 56.7,
+   "what": "56-57.5 s: through the neighbour's window a burnt-out white strip shows between the top of the kitchen wall and the roof; it draws the eye above the dead husband",
+   "weight": "small"
+  },
+  {
+   "at": 53.0,
+   "what": "52.6-53.7 s: tea steam lies as pale patches on Nani's cheeks and looks like powder",
+   "weight": "small"
+  },
+  {
+   "at": 37.9,
+   "what": "25-26 and 37.4-38.6 s: the umbrella's shadow stops in a hard line at his chin",
+   "weight": "small"
+  },
+  {
+   "at": 27.1,
+   "what": "27.07-27.3 s: the drops shaken from the umbrella start as a level row of dots across the back of his head and drift slowly",
+   "weight": "small"
+  },
+  {
+   "at": 54.0,
+   "what": "52-60 s: the whole lower third of the picture is bare red floor while the people sit high in the frame",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check of the three faults sent back: bed and face shadow are gone, the one-frame change of the shocked face is softened but its hair and skin still switch in one frame; nothing next to the repairs broke. Five small faults of round 1 were left on purpose and still stand. Sound was judged only by measurement and speech recognition; I cannot hear it."
+}

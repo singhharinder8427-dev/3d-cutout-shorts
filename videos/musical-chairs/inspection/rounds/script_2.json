@@ -1,0 +1,98 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 06:36 UTC",
+ "subject": "script.txt",
+ "subject_sha": "91601203931821782e7e09bb24dfbf2f7ffff88593a20b41b8810fb864922ab2",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "Invented story; I read all 16 lines and none states a real-world fact. sources.md lists no sources, so there were none to open."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check with --max 70: 13 pass, 1 warn (tum in six lines), 0 fail. 16 lines against an aim of 10-14."
+  ],
+  "S3": [
+   "pass",
+   "Went line by line: two children at one empty chair (1), brother at the switch (2), chairs carried off (7), bangles (9), lap (13), arms (14), empty photo (15). Weakest is line 3, a rule, carried by counting. Line 5's store room can be shown as dust on the old chair."
+  ],
+  "S4": [
+   "pass",
+   "Count followed round by round: 7/6, 5/4, 3/2, 1/1, with two chairs, two chairs, then one plastic chair gone; it adds up. Speakers are brought in first: the two losers in line 1, the brother in 2. Line 14's hands now make 'she does not let go' in line 16 follow."
+  ],
+  "S5": [
+   "pass",
+   "Searched all videos/*/script.txt for chair, birthday, bangles, lap, photo and read the Hindi scripts. The Cradle has a lap and a mistaken hand, but the lap is the real mother's. Two Knocks ends on 'now play with me', a neighbour of our ending but with a different device."
+  ],
+  "S6": [
+   "pass",
+   "No real or named person except Pinky, invented. The death is only a garland on a photo in line 15; no cause, nothing shown."
+  ],
+  "S7": [
+   "pass",
+   "Line 16 ends 'and the song starts playing by itself', then line 1 'seven children, six chairs': the next round begins. No subscribe."
+  ],
+  "HI-S1": [
+   "pass",
+   "All Devanagari. Light, store and out are the words people use; inaam, kasam, god, chudiyan are everyday. Kursi daud in line 2 is the school name of the game."
+  ],
+  "HI-S2": [
+   "pass",
+   "Said every line aloud in my head. Line 5 is now plain: only five in the house, so this one came out of the store today. Line 3's 'vo baahar' is understood but a child would say 'out'; listed as small."
+  ],
+  "HI-S3": [
+   "pass",
+   "'Seven Children, Six Chairs': English, four words, one picture, no hint of the lap or the photo. No units used."
+  ],
+  "HI-S4": [
+   "pass",
+   "No line in 1 to 16 says it really happened, and there is no made-up note."
+  ],
+  "HI-S5": [
+   "pass",
+   "logic.md has all 16 rows with place, people, belief and reason to stay; its round table matches lines 1, 7, 8, 10, 11. Adults on the veranda and the prize in line 12 are sensible reasons. One question it does not ask is listed as small: the chair is also in the photo."
+  ],
+  "HI-S6": [
+   "pass",
+   "Clue is line 5 at about 18 s: the old chair, out today for the first time. Lines 4 and 9 say somebody sits there, but not the lap, the shared birthday or the photo. The two who touched her are out, so nobody who knows plays on."
+  ],
+  "HI-S7": [
+   "pass",
+   "Line 1 has the wrong count, tum from line 2 at about 3 s, first scare line 4 at about 13 s. Line 13 starts at 69%, but its last words, the lap, land at about 75%."
+  ],
+  "HI-S8": [
+   "pass",
+   "Batch hindi-1 exception applies: a girl long dead, shown only by the garlanded photo in line 15, no cause, no gore."
+  ],
+  "HI-S9": [
+   "pass",
+   "About 351 syllables: 65 s at 5.4 a second, 67.5 s at 5.2, so under 70. It is above the guide of about 340, listed as small. Whole story told, and line 16 is a complete thought."
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series part; one complete film."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S9",
+   "at": 63,
+   "what": "About 351 syllables against a guide of about 340, and longer than the version before. At a read of 5.2 a second it is 67.5 s before the end hold. A few words can go, for example 'us purani vali ko' to 'purani vali ko' in line 7 and 'jhat se' in line 13. Do not add anything more.",
+   "weight": "small"
+  },
+  {
+   "at": 9.8,
+   "what": "Line 3 says 'vo baahar' twice, but her last line is 'main to abhi out nahin hui'. Children say 'out', and 'baahar' can also mean outside. Using 'out' in line 3 as well teaches the word her last line pays off, at no extra length.",
+   "weight": "small"
+  },
+  {
+   "at": 17.5,
+   "what": "logic.md puts the girl on this same carved chair in the wall photo, yet nobody, not even Pinky's brother who lives there, notices that the chair in the room is the one in the photo. Close it in logic.md or the picture, for example only part of the chair shows in the photo.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The count adds up in every round, line 5 now speaks plainly, and the lap, the birthday whisper and the loop work; I found nothing that would make the user stop, only three small points. Judged by reading and syllable count alone: there is no voice yet, so pace and sound are unchecked."
+}

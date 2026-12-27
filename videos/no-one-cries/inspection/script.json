@@ -1,0 +1,99 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 06:35 UTC",
+ "subject": "script.txt",
+ "subject_sha": "205093149f908c04adba49e0b66717fe1824100d09a1faaee417c2267ddd3604",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "Invented story; I went through all 16 lines and none states a real place, date, case or custom as fact, so sources.md rightly has no source to open"
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check with --max 70 on v2: 13 pass, 1 warn (four tum words, all natural), 0 fail, about 64 s"
+  ],
+  "S3": [
+   "pass",
+   "The new lines 3, 10 and 11 can be drawn: heads turning and a palm over a mouth, a woman facing an empty chair, the walk home in rain. Line 15 is drawable as the neighbour in her window with two cups, as logic.md plans"
+  ],
+  "S4": [
+   "pass",
+   "Line 11 now brings in the neighbour's dead husband and line 15 says she too once cried, so the second cup (8) and the empty chair (10) are answered before line 16 gives the rule. The child and mother in line 3 are among the people in the courtyard of line 2"
+  ],
+  "S5": [
+   "pass",
+   "Searched the other scripts for the new images (hand over a crying mouth, empty chair, cup, husband): no other script uses them as this one does"
+  ],
+  "S6": [
+   "pass",
+   "Nobody real is named. Line 2 only says 'Nana nahi rahe'; no cause, no body, no dying shown"
+  ],
+  "S7": [
+   "pass",
+   "Line 16 'phir jaata nahin, isiliye' still runs straight into line 1 'is gaon mein kisi ke marne par koi rota nahin'"
+  ],
+  "HI-S1": [
+   "pass",
+   "All 16 lines are in Devanagari; the new words (palatna, muh dabana, guzre hue) are everyday ones"
+  ],
+  "HI-S2": [
+   "pass",
+   "The clumsy 'doosra cup kiska tha' line is gone; line 15 'pados wali dadi bhi ek baar roi thin' is how anyone would say it. Line 16 now says which night; 'maut ki raat' is understood at once but a little stiff (see the small fault)"
+  ],
+  "HI-S3": [
+   "pass",
+   "'No One Cries in This Village': English, 6 words, one picture, does not reveal the hand or the return. No units in the script"
+  ],
+  "HI-S4": [
+   "pass",
+   "No line claims it is true and no line says it is made up; no real village named in lines 1-16"
+  ],
+  "HI-S5": [
+   "pass",
+   "logic.md is updated to v2, 16 rows for 16 lines; the new rows 3, 10, 11 and 15 each give place, people, belief and reason to stay, and the crying child is covered (they take no chances)"
+  ],
+  "HI-S6": [
+   "pass",
+   "Two cups at line 8, and lines 10-11 explain them as a lonely widow. Some viewers will guess the husband is there, but nothing links him to crying before line 15, and you have no reason to act"
+  ],
+  "HI-S7": [
+   "pass",
+   "Line 3 (about 7 s by script-check): a child starts to cry, the whole courtyard turns in fear and the mother covers its mouth. That is a frightening sight and does not say why. Line 10, the old woman talking to an empty chair, is the second chill before midnight. Twist at line 13 is 74%, one point under the aim"
+  ],
+  "HI-S8": [
+   "pass",
+   "A death in the family, but this is one of the five hindi-1 topics the exception covers: peaceful old age, not shown, no cause, told with care in lines 2-3"
+  ],
+  "HI-S9": [
+   "pass",
+   "About 64 s by script-check, 3 s longer than v1 and under 70 s; near the top of the 55-65 s range, so the voice must be fast. Whole story, no part 2"
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series part; a single complete story"
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S7",
+   "at": 47.4,
+   "what": "Twist starts at 74%, one point under the 75-85% aim (was 72%). Can be left; a few words off lines 14-16 would close it",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S2",
+   "at": 59,
+   "what": "Line 16 'maut ki raat jiske liye ro do' is clear but slightly stiff aloud; 'jis raat koi mare, us raat uske liye ro do, to wo laut aata hai' is closer to speech, if the length allows",
+   "weight": "small"
+  },
+  {
+   "at": 38,
+   "what": "Line 11 names the dead husband straight after the empty chair, so a sharp viewer may guess he is sitting there. The hand in line 13 still surprises; in the picture keep the chair plainly empty and nothing moving near it",
+   "weight": "small"
+  }
+ ],
+ "summary": "The serious fault is gone: a whole courtyard turning in fear at a crying child is a real scare at about 7 s, and the talk to the empty chair adds a second one. The neighbour's cup is now answered, rain is set up in line 7, and only small wording and timing points remain. Judged by reading and by script-check; no voice exists yet."
+}

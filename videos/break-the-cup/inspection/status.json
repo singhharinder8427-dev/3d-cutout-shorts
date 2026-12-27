@@ -1,0 +1,47 @@
+{
+ "history": [
+  [
+   "2026-12-27 06:33 UTC",
+   "script",
+   "script v1, going to the script gate"
+  ],
+  [
+   "2026-12-27 06:36 UTC",
+   "waiting_voice",
+   "script v2 passed the gate, waiting for the voice take"
+  ],
+  [
+   "2026-12-27 06:54 UTC",
+   "voice",
+   "take timed and trimmed: 63.2 s"
+  ],
+  [
+   "2026-12-27 07:01 UTC",
+   "storyboard",
+   "storyboard v1, going to the plan gate"
+  ],
+  [
+   "2026-12-27 07:17 UTC",
+   "build",
+   "world, people and motions stand; repairing"
+  ],
+  [
+   "2026-12-27 08:21 UTC",
+   "render",
+   ""
+  ],
+  [
+   "2026-12-27 08:34 UTC",
+   "sound",
+   ""
+  ],
+  [
+   "2026-12-27 08:48 UTC",
+   "done",
+   ""
+  ]
+ ],
+ "stage": "done",
+ "note": "",
+ "time": "2026-12-27 08:48 UTC"
+}
