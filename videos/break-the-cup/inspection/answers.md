@@ -26,3 +26,12 @@
 - 40.80 s: the throw. 53.20 s: you run behind the wall, seen again through the window. 54.73 s: you spin round at the counter (the card narrows, turns, opens over six frames).
 - Cup, glass and pens in the air with no hand: that is the story (`userData.flies`).
 - `stuck.mjs` (the ray test for people stuck in things) was run on the whole film: nothing cuts a person by more than 3%, and that is the cup they hold or the mattress they sit on.
+
+# Answers to the picture inspection, round 1
+- 58.1-59.5 s: its mouth is redrawn as two thick dry lips, wider than high, no ring and no lashes; your glass is now tipped with its rim between them, the same sideways tipping as in the air, and the water goes down.
+- 44.25-46.8 s: the pillow stands behind him; he sits cross-legged, legs and feet seen in front of him on the mattress.
+- 7.7-13.9 s: the cup is out of sight once it has been pushed down into the bag.
+- 21.7-22.3 s: he takes the cup with one hand, carries it round the side of his head, and the other hand joins in front.
+- 43.5 s: real steps to the edge of the bed, then a short hop. 42.7 s: lens a little higher, head whole. 56.27 s: his face between words is the same tired one. 55-56.4 s: no tear streams, a trembling mouth instead.
+- Steam of the empty cup ends before he grabs it. Arms no longer sag through the table; glass, pen box and he himself stand nearer to each other. The fanning hand is beside his head. Goddess print: open eyes. Waistcoat and bag on the pegs have their real shape. The cup is held higher and the lens looks lower, so the caption covers less of it.
+- `tools/qa.mjs` run directly: the merged room meshes are marked as open (they are many separate things in one mesh); the opening moves more in second 2-3.
