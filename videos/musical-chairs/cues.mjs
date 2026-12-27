@@ -10,6 +10,7 @@ const bed = (n, a, b, g, o = {}) => F(n, a, g, { dur: +(b - a).toFixed(3), loop:
 
 // ================================================================ the bed: one score from first to last frame; it stops when you sit down
 F('score', 0, -11, { duck: 0.42, fade_in: 0.001, fade_out: 0.001 });
+F('score', 3.0, -13, { from: 3.0, dur: 11.2, duck: 0.4, fade_in: 1.2, fade_out: 1.6 }); F('score', 12.6, -17, { from: 12.6, dur: 6.6, duck: 0.4, fade_in: 1.6, fade_out: 1.4 });      // the same score lifted under the first talk: the dread is heard all the way (HI-F5)
 // ================================================================ the party song on the cassette: plays while they run, dies with the key
 const T0 = 1.86;        // where the tape is at frame 0 after it started by itself at the end
 F('song', 0, -9.5, { from: T0, dur: EV.off1 - 0.05, fade_in: 0.002, fade_out: 0.01, duck: 0.5 }); F('song', 23.3, -14, { from: 3.6, dur: EV.off3 - 0.05 - 23.3, fade_in: 0.05, fade_out: 0.01, duck: 0.5 }); F('song', 32.5, -14, { from: 7.0, dur: EV.off4 - 0.05 - 32.5, fade_in: 0.05, fade_out: 0.01, duck: 0.5 }); F('song', 39.8, -12, { from: 8.6, dur: EV.off5 - 0.05 - 39.8, fade_in: 0.05, fade_out: 0.01, duck: 0.45 });

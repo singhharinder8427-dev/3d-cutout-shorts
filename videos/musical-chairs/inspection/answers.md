@@ -23,3 +23,5 @@ All 16 beats pass; pops, swaps, hands and light pass. The two LOOK rows, each op
 - Legs come out under the hem for Pinky, Meenu, Tara and Golu while they stand or run.
 - 52.2-57 s: in the light you sit in the middle of the seat, so the air between you and the cane is seen from the front.
 - Left: captions brush a face for a few frames at 9.75, 58.31, 63.0 and 63.7 s while the lens or a runner passes. Captions stay in one place by the user's rule.
+
+**Sound, HI-F5:** measured each second: the bed is 7 to 15 dB under the voice from the first to the last second. One planned near silence: 43.0-43.9 s (22 dB), just before "कुर्सी नहीं, किसी की गोद है".

@@ -1,5 +1,7 @@
 {"tail":0.3,"lufs":-14,"limit":0.8,"voice_margin":9.5,"max_density":400,"sfx":[
 {"file":"out/sfx/score.wav","t":0,"gain_db":-13,"duck":0.42,"fade_in":0.001,"fade_out":0.001},
+{"file":"out/sfx/score.wav","t":3,"gain_db":-15,"from":3,"dur":11.2,"duck":0.4,"fade_in":1.2,"fade_out":1.6},
+{"file":"out/sfx/score.wav","t":12.6,"gain_db":-19,"from":12.6,"dur":6.6,"duck":0.4,"fade_in":1.6,"fade_out":1.4},
 {"file":"out/sfx/song.wav","t":0,"gain_db":-11.5,"from":1.86,"dur":1.4,"fade_in":0.002,"fade_out":0.01,"duck":0.5},
 {"file":"out/sfx/song.wav","t":23.3,"gain_db":-16,"from":3.6,"dur":3.1999999999999993,"fade_in":0.05,"fade_out":0.01,"duck":0.5},
 {"file":"out/sfx/song.wav","t":32.5,"gain_db":-16,"from":7,"dur":0.9000000000000057,"fade_in":0.05,"fade_out":0.01,"duck":0.5},
