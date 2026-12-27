@@ -22,3 +22,10 @@
 - **Elbow 58.3-59.1:** the arm's drop is capped.
 - **One-go re-run with the corrected onego.mjs:** all 17 beats pass.
 - **Not repaired (small):** 37.2-37.7 legs hidden seen from outside; the hand on the 1986 plank at 24.0-24.6 is hidden behind you (the plank reads at 42-43 and 60-62); the push-off hands at 5.8-6.4 are behind the bag.
+
+## Film check LOOKs (final file)
+- **P5 13.0, 17.77, 21.17, 30.13, 33.9, 34.33, 55.0, 61.8, P8 25.1, 30.5, 30.8, 34.0:** the camera sweeps between people; soft frames are open river in the sweep.
+- **41.37:** the lantern dies on "बुझ". **42.87:** eyes snap shut on "आँखें बंद". **39.03:** Amma's lips and hand while she speaks; nothing appears.
+- **P7 43-44:** the boat rights itself in the dark and he trembles; 18-20 uncle laughs.
+- **S4 43.8, 0.58 s:** the planned hush in the dark before the match.
+- **HI-F5, bed under the voice in every 5 s (dB):** 13.6, 10.7, 11.3, 13.5, 10.8, 8.7, 7.3, 7.7, 5.3, 12.0, 13.1, 12.2, 11.6. Only 50.0-54.0 reaches 15.4, the planned near silence before he looks down. Whole film 10.1.
