@@ -59,7 +59,7 @@
 - 11.6-12.9 (found in the finished film): the toy tyre turned too fast on its rim; it now tips over calmly. Only 6-18 s were rendered again.
 
 ## Final, round 1 (passed; three small ones repaired, the rest left)
-- 0-8 s: score and wind 3 dB up; the bed is 11 dB under the voice there (12-13 as a phone plays it).
+- 0-8 s: score and wind 3 dB up; the inspector measured 14.5 dB under the voice at 0-3 s, 12.6 at 3-6 s, 11.8 at 6-9 s.
 - 51.5-52.45: the shock leaves his face in four steps, not in one frame.
 - 51-62 s: no hard shadow edge on your face.
 - Left: white gable gap (open gables under a tiled roof), steam in front of Nani, umbrella shadow at the chin, first drops off the umbrella, bare floor under the caption.
