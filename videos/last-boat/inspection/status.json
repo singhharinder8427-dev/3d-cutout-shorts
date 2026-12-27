@@ -29,9 +29,14 @@
    "2026-12-27 08:41 UTC",
    "render",
    "full size, blur off"
+  ],
+  [
+   "2026-12-27 09:22 UTC",
+   "done",
+   "63.3 s, 49 MB"
   ]
  ],
- "stage": "render",
- "note": "full size, blur off",
- "time": "2026-12-27 08:41 UTC"
+ "stage": "done",
+ "note": "63.3 s, 49 MB",
+ "time": "2026-12-27 09:22 UTC"
 }
