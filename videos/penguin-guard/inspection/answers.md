@@ -32,4 +32,4 @@ Right as they are:
 - 9.27 and 10.47: the bucket covers the sardine in it; his hopping foot replaces the standing one (same place). 11.27: free arm for the drawn one, same hand.
 - 23.73, 23.80, 24.57, 24.60: the sardine goes from his hand to the hook, then the next one is lifted out of the bucket in his hand. 32.67: the fox carries it in its mouth. 40.27: it falls out of the open mouth. 45.13: the third penguin throws it up and swallows it. 71.33 to 72.37: the dog carries and drops it.
 - 55.80, 56.47, 56.80: the stick is in her hands all the time (it changes hands while she sets down the shell); the trace takes the other hand.
-- 57.23 to 58.60: the wave comes in from the left and drains away. 62.23, 62.27: the lamp flickers once and stays on. 68.50, 70.13: wire and hat of the trapper while he walks in and trips. 66.20: a change of face, not of light: the mayor shouts.
+- 57.23 to 58.60: the wave comes in from the left and drains away. 62.23, 62.27: the lamp flickers once and stays on. 68.50, 70.13: wire and hat of the trapper while he walks in and trips. 66.20: the cottage lamp is switched off far outside the picture; the light in the picture does not change.
