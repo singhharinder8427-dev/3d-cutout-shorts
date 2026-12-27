@@ -9,7 +9,7 @@ const F = (name, t, gain_db, o = {}) => { if (t < 0) t += END; const d = o.dur ?
 const bed = (n, a, b, g, o = {}) => F(n, a, g, { dur: +(b - a).toFixed(3), fade_in: 0.25, fade_out: 0.25, duck: 0.45, ...o });
 const BITES = [0.75, 2.78, 5.2, 7.35, 22.75, 23.95];
 // ================================================================ music: one score; it stops dead at 44.86 and at 52.2
-F('score', 0, -9.5, { duck: 0.42, fade_in: 0.001, fade_out: 0.001 });
+F('score', 0, -9.5, { duck: 0.42, fade_in: 0.001, fade_out: 0.001 }); F('score', 2.4, -19, { from: 2.4, dur: 15, duck: 0.35, fade_in: 0.8, fade_out: 1.2 });      // the same score, fuller while the two of him are found
 // ================================================================ through the glass, six times, darker every time
 X.forEach((x, i) => { F(`glass${i}`, x.t - 0.42 - 0.03 * i, [-9.5, -9, -8.5, -8, -7.5, -6.5][i], { duck: 0.3 }); });
 // ================================================================ the two rooms: your fan and crickets; Maa's wall clock. What you hear changes as the lens goes through
@@ -34,7 +34,7 @@ F('cup', EV.take - 0.02, -10, { duck: 0.35, pan: 0.25 }); F('chair', EV.up - 0.0
 F('hit', W(137) - 0.03, -9.5, { duck: 0.62, dur: 2.6, fade_out: 1.4 }); F('riser', W(137) - 1.25, -17, { from: len('riser') - 1.25, dur: 1.25, fade_in: 0.4, fade_out: 0.02, duck: 0.6 }); F('cup_far', EV.set, -10.5, { duck: 0.3 }); F('stab', W(152) + 0.02, -18, { duck: 0.6 });
 F('riser', W(171) - 1.4, -15, { from: len('riser') - 1.4, dur: 1.4, fade_in: 0.4, fade_out: 0.02, duck: 0.6 }); F('stab', W(171) - 0.02, -13, { duck: 0.65 });
 // ================================================================ everything stops; the door; his voice; then he walks
-F('stopthud', EV.stop - 0.02, -10, { duck: 0.3 }); F('door_scare', EV.open - 0.06, -8, { duck: 0.42 }); F('his1_low', W(189) - 0.04, -8.5); F('his1_air', W(189) - 0.04, -20); F('riser', 47.55, -17, { from: len('riser') - 1.28, dur: 1.28, fade_in: 0.4, fade_out: 0.02, duck: 0.6 }); F('hit', 48.83, -4, { duck: 0.55, dur: 3.2, fade_out: 1.4 }); F('stab', 48.84, -9, { duck: 0.6 });
+F('stopthud', EV.stop - 0.02, -10, { duck: 0.3 }); F('door_scare', EV.open - 0.08, 1.5, { from: 1.3, dur: 1.55, fade_in: 0.03, fade_out: 0.45, duck: 0.2 }); F('his1_low', W(189) - 0.04, -8.5); F('his1_air', W(189) - 0.04, -20); F('riser', 47.55, -17, { from: len('riser') - 1.28, dur: 1.28, fade_in: 0.4, fade_out: 0.02, duck: 0.6 }); F('hit', 48.83, -4, { duck: 0.55, dur: 3.2, fade_out: 1.4 }); F('stab', 48.84, -9, { duck: 0.6 });
 F('glass5', EV.slip - 0.05, -13, { from: 0.1, dur: 0.6, duck: 0.4 }); F('drop', EV.land - 0.03, -4.5, { duck: 0.4 }); F('buzz', EV.land + 0.12, -20, { dur: 0.3, duck: 0.5 }); F('rustle', EV.grab - 0.05, -13, { duck: 0.4 }); F('stab', W(211) - 0.02, -10, { duck: 0.62 }); bed('hisbreath', 52.12, 52.86, -10, { from: 0.4, fade_in: 0.1, fade_out: 0.1, duck: 0.2 });
 F('his2_low', W(212) - 0.04, -8); F('his2_air', W(212) - 0.04, -19.5); F('riser', 53.75, -15, { from: len('riser') - 1.33, dur: 1.33, fade_in: 0.5, fade_out: 0.02, duck: 0.6 }); F('hit_low', 55.12, -8, { duck: 0.62, dur: 1.45, fade_out: 0.05 }); F('stab', WE(225) - 0.04, -10, { duck: 0.5, dur: 0.5, fade_out: 0.1 }); F('stopthud', EV.hang + 0.02, -14);
 // ================================================================ a step on every plant of a foot, from the film's own walks (places.js)

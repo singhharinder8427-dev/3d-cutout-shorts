@@ -43,3 +43,8 @@ Final film (`out/dont_come_home_hindi.mp4`), what each LOOK of film_check is:
 - P5 4.33 and 25.0: the lens pulls back past Maa and her phone; 31.27: it dives into her phone; 50.0: the phone falls; 51.6: Maa's face goes from horror to crying; 56.6: the call is cut and the glass goes black.
 - P7 16.5: Maa opens her eyes after shutting them; the lens itself is calm.
 - Picture gate round 3 passed on this exact scene; its six small faults stay and go into the last message.
+
+After the final gate passed, the user said "Fix both sounds" (27 Dec 2026). New mix only; the video stream is copied bit for bit:
+- 3 to 17 s: the score is fuller while the two of him are found; bed 19-22 dB under the voice before, 9-14 dB now.
+- 45.2 s: the door creak starts at its loud part as the door moves; effects track -38 dB before, about -20 dB now, still 6 dB under the words.
+- Speech recognition: 222 of 226 words in the mix (220 in the bare voice).
