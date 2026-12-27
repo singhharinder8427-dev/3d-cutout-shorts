@@ -29,9 +29,14 @@
    "2026-12-27 08:18 UTC",
    "build",
    "whole film checked in one go, all numbers pass, every LOOK repaired or answered; picture gate next"
+  ],
+  [
+   "2026-12-27 09:11 UTC",
+   "render",
+   "picture gate passed in round 3; full-size render running"
   ]
  ],
- "stage": "build",
- "note": "whole film checked in one go, all numbers pass, every LOOK repaired or answered; picture gate next",
- "time": "2026-12-27 08:18 UTC"
+ "stage": "render",
+ "note": "picture gate passed in round 3; full-size render running",
+ "time": "2026-12-27 09:11 UTC"
 }

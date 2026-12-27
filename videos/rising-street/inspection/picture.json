@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 2,
- "passed": false,
- "time": "2026-12-27 08:55 UTC",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-27 09:09 UTC",
  "subject": "scene.js",
  "subject_sha": "9e4526ab07f3aa4946c84d093e1ecb316237c7e67e1a83f341e7893f2d13c861",
- "sources": "9678e884cdfb4099ae104dc8172fb5705c544707f23b10ecb271a1a9ae94e335",
+ "sources": "41cbf990668316cb47bccebb26685d992a00c78382b7f9f0361bc48aa127cc27",
  "items": {
   "P1": [
    "pass",
@@ -40,8 +40,8 @@
    "horse at 7.4, 18-19.4 and 24.4 s, only from the front: four legs on their own sides, not crossed. Close up it is ringed segments with bulging white eyes, but it is small and seen about 0.2 s; its back is never shown"
   ],
   "P9": [
-   "fail",
-   "39.7-40.6 s coin man repaired: arm from shoulder to hand, coin clear of the face, then in the gap. But 66.5-66.63 s the seller's left hand still lies on the mud with no arm"
+   "pass",
+   "66.50-66.80 s: no loose hand on the mud; arms hang from his shoulders to the plank edge, hands seen beside him from 66.8 s, open arms from 67.13 s"
   ],
   "P10": [
    "pass",
@@ -52,12 +52,12 @@
    "nobody sits on a seat in view; the kneeling men at 36-37.6 s rest on the pit floor"
   ],
   "P12": [
-   "fail",
-   "2.2-2.47 s: a pale grey-blue disc still pokes through the second man's face and covers his eye; only its colour changed"
+   "pass",
+   "2.20, 2.27, 2.33, 2.40 s full size, next to the same frames of the last version: the pale disc over the second man's eye is gone, both eyes show. What still rises in front of him is the first man's outlined cap with its button. Backs taken away at 1.57 and 1.80 s: nothing visible changes"
   ],
   "P13": [
    "fail",
-   "0.3-0.7 s lady's face is clear, 63.4-63.8 s workers smile; but at 60.0-60.2 s TUE and at 61.8 s WED still cover a face behind the staff"
+   "61.67 and 61.80 s: WED covers nobody now. But 60.07-60.30 s TUE still covers the eyes of a small smiling man far behind the staff"
   ],
   "P14": [
    "pass",
@@ -68,8 +68,8 @@
    "boots in mud: pull at 67.8, ring and drops at 68.0, ring stays at 69; boots drip 73.4-75.2 s. The contact frame itself is broken by the black box (P4)"
   ],
   "P16": [
-   "fail",
-   "50.47-50.87 s no skirt under the sidewalk any more. 66.5-66.63 s a grey rail still runs over the seller's mouth and apron"
+   "pass",
+   "66.45-66.85 s: no rail over his mouth or apron, the ladder stands beside him on the left; nothing passes through the lens"
   ],
   "P17": [
    "pass",
@@ -134,39 +134,27 @@
  },
  "faults": [
   {
-   "id": "P12",
-   "at": 2.3,
-   "what": "2.2-2.47 s, in the hook: the first crawler's back end still comes through the second man's face as a flat pale grey disc, up to about 40% of the face width, over his eye. It was recoloured, not removed. Hide that body part or move the two men apart in depth",
-   "weight": "serious"
+   "id": "P13",
+   "at": 60.2,
+   "what": "60.07-60.3 s: the TUE flag still covers the eyes of a small brown-skinned man far behind the staff, only his mouth shows under it. WED at 61.8 s is repaired",
+   "weight": "small"
   },
   {
    "id": "P9",
-   "at": 66.55,
-   "what": "66.5-66.63 s: seller's left hand lies on the mud without an arm, about 5 frames",
+   "at": 67.2,
+   "what": "new, 66.9-67.23 s: as he stands up on the edge his black line legs are drawn in front of the red and navy boots instead of inside them, and one boot toe pokes through the plank as a small dark ball. Gone at 67.27 s when he runs",
    "weight": "small"
   },
   {
-   "id": "P16",
-   "at": 66.55,
-   "what": "66.5-66.63 s: a grey rail runs from the seller's mouth down over his apron",
+   "at": 66.75,
+   "what": "66.67-66.8 s: the caption 'the boot' crosses his hat, then his screaming mouth, as the lens comes down",
    "weight": "small"
   },
   {
-   "id": "P13",
-   "at": 60.1,
-   "what": "60.0-60.2 s TUE and 61.8 s WED flag cover the face of a small man far behind the staff",
-   "weight": "small"
-  },
-  {
-   "at": 66.65,
-   "what": "66.6-66.77 s: a big pale green whistle sinks into the seller's apron as he climbs, with no hand or cord",
-   "weight": "small"
-  },
-  {
-   "at": 61.4,
-   "what": "one man in a purple cap still scowls among the happy workers, 60.7-61.6 s, and behind the seller 68.6-73.7 s",
+   "at": 73.5,
+   "what": "71.0-74.3 s, his closest shots: the short black goatee sits right under the wavy, round or sad mouth and reads as a second, laughing mouth. It is the planned design and is on him all film, not caused by the repair; a lower, narrower or brown goatee would cure it",
    "weight": "small"
   }
  ],
- "summary": "Four of the five serious faults are gone: both black boxes, the backward walk and the broken coin hand; the disc over a man's eye in the hook at 2.2-2.47 s is still there in another colour, so the film goes back for that one. Judged only on the repaired seconds, from half-size stills without motion blur or sound."
+ "summary": "The serious fault is gone: no disc over the man's face in the hook. The loose hand, the rail, the whistle and the scowling purple cap are gone too; one small face behind the TUE flag stays, and the new climb shows legs in front of the boots for about 0.3 s. Judged only on the repaired seconds, from stills without motion blur or sound."
 }

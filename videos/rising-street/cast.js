@@ -4,7 +4,7 @@ import { BLOW, BOYG, BUILD, BUILD2, COINER, COP, deck, FRONT, GENT, GUT, H, KNEE
 const A = (id, o) => ({ id: `rs-${id}`, ...o });
 export const CAST = {
   him: A('him', { body: '#2a6f94', pattern: ['vest', 'collar', 'buttons'], hat: 'bowler', hatColor: '#7d8fa2', hatBand: '#d2ecf8', mustache: 'chevron', hair: 'part', hairColor: '#4b3a34', skin: '#f9dccb' }),
-  seller: A('seller', { body: '#8a76c8', pattern: ['stripes', 'apron', 'collar'], hat: 'tophat', hatColor: '#2f7a66', hatBand: '#dbe9ee', glasses: 'round', beard: 'goatee', hairColor: '#24262f', skin: '#f7dacd' }),
+  seller: A('seller', { body: '#8a76c8', pattern: ['stripes', 'apron', 'collar'], hat: 'tophat', hatColor: '#2f7a66', hatBand: '#dbe9ee', glasses: 'round', beard: 'goatee', hairColor: '#9a7a62', skin: '#f7dacd' }),
   lady: A('lady', { body: '#1f8f9c', skirt: '#2aa3ae', trim: '#e4f8fa', pattern: ['gown', 'collar', 'buttons'], hair: 'updo', hairColor: '#3b2c30', skin: '#f3d3b8' }),
   hatter: A('hatter', { body: '#8fd0c4', skirt: '#a4dcd2', trim: '#ffffff', pattern: ['gown', 'collar'], hair: 'curls', hairColor: '#221d22', skin: '#cf9f80' }),
   aunt: A('aunt', { body: '#3c5fa0', skirt: '#4a72b8', trim: '#cfe0f4', pattern: ['gown', 'collar', 'buttons'], hair: 'waves', hairColor: '#d9c78e', skin: '#fcdfd4' }),
