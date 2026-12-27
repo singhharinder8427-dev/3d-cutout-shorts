@@ -86,7 +86,7 @@ Sun always from the front left, clean and white; every shadow blue. The sawdust 
 | Headlamp | on her head | she switches it off 41.7 | worn | - | - |
 | Starting flag, whistle | in the coach's hand and mouth when the lens comes down | his | always | he keeps them, still has the flag in 16 | - |
 | Cloth, October | on the last bump of his pile | he and two helpers hold its edge from 42.4; pull 46.0-46.8 | always | the two helpers run it off to the right behind him, bundling it | in their arms, out of the picture |
-| Sad snowball | in the mud | he picks it up after beat 11, out of the picture | under his left arm 71-74 | - | under his arm |
+| Sad snowball | in the mud | he picks it up after beat 11, out of the picture | stands beside him 68-73.9 | - | beside him |
 | Digger (small: tracks 1.72 m long, 2.2 m high) | on dry ground on the stream side of her pile from dawn, 0.1 m or more from the bank and clear of the wood (tested) (its lights are the first thing seen as the lens backs off) | its driver | - | works west along the front while the lens is with him (46-50) | parked at the far west end, bucket down |
 | Scanner, board | carried in by the scientists while the lens is with him (46-50), set up on the cleared ground 0.7 m behind the edge of the track | the woman's hand on the scanner, the man's pen on the board | - | stay | stay |
 | Pen | in the scientist's hand | he lets it fall at 56.5, out of the picture | by him | falls | in the grass, north of the track |

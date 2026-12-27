@@ -9,3 +9,4 @@
 - script-check WARN accepted: 248 words, about 71 s (E2 allows up to about 76 s).
 - 27 Dec 2026, plan gate: sent back three times (round 1: 6 serious, round 2: 1, round 3: 1). Every fault was a new one and is repaired in storyboard v4: the last serious one was the digger standing 0.4 to 0.9 m over the stream at 45.2 s. It now stands on dry ground, tested in `route_check.mjs`. By `inspector/MAKER.md` section 4 the maker stops here (stage stuck) and asks the parent. The film's people and props are written but not placed yet.
 - 27 Dec 2026: the user, asked in this chat, answered "Run fourth inspection".
+- 27 Dec 2026, build: changes from the storyboard are listed at the end of `inspection/answers.md`.

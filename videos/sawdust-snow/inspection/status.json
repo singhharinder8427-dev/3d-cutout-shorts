@@ -29,9 +29,14 @@
    "2026-12-27 07:45 UTC",
    "build",
    "plan gate open in round 4"
+  ],
+  [
+   "2026-12-27 08:21 UTC",
+   "draft",
+   "One-go check passes; picture gate next"
   ]
  ],
- "stage": "build",
- "note": "plan gate open in round 4",
- "time": "2026-12-27 07:45 UTC"
+ "stage": "draft",
+ "note": "One-go check passes; picture gate next",
+ "time": "2026-12-27 08:21 UTC"
 }
