@@ -1,7 +1,7 @@
 # Sources: The Street That Rose While Everyone Shopped
 
 Pages opened 27 Dec 2026, key passages read. **True:** the row, the men, the screws, the quarter turns on a signal, the five days, the open shops, the hung sidewalk, the crowd underneath, the unbroken glass.
-**Invented staging:** the boot seller, the builder as one person (really several contracting firms), his false whistle on the last day, the lady with the umbrella, and every quoted line.
+**Invented staging:** the boot seller, the builder as one person (really several contracting firms), the false whistle the boot seller blows on the last day, the lady with the umbrella, and every quoted line.
 
 - S1: The Press and Tribune, Chicago, 1860, transcribed at http://nike-of-samothrace.net/csc.html (9, 26 and 29 March; 2 April, the main report)
 - S2: Wikipedia, Raising of Chicago, "The Row on Lake Street": https://en.wikipedia.org/wiki/Raising_of_Chicago

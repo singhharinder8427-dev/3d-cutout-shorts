@@ -1,31 +1,31 @@
 {
  "gate": "script",
- "round": 1,
- "passed": false,
- "time": "2026-12-27 06:50 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 06:52 UTC",
  "subject": "script.txt",
- "subject_sha": "68a3872bb3432ff7c5fd4f5b100771ac0803c0764afee5c7838c1d01ad8531e7",
+ "subject_sha": "b1ac59b70796316417c510a74d239cfca393e669f5754e6e42361b649d533fc2",
  "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
  "items": {
   "S1": [
-   "fail",
-   "Opened the 1860 Press and Tribune transcript, Wikipedia, WBEZ, the Cooter page and the two blogs: 600 men, 6,000 screws, quarter turn, 4 ft 8 in five days, hung sidewalks, open shops, public underneath and 'not a pane of glass' are all there. Line 5 'the whole city has to go up' says more than Wikipedia ('central Chicago', wooden houses demolished or moved) and Gizmodo ('downtown and along the river')."
+   "pass",
+   "Line 5 now says 'downtown', matching Wikipedia's 'central Chicago'. Reopened the 1860 paper, Wikipedia and Cooter: three-inch screws, 600 men, 6,000 screws, hung sidewalks, 4 ft 8 in five days, 'not a pane of glass', crowds below on the final day, 'usually a shrill whistle'. All new factual wording is covered; the false whistle is listed as invented."
   ],
   "S2": [
    "pass",
-   "Ran script-check: 13 pass, 0 warn, 0 fail, 245 words, about 70 s."
+   "Ran script-check again: 12 pass, 1 warn (length), 0 fail, 250 words, about 71 s."
   ],
   "S3": [
    "pass",
-   "Read all 15 lines: each has a thing to draw (men under shops, whistle, muddy boot, screws, hanging sidewalk, crowd below, cake, boots stuck in mud, umbrella hook). Line 5 needs a picture of blocked drains and low ground."
+   "Repaired lines 1, 2, 7, 9, 10, 11, 14 all draw: giant screws, a boot in his teeth, a waved boot, ladies riding the sidewalk, a second whistle, one raised finger, boots stuck in the road."
   ],
   "S4": [
-   "fail",
-   "Everyone is introduced before acting, but line 3's 'pickle jar' joke needs turning screws and the words name no screw until line 8; line 1 only says 'lift it by hand'. Line 7 'When it falls down, you'll be needing these!' does not follow: boots are for mud, not for a falling shop."
+   "pass",
+   "Line 1 names the giant screws, so 'pickle jar' in line 3 lands. Line 7 'Down in the mud, you'll be needing these!' follows from low ground and boots. He is introduced in line 2, the whistle in line 4, before the false whistle in line 10."
   ],
   "S5": [
-   "fail",
-   "Compared with every script here and on the other branches. Line 2 'laughs himself off his stool' is Elephant fence line 2 'The fence salesman laughs himself right into his wheelbarrow'; also Cow eyes line 2 'falls off his donkey laughing' and batch-mate Lightning mushrooms line 3 'rolls right off the woodpile'. Boots, umbrella hook and cake lift are new."
+   "pass",
+   "Line 2 is now 'bites a boot to keep from laughing'. Searched all scripts on all fetched branches: no other bitten object to hold a laugh, no false whistle, no raised finger, no umbrella hook. The taunt wording is close to batch-mate Sawdust snow (see also), but this script had it first."
   ],
   "S6": [
    "pass",
@@ -37,11 +37,11 @@
   ],
   "EN-S1": [
    "pass",
-   "sources.md lists boot seller, single builder, lady, rain and quotes as invented. The description must also say that the whistle comes from Chicago raisings in general, not this block."
+   "The false whistle, boot seller, single builder, lady and quotes are listed as invented in sources.md; rain is gone from the story."
   ],
   "EN-S2": [
    "pass",
-   "245 words, about 70 s at 210 wpm: five words over the 225-240 range, inside the accepted 76 s."
+   "250 words, about 71 s: ten over the 225-240 range, inside the accepted 76 s."
   ],
   "EN-S3": [
    "pass",
@@ -49,7 +49,7 @@
   ],
   "EN-S4": [
    "pass",
-   "Mockery line 3, calm builder line 4, stakes lines 5-6, taunt line 7, boot seller hunting a crack line 11, fact with number line 12, cake line 13, gag reversed line 15; raised side against muddy side is lines 14-15."
+   "Mockery 3, calm builder 4, stakes 5-6, taunt 7, now a real near-miss 10-11 won by the calm builder, number 12, cake 13, gag reversed 15."
   ],
   "EN-S5": [
    "pass",
@@ -58,39 +58,25 @@
  },
  "faults": [
   {
-   "id": "S5",
-   "at": "line 2",
-   "what": "Third or fourth use of the rival laughing himself off his seat, in the same line position and nearly the same words as Elephant fence line 2 (a salesman too), and in this same batch's Lightning mushrooms line 3. Give the boot seller his own reaction, one that uses boots.",
-   "weight": "serious"
-  },
-  {
-   "id": "S4",
-   "at": "line 3",
-   "what": "The pickle jar joke comes before any word about turning screws (first named in line 8), so a listener hears 'lift by hand' and then a joke about twisting. Name the screws early, or have shot 1 show the turning very clearly.",
-   "weight": "small"
-  },
-  {
-   "id": "S4",
    "at": "line 7",
-   "what": "The running gag's setup is loose: nobody needs boots because a building falls. Tie it to landing back in the mud, so that the return in line 15 hits harder.",
+   "what": "Batch-mate Sawdust snow line 6 has its rival say 'You'll need this by June!' with a mop that comes back at the end; here the rival says 'you'll be needing these!' with boots that come back at the end. Two films of one batch with the same taunt. This script was committed first, so the other is the one to change, or reword one here.",
    "weight": "small"
   },
   {
-   "id": "S1",
-   "at": "line 5",
-   "what": "'The whole city has to go up' is more than the sources say: it was central Chicago, and many wooden houses were moved away or pulled down. 'Downtown' would be exact.",
-   "weight": "small"
-  },
-  {
-   "at": "lines 8-11",
-   "what": "Nothing goes wrong. The threat of line 6 never comes close, so the middle is four lines of smooth success; Frozen fruit has the pump die at this point. A near-miss that breaks no fact (a held breath, a missed whistle, a teacup sliding upstairs) would hold a scroller.",
+   "at": "lines 10-11",
+   "what": "The danger of the false whistle is not said: if everybody obeyed it, all would turn together and nothing would crack. The picture must show it, e.g. the men at his corner alone starting to lean on their bars, before the finger stops them.",
    "weight": "small"
   },
   {
    "at": "line 14",
-   "what": "'He stomps over to complain': about what? The reason is missing, so his walk into the mud feels arranged for the gag.",
+   "what": "'So the boot seller runs for home' comes two lines after his trick, with the fact and the cake between, so 'So' has lost its cause. The picture should show him caught, everyone looking at him, before he runs.",
+   "weight": "small"
+  },
+  {
+   "at": "sources.md, invented staging",
+   "what": "'the builder as one person ..., his false whistle' reads as the builder's whistle; it is the boot seller's. Correct before the description is copied from it.",
    "weight": "small"
   }
  ],
- "summary": "Strong true story, facts checked against the 1860 newspaper and Wikipedia, good hook and a clean payoff. Sent back for one thing: line 2 repeats the 'laughs himself off his seat' joke of Elephant fence and of a film in this same batch; five small wording points can be fixed in the same pass."
+ "summary": "Repair check: the repeated laughing-off-the-stool joke is gone and all five small points were answered; the false whistle gives the middle a near-miss and breaks no fact. Four small points remain, two of them for the storyboard and one a taunt shared with batch-mate Sawdust snow."
 }
