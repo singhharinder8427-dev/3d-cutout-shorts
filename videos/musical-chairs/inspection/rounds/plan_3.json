@@ -1,0 +1,126 @@
+{
+ "gate": "plan",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-27 07:27 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "7400e9f78deda46d68d46cc62558e4eb11da473888e624f4d2171b568c6e10cd",
+ "sources": "ad786e20f12a69ad0ee6b216b5b0c5bff72cc8ff6fc2d2106e6b55d741d63ff3",
+ "items": {
+  "T1": [
+   "pass",
+   "Speech recognition run by me on the trimmed vo.wav, in slices where the first pass skipped (33-44 s): every line of the script is heard, the last one 'gaana apne aap bajne lagta hai' ends at 63.7 s."
+  ],
+  "T2": [
+   "pass",
+   "Script, words.json and the take agree in all 226 words; tighten.py stops if captions and script differ."
+  ],
+  "T3": [
+   "pass",
+   "tighten.py only cuts silence (79.19 to 63.81 s); there is no tempo filter in it."
+  ],
+  "T4": [
+   "pass",
+   "Cuts read from tighten_cuts.json: all 0.15 s or longer and each about as long as a measured silence in the take; every word beside a cut is still recognised."
+  ],
+  "T5": [
+   "pass",
+   "54 to 64 s is about 5.0 syllables a second against about 6 in the middle: the ending is not rushed, and it is recognised whole."
+  ],
+  "B1": [
+   "pass",
+   "I projected every head, body and chair at 62.42-62.5 s, old and new places: none is in the picture at the jump at 62.45; the first child (Pinky) enters from the lower right edge at about 62.8 s, already running. Only Bhaiya, who does not jump, is there."
+  ],
+  "B2": [
+   "pass",
+   "Frame 0: seven children running round six chairs; 1.45 dark, dive; 2.4 light with two standing; 3.7 down to you wriggling."
+  ],
+  "B3": [
+   "pass",
+   "Stills at 61.6, 61.75, 61.9, 62.2, 62.4 s: Bhaiya's whole face, both open empty hands beside his head and the player right of him, all inside the picture. That nobody pressed the key is now seen without words."
+  ],
+  "B4": [
+   "pass",
+   "Beat 8 now has Meenu clutching her hands and Bhaiya frowning, beat 10 Bhaiya no longer laughing, beat 11 names only those really at the wall and gives Tara and Pinky their own reaction."
+  ],
+  "B5": [
+   "pass",
+   "Railway-quarter front room with a birthday game: not in the used list. Clothes compared with the cast files of the seven Hindi films; the one near repeat is under HI-B7."
+  ],
+  "B6": [
+   "pass",
+   "Room plan and 'Lived in' paragraph: takht, TV under crochet, showcase, trunk, railway calendar and coat, water pot, shoes by the door, plates and cake."
+  ],
+  "B7": [
+   "pass",
+   "'Every effect finished' covers light off and on, chair thump, drag lines that stay, bulb sag, creased sweater."
+  ],
+  "B8": [
+   "pass",
+   "I measured vo.wav: a silence of 0.25 s now stands at 45.19-45.44 s, right before 'chudiyon' (45.455). The clicks at 1.45 and 8.65 s fall on words, but on the words they illustrate."
+  ],
+  "B9": [
+   "pass",
+   "route.js: 2.2 m down to 0.9 m at 45.4 s, then up to 2.2 m; 1.65-1.67 m from 7 to 28 s; three height turns in the whole film."
+  ],
+  "B10": [
+   "pass",
+   "I ran route_check.mjs: 0 problems, 36.4 m, 4.8 m/s, 48 deg/s, nearest head 0.60 m, and it now tests the jump. It does not test Golu at 24.5-25.2 or Bhaiya at 61.6-62.5, where I found the two faults below."
+  ],
+  "B11": [
+   "pass",
+   "Stills at 24.5, 24.7, 24.9, 25.1 s: Golu stands in front beside the carved chair, his hand is pulled back and his face screwed up on 'haath nahi'; you are out of the picture and nobody passes before him."
+  ],
+  "B12": [
+   "pass",
+   "Rows for the five chairs' return and for PLAY at 23.3, 32.5 and 39.8 s are there; chair a's row and Golu's path agree with time.js (25.4-26.25 s)."
+  ],
+  "HI-T1": [
+   "pass",
+   "The maker counts 5.4 syllables a second, my own rougher count gives 5.7: fast, inside or just above the wanted pace."
+  ],
+  "HI-T2": [
+   "pass",
+   "Silences left in vo.wav: 0.38 s before 'par neeche', 0.25 before 'kisi ki god', 0.23 before 'aaj mera bhi', all listed; all others 0.22 s or less."
+  ],
+  "HI-B1": [
+   "pass",
+   "Dim shape 1.45, clear girl 26.55, big beside you 33.95, lap 43.6, arms 46.4, face 48. The dark at 41.4 also shows her waiting on the chair before you sit."
+  ],
+  "HI-B2": [
+   "pass",
+   "21.2-22.0 s: you sit front left with nothing before you, head at x 0.27 y 0.41, lap at y 0.56 above the caption, Golu beside you at x 0.6. In round 3 her lap is at x 0.21 y 0.55, equally clear."
+  ],
+  "HI-B3": [
+   "pass",
+   "Why nobody takes the chair away (losers carry, and fear it), why no grown-up comes (shadows on the lit curtain), where the chair came from (drag marks from the store door) are all drawn."
+  ],
+  "HI-B4": [
+   "pass",
+   "Takht with bolsters, TV under crochet, trunk with quilts, calendar, peg rail with railway coat, alpana, samosas, Hindi banner: Indian at a glance."
+  ],
+  "HI-B6": [
+   "pass",
+   "Round 3: you are seated from 33.9 s, the two heads equally large (15 % of the height) at x 0.22 and 0.81 until the light at 34.98, about 1 s. Lap picture 43.7-45.3 s: lap at y 0.49, feet at 0.66, legs clear of the caption."
+  ],
+  "HI-B7": [
+   "pass",
+   "Powder-blue safari suit instead of the sweater: searched the other videos, no Hindi film has one. The other rows are unchanged."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B3",
+   "at": 61.9,
+   "weight": "small",
+   "what": "The PLAY key does go down by itself, but it is a small grey key next to a red one that does not move; the eye goes to Bhaiya's face. Paint PLAY in the bright colour, or let it sink deeper with the reels and lamp starting visibly."
+  },
+  {
+   "id": "B12",
+   "at": 33.05,
+   "weight": "small",
+   "what": "Text left behind by the repair. Props table: chairs c and e still taken at 32.85 and c set down at 34.6, time.js says 33.05 and 34.4. 'Bhaiya does it by hand' still says both hands are clapping when the key goes down; they are raised. Paper test still says 4.8 m/s and 0.57 m, the check prints 3.9 m/s and 0.51 m."
+  }
+ ],
+ "summary": "Repair check: all four points of round 2 are gone (Bhaiya's face and empty hands beside the player, Golu's recoil in the open, Pinky behind you until about 34.6 s, sweater out of text and cast.js), and the jump at 62.45 s is still clean in the stills on both sides. Judged from 28 half-size stills and the film's own numbers; only two small points remain, and I did not hear anything."
+}

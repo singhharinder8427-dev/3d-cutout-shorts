@@ -15,7 +15,7 @@ Voice: the user's own take (27 Dec 2026), 226 words, all matching the script. On
 - **The lap joke comes back (HI-B2).** At "हार गए, तो भूत आ गया" **you** pat your own lap at Golu: "no chair? come, sit here!" and everyone laughs. You sit front left, nothing before you, and the lens comes in on the two of you (21.2-22). In round 3 **she pats her lap at you** in exactly the same way. In your round you are on it.
 - **The count is true.** 7 children and 6 chairs, five sit; 5 and 4, three sit; 3 and 2, one sits; then you and one chair. The picture always shows exactly these.
 - **Nobody wears bangles.** Every wrist is bare from the first shot. Hers have glass bangles: heard in rounds 1 and 2 before they are seen in round 3.
-- **Bhaiya does it by hand.** First STOP on the player, then the switch above it, every time. At the end both his hands are clapping when the key goes down.
+- **Bhaiya does it by hand.** First STOP on the player, then the switch above it, every time. At the end both his empty hands are up in the picture when the key goes down.
 
 ## One world: the front room of a railway quarter, a north Indian small town, a November evening in the early 1990s
 ```
@@ -34,7 +34,7 @@ Every arrow is a move through this one room. The lens always looks towards the b
 
 **The jump to frame 0** (62.45 s) happens while the lens is close to the left wall, 2.6 m from the player, and sees only that corner, Bhaiya and the player: the test asserts that no child and no chair is in the picture at that moment, neither where it was nor where it will be. When the lens draws back, the next round is already running.
 
-**Paper test** (`node route_check.mjs`, the film's real curve, no problems): 36 m, fastest 4.8 m/s (drawing back from the player), fastest turn 48 degrees a second, no wall, nearest head 0.57 m, never still over 1.2 s; every head a beat is about is whole, clear of the caption band and not behind another while the lens holds on it. **Height:** one descent (2.2 m to 0.9 m, standing at 1.67 m from 6 to 31 s and falling slowly from there) and one climb (46 s to the end).
+**Paper test** (`node route_check.mjs`, the film's real curve, no problems): 36 m, fastest 3.9 m/s (drawing back from the player), fastest turn 48 degrees a second, no wall, nearest head 0.51 m, never still over 1.2 s; every head a beat is about is whole, clear of the caption band and not behind another while the lens holds on it. **Height:** one descent (2.2 m to 0.9 m, standing at 1.67 m from 6 to 31 s and falling slowly from there) and one climb (46 s to the end).
 
 ## Cast (all new, HI-B7)
 Checked against the people of Milk packet, Manali, Second Lamp, Grandmother's Plate, Two Knocks, The House Is Full and The Cradle (their `cast.js` and storyboards). The sister films have a grandmother's house, a hostel, a boat and a tea stall: no birthday children there.
@@ -78,8 +78,8 @@ Bold = the word a move or action lands on. "Out" children stand along the back w
 |---|---|---|---|---|---|
 | Chair a (red plastic) | front left, you sit on it from 2.1 | Golu's hand on its back, 25.4, after he shied from the old one | dragged on two legs beside him, hand on the back all the way | he sets it down at 26.2 | left wall by the takht |
 | Chair d (white plastic) | back row, Jassi | Meenu's left hand, 23.5 | dragged the same way | set down 25.0 | back wall by the store door |
-| Chair c | back left, Tara | Jassi, 32.85 | dragged | set down 34.6 (dark, out of the middle) | left wall |
-| Chair e | back right, Pinky | Chhotu, both hands, 32.85 | dragged | set down 34.4 | right wall |
+| Chair c | back left, Tara | Jassi, 33.05 | dragged | set down 34.4 (dark, out of the middle) | left wall |
+| Chair e | back right, Pinky | Chhotu, 33.05 | dragged | set down 34.4 | right wall |
 | Chair b (yellow plastic) | front right, you from 34.6 | Pinky, 36.95, from behind it | dragged | set down 38.4 | right wall by the table |
 | **All five plastic chairs, for the next round** | at the walls | nobody is seen doing it: between 61.9 and 62.45 the picture holds only Bhaiya and the player | | | in the circle again when the lens draws back: the game begins again by itself |
 | Old chair O | centre, all film | touched on its arms by the losers; **never moved** | | | centre |

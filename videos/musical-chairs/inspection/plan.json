@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 2,
- "passed": false,
- "time": "2026-12-27 07:19 UTC",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-27 07:27 UTC",
  "subject": "storyboard.md",
- "subject_sha": "08a5ca0fa626cdfc1d0fb43d584f8f2a4ba7ffdbf94726d480dbfbf351cc54fe",
- "sources": "9bcb3b0a3aaf6f2573b26407c0e2ed1c7740154faabb5c764b3ce889c052f051",
+ "subject_sha": "7400e9f78deda46d68d46cc62558e4eb11da473888e624f4d2171b568c6e10cd",
+ "sources": "ad786e20f12a69ad0ee6b216b5b0c5bff72cc8ff6fc2d2106e6b55d741d63ff3",
  "items": {
   "T1": [
    "pass",
@@ -36,8 +36,8 @@
    "Frame 0: seven children running round six chairs; 1.45 dark, dive; 2.4 light with two standing; 3.7 down to you wriggling."
   ],
   "B3": [
-   "fail",
-   "Beat 16, 61.6-62.5 s: the picture that ends the film cannot show what the beat says. Bhaiya's raised hands are left of the frame the whole time; only a huge slice of his head is in."
+   "pass",
+   "Stills at 61.6, 61.75, 61.9, 62.2, 62.4 s: Bhaiya's whole face, both open empty hands beside his head and the player right of him, all inside the picture. That nobody pressed the key is now seen without words."
   ],
   "B4": [
    "pass",
@@ -68,8 +68,8 @@
    "I ran route_check.mjs: 0 problems, 36.4 m, 4.8 m/s, 48 deg/s, nearest head 0.60 m, and it now tests the jump. It does not test Golu at 24.5-25.2 or Bhaiya at 61.6-62.5, where I found the two faults below."
   ],
   "B11": [
-   "fail",
-   "24.6-25.0 s 'haath nahi': Golu now stands at the right place at the right time, but you run between him and the lens exactly then."
+   "pass",
+   "Stills at 24.5, 24.7, 24.9, 25.1 s: Golu stands in front beside the carved chair, his hand is pulled back and his face screwed up on 'haath nahi'; you are out of the picture and nobody passes before him."
   ],
   "B12": [
    "pass",
@@ -111,26 +111,16 @@
  "faults": [
   {
    "id": "B3",
-   "at": 62.0,
-   "weight": "serious",
-   "what": "New with the repaired ending. The storyboard says the picture 'holds only the player' and that Bhaiya's 'both hands are in the air' while the key sinks. By route.js and time.js the lens comes to 1.2-1.6 m from him: a cut-off piece of his head fills about the left third of the picture and more than half its height from 61.8 to 62.5 s (right edge x 0.24-0.37), against the edge of the player, and his hands (x about -0.1 to -0.4) are never in. The last scare gets a giant sliced face instead of the proof that nobody pressed the key. Either he stands clear of this picture, or he is far enough in that face and both empty hands are seen beside the player; add him to the test for 61.6-62.5 s."
+   "at": 61.9,
+   "weight": "small",
+   "what": "The PLAY key does go down by itself, but it is a small grey key next to a red one that does not move; the eye goes to Bhaiya's face. Paint PLAY in the bright colour, or let it sink deeper with the reels and lamp starting visibly."
   },
   {
-   "id": "B11",
-   "at": 24.7,
+   "id": "B12",
+   "at": 33.05,
    "weight": "small",
-   "what": "You run past close to the lens (1.6-1.8 m, head a quarter of the picture high): at 24.7 s your head covers x 0.17-0.61, y 0.42-0.66, at 24.9 s x 0.36-0.76. Golu's hand on the carved post is at x 0.50 y 0.42, so the reach and the recoil are behind your hair and body on 'haath nahi'. Start your run about half a second later or send you behind; test Golu's hand and the chair back for 24.5-25.2 s."
-  },
-  {
-   "at": 34.4,
-   "weight": "small",
-   "what": "'Until 34.7 nobody but the two of you in the picture' is not so: Pinky stands small behind you at x 0.73 from 33.8 and is in the gap between the two of you (x 0.57 to 0.53) from 34.4 s, while she pats her lap; Meenu is at the wall at x 0.38. They are smaller and farther back, so the pair still reads, but Pinky could wait outside until 34.7."
-  },
-  {
-   "at": 46.4,
-   "weight": "small",
-   "what": "Left over from the old outfit: 'Every effect finished' still says the sweater creases under her arms, and cast.js still draws the knitted sweater over a white shirt in mustard. The build must follow the new cast table."
+   "what": "Text left behind by the repair. Props table: chairs c and e still taken at 32.85 and c set down at 34.6, time.js says 33.05 and 34.4. 'Bhaiya does it by hand' still says both hands are clapping when the key goes down; they are raised. Paper test still says 4.8 m/s and 0.57 m, the check prints 3.9 m/s and 0.51 m."
   }
  ],
- "summary": "Repair check: the three serious faults of round 1 are gone (round 3 picture, lap joke, jump to frame 0) and nearly all small ones. The new close look at the player cuts a giant slice of Bhaiya's head into the last picture and leaves his empty hands outside, and Golu's recoil is hidden by you running past. Judged from the film's own numbers and silence measurements; I did not hear it."
+ "summary": "Repair check: all four points of round 2 are gone (Bhaiya's face and empty hands beside the player, Golu's recoil in the open, Pinky behind you until about 34.6 s, sweater out of text and cast.js), and the jump at 62.45 s is still clean in the stills on both sides. Judged from 28 half-size stills and the film's own numbers; only two small points remain, and I did not hear anything."
 }
