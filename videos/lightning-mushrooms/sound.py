@@ -42,19 +42,19 @@ c(W(150), 'wind', -23, 0.5, dur=2.4); c(W(152), 'birds', -26, 0.4, dur=6.5)
 for i in range(9): c(W(150, 0.2) + 0.12 * i, 'tick', -20)
 c(W(155), 'drip', -16); c(EV['peek'], 'rustle', -15, dur=0.5); c(EV['peek'] + 0.02, 'boing', -21); c(E(163, -0.25), 'bigyawn', -23, pitch=420)
 # ---- 13: everything bursts
-c(E(168, 0.02), 'wood_scrape', -17, dur=0.25); f(EV['burst'], 'burst', -2, 0.75)
+c(E(168, 0.02), 'wood_scrape', -17, dur=0.25); f(EV['burst'], 'burst', 1.5, 0.8)
 for i in range(4): c(W(176) + 0.2 * i, 'squeak', -19 - i % 2, pan=(-.4, .3, -.1, .5)[i])
 c(E(175, 0.0), 'cheer', -15); c(W(178), 'cheer', -17); c(E(179, 0.02), 'laugh', -17, pitch=240, n=4)
 # ---- 14: the rows
 c(E(179, 0.1), 'whoosh', -13, dur=1.1); c(W(183), 'birds', -27, 0.4, dur=10); f(W(188, 0.05), 'row8', -9, 0.6); c(E(191, 0.05), 'gasp', -20, pitch=230); c(W(196), 'whoosh', -16, dur=0.6); f(EV['fifty'], 'row15', -7, 0.6); c(E(201, 0.02), 'cheer', -16)
 # ---- 15: shrugs; the bell in the stump house
-c(W(203), 'boing', -23); c(W(204), 'boing', -24); c(W(205), 'boing', -23); c(E(206, 0.0), 'whoosh', -19, dur=0.6); f(EV['ring'], 'alarm', -10, 0.8, dur=1.4, fo=0.1)
+c(W(203), 'boing', -23); c(W(204), 'boing', -24); c(W(205), 'boing', -23); c(E(206, 0.0), 'whoosh', -19, dur=0.6); f(EV['ring'], 'alarm', -7, 0.85, dur=1.4, fo=0.1)
 for i, t in enumerate((0.0, 0.03, 0.09)): c(EV['snooze'] + t, 'clicks', -11, n=1, pan=(.5, -.4, .3)[i])
 c(EV['snooze'] + 0.3, 'flop', -17); c(E(221, 0.03), 'whoosh', -15, dur=0.7)
 # ---- 16: muffled bell; digging; the slide sets it free; thunder
-f(EV['ring2'], 'alarm_muffled', -12.5, 0.75, dur=EV['slide'] - EV['ring2'] + 0.1, fo=0.1); c(EV['ring2'] + 0.14, 'gasp', -16, pitch=220)
+f(EV['ring2'], 'alarm_muffled', -9.5, 0.85, dur=EV['slide'] - EV['ring2'] + 0.1, fo=0.1); c(EV['ring2'] + 0.14, 'gasp', -16, pitch=220)
 for i in range(4): c(W(227, 0.2) + 0.24 * i, 'rustle', -14, dur=0.2); c(W(227, 0.72) + 0.24 * i, 'pop', -19)
-f(EV['slide'], 'tumble', -5, 0.6); c(EV['slide'] + 0.1, 'scream', -19, pitch=230, dur=0.4); f(EV['slide'] + 0.2, 'alarm', -17, 0.74, dur=END + 0.7 - EV['slide'] - 0.2, fo=0.15); c(E(233, 0.02), 'pop', -13); c(E(238, 0.03), 'chuckle', -16, pitch=180)
+f(EV['slide'], 'tumble', -2, 0.7); c(EV['slide'] + 0.1, 'scream', -19, pitch=230, dur=0.4); f(EV['slide'] + 0.2, 'alarm', -17, 0.74, dur=END + 0.7 - EV['slide'] - 0.2, fo=0.15); c(E(233, 0.02), 'pop', -13); c(E(238, 0.03), 'chuckle', -16, pitch=180)
 f(EV['storm'] + 0.02, 'thunder_roll', -5, 0.4, dur=1.4, fo=0.35); c(END + 0.5, 'cheer', -17); c(END + 0.75, 'whoosh', -15, dur=0.7); f(END + 0.55, 'hum_up', -15, 0.4, dur=LEN - END - 0.55, frm=1.6, fo=0.02); f(LEN - 0.7, 'sparks', -13, 0.4, dur=0.7, frm=5, fi=0.3, fo=0.005)
 # under the voice everything steps back a little more; the hero moments keep their level (they sit in the gaps)
 HERO = [(EV['crack'] - 0.35, EV['crack'] + 0.5), (EV['bolt1'] - 0.05, EV['bolt1'] + 0.2), (EV['z2'] - 0.05, EV['z2'] + 0.2), (EV['z3'] - 0.05, EV['z3'] + 0.2), (EV['z50'] - 0.05, EV['z50'] + 0.4), (EV['ring'] - 0.02, EV['ring'] + 0.02), (EV['ring2'] - 0.02, EV['ring2'] + 0.02), (END, LEN)]
@@ -62,7 +62,7 @@ for q in S:
     if not any(a <= q['t'] <= b for a, b in HERO): q['gain_db'] = round(q['gain_db'] - 5.4, 1)
     q['duck'] = round(q.get('duck', 0.6) * (0.72 if q['t'] < END else 1), 2)
 # ---- the band: curious and tip-toed, big for the storm, silent before the crack and under "nothing"
-music = {'style': 'score', 'loop': LEN, 'seed': 33, 'gain_db': -18, 'chords': ['Am', 'F', 'Dm', 'E', 'Am', 'C', 'G', 'Am', 'F', 'C', 'Dm', 'Am', 'F', 'G', 'Am', 'Dm', 'E', 'Am', 'F', 'Dm', 'Am', 'C', 'F', 'G', 'C', 'F', 'C', 'G', 'Am', 'F', 'G', 'C'], 'hits': [round(EV['bolt1'], 2), round(EV['crack'], 2), round(EV['burst'], 2), round(EV['slide'], 2)], 'lead': [21, 25],
+music = {'style': 'score', 'loop': LEN, 'seed': 33, 'gain_db': -20, 'chords': ['Am', 'F', 'Dm', 'E', 'Am', 'C', 'G', 'Am', 'F', 'C', 'Dm', 'Am', 'F', 'G', 'Am', 'Dm', 'E', 'Am', 'F', 'Dm', 'Am', 'C', 'F', 'G', 'C', 'F', 'C', 'G', 'Am', 'F', 'G', 'C'], 'hits': [round(EV['bolt1'], 2), round(EV['crack'], 2), round(EV['burst'], 2), round(EV['slide'], 2)], 'lead': [21, 25],
          'breaks': [[W(49), E(52) + 0.2, 0.15], [W(79), E(80) + 0.15, 0.2], [W(128), EV['crack'] + 0.9, 0.04], [W(137), W(143), 0.06], [EV['z50'] - 0.05, EV['z50'] + 0.8, 0.1], [W(160), W(164), 0.2], [EV['ring2'], EV['ring2'] + 0.5, 0.15], [END, LEN - 0.3, 0.12]]}
 tension = [[0, 0.8], [W(7), 0.95], [W(12), 0.6], [W(20), 0.5], [W(24), 0.4], [W(31), 0.65], [W(41), 0.4], [W(53), 0.4], [W(60), 0.35], [W(69), 0.5], [W(78), 0.3], [W(81), 0.45], [W(97), 0.6], [W(105), 0.65], [W(110), 0.75], [W(111), 0.55], [W(120), 0.45], [W(124), 0.7], [W(128), 0.9], [EV['crack'], 1.0], [W(133), 0.8], [W(137), 0.2], [W(143), 0.8], [W(149), 1.0], [W(150), 0.35], [W(158), 0.25], [W(164), 0.5], [EV['burst'], 0.9], [E(179), 0.85], [W(184), 0.5], [W(188), 0.65], [W(197), 0.7], [W(200), 0.9], [W(202), 0.45], [EV['ring'], 0.7], [W(221), 0.5], [W(222), 0.45], [EV['ring2'], 0.7], [EV['slide'], 0.95], [W(236), 0.6], [END, 0.6], [LEN, 0.8]]
 json.dump({'tail': round(LEN - VO, 3), 'lufs': -14, 'limit': 0.80, 'voice_margin': 13, 'max_density': 170, 'music': music, 'tension': [[round(t, 2), v] for t, v in tension], 'sfx': S}, open(V + '/audio.json', 'w'), indent=1); print(len(S), 'effects')

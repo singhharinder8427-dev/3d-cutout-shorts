@@ -24,5 +24,5 @@ while a < dur - 1e-6:
     if count(f) != want: sys.exit(f'PART {a} FAILED ({count(f)} of {want} frames)')
     print(f'part {a:g}-{b:g} ok', flush=True); files.append(f); a = b
 lst = os.path.join(parts, 'list.txt'); open(lst, 'w').write(''.join(f"file '{f}'\n" for f in files)); dst = os.path.join(out, mode + '.mp4')
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-i', os.path.join(here, 'out', 'audio', 'mix.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', f'apad=whole_dur={dur}', '-c:a', 'aac', '-b:a', '192k', '-t', str(dur), '-movflags', '+faststart', dst], check=True)
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-i', os.path.join(here, 'out', 'audio', 'mix.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'medium', '-crf', '23.5', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-af', f'apad=whole_dur={dur}', '-c:a', 'aac', '-b:a', '192k', '-t', str(dur), '-movflags', '+faststart', dst], check=True)
 print('DONE', dst, subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration,size', '-of', 'csv=p=0', dst], capture_output=True, text=True).stdout.strip())

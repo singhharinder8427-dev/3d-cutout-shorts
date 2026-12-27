@@ -8,7 +8,7 @@
   "style": "score",
   "loop": 72.12,
   "seed": 33,
-  "gain_db": -18,
+  "gain_db": -20,
   "chords": [
    "Am",
    "F",
@@ -1189,11 +1189,11 @@
   {
    "file": "out/sfx/burst.wav",
    "t": 51.24,
-   "gain_db": -7.4,
+   "gain_db": -3.9,
    "from": 0,
    "fade_in": 0.005,
    "fade_out": 0.05,
-   "duck": 0.54
+   "duck": 0.58
   },
   {
    "t": 52.94,
@@ -1323,12 +1323,12 @@
   {
    "file": "out/sfx/alarm.wav",
    "t": 63.46,
-   "gain_db": -10,
+   "gain_db": -7,
    "from": 0,
    "dur": 1.4,
    "fade_in": 0.005,
    "fade_out": 0.1,
-   "duck": 0.58
+   "duck": 0.61
   },
   {
    "t": 64.76,
@@ -1370,12 +1370,12 @@
   {
    "file": "out/sfx/alarm_muffled.wav",
    "t": 66.44,
-   "gain_db": -12.5,
+   "gain_db": -9.5,
    "from": 0,
    "dur": 1.59,
    "fade_in": 0.005,
    "fade_out": 0.1,
-   "duck": 0.54
+   "duck": 0.61
   },
   {
    "t": 66.58,
@@ -1439,11 +1439,11 @@
   {
    "file": "out/sfx/tumble.wav",
    "t": 67.93,
-   "gain_db": -10.4,
+   "gain_db": -7.4,
    "from": 0,
    "fade_in": 0.005,
    "fade_out": 0.05,
-   "duck": 0.43
+   "duck": 0.5
   },
   {
    "t": 68.03,

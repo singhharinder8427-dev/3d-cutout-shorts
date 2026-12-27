@@ -59,3 +59,10 @@ The rows that are left, each looked at:
 # Picture, repair check after round 2 (0 serious; the engine could not record it, because round 2 had already passed)
 - The smug eyes that flashed where his two lines begin and end: his key poses there are "happy" now (cast.js).
 - These are small repairs after a passed gate, so the final inspection must also answer P2, P3, P4, P9, P10, P13 and P16 (the engine says so).
+
+# The film, before the final gate (rows LOOK in film_check)
+- P4, P5: 3.53, 38.73, 43.47, 44.1, 45.03 s are the bolts; 48.8, 50.0, 61.87, 62.2, 65.47, 65.8 s are the lens turning past an edge; 71.97 s is a spark on the dome.
+- P7: 63.5 to 64.5 s the stump house shakes with its alarm; 20.5 s the lens goes close to one log.
+- S4: the 0.53 s at 45.0 s hold the last bolt.
+- The film was joined at 92 MB (the parts were 128 MB). Colour: balance -18, 0% warm; thumbnail -33.
+- thumbnail.png is the film's own picture at 38.75 s.

@@ -29,9 +29,14 @@
    "2026-12-27 08:51 UTC",
    "render",
    "full size, parts of 6 s"
+  ],
+  [
+   "2026-12-27 09:21 UTC",
+   "sound",
+   "film joined, 72.1 s, 92 MB; final gate"
   ]
  ],
- "stage": "render",
- "note": "full size, parts of 6 s",
- "time": "2026-12-27 08:51 UTC"
+ "stage": "sound",
+ "note": "film joined, 72.1 s, 92 MB; final gate",
+ "time": "2026-12-27 09:21 UTC"
 }
