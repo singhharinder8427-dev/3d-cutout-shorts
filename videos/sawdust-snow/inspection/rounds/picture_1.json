@@ -1,0 +1,228 @@
+{
+ "gate": "picture",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-27 08:28 UTC",
+ "subject": "scene.js",
+ "subject_sha": "f3e0938150127c09f83734adab920d43b5393039ae37cf093f962f0b228f21c5",
+ "sources": "5b8281b26c6136ed1a0a626b03b8e324acf4f596ab5133f3e5791d83fb621a62",
+ "items": {
+  "P1": [
+   "pass",
+   "One-go report: all 16 beats and every camera number pass; I judged the picture separately on all 17 sheets plus about 310 stills of my own."
+  ],
+  "P2": [
+   "pass",
+   "Report: no wobble, no jolt over 74 m/s2, trembling 0.34 deg. Stills every 0.1 s at 11.8-13.9 and 45.3-47.0 s glide evenly."
+  ],
+  "P3": [
+   "pass",
+   "Faces sharp in full-size frames at 31.95, 33.60, 64.55, 71.75 s. Judged on stills without motion blur."
+  ],
+  "P4": [
+   "pass",
+   "All 16 join pairs match. The listed pops are leg hand-overs, chips and the last bridge snow (29.53 s). Laser line gone in one frame at 58.90 s, tiny."
+  ],
+  "P5": [
+   "pass",
+   "Noon to dusk to night 60.9-62.2 s and night to noon 63.25-63.85 s glide; the storm darkens evenly 34.8-35.6 s."
+  ],
+  "P6": [
+   "pass",
+   "He runs into the mud with bent, planted steps 47.0-47.8 s; she runs down the pile 36.9-37.4 s; racers skate on skis 68.8-70.6 s."
+  ],
+  "P7": [
+   "pass",
+   "28.7-29.1 s both leave sideways along the bank with steps; she comes down towards the lens 36.9-37.4 s. Nobody walks backwards."
+  ],
+  "P8": [
+   "pass",
+   "Only animal: the wagtail on the mop, 32.9 and 34.76 s, a small whole bird."
+  ],
+  "P9": [
+   "fail",
+   "63.7-65.1 s: the boy's zip arm is a thick straight black pole about twice his arm length, starts at his belly instead of the shoulder, with a loose black dot on his chest. 33.1-34.3 s: her cup arm is the same rod out of the middle of her shirt, loose dot above it."
+  ],
+  "P10": [
+   "fail",
+   "71.45-72.65 s: the mop hangs level in the air, its handle end stops short of her hand with a visible gap (full size 71.75 and 72.35 s)."
+  ],
+  "P11": [
+   "na",
+   "Nobody sits on a seat; the digger driver sits inside his cab at 42.6 s."
+  ],
+  "P12": [
+   "pass",
+   "8.62-8.80 s the boy tips over head first and sinks into the wood; 48.2-49.6 s the boss kneels with bent legs."
+  ],
+  "P13": [
+   "pass",
+   "Clear feelings: 14.5 laughing, 16.5 deadpan, 21.6 staring, 36.4 terror, 49.2 sobbing, 72.9 crying. Mop strings cross his mouth for about 0.15 s at 25.97 s."
+  ],
+  "P14": [
+   "pass",
+   "Soft blue shadows fall right and back from the feet at 12.5, 33.6 and 64.05 s."
+  ],
+  "P15": [
+   "pass",
+   "Sled hit 8.47, chips 8.8, rain 9.3 s; wall skin breaks 51.35, slides 51.65, heap stays 52.3 s; hole tears 36.0, open 36.8, beads 39.0 s."
+  ],
+  "P16": [
+   "pass",
+   "Closest passes: blower chute 11.40 s and her head 11.49 s, neither entered; mop top 32.9 s is large but clear."
+  ],
+  "P17": [
+   "fail",
+   "50.2-55.2 s: the big board says '0% OF THE SNOW LEFT' while the voice says 'under her sawdust stands a wall of snow' and 'in Davos, a hill like hers'. Still and readable 53.8-55.0 s, above a drawing that is nearly full. Spelling and edges are fine."
+  ],
+  "P18": [
+   "fail",
+   "The same 0% board next to a worried scientist stands in front of her pile at 50.3 s, just before the triumph, and tells the opposite story."
+  ],
+  "P19": [
+   "pass",
+   "Fastest turn 97 deg/s at 11.4 s."
+  ],
+  "P20": [
+   "fail",
+   "46.65-47.0 s the snowball with its sad face is already in the picture on 'blanket, there's', again from 47.8 s; 'one sad little snowball' starts at 48.26 s."
+  ],
+  "P21": [
+   "fail",
+   "9.0-10.3 s: over a second of bare sawdust with only the sled at the top edge; by 10.2 s the sled is half out of the picture."
+  ],
+  "P22": [
+   "pass",
+   "Textured wood and snow, flowers, stones, crocus meadow, tracks, chalets; the wall with its overhang at 52.3 s is strong."
+  ],
+  "P23": [
+   "pass",
+   "11.8-13.9 and 27.0-28.2 s his mouth opens and shuts with the words, laugh and smug as in Frozen fruit; nobody else speaks."
+  ],
+  "P24": [
+   "fail",
+   "Missing: two mittens sticking out of the wood at 'stops dead' (9.0-10.2 s, no trace of the boy); the ear on the coat at 65.4-66.1 s (he stands beside it pointing); the digger's bite (45.35 s, bucket hangs above the ground, not in the wood)."
+  ],
+  "P26": [
+   "pass",
+   "No emblem or logo on clothes, poster, board or machines; checkered flag is neutral."
+  ],
+  "P25": [
+   "pass",
+   "Last word ends 73.04 s, picture held to about 73.45 s; 74.47 s matches 0.00 s."
+  ],
+  "EN-P1": [
+   "pass",
+   "Light fair skins at 1.0, 12.2, 42.4 s; coach and racers clearly different, mid tones not muddy."
+  ],
+  "EN-P2": [
+   "pass",
+   "No glowing eyes at 14.0, 22.1 or 68.0 s."
+  ],
+  "EN-P4": [
+   "pass",
+   "pace.py: 3.1 m/s, 16.5 deg/s, 33.9 moves a minute, 2.2% still. No drifting stretch."
+  ],
+  "EN-P5": [
+   "pass",
+   "cool.py: balance -10.9, 0% warm. First three seconds blue and white. Warmest 33.29 s (+5): pale sawdust in July sun, right for the summer. Faces natural."
+  ],
+  "EN-P3": [
+   "pass",
+   "All numbers inside the limits; closest is height changing direction, 2.6 of 3."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P9",
+   "at": 63.7,
+   "what": "63.7-65.1 s: the boy's zip and hood arm is a long thick black pole from his belly, not his shoulder, with a stray dot on his chest. In the middle of the key picture. Bring him closer or raise him, and join the arm at the shoulder with a normal line",
+   "weight": "serious"
+  },
+  {
+   "id": "P9",
+   "at": 33.1,
+   "what": "33.1-34.3 s: her cup arm is a thick straight rod out of the middle of her shirt, with a stray black dot above it, in close-up",
+   "weight": "serious"
+  },
+  {
+   "id": "P17",
+   "at": 50.2,
+   "what": "50.2-55.2 s: board reads '0% OF THE SNOW LEFT', readable for over a second under words that say the opposite. Leave the number blank (or ?) until it counts",
+   "weight": "serious"
+  },
+  {
+   "id": "P18",
+   "at": 50.3,
+   "what": "Same board as the P17 fault: '0%' beside a worried scientist in front of her pile just before the triumph; one repair clears both",
+   "weight": "serious"
+  },
+  {
+   "id": "P10",
+   "at": 71.45,
+   "what": "71.45-72.65 s: in the final gag the mop floats, handle end short of her hand with a gap. Put the handle in her fist",
+   "weight": "serious"
+  },
+  {
+   "id": "P20",
+   "at": 46.65,
+   "what": "The sad-faced snowball is visible 1.6 s before 'one sad little snowball'",
+   "weight": "small"
+  },
+  {
+   "id": "P21",
+   "at": 9.0,
+   "what": "9.0-10.3 s: bare sawdust, sled leaving at the top",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 9.2,
+   "what": "The two mittens promised for 'stops dead' are missing; they would also fill the empty second",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 65.4,
+   "what": "The boy does not lay his ear on the coat for 'doesn't warm him', he only points",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 45.35,
+   "what": "The digger's bucket is raised in the air, not biting the wood on 'same second'",
+   "weight": "small"
+  },
+  {
+   "at": 31.95,
+   "what": "The wet hem he wrings hangs across his hips like a nappy, ending in a hard spike to the ground; not clearly part of the blanket",
+   "weight": "small"
+  },
+  {
+   "at": 71.6,
+   "what": "71.6-72.4 s: one plain dark grey cone stands taller than everything behind the trees at the right, looks unfinished",
+   "weight": "small"
+  },
+  {
+   "at": 64.5,
+   "what": "A flat tuft of leaves floats above the bright green tree, 64-66 s",
+   "weight": "small"
+  },
+  {
+   "at": 73.85,
+   "what": "Loop swing: she leaves on the right at 73.87 s and a second her enters on the left at 73.95 s",
+   "weight": "small"
+  },
+  {
+   "at": 10.55,
+   "what": "Chips cover the boy's face while he spits, the disgust is hard to read until 11.1 s",
+   "weight": "small"
+  },
+  {
+   "at": 58.5,
+   "what": "The scanner's cyan line shows only as a short stub at the top of the wall, 57.4-58.9 s",
+   "weight": "small"
+  }
+ ],
+ "summary": "Cold, detailed and lively, with clean camera, joins and pace, but four things must be repaired: the pole arms of the boy (63.7 s) and the keeper (33.1 s), the board that says 0% of the snow is left (50.2 s), and the mop floating short of her hand in the last gag (71.45 s). Judged on stills only; sound was not judged at this gate."
+}

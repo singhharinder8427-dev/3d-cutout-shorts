@@ -55,7 +55,7 @@ export const ACT = {
   vilD: { hide: [[0, 42.0], [52, H]], at: [[0, 1.5, -5.5]], keys: [[0, 'hips', 'smug', TL], [W(149) + 0.1, 'thumb', 'happy', TR], [W(154), 'cheer', 'shout', TR], [W(159) + 0.1, 'headhold', 'surprised', TR]] },
   driver: { ride: 'digger', hide: [[0, 41.0], [73, H]], at: [[0, 0, 0]], keys: [[0, 'drive', 'brave', TL], [W(152), 'drive', 'ouch', TL], [W(155) + 0.2, 'drive', 'happy', TL]] },
   boy: { hide: [[0, 6.9], [EV.hit + 0.5, EV.pop], [12.6, H]], at: [[0, ...M.POP]], keys: [[0, 'cheer', 'laugh', TC], [EV.hit - 0.04, 'cheer', 'scream', TC], [EV.pop, 'stunned', 'puffed', TC], [W(36) - 0.02, 'cheer', 'shout', TL], [W(36) + 0.32, 'cheer', 'queasy', TL], [W(37), 'cheer', 'shout', TR], [W(37) + 0.24, 'cheer', 'laugh', TC]] },
-  kid: { hide: [[0, 48], [69.2, H]], at: [[0, ...M.KID]], keys: [[0, 'zipA', 'happy', TL], [W(216) + 0.02, 'zipA', 'brave', TL], [W(219) + 0.42, 'hips', 'happy', TL], [W(220) + 0.05, 'pushL', 'surprised', TL], [W(223), 'shrug', 'surprised', TL], [W(225), 'wave', 'worried', SWL], [W(228), 'wave', 'bliss', SWL]] },
+  kid: { hide: [[0, 48], [69.2, H]], at: [[0, ...M.KID]], keys: [[0, 'zipA', 'happy', TL], [W(216) + 0.02, 'zipA', 'brave', TL], [W(219) + 0.42, 'hips', 'bliss', TL], [W(220) + 0.05, 'pushL', 'surprised', TL], [W(223), 'shrug', 'surprised', TL], [W(225), 'wave', 'worried', SWL], [W(228), 'wave', 'bliss', SWL]] },
 };
 /** The boy's ride: down the last snow on the sled, over its nose, into the wood, up again. { x, y, z, lean, legs } */
 const SX = -7.2, zAt = (h) => { let a = -7.2, b = -2.5; for (let i = 0; i < 24; i++) { const m = (a + b) / 2; if (M.hillY(SX, m) > h) a = m; else b = m; } return (a + b) / 2; };

@@ -12,3 +12,11 @@
 - **44.63 s flag:** the coach swings it down as the start.
 
 Changed from the storyboard: frame 0 is seen from the west with a heap of sawdust feeding the blower; the sad snowball sits beside him at the end instead of under his arm; the coach stands behind the line of racers' start; his run is 3.2 m with a slide of 1.0 m; heat at night is rose and lilac instead of gold (cold colours, E8).
+
+# Repairs after picture round 1
+- Snowman and tin cup: both now have an ordinary line arm with an elbow, joined at the shoulder; they stand closer; the loose dot is gone.
+- Board: a "?" and an empty outline until the count starts on "hill like hers"; then number and drawing rise together to 74%.
+- Mop: the end of its handle is in her fist until he has it.
+- Snowball: a plain white lump until he skids into it; it turns round and shows its sad face on "one sad".
+- 9.3-10.3 s: two blue mittens stick out of the wood and wave; the boy wears them.
+- 65.4 s: he leans his head to the coat. 45.0-45.5 s: the bucket stays in the wood. 10.55 s: his face is clear of chips. 31.95 s: he wrings a twisted cloth. 57 s: the scanner line fades out with the count. The floating leaves and the grey church spire are gone. 73.9 s: longer empty gap in the swing; his side turns back to April after it has left the picture.

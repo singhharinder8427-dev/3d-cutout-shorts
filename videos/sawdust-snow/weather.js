@@ -7,10 +7,10 @@ const MOODS = [[0, 0], [W(98), 0], [W(100), 1], [E(114), 1], [W(119), 2], [W(126
 export const mood = (T) => { const o = new Array(8).fill(0); if (T <= 0) { o[0] = 1; return o; } let i = 0; while (i < MOODS.length - 2 && MOODS[i + 1][0] <= T) i++; const [a, m] = MOODS[i], [b, n] = MOODS[i + 1], u = sm(a, b, T); o[m] += 1 - u; o[n] += u; return o; };
 export const blend = (A, k) => A.reduce((s, v, i) => s + v * k[i], 0);
 /** Her side goes back to April while the lens looks at the banks and east (70.0 to 73.4); his side and the banks when the lens has left them. */
-export const BACKL = W(240), BACKR = END + 0.875;
+export const BACKL = W(240), BACKR = END + 1.02;
 const after = (t) => (T) => T >= t;
 export const S = {
-  snowL: (T) => (after(BACKL)(T) ? 1 : 1 - sm(W(98), W(100) + 0.4, T)), snowR: (T) => (after(BACKR)(T) ? 1 : 1 - sm(W(98), W(100) + 0.4, T)),      // the last winter snow in patches
+  snowL: (T) => (after(BACKL)(T) ? 1 : 1 - sm(W(98), W(100) + 0.4, T)), snowR: (T) => Math.max(1 - sm(W(98), W(100) + 0.4, T), sm(END + 0.76, END + 1.02, T)),      // the last winter snow in patches
   trackL: (T) => (T > W(206) ? 1 : 1 - sm(W(98), W(100), T)), trackR: (T) => (T > W(206) ? 1 : 1 - sm(W(98), W(100), T)),
   grow: track([[0, 0.5], [W(98), 0.5], [W(100) + 0.4, 1.12], [W(118), 1.12], [W(145), 0.92], [W(229), 0.8], [W(240), 0.5]]),
   bloom: track([[0, 0.62], [W(98), 0.62], [W(100) + 0.4, 1.15], [W(133), 1.1], [W(145), 0.7], [W(229), 0.62], [W(240), 0.62]]),
