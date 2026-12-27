@@ -18,7 +18,7 @@ export const EV = { hit: W(29), pop: W(35) - 0.04, cap: W(58), haul0: W(76) - 0.
 const kf = (keys) => (T) => { if (T <= keys[0][0]) return keys[0][1]; for (let i = 1; i < keys.length; i++) if (T < keys[i][0]) return lerp(keys[i - 1][1], keys[i][1], sm(keys[i - 1][0], keys[i][0], T)); return keys[keys.length - 1][1]; };
 export const COVER = kf([[0, 1.5], [W(12), 2.35], [W(24), 2.6], [W(56), 3.2], [W(59) + 0.1, 5.2]]), LEFT = kf([[W(98), 1], [W(103), 0.72], [W(110), 0.5], [W(133), 0.3], [W(145), 0.16]]);
 /** Two people of the last scene stand on the two banks. */
-export const K2 = [-1.02, 0.35], B2 = [1.02, 0.35];
+export const K2 = [-1.12, -0.22], B2 = [0.93, -0.2];
 
 const K = (T, pos, look, fov = 58, f) => ({ T, pos, look, fov, f });
 /** Aim so that the head ([x, z] on the ground, or [x, y, z]) sits `frac` of the frame height from the top; dx shifts the aim sideways (+ = right). */
@@ -28,9 +28,9 @@ export const onHill = ([x, z], up = HEAD) => [x, hillY(x, z) + up, z], POPH = [P
 const F0 = { pos: [-6.9, 0.9, 2.5], look: [-5.85, 2.3, -1.0], fov: 62, f: 3.6 };
 export const ROUTE = [
   // 1: beside the roaring chute; round her at the handles; up over the pile as the sawdust climbs; along the jet to the edge where wood meets snow; the skis with their tag
-  { ...F0, T: 0 }, KH(W(4) + 0.05, [-3.1, 1.35, 4.4], [-4.45, 1.3, 0.8], 0.40, 60, 0), K(W(6) + 0.35, [-1.3, 3.6, 5.7], [-6.2, 2.1, -4.6], 61, 10), K(W(10) + 0.1, [-3.2, 4.7, 5.2], [-6.9, 2.2, -6.6], 61, 12), K(W(12) + 0.25, [-7.2, 4.2, 1.7], [-7.3, 2.6, -4.6], 58, 6.5), K(W(15), [-8.1, 3.5, -0.4], [-6.6, 2.45, -4.0], 54, 3.8), K(W(18), [-7.9, 2.7, 0.3], [-6.4, 2.1, -3.9], 55, 4), K(W(20) + 0.2, [-7.3, 1.6, 1.2], [-6.3, 1.3, -2.1], 52, 3.3), K(E(23) - 0.1, [-6.6, 1.5, 0.4], [-6.25, 1.46, -2.1], 50, 2.6),
+  { ...F0, T: 0 }, KH(W(4) + 0.05, [-3.1, 1.35, 4.4], [-4.45, 1.3, 0.8], 0.40, 60, 0), K(W(6) + 0.35, [-1.3, 3.6, 5.7], [-6.2, 1.35, -4.6], 61, 10), K(W(10) + 0.1, [-3.2, 4.7, 5.2], [-6.9, 2.2, -6.6], 61, 12), K(W(12) + 0.25, [-7.2, 4.2, 1.7], [-7.3, 2.6, -4.6], 58, 6.5), K(W(15), [-8.1, 3.5, -0.4], [-6.6, 2.45, -4.0], 54, 3.8), K(W(18), [-7.9, 2.7, 0.3], [-6.4, 2.1, -3.9], 55, 4), K(W(20) + 0.2, [-7.3, 1.6, 1.2], [-6.3, 1.3, -2.1], 52, 3.3), K(E(23) - 0.1, [-6.6, 1.5, 0.4], [-6.25, 1.46, -2.1], 50, 2.6),
   // 2: up to the sled at the top, down with it into the wood
-  K(W(26), [-6.3, 2.9, 2.2], [-7.2, 3.2, -5.4], 58, 7), K(W(29) + 0.05, [-6.7, 2.4, 1.1], [-7.2, 2.15, -3.7], 57, 5), K(W(32) + 0.1, [-7.9, 2.05, 0.6], [-7.2, 1.55, -3.0], 55, 3.6), KH(W(35) + 0.2, [-7.7, 2.0, 0.2], POPH, 0.44, 52, 0), KH(E(37) - 0.2, [-6.7, 2.0, -0.3], POPH, 0.44, 52, 0), K(E(37) + 0.08, [-5.3, 1.9, 2.7], [-4.0, 1.5, -2.2], 55, 5),
+  K(W(26), [-6.3, 2.9, 2.2], [-7.2, 3.2, -5.4], 58, 7), K(W(29) + 0.05, [-6.7, 2.4, 1.1], [-7.2, 2.15, -3.7], 57, 5), K(W(32) + 0.1, [-7.9, 2.05, 0.6], [-7.2, 1.55, -3.0], 55, 3.6), KH(W(35) + 0.2, [-7.7, 2.0, 0.2], POPH, 0.44, 52, 0), KH(E(37) - 0.2, [-6.7, 2.0, -0.3], POPH, 0.44, 52, 0), K(E(37) + 0.08, [-5.3, 1.95, 3.1], [-4.0, 1.5, -2.2], 55, 5),
   // 3: over the stream to the man who laughs
   KH(W(38) + 0.12, [-0.2, 1.5, 4.0], B3, 0.42, 57, 0), KH(W(43), [1.0, 1.5, 3.7], B3, 0.42, 56, 0), KH(W(46) + 0.1, [2.5, 1.5, 3.1], B3, 0.43, 56, 0), KH(W(50), [1.6, 1.5, 4.1], B3, 0.42, 58, 0), KH(E(53) - 0.16, [0.4, 1.5, 4.0], B3, 0.42, 58, 0),
   // 4: back to her; up with the thicker jet until the last white is gone
@@ -56,14 +56,14 @@ export const ROUTE = [
   // 14: up to the edge: 40 cm of sawdust on the snow, the sun goes in, night, the heat goes out to the stars
   K(W(197) + 0.1, [-7.9, 3.55, -2.6], [-7.2, 3.22, -5.3], 54, 2.7), K(W(202), [-6.5, 3.6, -2.5], [-7.1, 3.24, -5.3], 54, 2.9), K(W(206), [-6.2, 3.55, -1.6], [-7.1, 3.9, -5.6], 58, 3.8), K(E(211) - 0.1, [-7.6, 3.5, -1.2], [-7.3, 4.45, -5.8], 60, 4.4),
   // 15: down to the snowman and his coat
-K(W(214) + 0.05, [-8.6, 1.6, 1.1], [-10.0, 1.1, -3.0], 57, 4.3), K(W(216) + 0.15, [-9.6, 1.45, 0.3], [-10.2, 1.02, -3.0], 56, 3.4), K(W(222), [-11.2, 1.45, 0.2], [-10.25, 1.02, -3.0], 56, 3.3), K(W(225), [-10.6, 1.45, -0.05], [-10.25, 1.03, -3.0], 56, 3), K(E(228) - 0.05, [-9.2, 1.45, 0.35], [-10.15, 1.02, -3.0], 56, 3.5),
+K(W(214) + 0.05, [-8.6, 1.6, 1.1], [-10.0, 1.1, -3.0], 57, 4.3), K(W(216) + 0.15, [-9.6, 1.45, 0.3], [-10.2, 1.02, -3.0], 56, 3.4), K(W(222), [-11.2, 1.45, 0.2], [-10.25, 0.98, -3.0], 56, 3.3), K(W(225), [-10.6, 1.45, -0.05], [-10.25, 0.95, -3.0], 56, 3), K(E(228) - 0.05, [-9.2, 1.45, 0.35], [-10.15, 0.92, -3.0], 56, 3.5),
   // 16: with the racers to the stream; the mop goes home; then round to the blower of frame 0
   K(W(231) + 0.1, [-7.6, 1.5, 4.2], [-6.6, 1.2, -1.1], 58, 5.6), K(W(234) + 0.1, [-4.3, 1.5, 4.9], [-2.1, 1.2, -1.1], 58, 6), KH(W(239) + 0.1, [-2.0, 1.5, 5.3], mid(K2, B2, 0.45), 0.42, 58, 0), KH(W(243), [-2.8, 1.5, 4.5], mid(K2, B2, 0.5), 0.42, 58, 0), KH(END + 0.05, [-1.7, 1.5, 4.7], mid(K2, B2, 0.5), 0.42, 58, 0), KH(END + 0.4, [-1.6, 1.5, 4.7], mid(K2, B2, 0.5), 0.42, 58, 0), K(END + 0.88, [-3.95, 1.2, 3.8], [-2.75, 1.6, 0.0], 40, 4), { ...F0, T: LEN },
 ];
 /** [T, x, y, z, yaw, pitch, fov, metres to what the picture is about] */
 const CK = (() => { let py = 0; return ROUTE.map((k, i) => { const d = k.look.map((v, q) => v - k.pos[q]), h = Math.hypot(d[0], d[2]); let yaw = Math.atan2(-d[0], -d[2]); if (i) { while (yaw - py > Math.PI) yaw -= 2 * Math.PI; while (yaw - py < -Math.PI) yaw += 2 * Math.PI; } py = yaw; return [k.T, ...k.pos, yaw, Math.atan2(d[1], h), k.fov, k.f || Math.min(12, Math.hypot(...d))]; }); })();
 /** The lens: the landings' curve averaged over about half a second (a Gaussian, SMOOTH = its width in s), so speed never jumps; the film's end runs into its start. */
-const SMOOTH = 0.11;
+const SMOOTH = 0.135;
 export const camAt = (() => {
   const raw = curve(CK), turns = CK[CK.length - 1][4] - CK[0][4], H = 120, n = Math.round(LEN * H) + 1, R = Math.round(SMOOTH * 3.2 * H), w = Array.from({ length: 2 * R + 1 }, (_, i) => Math.exp(-0.5 * ((i - R) / (SMOOTH * H)) ** 2)), sw = w.reduce((a, b) => a + b, 0);
   const ext = (T) => { if (T < 0) { const v = raw(T + LEN); v[3] -= turns; return v; } if (T > LEN) { const v = raw(T - LEN); v[3] += turns; return v; } return raw(T); };

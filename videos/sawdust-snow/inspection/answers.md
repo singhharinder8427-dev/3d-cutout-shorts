@@ -29,3 +29,10 @@ Boss holds the cloth with his own two hands; the boy's hood arm is short and in 
 - The same arithmetic on the exact camera path gives 0.44 px; `qa.mjs camera` measures 0.34 degrees of tremble (limit 1.0).
 - The tool could follow the picture in 48% of the frames; it counts the others as standing still. A separate copy of its arithmetic gives 1.46 px over all calm frames, 0.81 px where the frames around were all measured, 1.97 px next to unmeasured ones.
 - So the maker thinks it is the measurement, not the lens. The Inspector should look for trembling in the motion sheets and in frames in a row, and say what they see.
+
+# Repairs after final round 1
+- 67.8 s: the coach (and the racers) stand there from 67.25/67.42 s, while their places are still outside the picture; the lens finds him.
+- Trembling (P6): the camera path is smoothed a little more for the whole film (Gaussian 0.11 -> 0.135 s), so every part is rendered again.
+- 71.05 to 72.9 s: the two stand nearer together; the planted mop is in her left fist, tips across her chest into her right one, slides out to him and turns down in his.
+- 39.03 s: the keeper is there from 38.75 s, outside the picture. 2.1-2.6 s: her face stays above the caption for longer. 52.35 s: the scanner line stops under the roof. 19.6 s: no snow flake at racer 12's nose.
+- Left: the snow on the bridge melts quickly at 29.35 s (summer in fast time).

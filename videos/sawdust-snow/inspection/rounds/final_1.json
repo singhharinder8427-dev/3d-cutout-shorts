@@ -1,0 +1,152 @@
+{
+ "gate": "final",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-27 09:39 UTC",
+ "subject": "out/sawdust-snow.mp4",
+ "subject_sha": "eee04493db14aeeae47535422cd40ea0e6f745cc91472cf635293b51750cb555",
+ "sources": "0e2bb37883244f354717cf83456ebb89552bb66585a5e70d48227f7af22f49e5",
+ "items": {
+  "F1": [
+   "fail",
+   "The report is for this exact file (sha eee04493). It has one FAIL: P6 trembling, 1.34 px against 1.3. All 12 LOOKs opened: 67.80 s is a real pop (see P4), and 39.03 s just before the 39.13 LOOK is a smaller one. 11.0, 16.57, 22.03, 32.5, 40.13, 46.03, 49.77, 50.4, 73.77 and 74.13 s are pans, pose changes or the headlamp turning."
+  ],
+  "F2": [
+   "fail",
+   "No flicker, no soil or water cutting through things. Full-size faces and signs clean at 1.2, 12.4, 33.7, 48.8, 53.1 s and the board at 56.4-57.0 s. But seen moving, the coach appears out of nothing at 67.80 s."
+  ],
+  "F3": [
+   "pass",
+   "Captions match the words at 2.2 'her town's', 16.67 'she just', 26.4 'her a mop', 56.5 '74%', 69.33 'off', 72.67 'his mop'. The last two are in the last ten seconds."
+  ],
+  "F4": [
+   "pass",
+   "By numbers only: the blower is there from frame 0 (loudest -8.0 dB against the voice), roar at 17.0-18.6 s -6.2 dB, gust 35.8 s -7.0 dB. The cue list has separate engine, chips and air layers, and the storm wave and whoosh start at 35.54 s, before the rip at 35.9 s."
+  ],
+  "F5": [
+   "pass",
+   "Speech recognition (small.en) on the film and on the bare take: 248 and 247 words. The only differences are snowkeeper / snow keeper, 'a hole' heard as 'the hole' at 36.3 s, and one 'in' heard as 'and'."
+  ],
+  "F6": [
+   "pass",
+   "Cue times against pictures: thud 8.46 s as the sled meets the wood (8.43-8.50), catch click 26.58 s with the mop in her hand by 26.67, flop 48.24 s as he lands in the mud (48.2-48.3), bell 56.51 s as the board reaches 74% (56.47). Loud ones sit on the start of 'hits' and 'rips', and both words are still recognised."
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264 yuv420p, 94.2 MB, 74.5 s, about 10.1 Mbit/s: at the top of the range, under 95 MB."
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title, description, pinned comment, credits, sources and thumbnail second."
+  ],
+  "F9": [
+   "pass",
+   "approved.md: cold base kept, stream narrow enough for the throw at 26 s, wind tears the hole at 36 s and the melt comes in sun at 38.3 s, no swim ring."
+  ],
+  "EN-F1": [
+   "pass",
+   "By numbers: voice 13.7 dB over the bed (limit 13), hero peaks -6.2 to -9.9 dB; the wall at 51.1 s is the quietest at -9.9, just under the 5 to 9 range. 187 cue entries, many of them layers, against the usual 70-90. Not heard by me."
+  ],
+  "EN-F3": [
+   "pass",
+   "cool.py passes: film balance -10.7, thumbnail -12.0. The thumbnail matches the film at 53.1 s, one big happy keeper before the white wall; publish.md names the second."
+  ],
+  "EN-F2": [
+   "pass",
+   "Says what is real and what is invented, gives sources, 'Voice: AI generated', 7 hashtags, one question."
+  ],
+  "P2": [
+   "pass",
+   "No trembling lens seen: consecutive frames at 2.2-2.6, 41.2-41.35, 52.2-52.6 and 56.4-57.0 s drift evenly. My own frame-to-frame measure over 511 slow frames: median 0.31 px. The tool's 1.34 px does not show as shake."
+  ],
+  "P3": [
+   "pass",
+   "Faces sharp in consecutive frames at 39.0-39.3, 47.8-48.4, 64.3-64.9 and 71.2-71.5 s; the check found no soft frames."
+  ],
+  "P4": [
+   "fail",
+   "67.77 to 67.80 s: the coach appears in one frame, covering about 40% of the width, while the camera hardly moves. Also 39.00 to 39.03 s: the keeper appears at the right edge in one frame. The other joins on the three sheets are clean."
+  ],
+  "P9": [
+   "fail",
+   "71.05-71.30 s: her fist is a loose black dot on the mop handle, with a gap to the end of her arm. Elsewhere arms are whole: 12.4, 33.7, 53.1, 64.3-64.9 s."
+  ],
+  "P10": [
+   "fail",
+   "71.30 to 71.33 s: the mop jumps from her left side across her face to her other hand in one frame. 72.73-72.77 s: it floats between them, out of both hands, for two frames. 25.9 s: it swings off his hand just before the throw."
+  ],
+  "P13": [
+   "fail",
+   "2.1-2.6 s: the caption 'her town's' runs over the keeper's mouth, then her eyes, during the pull-back. Other faces are clear and readable: smug 12.4, amazed 21.7, content 33.7, shocked 48.8, joyful 53.1 s."
+  ],
+  "P16": [
+   "pass",
+   "Checked the close passes at 11.50, 39.03, 58.87-59.0, 67.80-68.0 and 74.0 s: the lens goes through nobody and no wall or tree."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P4",
+   "at": 67.8,
+   "what": "The coach pops in out of nothing: absent at 67.77 s, at 67.80 s his huge head and body cover the right 40% of the frame and part of the boy, camera almost still. In cast.js he and the racers stop being hidden at 67.75 s while his place is already in view. He must already stand there before the lens arrives, or enter from outside the frame",
+   "weight": "serious"
+  },
+  {
+   "id": "F2",
+   "at": 67.8,
+   "what": "Same pop as P4: seen moving, a person appears in one frame",
+   "weight": "serious"
+  },
+  {
+   "id": "P4",
+   "at": 39.03,
+   "what": "The keeper with the headlamp appears at the right edge in one frame, about a fifth of the width, more than the pan explains",
+   "weight": "small"
+  },
+  {
+   "id": "F1",
+   "at": 0,
+   "what": "film_check P6 is over its limit, 1.34 px against 1.3. I looked for trembling and saw none, so I weigh it small; the limit itself is for the parent or user to rule on",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 2.3,
+   "what": "Caption over the keeper's mouth and eyes for about half a second in the pull-back, 2.1-2.6 s",
+   "weight": "small"
+  },
+  {
+   "id": "P9",
+   "at": 71.2,
+   "what": "Her fist on the mop handle is not joined to her arm, 71.05-71.30 s",
+   "weight": "small"
+  },
+  {
+   "id": "P10",
+   "at": 71.33,
+   "what": "The mop jumps from one side of her to the other in one frame, across her face; at 72.73-72.77 s it floats with no hand on it. Each lasts one or two frames, but it is the last gag, so repair it with the coach",
+   "weight": "small"
+  },
+  {
+   "at": 52.35,
+   "what": "The scanner's bright cyan line starts above the snow, over the sawdust roof, and reads as a stray vertical line for about 0.4 s",
+   "weight": "small"
+  },
+  {
+   "at": 19.6,
+   "what": "A pale round flake in front of racer 12's face reads as a bubble on her nose, 19.5-19.8 s",
+   "weight": "small"
+  },
+  {
+   "at": 29.37,
+   "what": "The snow on the bridge goes in about two frames, 29.33-29.37 s, while the meadow melts slowly",
+   "weight": "small"
+  },
+  {
+   "id": "measured",
+   "what": "film check fails: P6 trembling while the camera is slow: 1.34 px a frame (max 1.3)",
+   "weight": "serious"
+  }
+ ],
+ "summary": "Bright, cold and clear, with readable faces and no trembling I could see, but the coach pops into the picture in one frame at 67.80 s and that must be repaired; the P6 reading is still over its limit. Sound was judged only by numbers, cue times and speech recognition: I cannot hear it."
+}
