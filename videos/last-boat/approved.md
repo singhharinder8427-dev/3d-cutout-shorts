@@ -7,3 +7,8 @@
 - Lines 7 to 9 are three whispered lines in a row: the storyboard must give each its own event.
 - 17 short lines instead of 10-14: the total length is what is limited.
 - The deaths are forty years old and told in one sentence; nobody is shown drowning.
+## The user, 27 Dec 2026, with the voice takes (all five films of the batch)
+"whenever we are performing something horror ... like in the video where the mother is calling his son and the son is already sitting beside the mother eating his food, and the same son is on video call with her, this connection should be felt simply. Even a normal person can feel what we want to amplify there, and we need to make new characters. Don't reuse the same old characters. Use Indian attires, Indian culture based around it. I need this."
+- Our connection (parent chat's reading): everyone's wet feet and your dry ones in one picture; at the end the same picture with yours wet.
+- The take (82.2 s as recorded) approves the script.
+- Voice: 82.2 s trimmed to 62.8 s by shortening pauses only, no speed-up; cuts under 0.1 s were put back. Two pauses are kept because the story needs them: the dark after the lantern dies (after line 12) and the breath before you look down (after line 14). No line was cut.
