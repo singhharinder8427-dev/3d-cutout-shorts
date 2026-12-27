@@ -5,3 +5,9 @@ The user asked whether an Inspector on Fable would differ from one on Opus, and 
 - **It does not reopen the gate** and nothing in the film is changed because of it. The maker commits the file and tells the parent.
 - **The parent compares** it with `final.json`: which faults both saw, only Opus, only Fable; opens the picture at every fault only one of them named, to see whether it is real. The user gets the short result and decides on any repair.
 - **Decision rule told to the user:** real faults that Opus missed: Fable for the last inspection only. Nothing new: stay fully on Opus. One film is one sample: say so.
+
+## Result (Don't Come Home, 27 Dec 2026): one film, one sample
+Both: 0 serious, passed. Both saw the face snapping to calm at 56.6 s and captions on the shirt print.
+Only Fable: the horror bed nearly gone from 3 to 17 s (measured by the maker, 19 to 22 dB under the voice); the double door opening with no hand (30.15 s); Maa's tears gone in one frame (44.9 s, seen in the frames); the boy's smirk on a line of doubt (19.5 s, seen in the frame).
+Only Opus: the drowned door creak (45.2 s); the black lump hand (51.25 s); two hands merging (19.9 s); a caption on his chin (55.0 s).
+Reading: neither is stricter; they miss different things. The bed is now check HI-F5.
