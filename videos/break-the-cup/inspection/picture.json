@@ -1,15 +1,15 @@
 {
  "gate": "picture",
- "round": 1,
- "passed": false,
- "time": "2026-12-27 07:48 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-27 08:16 UTC",
  "subject": "scene.js",
- "subject_sha": "800ec6ebcffe1cfa07796dda551f56f31016983e0fccc7172e660878f65100fe",
- "sources": "a9bf3c03be63f05ef7041ba3bda1d19a3a175da5bcd4f59e8789ce05b5798844",
+ "subject_sha": "538c87be142c58eef0ce7df4bc5ea6685a79df7d1aba6bbc10eee112e7f6b8e6",
+ "sources": "324a2670a1d7fc9d2d0647704e5b9ef468063d954fc20d9aab617a43205534ed",
  "items": {
   "P1": [
-   "fail",
-   "qa.mjs run directly on all 15 beats prints FAIL for every beat (camera run passes). The one-go report's 'all 15 beats pass' is a false PASS: its parser looks for indented '  - ' lines, qa.mjs prints '- FAIL' at the line start. Most hits are the bounding boxes of merged room/platform meshes (no clipping seen in stills); real ones: opening second 2-3 moves only 0.31 m / 5.1 deg (needs 0.5 m or 8 deg), cup before the face at 40.8 s."
+   "pass",
+   "ran qa.mjs --all myself: all 15 beats PASS, camera PASS (merged room meshes are now marked open, so I also looked at the bed, table and window: only the leg slip under P6). 2.0-3.0 s now travels past the counter; the cup is before the face at 40.80-40.83 s only, inside the throw"
   ],
   "P2": [
    "pass",
@@ -20,8 +20,8 @@
    "faces sharp at 5.1, 23.9, 44.7, 58.7, 61.3 s; tea seller only slightly soft behind you at 57 s. Judged on stills without motion blur"
   ],
   "P4": [
-   "fail",
-   "all joins 6.2 to 59.3 s clean, but tea seller's eyes snap wide for one frame at 56.27 s, and your tear streams vanish in one frame at 56.37 s"
+   "pass",
+   "56.10, 56.27, 56.30 and 56.50 s: tea seller keeps the same tired eyes; no tear streams at 55.2-56.5 s; 14.00/14.03/14.07 s: you and the cup are already in the window when it enters the picture"
   ],
   "P5": [
    "pass",
@@ -29,7 +29,7 @@
   ],
   "P6": [
    "fail",
-   "entry at 20.9-21.4 s and run at 53.4-54.6 s have real steps; but at 44.05-44.28 s you slide upright from the floor through the bed corner to the middle of the bed in 0.2 s, no step and no knee"
+   "43.5-44.1 s: real steps with bent knees to the bed edge, much better; but at 44.17-44.27 s the upright body still goes through the bed edge, legs under the bed and kurta on top, then the legs are swapped for crossed ones at 44.30 s"
   ],
   "P7": [
    "pass",
@@ -41,23 +41,23 @@
   ],
   "P9": [
    "fail",
-   "21.73-22.17 s: left arm is gone, only a black dot on the kurta; the other arm loops behind the head; 22.17-22.2 s the cup comes out through your chin"
+   "21.70-22.33 s repaired: arm joined to the shoulder, cup carried round the side of the head, second hand joins. Left: 29.35-29.7 s the left arm is a loose stub on the chest and comes out behind the body on the other side"
   ],
   "P10": [
    "pass",
    "cup thrown from her hand 63.5 to 0.1 s, pens dropped from your hand 28.5 s, cup lifted by both hands 40.1 s; the cup, glass and pens in the air are the story"
   ],
   "P11": [
-   "fail",
-   "44.25-46.8 s: sitting up in bed the pillow lies through your waist, half in front and half behind; the body ends flat in the mattress with no legs or knees"
+   "pass",
+   "44.30-46.53 s: sits on the mattress with crossed legs and both feet in front, pillow whole behind his back; legs are thick white tubes but read as sitting"
   ],
   "P12": [
    "pass",
    "lying in bed at 17.4, 32.9 and 47.9 s is a round head with a full quilt; the spin at 54.70-54.75 s is edge-on for two frames only"
   ],
   "P13": [
-   "fail",
-   "feelings are clear (sly 5.1, sulky 18.5, dread 32.9, relief 44.7, shame 61.3 s); but hair and forehead are cut by the top edge for about 0.9 s at 42.0-42.9 s"
+   "pass",
+   "42.30, 42.47, 42.50, 42.70 s: hair and forehead whole with room above, shock readable; 41.07 s also whole"
   ],
   "P14": [
    "pass",
@@ -76,8 +76,8 @@
    "stall board readable 54.8-57.5 s, name board 13.7-13.9 s, clock with Hindi numerals; spelled right and inside their edges"
   ],
   "P18": [
-   "fail",
-   "11.9-13.85 s: while you lie 'yes, broken', the painted cup sticks out through the front of the cloth bag in full view of the tea seller, with a second rim in the bag's mouth"
+   "pass",
+   "11.90, 12.30, 12.60, 13.00, 13.40, 13.82 s: only the striped bag, no cup and no second rim to be seen"
   ],
   "P19": [
    "pass",
@@ -100,8 +100,8 @@
    "tea seller's lips move at 12.1-12.5, 56.3-57.0, 61.5-62.7 s; still while the narrator speaks 7.6-8.4 s; you do not speak"
   ],
   "P24": [
-   "fail",
-   "nearly all is there, but the promised 'your glass at its lips, and sips' is not: 58.5-59.3 s the glass hangs below and beside the mouth, and the mouth reads as a red eye"
+   "pass",
+   "58.53-59.4 s: two dry lips with teeth, clearly a mouth; the glass is tipped with its rim over the right half of the mouth; full-size frames 58.8 and 59.4 s read as drinking"
   ],
   "P26": [
    "pass",
@@ -146,88 +146,37 @@
  },
  "faults": [
   {
-   "id": "P24",
-   "at": 58.5,
-   "what": "The one reveal (58.1-59.5 s): its mouth is a round glossy red ring with a black hole and lash-like lines, so it reads as a third, bloodshot EYE; the glass hangs below and to the right of it, tipped towards the viewer, and never touches the lips, so nobody sees it drink. Make it a mouth (cracked lips, wet) and put the rim on it.",
-   "weight": "serious"
-  },
-  {
-   "id": "P11",
-   "at": 44.25,
-   "what": "44.25-46.8 s, about 2.5 s in the open: the pillow cuts through your waist while you sit and drink, and the body ends in the mattress like a cut-out stuck in the bed (user's words on Second Lamp: 'stuck between the chair'). Same slice while getting up, 52.1 s.",
-   "weight": "serious"
-  },
-  {
-   "id": "P18",
-   "at": 11.9,
-   "what": "11.9-13.85 s: the painted cup pokes out through the front of the jhola, facing the viewer beside the tea seller, exactly while you claim it is broken; a second rim shows in the bag's mouth, so it looks like two cups. It undoes the lie. It must be out of sight in the bag.",
-   "weight": "serious"
+   "id": "P6",
+   "at": 44.17,
+   "what": "44.17-44.27 s (and 40.30-40.37, 52.20-52.27 s): during the hop on or off the bed the legs pass through the mattress, feet seen under the bed while the kurta is above it; three or four frames each",
+   "weight": "small"
   },
   {
    "id": "P9",
-   "at": 21.73,
-   "what": "21.73-22.2 s, on 'kulhad', the point of the shot: left arm disappears (a black dot is left), the right arm loops behind the head without you looking, and the cup comes out through your chin (22.17-22.20). Turn him to the sill or let the hand bring the cup round the side.",
-   "weight": "serious"
-  },
-  {
-   "id": "P6",
-   "at": 44.05,
-   "what": "44.05-44.28 s: slides upright from the floor through the bed corner onto the bed, no step, no sitting down",
+   "at": 29.35,
+   "what": "29.35-29.7 s: putting the cup on the table, the left arm ends in a loose stub on the chest and comes out behind the body on the right; both hands are on the cup, but the arm looks broken off",
    "weight": "small"
   },
   {
-   "id": "P13",
-   "at": 42.0,
-   "what": "42.0-42.9 s: top of the hair and forehead cut off by the picture edge",
+   "at": 24.0,
+   "what": "24.0-24.4 s: the wet drop hangs in the air beside his wrist and drifts along with it, instead of on the finger tip or falling",
    "weight": "small"
   },
   {
-   "id": "P4",
-   "at": 56.27,
-   "what": "56.27 s: tea seller's half-closed eyes snap wide for one frame and back; 56.37 s: your tear streams vanish in one frame",
+   "at": 22.2,
+   "what": "22.20-22.23 s: the hand is a hand's width away from the cup for two frames while the cup swings in",
    "weight": "small"
   },
   {
-   "id": "P1",
-   "at": 2.0,
-   "what": "qa.mjs fails all 15 beats when run directly; one-go report shows a false PASS (parser misses '- FAIL' lines). In the picture only small things: camera nearly still in second 2-3, cup before the face at 40.8 s",
+   "at": 45.6,
+   "what": "45.5-45.7 s: while he drinks, the tight stitched-looking mouth shows above the rim, so the glass stands at the chin and not at the lips",
    "weight": "small"
   },
   {
-   "at": 39.85,
-   "what": "39.85-40.32 s: the steam shrinks to one bright white ball that hangs over the table like a lamp, still there after the cup is gone",
-   "weight": "small"
-  },
-  {
-   "at": 28.05,
-   "what": "28.0, 29.3-29.7, 40.1 and 46.5 s: arms stretch about a metre like wire to the table, and at 28.05 and 29.5 s the arm goes through the table top; one step nearer would cure it",
-   "weight": "small"
-  },
-  {
-   "at": 26.88,
-   "what": "26.85-26.98 s: the hand that fans the steam passes inside the cup",
-   "weight": "small"
-  },
-  {
-   "at": 47.5,
-   "what": "17-20 and 44.5-52 s: the goddess in the framed print has a dark bar across her eyes, like a blindfold; careless with a holy picture right beside the key shot",
-   "weight": "small"
-  },
-  {
-   "at": 16.7,
-   "what": "16.6-16.8 s: bag and waistcoat on the pegs are smooth capsules, they look like sausages, not cloth",
-   "weight": "small"
-  },
-  {
-   "at": 22.3,
-   "what": "22.3-24.5 s: the caption sits on the cup during 'garam' and 'kinara geela', the thing we should look at",
-   "weight": "small"
-  },
-  {
-   "at": 55.1,
-   "what": "55.1-56.35 s: comic streams of tears weaken the fear just before the reveal; storyboard had begging and panting at the counter",
+   "at": 46.5,
+   "what": "46.5-46.7 s: the arm to the glass on the table is still a very long straight wire",
    "weight": "small"
   }
  ],
- "summary": "The story reads without words, the drinking glass over the broken cup is strong and the camera is calm; but the ghost's mouth looks like an eye and never touches the glass, the cup shows through the bag during the lie, the pillow cuts through him in bed, and the cup is taken with a missing arm and comes out of his chin. Judged from stills every 0.2 s, 30 full-size frames and frame-by-frame rows without motion blur; sound was not judged."
+ "summary": "Repair check: all four serious faults are gone (the mouth is a mouth with the glass at its lips, he sits on the bed with the pillow behind him, the bag hides the cup, the kulhad is taken with a joined arm), and the repairs left only small slips of a few frames at the bed and at the table. Judged from the 8 repair sheets, 89 half-size and 28 full-size stills without motion blur; only the sent-back things and new LOOKs were judged, not sound."
 }
