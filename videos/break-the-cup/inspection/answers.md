@@ -35,3 +35,8 @@
 - 43.5 s: real steps to the edge of the bed, then a short hop. 42.7 s: lens a little higher, head whole. 56.27 s: his face between words is the same tired one. 55-56.4 s: no tear streams, a trembling mouth instead.
 - Steam of the empty cup ends before he grabs it. Arms no longer sag through the table; glass, pen box and he himself stand nearer to each other. The fanning hand is beside his head. Goddess print: open eyes. Waistcoat and bag on the pegs have their real shape. The cup is held higher and the lens looks lower, so the caption covers less of it.
 - `tools/qa.mjs` run directly: the merged room meshes are marked as open (they are many separate things in one mesh); the opening moves more in second 2-3.
+
+- New LOOKs after the repairs: 40.20 / 46.57 s, crossed legs: he hops out of, or slides under, the quilt. 11.43 s: the tea seller lifts his cup. 28.57 s: the pens drop. 52.67 s: the glass drops back on the table, let go. 27.63 s: a step to the table.
+- 14.20 s: you and the cup used to pop into the window inside the picture; that switch now happens at 14.02 s, before the window is in the picture.
+- The full one-go was run again with the corrected tool: all 15 beats pass the numbers.
+- 13.95 s and 30.57 s: a hand set off for the bed a few frames before its owner, so a long arm crossed the picture; the hand now changes place with him. Every arm was measured on every frame (`stuck.mjs ... arms=0.72`): none is longer than its reach.
