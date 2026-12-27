@@ -19,15 +19,15 @@ Opened and read on 27 Dec 2026 unless marked "not opened". Short names:
 | 8 | Over 1,000 signed against it | PopSci "More than 1,000 people signed a petition against the initial construction"; Snow "some 1,200 residents ... signed a petition against building the mirrors due to the cost" |
 | 9 | Opening day, crowd in the square, a cloud in the way | RTE "About 1,000 people", "when the sun broke through clouds"; AP "A band encouraged a cloud that weakened the effect to move away"; AFP2: organisers said 2,500 people |
 | 12 | The mirrors turn after the sun | Visit "computer-driven mirrors that follow the suns movement"; AFP1; RTE "will automatically adjust, following the sun" |
-| 14 | Sunglasses and beach chairs | AP "some on sun loungers, drinking cocktails and waving Norwegian flags, donned shades"; RTE "several women lounged on sunbeds drinking cocktails", children in sunglasses |
+| 14 | Sunglasses, beach chairs, cocktails | AP "some on sun loungers, drinking cocktails and waving Norwegian flags, donned shades"; RTE "several women lounged on sunbeds drinking cocktails", children in sunglasses |
 | 15 | 2013, three mirrors, Rjukan | all of them; officially opened 30 Oct 2013 (AP, AFP2) |
-| 15 | About 80% as bright | RTE "Organisers reckon the reflected light will be about 80% as bright as the real sun"; Optica "more than 80 percent of the gathered light"; Visit "between 80 and 100%" |
+| 15 | They pass on about 80% of the sunlight they catch | Optica "Together they reflect more than 80 percent of the gathered light down to the town square"; Visit "between 80 and 100% of the effect compared to the light that is captured by the mirrors". Not "80% as bright as the sun": 51 square metres of mirror spread over 600 cannot be |
 | 16 | As big as three tennis courts | PopSci "roughly the size of three tennis courts"; AFP1 and Visit: 600 square metres (a singles court is about 196) |
 
 For the pictures: three mirrors of 17 square metres each, 450 m above the square, on the north wall facing the southern sun, brought in by helicopter (PBS, AP longer copy); the lit patch is an ellipse of about 600 square metres, about a third of the square (AP).
 
 ## Invented (say so in the description)
-The cable car man, everything he says, the sunscreen, the snow from his roof, the last car and its breakdown. Nothing suggests the real cable car or its staff opposed the mirrors. The artist is a real person, so in the film he is a role, never named and never speaks. Real light first arrived in tests before opening day; the petition came before the building.
+The cable car man, everything he says, the sunscreen, the frozen soup, the last car and its breakdown. Nothing suggests the real cable car or its staff opposed the mirrors. The artist is a real person, so in the film he is a role, never named and never speaks. Snow in the square on opening day is staging (it was about 7 degrees, RTE). The film makes the lit patch brighter than it was: AP called the rays faint. Real light first arrived in tests before opening day; the petition came before the building.
 
 ## Dropped
 - "They thought it was actually madness": the parent's note gave it to PopSci; the word is not on that page. Not used.
