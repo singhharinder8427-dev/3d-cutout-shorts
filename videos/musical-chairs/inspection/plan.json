@@ -1,0 +1,188 @@
+{
+ "gate": "plan",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-27 07:10 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "a263c068b539e2126c7dd6ec0e6db3f1c80cac98e39257141923bd292c9c3114",
+ "sources": "c30c8a2a41352336f60897798d00d00f7175b2f7f39844abc9ec5203994f9917",
+ "items": {
+  "T1": [
+   "pass",
+   "Speech recognition run by me on the trimmed vo.wav, in slices where the first pass skipped (33-44 s): every line of the script is heard, the last one 'gaana apne aap bajne lagta hai' ends at 63.7 s."
+  ],
+  "T2": [
+   "pass",
+   "Script, words.json and the take agree in all 226 words; tighten.py stops if captions and script differ."
+  ],
+  "T3": [
+   "pass",
+   "tighten.py only cuts silence (79.19 to 63.81 s); there is no tempo filter in it."
+  ],
+  "T4": [
+   "pass",
+   "Cuts read from tighten_cuts.json: all 0.15 s or longer and each about as long as a measured silence in the take; every word beside a cut is still recognised."
+  ],
+  "T5": [
+   "pass",
+   "54 to 64 s is about 5.0 syllables a second against about 6 in the middle: the ending is not rushed, and it is recognised whole."
+  ],
+  "B1": [
+   "fail",
+   "The route up to 62.45 s is one real path through one room. At 62.45 the reset to frame 0 happens in view: Pinky, chair c and part of Tara jump into the picture."
+  ],
+  "B2": [
+   "pass",
+   "Frame 0: seven children running round six chairs; 1.45 dark, dive; 2.4 light with two standing; 3.7 down to you wriggling."
+  ],
+  "B3": [
+   "pass",
+   "All 16 beats name an action, a result and a bold word; only 'haath nahi' at 24.7 s has no possible picture, judged under B11."
+  ],
+  "B4": [
+   "fail",
+   "Children in play all have a feeling with a cause. Bhaiya has none between 9.5 and 41 s, Golu and Meenu none in round 2 (26.5-29 s): only 'keep reacting'."
+  ],
+  "B5": [
+   "pass",
+   "Railway-quarter front room with a birthday game: not in the used list. Clothes compared with the cast files of the seven Hindi films; the one near repeat is under HI-B7."
+  ],
+  "B6": [
+   "pass",
+   "Room plan and 'Lived in' paragraph: takht, TV under crochet, showcase, trunk, railway calendar and coat, water pot, shoes by the door, plates and cake."
+  ],
+  "B7": [
+   "pass",
+   "'Every effect finished' covers light off and on, chair thump, drag lines that stay, bulb sag, creased sweater."
+  ],
+  "B8": [
+   "fail",
+   "Hero sounds are named, but the gap promised for the bangles at 45.5 s is not in the voice."
+  ],
+  "B9": [
+   "pass",
+   "route.js: 2.2 m down to 0.9 m at 45.4 s, then up to 2.2 m; 1.65-1.67 m from 7 to 28 s; three height turns in the whole film."
+  ],
+  "B10": [
+   "fail",
+   "I ran route_check.mjs: speed 3.4 m/s, turn 50 deg/s, nearest head 0.57 m are fine, but it lists 5 problems and never tests the loop after 62.45 s."
+  ],
+  "B11": [
+   "fail",
+   "Followed line by line, last ten seconds included, and the picture fits, except 24.7-25.2 s 'haath nahi lagate': both losers are far from the old chair then."
+  ],
+  "B12": [
+   "fail",
+   "Rows for all chairs, keys, switch and crown, with a hand each. Missing: how five chairs get back to the circle for frame 0, and the thumb that starts the song before rounds 2, 3 and yours."
+  ],
+  "HI-T1": [
+   "pass",
+   "The maker counts 5.4 syllables a second, my own rougher count gives 5.7: fast, inside or just above the wanted pace."
+  ],
+  "HI-T2": [
+   "pass",
+   "Silences left in vo.wav: 0.38 s before 'par neeche', 0.25 before 'kisi ki god', 0.23 before 'aaj mera bhi', all listed; all others 0.22 s or less."
+  ],
+  "HI-B1": [
+   "pass",
+   "Dim shape 1.45, clear girl 26.55, big beside you 33.95, lap 43.6, arms 46.4, face 48. The dark at 41.4 also shows her waiting on the chair before you sit."
+  ],
+  "HI-B2": [
+   "fail",
+   "The lap pat is the gesture. Its harmless half (20-22 s, Jassi) is hidden behind the old chair, its terrible half (34-35 s) is aimed at a you who is not in the picture yet."
+  ],
+  "HI-B3": [
+   "pass",
+   "Why nobody takes the chair away (losers carry, and fear it), why no grown-up comes (shadows on the lit curtain), where the chair came from (drag marks from the store door) are all drawn."
+  ],
+  "HI-B4": [
+   "pass",
+   "Takht with bolsters, TV under crochet, trunk with quilts, calendar, peg rail with railway coat, alpana, samosas, Hindi banner: Indian at a glance."
+  ],
+  "HI-B6": [
+   "fail",
+   "Named in one plain sentence, and the lap picture at 43.6-45.4 s holds. But the round 3 picture it calls held for 1.1 s exists for about 0.15 s, with Pinky standing between you and the girl."
+  ],
+  "HI-B7": [
+   "fail",
+   "Cast table is there and faces, hair, ages are new against the cast files of the earlier Hindi films. Your outfit is close to the one in Grandmother's Plate."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-B6",
+   "at": 33.95,
+   "weight": "serious",
+   "what": "The first held picture of the scary connection does not happen as written. By time.js you are outside the right edge until about 34.4 s, seated only at 34.82, and the light is back at 34.98: about 0.15 s instead of 1.1 s of 'you on your chair and a girl right beside you'. From 34.55 Pinky stands at x 0.55 exactly between the girl (0.34) and you (0.84), Tara touches her other side, so it reads as four children in a row. You must sit early in this dark, and the space between you and her must stay free while she looks at you and pats her lap."
+  },
+  {
+   "id": "HI-B2",
+   "at": 21.0,
+   "weight": "serious",
+   "what": "Jassi's lap pat cannot be seen. He sits on chair d at the back (z -1.2), straight behind the old carved chair, 5 m from the lens; from the lens at 1.67 m the line to his lap crosses the old chair's back at about 0.7 m, below the top the plan's own check gives that chair (0.8). Only his head shows, 6 % of the picture high. Without this harmless half, her patting her lap in round 3 means nothing to the viewer. The one who pats must be in front and clear."
+  },
+  {
+   "id": "B1",
+   "at": 62.45,
+   "weight": "serious",
+   "what": "The jump back to frame 0 is in view. At 62.45 the lens still looks at the player: in one frame Pinky appears whole at x 0.91 y 0.56 (3.3 m away), Tara half at the left edge, and the red-floor spot at x 0.82 y 0.72 gets chair c, which was at the left wall. Every child and five chairs must change place while none of them, old or new place, is in the picture; the storyboard does not say how."
+  },
+  {
+   "id": "B11",
+   "at": 24.7,
+   "weight": "small",
+   "what": "'Haath nahi lagate': Meenu's hand should pass the carved back and snatch away, but at 24.7 s she is at (1.43, -1.84) dragging her chair by the store, 2.7 m from the old chair; Golu is at the left wall. The action has to move to when she really passes it (22.5-23.2 s) or her path has to change."
+  },
+  {
+   "id": "B12",
+   "at": 62.45,
+   "weight": "small",
+   "what": "Props table: no row for the five chairs returning to the circle, and no PLAY press for the songs that start about 23-24, 32.9 and 40.2 s (only the stops are listed). The last one matters: the end scare is the key going down without a hand."
+  },
+  {
+   "id": "B4",
+   "at": 26.5,
+   "weight": "small",
+   "what": "Bhaiya has no feeling from 9.5 to 41 s, Golu and Meenu none in round 2. In beat 11 'the six at the wall' shake their heads, but Tara is walking until 38.4 s and Pinky drags a chair and walks until 39.4 s."
+  },
+  {
+   "id": "B8",
+   "at": 45.5,
+   "weight": "small",
+   "what": "The bangles are planned in 'the breath before chudiyon', but the voice has no silence there: 'hai' ends and 'chudiyon' starts at 45.47 s with less than 0.13 s between. The sound would sit on the key word. The clicks at 1.45 and 8.65 s also fall on words that matter."
+  },
+  {
+   "id": "B10",
+   "at": 41.2,
+   "weight": "small",
+   "what": "The storyboard says every head a beat is about is whole; route_check.mjs prints five problems (you cut at 34.7 and 41.1-41.3 s, Golu cut at 18.7, two overlaps, you in the caption band at 6.2) and 29.1 m, not 28. It also stops before the loop, which is why the jump at 62.45 was missed."
+  },
+  {
+   "id": "HI-B7",
+   "at": 4.0,
+   "weight": "small",
+   "what": "You wear a knitted sleeveless sweater over a white shirt; so does the 'you' of Grandmother's Plate (olive, V neck). The cast table says no earlier hand-knit. Colour, hair and age differ, but the user asked for no reuse."
+  },
+  {
+   "at": 37.5,
+   "weight": "small",
+   "what": "The photo 'clearly seen' before your round is only about 8 % of the picture high (some 155 pixels) at 5.6 m, and at 7-9 s it hangs beside Bhaiya's switch act, which takes the eye. Someone watching without sound may not remember that a girl was in it when it is empty at 55.6 s. At 55.6 s the frame fills about a third of the height, not 'the picture'."
+  },
+  {
+   "at": 43.6,
+   "weight": "small",
+   "what": "Her two grey legs beside yours, the proof of the lap picture, hang from y 0.63 to 0.83; the caption is centred at 0.70 and can cover them for the whole hold."
+  },
+  {
+   "at": 26.67,
+   "weight": "small",
+   "what": "Golu walking back to the wall and Tara running pass 0.24 m apart, closer than their heads are wide: they cut through each other as the light goes."
+  },
+  {
+   "at": 32.4,
+   "weight": "small",
+   "what": "'Every wrist is bare', but Bhaiya wears a big digital watch, and a Sikh boy without a steel kada will look wrong to some Indian viewers. Long sleeves on Jassi or one line saying why would settle it."
+  }
+ ],
+ "summary": "The idea is clear and the lap picture and the empty photo should work without sound, but three things the plan relies on cannot be seen as planned: the held picture of round 3, Jassi's lap joke, and a clean return to frame 0. Judged by reading, by running the film's own time and route numbers, and for the voice by speech recognition and silence measurements; I did not hear it."
+}
