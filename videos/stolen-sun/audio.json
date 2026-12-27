@@ -2136,16 +2136,16 @@
    "duck": 0.6
   },
   {
-   "t": 73.47,
+   "t": 73.44,
    "kind": "squirt",
-   "gain_db": -10.1,
-   "duck": 0.4
+   "gain_db": -14.9,
+   "duck": 0.6
   },
   {
-   "t": 73.72,
+   "t": 73.84,
    "kind": "squelch",
    "dur": 0.3,
-   "gain_db": -6.6,
+   "gain_db": -5.1,
    "duck": 0.3
   },
   {
