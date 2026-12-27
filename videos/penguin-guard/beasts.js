@@ -19,7 +19,8 @@ function stretch({ kind, keys, turns = [], gait = 'trot', size = 1, lift = null,
   return { t0, t1, kind, hide, at(T) {
     const q = p(T), y = get(ya, T), s = get(sp, T), f = get(ph, T), r = get(rate, T), go = sm(0.05, 0.5, r), duty = lerp(0.62, gait === 'run' ? 0.34 : 0.44, sm(1.2 * k, 5 * k, s)), up = lift ? lift(T) : 0;
     const feet = HOME[kind].map((_, i) => { const u = f + order[i], m = Math.floor(u), c = u - m, w = c < duty ? 0 : (c - duty) / (1 - duty), e = w * w * (3 - 2 * w), A = home(spot(m + MID - order[i]), i), B = w ? home(spot(m + 1 + MID - order[i]), i) : A, x = lerp(A[0], B[0], e), z = lerp(A[1], B[1], e), h = (0.07 + 0.035 * Math.min(4, s / k)) * k * size * Math.sin(Math.PI * w) * go, G = lerp(footY(...A), footY(...B), e); return { x, z, y: Math.max(footY(x, z), G) + h + up, pitch: (i < 2 ? 1 : 0.9) * Math.sin(Math.PI * Math.min(1, w * 1.1)) * go * (0.6 + 0.12 * Math.min(4, s / k)), down: !w }; });
-    const g4 = feet.map((o, i) => { const a = home(T, i); return footY(...a); }), yF = (g4[0] + g4[1]) / 2, yH = (g4[2] + g4[3]) / 2, w2 = f * 2 * Math.PI * (gait === 'run' ? 1 : 2);
+    // the ground under shoulders and hips, averaged over a quarter of a second: a step in the ground never snaps the body
+    let yF = 0, yH = 0, gw = 0; for (let j = -5; j <= 5; j++) { const t = Math.min(t1, Math.max(t0, T + j * 0.032)), w = Math.exp(-0.5 * (j / 2.4) ** 2), g4 = [0, 1, 2, 3].map((i) => footY(...home(t, i))); yF += w * (g4[0] + g4[1]) / 2; yH += w * (g4[2] + g4[3]) / 2; gw += w; } yF /= gw; yH /= gw; const w2 = f * 2 * Math.PI * (gait === 'run' ? 1 : 2);
     return { x: q[0], z: q[1], y: (yF + yH) / 2 + up, slope: Math.atan2(yF - yH, 0.62 * k * size), yaw: y, v: s, feet, bob: 0.02 * k * go * Math.min(2, s) * Math.cos(w2), rock: gait === 'run' ? 0.11 * go * Math.sin(w2) * Math.min(1, s / (3 * k)) : 0, up }; } };
 }
 const life = (list) => { const S = list.map(stretch); return (T) => { const s = S.find((q) => T >= q.t0 && T < q.t1); return s ? s.at(T) : null; }; };
@@ -29,14 +30,14 @@ const G = 9.8, TRAYH = 0.72, leap = (T) => (T < EV.land ? (T < -0.12 ? TRAYH : M
 export const hero = life([
   { kind: 'dog', gait: 'run', lift: leap, keys: [[-0.2, 5.75, -1.72], [0, 5.0, -1.55], [EV.land, 3.72, -1.22], [1.15, 1.75, -0.72], [2.05, 0.62, -0.42], [W(23), 0.6, -0.4]], turns: [[0, Wd], [W(17), 1.75]] },
   { kind: 'dog', keys: [[W(23), 0.6, -0.4], [W(51) - 0.2, 0.6, -0.4], [W(52), 0.0, -0.36], [W(54), -1.95, -0.2], [W(59), -5.2, -0.12], [W(61), -6.4, -0.3], [W(64) - 0.2, -7.75, -0.72], [W(65), RX - 0.06, RZ], [W(74) - 0.4, RX - 0.06, RZ], [W(77), -7.6, -0.62], [W(79) + 0.2, PREY[0] - 0.72, -0.3], [W(89) + 0.4, PREY[0] - 0.72, -0.3], [W(93), RX + 0.1, RZ + 0.02], [W(152) - 0.3, RX + 0.1, RZ + 0.02]], turns: [[W(23), 1.75], [W(45) + 0.2, 1.35], [W(48) + 0.28, Wd], [W(66), 1.35], [W(80), 1.4], [W(94), 1.32]] },
-  { kind: 'dog', gait: 'run', keys: [[W(152) - 0.3, RX + 0.1, RZ + 0.02], [W(153) + 0.18, RX + 0.12, RZ + 0.03], [W(154) + 0.02, RX + 0.95, RZ + 0.32], [W(155) + 0.2, -5.3, -0.2], [W(158) + 0.12, -3.3, -0.06], [E(158) + 0.14, -2.62, -0.02], [E(158) + 1.3, -2.58, 0]], turns: [[W(150), 1.32]] },
+  { kind: 'dog', gait: 'run', lift: (T) => 0.20 * Math.sin(Math.PI * clamp01((T - W(154) + 0.12) / 0.46)) ** 1.3, keys: [[W(152) - 0.3, RX + 0.1, RZ + 0.02], [W(153) + 0.18, RX + 0.12, RZ + 0.03], [W(154) + 0.02, RX + 0.95, RZ + 0.32], [W(155) + 0.2, -5.3, -0.2], [W(158) + 0.12, -3.3, -0.06], [E(158) + 0.14, -2.62, -0.02], [E(158) + 1.3, -2.58, 0]], turns: [[W(150), 1.32]] },
   // the last second of the film is the first: she stands on the ute's bed, gathers herself and leaps
   { kind: 'dog', gait: 'run', lift: (T) => leap(T - LEN), keys: [[LEN - 1.1, 6.05, -1.8], [LEN - 0.34, 6.05, -1.8], [LEN - 0.2, 5.75, -1.72], [LEN, 5.0, -1.55], [LEN + EV.land, 3.72, -1.22]], turns: [[LEN - 1.1, Wd]] },
 ]);
 // ---------------------------------------------------------------- the foxes
 export const FSTOP = [-5.05, -0.3];
 export const fox1 = life([
-  { kind: 'fox', gait: 'walk', keys: [[W(11), X(-9.35), -3.5], [W(17) - 0.15, X(-9.35), -3.5], [W(18) + 0.1, X(-9.2), -2.95], [W(23), X(-9.15), -2.9]], turns: [[W(11), 0.35]] },
+  { kind: 'fox', gait: 'walk', keys: [[W(11), X(-9.0), -2.5], [W(17) - 0.15, X(-9.0), -2.5], [W(18) + 0.2, X(-8.95), -1.95], [W(23), X(-8.95), -1.93]], turns: [[W(11), 0.35]] },
   { kind: 'fox', gait: 'walk', keys: [[W(57), 1.1, 3.6], [W(60) - 0.05, -0.35, 1.5], [W(62), -1.05, 0.75], [W(63) + 0.1, -1.75, 0.4], [W(67), -1.85, 0.36]], turns: [[W(57), -2.6]] },
   { kind: 'fox', keys: [[W(89) + 0.35, 8.2, 0.75], [W(92), 5.7, 0.35], [W(94), 4.7, -0.25], [E(98), 3.85, -1.5], [W(100), 3.40, -2.10], [W(107) - 0.12, 3.42, -2.12], [W(108), 3.3, -1.35], [E(111), 0.9, -0.5], [W(115), -1.6, -0.3], [W(120), -4.3, -0.28], [W(122), ...FSTOP], [W(132) + 0.12, ...FSTOP], [W(133) + 0.02, -4.75, -0.25], [W(133) + 0.3, -3.5, -0.2], [E(133) + 0.1, -2.2, -0.12], [E(133) + 0.9, 2.6, 0.35], [E(133) + 2, 9.5, 1.5]], turns: [[W(99), Wd], [W(106) + 0.1, -0.2], [W(122), Wd], [W(132) - 0.05, 1.5]] },
   { kind: 'fox', gait: 'walk', keys: [[W(160) - 0.6, X(-9.3), -1.6], [W(166), X(-9.35), -1.75], [W(168) - 0.1, X(-9.7), -2.5], [W(168) + 1, X(-9.9), -3.6]], turns: [[W(160) - 0.6, 2.9]] },

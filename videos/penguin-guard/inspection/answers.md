@@ -33,3 +33,10 @@ Right as they are:
 - 23.73, 23.80, 24.57, 24.60: the sardine goes from his hand to the hook, then the next one is lifted out of the bucket in his hand. 32.67: the fox carries it in its mouth. 40.27: it falls out of the open mouth. 45.13: the third penguin throws it up and swallows it. 71.33 to 72.37: the dog carries and drops it.
 - 55.80, 56.47, 56.80: the stick is in her hands all the time (it changes hands while she sets down the shell); the trace takes the other hand.
 - 57.23 to 58.60: the wave comes in from the left and drains away. 62.23, 62.27: the lamp flickers once and stays on. 68.50, 70.13: wire and hat of the trapper while he walks in and trips. 66.20: the cottage lamp is switched off far outside the picture; the light in the picture does not change.
+
+# Answers to the picture gate, round 1
+- 46.15 (P4): the row is no longer switched off; the penguins hurry home past the lens and the last one is out of the picture by about 46.7. Then she is alone.
+- 47.73 (P6, P4): the ground under her body is averaged over a quarter of a second and she leaps off the stone; the legs stay above it.
+- 24.57 and 57.47 (P10): the hand is in the bucket before the fish shows; the stick falls as she lets go.
+- 5.8 (P24): the fox starts below the grass, rises on "save" and stands closer to a closer lens. The last penguin's trip is hidden by the grass; written in BUILD.md as a difference.
+- 66.2, 1.7, 16.2: coast and bar have an uneven edge; breakers fade out before the land. 51.2: the two stand side by side. 62.8: floats hang on cords. 57.7: the wave has a raised lip, light and shade.

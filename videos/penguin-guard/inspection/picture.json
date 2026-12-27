@@ -1,0 +1,188 @@
+{
+ "gate": "picture",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-27 08:41 UTC",
+ "subject": "scene.js",
+ "subject_sha": "ec70e85e540f019dca7b029e58badd477d9671804b679677b09addf060f96827",
+ "sources": "c92528f6e3ea7ed56295ac63a121e42d7d5d8080de79ed4cb20ee3ba3eb65e4b",
+ "items": {
+  "P1": [
+   "pass",
+   "qa.mjs camera re-run by me: all PASS inside calm.json. Beat QA not re-run (my --step call measured nothing); qa_report.md and onego give all 18 beats as passing."
+  ],
+  "P2": [
+   "pass",
+   "Every 0.1 s frame drawn, 0.0-75.1: long sweeps, no shake; measured tremble 0.37 deg, jolt 81, 3.1 stops per 10 s."
+  ],
+  "P3": [
+   "pass",
+   "Full-size frames at 32.4, 43.4, 60.4, 62.8, 73.8: subjects sharp. These are stills without motion blur, so smear in the fast pans is still to be checked on the film."
+  ],
+  "P4": [
+   "fail",
+   "46.13 to 46.17 s: the whole row of penguins, two of them large in front, vanishes in one frame in a nearly still shot. 47.70 to 47.73: the dog's pose snaps."
+  ],
+  "P5": [
+   "pass",
+   "Grey to night 28.0-29.0, night to dawn 45.3-45.9, noon to night 61.2-62.0 and storm 64.6-65.2 all glide; lamp at 62.3 is a switch, on its word."
+  ],
+  "P6": [
+   "fail",
+   "47.73-47.80 s: the dog's front legs are gone inside the rock as she jumps off, chest resting on the stone. Burglar 63.9-64.6 and dogs 52.4-54.5 step properly."
+  ],
+  "P7": [
+   "pass",
+   "4.8-5.2 s penguins turn their blue backs as they flee; fox 41.0-42.0 turns, then runs away from us; burglar walks side-on."
+  ],
+  "P8": [
+   "pass",
+   "Dog from the side 1.7, front 39.2, legs apart; fox front 33.4 and side 34.2; two dogs 54.2: four separate legs each, fur and faces good. Wet foxes at 67.2 look smooth but read as wet."
+  ],
+  "P9": [
+   "pass",
+   "Trapper 12.8, 13.2, 73.8, farmer 15.2 and 66.2, girl 56.6: line arms from the shoulder, round hands, in front of what they hold."
+  ],
+  "P10": [
+   "fail",
+   "24.57 s: the second sardine is already in his hand up at the top of the cage, one frame later the hand is down in the bucket. 57.47-57.50 s: stick stands alone with both the girl's hands in the air."
+  ],
+  "P11": [
+   "pass",
+   "Only the girl kneels, 55.4-57.4 s: knees bent on the sand, not sunk; nobody sits on a seat."
+  ],
+  "P12": [
+   "pass",
+   "Nobody lies or falls; trapper in the cage 69.2-71.0 and girl from above 56.0 keep their volume."
+  ],
+  "P13": [
+   "pass",
+   "Trapper smug 1.0, shocked 8.6, agony 10.6, outraged 13.8, crying 73.8; farmer deadpan 14.8, shouting 66.2; mayor 52.6 cheering; burglar caught 62.8. Bars cross his face only while entering, 69.0-69.3."
+  ],
+  "P14": [
+   "pass",
+   "Shadows start at the feet and fall right and back at 11.4, 14.8, 57.0; burglar's falls away from the lamp 62.8; soft, not black."
+  ],
+  "P15": [
+   "pass",
+   "Bucket 9.1, 9.3, 9.6; splash 16.3, 16.5, 17.2 with rings; bark breath 39.4, 39.6, 39.7; wave 57.5, 57.7, 58.2 leaves sand with 2016."
+  ],
+  "P16": [
+   "pass",
+   "0.1 s frames through every trip: lens stays clear of cage 25.1-25.3, ute 61.6-61.9, dog 74.4-74.7; nothing fills it."
+  ],
+  "P17": [
+   "pass",
+   "FOX TRAP whole and still 69.4-71.0; 2006 at 57.4; 2016 at rest 58.2-58.7, readable. The newspaper is only glimpsed."
+  ],
+  "P18": [
+   "pass",
+   "Behind the girl 57.7, the fox 32.4 and the trapper 73.8: cage, ute, shore; no empty coat or stray figure."
+  ],
+  "P19": [
+   "pass",
+   "Fastest camera turn 145 deg/s; fox spin 40.8-41.2 is about 180 degrees in 0.3-0.4 s, read from 0.2 s frames, not over the limit by eye."
+  ],
+  "P20": [
+   "pass",
+   "Dog is the boulder 35.2 but stands on her word 37.4; gate falls after someone at 70.93; 2016 only after the wave. Small fox head early, see also."
+  ],
+  "P21": [
+   "pass",
+   "Water-only frames 2.0-2.2, 7.0-7.2 and 66.6 are each under 0.4 s with rocks and reflections."
+  ],
+  "P22": [
+   "pass",
+   "Rippled sand, pebbles, weed, clouds, flowers and tussock 4.0, rusty ute 61.8, shingles 62.8, 200 penguins 60.4: level of the best films."
+  ],
+  "P23": [
+   "pass",
+   "Trapper's mouth opens and closes 11.4-14.0 and 27.2-27.9; farmer's mouth stays shut at 14.4-14.9 while others are spoken of."
+  ],
+  "P24": [
+   "fail",
+   "5.5-6.6 s: the fox that should rise over the ridge licking its lips is a head about 1.5% of the picture high, and it stands there from 3.47; the last penguin crosses in 0.2 s and does not trip."
+  ],
+  "P25": [
+   "pass",
+   "Last word ends 73.90, face held to about 74.3, then pan to the ute; 75.13 meets 0.00 in the loop sheet."
+  ],
+  "P26": [
+   "pass",
+   "Mayor's chest 52.6, farmer, trapper, ute and sign: no cross, logo or real badge."
+  ],
+  "EN-P1": [
+   "pass",
+   "Trapper pale olive, farmer and mayor rosy, girl warmer, burglar grey-white at 1.0, 15.2, 52.6, 57.7, 62.8: all light and different."
+  ],
+  "EN-P2": [
+   "pass",
+   "Angry faces at 12.0, 13.4 and 66.2 have plain black eyes, no red glow."
+  ],
+  "EN-P3": [
+   "pass",
+   "All camera numbers inside the limits: height 2.8 of 3, tilt 4.1 of 7, jolt 81 of 420."
+  ],
+  "EN-P4": [
+   "pass",
+   "pace.py re-run, passes: 3.0 m/s, 13.9 deg/s, 29.6 moves a minute. Slowest to the eye is 35.4-37.0 on the lying dog, a wait before she stands."
+  ],
+  "EN-P5": [
+   "pass",
+   "cool.py re-run, balance -15.8; 0.0-3.0 s is steel blue and teal. Warmest measured 21.51 (green tussock); warmest to the eye 62.4-64.6, the lamp the line is about."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P4",
+   "at": 46.15,
+   "what": "All the penguins (about eight, two large in the foreground) vanish between 46.13 and 46.17 in a nearly still shot. birds.js line 57 switches the row off at W(149). onego did not list it. Let them walk out of the picture or into the burrows, or keep them until the lens has left them.",
+   "weight": "serious"
+  },
+  {
+   "id": "P6",
+   "at": 47.73,
+   "what": "The lonely dog jumps off the rock: from 47.70 to 47.73 her whole body snaps from upright to nose-down in one frame, and until 47.80 her front legs are inside the rock. She fills the picture. Blend the pitch over several frames and keep the paws on or above the stone.",
+   "weight": "serious"
+  },
+  {
+   "id": "P10",
+   "at": 24.57,
+   "what": "Second sardine appears in his hand at the top of the cage for one frame, then the arm jumps to the bucket. Show the fish only once the hand is in the bucket, and move the arm down over some frames.",
+   "weight": "small"
+  },
+  {
+   "id": "P10",
+   "at": 57.47,
+   "what": "The girl's stick stands upright by itself for 2-3 frames with both her hands already up, then falls.",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 5.8,
+   "what": "The fox on the ridge, the reason for 'save their lives', is too small to notice on a phone; the last penguin does not trip. Bring fox or lens closer, and let it rise on 'save' instead of standing there from 3.47.",
+   "weight": "small"
+  },
+  {
+   "at": 66.2,
+   "what": "Storm water ends in a ruler-straight edge across the foreground between the dog's paws, 66.0-66.35, with a pale block with a square corner behind the dogs. The same straight cut in the foam strip at 1.7 and 16.2. Needs an irregular edge.",
+   "weight": "small"
+  },
+  {
+   "at": 51.2,
+   "what": "The two frightened penguins in the burrow are pushed into each other, with a flat seam down the middle; small on a phone they read as one odd white shape. Move them apart a little, turn them to each other.",
+   "weight": "small"
+  },
+  {
+   "at": 62.8,
+   "what": "Two glossy balls beside the cottage window hang on nothing, close to the burglar's sack. Add rope or net if they are fishing floats, or remove them.",
+   "weight": "small"
+  },
+  {
+   "at": 57.7,
+   "what": "The wave over the drawing is a flat white and pale blue pattern without thickness or shine, unlike the good water elsewhere.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Strong, cold, detailed picture with a lively camera, but a row of penguins vanishes in one frame at 46.15 s and the hero dog's jump at 47.73 s snaps with her front legs inside the rock; both sit in the same emotional line. Judged from stills (every 0.1 s, single frames at ten places) without motion blur or sound; the beat QA was read from the maker's report, not re-run."
+}

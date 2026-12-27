@@ -19,4 +19,5 @@ One shore is built once (`world.js`, `map.js`); the 18 beats are windows on one 
 ## Different from the storyboard
 - 17: the farmer and the mayor are in their own clothes in the storm, without oilskins; rain, wave and wind carry it.
 - 18: the rearing dog's mouth is beside and above the trapper's face, not straight over it; the sardine still lands on his nose. The third dog stands at the right edge.
+- 1: the last penguin stumbles in the grass where it can hardly be seen.
 - 2, 14, 15: the hops are 7 cm, lower than drawn.
