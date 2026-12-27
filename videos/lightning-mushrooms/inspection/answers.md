@@ -18,3 +18,8 @@
 - B11: each test row and its sign are whole in the picture while the line speaks of them.
 - EN-B5: thumbnail 38.75 s described as it is: machine, bolt, wood; faces small.
 - Displays hold; board moved; lead closer; camera height one dip between the hum and the last bolt; neighbour's way to the cedar, the crate, the farmer's feeling in beat 11 written in.
+
+# Plan, after round 2 (1 serious, 3 small): all repaired
+- B2: F0 and the last frame moved back; "lead, frame 0", "lead, last frame" and "dome, frame 0" are now tests.
+- Farmer at bolts 2 and 3, both edges of the display until the end of "50,000", old numbers in the text.
+- While building, a few places in `map.js` were made exact (where he stands to hang the clock, to lean the log, where the rod goes in). The route test passes on the committed file.

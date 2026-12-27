@@ -1,0 +1,128 @@
+{
+ "gate": "plan",
+ "round": 2,
+ "passed": false,
+ "time": "2026-12-27 07:33 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "fc928738d7c89b4de9dc11879ffb54adc56a83203b71c573bcc4e46132963bcf",
+ "sources": "a02b686467e8b1828c3c07ae44afcd138baa3bcad9ac4418e5697512548eafdc",
+ "items": {
+  "T1": [
+   "pass",
+   "Two speech models on the new vo.wav, whole and in pieces: 'an old farmer who cheers' (7.9-11.6 s), 'inside a log for over a year' (19.3-22.7), 'everybody ducks, and crack' (36.0-39.3), last line 'They're up' (69-70.8). No script word is missing."
+  ],
+  "T2": [
+   "pass",
+   "What is heard matches script.txt; the storyboard's sentence that no word is missing is now true (8.9, 21.6, 38.2 s checked)."
+  ],
+  "T3": [
+   "pass",
+   "trim.py only removes pieces, no speed change: 81.0 s to 68.2 s through 56 cuts."
+  ],
+  "T4": [
+   "pass",
+   "36 cuts instead of 56, shortest 0.10 s. Loudest 10 ms inside any cut is -35 dB; the edges at 2.08, 5.92 and 68.66 s of the take looked at one by one, words around them are recognised."
+  ],
+  "T5": [
+   "pass",
+   "63.12-67.98 s: 19 words at 3.9 a second, near the film's middle pace; both models read every word of the last line, 'They're up!' at 0.99."
+  ],
+  "B1": [
+   "pass",
+   "Followed the route line arrow by arrow against map.js: one yard, every arrow is a real path, no cut or wipe; loop gap 0.000 m. The longest jump is the flight east at 52.1-53.2 s, through open air at 3 to 4.8 m."
+  ],
+  "B2": [
+   "fail",
+   "Frame 0: with the machine moved, the lead's head is centred at x 0.98, y 0.65: half her face is outside the right edge and in the caption band, until about 0.5 s (x 1.01 at 0.2 and 0.4). Before the repair it was at x 0.37. The dome and its arcs are well placed (x 0.44, y 0.35); seconds 1 to 3 are fine."
+  ],
+  "B3": [
+   "pass",
+   "Dome and rod are both in the frame at all five bolts: 3.48 (x 0.76 / 0.34), 38.68 (0.87 / 0.36), 43.44, 44.06, 45.0. Both signs are over whole rows while their results happen."
+  ],
+  "B4": [
+   "pass",
+   "Beat 11 now: the farmer cheers at every bolt, arms up, as in his storm. The picture often cuts him, see the small fault."
+  ],
+  "B5": [
+   "pass",
+   "Compared with the used list: cedar yard, indigo coat and sedge hat, teal puffer and headphones, violet hard hat, mint overalls: none used before."
+  ],
+  "B6": [
+   "pass",
+   "Plan of the yard and cast table: porch with lantern, garden post, crate, easel, cables, ferns, moss, puddles, gentians, anemones, valley and university behind."
+  ],
+  "B7": [
+   "pass",
+   "Read the 'Every effect finished' list: bolt, flame, bubble, rain, snow, blanket, burst and slide each have contact, reaction and something left behind."
+  ],
+  "B8": [
+   "pass",
+   "Hero sounds named with times; the crack at 36.96 sits in the 0.60 s gap before '50,000' (37.58), the last zap in the 0.66 s gap after 'times' (42.82)."
+  ],
+  "B9": [
+   "pass",
+   "route_check: 2.2 height turns per 10 s (limit 3), 1.42 m held through scenes 2-4, 6, 8, 15-16. The busiest place is 35.5-43.9 s with six turns; see the small fault."
+  ],
+  "B10": [
+   "pass",
+   "Ran route_check.mjs: no problems found, jolt 86, turn 70, loop gap 0. But it does not test the signs, the chalk board or the machine during the bolts, which is where the faults below are."
+  ],
+  "B12": [
+   "pass",
+   "Read all 15 rows of the props table against the beats: hand, word and exit are given for each, clock and rod included. Only the assistant's crate has no row (small)."
+  ],
+  "B11": [
+   "pass",
+   "1 ZAP and all 15 logs in frame 55.0-57.9 s, over 'one zap' and 'half', with 8 of 15 fruiting; 50 ZAPS and its row in frame 58.7-60.3 s, over 'fifty' and 'every one' (outermost log leaves for a moment at 59.1)."
+  ],
+  "EN-T1": [
+   "pass",
+   "Gaps from words.json: 0.20-0.32 s between most sentences, about 0.1 s inside; the longest measured silence is 0.53 s at 42.9 s, one of two gaps kept on purpose for the thunder."
+  ],
+  "EN-B1": [
+   "pass",
+   "Beats 2, 5 and 14 and the yard plan: moss, ferns, blue gentians, white anemones, crimson leaves, puddles with rings, light that changes through storm, year, night, fog and morning."
+  ],
+  "EN-B4": [
+   "pass",
+   "The light table covers beats 1-16, all blue, teal, silver, violet; warm things are named and small: clock, lantern, 2 cm flame, a few maple leaves."
+  ],
+  "EN-B5": [
+   "pass",
+   "38.74 s: dome x 0.87 y 0.32, rod x 0.36 y 0.61, so the bolt crosses half the picture and is one big cold subject; faces named as small extras. The right side of the machine's body is a little cut by the frame edge."
+  ],
+  "EN-B2": [
+   "pass",
+   "Cast and thumbnail plan: no mascot and no character used as branding anywhere in the storyboard."
+  ],
+  "EN-B3": [
+   "pass",
+   "Read frozen-fruit/storyboard.md beside this one and ran the pace numbers: 3.02 m/s against 3.3, 16.9 deg/s against 12, 34 moves a minute against 37, 5% still; every line has a move into the next."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B2",
+   "at": 0.0,
+   "what": "The repair broke the first frame. The plan says 'arcs crawl over the silver dome beside the lens, her face lit blue next to it', but the lead now stands at x 0.98 of the width: half her face is cut by the right edge for the first half second, and again in the last frames before the loop. Bring her inside at frame 0 (x about 0.2 to 0.8, chin above the caption band) by moving F0 or LEAD1, keep the 3.48 bolt as it is, and add 'lead, frame 0' to route_check.mjs, which does not test it.",
+   "weight": "serious"
+  },
+  {
+   "id": "B4",
+   "at": 43.44,
+   "what": "The farmer's cheer in beat 11 is half outside the left edge: his head is centred at x 0.03 at 43.44, 0.03 at 44.6 and 0.05 at 45.0, whole only around 43.8-44.1 s. Move his place a little east or turn the lens slightly left.",
+   "weight": "small"
+  },
+  {
+   "at": 39.3,
+   "what": "The storyboard says the display stays in the picture until '50,000' has been spoken (39.34-40.14). Its centre leaves the frame at about 39.85, and its right edge is already cut from about 38.8 s, so the last zero is at the frame edge when the number is spoken. It is whole and still from 37.2 to 38.6, so it can be read; correct the text or hold it further left. route_check tests only its centre, and only to 39.84.",
+   "weight": "small"
+  },
+  {
+   "at": 54.7,
+   "what": "Old numbers left in the plan: 'Checks planned' puts the flight at 52.5 s (now 54.3-55.2) and the last bolt is 45.1 in the beat but 45.0 in the hero list and map.",
+   "weight": "small"
+  }
+ ],
+ "summary": "All faults sent back in round 1 that were serious are repaired: voice, bolts, test rows, thumbnail. Moving the machine pushed the lead's face half out of frame 0, which is why it goes back once more. I cannot hear: the voice was judged by speech recognition and levels."
+}

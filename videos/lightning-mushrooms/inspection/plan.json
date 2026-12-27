@@ -1,27 +1,27 @@
 {
  "gate": "plan",
- "round": 1,
+ "round": 2,
  "passed": false,
- "time": "2026-12-27 07:23 UTC",
+ "time": "2026-12-27 07:33 UTC",
  "subject": "storyboard.md",
- "subject_sha": "2d91b9355536de0a9b1bb8c7631ba1d8fe40c695d1674e422ad677870fac20f9",
- "sources": "76587798f7e1b0ee509be199a64703619096e107a5c8071508efae4396683135",
+ "subject_sha": "fc928738d7c89b4de9dc11879ffb54adc56a83203b71c573bcc4e46132963bcf",
+ "sources": "a02b686467e8b1828c3c07ae44afcd138baa3bcad9ac4418e5697512548eafdc",
  "items": {
   "T1": [
-   "fail",
-   "Two speech models on vo.wav (whole film and cut-out pieces) hear 'an old farm who cheers' (8.9-9.4 s), 'inside a log over a year' with no 'for' (20.7 s), and 'everybody ducks, crack' with no 'and' (36.4 s). The same model hears all three words in take_original.wav, so the trimming removed them. words.json still lists them; 'for' has 0.05 s and starts at the same moment as 'over'."
+   "pass",
+   "Two speech models on the new vo.wav, whole and in pieces: 'an old farmer who cheers' (7.9-11.6 s), 'inside a log for over a year' (19.3-22.7), 'everybody ducks, and crack' (36.0-39.3), last line 'They're up' (69-70.8). No script word is missing."
   ],
   "T2": [
-   "fail",
-   "The storyboard says every word heard matches script.txt; in vo.wav three do not (8.9, 20.7, 36.4 s). Here the user's take is right and the trimmed file is wrong, so repair vo.wav, not the script or captions."
+   "pass",
+   "What is heard matches script.txt; the storyboard's sentence that no word is missing is now true (8.9, 21.6, 38.2 s checked)."
   ],
   "T3": [
    "pass",
    "trim.py only removes pieces, no speed change: 81.0 s to 68.2 s through 56 cuts."
   ],
   "T4": [
-   "fail",
-   "The cuts go into words. Cut 24.68-24.865 of the take lies inside 'for' (24.60-24.80) and removes sound up to -17 dB; cut 10.59-10.835 takes the tail of 'farmer' (-24 dB); cut 43.835-44.045 covers 'and' (43.98-44.04). 15 of the 56 cuts are also shorter than 0.1 s, which the rule leaves alone."
+   "pass",
+   "36 cuts instead of 56, shortest 0.10 s. Loudest 10 ms inside any cut is -35 dB; the edges at 2.08, 5.92 and 68.66 s of the take looked at one by one, words around them are recognised."
   ],
   "T5": [
    "pass",
@@ -32,16 +32,16 @@
    "Followed the route line arrow by arrow against map.js: one yard, every arrow is a real path, no cut or wipe; loop gap 0.000 m. The longest jump is the flight east at 52.1-53.2 s, through open air at 3 to 4.8 m."
   ],
   "B2": [
-   "pass",
-   "Frame 0 arcs on the dome by her face; second 0 travels 6.8 m, second 1 4.5 m with the far fork, second 2 the thumbs press at 2.60, second 3 the bolt at 3.38."
+   "fail",
+   "Frame 0: with the machine moved, the lead's head is centred at x 0.98, y 0.65: half her face is outside the right edge and in the caption band, until about 0.5 s (x 1.01 at 0.2 and 0.4). Before the repair it was at x 0.37. The dome and its arcs are well placed (x 0.44, y 0.35); seconds 1 to 3 are fine."
   ],
   "B3": [
-   "fail",
-   "Beat 14 does not show its two signs with their results: '1 ZAP' is out of frame from 52.9 to 55.7 s, while 'one zap woke about half the logs' is spoken; '50 ZAPS' enters at 58.1 s, after 'every one' (58.0). Beats 9 and 11: the machine is out of frame in four of the five bolts. Without sound neither idea can be followed."
+   "pass",
+   "Dome and rod are both in the frame at all five bolts: 3.48 (x 0.76 / 0.34), 38.68 (0.87 / 0.36), 43.44, 44.06, 45.0. Both signs are over whole rows while their results happen."
   ],
   "B4": [
-   "fail",
-   "Beat 11 (40.96-43.4 s) gives the farmer no feeling or action although his place is in frame about 41.1-42.0 s. All other people in beats 1-16 have a feeling, a cause and an action."
+   "pass",
+   "Beat 11 now: the farmer cheers at every bolt, arms up, as in his storm. The picture often cuts him, see the small fault."
   ],
   "B5": [
    "pass",
@@ -72,8 +72,8 @@
    "Read all 15 rows of the props table against the beats: hand, word and exit are given for each, clock and rod included. Only the assistant's crate has no row (small)."
   ],
   "B11": [
-   "fail",
-   "53.68-55.7 s: the voice says 'one zap' and 'half the logs' with the sign out of frame and logs 2-10 of 15 in view at 'half', of which 3 fruit if counted from the west (6 from the east). The last ten seconds match their words."
+   "pass",
+   "1 ZAP and all 15 logs in frame 55.0-57.9 s, over 'one zap' and 'half', with 8 of 15 fruiting; 50 ZAPS and its row in frame 58.7-60.3 s, over 'fifty' and 'every one' (outermost log leaves for a moment at 59.1)."
   ],
   "EN-T1": [
    "pass",
@@ -88,8 +88,8 @@
    "The light table covers beats 1-16, all blue, teal, silver, violet; warm things are named and small: clock, lantern, 2 cm flame, a few maple leaves."
   ],
   "EN-B5": [
-   "fail",
-   "Second 37.05 is planned as 'the bolt stands between the machine and the woodpile', but the dome projects at x 1.82 and the machine's near edge at x 1.43 of the frame width: the machine is outside the picture. The four ducked heads are 8-9% of the height with only eyes and hats showing, too small for a stamp."
+   "pass",
+   "38.74 s: dome x 0.87 y 0.32, rod x 0.36 y 0.61, so the bolt crosses half the picture and is one big cold subject; faces named as small extras. The right side of the machine's body is a little cut by the frame edge."
   ],
   "EN-B2": [
    "pass",
@@ -102,72 +102,27 @@
  },
  "faults": [
   {
-   "id": "T1",
-   "at": 20.7,
-   "what": "Three words of the user's take are lost or cut in vo.wav: 'farmer' ends as 'farm' (8.9), 'for' in 'for over a year' is gone (20.7), 'and' before 'crack' is gone (36.4). Captions would show words nobody says. Trim again from take_original.wav without touching those words, then rebuild words.json, words.js and every time in the storyboard and map.",
-   "weight": "serious"
-  },
-  {
-   "id": "T4",
-   "at": 20.7,
-   "what": "Cause of T1: trim.py counts quiet speech as silence (under -37 dB, then joins gaps less than 0.04 s apart). A cut must stay clear of every word in words_take.json; leave cuts under 0.1 s alone (15 of 56). Check afterwards with speech recognition on short pieces around each cut.",
-   "weight": "serious"
-  },
-  {
-   "id": "T2",
-   "at": 20.7,
-   "what": "The storyboard's line 'every word heard matches script.txt' is not true for vo.wav; correct it once the trim is repaired.",
-   "weight": "small"
-  },
-  {
-   "id": "B3",
-   "at": 36.96,
-   "what": "The hero bolt has no source in the picture. At 36.96 the rod is at x 0.59 but the dome is at x 1.77, far outside the right edge; the bolt just enters from the side. The same at 3.38 (dome x 1.02, leaving the frame), 41.30 (dome 3.3) and 41.82 (dome 1.23). Dome and rod are together in frame at none of these four bolts; at 43.1 the dome is in and the rod is out (x -0.77). 'The machine fires lightning at the logs' is the film's whole idea: at least the hook bolt and the 36.96 bolt must show dome, bolt and rod together.",
-   "weight": "serious"
-  },
-  {
-   "id": "B11",
-   "at": 53.68,
-   "what": "The test cannot be read. The sign '1 ZAP' is in frame only at 52.4-52.9 (in the 33 m/s flight, 6-12 m away) and 55.7-56.1 (while the lens swings off), never on 'one zap' (53.68) or 'half' (54.60). '50 ZAPS' is in frame at 58.1-58.6, never on 'fifty' (56.28) or 'every one' (57.48). Never more than about 10 of 15 logs are visible, and at 'half' the visible part shows 3 of 9 or 6 of 9, not about half. Put each sign beside the logs the lens sees on those words, at rest 0.5 s, and let the visible part show about half.",
-   "weight": "serious"
-  },
-  {
-   "id": "EN-B5",
-   "at": 37.05,
-   "what": "The thumbnail second does not hold the picture described: no machine in frame, bolt cut by the right edge, four faces of 8-9% height reduced to eyes. Reframe with the B3 repair, or plan another second with one big subject.",
+   "id": "B2",
+   "at": 0.0,
+   "what": "The repair broke the first frame. The plan says 'arcs crawl over the silver dome beside the lens, her face lit blue next to it', but the lead now stands at x 0.98 of the width: half her face is cut by the right edge for the first half second, and again in the last frames before the loop. Bring her inside at frame 0 (x about 0.2 to 0.8, chin above the caption band) by moving F0 or LEAD1, keep the 3.48 bolt as it is, and add 'lead, frame 0' to route_check.mjs, which does not test it.",
    "weight": "serious"
   },
   {
    "id": "B4",
-   "at": 41.5,
-   "what": "The farmer has no feeling or action in beat 11, although his place behind the cedar is in the picture.",
+   "at": 43.44,
+   "what": "The farmer's cheer in beat 11 is half outside the left edge: his head is centred at x 0.03 at 43.44, 0.03 at 44.6 and 0.05 at 45.0, whole only around 43.8-44.1 s. Move his place a little east or turn the lens slightly left.",
    "weight": "small"
   },
   {
-   "at": 35.3,
-   "what": "The display '50,000 V' is in frame only 35.1-35.7 s, while the lens turns at up to 70 degrees a second and the number is still counting, and it is gone when '50,000 volts' is spoken (37.58). 'ZAPS 50' (from 42.94) slides from x 0.5 to 0.9 as the lens lifts. Neither rests for the promised 0.5 s.",
+   "at": 39.3,
+   "what": "The storyboard says the display stays in the picture until '50,000' has been spoken (39.34-40.14). Its centre leaves the frame at about 39.85, and its right edge is already cut from about 38.8 s, so the last zero is at the frame edge when the number is spoken. It is whole and still from 37.2 to 38.6, so it can be read; correct the text or hold it further left. route_check tests only its centre, and only to 39.84.",
    "weight": "small"
   },
   {
-   "at": 41.1,
-   "what": "The lens comes within 0.6 m of the chalk board (board at 2.2, -2.35; lens at 2.15, 1.51, -1.77), looking over it. route_check does not test the board. If its top is higher than about 1.3 m it covers her thumbs: add it to the solids or move it.",
-   "weight": "small"
-  },
-  {
-   "at": 41.0,
-   "what": "'The lead fills the picture' on 'They', but the route gives her head 14-15% of the height at about 4 m. Closer would sell her jaw and thumbs, and the lens darts 2 m in and out within half a second.",
-   "weight": "small"
-  },
-  {
-   "at": 39.8,
-   "what": "Height goes 1.42, 1.72, 0.88, 1.50, 1.69, 1.42, 3.3 m between 35 and 44 s: six changes in 8.5 s. The film's average passes, but this is the stretch where it could feel like bobbing.",
-   "weight": "small"
-  },
-  {
-   "at": 34.7,
-   "what": "The neighbour pats the quilt until 34.6 and must be behind the fallen cedar, about 5 m away, by 35.8; his place there is in view, empty, until 34.9. The plan does not say when anyone gets there. The assistant's crate also has no props row.",
+   "at": 54.7,
+   "what": "Old numbers left in the plan: 'Checks planned' puts the flight at 52.5 s (now 54.3-55.2) and the last bolt is 45.1 in the beat but 45.0 in the hero list and map.",
    "weight": "small"
   }
  ],
- "summary": "Strong plan: a clear route, lively camera, cold colours, feelings and props well worked out. Sent back because the trimmed voice lost words the user did record, the hero bolt and thumbnail leave the machine out of the picture, and the two test signs are not on screen when their results are told. I cannot hear: the voice was judged by speech recognition and by levels."
+ "summary": "All faults sent back in round 1 that were serious are repaired: voice, bolts, test rows, thumbnail. Moving the machine pushed the lead's face half out of frame 0, which is why it goes back once more. I cannot hear: the voice was judged by speech recognition and levels."
 }
