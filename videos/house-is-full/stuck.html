@@ -1,0 +1,20 @@
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/","cutout":"/kit/index.js"}}</script><script type="module">
+import * as THREE from 'three';
+const q = new URLSearchParams(location.search), A = +q.get('a'), B = +q.get('b'), ST = +q.get('s'); const mod = await import('/video/scene.js'); const { star, seen } = await import('/video/motion.js');
+const cv = document.createElement('canvas'); cv.width = 54; cv.height = 96; const sc = await mod.default(cv, { width: 54, height: 96, blur: 'off', present: false, look: 'lit' }), w = sc.world(0).base, s = w.scene, V = (x, y, z) => new THREE.Vector3(x, y, z), ray = new THREE.Raycaster();
+const alpha = new Map(), al = (c, u, v) => { const im = c.mat.uniforms.map.value.image; let d = alpha.get(im); if (!d) { d = im.getContext('2d').getImageData(0, 0, im.width, im.height); alpha.set(im, d); } return d.data[(Math.floor((1 - v) * (d.height - 1)) * d.width + Math.floor(u * (d.width - 1))) * 4 + 3]; };
+const cards = new Set(w.cards.map((c) => c.group)), inCard = (o) => { for (let p = o; p; p = p.parent) if (cards.has(p)) return true; return false; }, vis = (o) => { for (let p = o; p; p = p.parent) if (!p.visible) return false; return true; };
+const box = new THREE.Box3(), cb = new THREE.Box3(), out = {};
+for (let T = A; T < B; T += ST) {
+  w.update(T); s.updateMatrixWorld(true); const cam = w.camera, eye = cam.getWorldPosition(V(0, 0, 0)), solids = []; s.traverse((o) => { if (!o.isMesh || !o.geometry || o.isInstancedMesh || inCard(o) || o.name === 'leg') return; const m = o.material; if (!m || m.transparent || m.colorWrite === false || m.fog === false || !vis(o)) return; if (!o.geometry.boundingBox) o.geometry.computeBoundingBox(); solids.push([o, box.clone().copy(o.geometry.boundingBox).applyMatrix4(o.matrixWorld)]); });
+  for (const c of w.cards) {
+    if (!c.group.visible || (/^n\d/.test(c.name))) continue; const pts = [], g = c.mesh.geometry.parameters, k = c.group.scale.x, n = V(0, 0, 1).applyQuaternion(c.pivot.getWorldQuaternion(new THREE.Quaternion()));
+    for (let i = 1; i < 14; i++) for (let j = 1; j < 26; j++) { const u = i / 14, v = j / 26; if (al(c, u, v) < 128) continue; const p = c.pivot.localToWorld(V((u - 0.5) * g.width, v * g.height, 0)); const pr = p.clone().project(cam); if (Math.abs(pr.x) > 1 || Math.abs(pr.y) > 1 || pr.z > 1) continue; pts.push([p, v]); }
+    if (pts.length < 25) continue; cb.makeEmpty(); pts.forEach(([p]) => cb.expandByPoint(p)); cb.expandByScalar(0.07); const near = solids.filter(([, b]) => b.intersectsBox(cb)).map((e) => e[0]), hall = solids.filter(([, b]) => { box.copy(cb).expandByPoint(eye); return b.intersectsBox(box); }).map((e) => e[0]);
+    let hit = 0, cov = 0; const who = {}, cw = {}; for (const [p] of pts) { const a = p.clone().addScaledVector(n, -0.05); ray.set(a, n); ray.near = 0; ray.far = 0.1; const h = ray.intersectObjects(near, false)[0]; if (h) { hit++; const b = box.setFromObject(h.object).getCenter(V(0, 0, 0)); const kk = h.object.geometry.type + '@' + b.toArray().map((x) => x.toFixed(1)); who[kk] = (who[kk] || 0) + 1; }
+      const d = p.clone().sub(eye), L = d.length(); ray.set(eye, d.normalize()); ray.near = 0.1; ray.far = L - 0.03; const h2 = ray.intersectObjects(hall, false)[0]; if (h2) { cov++; const b = box.setFromObject(h2.object).getCenter(V(0, 0, 0)); const kk = h2.object.geometry.type + '@' + b.toArray().map((x) => x.toFixed(1)); cw[kk] = (cw[kk] || 0) + 1; } }
+    const top = (o) => Object.entries(o).sort((x, y) => y[1] - x[1]).slice(0, 2).map((e) => e[0]).join(' + '), st = star(c.name, T) ? '*' : ''; if (hit / pts.length > 0.02) (out[`CUT ${c.name}${st} by ${top(who)}`] ||= []).push([T, hit / pts.length]); if (cov / pts.length > 0.18) (out[`COVERED ${c.name}${st} by ${top(cw)}`] ||= []).push([T, cov / pts.length]);
+  }
+}
+for (const [k, l] of Object.entries(out)) console.log(`${l[0][0].toFixed(1)}-${l[l.length - 1][0].toFixed(1)}s x${l.length} max ${(Math.max(...l.map((e) => e[1])) * 100).toFixed(0)}%  ${k}`); console.log('done', A, B); window.DONE = 1;
+</script>

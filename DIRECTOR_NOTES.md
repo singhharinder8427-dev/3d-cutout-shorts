@@ -219,5 +219,24 @@ Engine: `kit/gfx.js`, off by default. Turn on per film with `film({ tech: { pcss
 - **Elephant legs (user, 26 Dec 2026, on the picture board):** "his legs are looking odd and crossed". Cause: feet planted on the wrong side in the walk code. Fixed, with a QA assertion. Animals get a front and back view check before any board is shown.
 
 ## Cow magnets build notes (26 Dec 2026)
-- **Animals are sculpted now, not assembled:** `videos/cow-magnets/cow.js` makes one smooth skin over real anatomy with a working mouth and fur. Use it instead of tubes and balls. The user has not judged it yet.
+- **Animals are sculpted now, not assembled:** `videos/cow-magnets/cow.js` makes one smooth skin over real anatomy with a working mouth and fur. Use it instead of tubes and balls. The user finished the film without a word against them.
 - **Trips inside a body:** warm honey and rose colours, honeycomb walls, light and hay make it wondrous, not gory. See `videos/cow-magnets/BUILD.md`.
+
+## Fish plane build notes (26 Dec 2026)
+- Details in `videos/fish-plane/BUILD.md`. Worth keeping: a real landscape on two levels (lake shelf, waterfall, trail, valley) that all faces the camera, so one lens can travel it without big turns; a drawn mule whose steps are tied to the distance walked;
+  a camera that truly rides with a plane or a mule (`DENSE` in `route.js`); 1,100 modelled trout that fall like leaves.
+- The half-size motion draft again found faults that passing beats had hidden: a one-frame colour jump of the lake, focus jumps in pans, a lens drifting along its subject.
+- Push next time: a light upload file from the start (CRF 23 looks the same and is 40% smaller).
+
+## Grandmother's Plate build notes (26 Dec 2026)
+- **Framing without rendering:** `aim.mjs` projects every head through the camera curve and lists cut heads and faces in the caption band in one second; it agreed with `tools/qa.mjs` almost everywhere. Copy it with `route_test.mjs` into the next Short.
+- **Light that changes the hour must glide.** A one-frame switch "hidden" in a gap or a fast pan was plainly visible in the draft; stills and passing beats had not shown it.
+- **Hands:** nothing may move by itself. `reach()` draws a line arm from the card's shoulder to the thing it takes, pushes or points at.
+- **People who walk away are drawn from behind,** background people too.
+- A lathe profile that folds straight back on itself paints black squares through the depth blur (a zero normal).
+
+## Two Knocks build notes (26 Dec 2026)
+- **Check the camera in node first:** `time.js` holds the curve, the people's places and the events and draws nothing, so speed, bobbing, walls and heads in frame are tested in a second (`route_check.mjs`).
+- **A flat card near a wall is cut by it** when the lens looks along the wall. Keep the person far enough out, or the lens nearer to square on.
+- **A key word needs a real move:** a smooth, calm curve failed the check on most words; a 0.25 to 0.35 m push in the half second before the word fixed all of them without any bob.
+- **Found only in the draft:** a reaction that starts on the hit snaps the body in one frame; let it swell for 0.13 s before the hit (`heave`).

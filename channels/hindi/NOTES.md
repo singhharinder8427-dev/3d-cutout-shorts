@@ -83,3 +83,22 @@ Only for Hindi videos. Never apply these to an English one. Moved here from `DIR
 - **Why it slipped through:** motion was judged from separate still frames, and no check measured the camera's height over time. It was reported as fine when it was not.
 - **Keep:** the furnished village house, kitchen on the floor, the father's Indian look, the real seated pose, the 3D faint, the horror sound.
 - 26 Dec 2026: descriptions for Hindi horror Shorts follow `videos/milk-packet/publish.md`: one Hindi line, one English question, headphones line, hashtags. The user turned down a longer Hindi-only one.
+
+## Verdict on Grandmother's Plate (26 Dec 2026): "absolutely perfect"
+- The user (in Hindi, translated): "Great, very good video, absolutely perfect: the house you built in Indian style, the Indian-style characters, the roti in the plate, everything is perfect, the detailing is A class."
+- **The one flaw:** the family leaves for the wedding walking backwards, facing into the house. The user puts it down to flat characters and wants to try 3D characters in future (`RULES.md`, H1).
+- **Keep:** the furnished haveli, the Indian faces and clothes, small real details (the roti, the licked plate, Dadi's map).
+- **Voice:** the user did not want to record again: "we don't need any pauses in our audio", "read the repo first". Cut every audible silence before judging a take: `tighten_pauses.py --line 0.12 --inner 0.07 --thr 32`, then restore cuts under 0.1 s (they clip consonants). 66.7 s became 55.1 s without any speed-up.
+- The video was closed with the voice only. The user did not say whether that was on purpose.
+
+## Two Knocks finished (user, 26 Dec 2026)
+- The user's words: "Script approved", "Approve storyboard", "Approve, render on cloud", "Add horror sound", "Finished, write them". No change was asked for at any step, and nothing was praised or flagged.
+- **What was new:** the viewer knows more than the person (an empty room next door seen through the ventilator), a silent scream, a sound that stops completely before the scare, a clue in the picture for the comments (three chalk figures).
+- **Ask later:** YouTube Studio numbers and the retention graph; match drops to the lines.
+
+## The House Is Full finished (user, 27 Dec 2026)
+- **What the user steered:** script v1 "Stronger opening"; v2 "opening thodi confusing hai", explain the half rent, up to 70 s; script v3, storyboard and board approved; then the 7:00 car scene: "the characters are stuck inside something". After the open jeep: "Render on cloud", "Add horror sound", "Approve the sound", "Keep these sounds", and "Keep all three" for the rules H2 to H4.
+- **What was new:** a rule of the house as the hook, a voice behind the door made from the user's own take, a hero sound that is only feet leaving, an end that hands the same line to a new family (loop).
+- **Learned:** the closed car passed every number and still looked wrong to a person: only heads showed over the door. A first sound mix passed too, with its horror bed 23 to 28 dB under the voice; measure the bed under words, not only the margin.
+- Speech recognition on a whole take skips sentences (100 of 239 words heard); test the mix scene by scene (237 of 239).
+- **Ask later:** YouTube Studio numbers, the retention graph, and whether any sound claim came.
