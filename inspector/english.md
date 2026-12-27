@@ -11,13 +11,17 @@ Not read, because other chats were still making them: Avalanche cannon, Chicken 
 **EN-S5** Title: "Why ___", "How ___" or "The ___ That/Who ___", 4-8 plain words, not giving the answer away.
 **EN-T1** Pauses about 0.2 s between sentences and 0.1 s inside, "like the Frozen fruit Short". Longest silence in the finished takes: 0.15 to 0.42 s. (user, Elephant fence)
 **EN-B1** Outdoor scenes are colourful: thick grass with small flowers in two or three colours, light that changes with the story, water with reflections and a natural shore. (user, E6, Fish plane)
+**EN-B4** The storyboard has a colour line for every beat, and the film's base is cold: blue, teal, cool green, silver, white. Each warm thing is named, small, and there for a reason. No orange dusk, no golden field as the look. (user, E8)
+**EN-B5** The thumbnail frame is planned: which second, one big subject, cold. (user, E8)
 **EN-B2** No mascot, no character in the branding. (user)
 **EN-P1** Skin tones light, neutral and different for every person: paint lighter than you think, the grade darkens them. (user, E3, Elephant fence: "too much of brown")
 **EN-P2** No glowing red eyes (`furious`) on ordinary people. (found, Ice trucker)
 **EN-B3** The storyboard was compared with Frozen fruit beat by beat (`videos/frozen-fruit/storyboard.md`): as many camera moves, the same drive, a clear move on nearly every line. (user, E7, Buried underwear: "the camera is too slow")
 **EN-P4** `python inspector/pace.py videos/<slug>` passes: the camera is about as lively as Frozen fruit's. Name any stretch where the picture only drifts. (user, E7)
+**EN-P5** `/home/user/venv/bin/python inspector/cool.py videos/<slug>/out/stills` passes, and the first three seconds look cold to the eye. Name the warmest shot and say why it is right. Faces natural, not blue; the picture is cold, not grey or dull. (user, E8)
 **EN-P3** Camera, measured: inside `calm/english.json`. If one number is over, look at that second in motion and say why it is right (a chase, a crash) or fail it.
 **EN-F1** Sound: score-style music that follows the tension plus 70-90 effects, voice at least 13 dB over the bed on average; hero sounds 5 to 9 dB under the voice at their peak. (accepted on Fish plane and Elephant fence)
+**EN-F3** `inspector/cool.py` passes on the finished film and on `thumbnail.png`; the thumbnail is a frame of this film, reads at the size of a stamp, and `publish.md` names its second. (user, E8)
 **EN-F2** Description: what is true, what is invented, sources, "Voice: AI generated", 5-7 hashtags, one question.
 
 ## Film by film: what was said, and what it taught
@@ -53,4 +57,5 @@ Ghost army: Rhine camp, inflatable tank · Cow eyes: savanna valley, sunglasses 
 Turning office: 1930 street corner, coffee mug · Ice trucker: frozen lake road · Fake toll booth: highway booth · Frozen fruit: two strawberry farms, jugs · Pisa: Italian square, postcards, gelato · Clasped graves: Dutch cemetery, 1842 town · Storm fall: jet, thunderhead, pine wood ·
 Airship rope: airfield 1932 · Sea hand: sunken tug, quay · Elevator fall: skyscraper shaft 1945 · Cherry: two cherry orchards above a lake, hair dryer · Cow magnets: autumn farm, county fair, fridge magnets · Fish plane: mountain lake, mule, toy parachute · Elephant fence: two Kenyan farms, steel fence salesman.
 Buried underwear: two small farms on a cut bank, Swiss village, crow, sock, landlady · Duck army: Cape vineyard, duck cap, orange sauce.
+In work, batch english-1 (27 Dec 2026): Rjukan sun mirrors, Middle Island penguins and dog, Davos snow under sawdust, Chicago street raised 1860, Japanese lightning mushrooms.
 In work elsewhere: ski-town cannons, chickens with glasses.

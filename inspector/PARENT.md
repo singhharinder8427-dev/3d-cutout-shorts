@@ -4,7 +4,7 @@ You talk to the user and run the makers. You do not write scripts, build or rend
 
 ## 1. Topics
 1. "Hindi or English?" unless they said. Read `STANDING_ORDERS.md`, that channel's `RULES.md`, `STATUS.md`, `NOTES.md`, and that channel's file here. Never the other channel's.
-2. Research as many ideas as they asked for (5 if they did not say), by `SCRIPT_GENERATOR.md` route 2 (English) or `guide/horror.md` (Hindi horror). Skip everything on the "already used" list and in both "being made" lists of `STATUS.md`.
+2. Research as many ideas as they asked for (5 if they did not say), by `SCRIPT_GENERATOR.md` route 2 (English) or `guide/horror.md` (Hindi horror). **First run `bash tools/made.sh`: every video and topic on every branch; never offer one of them again (user, 27 Dec 2026).** Skip everything on the "already used" list and in both "being made" lists of `STATUS.md`.
    For each: title, one or two lines, why it should work, score, two sources (English). Hindi: also remind them once of the 3D characters wish (`channels/hindi/RULES.md`, H1).
 3. The user names the ones to make. That is the approval for those films, from script to finished render. At most 5 at once.
 

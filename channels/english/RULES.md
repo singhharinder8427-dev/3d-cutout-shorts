@@ -35,3 +35,17 @@ Unused ideas for both are in `NOTES.md` in this folder.
 - Duck army, second film (user, 27 Dec 2026): "camera movements are also good, but not fast enough. They are smooth." It had 2.8, 11 and 20. So: that smoothness, with Frozen fruit's speed and number of moves.
 - Lively is not shaky: no bobbing (Standing Order 27), no jitter, no added shakes, no focus jumps. Bigger and more frequent smooth moves, not faster trembling.
 - Its place, people and jokes are not copied (Standing Order 25).
+
+## E8. Cold colours, not warm; the thumbnail too (user, 27 Dec 2026, batch english-1)
+"I want you to make the ambience of the videos towards the cold colors, not towards the warm colors. Most of the videos that I am watching ... are toward the orange color ... When our thumbnail is warm, the video is getting less views. Whereas when our video and thumbnail is little towards the cold colors, our videos are getting good, great views."
+- **Measured the same day:** Airship rope, Cherry helicopter, Elephant fence and Buried underwear are 66 to 99% warm frames, colour balance +14 to +20 (below 0 is blue). Frozen fruit, the most watched, is mostly blue midnight and green 3 a.m. (from its notes; no film file left to measure).
+- **The base of every film is blue, teal, cool green, silver, white, violet.** Clear cold morning, overcast, blue hour, moonlight, snow, rain, sea light. Shadows blue. "Cold" is not grey or dull: E6 (rich colour, flowers, changing light) stands, with cool flowers and clean light.
+- **Warm is an accent, small and earned:** one lamp, one coat, the payoff. Never the whole frame, never an orange dusk or a golden field as the film's look. Light may change through the story inside the cold family (steel dawn, clear noon, blue evening, moon).
+- **Skin stays light and natural (E3):** do not paint faces blue.
+- **The kit itself leans orange:** cream key on people, orange edge light, brown ground bounce. Change them for the film at the top of its `scene.js`, never in `kit/`: `LIT.card.rim`, `LIT.card.cream`, `LIT.interiorCard.key`, `LIT.daylight.hemiGround`, the `sun` colour of `addDaylight`, and `LIT.grades.<grade>.mul` (night uses 0.95, 0.98, 1.06). Starting points, to be judged by eye and by the meter.
+- **Measure:** `/home/user/venv/bin/python inspector/cool.py <film, picture or folder>`: balance at most 0, orange-brown at most 30%, blue at least as much as orange-brown. The limits are ours until the user judges the first films.
+- **Thumbnail:** every film delivers `thumbnail.png`, a full-size frame of the film itself that is clearly cold, with one big readable subject, and `publish.md` names its second (a Short's cover is picked from its frames).
+
+## E9. Never offer or make an idea twice (user, 27 Dec 2026)
+"A few of the ideas we have already made the videos on them. Please don't repeat these mistakes. Our past video won't come in any new chat." (The duck vineyard was offered again a day after it was made: it lay on another branch.)
+- Before offering any idea: `bash tools/made.sh` lists every video on every branch and every topic given to a maker. `main` alone is not enough. "Other ideas" lists in old sources go stale: check them against it too.

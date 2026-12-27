@@ -1,0 +1,84 @@
+{
+ "batch": "english-1",
+ "channel": "english",
+ "parent": "session_012R7ivEjmQfYmTSaVuVCNoU",
+ "parent_branch": "claude/compassionate-shannon-b4g8kg",
+ "made": "2026-12-27 06:42 UTC",
+ "videos": [
+  {
+   "slug": "stolen-sun",
+   "title": "The Town That Stole the Sun",
+   "idea": "Rjukan, Norway, lies so deep between mountains that it gets no direct sun for months in winter. An artist wants giant mirrors on the mountain to throw sunlight into the town square. Locals call it madness and a waste of money. In October 2013 three mirrors turn, and a patch of sunlight lands on the square; people come out in sunglasses with beach chairs.",
+   "notes": "User, 27 Dec 2026: \"make the ambience of the videos towards the cold colors, not towards the warm colors ... When our thumbnail is warm, the video is getting less views\" (rule E8, checks EN-B4, EN-B5, EN-P5, EN-F3). \"A few of the ideas we have already made ... please don't repeat these mistakes\" (E9): before writing, read the \"already used\" list in inspector/english.md; no place, person or gag from it. Four sister films are being made at the same time (a Norwegian town with sun mirrors; an island of penguins guarded by a dog; a ski town that keeps snow under sawdust; a Chicago street lifted in 1860; mushrooms and lightning in Japan): do not use their places or jokes. The facts below come from search summaries only: open and read the pages before a line is called true. Real mockers with sourced words (Pop Sci: \"They thought it was actually madness\"; HuffPost: petitions and a Facebook campaign). Check: months without sun, three mirrors of 17 square metres each, a patch of about 600 square metres, 80 to 90% of sunlight's strength, cost (figures differ: about 5 million kroner; 615,000 euro, 80% from sponsors), Sam Eyde's 1913 idea, the cable car built earlier to reach the sun. The artist is a real named person: no invented words in his mouth (S6), use a role. Colour: blue valley, snow, frost; the one warm thing in the film is the patch of sunlight, clean pale gold and small in the frame, so the picture stays cold. Do not open in the gold. Hidden trap: the sun patch and mirror beam must follow real geometry and never show before the word.",
+   "sources": [
+    "Pop Sci: https://www.popsci.com/technology/rjukan-norway-mirrors",
+    "Phys.org / AFP: https://phys.org/news302109881.html",
+    "NPR: https://www.npr.org/2013/11/03/242789411/as-mirrors-beam-light-to-town-norwegians-share-patch-of-sun",
+    "HuffPost / Conde Nast Traveler: https://www.huffingtonpost.com/conde-nast-traveler/how-this-gloomy-norwegian_b_4896570.html",
+    "Visit Norway: https://www.visitnorway.com/listings/the-giant-sun-mirrors-in-rjukan/3632/"
+   ],
+   "branch": "inspector/english-1/stolen-sun",
+   "session": null
+  },
+  {
+   "slug": "penguin-guard",
+   "title": "Why Penguins Hired a Chicken Farmer's Dog",
+   "idea": "Middle Island off Warrnambool, Australia: at low tide foxes walk across and eat the little penguins until about ten or fewer are left. A chicken farmer whose big white Maremma dogs guard his hens says: send a dog. Dogs are banned on the island and the council hesitates, then tries it in 2006. The dog keeps the foxes away and the colony slowly recovers.",
+   "notes": "User, 27 Dec 2026: \"make the ambience of the videos towards the cold colors, not towards the warm colors ... When our thumbnail is warm, the video is getting less views\" (rule E8, checks EN-B4, EN-B5, EN-P5, EN-F3). \"A few of the ideas we have already made ... please don't repeat these mistakes\" (E9): before writing, read the \"already used\" list in inspector/english.md; no place, person or gag from it. Four sister films are being made at the same time (a Norwegian town with sun mirrors; an island of penguins guarded by a dog; a ski town that keeps snow under sawdust; a Chicago street lifted in 1860; mushrooms and lightning in Japan): do not use their places or jokes. The facts below come from search summaries only: open and read the pages before a line is called true. Numbers differ (from about 600 to 800 birds around 2000 down to 4, under 10, or ten breeding pairs by 2005): use only wording two sources support. The first dog stayed only about two weeks; the lasting project came after. Credit for the idea differs (Swampy Marsh, or Dave Williams who worked for him): use the role \"a chicken farmer\". A 2017 setback (about 140 penguins killed while dogs were away) is true; the script must not claim the danger is over. No source found for people laughing: the mocker is staged and named as invented in the description. There is a 2015 feature film, Oddball: copy nothing from it. Kills are never shown. P8: penguins, dog and fox need real anatomy, fur and feet. Chickens with glasses is another film in work elsewhere: no glasses, keep the hens short. Colour: cold southern sea, blue dusk when little penguins come ashore, moonlight, teal water, grey-green tussock; the white dog glows against it.",
+   "sources": [
+    "Wikipedia: https://en.wikipedia.org/wiki/Middle_Island_(Warrnambool)",
+    "Official project page: https://www.warrnamboolpenguins.com.au/maremma-dogs",
+    "Victorian Landcare Magazine 2026: https://landcarevic.org.au/landcare-magazine/landcare-magazine-winter-2026/big-lessons-from-little-penguins-on-middle-island/",
+    "Now I Know: https://nowiknow.com/?p=11578",
+    "Australian Geographic: https://www.australiangeographic.com.au/?p=14837",
+    "NPR transcript: https://www.npr.org/transcripts/8939269"
+   ],
+   "branch": "inspector/english-1/penguin-guard",
+   "session": null
+  },
+  {
+   "slug": "sawdust-snow",
+   "title": "Why Ski Towns Bury Their Snow in Sawdust",
+   "idea": "In spring a ski town piles up a small mountain of snow, buries it under about 40 cm of sawdust and leaves it in the summer sun. Everyone thinks it will be a puddle. In autumn they peel the sawdust off and most of it is still there, ready for the first ski track. A measured test at Davos kept 74% of the volume.",
+   "notes": "User, 27 Dec 2026: \"make the ambience of the videos towards the cold colors, not towards the warm colors ... When our thumbnail is warm, the video is getting less views\" (rule E8, checks EN-B4, EN-B5, EN-P5, EN-F3). \"A few of the ideas we have already made ... please don't repeat these mistakes\" (E9): before writing, read the \"already used\" list in inspector/english.md; no place, person or gag from it. Four sister films are being made at the same time (a Norwegian town with sun mirrors; an island of penguins guarded by a dog; a ski town that keeps snow under sawdust; a Chicago street lifted in 1860; mushrooms and lightning in Japan): do not use their places or jokes. The facts below come from search summaries only: open and read the pages before a line is called true. Check in the study: Davos 74% and Martell 63% of volume (83% and 72% of mass) in 2015; sawdust did better than fleece in an earlier Davos half-and-half trial, which is a ready-made contest of both sides tested; why it works (insulation, and damp sawdust cooling by evaporation) only as far as the study says it. Avalanche cannon (in work elsewhere) is also a ski town: no cannons, no avalanches, no ski-lift opening; make this a high green summer valley with one strange pale hill in it. Storyboard risk: sawdust is orange-brown, and most of the story is summer. Keep the wood pale and greyish, the land cool green under a clear high-altitude blue, long blue shadows, and get to the snow early and often; if cool.py is close, move time to dawn or evening blue. Frozen fruit is the pace reference, not the joke: this is the reverse picture (keeping cold in the heat), do not reuse ice as a blanket.",
+   "sources": [
+    "The study (The Cryosphere 12, 385, 2018): https://tc.copernicus.org/articles/12/385/2018/",
+    "SLF institute: https://www.slf.ch/en/snow/snow-sports/schnee-und-ressourcenmanagement/snowfarming-preserving-snow-over-the-summer/",
+    "Swissinfo: https://www.swissinfo.ch/eng/sawdust-slows-rate-of-melting-snow/39224",
+    "Swissinfo, resorts: https://www.swissinfo.ch/eng/business/white-gold-_swiss-ski-resorts-turn-to-snow-farming/44639052"
+   ],
+   "branch": "inspector/english-1/sawdust-snow",
+   "session": null
+  },
+  {
+   "slug": "rising-street",
+   "title": "The Street That Rose While Everyone Shopped",
+   "idea": "Chicago sits in mud and cannot drain. In 1860 engineers put about 6,000 jackscrews under half a block of brick shops on Lake Street, and 600 men turn them together, a little at a time. Over about five days some 320 feet of masonry rises 4 feet 8 inches, and (to be confirmed) business inside goes on.",
+   "notes": "User, 27 Dec 2026: \"make the ambience of the videos towards the cold colors, not towards the warm colors ... When our thumbnail is warm, the video is getting less views\" (rule E8, checks EN-B4, EN-B5, EN-P5, EN-F3). \"A few of the ideas we have already made ... please don't repeat these mistakes\" (E9): before writing, read the \"already used\" list in inspector/english.md; no place, person or gag from it. Four sister films are being made at the same time (a Norwegian town with sun mirrors; an island of penguins guarded by a dog; a ski town that keeps snow under sawdust; a Chicago street lifted in 1860; mushrooms and lightning in Japan): do not use their places or jokes. The facts below come from search summaries only: open and read the pages before a line is called true. The title promises that people kept shopping: confirm it with two sources for THIS block; if only the hotel (Tremont House, 1861) or other buildings are sourced for it, change the title and the lines and say so in the \"script ready\" message. Figures: 600 men and 6,000 jacks, four or five days, 35,000 tons is an estimate. Biggest risk is repeating Turning office (1930 office turned with everyone inside; coffee mug gag; rollers; one street corner): this must look and feel different. 1860: gaslight, mud, planks, horses, crinolines, top hats; the drama is hundreds of men turning screws on one signal and a street going up out of the mud. No drink that stays still, no mug, no office staff at windows as the running gag. Real horses (P8). Colour: a cold wet spring after rain, slate sky, blue mud with sky reflections, wet cobalt and grey-green shop fronts; brick painted cool and desaturated, not orange; lamps small.",
+   "sources": [
+    "Wikipedia: https://en.wikipedia.org/wiki/Raising_of_Chicago",
+    "WBEZ: https://www.wbez.org/shows/wbez-news/raising-chicago/aae67013-459b-424d-850e-8d9cb6dcadbf",
+    "Encyclopedia of Chicago: https://encyclopedia.chicagohistory.org/pages/3292.html",
+    "Chicago Magazine: https://chicagomag.com/?p=9367",
+    "Gizmodo: https://gizmodo.com/chicago-was-raised-more-than-4-feet-in-the-1800s-to-bui-1646409024",
+    "WTTW on the Tremont House: https://interactive.wttw.com/node/1011"
+   ],
+   "branch": "inspector/english-1/rising-street",
+   "session": null
+  },
+  {
+   "slug": "lightning-mushrooms",
+   "title": "Why Scientists Zap Mushrooms With Lightning",
+   "idea": "Japanese farmers have long said that lightning brings mushrooms. It sounds like a fairy tale, until scientists at Iwate University build a machine that fires artificial lightning at mushroom logs. The best shiitake logs give about twice as many mushrooms.",
+   "notes": "User, 27 Dec 2026: \"make the ambience of the videos towards the cold colors, not towards the warm colors ... When our thumbnail is warm, the video is getting less views\" (rule E8, checks EN-B4, EN-B5, EN-P5, EN-F3). \"A few of the ideas we have already made ... please don't repeat these mistakes\" (E9): before writing, read the \"already used\" list in inspector/english.md; no place, person or gag from it. Four sister films are being made at the same time (a Norwegian town with sun mirrors; an island of penguins guarded by a dog; a ski town that keeps snow under sawdust; a Chicago street lifted in 1860; mushrooms and lightning in Japan): do not use their places or jokes. The facts below come from search summaries only: open and read the pages before a line is called true. Check: 50,000 to 100,000 volts for about one ten-millionth of a second; four-year study; eight of ten species reacted; shiitake about doubled and nameko up 80% under the best conditions, so say \"up to\" or \"about twice\" only where the sources do; a later test found that a strike some metres away also helped. WHY it works is not settled: say \"nobody is quite sure\" rather than a cause. The professor is a real named person: use a role, invent no words for him (S6). Respect: the old farmer who believes the saying is the wise one, and the mocker is a modern neighbour. Do not suggest that viewers try it. Colour is the gift here: night storm, violet and electric blue, wet cedar forest, teal moss, glowing white mushroom caps; logs dark and cool, never orange. No strobing: a few big flashes, each with an afterglow. Hero sounds: thunder and the crack of the machine (F4). The user's Storm fall film was inside a thundercloud: here we stay on the forest floor.",
+   "sources": [
+    "National Geographic: https://www.nationalgeographic.com/science/article/100409-lightning-mushrooms-japan-harvest",
+    "Phys.org: https://phys.org/news/2010-04-lightning-mushrooms.html",
+    "Physics World: https://physicsworld.com/a/artificial-lightning-strikes-encourage-growth-of-shiitake-mushrooms/",
+    "Paper (Microorganisms 2014): https://mdpi.com/2076-2607/2/1/58"
+   ],
+   "branch": "inspector/english-1/lightning-mushrooms",
+   "session": null
+  }
+ ]
+}
