@@ -84,6 +84,7 @@ function build(shot) {
     if (T < 33.34) tif.position.set(...TIFF); else if (T < MAT && zh) tif.position.copy(zh).add(V(0, -0.256, 0)); else tif.position.set(1.12, 0, -3.1);
     // ---------------- morning tea
     const q3 = T > 51.2; tray.visible = ty.visible = tn.visible = t3.visible = k2.visible = q3; if (q3) { const q = TRAYP(T), up = sm(53.9, 54.4, T); tray.position.copy(q); k2.position.set(q.x + 0.04, q.y + 0.006, q.z - 0.1); k2.rotation.y = -0.6; tn.position.set(q.x + 0.125, q.y + 0.006, q.z + 0.03); ty.position.set(q.x - 0.125, q.y + 0.006, q.z - 0.045); if (T < 53.88) { t3.position.set(q.x + 0.12, q.y + 0.094, q.z - 0.06); t3.rotation.set(Math.PI, 0, 0); } else { const c = cup3At(T); t3.position.copy(c); t3.position.y += 0.088 * (1 - up); t3.rotation.set(Math.PI * (1 - up), 0, 0); } }
+    if (T > 51 !== w.softFace) { w.softFace = T > 51; all.you.card.group.traverse((o) => { if (o.isMesh) { o.userData.rs ??= o.receiveShadow; o.receiveShadow = o.userData.rs && !w.softFace; } }); }          // no hard shadow edge across your face in the morning
     la.visible = T >= MAT; tr.userData.step(T, all.you.card.pivot.localToWorld(V(0.02, 0.885, 0.225)));
     for (const o of [...haze, drips, sl2]) o.userData.step(T, w);
   });

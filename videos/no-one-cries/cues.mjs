@@ -10,7 +10,7 @@ const bed = (n, a, b, g, o = {}) => F(n, a, g, { dur: +(b - a).toFixed(3), fade_
 // ================================================================ music: one score from the first frame to the last
 F('score', 0, -10.2, { duck: 0.52, fade_in: 0.001, fade_out: 0.001 });
 // ================================================================ the prayer meeting: nobody makes a sound
-bed('wind', 0, 11.2, -20, { fade_in: 0.001, fade_out: 0.8 }); bed('murmur', 1.9, 7.2, -22, { fade_in: 0.3, fade_out: 0.2, duck: 0.6 }); F('crows', 3.0, -25, { duck: 0.6, pan: 0.5 }); F('rustle', 0.35, -19, { duck: 0.5 }); F('cloth', EV.garland - 0.05, -18, { duck: 0.45, pan: 0.2 }); F('bell', 0.02, -19, { duck: 0.55, fade_in: 0.002 });
+bed('wind', 0, 11.2, -17, { fade_in: 0.001, fade_out: 0.8 }); bed('murmur', 1.9, 7.2, -22, { fade_in: 0.3, fade_out: 0.2, duck: 0.6 }); F('crows', 3.0, -25, { duck: 0.6, pan: 0.5 }); F('rustle', 0.35, -19, { duck: 0.5 }); F('cloth', EV.garland - 0.05, -18, { duck: 0.45, pan: 0.2 }); F('bell', 0.02, -19, { duck: 0.55, fade_in: 0.002 });
 F('hit_low', 2.42, -13, { dur: 2.2, fade_out: 1.4, duck: 0.6 }); F('sniff', 4.5, -19, { duck: 0.5 }); F('bangle0', 4.95, -21, { duck: 0.5, pan: 0.5 }); F('gasp0', 5.95, -20, { duck: 0.55 });
 F('whimper', 6.45, -13, { duck: 0.5 }); F('sob', EV.sob - 0.05, -8.5, { dur: EV.hush - EV.sob + 0.08, fade_in: 0.02, fade_out: 0.04, duck: 0.55 });
 F('riser', EV.turnAll - 1.1, -15, { dur: 1.12, from: len('riser') - 1.12, fade_in: 0.4, fade_out: 0.02, duck: 0.55 }); F('hit', EV.turnAll - 0.03, -8, { duck: 0.6 }); F('stab', EV.turnAll - 0.02, -13, { duck: 0.65 }); F('gasp_all', EV.turnAll + 0.05, -10, { duck: 0.55 }); F('rustle2', EV.turnAll, -13, { duck: 0.45 });

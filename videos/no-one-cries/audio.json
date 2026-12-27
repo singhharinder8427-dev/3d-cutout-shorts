@@ -1,6 +1,6 @@
 {"tail":-0.05,"lufs":-14,"limit":0.8,"voice_margin":9.5,"max_density":320,"sfx":[
 {"file":"out/sfx/score.wav","t":0,"gain_db":-10.2,"duck":0.52,"fade_in":0.001,"fade_out":0.001},
-{"file":"out/sfx/wind.wav","t":0,"gain_db":-20,"dur":11.2,"fade_in":0.001,"fade_out":0.8,"duck":0.5},
+{"file":"out/sfx/wind.wav","t":0,"gain_db":-17,"dur":11.2,"fade_in":0.001,"fade_out":0.8,"duck":0.5},
 {"file":"out/sfx/murmur.wav","t":1.9,"gain_db":-22,"dur":5.3,"fade_in":0.3,"fade_out":0.2,"duck":0.6},
 {"file":"out/sfx/crows.wav","t":3,"gain_db":-25,"duck":0.6,"pan":0.5},
 {"file":"out/sfx/rustle.wav","t":0.35,"gain_db":-19,"duck":0.5},
