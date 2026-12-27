@@ -24,9 +24,14 @@
    "2026-12-27 07:31 UTC",
    "stuck",
    "plan gate: three rounds. Last serious fault (digger over the stream, 45.2 s) repaired in storyboard v4 but not judged yet: needs a fourth plan inspection"
+  ],
+  [
+   "2026-12-27 07:45 UTC",
+   "build",
+   "plan gate open in round 4"
   ]
  ],
- "stage": "stuck",
- "note": "plan gate: three rounds. Last serious fault (digger over the stream, 45.2 s) repaired in storyboard v4 but not judged yet: needs a fourth plan inspection",
- "time": "2026-12-27 07:31 UTC"
+ "stage": "build",
+ "note": "plan gate open in round 4",
+ "time": "2026-12-27 07:45 UTC"
 }

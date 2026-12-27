@@ -29,6 +29,7 @@ const weave = (ctx, x0, y0, w, h, col, n = 500, seed = 1) => { for (let i = 0; i
 
 
 
+const flat = (card, key, x0, y0, w, h, draw, z = ZF) => { const g = new THREE.Group(), m = piece(card, x0, y0, w, h, z); m.userData.set(maps(key, x0, y0, w, h, draw)); g.add(m); card.pivot.add(g); return g; };
 /** Ice-blue fluffy earmuffs on a white band, and a few freckles. */
 export function earmuffs(card) {
   return flat(card, 'ss-muffs', CX - R * 1.62, CY - R * 1.42, R * 3.24, R * 2.3, (c) => { c.beginPath(); c.arc(CX, CY - R * 0.02, R * 1.13, Math.PI * 1.04, Math.PI * 1.96); ink(c, 34); c.beginPath(); c.arc(CX, CY - R * 0.02, R * 1.13, Math.PI * 1.04, Math.PI * 1.96); ink(c, 20, '#f4f9ff');

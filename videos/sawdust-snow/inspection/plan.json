@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 3,
- "passed": false,
- "time": "2026-12-27 07:29 UTC",
+ "round": 4,
+ "passed": true,
+ "time": "2026-12-27 07:43 UTC",
  "subject": "storyboard.md",
- "subject_sha": "72dbd5d699b9ddcd79f2d5a613c4ffab62164184f0d86bc18fa97aa9cb399719",
- "sources": "e8fe5845cce803f0cfc566c91881052604d8e8477daebe0568209ce237d2e953",
+ "subject_sha": "e403448bb70ce5cee0373474f1efe9b120962e689c3c5f412cfae92593708ea5",
+ "sources": "07c1e2e63b02e22a629fde5753de117fa190f92adc5ef7fb3acbb9d2658a24b7",
  "items": {
   "T1": [
    "pass",
@@ -41,7 +41,7 @@
   ],
   "B4": [
    "pass",
-   "Projected her storm place myself: 35.4-37.4 s at 37-76% of the width and 40-55% of the height, beside the hole, above the captions. Driver, cloth helpers and both groups of villagers in beat 10 now have a feeling and a job."
+   "57.5-58.0 s: her hug place is at 19-65% of the width, his at 36-81%, heads at 53-59% of the height, wall behind them. His run (2.6 m in 0.8 s) passes behind the board while it fills the frame. The hug is now really seen on 'of its snow'."
   ],
   "B5": [
    "pass",
@@ -65,15 +65,15 @@
   ],
   "B10": [
    "pass",
-   "Ran route_check.mjs again: no problems found, loop gap 0.000, 37 moves a minute, 3.0 m/s. Boss laughing 35-79% of the width; poster moved to (6.4, 1.3), out of the frame from 46.2 to 50 s; keeper at the blower no longer brushed. One test point is wrong (bucket), see B11."
+   "Ran route_check.mjs on v4: no problems found, loop gap 0.000, hardest jolt 73, fastest turn 96 deg/s, travel 3.0 m/s, 35.5 moves a minute. The new landings at 57.4-58.0 s cause no jolt."
   ],
   "B11": [
-   "fail",
-   "45.12-45.36 s: bite (15-18% x, 51% y, on the wood, nothing in front of it), driver (36-39%) and cloth corner (92-95%) now share the picture. But the digger that makes this possible stands half over the stream."
+   "pass",
+   "45.12-45.36 s, projected again: digger tracks x -3.36 to -1.64, water starts at about -1.31 to -0.85, wood under 0.02 m at its front, so it stands on dry ground (11-38% of the width). Bite 12-15%, driver 25-27%, cloth corner 92-95%, coach 61-62%: all in one picture on 'same second'."
   ],
   "B12": [
    "pass",
-   "Skis: racer 3 takes them at 41-42 s, their spot is behind the lens then and outside the frame at 43-50 s. Cup: spot leaves the frame at about 34.6 s, storm place enters at 35.2 s, jacket and climb happen between. Both rows are complete."
+   "Digger, pen and board rows follow the repair: pen dropped at 56.5 s out of the picture, digger on the stream side, then west. One detail of the scanner row no longer fits its new place (small, below)."
   ],
   "EN-T1": [
    "pass",
@@ -102,22 +102,21 @@
  },
  "faults": [
   {
-   "id": "B11",
-   "at": 45.2,
-   "what": "New with the repair: the digger stands half over the water in the key picture. DIG0 = (-1.72, -3.9), but the stream's west bank is at x = -1.32 there, so there is only 0.4 m of ground east of its middle. With the 1.3 m half length used in the route check, 0.9 m of it hangs over the stream (the bank is at 40% of the width, the digger reaches 52-54%); even 0.8 m half length hangs 0.4 m over. Dry ground at z = -3.9 is only 1.94 m wide (wood starts at -3.27). The still at 45.20 s shows open water exactly there. Fix: a small digger (tracks up to 1.7 m) at about x = -2.2, or a normal one at about (-2.45, -3.2) (2.2 m long: 9-41% of the width, driver 25-27%) with a longer arm. Put its size in the plan and test its tracks against stream and wood in the route check.",
-   "weight": "serious"
-  },
-  {
-   "id": "B4",
-   "at": 57.7,
-   "what": "The scientists' hug is still half outside the picture. She is inside only from about 57.4 to 58.0 s (12% to 99%), he is at 146-203% all that time, so 'both of them in front of the wall' is not true. On '74%' she is at -25% and he at 130%, although the text shows both reacting beside the board. Let him run to her while the lens is on the number, so the hug is at her place by 57.5 s, or move both; test both heads.",
+   "id": "B12",
+   "at": 53.6,
+   "what": "The scanner was moved to x -6.35 but the woman still stands at -4.72, 1.6 m away, while the props table says her hand is on it. Let her stand at it, or write that it scans by itself.",
    "weight": "small"
   },
   {
-   "at": 47.8,
-   "what": "The ski boss goes from (4.75, -2.15) to his knees at (7.85, -4.95) between 47.4 and about 48.5 s: 4.2 m in 0.9 s of running, with a slip and the kneeling. That is a sprint of nearly 5 m/s in mud and can look like gliding. Start him closer or let him slide in on his knees.",
+   "at": 47.5,
+   "what": "The ski boss's sprint is solved (3.2 m at about 3.1 m/s, then a slide, in the frame all the time), but the text says 2.9 m and a 0.6 m slide while map.js gives 3.2 m and 1.0 m. Build from map.js and correct the text.",
+   "weight": "small"
+  },
+  {
+   "at": 45.2,
+   "what": "The bite lies behind the digger's front end as the lens sees it: the line of sight passes only about 0.7 m west of its middle, 0.85 m up. A wide cab or thick arm would hide the bucket. Keep the upper body under 1.3 m wide, tracks under 0.6 m high, and look at a still at 45.24 s first.",
    "weight": "small"
   }
  ],
- "summary": "The sent-back fault is repaired as far as framing goes: bite, driver and cloth are together on 'same second', the wide picture is now described honestly, and skis and cup have a full history. But the digger's new place hangs half over the stream in exactly that picture, so it goes back for this one placement; the scientists' hug is still mostly out of frame (small). Checked by projecting the places through the camera; sound was not judged again."
+ "summary": "Repair check, round four: the digger now stands on dry ground with bite, driver, coach and cloth in one picture, the scientists' hug is in the frame, and the boss's run is believable. Judged by projecting the places through the camera and rerunning the route check, since nobody and no digger is built yet; three small notes for the build; sound was not judged again."
 }
