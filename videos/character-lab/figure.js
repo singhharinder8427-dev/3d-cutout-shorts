@@ -164,7 +164,7 @@ export function draw(ctx, F) {
   if (F.behind) F.behind(ctx, tools);
   hairBack(); leg(0); leg(1); torso();
   const [aL, aR] = F.arms, A = { L: mir(ARM[aL]), R: ARM[aR] }; arm('L', A.L); arm('R', A.R); if (F.propUnder) F.propUnder(ctx, tools);
-  piece(head, F.skin, { box: HB, gloss: 0.8, w: Y.ink + 1, dark: 0.35, pat: () => { if (F.expr) ctx.drawImage(kitFace(), 0, 0, CARD_W, CARD_H); }, over: () => { const g = ctx.createRadialGradient(CX - R * 0.2, CY - R * 0.25, R * 0.5, CX, CY, R * 1.05); g.addColorStop(0, 'rgba(120,70,110,0)'); g.addColorStop(1, `rgba(130,80,130,${0.15 * Y.shade})`); ctx.fillStyle = g; ctx.fillRect(...HB); } });
+  piece(head, F.skin, { box: HB, gloss: 0.8, w: Y.ink + 1, dark: 0.35, pat: () => { if (F.expr) ctx.drawImage(kitFace(), 0, 0, CARD_W, CARD_H); }, over: () => { const g = ctx.createRadialGradient(CX - R * 0.2, CY - R * 0.25, R * 0.5, CX, CY, R * 1.05); g.addColorStop(0, 'rgba(120,70,110,0)'); g.addColorStop(1, `rgba(90,95,150,${0.16 * Y.shade})`); ctx.fillStyle = g; ctx.fillRect(...HB); } });
   face(); hairFront(); if (F.hat) F.hat(ctx, tools); if (F.prop) F.prop(ctx, tools); hand('L', F.handL); hand('R', F.handR); ctx.restore();
   return Y;
 }
