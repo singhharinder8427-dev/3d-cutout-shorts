@@ -3,19 +3,19 @@
 import { Card, drawCard, CARD_H, CARD_W, GEO, LIT, PX_M } from 'cutout';
 import * as THREE from 'three';
 import { normalFromAlpha } from './normals.js';
-const { R, CX, CY, BODY_TOP: T0, BODY_BOT: B0, FOOT_Y: FY } = GEO, S = 2, WX = 760, OX = (WX - CARD_W) / 2, TAU = Math.PI * 2, INK = '#1d161c';
+const { R, CX, CY, BODY_TOP: T0, BODY_BOT: B0, FOOT_Y: FY } = GEO, S = 2, WX = 760, OX = (WX - CARD_W) / 2, TAU = Math.PI * 2, INK = '#62545a';
 const lerp = (a, b, k) => a + (b - a) * k, P = (d) => new Path2D(d), rnd = (i, j = 1) => { const s = Math.sin(i * 127.1 + j * 311.7) * 43758.5453; return s - Math.floor(s); };
 const hex = (c) => new THREE.Color(c).convertLinearToSRGB(), css = (c, a = 1) => `rgba(${Math.round(c.r * 255)},${Math.round(c.g * 255)},${Math.round(c.b * 255)},${a})`;
 const tone = (c, k) => { const q = hex(c), t = k > 0 ? new THREE.Color(1, 0.98, 0.94) : new THREE.Color(0.1, 0.06, 0.16); return css(q.lerp(t, Math.abs(k))); };
 /** The looks to choose from. ink = inner line, outer = the contour round the whole figure, shine = gloss, leg/boot = size, arm = line | sleeve. */
 export const STYLES = {
-  glossy: { ink: 6, outer: 5.5, shine: 1, shade: 1, leg: 1, boot: 1, arm: 'line', limb: 17, folds: 1, tex: 0 },
+  glossy: { ink: 4.4, outer: 8.5, shine: 1, shade: 1, leg: 1, boot: 1, arm: 'line', limb: 17, folds: 1, tex: 0 },
   clean: { ink: 4, outer: 1.8, shine: 0.12, shade: 0.4, leg: 0.66, boot: 0.84, arm: 'line', limb: 10, folds: 0.6, tex: 0 },
   chunky: { ink: 8, outer: 9, shine: 1.25, shade: 1, leg: 1.42, boot: 1.36, arm: 'sleeve', limb: 42, folds: 1, tex: 0 },
   storybook: { ink: 4.6, outer: 3.4, shine: 0.3, shade: 1.15, leg: 1.04, boot: 1, arm: 'sleeve', limb: 28, folds: 1, tex: 1, inkCol: '#4a3026' },
 };
 export function draw(ctx, F) {
-  const Y = STYLES[F.style || 'glossy'], ink = Y.inkCol || INK, line = (p, w = Y.ink, c = ink) => { ctx.lineWidth = w; ctx.strokeStyle = c; ctx.lineCap = ctx.lineJoin = 'round'; ctx.stroke(p); };
+  const Y = STYLES[F.style || 'glossy'], ink = Y.inkCol || INK, SIDE = (F.turn ?? 0.3) < 0 ? -1 : 1, NX = 0.8 * SIDE, NY = 0.6, line = (p, w = Y.ink, c = ink) => { ctx.lineWidth = w; ctx.strokeStyle = c; ctx.lineCap = ctx.lineJoin = 'round'; ctx.stroke(p); if (w < 9 && w > 2.5) for (const k of [0.5, 1]) { ctx.save(); ctx.translate(NX * w * 0.62 * k, NY * w * 0.62 * k); ctx.lineWidth = w * (1 - 0.25 * k); ctx.stroke(p); ctx.restore(); } };
   const inside = (p, fn) => { ctx.save(); ctx.clip(p); fn(); ctx.restore(); }, curve = (pts, w, c) => { const p = P(); p.moveTo(...pts[0]); if (pts.length === 3) p.quadraticCurveTo(...pts[1], ...pts[2]); else for (const q of pts.slice(1)) p.lineTo(...q); line(p, w, c); };
   /** One piece of cloth, leather or skin: its colour, a soft light from the upper left, a cool shade lower right, a gloss streak, its pattern, then its line. */
   function piece(p, col, { box, gloss = 1, pat, w = Y.ink, over, dark = 1 } = {}) {
@@ -111,7 +111,7 @@ export function draw(ctx, F) {
   function arm(side, [sh, el, h]) {
     const A = [CX + sh[0], T0 + sh[1]], E = [CX + el[0], T0 + el[1]], H = [CX + h[0], T0 + h[1]]; hands[side] = H; const p = P(); p.moveTo(...A); p.quadraticCurveTo(2 * E[0] - (A[0] + H[0]) / 2, 2 * E[1] - (A[1] + H[1]) / 2, ...H); const at = (t) => { const u = 1 - t, q = [2 * E[0] - (A[0] + H[0]) / 2, 2 * E[1] - (A[1] + H[1]) / 2]; return [u * u * A[0] + 2 * u * t * q[0] + t * t * H[0], u * u * A[1] + 2 * u * t * q[1] + t * t * H[1]]; };
     const sl = F.sleeve || U.color;
-    if (Y.arm === 'line') { line(p, Y.limb, ink); if (Y.shine > 0.5) { ctx.globalAlpha = 0.22; line(p, 3, '#ffffff'); ctx.globalAlpha = 1; }
+    if (Y.arm === 'line') { ctx.fillStyle = ink; for (let j = 0; j <= 90; j++) { const t = j / 90, [x, y] = at(t), q = Y.limb * 0.5 * (1.16 - 0.52 * t + 0.16 * Math.sin(t * 7 + (side === 'L' ? 0.6 : 2.4))); ctx.beginPath(); ctx.ellipse(x, y, q * 1.05, q * 0.95, 0, 0, TAU); ctx.fill(); } if (Y.shine > 0.5) { ctx.globalAlpha = 0.16; line(p, 2.4, '#ffffff'); ctx.globalAlpha = 1; }
       if (F.sleeveTo) { const z = P(); z.moveTo(...A); const n = 12; for (let j = 1; j <= n; j++) z.lineTo(...at((F.sleeveTo * j) / n)); line(z, 40, ink); line(z, 40 - 2 * Y.ink, sl); if (F.sleevePlaid) { } const [x, y] = at(F.sleeveTo), [x0, y0] = at(F.sleeveTo - 0.06), l = Math.hypot(x - x0, y - y0), nx = -(y - y0) / l, ny = (x - x0) / l; curve([[x - nx * 19, y - ny * 19], [x + nx * 19, y + ny * 19]], 17, ink); curve([[x - nx * 17, y - ny * 17], [x + nx * 17, y + ny * 17]], 9, F.cuff || tone(sl, 0.25)); } }
     else { line(p, Y.limb + 2 * Y.ink, ink); line(p, Y.limb, sl); ctx.globalAlpha = 0.4 * Y.shine; ctx.save(); ctx.translate(-Y.limb * 0.2, -Y.limb * 0.12); line(p, Y.limb * 0.22, '#ffffff'); ctx.restore(); ctx.globalAlpha = 0.6; for (const t of [0.42, 0.56, 0.84]) { const [x, y] = at(t); curve([[x - Y.limb * 0.42, y - 3], [x - 2, y + 5]], 3.6, tone(sl, -0.45)); } ctx.globalAlpha = 1; const [x, y] = at(0.93), [x0, y0] = at(0.85), l = Math.hypot(x - x0, y - y0), nx = -(y - y0) / l, ny = (x - x0) / l, w = Y.limb * 0.55; curve([[x - nx * w, y - ny * w], [x + nx * w, y + ny * w]], 20, ink); curve([[x - nx * w, y - ny * w], [x + nx * w, y + ny * w]], 11, F.cuff || tone(sl, 0.25)); }
   }
@@ -137,7 +137,7 @@ export function draw(ctx, F) {
     if (H.type === 'swept') { const p = blob([[-1.0, 0.1], [-1.06, -0.4], [-0.86, -0.94], [-0.3, -1.26], [0.3, -1.34], [0.86, -1.12], [1.1, -0.6], [1.0, 0.1], [0.9, -0.24], [0.76, -0.54], [0.3, -0.56], [-0.2, -0.74], [-0.56, -0.6], [-0.84, -0.3]]); piece(p, H.color, { box: HB }); for (const [a, b, c, d, e, f] of [[-0.5, -0.66, -0.3, -1.04, 0.3, -1.2], [-0.16, -0.74, 0.1, -0.98, 0.7, -1.04], [0.3, -0.6, 0.6, -0.74, 0.96, -0.62], [-0.84, -0.4, -0.84, -0.7, -0.56, -1.0]]) strand([[a, b], [c, d], [e, f]]); hs([[-0.7, -0.92], [-0.4, -1.14], [0, -1.2]]); }
     if (H.type === 'sides') for (const s of [-1, 1]) { const p = blob([[s * 0.8, -0.5], [s * 1.02, -0.44], [s * 1.06, -0.06], [s * 1.0, 0.26], [s * 0.88, 0.1], [s * 0.84, -0.14]]); piece(p, H.color, { box: HB }); strand([[s * 0.96, -0.36], [s * 1.0, -0.1], [s * 0.96, 0.14]]); }
   }
-  function kitFace(skin = F.skin) { const c = document.createElement('canvas'); c.width = CARD_W * S; c.height = CARD_H * S; const k = c.getContext('2d'), base = CanvasRenderingContext2D.prototype.stroke; k.scale(S, S); k.stroke = function (...a) { this.lineWidth *= 1.28; base.apply(this, a); }; drawCard(k, { id: F.id, body: '#888', skin, turn: F.turn ?? 0.3 }, 'stand', F.expr, { noLegs: true, ...(F.marks || {}) }); return c; }
+  function kitFace(skin = F.skin) { const c = document.createElement('canvas'); c.width = CARD_W * S; c.height = CARD_H * S; const k = c.getContext('2d'), base = CanvasRenderingContext2D.prototype.stroke; k.scale(S, S); k.stroke = function (...a) { this.lineWidth *= 1.02; base.apply(this, a); }; drawCard(k, { id: F.id, body: '#888', skin, turn: F.turn ?? 0.3 }, 'stand', F.expr, { noLegs: true, ...(F.marks || {}) }); const o = document.createElement('canvas'); o.width = c.width; o.height = c.height; const q = o.getContext('2d'); q.drawImage(c, 0, 0); q.globalCompositeOperation = 'darken'; for (const m of [1.2, 2.4, 3.4]) q.drawImage(c, NX * m * S * 0.8, NY * m * S * 0.8); q.globalCompositeOperation = 'source-over'; const im = q.getImageData(0, 0, o.width, o.height), D = im.data, I = [1, 3, 5].map((n) => parseInt(ink.slice(n, n + 2), 16)); for (let i = 0; i < D.length; i += 4) { const m = Math.max(D[i], D[i + 1], D[i + 2]); if (m < 110 && D[i + 3]) { const e = 1 - m / 110; for (let j = 0; j < 3; j++) D[i + j] = Math.max(D[i + j], I[j] * e); } } q.putImageData(im, 0, 0); return o; }
   function face() {
     if (F.expr) { const e = { fx: CX + (F.turn ?? 0.3) * R * 0.12, eyy: CY - R * 0.02, my: CY + R * 0.46 }; if (F.beard) F.beard(ctx, { piece, line, blob, strand, hx, HB, tone, curve, P, CX, CY, R, ...e }); if (F.beard && F.mouthOver) { const c = kitFace(F.mouthOver); ctx.save(); const m = P(); m.ellipse(e.fx + 2, e.my + 5, R * 0.3, R * (F.mouthH || 0.24), 0, 0, TAU); ctx.clip(m); if (F.mouthOver) { ctx.drawImage(c, 0, 0, CARD_W, CARD_H); } ctx.restore(); } if (F.after) F.after(ctx, { piece, line, blob, hx, HB, tone, curve, P, R, CX, CY, gap: R * 0.33, inside, strand, ...e }); return; }
     const f = F.face, fx = CX + 0.05 * R, eyy = CY + R * 0.0, gap = R * 0.37;
@@ -164,13 +164,14 @@ export function draw(ctx, F) {
   if (F.behind) F.behind(ctx, tools);
   hairBack(); leg(0); leg(1); torso();
   const [aL, aR] = F.arms, A = { L: mir(ARM[aL]), R: ARM[aR] }; arm('L', A.L); arm('R', A.R); if (F.propUnder) F.propUnder(ctx, tools);
+  ctx.fillStyle = ink; for (const m of [4, 8, 12]) { ctx.save(); ctx.translate(NX * m, NY * m); ctx.fill(head); ctx.restore(); }
   piece(head, F.skin, { box: HB, gloss: 0.8, w: Y.ink + 1, dark: 0.35, pat: () => { if (F.expr) ctx.drawImage(kitFace(), 0, 0, CARD_W, CARD_H); }, over: () => { const g = ctx.createRadialGradient(CX - R * 0.2, CY - R * 0.25, R * 0.5, CX, CY, R * 1.05); g.addColorStop(0, 'rgba(120,70,110,0)'); g.addColorStop(1, `rgba(90,95,150,${0.16 * Y.shade})`); ctx.fillStyle = g; ctx.fillRect(...HB); } });
   face(); hairFront(); if (F.hat) F.hat(ctx, tools); if (F.prop) F.prop(ctx, tools); hand('L', F.handL); hand('R', F.handR); ctx.restore();
   return Y;
 }
 /** Draw a figure and put the heavy contour round it; returns the finished canvas. */
 export function paint(F) {
-  const mk = () => { const c = document.createElement('canvas'); c.width = WX * S; c.height = CARD_H * S; return c; }, a = mk(), x = a.getContext('2d'); x.scale(S, S); x.translate(OX, 0); const Y = draw(x, F), s = mk(), sx = s.getContext('2d'), r = Y.outer * S; for (let i = 0; i < 40; i++) { const t = (i / 40) * TAU, k = 1 + 0.35 * Math.max(0, Math.cos(t - Math.PI / 4)); sx.drawImage(a, Math.cos(t) * r * k, Math.sin(t) * r * k); } sx.globalCompositeOperation = 'source-in'; sx.fillStyle = Y.inkCol || INK; sx.fillRect(0, 0, s.width, s.height); sx.globalCompositeOperation = 'source-over'; sx.drawImage(a, 0, 0); return s;
+  const mk = () => { const c = document.createElement('canvas'); c.width = WX * S; c.height = CARD_H * S; return c; }, a = mk(), x = a.getContext('2d'); x.scale(S, S); x.translate(OX, 0); const Y = draw(x, F), s = mk(), sx = s.getContext('2d'), r = Y.outer * S, side = (F.turn ?? 0.3) < 0 ? Math.PI * 0.8 : Math.PI * 0.2; for (let i = 0; i < 64; i++) { const t = (i / 64) * TAU, c = 0.5 + 0.5 * Math.cos(t - side), k = 0.1 + 1.5 * c ** 1.9; for (const e of [0.5, 1]) sx.drawImage(a, Math.cos(t) * r * k * e, Math.sin(t) * r * k * e); } sx.globalCompositeOperation = 'source-in'; sx.fillStyle = Y.inkCol || INK; sx.fillRect(0, 0, s.width, s.height); sx.globalCompositeOperation = 'source-over'; sx.drawImage(a, 0, 0); return s;
 }
 const cache = new Map();
 function textures(F) {
