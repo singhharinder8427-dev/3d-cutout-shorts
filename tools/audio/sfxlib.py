@@ -311,7 +311,7 @@ def chuckle(p):
     return norm(out)
 def slurp(p):
     d = p.get('dur', 0.5); t = T(d); c = 900 + 1700 * t / d; x = noise(d); y = sum(np.where((t >= a) & (t < a + d / 6), band(x, 700 + 280 * i, 1300 + 380 * i), 0) for i, a in enumerate(np.arange(6) * d / 6)); return norm(y * (0.55 + 0.45 * np.sin(2 * np.pi * 27 * t)) * np.sin(np.pi * t / d) + 0 * c)
-WIDE = ('rain', 'thunder', 'rumble', 'ice_groan', 'turbine', 'cheer', 'jet', 'lava', 'fire', 'sea', 'wave', 'water_rush', 'wind', 'crowd', 'engine', 'rocks', 'timber', 'grind')   # mixed wide: a second take fills the sides
+WIDE = ('cannon', 'avalanche', 'blizzard', 'rain', 'thunder', 'rumble', 'ice_groan', 'turbine', 'cheer', 'jet', 'lava', 'fire', 'sea', 'wave', 'water_rush', 'wind', 'crowd', 'engine', 'rocks', 'timber', 'grind')   # mixed wide: a second take fills the sides
 
 def phone(p):
     """An old telephone bell: two gongs hit 22 times a second by one clapper."""
@@ -408,7 +408,41 @@ def glug(p):
     n = p.get('n', 4); gap = p.get('gap', 0.12); out = np.zeros(int(SR * (n * gap + 0.25)))
     for k in range(n): t = T(0.13); f = 210 + 40 * (k % 2) + 520 * (t / 0.13) ** 2; h = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.045) * np.minimum(1, t / 0.006) + 0.12 * band(noise(0.13), 400, 2500) * np.exp(-t / 0.05); i = int(k * gap * SR); out[i:i + len(h)] += h
     return norm(out)
+# ---- guns, avalanches, storms (28 Dec 2026, Avalanche cannon Short). Most of the energy sits above 180 Hz, so a phone plays it.
+def cannon(p):
+    """A howitzer in a valley: a hard crack, a full body, then the mountains answer. far 0..1 = heard through walls or from the town; echo = level of the answers."""
+    d = p.get('dur', 3.0); t = T(d); far = p.get('far', 0.0); ec = p.get('echo', 0.5)
+    crack = band(noise(d), 700, 7000) * np.exp(-t / 0.018); body = norm(band(noise(d), 160, 1100)) * np.exp(-t / 0.16) + 0.5 * norm(band(noise(d), 170, 520)) * np.exp(-t / 0.42)
+    low = np.sin(2 * np.pi * (52 * t + 3.2 * (1 - np.exp(-t / 0.05)))) * np.exp(-t / 0.28); shot = (1 - far) * 1.0 * norm(crack) + 1.2 * norm(body) + 0.38 * low
+    out = shot.copy(); soft = band(shot, 110, 900 - 350 * far)
+    for at, g in ((0.42, 0.55), (0.88, 0.4), (1.37, 0.27), (1.95, 0.16)):
+        i = int(at * SR)
+        if i < len(out): out[i:] += ec * g * soft[: len(out) - i]
+    if far: out = band(out, 70, 2600 - 1900 * far)
+    return norm(np.tanh(1.6 * norm(out))) * np.clip((d - t) / 0.5, 0, 1)
+def avalanche(p):
+    """Tons of snow: a roar with a torn edge, blocks knocking inside it, powder hiss on top. vol = [[s, 0..1]]."""
+    d = p.get('dur', 3.0); v = _keys(p, d); roar = norm(band(noise(d), 140, 780)) * wander(d, 9, 0.55, 1.0); deep = norm(band(noise(d), 40, 170)) * wander(d, 5, 0.5, 1.0)
+    hiss = norm(band(noise(d), 1500, 6000)) * wander(d, 6, 0.3, 1.0); lumps = norm(rocks({'dur': d, 'n': int(d * p.get('lumps', 16))}))
+    return norm((roar + 0.55 * deep + 0.3 * hiss + 0.55 * lumps) * v)
+def blizzard(p):
+    """Storm wind that howls round corners: broad gusts and two gliding whistles. vol = [[s, 0..1]]."""
+    d = p.get('dur', 5.0); t = T(d); v = _keys(p, d); g = wander(d, 1.6, 0.45, 1.0); x = norm(band(noise(d), 220, 1500)) * g
+    for f0, k, a in ((430, 0.9, 0.5), (690, 1.3, 0.32)):
+        f = f0 * (0.8 + 0.5 * wander(d, k, 0, 1)); ph = 2 * np.pi * np.cumsum(f) / SR; x = x + a * np.sin(ph + 1.6 * band(noise(d), 1, 25) / 0.03 * 0.02) * g ** 2 * wander(d, 7, 0.5, 1)
+    return norm((x + 0.22 * norm(band(noise(d), 2500, 8000)) * g) * v)
+def shellfly(p):
+    """A shell on its way: a falling whistle in rushing air. pitch = start, end = last pitch."""
+    d = p.get('dur', 0.8); t = T(d); f = sweep(p.get('pitch', 1500), p.get('end', 620), d); air = norm(band(noise(d), 500, 3500))
+    return norm((0.6 * f + 0.5 * air) * np.minimum(1, t / 0.12) * np.clip((d - t) / 0.06, 0, 1))
+def coins(p):
+    d = p.get('dur', 0.7); n = int(SR * (d + 0.25)); x = np.zeros(n)
+    for _ in range(int(d * p.get('rate', 22))):
+        i = int(_rng.random() * d * SR); g = T(0.16); f = 2600 + 2600 * _rng.random(); h = (np.sin(2 * np.pi * f * g) + 0.5 * np.sin(2 * np.pi * 1.52 * f * g)) * np.exp(-g / 0.03) * (0.4 + 0.6 * _rng.random()); j = min(n, i + len(h)); x[i:j] += h[: j - i]
+    return norm(x)
+
 SFX = {k: v for k, v in globals().items() if callable(v) and k in (
+    'cannon', 'avalanche', 'blizzard', 'shellfly', 'coins',
     'heli', 'rain', 'thunder', 'dogshake', 'beep', 'glug',
     'plastic', 'seal', 'hum', 'tube', 'fan', 'breath', 'dog',
     'sprinkler', 'siren', 'dialtone', 'phone', 'splash', 'water_rush', 'drip', 'squelch', 'whoosh', 'thud', 'impact', 'boom', 'clank', 'wood_scrape', 'creak', 'winch', 'gulp', 'hooves', 'snort',

@@ -48,6 +48,8 @@ Added by Fake toll booth (22 Dec 2026): siren (`rate` wails a second), dialtone 
 Added by Cherry helicopter (26 Dec 2026): heli (`vol`, `spin`: [[s, 0..1]] by distance to the lens and rotor speed), rain, thunder, dogshake, beep (`n`, `gap`), glug. Check a hero sound's level on its own (`out/audio/sfx.wav`):
 the first helicopter passed every number and could not be heard.
 
+Added by Avalanche cannon (28 Dec 2026): cannon (`far` 0..1 = muffled by walls or distance, `echo` = the mountains answer), avalanche (`vol`, `lumps`), blizzard (`vol`), shellfly (falling whistle: `pitch`, `end`), coins (`rate`).
+
 ## The music, style "score" (preferred, 22 Dec 2026)
 `"music": {"style": "score", "loop": <film seconds>, "gain_db": -9.5, "chords": [one per bar], "hits": [s], "breaks": [[from, to, level]], "lead": [bar, bar]}`.
 One steady beat, a chord per bar, bar length = loop / bars, so the music joins its own start when the Short loops. Tension decides how much plays. Use `breaks`
