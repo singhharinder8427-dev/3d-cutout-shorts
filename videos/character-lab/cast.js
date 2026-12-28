@@ -1,7 +1,7 @@
 // Five new people for the character lab. Clothes, boots, hats and things in the hand are all theirs alone.
 const TAU = Math.PI * 2;
 // ---------------- hats
-const strawHat = (band) => (ctx, { piece, CX, CY, R, P, line, curve, tone }) => {
+export const strawHat = (band) => (ctx, { piece, CX, CY, R, P, line, curve, tone }) => {
   const b = P(); b.ellipse(CX, CY - R * 0.56, R * 1.36, R * 0.27, -0.03, 0, TAU); piece(b, '#e9c46f', { box: [CX - R * 1.36, CY - R * 0.86, R * 2.72, R * 0.6], over: () => { for (let i = 1; i < 5; i++) { const e = P(); e.ellipse(CX, CY - R * 0.56, R * (1.36 - i * 0.13), R * (0.27 - i * 0.028), -0.03, 0, TAU); line(e, 2.2, 'rgba(140,92,30,0.5)'); } } });
   const c = P(); c.moveTo(CX - R * 0.72, CY - R * 0.62); c.bezierCurveTo(CX - R * 0.74, CY - R * 1.36, CX - R * 0.4, CY - R * 1.5, CX, CY - R * 1.47); c.bezierCurveTo(CX + R * 0.42, CY - R * 1.5, CX + R * 0.74, CY - R * 1.36, CX + R * 0.72, CY - R * 0.62); c.quadraticCurveTo(CX, CY - R * 0.46, CX - R * 0.72, CY - R * 0.62); c.closePath();
   piece(c, '#f0cd7c', { box: [CX - R * 0.75, CY - R * 1.5, R * 1.5, R], over: () => { for (let v = -1.42; v < -0.6; v += 0.1) { const e = P(); e.moveTo(CX - R, CY + R * v); e.quadraticCurveTo(CX, CY + R * (v + 0.13), CX + R, CY + R * v); line(e, 2, 'rgba(140,92,30,0.42)'); } } });
