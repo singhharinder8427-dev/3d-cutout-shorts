@@ -60,7 +60,7 @@
 {"file":"out/sfx/cloth0.wav","t":11.95,"gain_db":-18,"duck":0.4},
 {"file":"out/sfx/gasp0.wav","t":13.915,"gain_db":-18,"duck":0.5},
 {"file":"out/sfx/stab.wav","t":17.245,"gain_db":-13,"duck":0.66},
-{"file":"out/sfx/laugh.wav","t":19.55,"gain_db":-13,"dur":0.9,"fade_out":0.3,"duck":0.6,"pan":-0.15},
+{"file":"out/sfx/laugh.wav","t":19.62,"gain_db":-17,"dur":0.9,"fade_out":0.3,"duck":0.6,"pan":-0.15},
 {"file":"out/sfx/laugh2.wav","t":21.565,"gain_db":-14,"duck":0.5,"pan":-0.15},
 {"file":"out/sfx/knock.wav","t":20,"gain_db":-16,"duck":0.4},
 {"file":"out/sfx/knock.wav","t":20.5,"gain_db":-17,"duck":0.4},

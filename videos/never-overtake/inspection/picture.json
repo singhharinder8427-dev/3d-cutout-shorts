@@ -1,15 +1,15 @@
 {
  "gate": "picture",
- "round": 1,
- "passed": false,
- "time": "2026-12-29 09:14 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-29 09:26 UTC",
  "subject": "scene.js",
- "subject_sha": "dec7ee8b11a440957fe8bae48d5c6ee779f493795a15f8206040438e66fed9fd",
- "sources": "d04c116a7e8b2515cb2edb040579a40a553b67de5e1cab433d5759b824b4718d",
+ "subject_sha": "e93b21b6e0e45070c0475c41b1ea4bfc3259e1567b713dc0f8cbf432f8e662a0",
+ "sources": "42421bebced63826d2edad6f1030120a4e1e0d5d1bb723172d494178e14b31ec",
  "items": {
   "P1": [
-   "fail",
-   "Report: camera all inside calm.json, but beat 1 fails: seconds 2-3 the lens moves 0.488 m / 0.487 deg (needs 0.5 m or 8 deg). A hair short."
+   "pass",
+   "Camera numbers all inside calm.json; repaired beats pass in the report. Beat 1 was not in that list, so I ran tools/qa.mjs on it myself: PASS."
   ],
   "P2": [
    "pass",
@@ -40,24 +40,24 @@
    "No animals; the peacocks are painted."
   ],
   "P9": [
-   "fail",
-   "36.34-36.72 s: both the driver's fists hang in the air above and in front of the steering wheel. 41.04 s: Papa's two fists stop short of the wheel, a clear gap from the side. 34.0-35.6 s: your hand on Papa's sleeve is lost behind wheel and shawl."
+   "pass",
+   "34.3-35.4 s: your fist sits on Papa's outstretched forearm, above the wheel, visible against the light seat. 36.47 s: driver's fists at the wheel rim. 41.0-41.6 s: Papa's fists reach the rim from the side. Leftovers small, see faults."
   ],
   "P10": [
-   "fail",
-   "25.9-26.1 s: the shawl swells from your lap to your mouth and no hand is seen on it."
+   "pass",
+   "25.7-28.0 s: the shawl stays on the knees, nothing rises."
   ],
   "P11": [
-   "fail",
-   "36.88-37.18 s: the driver's body ends in mid air above the bench, clear space under it, thighs as loose lumps, while the picture is on him alone. Papa (41.2) and the mother (50) sit properly."
+   "pass",
+   "36.3-37.4 s: no gap under the driver any more, he sits behind the low door and dips with the cab."
   ],
   "P12": [
    "pass",
    "Papa from the side at 41.2-42.2: head stays a card, but body, bent legs and feet have depth. Nobody lies or falls."
   ],
   "P13": [
-   "fail",
-   "26.1-28.0 s: the shawl covers your mouth and chin in the held two-face picture. Otherwise faces whole: Papa tense, you uneasy 6.24; tired and shocked 12.6; laughing and worried 20.4."
+   "pass",
+   "25.7-28.0 s: your whole face and chin are free, both faces frightened. 41.07 s Papa still hides half of yours for a moment, small."
   ],
   "P14": [
    "pass",
@@ -88,8 +88,8 @@
    "The jeep's board is empty at 36.3, 40.7 and 53.3-55.1; words only from 55.4. The new truck words come with the voice, 32.0-32.8."
   ],
   "P21": [
-   "fail",
-   "52.45-53.0 s: about half a second of dim field, no subject, on तुम ज़ोर से. The same field fills the half turns at 9.25-9.55, 11.4-11.7, 13.95-14.25, 22.0-22.3, 44.3-44.5, shorter each."
+   "pass",
+   "52.55-52.85 s: only field for about 0.3 s, banded tree on both sides of it, your face enters at 52.9."
   ],
   "P22": [
    "pass",
@@ -100,8 +100,8 @@
    "Papa's lips move on his lines at 12.6, 20.8, 26.95 and the driver's at 39.5; the mother's stay shut. From stills only."
   ],
   "P24": [
-   "fail",
-   "Promised: the driver weeps; hand on the sleeve; a mouth wide open in a scream. There: a laughing-looking face without a tear (37.6-40.1), a hidden hand (34-35.6), a smiling mouth (55.4-57.9). None listed as changed."
+   "pass",
+   "Tears run over cheeks and beard 37.6-39.9, the hold on Papa's arm is seen 34.3-35.4, the scream is a scream 53.0-57.87."
   ],
   "P25": [
    "pass",
@@ -120,8 +120,8 @@
    "Dark blue fog, lamps as the only light, faces readable at 6.24, 26.6, 45.15."
   ],
   "HI-P3": [
-   "fail",
-   "45.15 s is right: drained, hair up, round shriek. But the two silent screams use a wide laughing mouth with a tongue and raised corners: you at 53.3-53.8 and 55.4-57.9, the driver at 17.89 and 18.7; between, his mouth is a tiny o (17.6, 18.4)."
+   "pass",
+   "Tall dark open mouth, corners down: you at 34.0-35.4, 53.0-53.9 and 55.2-57.87 (drained face, hair up), the driver in the mirror 17.0-18.7 without falling back to a tiny o."
   ],
   "HI-P4": [
    "pass",
@@ -136,8 +136,8 @@
    "jolt 42 of 105, tremble 0.97 of 1.25, stops 2.1 of 4.2, turn 258 of 345."
   ],
   "HI-P7": [
-   "fail",
-   "Pictures 55.4-57.9 without words: a boy grins happily over a board that writes 'stay back'. That he screams and nothing comes out is not seen; it needs the voice."
+   "pass",
+   "55.4-57.87 s without words: a terrified boy screams over a board and yellow paint climbs into words under his mouth. Same as the driver's mouth beside his board at 32.8."
   ],
   "HI-P8": [
    "pass",
@@ -146,102 +146,39 @@
  },
  "faults": [
   {
-   "id": "HI-P3",
-   "at": 55.4,
-   "what": "Your silent scream has a laughing mouth (raised corners, pink tongue) for the whole last picture, also 53.3-53.8 and 34.0-35.3. He looks delighted. The round shriek of 45.15 is the right one.",
-   "weight": "serious"
+   "id": "P9",
+   "at": 34.1,
+   "what": "As your second hand travels to Papa's arm the fist crosses your own open mouth for a moment; Papa's open hand beside your ear can be read as your own waving hand.",
+   "weight": "small"
   },
   {
-   "id": "HI-P3",
-   "at": 17.9,
-   "what": "The driver's silent scream in the mirror switches between a tiny o and the same laughing mouth; it never reads as screaming. This is the first half of the film's one connection.",
-   "weight": "serious"
-  },
-  {
-   "id": "HI-P7",
-   "at": 55.4,
-   "what": "Key moment without words: a grinning boy above a board. The link mouth-scream-words is not seen.",
-   "weight": "serious"
-  },
-  {
-   "id": "P24",
-   "at": 37.6,
-   "what": "The driver should break into tears. Squeezed eyes, laughing mouth, no tears: he looks as if he laughs or has a headache.",
-   "weight": "serious"
+   "id": "P9",
+   "at": 36.6,
+   "what": "One of the driver's fists sits just off the wheel rim.",
+   "weight": "small"
   },
   {
    "id": "P11",
-   "at": 36.88,
-   "what": "The driver hangs in the air over his bench to 37.2, space under his body, thighs like loose lumps, in the middle of the picture at रुक जाता है.",
-   "weight": "serious"
+   "at": 37.1,
+   "what": "To 39.9: the driver's thighs show above the door as a dark roll in front of his beard, like a cushion.",
+   "weight": "small"
   },
   {
    "id": "P13",
-   "at": 26.1,
-   "what": "To 28.0: the shawl is a smooth purple balloon that covers your mouth. It does not look like cloth.",
-   "weight": "serious"
-  },
-  {
-   "id": "P10",
-   "at": 25.9,
-   "what": "The shawl swells upward by itself, no hands on it (same shot as P13).",
+   "at": 41.07,
+   "what": "Papa's face still covers half of yours until about 41.2.",
    "weight": "small"
   },
   {
-   "id": "P9",
-   "at": 34.0,
-   "what": "You grab Papa's sleeve on हाथ पकड़ते हो, but hand and sleeve are dark on dark behind the wheel: the one action of the line cannot be seen.",
-   "weight": "serious"
-  },
-  {
-   "id": "P9",
-   "at": 36.34,
-   "what": "To 36.8: the driver's fists hold air above the steering wheel.",
+   "at": 37.77,
+   "what": "The mirror shows him crying without tears while the real face beside it has two streams (37.6-38.0).",
    "weight": "small"
   },
   {
-   "id": "P9",
-   "at": 41.04,
-   "what": "To about 41.2: Papa's fists stop short of the wheel.",
+   "at": 35.3,
+   "what": "With the hair gone, a crescent of bare skin shows above Papa's muffler, also 41.0: it looks like a second head behind it.",
    "weight": "small"
-  },
-  {
-   "id": "P21",
-   "at": 52.45,
-   "what": "Half a second of empty dim field between the mother and you, no subject.",
-   "weight": "small"
-  },
-  {
-   "id": "P1",
-   "at": 2.0,
-   "what": "Opening second 2-3 moves 0.488 m, limit 0.5 m.",
-   "weight": "small"
-  },
-  {
-   "at": 45.15,
-   "what": "Papa's hair stands up straight through the thick muffler, like a sea urchin.",
-   "weight": "small"
-  },
-  {
-   "at": 6.2,
-   "what": "The purple lap shawl looks like a ball or a big belly in every two-face shot, not like a cloth.",
-   "weight": "small"
-  },
-  {
-   "at": 41.04,
-   "what": "Papa's face covers half of yours until about 41.6.",
-   "weight": "small"
-  },
-  {
-   "at": 17.1,
-   "what": "The mirror is as big as a door and shows a flat front portrait on black; for a moment it reads as a framed picture hung on the truck.",
-   "weight": "small"
-  },
-  {
-   "id": "measured",
-   "what": "one-go check fails: beat 1: opening second 2-3: camera moved only 0.488 m / 0.487° (needs 0.5 m or 8°)",
-   "weight": "serious"
   }
  ],
- "summary": "Place, truck, paint, camera and loop are strong, but the central scream looks like a laugh on both you and the driver, and the driver's tears are missing. Also a floating driver, a balloon shawl over your mouth and a hidden hand on the sleeve; judged from the sheets and 137 extra stills, motion only by numbers, sound not judged."
+ "summary": "All serious faults of round 1 are gone: the screams read as screams, the driver weeps, sits and the shawl is a cloth; only small slips remain in the repaired seconds. Judged from the repaired sheets and 54 extra stills, motion only by numbers; sound not judged."
 }
