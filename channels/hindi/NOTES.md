@@ -108,3 +108,10 @@ Only for Hindi videos. Never apply these to an English one. Moved here from `DIR
 - **What was new:** two people's thoughts shown as blue night in mirrors, a loop whose first line means something else the second time, a shawl on a line that looks like mother until it falls, a clue nobody mentions (the black thread), everything falling silent when the cradle stops.
 - **Told the user:** Milk packet, Manali Part 1 and The Second Lamp carry Epidemic Sound recordings; redoing their sound with CC0 ones was offered, no answer yet.
 - **Ask later:** YouTube Studio numbers and the retention graph; match drops to the lines.
+
+## No One Cries in This Village on YouTube, first 26 hours (screenshots from the user, 29 Dec 2026)
+- The user: "it was going really good"; the first video on this channel past 1 lakh. They posted another video while it was climbing and it did not take off (which one and its numbers: not told yet). They want to double down on it.
+- 3,38,278 views, 1.7 lakh engaged views, 81.5% stayed / 18.5% swiped away, average 0:51 of 1:02 (81.0%), 2.6K hours watched. 96.9% from the Shorts feed, 2.8% search.
+- Nearly flat for about 10 hours, then about 3 lakh within a few hours, a plateau, and rising again at the end.
+- Retention: above 100% at the start (replays), about 75% at 0:30 ("typical", says YouTube), about 65% near the end. Most of the loss is before 0:30.
+- **Reading (ours):** Milk packet had similar or better retention (85% stayed, about 80% watched) with 14.8K views at 22 hours, so retention alone does not explain this hit; the topic probably does.

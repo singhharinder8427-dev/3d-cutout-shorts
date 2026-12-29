@@ -4,7 +4,7 @@ Only Hindi videos. Update after every Hindi Short. Moved here from `START_HERE.m
 
 ## Being made in other chats: do not touch (Standing Order 30)
 Each belongs to the chat that is making it. Do not open its folder, use its notes or report on it, unless the user started this chat for that video. Its progress is in its own folder, not here.
-- None right now.
+- **Batch hindi-2** (Inspector Engine, 29 Dec 2026, `inspector/batches/hindi-2/`): `come-back-soon`, `lost-at-the-mela`, `lohri-shadows`, `tomorrows-homework`, `never-overtake`.
 
 ## The last Shorts: batch hindi-1, five horror films made side by side by the Inspector Engine
 All Hindi, 27 Dec 2026, one whole story each, recorded CC0 sound, voices by the user. All four gates passed. Code saved on `main` at the user's request (27 Dec 2026). **No verdict from the user on the films yet: ask.** Film files are only in each film's chat, never on GitHub. Lessons: `inspector/batches/hindi-1/result.md`.
