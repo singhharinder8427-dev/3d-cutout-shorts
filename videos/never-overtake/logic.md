@@ -21,7 +21,7 @@ Invented or real: invented (no real road, place, company or registration number)
 | 5 | same moment | you, looking closely | somebody has only just painted it, but nobody is there | you are a child, and Papa has explained it |
 | 6 | a little later | the old driver, seen in the truck's side mirror | he shouts, yet no sound comes: the clue, he really has no voice | engines are loud, so it is odd, not impossible |
 | 7 | same moment | Papa sees him too | he is singing to stay awake | a funny, likely reason |
-| 8 | some way on, the roadside | the same kilometre stone, "12" and nothing else on it, for the third time (the picture shows it pass in lines 2 and 5) | the road does not lead home | they still cannot see any other way |
+| 8 | some way on, the roadside | the same kilometre stone, "12" and nothing else on it, for the third time (the picture shows it pass in lines 1 and 3) | the road does not lead home | they still cannot see any other way |
 | 9 | same moment | Papa, frightened for the first time | the truck is leading them in circles | so he acts: he wants to get away from it. This is fear, not showing off |
 | 10 | the fog thins for a moment and some road shows; Papa steers out to pass, slowly | the driver sees you in his mirror and shouts to you; the picture holds his silent mouth and the new words together | the words are speaking to you | Papa can see road at last and wants to be rid of the truck; dropping back is no good with cars behind. You have one second |
 | 11 | the next second | you grab Papa's arm | you believe the truck now | too late, the jeep is in front |

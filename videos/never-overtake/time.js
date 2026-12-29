@@ -8,18 +8,20 @@ export const track = (keys) => (t) => { if (t <= keys[0][0]) return keys[0][1]; 
 export const flow = (K) => { const n = K.length, t = K.map((k) => k[0]), v = K.map((k) => k[1]), s = Array.from({ length: n - 1 }, (_, i) => (v[i + 1] - v[i]) / (t[i + 1] - t[i])), m = v.map((_, i) => (i === 0 || i === n - 1 ? 0 : s[i - 1] * s[i] > 0 ? (2 * s[i - 1] * s[i]) / (s[i - 1] + s[i]) : 0)); m[n - 1] = s[n - 2]; return (T) => { if (T <= t[0]) return v[0]; let i = 0; while (i < n - 2 && t[i + 1] < T) i++; if (T >= t[n - 1]) return v[n - 1] + m[n - 1] * (T - t[n - 1]); const h = t[i + 1] - t[i], u = (T - t[i]) / h, u2 = u * u, u3 = u2 * u; return (2 * u3 - 3 * u2 + 1) * v[i] + (u3 - 2 * u2 + u) * h * m[i] + (3 * u2 - 2 * u3) * v[i + 1] + (u3 - u2) * h * m[i + 1]; }; };
 /** Jeep frame: the jeep never moves, the road does. Forward is -z, the driver sits on the right (+x). Road surface y 0, jeep floor y FLOOR. */
 export const FLOOR = 0.52, BENCH = 0.8, SEAT = { you: [-0.37, 0.05], papa: [0.38, 0.05] }, REAR = [0.0, 1.32];
-export const V0 = 2.2, PERIOD = (V0 * END) / 3;                 // the crawl of the line, metres a second; the roadside repeats three times a film, so the loop closes
-export const JB = { w: 1.15, h: 0.8806, y: 1.05, z: 1.8 };       // the jeep's own board
+/** how far the jeep has driven: the crawl of the line, and one burst while it passes the truck */
+export const V0 = 2.2, dist = (T) => V0 * T + 0.9 * sm(29.8, 32.8, T) + 9.9 * sm(32.95, 36.1, T), PERIOD = dist(END) / 3;                 // the crawl of the line, metres a second; the roadside repeats three times a film, so the loop closes
+export const JB = { w: 1.15, h: 0.8806, y: 0.9, z: 1.8 };       // the jeep's own board
 export const EV = {
-  horn: 8.62, melt1: 9.42, hoot: W(191), wet: W(59), mirror: W(72), song: W(84), stone: 24.5, out: 29.45, melt2: 31.2, grab: W(133), brake: W(144), cry: W(149), pedal: W(160), pedal2: W(165) - 0.12, first: W(169), line: W(182), pass: W(195), shout: W(201), voice: W(204), jeepWord: 55.3, runs: 57.45,
+  horn: 8.62, melt1: 9.42, hoot: W(191), wet: W(59), mirror: W(72), song: W(84), stone: 24.5, out: 29.45, melt2: 31.2, grab: W(133), brake: W(144), cry: W(149), pedal: W(160) + 0.28, pedal2: W(165) - 0.12, first: W(169), line: W(182), pass: W(195), shout: W(201), voice: W(204), jeepWord: 55.3, runs: 57.45,
 };
-/** the truck's tail: across and along. It follows its lane until Papa pulls out; after the brake it falls behind at the speed of the road. */
-export const truckX = track([[0, 0], [EV.out, 0], [31.7, -1.15], [33.0, -1.15], [34.5, -2.7]]);
-const TZ = flow([[0, -6.2], [30.0, -6.2], [32.4, -5.6], [33.2, -4.9], [34.0, -3.3], [35.0, -0.5], [36.0, 2.3], [36.83, 4.25], [37.6, 5.95]]); export const truckZ = (T) => (T < 37.6 ? TZ(T) : 5.95 + V0 * (T - 37.6));
-/** how far the truck itself has rolled, for its wheels */
-export const truckRoll = (T) => V0 * T - (truckZ(T) + 6.2);
-/** the kilometre stone: the same one, 9.05 s apart; z where it stands at time T */
-export const STONE = [6.4, 15.45, 24.5, 33.55, 42.6], STONEX = -2.12, stoneZ = (T, k) => V0 * (T - STONE[k]);
+/** the road under the jeep slides left while the jeep is out to pass, and back again */
+export const roadX = track([[0, 0], [EV.out, 0], [31.7, -1.15], [33.1, -1.15], [34.3, -2.4], [37.2, -2.4], [44.5, 0]]);
+/** the truck: the same crawl all the time, never backwards; on "ruk" it brakes and stands. It keeps its lane, so across it moves only as the road does. */
+export const truckRoll = (T) => V0 * Math.min(T, EV.brake - 0.1) + (T > EV.brake - 0.1 ? 0.5 * (1 - Math.exp(-(T - EV.brake + 0.1) * V0 / 0.5)) : 0), truckX = (T) => roadX(T), truckZ = (T) => -6.2 + dist(T) - truckRoll(T);
+/** the wheel in Papa's hands, + = right */
+export const steer = (T) => 0.03 * Math.sin(T * 1.9) + track([[29.3, 0], [30.2, 0.42], [31.3, 0], [32.9, 0], [33.6, 0.4], [34.3, 0], [35.2, -0.3], [38, 0], [41.2, 0], [41.5, 0.3], [41.9, -0.3], [42.3, 0.2], [42.8, 0]])(T);
+/** the kilometre stone: the same one, again and again; z where it stands at time T */
+export const STONE = [6.2, 10.5, 24.5, 43.9], STONEX = -2.12, stoneZ = (T, k) => dist(T) - dist(STONE[k]);
 /** the vehicle right behind: a second open jeep. nose z, x */
 export const backZ = flow([[0, 13.5], [20, 13.2], [36, 12.6], [44, 11], [47.5, 7.6], [50.2, 6.5], [54, 5.9], [END, 5.7]]), backX = track([[0, 0.1], [EV.pass - 0.1, 0.1], [53.6, 0.95]]);
 // ================================================================ what the boards say

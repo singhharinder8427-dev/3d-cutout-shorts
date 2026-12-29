@@ -8,3 +8,5 @@
 - 17 lines instead of 10 to 14: many are very short.
 - The last line stops at a comma: line 1 ("पीछे रहो!") is the rest of its sentence. That is the loop.
 - Script v3 (29 Dec 2026) passed the script gate. For the storyboard: the open jeep must be plain to see by line 2; the driver's silent mouth and the new words stand in one picture (lines 6, 10), and yours in line 17.
+- 29 Dec 2026: the user's voice take received through the parent chat (67.0 s, no change asked). All 216 words match; that approves script v3. Pauses shortened to 57.5 s (`tighten.py`), speech untouched.
+- Pauses kept a little longer on purpose (HI-T2): after "हॉर्न मत दो!", after "पापा को रोको!", before "पर जीप रुकती ही नहीं", after "हॉर्न देती है,", after "आवाज़ नहीं निकलती," (the silent scream).
