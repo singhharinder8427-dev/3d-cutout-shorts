@@ -1,0 +1,109 @@
+{
+ "gate": "final",
+ "round": 1,
+ "passed": true,
+ "time": "2026-12-29 10:23 UTC",
+ "subject": "out/come-back-soon.mp4",
+ "subject_sha": "0cd3c6a5ce8220be1a5cc1478c085cea2324fe3635bfce1db274ab33d2cb81a3",
+ "sources": "346552610e130641ac530434fefd4c4c476fd1966bd0ebce63f1c151370a5ca8",
+ "items": {
+  "F1": [
+   "pass",
+   "Report matches this file's sha256, no FAIL. Opened every LOOK: 6.03, 13.47, 17.6, 17.8, 53.03, 53.43 are fast turns past a pillar, wall end or tree; 39.67 is a card turning edge-on; 47.27 is Dadaji lifting his foot; 13.37 and 53.43 are the same fast turns."
+  ],
+  "F2": [
+   "pass",
+   "Motion sheets 0-60 s and strips of consecutive frames: no shaking, nothing cut through. Close faces at 24.1, 28 and 40.6 s, the sign and the hands are clean at full size. One light flash at 51.43 s is listed under P4."
+  ],
+  "F3": [
+   "pass",
+   "Read against words.json at 9.0, 18.7, 41.0, 54.3, 57.3 and 58.6 s: the spoken words, at their moment."
+  ],
+  "F4": [
+   "na",
+   "No passing vehicle or lens fly-by in this story. The hero sounds here (bolts, knocks, door) were measured by S5: all above the limits, door loudest at -2.6 dB against the voice."
+  ],
+  "F5": [
+   "pass",
+   "Speech recognition of the film (13.2-26.2 s heard again in pieces because the first run skipped it) and of the bare take gives the script; differences are spelling-type slips such as सुमे/सुबह and तेर/देर."
+  ],
+  "F6": [
+   "pass",
+   "From timings and levels: the knocks land after each ठक (33.43, 34.08 s), door shake with them; bolts at 18.2, 18.5 and 18.85 s as each bar slides; the door creak starts at 39.1 s as the leaves part, in the pause of the voice. The bolts lie under सारी कुंडियाँ लगा, which are still recognised."
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264, 51 MB, 6.6 Mbit/s video: a little under the 8-10 guide, faces and texture still clean at 24.1 and 40.6 s."
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title, description, pinned comment, sound credits and a sources line."
+  ],
+  "F9": [
+   "pass",
+   "60 s, whole story, no body or rites shown, the pauses are those listed in approved.md, Bade Dadaji looks merely old until 39.7 s."
+  ],
+  "HI-F1": [
+   "pass",
+   "sfx_sources.md lists CC0 recordings with ids; score runs 0-60 s; heartbeat from 23.5 s speeds to 146-150 a minute; gasps and hits at 10.1, 23.7, 40.1, 42.6 and 53.7 s. 307 cues in all, but that counts every footstep and heartbeat."
+  ],
+  "HI-F2": [
+   "pass",
+   "Measured: the level falls to -30 dB at 39.0 s just before the door, then -11 dB at 39.8 s; before the knocks -35 to -38 dB, first knock -16; cloth at 42.6-42.9 s goes from -25 to -6 dB."
+  ],
+  "HI-F3": [
+   "pass",
+   "Voice over bed while speaking: 10.5 dB by my measure, 10.2 in the audio report. The quoted lines at 16.3, 34.5, 40.8 and 57.3 s are all recognised."
+  ],
+  "HI-F5": [
+   "pass",
+   "Every 5 s block lies 8.0 to 13.4 dB under the voice; widest single second 15.3 dB (17 s), never for 3 s. The door at 39.1 s is in a pause and measures -2.6 dB against the voice."
+  ],
+  "HI-F4": [
+   "pass",
+   "One Hindi line, one English question, headphones line, hashtags."
+  ],
+  "P2": [
+   "pass",
+   "Tremble 0.16 px a frame, no trembling second; the strips at 38, 47 and 57 s show a smooth travel. Fast turns at 13.4, 17.6 and 53.2 s are single and even."
+  ],
+  "P3": [
+   "pass",
+   "Faces sharp at 24.1, 28.0, 40.6 and 57.3 s; soft frames only inside the two fast turns, with nobody in them."
+  ],
+  "P4": [
+   "fail",
+   "51.43 and 51.47 s: the shirt and hair of the boy in the middle of the picture go from cream to dark grey for exactly two frames and back as he runs out of the door. All twelve joins are clean."
+  ],
+  "P9": [
+   "pass",
+   "Hands at 18.0-19.0 s (bolts), 24.1 s (her hand on his arm), 40.6 s (packet) and 57.3 s (wave) are line arms with round hands, joined at the shoulder."
+  ],
+  "P10": [
+   "pass",
+   "Each bolt moves with Chacha's hand at 18.2-19.0 s and Bade Dadaji's at 38.2-38.8 s; he pushes both leaves at 39.1 s. The cloth at 42.6 s falls in the gust from the open door."
+  ],
+  "P13": [
+   "pass",
+   "10.4 s shock on all faces; 24.1 s Badi Dadi stern, boy startled, Bade Dadaji blank on purpose; 38 s terror; 45.7 s Badi Dadi in tears; 57.3 s scream. Whole and clear of the captions."
+  ],
+  "P16": [
+   "pass",
+   "Turns at 13.4, 17.7 and 53.4 s pass pillars and the wall end at a distance; the door at 4.8 s and 51.7 s is passed through its opening. Nothing fills the lens."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P4",
+   "at": 51.43,
+   "what": "The boy's shirt and hair flash dark grey for two frames (51.43 and 51.47) as he crosses the doorway, then jump back to cream: a shadow of the door frame or the light change at dawn.",
+   "weight": "small"
+  },
+  {
+   "at": 27.8,
+   "what": "The moth's shadow falls as a loose purple smudge on Bade Dadaji's robe and then on his trouser leg, far from the moth; for a moment it reads as a stain.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Passes: the story reads in pictures, the doorway with both brothers and the two photographs is clear, and the only flaw in motion is a two-frame dark flash on the boy's shirt at 51.43 s, too short to notice at normal speed. I cannot hear: sound was judged by levels, cue times and speech recognition only."
+}
