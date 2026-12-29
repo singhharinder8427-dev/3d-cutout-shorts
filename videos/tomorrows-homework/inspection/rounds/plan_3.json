@@ -1,0 +1,135 @@
+{
+ "gate": "plan",
+ "round": 3,
+ "passed": false,
+ "time": "2026-12-29 08:50 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "ca3c5534d8b0c0e5ad1caa55617d175a07d23ae6b0b0e5a852b6fb8a81f3d477",
+ "sources": "6a37b6d8707705cd30c972f73018bf1bfda87b517c730dc75d6a74b00306c9bf",
+ "items": {
+  "T1": [
+   "pass",
+   "Speech recognition of the take (out/heard_*.json) finds the lines through to the last one, 'और मैम लाल पेन से नई कॉपी में लिख रही है'; words.json has 234 words, the same as script.txt."
+  ],
+  "T2": [
+   "pass",
+   "Compared script.txt with words.json word by word: no difference. The recogniser's 12/13/1992 and पेंसे are spelling, not other words."
+  ],
+  "T3": [
+   "pass",
+   "tighten.py only removes stretches and joins them; no tempo filter. Words keep their length between words_take.json and words.json."
+  ],
+  "T4": [
+   "pass",
+   "40 cuts, the shortest 0.105 s. By numbers they lie at -41 to -67 dB. Two graze word times (2.38 कल, 18.47 तीन) but are silent there, about -63 dB. Not heard, only measured."
+  ],
+  "T5": [
+   "pass",
+   "60-64.6 s runs at about 4.6 syllables a second by my rough count against about 5.7 for the whole: not rushed."
+  ],
+  "B1": [
+   "pass",
+   "The open-door swap is gone. By my own projection of the curve, you, Ma'am, k1-k3, the mat, the desks and the step are all outside the picture from 58.65 to 59.0, so the change at 58.75 lies behind the lens. Your door stays open and the shoes on your step are only in frame again after the change."
+  ],
+  "B2": [
+   "pass",
+   "0-2.35 the pen writes, 2.4-2.8 she underlines, you come into frame from about 1 s, 3.15 she lifts the copy, 3.75 you take it."
+  ],
+  "B3": [
+   "pass",
+   "Line 5: from 18.0 to 19.2 the shoes (y 0.58-0.70) and your head (x 0.67, y 0.20-0.39) are in one picture; pointing at 18.0, shrug on बच्चों and a relieved smile before Ma'am at 18.95."
+  ],
+  "B4": [
+   "pass",
+   "Read each beat: pupils glad to go home, presswala kind and then no longer smiling, Maa proud and later calm, new girl waiting and swinging her feet, k1-k3 absorbed in writing."
+  ],
+  "B5": [
+   "pass",
+   "Tuition front room and a lane in UP; not in the used list. Clothes, hair and shoes are new."
+  ],
+  "B6": [
+   "pass",
+   "Both houses and the lane have full lists: tied copies, globe, tables on the wall, almirah, razai, tulsi, cycle, cart, hand pump."
+  ],
+  "B7": [
+   "pass",
+   "'Every effect finished' covers ink, cross, webs, prints, steam, dust, mat, door and padlock to their end."
+  ],
+  "B8": [
+   "pass",
+   "The cross now hits at 13.64-13.98 and the fourth pair at 54.5-54.9. Both are real gaps in words.json (13.64 to 13.98, 54.49 to 54.88); only a scratch 12 dB down stays under लाल and क्रॉस."
+  ],
+  "B9": [
+   "pass",
+   "0.98 to 1.18, down to 1.10, 1.00 at the 1992 page, 1.08-1.10, 0.98: five slow changes, one height through the lane."
+  ],
+  "B10": [
+   "pass",
+   "route_check.mjs ran again: 39.5 m, 3.1 m/s, 240 deg/s at 58.7, doors clear, 8 edge notes. Maa is first in frame at about 59.05, 1.7 m from the lens, head whole to 60.1; the lens passes about 0.5 m beside her. The check does not test whether a head hides a page (see B11)."
+  ],
+  "B11": [
+   "pass",
+   "56.1-57.0: I traced lines from the lens (6.96, 1.0, -3.7) to 285 points of your page. With the head at x 6.6 or 6.55 none is hidden; with 7 cm of hair added about 1%; leaning 6 cm towards the page about 15%, at its left edge. The page stands at x 0.31-0.70, y 0.46 of the picture on 'ये लिख गया' (55.95-56.63). route_check.mjs now has a test for heads over pages."
+  ],
+  "B12": [
+   "pass",
+   "Rows added for the three yellow pencils (in the right fists throughout) and your second pencil (on the fourth desk from 37.5, right hand 56.1, never put down). The hand that writes at 57 now has its pencil."
+  ],
+  "HI-T1": [
+   "pass",
+   "The maker counts 5.45 a second; my rough count gives about 5.7. Both are fast enough."
+  ],
+  "HI-T2": [
+   "pass",
+   "Silences over 0.18 s: 13.97 (0.31), 34.76 (0.25), 41.81 (0.27), 54.86 (0.36). These are the four breaths listed in approved.md."
+  ],
+  "HI-B1": [
+   "pass",
+   "Shoes without children, backs, a hand writing 1992, Ma'am over the empty mat, your own face 57.3-58.3. The shoes are in frame from 31.6, before you brake at 32.95."
+  ],
+  "HI-B2": [
+   "pass",
+   "Hand on the heart with the red pen on मन: 21.4 tender, 44.3 the same in your home."
+  ],
+  "HI-B3": [
+   "pass",
+   "Dusty prints on the bare step, the copy in your hand as proof, shut curtain to the back room, Maa going to the kitchen."
+  ],
+  "HI-B4": [
+   "pass",
+   "Floor kitchen, razai, TV under crocheted cloth, sweet-shop calendar, tulsi tin, rangoli, press cart, hand pump."
+  ],
+  "HI-B6": [
+   "pass",
+   "51.5-53.4: the row lies at about y 0.56, bottom edge above the captions by the route check's limit, your face whole at y 0.16-0.21. Shoes and face are free together for about two seconds; before at 16.5 and 33.0, after at 62.4."
+  ],
+  "HI-B7": [
+   "pass",
+   "Compared the cast table with cast.js and storyboards of the earlier Hindi films, and the cast tables of batch hindi-1. No copy; k1's looped plaits are near the grey girl of Chairs but clothes and colour differ, and the table says so."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B1",
+   "at": 55.5,
+   "weight": "serious",
+   "what": "The lens goes through the open right-hand leaf of your door. In world.js that leaf stands at right angles into the room (hinge x 5.98, z -2.94, rotation 1.62, tip z -3.5, 1.93 m high); the lens crosses it at 55.52 s at (5.99, 1.07, -3.04) on the way in to your copy, and again at 50.10 s at (6.00, 1.09, -3.17) on the way out. The old route had the same fault (55.83 and 50.10) and round 2 missed it; route_check tests only the wall opening, not the leaves. At 55.5 the lens is also only a few cm from the door frame. Fold the leaves flat against the wall AND take the lens further into the room before it turns right (and the same at 50.1), then add the leaves to route_check."
+  },
+  {
+   "at": 60.9,
+   "weight": "small",
+   "what": "The sides are named the wrong way round for Maa. Looking out of the door, picture right is the post at x 4.8, and that is the side where the lens leaves (x 5.27 to 5.0); Maa slides off to the LEFT of the picture. As written ('hand on the post on the right of the picture, the lens leaves on the left') her arm would lie across the lens's way, and that post is outside the picture (x 1.3-1.5). It must be the post at x 6.0, on the LEFT of the picture. The idea is right, only the label is wrong; the camera table ('past her on the left') needs the same correction."
+  },
+  {
+   "at": 60.9,
+   "weight": "small",
+   "what": "The lens does not quite stay until the last word: 'होगा' runs 60.82-61.10, but she is cut by the left edge from about 60.8 and gone just after 60.9. Give her about 0.2 s more."
+  },
+  {
+   "at": 60.9,
+   "weight": "small",
+   "what": "The paper test in the storyboard is out of date: it says 40.2 m, 3.1 m/s, 247 degrees, 17 tilt turns; the check prints 40.3 m, 3.4 m/s at 60.9, 245 degrees, 15."
+  }
+ ],
+ "summary": "Both faults that were sent back are repaired: the red sentence is free of your head and every pencil has a row; time.js and the camera table agree with the plan again, and the pupils stay in the picture longer. But the lens cuts through the open leaf of your door at 55.5 s, inside the repaired stretch, and at 50.1 s, which round 2 missed. Judged from the plan, world.js and the numbers of the route; there are no pictures yet and I cannot hear the sound."
+}

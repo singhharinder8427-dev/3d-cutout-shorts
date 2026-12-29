@@ -1,4 +1,4 @@
-# Storyboard v3: Tuition Ma'am Checked Tomorrow's Homework (one camera, 17 beats, 65.0 s)
+# Storyboard v4: Tuition Ma'am Checked Tomorrow's Homework (one camera, 17 beats, 65.0 s)
 
 Voice: the user's own take (29 Dec 2026), 234 words, all matching the script. Only pauses were shortened (76.3 s to 64.7 s), never the speech: 5.45 syllables a second. A breath stays after the red cross, after "जूते हैं" at your door, after "बानवे" and after the fourth pair. White captions.
 
@@ -31,7 +31,7 @@ Voice: the user's own take (29 Dec 2026), 234 words, all matching the script. On
 
 **Route in one line:** her pen → up along the page to you → past her shoulder to the wall with the calendar → the page on the wall → you, turned round → right, over the empty mats → out of the door → round in the lane → the step with the three pairs, you in the doorway → up to Ma'am behind you → right, down the lane (it is the next afternoon), with you back to the padlock → right, to the presswala → beside you along the lane → your step, the shoes → your mother → in at the door behind you → the row of backs → down to one page → the fourth mat, Ma'am → you and Ma'am → out of the door ahead of you → the four pairs → in again after you, down to your page → up to your face → round to the open door, your mother outside on the step → past her, out → left along the lane → four pairs on Ma'am's step → in at her door → over her shoulder → the page.
 
-**Paper test** (`node route_check.mjs`): 40.2 m, fastest 3.1 m/s, fastest turn 247 degrees a second (as the lens leaves your face for the door), never slow for more than 2.7 s (while the presswala speaks), lens height 0.98 to 1.18 m all film, 5 gentle changes of height and 17 of tilt in 65 s (at most 7 in any 10 s), all eight passages through the two doors inside their frames, every named face whole and above the captions. The notes left are a hand's width at a picture edge for a few frames.
+**Paper test** (`node route_check.mjs`): 40.3 m, fastest 3.6 m/s (along the lane at the end), fastest turn 245 degrees a second (as the lens leaves your face for the door), never slow for more than 2.7 s (while the presswala speaks), lens height 0.98 to 1.18 m all film, 5 gentle changes of height and 15 of tilt in 65 s, all eight passages through the two doors inside their frames, **never nearer than 21 cm to a door leaf or frame (leaves are tested as solid boxes)**, no head between the lens and a page that has to be read, every named face whole and above the captions. The notes left are a hand's width at a picture edge for a few frames.
 
 ## Camera table
 | Beats | Time | Travel | Turn | Move |
@@ -47,7 +47,7 @@ Voice: the user's own take (29 Dec 2026), 234 words, all matching the script. On
 | 12-13 | 41.6-49.9 | 1.2 m | 30° right | up to the mat and Ma'am, slow push; out for the two of you |
 | 14 | 49.9-54.5 | 3.6 m back, 0.6 m in | 30° left | out of the door ahead of you, down to the four pairs |
 | 15 | 54.5-58.2 | 3.8 m in | 25° right | in after you, straight over your own desk: the red line fills the picture (56.1-57.0), no head in the way; up to your face |
-| 16 | 58.2-61.1 | 1.8 m | 180° right | round to the door, your mother outside in the dusk; a slow push until she has said it; past her on the left |
+| 16 | 58.2-61.1 | 1.8 m | 180° right | round to the door, your mother outside in the dusk; a slow push until she has said it; past her on the right |
 | 17 | 61.1-65 | 8.0 m | 90° right, 90° right | along the lane, over the step, in, to the page |
 
 ## Cast: everyone is new (HI-B7)
@@ -84,7 +84,7 @@ Bold = the word a move or action lands on.
 | 13 | 45.6 | तुम कहते हो, "**मैं तो आया था!**" वो **कॉपी खोलती** हैं, "पर **इसमें तो लिखा** है।" | you step forward to the mat's edge, hand on your chest, then hold the copy out as your proof, lips in time, near tears. She takes it gently (47.25), opens it on **खोलती**, holds the page beside her face and points with the pen: the red line. She is sorry for you, as a teacher is. The three pencils stop | out for both | pencils stop dead: silence under "लिखा है" |
 | 14 | 50.0 | **बाहर भागते** हो, तो अब **चार जोड़ी जूते** … **तुम्हारे जूतों** पर भी **जाले** | you run for the door, we go ahead of you. In the doorway you stop short: night outside. On **चार** the row: four pairs. On **तुम्हारे जूतों** the lens sinks to yours: red laces under grey web, and the web runs on to the blue pair. The spider walks over from the blue shoe to yours (53.6-54.6). You press both hands to your mouth | out, down to the shoes | the pencils and the room cut off at 50.0; only your steps and breath; a low swell under **चार**; the hit of the film in the breath after "जाले हैं" (54.5-54.9), as your shoes fill the picture |
 | 15 | 54.9 | जिसकी **कॉपी में ये लिख गया**, उसकी फिर **कभी छुट्टी** नहीं होती | your hands sink, your face goes empty. You turn (seen from behind) and walk back in by yourself (54.2-55.7), sit down at the fourth desk. The lens comes in after you, past the three backs, each with the same red line in the copy, and **down to your own copy: "कल तुम नहीं आए।" as large as in beat 2, on the words "ये लिख गया" (56.1-57.0)**, with your crossed-out "मैं आऊँगा" under it and your own hand starting to write. On **कभी** it rises and you turn your head: tired eyes, dusty skin, no tears left (57.4-58.2) | in after you, down, up | pencils start again, four now; a school bell far off that breaks off |
-| 16 | 58.5 | **माँ** आज भी कहती है, "**ट्यूशन** गया है, **आता ही होगा**।" | the lens turns from you to the open door: another evening. Maa stands outside on the step, your muffler over her arm, her other hand on the door post on the right of the picture (the lens leaves on the left), and looks down the lane, face three-quarters to us. The step at her feet is bare. She says it, lips in time, calm and sure, smiling. The lens stays with her until the last word (60.9), then passes her; she does not look round | round to the door, past her, out | evening birds, a soft lullaby-like string |
+| 16 | 58.5 | **माँ** आज भी कहती है, "**ट्यूशन** गया है, **आता ही होगा**।" | the lens turns from you to the open door: another evening. Maa stands outside on the step, your muffler over her arm, her other hand on the door post on the left of the picture (the lens leaves on the right), and looks down the lane, face three-quarters to us. The step at her feet is bare. She says it, lips in time, calm and sure, smiling. The lens stays with her until the last word (61.1), then passes her; she does not look round | round to the door, past her, out | evening birds, a soft lullaby-like string |
 | 17 | 61.2 | और **मैम लाल पेन** से **नई कॉपी** में **लिख** रही हैं | the lane at dusk, past the presswala folding clothes by his lantern. Ma'am's door is open: four pairs on the step, the red laces last. In over them: through the half-open curtain at the back four bent heads under a lamp, yours the fourth. In front, with her back to us, Ma'am; opposite her a new girl with a yellow hairband, who pushes her own copy over the desk to her with both hands (63.15-63.55) and folds them, eager. The lens goes over Ma'am's shoulder: the girl's fresh page. She writes the date, 1 and 3 (63.95-64.8). The pen comes down = frame 0 | along the lane, in, to the page | nib on paper, everything else fades under it |
 
 ## Props table (B12): every thing anyone touches
@@ -108,7 +108,7 @@ Bold = the word a move or action lands on.
 | Copies of k1-k3 | each on its own low desk | their left hands hold them, right hands write | all the time | - | the same in the back room at the end |
 | Maa's dupatta end | tied across her | wipes her hands on it 34.8-35.5 | both hands | lets go | hangs |
 | Your muffler | over Maa's left arm when the lens finds her | left arm 58.9-61.0 | - | - | her arm |
-| Your door | open, both leaves folded back inside, from the first time it is seen (31.3) to the end | nobody | - | - | open |
+| Your door | open, both leaves folded flat back against the wall inside, from the first time it is seen (31.3) to the end | nobody | - | - | open |
 | The new copy | on the girl's side of the desk | the girl's both hands push it over 63.15-63.55 | then Ma'am's left hand flat on it 63.6-65 | - | desk = frame 0 |
 
 ## Who is where between beats (nobody pops)
