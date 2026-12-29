@@ -3,7 +3,7 @@ Read after your own look.
 
 ## LOOKs of the one-go report
 - **"Flips front to back" 4.17, 13.33, 36.37, 57.37:** you turn round on the spot. The card narrows and widens again in about 0.1 s, as in the earlier films; at 13.33 it is the fright, at 57.37 the head that turns to us.
-- **"You jump" 13.47, 32.37, 50.03, 51.37, 55.93:** the start of a fright or the first or last step of a run (a shiver of 1 to 2 cm, the brake), and at 55.93 the last centimetres of sitting down.
+- **"You jump" (13.47, 50.03, 51.37, 55.93 and the like in the run home):** the start of a fright or the first or last step of a run (a shiver of 1 to 2 cm, the brake), and at 55.93 the last centimetres of sitting down.
 - **22.90 "Ma'am jumps", a desk appears at the right:** the change to the next day happens at 22.88, when her door has left the picture on the left and your step has not entered it on the right (`route.js`, positions printed at 22.4 to 23.5). What the trace names is inside your house, behind its front wall.
 - **Pace:** the report says itself that this rule is not for Hindi films.
 
