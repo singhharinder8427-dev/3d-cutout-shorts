@@ -67,7 +67,7 @@
 {"file":"out/sfx/stick1.wav","t":40.14,"gain_db":-11,"duck":0.45},
 {"file":"out/sfx/gasp_child.wav","t":41.305,"gain_db":-17,"duck":0.6},
 {"file":"out/sfx/riser.wav","t":40.205,"gain_db":-13,"from":2.3000000000000003,"fade_in":0.7,"fade_out":0.02,"duck":0.66},
-{"file":"out/sfx/tear.wav","t":42.125,"gain_db":-4.5,"duck":0.5},
+{"file":"out/sfx/tear.wav","t":42.125,"gain_db":-2,"duck":0.35},
 {"file":"out/sfx/hit.wav","t":42.745,"gain_db":-8,"duck":0.72},
 {"file":"out/sfx/gasp2.wav","t":42.765,"gain_db":-13,"duck":0.55},
 {"file":"out/sfx/stab.wav","t":43.96,"gain_db":-14,"duck":0.7},

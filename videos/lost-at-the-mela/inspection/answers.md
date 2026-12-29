@@ -39,3 +39,9 @@ Small
 # One-go report after these repairs (29 Dec, 09:52, full run, no FAIL)
 Correction: the maker's one-go runs between 09:14 and 09:49 never started (the helper script was not executable), so round 2 found an old report. This one is real. New LOOKs, each opened:
 - 25.47 vendor's hand: the lens swings away from the cart. 26.60 Maa's hand comes down on the two hands. 21.30, 21.77, 60.23: first frame of a step, feet on the ground.
+
+# Final film: the LOOKs of film_check, each opened by the maker
+- P5: 0.37, 5.57, 20.03, 20.27, 25.23, 28.07, 28.63, 29.27: the lens moves fast. 52.0, 53.37: a face changes its expression.
+- P7 (54.5-56, 59-59.5): the frightened brother shivers, close to the lens; the background stands still.
+- P8 (28.2-28.47): the swing back from the gate to now passes empty ground and a blurred stall.
+- Heard only by machine (speech recogniser 222 of 228 words in the film, 224 in the bare voice; levels measured), not by ear.
