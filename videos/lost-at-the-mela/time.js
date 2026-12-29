@@ -50,7 +50,7 @@ export const MAABEND = -0.17;
 export const headOf = (who, T) => { const s = SIZE[who], p = who === 'maa' ? { x: MEM.gate.maa[0], z: MEM.gate.maa[1], bob: MAABEND } : place(who, T); const k = who === 'you' && T > EV.kneel ? sm(EV.kneel, EV.kneel + 0.6, T) * (1 - sm(EV.rise, EV.rise + 0.6, T)) : 0; return [p.x + 0.06 * k, HEADY * s + (p.bob || 0) - 0.27 * k, p.z + 0.19 * k, HEADR * s]; };
 /** where two hands are joined */
 export const JCART = [-1.71, 0.47, 1.76], JGATE = [0.57, 0.47, 3.27], GIVE = [-2.15, 0.78, 2.2];
-export function joint(T) { const m = mem(T); if (m === 'cart') return T < EV.slip ? JCART : [-1.7, 0.47, 1.92]; if (m === 'gate') return JGATE; const a = place('you', T), f = T > 44.8 ? 'other' : 'bittu', b = place(f, T), u = 0.47; return [lerp(a.x, b.x, u), 0.46 + 0.012 * Math.sin((T / END) * Math.PI * 2 * 48), lerp(a.z, b.z, u)]; }
+export function joint(T) { const m = mem(T); if (m === 'cart') return T < EV.slip ? JCART : [-1.68, 0.47, 1.83]; if (m === 'gate') return JGATE; const a = place('you', T), f = T > 44.8 ? 'other' : 'bittu', b = place(f, T), u = 0.47; return [lerp(a.x, b.x, u), 0.46 + 0.012 * Math.sin((T / END) * Math.PI * 2 * 48), lerp(a.z, b.z, u)]; }
 /** your raised palm while you look at it (the left hand in the picture) */
 export const PALM = [-0.22, 0.79, PALM_AT + 0.36];
 /** kneeling beside the burst gola: 0..1, where the body is then, and where the palm is held over it */

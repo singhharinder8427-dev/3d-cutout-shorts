@@ -30,3 +30,12 @@ Small
 - 29.25 and 30.1: people narrow more as they turn. 30.0-30.3: the lens rises to 1.2 there; your face is seen over Bittu's head, the overlap is short.
 - 43.3-43.7: the girl is not on the man's shoulders in the crowd surge, so no face hangs in from the top edge.
 - 52.6-54.3: your head is whole while you kneel. 54.93: the skin stays pale from the kneel to the end; the colour comes back at 60.53, when only the chin is still in a corner of the picture.
+
+# Picture gate, round 2 (passed): the three small faults, repaired before the render
+- Rope shadow on the faces (30.7-31.6, 48.5-48.6): the horn's rope and hangers cast no shadow now.
+- 23.8-25.2: the clasp stands farther out from the farmer, a yellow cuff is on the small hand, the farmer's own hand is up on his sash.
+- 21.3: Bittu's lips stay clean in the whole cart memory; orange only in the evening, after he has eaten.
+
+# One-go report after these repairs (29 Dec, 09:52, full run, no FAIL)
+Correction: the maker's one-go runs between 09:14 and 09:49 never started (the helper script was not executable), so round 2 found an old report. This one is real. New LOOKs, each opened:
+- 25.47 vendor's hand: the lens swings away from the cart. 26.60 Maa's hand comes down on the two hands. 21.30, 21.77, 60.23: first frame of a step, feet on the ground.

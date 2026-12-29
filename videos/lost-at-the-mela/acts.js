@@ -27,7 +27,7 @@ export const G = {
 /** the four who hold hands build their gestures from the clasp */
 export function handsOf(who, T, c) {
   if (who === 'you') return you(T, c); if (who === 'bittu') return bittu(T, c); if (who === 'other') return other(T, c); if (who === 'maa') return maa(T, c);
-  if (who === 'farmer' && mem(T)) return G.rest(T, c).map((q, k) => mix(q, q, 1, k, c.person));
+  if (who === 'farmer' && mem(T)) { const q = G.rest(T, c); return [q[0], { p: [0.02, 0.8, 0.12], curl: 0.85, f: V(-0.6, 0.6, 0) }]; }
   return seq(SEQ[who], T, c);
 }
 const pickI = (L, T) => { let i = 0; while (i + 1 < L.length && T >= L[i + 1][0] - (L[i + 1][2] ?? 0.3)) i++; return i; };
@@ -100,8 +100,8 @@ for (const k in SAY) for (const s of SAY[k]) s.keys = lipKeys(WORDS, s.w[0], s.w
 const pick = (L, T) => { let k = L[0]; for (const q of L) if (q[0] <= T) k = q; else break; return k; };
 export function faceOf(who, T) {
   const f = pick(FACE[who], T); let e = f[1], m = f[2]; if (e === 'cry' && Math.floor(T * 8) % 2) e = 'cry2'; if (e === 'cry' || e === 'cry2') m = { ...m, tears: 1 };
-  // Bittu's lips: orange from his first bite on; clean before it
-  if (who === 'bittu') m = { ...m, lips: mem(T) === 'gate' || (mem(T) === 'cart' && T < EV.take + 0.8) ? 0 : 1 };
+  // Bittu's lips: orange from his first bite on; clean in both memories
+  if (who === 'bittu') m = { ...m, lips: mem(T) ? 0 : 1 };
   for (const s of SAY[who] || []) if (T >= s.a && T < s.b) return [pick(s.keys, T)[1], m]; return [e, m];
 }
 void GOLA; void exAt; void kneel;
