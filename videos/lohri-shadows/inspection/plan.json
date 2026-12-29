@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 2,
- "passed": false,
- "time": "2026-12-29 08:51 UTC",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-29 09:05 UTC",
  "subject": "storyboard.md",
- "subject_sha": "c65a5fa3790f939fe0fec334af4427450c6811057d422bc65ac94b9a423c6251",
- "sources": "15dee40d40b6ca2240277b441dd3f4f8892c7fbca9d97fa05a5e040ff054956e",
+ "subject_sha": "498e0ffecc8739473d5a7b48c7284efe45e9fa8ec0751a50ae21a1166220f1ba",
+ "sources": "4f78f49b676e50c0b70a58f9a896c3acae1236cebd5f8b8376d11eb20aa087df",
  "items": {
   "T1": [
    "pass",
@@ -37,7 +37,7 @@
   ],
   "B3": [
    "pass",
-   "28.9-30.3 s: the lens now finds Mini (x 0.41), Mummy (0.71), Fufa (0.92) and the others inside the picture as each voice stops, from 29.5 on 'करके सब चुप'. Dada (0.04), Dadi (0.09) and Guddi (0.06) are half cut at that moment: small."
+   "Measured at each silence: Mini x 0.26, Mummy 0.61, Guddi 0.20, Fufa 0.81, Dadi 0.18, Papa 0.83, Chachi 0.75, Dada 0.15; nobody cut at the edge, spread over 1.3 s. The first three read one by one, the last five still come fast."
   ],
   "B4": [
    "pass",
@@ -69,11 +69,11 @@
   ],
   "B12": [
    "pass",
-   "Your shadow goes at 49.75 when its place is at x 1.5, well outside; the note slides to the cane sheaf at 62.2-63.4 far outside the picture and is not in the rise or frame 0; Dadi's notes are in her fist from her first frame."
+   "Props table row 'Two notes' now ends in 'your jacket pocket 37.0'; the fallen note also has a full path, from the hand at 47.7 to the bare earth and under the charpai."
   ],
   "B11": [
    "pass",
-   "30.9-32.2 s: all ten heads are ahead of the lens and at or inside the edges (Chacha x 0.05, Bua 0.92), your own head below them at y 0.69. Papa is half covered by Chachi: small."
+   "31.0 and 32.0 s stills: Chachi has moved left, Papa's both eyes and half his moustache show beside her hair, Fufa's chattering teeth show on her other side. The storyboard now says the same."
   ],
   "HI-T1": [
    "pass",
@@ -100,8 +100,8 @@
    "Charpai with quilt, chulha with saag, phulkari on a line, chillies, hand pump, cycle, slippers at the door, all placed on the plan."
   ],
   "HI-B6": [
-   "fail",
-   "46.3-48.6 s: your arm is now on the open side, but your shadow's hand lands in the middle of his chest shadow (x 0.64 to 0.56, his chest 0.54-0.70 to 0.45-0.62) and the two head shadows overlap. Dark on dark: the hand that takes your hand cannot be seen."
+   "pass",
+   "46.7-48.7 s, stills of the key picture: your shadow left, his right with the whole fan turban under the coping, a wide strip of lit wall between them, and his arm comes out of his outline to your shadow's hand on that bare wall. He is clearly darker, so the two never merge. Before (5.8-7.0 s) and after (54.2 s) read too."
   ],
   "HI-B7": [
    "pass",
@@ -111,48 +111,31 @@
  "faults": [
   {
    "id": "HI-B6",
-   "at": 46.7,
-   "what": "The clasp is not in 'the free wall between the two heads', because there is no free wall. The note hand is 13.5 degrees round from you and he stands 12.5 degrees round, so the fire throws your shadow's hand on his own breast: x 0.64 at 46.7, 0.56 at 48.3, while his chest shadow covers 0.54-0.70 and 0.45-0.62 at that height (y 0.44). The two head shadows also run into each other (at 46.7 yours ends at 0.51, his begins at 0.42; at 48.3 0.42 and 0.32). Both are the same plum brown, so the held key picture is one dark lump and nobody sees a hand closing on a hand. Move him further round (or the lens and wall so the gap opens), let your hand end clearly short of his body, and have his arm come out into bare wall; then test in route_check.mjs that both hands lie outside both bodies and heads for 46.7-49.1.",
-   "weight": "serious"
-  },
-  {
-   "id": "B12",
-   "at": 36.9,
-   "what": "The props table still sends last year's notes 'into your sweater pocket'; you wear a quilted jacket now.",
+   "at": 48.8,
+   "what": "From 48.8 the grip comes apart in the present build: your shadow is pulled sideways but his hand stays, so at 48.9-49.2 your shadow's hand sticks out to the right of his and he touches your shadow's cheek instead. The storyboard says he holds the hand until 49.75. Let his hand follow the pulled hand (route_check.mjs only tests an assumed point, not the drawn hands). Repair before the picture gate.",
    "weight": "small"
   },
   {
-   "id": "B11",
-   "at": 31.0,
-   "what": "Chachi stands in front of Papa and covers about half of his face, the mouth included, for the whole look (30.6-32.2). The storyboard says the opposite, that she hides half behind him. Move one of them sideways.",
+   "id": "HI-B6",
+   "at": 7.6,
+   "what": "The storyboard says nothing stands under his drum but bare wall and the speaker is further left. In the stills the speaker on its stool is in front of his chest and drum from about 7.6 to 9.3 s, so it hides the drum in the end of the 'before' picture and on the word 'ढोल' (9.27). Move the speaker or him, or correct the text.",
    "weight": "small"
   },
   {
-   "id": "B3",
-   "at": 30.1,
-   "what": "Dada (x 0.04), Dadi (0.09) and Guddi (0.06) are cut by the left edge at the moment their mouths shut, and five voices stop within 0.3 s; only the first few read as 'one by one'.",
+   "at": 53.6,
+   "what": "The storyboard says the wall comes back bare at 53.6; in the still his fan turban and head already stand at the right edge then, before 'ढोल वाली' (54.3).",
    "weight": "small"
   },
   {
-   "at": 27.4,
-   "what": "The lens now has room for his turban, but the wall does not: measured from the drawing on cast.png, the fan's top would fall at 3.4-3.7 m on a 3 m wall, its base at 2.9-3.1 m. At the speaker most or all of the fan is missing. The same happens in the 'before' picture (top 3.3 m at 7.0 s, 3.8 m at 8.3 s) and at your ear (3.8 m at 61.0 s). It is the mark he is known by.",
+   "at": 33.8,
+   "what": "Last year's you now comes from the left as written, but Mummy's big face near the lens covers most of him at 33.8, so his entrance is hardly seen.",
    "weight": "small"
   },
   {
-   "at": 33.4,
-   "what": "Beat 9 has the sides swapped: by the camera, last year's you comes in from the LEFT edge (x 0.00 at 33.7) and stops at x 0.2, Dadi comes from the RIGHT (x 0.95 at 34.3).",
-   "weight": "small"
-  },
-  {
-   "at": 48.4,
-   "what": "The fallen note is better placed (x 0.66, y 0.75) but still in the caption band (0.64-0.77); a word can sit against it.",
-   "weight": "small"
-  },
-  {
-   "at": 53.7,
-   "what": "The bare wall behind you is in the picture from about 53.6 (x 0.4-0.7), not from 54.2 as the storyboard's own check says; the twist shows during 'चैन'.",
+   "at": 47.0,
+   "what": "A cut strip of Dadi (orange shawl, bag) stands at the right edge through the key picture, 46.3-48.8.",
    "weight": "small"
   }
  ],
- "summary": "Six of the seven checks sent back are repaired: nobody and no shadow pops in view any more, the silences and all ten faces are in the picture, and the new clothes are compared. The key picture is still not right: in the numbers your shadow's hand falls on his own chest and the two shadows merge, so the hand that takes yours cannot be seen. Judged from the storyboard, the camera curve and the cast sheet; no picture of the scene exists yet."
+ "summary": "Repair check: the serious fault is gone, the two shadows' hands now meet on bare lit wall and can be seen, and the props, faces, silences, turban, sides and fallen note are put right. Judged from the storyboard, the camera numbers and 46 half-size stills of the present build, not in motion and not by ear; two small mismatches between storyboard and build (the grip after 48.8 s, the speaker in front of the drum) should be repaired before the picture gate."
 }

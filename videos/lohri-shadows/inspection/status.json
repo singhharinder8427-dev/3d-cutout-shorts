@@ -34,9 +34,14 @@
    "2026-12-29 08:49 UTC",
    "storyboard",
    "storyboard v2 after inspector round 1"
+  ],
+  [
+   "2026-12-29 09:00 UTC",
+   "build",
+   "world, people, shadows built; first one-go check"
   ]
  ],
- "stage": "storyboard",
- "note": "storyboard v2 after inspector round 1",
- "time": "2026-12-29 08:49 UTC"
+ "stage": "build",
+ "note": "world, people, shadows built; first one-go check",
+ "time": "2026-12-29 09:00 UTC"
 }

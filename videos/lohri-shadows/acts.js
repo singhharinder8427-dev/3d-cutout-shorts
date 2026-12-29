@@ -22,8 +22,8 @@ export const falls = () => PATHS;
 export const feetOf = (n, T) => RING[n](T);
 // ================================================================ the memory at the gate: places in the turning frame (u, v), the ring stands at 270 there
 const at270 = (u, v) => turn(35, u, v);
-const B0 = [0.02, 4.95], babaUV = (T) => { const a = sm(EV.bye - 0.1, EV.bye + 2.3, T); return [lerp(B0[0], 1.0, sm(EV.bye - 0.1, EV.bye + 1.1, T)), lerp(B0[1], 8.6, a * a * 0.35 + a * 0.65)]; };
-const you0UV = (T) => { const b = sm(EV.shut - 0.55, EV.shut - 0.05, T); const e = sm(33.3, 34.1, T); return [lerp(lerp(2.05, 0.6, e), 0.66, b), lerp(lerp(lerp(3.55, 3.92, e), 3.74, sm(34.15, 34.8, T)), 3.8, b)]; }, dadi0UV = (T) => { const g = sm(36.3, 37.7, T); const e = sm(33.45, 34.6, T); return [lerp(lerp(-2.05, -0.6, e), -1.9, g), lerp(lerp(3.55, 3.78, e), 3.5, g)]; };
+const B0 = [-0.1, 4.95], babaUV = (T) => { const a = sm(EV.bye - 0.1, EV.bye + 2.3, T); return [lerp(B0[0], 1.0, sm(EV.bye - 0.1, EV.bye + 1.1, T)), lerp(B0[1], 8.6, a * a * 0.35 + a * 0.65)]; };
+const you0UV = (T) => { const b = sm(EV.shut - 0.55, EV.shut - 0.05, T); const e = sm(33.3, 34.1, T); return [lerp(lerp(2.05, 0.46, e), 0.62, b), lerp(lerp(lerp(3.55, 3.92, e), 3.74, sm(34.15, 34.8, T)), 3.8, b)]; }, dadi0UV = (T) => { const g = sm(36.3, 37.7, T); const e = sm(33.45, 34.6, T); return [lerp(lerp(-2.05, -0.52, e), -1.9, g), lerp(lerp(3.55, 3.78, e), 3.5, g)]; };
 const MEM = { you0: walker('you0', (T) => at270(...you0UV(T)), () => [0, 1], { t0: 33.0, t1: 42.35 }), dadi0: walker('dadi0', (T) => at270(...dadi0UV(T)), () => [0, 1], { t0: 33.0, t1: 42.35 }), baba: walker('baba', (T) => at270(...babaUV(T)), () => [0, 1], { t0: 33.0, t1: 42.35 }) };
 export const memPlace = (n, T) => { const [x, z] = at270(...{ you0: you0UV, dadi0: dadi0UV, baba: babaUV }[n](T)); return { x, z }; }, memFeet = (n, T) => MEM[n](T);
 export const memShow = (n, T) => T > 33.3 && T < 42.35 && (n !== 'dadi0' || T < 38.4);
@@ -100,7 +100,7 @@ const LAND = (() => { const [x, z] = polar(180 + 270 - 31, 1.62); return V(x, 0.
 export const freeze = (T) => T > EV.hush && T < 49.6;
 export function him(T) {
   const a = 180 + ring(T) + ghostOff(T), r = ghostR(T), [x, z] = polar(a, r), rad = a * Math.PI / 180, right = V(-Math.cos(rad), 0, Math.sin(rad)), up = 1, on = T < 29.35 || T > 42.35, L = V(0, FIREY, 0);
-  const bow = (t0, t1, k) => k * sm(t0, t0 + 0.45, T) * (1 - sm(t1, t1 + 0.4, T)), lean = 0.0 + bow(13.9, 15.6, 0.3) * -1 + bow(17.3, 18.1, -0.26) * -1 + bow(19.0, 21.2, 0.3) + bow(44.9, 46.2, 0.12) + sm(EV.lean, EV.lean + 0.7, T) * (1 - sm(63.6, 64.2, T)) * 0.4, laugh = sm(61.2, 61.5, T) * (1 - sm(62.2, 62.5, T)), sh = 0.02 * laugh * Math.sin(T * 30), grow = 1 + 0.08 * sm(EV.lean, EV.lean + 0.7, T) * (1 - sm(63.6, 64.2, T));
+  const bow = (t0, t1, k) => k * sm(t0, t0 + 0.45, T) * (1 - sm(t1, t1 + 0.4, T)), lean = 0.0 + bow(13.9, 15.6, 0.3) * -1 + bow(17.3, 18.1, -0.26) * -1 + bow(19.0, 21.2, 0.3) + bow(44.9, 46.2, 0.12) + sm(EV.lean, EV.lean + 0.7, T) * (1 - sm(63.6, 64.2, T)) * 0.34, laugh = sm(61.2, 61.5, T) * (1 - sm(62.2, 62.5, T)), sh = 0.02 * laugh * Math.sin(T * 30), grow = 1 + 0.08 * sm(EV.lean, EV.lean + 0.7, T) * (1 - sm(63.6, 64.2, T));
   // bending is a curve of the back: the feet stay, the turban comes down to somebody's ear. + = to the picture's left
   const TH = lean * 1.55, spine = (y) => { const Y0 = 0.62, Y1 = 1.08; if (y <= Y0 || Math.abs(TH) < 1e-4) return [0, y, 0]; const u = Math.min(1, (y - Y0) / (Y1 - Y0)), th = TH * u, k = (Y1 - Y0) / TH; let X = -k * (1 - Math.cos(th)), Y = Y0 + k * Math.sin(th); if (y > Y1) { X -= (y - Y1) * Math.sin(TH); Y += (y - Y1) * Math.cos(TH); } return [X, Y, th]; };
   const bend = (bx, by) => { const [X, Y, th] = spine(by); return [X + bx * Math.cos(th) + sh * by, Math.max(0, Y + bx * Math.sin(th)) + 0.012 * laugh * Math.abs(Math.sin(T * 15))]; };

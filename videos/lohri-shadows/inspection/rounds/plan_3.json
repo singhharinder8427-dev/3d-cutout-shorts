@@ -1,0 +1,141 @@
+{
+ "gate": "plan",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-29 09:05 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "498e0ffecc8739473d5a7b48c7284efe45e9fa8ec0751a50ae21a1166220f1ba",
+ "sources": "4f78f49b676e50c0b70a58f9a896c3acae1236cebd5f8b8376d11eb20aa087df",
+ "items": {
+  "T1": [
+   "pass",
+   "Ran speech recognition on a copy of vo.wav: all 220 words found, last line 'अगले साल ले लेना, बेटा' at 62.4-63.8 s; only two mishearings (एक-एक, फिर)."
+  ],
+  "T2": [
+   "pass",
+   "Script and captions are the same words as the take; tighten.py asserts it and my own recognition run agrees."
+  ],
+  "T3": [
+   "pass",
+   "tighten.py only cuts pauses and sets volume; no tempo change anywhere, 76.88 s to 64.11 s is all from the cut list."
+  ],
+  "T4": [
+   "pass",
+   "Cuts under 0.1 s are skipped in tighten.py; the words beside the joins were all recognised. Judged by numbers, not by ear."
+  ],
+  "T5": [
+   "pass",
+   "54-64 s runs slower than the rest by the same rough syllable count (5.5 against 6.5), with 0.23 s before the last quote; every word recognised."
+  ],
+  "B1": [
+   "pass",
+   "Last year's you is switched on at 33.3 s at x -0.19, behind the crowd's edge and outside the picture, and walks in at 33.7; Dadi starts at x 1.16 and enters about 34.2. The gate people go at 42.35 outside the picture. My own arithmetic agrees with route_check.mjs. One line, no cut."
+  ],
+  "B2": [
+   "pass",
+   "Fire at x 0.50, y 0.57 in frame 0, til bursts at 0.42, ring moving, lens sinking all four seconds; the throwing arm itself is at the right edge (small fault listed)."
+  ],
+  "B3": [
+   "pass",
+   "Measured at each silence: Mini x 0.26, Mummy 0.61, Guddi 0.20, Fufa 0.81, Dadi 0.18, Papa 0.83, Chachi 0.75, Dada 0.15; nobody cut at the edge, spread over 1.3 s. The first three read one by one, the last five still come fast."
+  ],
+  "B4": [
+   "pass",
+   "Beat 8 names a feeling for each of the ten faces and acts.js has them; in beat 1 Mummy, Chachi and Dada still only sing and clap, at the picture's edges."
+  ],
+  "B5": [
+   "pass",
+   "Punjabi courtyard with a Lohri fire is not on the used list; eleven listed people plus Baba with new clothes. Likeness of single items is under HI-B7."
+  ],
+  "B6": [
+   "pass",
+   "Plan of the yard names charpai, chulha, hand pump, cane, dung cakes, ploughs, cycle, rangoli, fields and roofs beyond the wall."
+  ],
+  "B7": [
+   "pass",
+   "'Every effect finished' follows til, smoke, plug, note, breath, tear and Baba's exit to the end; the note at the loop is the one gap, listed under B12."
+  ],
+  "B8": [
+   "pass",
+   "Five hero sounds named; the dhol is cut at 42.4 and 42.74-43.05 s is an empty gap in the take. The scream at 58.3 has only 0.15 s free before the quote."
+  ],
+  "B9": [
+   "pass",
+   "Heights in route.js: 4.1 down to 1.55 m by 6.8 s, 1.50-1.60 m until 63.1 s, one climb at the end."
+  ],
+  "B10": [
+   "pass",
+   "I ran route_check.mjs: 39.0 m, 4.4 m/s, 181 deg/s, no wall, fire or person hit. It prints 6 problems and 3 tilt turns where the storyboard says four and 1, and it does not test who can be seen popping."
+  ],
+  "B12": [
+   "pass",
+   "Props table row 'Two notes' now ends in 'your jacket pocket 37.0'; the fallen note also has a full path, from the hand at 47.7 to the bare earth and under the charpai."
+  ],
+  "B11": [
+   "pass",
+   "31.0 and 32.0 s stills: Chachi has moved left, Papa's both eyes and half his moustache show beside her hair, Fufa's chattering teeth show on her other side. The storyboard now says the same."
+  ],
+  "HI-T1": [
+   "pass",
+   "Storyboard's 5.3 syllables a second fits 220 words, about 340 syllables in 64.1 s, inside the 5.2-5.5 range."
+  ],
+  "HI-T2": [
+   "pass",
+   "Longest silences under -32 dB are 0.26 s at 42.8 (the hush) and 0.23 s at 62.2 (before the quote), both named in the storyboard; approved.md does not list them yet."
+  ],
+  "HI-B1": [
+   "pass",
+   "Ladder is written with times: shadow 4.5, drum 9.3, Chacha 13.2, Bua 17.3, living man 34.4, behind you 44.6, grin 62.4; no dead face shown."
+  ],
+  "HI-B2": [
+   "pass",
+   "The wagging 'next year' finger at 38.3-39.6 comes back on the wall at 61.4 with the same words."
+  ],
+  "HI-B3": [
+   "pass",
+   "The hanging plug (27.6) shows the dhol is not the speaker, the memory shows the debt, the note on the ground shows he cannot take it."
+  ],
+  "HI-B4": [
+   "pass",
+   "Charpai with quilt, chulha with saag, phulkari on a line, chillies, hand pump, cycle, slippers at the door, all placed on the plan."
+  ],
+  "HI-B6": [
+   "pass",
+   "46.7-48.7 s, stills of the key picture: your shadow left, his right with the whole fan turban under the coping, a wide strip of lit wall between them, and his arm comes out of his outline to your shadow's hand on that bare wall. He is clearly darker, so the two never merge. Before (5.8-7.0 s) and after (54.2 s) read too."
+  ],
+  "HI-B7": [
+   "pass",
+   "Chachi, Bua and Fufa are now compared; Fufa wears a green striped muffler tied over the head, you a turquoise quilted jacket. I looked at every figure on out/cast.png: Punjabi clothes, ten different heads."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-B6",
+   "at": 48.8,
+   "what": "From 48.8 the grip comes apart in the present build: your shadow is pulled sideways but his hand stays, so at 48.9-49.2 your shadow's hand sticks out to the right of his and he touches your shadow's cheek instead. The storyboard says he holds the hand until 49.75. Let his hand follow the pulled hand (route_check.mjs only tests an assumed point, not the drawn hands). Repair before the picture gate.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-B6",
+   "at": 7.6,
+   "what": "The storyboard says nothing stands under his drum but bare wall and the speaker is further left. In the stills the speaker on its stool is in front of his chest and drum from about 7.6 to 9.3 s, so it hides the drum in the end of the 'before' picture and on the word 'ढोल' (9.27). Move the speaker or him, or correct the text.",
+   "weight": "small"
+  },
+  {
+   "at": 53.6,
+   "what": "The storyboard says the wall comes back bare at 53.6; in the still his fan turban and head already stand at the right edge then, before 'ढोल वाली' (54.3).",
+   "weight": "small"
+  },
+  {
+   "at": 33.8,
+   "what": "Last year's you now comes from the left as written, but Mummy's big face near the lens covers most of him at 33.8, so his entrance is hardly seen.",
+   "weight": "small"
+  },
+  {
+   "at": 47.0,
+   "what": "A cut strip of Dadi (orange shawl, bag) stands at the right edge through the key picture, 46.3-48.8.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check: the serious fault is gone, the two shadows' hands now meet on bare lit wall and can be seen, and the props, faces, silences, turban, sides and fallen note are put right. Judged from the storyboard, the camera numbers and 46 half-size stills of the present build, not in motion and not by ear; two small mismatches between storyboard and build (the grip after 48.8 s, the speaker in front of the drum) should be repaired before the picture gate."
+}
