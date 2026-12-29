@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 1,
+ "round": 2,
  "passed": false,
- "time": "2026-12-29 08:43 UTC",
+ "time": "2026-12-29 08:53 UTC",
  "subject": "storyboard.md",
- "subject_sha": "078e430e79ae4fa39c62661d0aa036a4957b7bc107b1b9132cf90756da2ab7b8",
- "sources": "6a8f304a3059399dd981baa682198ad68c788940333977f3a0a8765a6b704d85",
+ "subject_sha": "98295e58e146edd6f8c248e744c6ff5fe07b180ce76c8e4e43d32de8a82cf841",
+ "sources": "28031e3e35d78989dd5dd838cb75d1b9d083b70ffe5c796d5a6147824599bf49",
  "items": {
   "T1": [
    "pass",
@@ -37,7 +37,7 @@
   ],
   "B3": [
    "fail",
-   "Projected the planned things through route.js: the key results of beats 11, 12, 13 and 14 are out of the picture or inside a whip turn (33.2-37.0, 41-42.4, 43-43.9 s)."
+   "Drew 35.8-42 s. Repaired: the painted side slides by behind the heads 34.6-35.9; pedal foot and big front wheel share one picture 41.1-42.4; the truck no longer rolls back or sideways. Not repaired: the stop itself at 36.75-37.4 s cannot be seen, see fault."
   ],
   "B4": [
    "pass",
@@ -52,12 +52,12 @@
    "Named: patched tar, edge line, wet grass, mustard, banded shisham trunks, poles, stone with red thread, trunk, quilt and milk can in the jeep."
   ],
   "B7": [
-   "fail",
-   "15.3-15.9 s: the drop is planned to splash on the bumper, but the bumper sits at 0.99 to 1.08 of the picture height, under the captions and off the lower edge."
+   "pass",
+   "15.25-15.9 s at rest: drop leaves the board edge, falls, splashes on the bumper at 0.57 of the height, above the caption; spots stay. Splash is small, see fault."
   ],
   "B8": [
-   "fail",
-   "Six hero sounds are named, but three have no gap: horn 8.6-9.1 lies on हॉर्न देते, drop 15.34 on टपक, air brakes 36.85-37.3 on रुक जाता है."
+   "pass",
+   "Horn, drop (15.80-15.92) and horn behind (51.07-51.32) have a real gap by the word times; the air brake gap is only 0.05 s, small. Judged by numbers, not heard."
   ],
   "B9": [
    "pass",
@@ -73,7 +73,7 @@
   ],
   "B11": [
    "fail",
-   "43.48-43.78 s the voice says आगे है while the lens is already whipping away from the empty road; at 36.83 s on रुक nothing in the picture stops."
+   "43.05-44.05 s repaired: empty road, no lamp, held still 1.0 s on सबसे आगे है. But 39.6-40.1 s, new route: on ब्रेक लगा है there is an empty mustard field, then the jeep's own black board."
   ],
   "HI-T1": [
    "pass",
@@ -101,83 +101,80 @@
   ],
   "HI-B6": [
    "pass",
-   "Named in one sentence; 55.4-57.4 s your mouth (0.20-0.28 of the height) stands right above the words (0.36-0.60), 2 s, empty board before it. The first half is weak, see faults."
+   "32.8-33.2 s: board with रोको! whole and the mirror with his face in one picture; 55.7 s your mouth above the filling board. Mirror still small, see fault."
   ],
   "HI-B7": [
-   "fail",
-   "Compared the cast tables: 'You' in a knitted monkey cap repeats Aman (Manali tent) and Chhotu (Seven Children, brown monkey cap and hand-knit sweater); the table calls the cap new."
+   "pass",
+   "Cast table and stills 8.7 s: You now has a black spiky crop and red ear muffs on a yellow band; no Hindi storyboard I searched has ear muffs; the monkey cap is gone and its reuse is stated."
   ]
  },
  "faults": [
   {
+   "id": "B3",
+   "at": 36.8,
+   "weight": "serious",
+   "what": "The truck's stop still cannot be read. The storyboard says his front wheel, 'big in the lower half', stops at 36.75-37.4. In the stills only a dark half hub shows behind the jeep's tub, the quilt and the seat back; from 37.2 to 37.6 it is a black tyre edge behind the tub, under the caption. It comes clear only at 37.8, when it already stands still. The other promised sign, the flaring tail lamps, is far outside the left edge (x about -5). Without sound an old man is surprised and cries, and nothing says the truck stopped. Show the wheel unobstructed while it still turns and then stops, or give a stop that is visible in this frame (cab dips forward, beard, garland and mirror swing, he is thrown towards the wheel)."
+  },
+  {
    "id": "B11",
-   "at": 43.0,
+   "at": 39.8,
    "weight": "serious",
-   "what": "The proof of the twist, 'nobody is in front any more', is not seen. The lens whips round at up to 143 deg/s, points at the empty road under 45 deg/s for only 0.13 s (43.28-43.42) and whips away at 228 deg/s while the voice says आगे है (43.48-43.78). The second stone promised there is not in that view. Hold the empty road at least 0.7 s, on सबसे आगे, and turn to the faces on रुक नहीं सकता."
+   "what": "New, from the repaired route. The lens leaves the driver at 39.4 s, in the middle of his line. On ब्रेक (39.69-39.95), the word that explains the film, the picture is an empty dark field, 39.65 to about 39.95 with nobody in it. Then at 40.0-40.1 the jeep's own empty black board with its red and yellow border fills the middle of the picture: the storyboard itself says it must never be seen before 52 s, and it gives the ending away. Stay on the driver through लगा है (40.28), or turn back by a way that keeps him or the two faces in view and never shows the jeep's tail."
   },
   {
    "id": "B3",
-   "at": 35.0,
-   "weight": "serious",
-   "what": "The overtaking and the truck's stop cannot be read. (a) From 33.2 to 35.6 s no part of the truck is in the picture, although beat 11 promises its painted side sliding past behind you. (b) At रुक (36.83) both right-hand wheels are out of the frame (front 1.07 of the height, rear left of it), and the truck slides back at 2.35 m/s before the brake and 2.2 after it: nothing visibly stops. (c) In time.js the truck rolls BACKWARDS on the road for 1.36 m from 33.6 to 37 s, wheels too (truckRoll 71.93 to 70.57), because it falls back faster than the road moves. (d) After the wheels have stopped the truck still slides 0.6 m sideways across the road (truckX minus roadX: -0.78 at 36.83, -1.37 at 39.0). Let the jeep speed up as it passes, finish the move to the verge before the stop, and show a wheel or a jolt stopping."
-  },
-  {
-   "id": "B3",
-   "at": 41.8,
-   "weight": "serious",
-   "what": "'The brakes do not work' has no visible result. Beat 13 promises the jeep's front wheel turning in the same picture as the pedal, but that wheel (jeep.js, z -1.45) projects to x 1.68-1.76, y 0.84-0.89, far outside the right edge, the rear wheel is outside the left one, and the pedal itself is at the edge (x 0.90-0.97). Without sound we see a man stamping and nothing else. Reframe so foot and turning wheel, or foot and running road, are both seen."
+   "at": 36.2,
+   "weight": "small",
+   "what": "On the way to the rear floor the lens brushes past Papa: 36.1-36.35 s his face fills up to half the picture, lies under the caption जाती है and covers you, and his expression changes from angry to startled right there. About a quarter second, but close and large. Pass higher or further out."
   },
   {
    "id": "B7",
-   "at": 15.4,
-   "weight": "serious",
-   "what": "The drop's landing is off screen: at 14.6-15.8 s the bumper is at 0.97 to 1.08 of the picture height, under the captions and then below the frame, and the lens leaves at 15.6. The splash and the yellow spots, a hero moment, are not seen (the user's old complaint: water without a splash). Lower or widen the view, or give the drop a ledge at the board's lower edge above the caption band."
-  },
-  {
-   "id": "B3",
-   "at": 8.6,
+   "at": 15.7,
    "weight": "small",
-   "what": "The bulb horn that triggers the first scare is outside the picture (HORN in jeep.js projects to x -0.13 at 8.45 and -0.12 at 8.6), and the lens whips away from 8.68 s. Papa's hand leaves the frame and squeezes nothing we see."
-  },
-  {
-   "id": "B11",
-   "at": 32.8,
-   "weight": "small",
-   "what": "रोको! is whole at 32.8 s and the lens starts turning at 33.0: about 0.2 s at rest for the most important word of the film. The half second of silence after it (33.02-33.51) is spent on the whip. Keep the lens until about 33.3."
+   "what": "The splash is a few dots about 10 px wide, and the drop is the same yellow as the bumper's glowing stripes. Make drop and splash bigger and let them land on a dark or white stripe. Meanwhile the letters are cropped at the top and both sides (त दा), so nothing readable is left above the drip."
   },
   {
    "id": "HI-B6",
-   "at": 32.0,
+   "at": 32.8,
    "weight": "small",
-   "what": "First half of the connection: in the shared picture the mirror is only about 130 px high of 1920, at the right edge (x 0.88), so his mouth is a few millimetres on a phone. Make the mirror and mouth clearly larger beside the board."
+   "what": "The mirror in the shared picture grew only from about 130 to about 175 px of 1920; his mouth is still a few pixels and white beard is all one sees on a phone. The first half of the connection stays weak here; the close view at 17-19 s carries it."
   },
   {
    "id": "B8",
-   "at": 36.9,
+   "at": 37.3,
    "weight": "small",
-   "what": "The storyboard claims gaps that are not there: the pause at 9.33 s is 0.06 s, and the drop and the air brakes lie on their own words. Shift them into the next pause or keep them well under the voice."
+   "what": "The storyboard says the brake hiss is alone at 37.25-37.35, but है lasts to 37.30 and और starts at 37.35: 0.05 s. Same for 38.33-38.48 (है ends 38.39). Correct the numbers or duck the hiss under the voice."
   },
   {
-   "id": "HI-B7",
-   "at": 5.0,
+   "at": 9.4,
    "weight": "small",
-   "what": "The hero's monkey cap was worn in Manali tent and in Seven Children. Give him another winter head, and correct the cast table."
+   "what": "First pass of the stone is now good (12 readable at the left edge at 2.6 s). The second pass lies in the fastest turn of the film (260 deg/s) and is on screen about 0.1 s, cut by the edge: nobody will count it. Third time stays half prepared."
   },
   {
    "at": 57.9,
    "weight": "small",
-   "what": "The loop is called a match cut, but only the board matches: at 57.8 s your head (0.09-0.24 of the height), Papa's back and the jeep are still above it and turn into the truck's painted tail in one frame. Plan what covers or carries that change."
+   "what": "Loop: board, border and letters match exactly at 57.87 and 0.01 s. Your face, the glow of the letters and the pale bumper still change in one frame. The storyboard now calls this intended; the brightness jump of the letters could at least be matched."
   },
   {
-   "at": 10.5,
+   "at": 37.6,
    "weight": "small",
-   "what": "'For the third time' is not prepared in the storyboard: the second pass (9.8-11 s) is not mentioned, logic.md says lines 2 and 5 but the numbers give 1 and 3, and the stone is then a 100-150 px thing at the left edge while everyone reads the board. Make its first two passes noticeable (red thread, broken corner in the headlamp)."
+   "what": "37.4-37.9 s the yellow edge of the jeep's own board, with a red glow, stands up like a loose plank in front of the truck door."
+  },
+  {
+   "at": 36.9,
+   "weight": "small",
+   "what": "36.5-37.2 s a black slab (the driver's seat back) stands across the edge of his head and shoulder."
+  },
+  {
+   "at": 15.3,
+   "weight": "small",
+   "what": "Storyboard text lags behind the route: the height plan does not name the new dip to 1.24 m at 15.3 s, and the paper test says nobody is cut, while route_check.mjs prints the driver cut at 39.5 s."
   },
   {
    "at": 12.0,
    "weight": "small",
-   "what": "Five half turns between 3.8 and 20 s (peaks up to 242 deg/s), three of them within 8.7-14.5 s: board, faces, board, faces, board. Inside the limits, but on a phone it may feel like being swung about. Joining two of them would also free time for the horn."
+   "what": "The five half turns between 3.8 and 20 s are kept, now explained in the storyboard; the peak rose from 242 to 262 deg/s. Still a risk of feeling swung about on a phone."
   }
  ],
- "summary": "The idea, the voice and the last picture (your silent mouth above the wet words) work. Sent back because four promised pictures fail in the numbers: the empty road ahead, the overtaking and stop, the useless brake and the splash. Sound judged only by measurement and speech recognition; framing by projecting the plan through route.js, working tree of 08:43 UTC, because route.js and time.js were being changed while I judged; rerun the numbers if they moved again."
+ "summary": "Repair check, seconds sent back only: the empty road, the useless brake, the passing truck, the drop, the horn and the new head are repaired, seen in stills I drew. Sent back again for two things in one passage, 36.7-40.2 s: the truck's stop is hidden behind the jeep, and the turn back shows an empty field on the word ब्रेक and then the jeep's secret board. Sound judged by word times only, not heard."
 }

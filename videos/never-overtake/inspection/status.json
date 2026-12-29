@@ -19,9 +19,14 @@
    "2026-12-29 08:38 UTC",
    "storyboard",
    "57.5 s take, storyboard written"
+  ],
+  [
+   "2026-12-29 08:49 UTC",
+   "build",
+   "camera passes, first one-go running"
   ]
  ],
- "stage": "storyboard",
- "note": "57.5 s take, storyboard written",
- "time": "2026-12-29 08:38 UTC"
+ "stage": "build",
+ "note": "camera passes, first one-go running",
+ "time": "2026-12-29 08:49 UTC"
 }
