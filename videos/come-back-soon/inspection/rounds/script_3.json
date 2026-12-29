@@ -1,0 +1,121 @@
+{
+ "gate": "script",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-29 07:58 UTC",
+ "subject": "script.txt",
+ "subject_sha": "ab05037deb0ebe352d03d99b7bb7f9c7cdd7816b3be604be57314a8aecf31429",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "No line claims a real fact or custom; sources.md says story, family and rule are invented, so there were no sources to open."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check with --max 70 (listed in approved.md): 13 pass, 1 warn, 0 fail. The warning is line 1 at 4.6 s, but its first half, 'जल्दी आना कहना मना है', is already clear in under 3 s."
+  ],
+  "S3": [
+   "pass",
+   "Went through all 15 lines: farewell at the door, frozen family and one smile, jalebi at the city door, bolts, a child pulled away, smell under the door, latch, two brothers in the doorway. Line 13 is the rule told in words, but the two brothers side by side can carry it."
+  ],
+  "S4": [
+   "pass",
+   "Read as a stranger: line 3 now says 'दादाजी के बड़े भाई', so 'बड़े दादाजी' in line 6 is clear; line 4 explains the habit; line 12 says 'जल्दी आना' in full; line 14 says you look back. Nobody acts before being introduced; 'बड़ी दादी' in line 6 is understood as his wife. Why he leaves from this house is still only in the picture plan."
+  ],
+  "S5": [
+   "pass",
+   "Compared with the scripts of 12 other Hindi films. Jalebi, the brother who had returned and the turned farewell are new. Line 13 has the same build as No One Cries' last line ('... वो लौट आता है'), and an older relative who once did it is the same device; that is the double down the user picked, no sentence is copied."
+  ],
+  "S6": [
+   "pass",
+   "Nobody is real or named. The death is 'आख़िरी विदाई' in line 2 and 'गुज़रे थे' in line 12: gentle, not shown, no cause."
+  ],
+  "S7": [
+   "pass",
+   "Line 15 '\"बेटा, अब तू जल्दी आना,\" जबकि' runs into line 1 'इस घर में \"जल्दी आना\" कहना मना है': it makes sense and sharpens the threat. No subscribe line."
+  ],
+  "HI-S1": [
+   "pass",
+   "All 15 lines are in Devanagari with everyday words; the least casual one is 'आख़िरी विदाई' in line 2, which everybody knows."
+  ],
+  "HI-S2": [
+   "fail",
+   "Said all 15 aloud. Line 6 'शायद दोनों का झगड़ा होगा' sounds like 'the two will perhaps fight'; people say 'झगड़ा हुआ होगा'. It was unambiguous in v2 with 'पुराना'. The other lines sound like speech."
+  ],
+  "HI-S3": [
+   "pass",
+   "'Never Say \"Come Back Soon\"' is English, 5 words, gives the rule and not the brother. No units in the script."
+  ],
+  "HI-S4": [
+   "pass",
+   "No line says it really happened and there is no 'made up' note in the script."
+  ],
+  "HI-S5": [
+   "pass",
+   "logic.md has 15 rows for 15 lines, all columns filled; bolts, night and Chacha's warning explain why nobody leaves. One thin spot: it does not say why Papa, who must know what his uncle is, lets you walk up to him in line 6."
+  ],
+  "HI-S6": [
+   "fail",
+   "The smile in line 3 is an early, fair clue that can be age or confusion. But line 6 (wife pulls you away) and line 7 (silent for years, smiling at the door) follow in a row, so a sharp viewer can guess by about 36 s, 10 s before line 11."
+  ],
+  "HI-S7": [
+   "fail",
+   "Rule in line 1, 'तुम' break it in line 2, first scare in line 3 at about 11 s, no label. The twist, line 11, starts at 46.1 of 65 s = 71%, before the 75-85% asked."
+  ],
+  "HI-S8": [
+   "pass",
+   "The death is in the idea the user picked for this batch (batch.json, approved.md), so the exception is applied: old age, only a farewell in line 2, no cause, no body, no gore."
+  ],
+  "HI-S9": [
+   "fail",
+   "A whole story under 70 s with a complete last line. But the project's counter gives 351 syllables, 65.0 s before any knock or held breath, over the guide of about 340 and at the top of 55 to 65 s."
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series part; one complete story without a part 2."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S2",
+   "at": 26.3,
+   "what": "Line 6 'शायद दोनों का झगड़ा होगा' can be heard as 'they will perhaps fight'. Say 'झगड़ा हुआ होगा'.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S6",
+   "at": 32.2,
+   "what": "Lines 6 and 7 both point at Bade Dadaji just before the twist, and line 7 repeats the smile of line 3, so the guess is open about 10 s early. In the picture keep him old and harmless there, not eerie.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S7",
+   "at": 46.1,
+   "what": "Twist at 71%, a little before the 75-85% window; shorter lines 12 to 14 would move it later.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S9",
+   "at": 65.0,
+   "what": "351 syllables, 65 s before knocks and held breaths, over the guide of about 340. It fits under 70 s only with a fast read (5.4 a second); line 2 (35) and line 6 (32) are the longest.",
+   "weight": "small"
+  },
+  {
+   "at": 15.9,
+   "what": "From the smile (11 s) to the smell of jalebi (36 s) there is no new scare, only unease, in the stretch where No One Cries lost viewers. The picture and sound of lines 5 to 7 must carry it.",
+   "weight": "small"
+  },
+  {
+   "at": 46.1,
+   "what": "No line says that Dadaji comes in; lines 11 to 13 explain, then it is morning. The plan must show him in the open doorway beside his brother, large and held.",
+   "weight": "small"
+  },
+  {
+   "at": 26.3,
+   "what": "logic.md does not say what Papa knows about his uncle or why he lets a child go up to him. Add it to row 6, and show Papa not noticing.",
+   "weight": "small"
+  }
+ ],
+ "summary": "A complete, clear story: the brother is now named at once, the reveal says the forbidden words in full, and the last line turns them on the viewer; no serious fault. Small points: one phrase in line 6 to correct before the voice take, slightly long, twist a little early and guessable. Judged by reading and syllable count only; nothing was heard."
+}

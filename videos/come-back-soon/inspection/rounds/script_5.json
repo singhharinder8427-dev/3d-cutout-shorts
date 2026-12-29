@@ -1,0 +1,110 @@
+{
+ "gate": "script",
+ "round": 5,
+ "passed": true,
+ "time": "2026-12-29 08:01 UTC",
+ "subject": "script.txt",
+ "subject_sha": "2d7539e881f9a97c9bb431009901361c0b6eab83e58d52fbed84c92dc1bb6c51",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "Invented story; sources.md says so, and no line claims a real custom, place or number."
+  ],
+  "S2": [
+   "pass",
+   "Ran it: the only FAIL is length against the default 55 s, and --max 70 (listed in approved.md) passes at 65 s. WARN hook 4.6 s."
+  ],
+  "S3": [
+   "pass",
+   "Lines 1 to 12, 14 and 15 are an act, a face or an object. Line 13 is a stated rule; it draws only as the two brothers side by side."
+  ],
+  "S4": [
+   "fail",
+   "Order holds and Chacha, Badi Dadi and the brother are placed before they matter, but in line 6 'शायद झगड़ा हुआ होगा' does not say between whom, and line 2 does not say whose mouth."
+  ],
+  "S5": [
+   "pass",
+   "Compared with all Hindi scripts in videos/: jalebi, the forbidden goodbye and the brother who opens are new. Shape and 'मैं आ गया' follow No One Cries on purpose (the picked double down); Second Lamp's knock is opened by the child, here by the dead brother."
+  ],
+  "S6": [
+   "pass",
+   "No real or named person. Dadaji's death is only 'आख़िरी विदाई' (line 2) and the brother's 'गुज़रे थे' (line 12); nobody is shown dying."
+  ],
+  "S7": [
+   "pass",
+   "Line 15 'अब तू जल्दी आना, जबकि' runs into line 1 'इस घर में जल्दी आना कहना मना है' as one sentence. No subscribe or follow."
+  ],
+  "HI-S1": [
+   "pass",
+   "All 15 lines Devanagari in home words (कुंडी, खुशबू, आदत, झट से); no bookish word found."
+  ],
+  "HI-S2": [
+   "pass",
+   "Said each line in my head (I cannot hear): 'मुँह से निकल जाता है', 'कोई हिलता तक नहीं', 'आ जा छोटे' are how people talk. The unclear part of line 6 is under S4."
+  ],
+  "HI-S3": [
+   "pass",
+   "'Never Say \"Come Back Soon\"': English, five words, gives the rule and not the brother. No units in the script."
+  ],
+  "HI-S4": [
+   "pass",
+   "No line says it is true or made up; sources.md promises the same for the description."
+  ],
+  "HI-S5": [
+   "fail",
+   "Every line has a row and the beliefs in rows 2 to 11 are sensible, but two holes are open: who saw Bade Dadaji carried out years ago and now sees him in the courtyard, and whether the rule existed before he came back."
+  ],
+  "HI-S6": [
+   "pass",
+   "The smile in line 3 is planted early and reads as age; lines 6 and 7 have ordinary reasons. All three point at one man, and nothing before line 11 says he died."
+  ],
+  "HI-S7": [
+   "fail",
+   "Rule broken in line 2, freeze and smile at 10.6 s, no label. But the twist (line 11) starts at 45.4 s of 64.6 s, 70 percent, under the 75 to 85 aim; its explanation in line 12 lands at 76 percent."
+  ],
+  "HI-S8": [
+   "pass",
+   "Death was in the idea the user picked for this batch; old age, no cause, no body, no gore. Used as the exception allows."
+  ],
+  "HI-S9": [
+   "pass",
+   "I counted 349 syllables, 64.6 s at 5.4 a second: under 70 and a whole story with no part 2. Slightly over 'about 340'. Line 15 is a whole thought before जबकि."
+  ],
+  "HI-S10": [
+   "na",
+   "Single film, not a series part."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S4",
+   "at": 25.4,
+   "what": "Line 6: 'शायद झगड़ा हुआ होगा' does not say who quarrelled; a listener can take it as you and Badi Dadi. 'दोनों में झगड़ा हुआ होगा' settles it. Line 2 also never says it is YOU who speaks; 'तुम' first comes in line 4, so the picture must show the child's mouth.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S5",
+   "at": 10.6,
+   "what": "logic.md does not say how neighbours or bearers at the farewell react to a man they saw carried out years ago (or that only the household is there), nor whether the rule began with his return. If it is older, Badi Dadi broke a known rule. One row each closes it; the script need not change.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S7",
+   "at": 45.4,
+   "what": "Twist begins at 70 percent, aim 75 to 85. Lines 12 to 15 still add the explanation, the rule and a second turn on the viewer, so the end is not empty.",
+   "weight": "small"
+  },
+  {
+   "at": 20.4,
+   "what": "Lines 5 to 7 (20 to 35 s) are three quiet set-up lines in the stretch where No One Cries lost most viewers. The pictures there must carry dread: bolts, the grab, the unblinking stare.",
+   "weight": "small"
+  },
+  {
+   "at": 52.4,
+   "what": "Line 13 explains what lines 11 and 12 already made clear; it is needed only to arm the last line, so keep its read quick.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The rule, the slip, the jalebi knock and the brother's 'I came back the same way' can be followed by a stranger, and the last line turns the loving sentence on the viewer and loops cleanly. No serious fault; five small ones. Judged by reading and syllable count, not by ear."
+}

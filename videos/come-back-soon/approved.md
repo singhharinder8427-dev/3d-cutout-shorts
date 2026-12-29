@@ -5,4 +5,14 @@
 
 ## Rules used on purpose
 - Length limit 70 s (rule H4 and this batch): `node tools/script-check.mjs videos/come-back-soon --max 70`.
-- The story is 16 lines; several are short.
+- 15 lines; several are short.
+- 29 Dec 2026: script v1 passed the script gate with 10 small points; v2 repairs them (two lines about Bade Dadaji merged into an event, "जल्दी आना" said in full at the reveal, no wording shared with No One Cries). The user's voice take is the approval.
+- 29 Dec 2026: v2 passed too (6 small points); v3 says who Bade Dadaji is, fixes two phrases and is shorter.
+- 29 Dec 2026: v3 passed (7 small points); v4 changes "झगड़ा होगा" to "झगड़ा हुआ होगा" and drops one word in line 2, as that inspector advised.
+- 29 Dec 2026: v4 passed (8 small points); v5 rewords lines 3, 6, 7 and 13 (जिससे; no echo of the last line of No One Cries).
+- 29 Dec 2026: v5 passed the script gate in round 5 (0 serious, 5 small). No round was ever sent back; the rounds were wording repairs before the voice take.
+
+## For the storyboard (from the script inspections)
+- Line 2: the child is seen saying it. Line 6: Badi Dadi and Bade Dadaji in one picture, so it is clear who quarrelled; Papa has his back turned.
+- Lines 5 to 7 carry the dread in the picture (bolts, the grab, the stare), but Bade Dadaji looks old, not eerie.
+- Lines 11 to 13: Dadaji large in the open doorway beside his brother, held.

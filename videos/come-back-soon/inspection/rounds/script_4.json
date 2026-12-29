@@ -1,0 +1,128 @@
+{
+ "gate": "script",
+ "round": 4,
+ "passed": true,
+ "time": "2026-12-29 07:59 UTC",
+ "subject": "script.txt",
+ "subject_sha": "99d7a45cf0494b1c74a05d0687afc59f34d111957f426216cc5cc2dd2a892433",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "invented story; sources.md says nothing is claimed as true and no line does"
+  ],
+  "S2": [
+   "pass",
+   "ran script-check --max 70: 0 FAIL, 1 WARN (line 1 is 4.6 s; the forbidden words are already said about halfway through it)"
+  ],
+  "S3": [
+   "pass",
+   "lines 1-12, 14, 15 each name a person or thing doing something: bolts, jalebi, cot, open door, two brothers; line 13 is the rule and has the two brothers side by side in logic.md row 13"
+  ],
+  "S4": [
+   "pass",
+   "line 4 explains where the habit comes from, line 5 sets up the bolt opened in line 10, line 12 explains the pull in line 6; Bade Dadaji is brought in at line 3 before he acts. Wording slips are under HI-S2"
+  ],
+  "S5": [
+   "fail",
+   "compared with the Hindi scripts: line 13 is built like the last line of No One Cries, and the 'it happened here once before' reveal is the same step"
+  ],
+  "S6": [
+   "pass",
+   "no real person; the death is only 'aakhri vidaai' in line 2, line 12 says only that he had passed away"
+  ],
+  "S7": [
+   "pass",
+   "line 15 'जबकि' runs into line 1 'इस घर में \"जल्दी आना\" कहना मना है': one full sentence, and it turns the rule on you. No subscribe"
+  ],
+  "HI-S1": [
+   "pass",
+   "all 15 lines in Devanagari, everyday words, none of the listed bookish words"
+  ],
+  "HI-S2": [
+   "fail",
+   "said each line aloud in my head: lines 3, 7 and 13 have a small slip each, see faults; the other twelve sound spoken"
+  ],
+  "HI-S3": [
+   "pass",
+   "Never Say \"Come Back Soon\": English, 5 words, one idea, twist not given; no units in the script"
+  ],
+  "HI-S4": [
+   "pass",
+   "no claim of truth and no made-up note in script or title"
+  ],
+  "HI-S5": [
+   "pass",
+   "logic.md has 15 rows for 15 lines; Papa's knowledge, why nobody warned you and why nobody leaves at night are answered sensibly"
+  ],
+  "HI-S6": [
+   "pass",
+   "the smile in line 3 can be age or confusion, line 6 gives a quarrel as the reason; nothing before line 11 says he died. The guess opens a little early, see faults"
+  ],
+  "HI-S7": [
+   "fail",
+   "wrong thing in line 1, first scare in line 3 at 10.6 s, no YOU tag; but the twist starts at 45.9 of 64.8 s, 71%, before the 75-85% window"
+  ],
+  "HI-S8": [
+   "pass",
+   "the user picked this idea with the death in it (batch hindi-2 notes); peaceful, not shown, no cause, nothing gory"
+  ],
+  "HI-S9": [
+   "fail",
+   "counted 350 syllables, 64.8 s at 5.4 a second: under 70 s but over the guide of about 340. Whole story, no part 2, last line is a whole thought"
+  ],
+  "HI-S10": [
+   "na",
+   "not a series part"
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S2",
+   "at": 10.6,
+   "what": "Line 3 'कोने में बैठे दादाजी के बड़े भाई' is first heard as 'Dadaji, sitting in the corner', the man just carried out. Say 'बस कोने में बैठे उनके बड़े भाई मुस्कुराते हैं'.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S2",
+   "at": 32.0,
+   "what": "Line 7 opens with 'वो' right after a line about Badi Dadi and 'दोनों', so it is unclear who has been silent for years. Name him: 'बड़े दादाजी सालों से चुप हैं'.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S2",
+   "at": 53.0,
+   "what": "Line 13 'जिसे ये कह दो': line 1 says 'जाने वाले से कहते हैं', so 'जिससे ये कह दो' is the right form.",
+   "weight": "small"
+  },
+  {
+   "id": "S5",
+   "at": 53.0,
+   "what": "Line 13 'जिसे ये कह दो, वो मरकर भी लौट आता है' echoes No One Cries line 16 'जिसके लिए रो दो, वो लौट आता है'. The batch notes ask for the same engine but no reused lines. Word it differently, for example around the door or the leaving.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S7",
+   "at": 45.9,
+   "what": "Twist at 71%, a little early; three explaining lines (11 to 13) follow it. Shortening 12 and 13 moves it later.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S9",
+   "at": 64.8,
+   "what": "350 syllables before any knock or held breath; about 10 fewer would be safer. Line 6 (34) and line 2 (32) are the longest.",
+   "weight": "small"
+  },
+  {
+   "at": 25.7,
+   "what": "Lines 3, 6 and 7 all point at Bade Dadaji, and line 7 repeats the smile of line 3, so some viewers guess early and lines 5 to 7 bring no new scare. Keep him old and harmless in the picture there.",
+   "weight": "small"
+  },
+  {
+   "at": 45.9,
+   "what": "No line says that Dadaji comes in; the words jump from the opened bolt to the explanation, then to morning. The plan must hold him large in the open doorway beside his brother.",
+   "weight": "small"
+  }
+ ],
+ "summary": "A complete, clear story: rule, slip, knock and reveal follow each other, and the last line turns the forbidden words on the viewer; no serious fault. Three small wording fixes and one line too close to No One Cries should be corrected before the voice take. Judged by reading and syllable count only; nothing was heard."
+}

@@ -1,0 +1,116 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-29 07:57 UTC",
+ "subject": "script.txt",
+ "subject_sha": "4da8581625335825f639a5b6dc749a812b16923e2b691deeb6e202e0c4508ecc",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "Nothing is told as true in the 15 lines; sources.md says the story and rule are invented, so there were no sources to open."
+  ],
+  "S2": [
+   "pass",
+   "I ran script-check myself. Without options its one FAIL is length over 55 s; approved.md lists the 70 s limit as on purpose. With --max 70 no FAIL, one WARN: line 1 is 4.6 s long."
+  ],
+  "S3": [
+   "pass",
+   "Lines 1-12, 14 and 15 each hold an action or thing (door, jalebi, latches, a pull of the arm, a wave). Weakest is line 13, a spoken rule; it works over the held picture of the two brothers together."
+  ],
+  "S4": [
+   "fail",
+   "Read as a stranger. The order holds and line 14 now says you look back. But in line 3 'बड़े दादाजी' smiles one breath after 'दादाजी' was carried out, and nothing says he is his brother until 'छोटे' in line 11; also line 4 has Dadaji living in the city with no word on why he is leaving from this house."
+  ],
+  "S5": [
+   "pass",
+   "Compared with all other Hindi script.txt files. The wording shared with No One Cries lines 2 and 6 is gone. 'बेटा, मैं जल्दी आ गया' and the returned-dead rule stay close to it, but that is the sentence and engine the user picked as the double down; jalebi, the brother and the reversed farewell are new."
+  ],
+  "S6": [
+   "pass",
+   "No real person. Line 2 says only 'आख़िरी विदाई', line 12 only 'गुज़रे थे': nobody is shown dying, no cause, no body."
+  ],
+  "S7": [
+   "pass",
+   "Line 15 '...अब तू जल्दी आना,\" जबकि' runs straight into line 1 'इस घर में \"जल्दी आना\" कहना मना है'. No subscribe."
+  ],
+  "HI-S1": [
+   "pass",
+   "All 15 lines are Devanagari and everyday words (कुंडी, खुशबू, झगड़ा); none of लेकिन, मदद, कोशिश."
+  ],
+  "HI-S2": [
+   "fail",
+   "Line 2 'आदत में तुम्हारे मुँह से निकल जाता है' is slightly off: people say 'आदत से' or 'आदत के मारे'. Line 6 'बड़ी दादी झट से खींच लेती हैं' leaves out whom she pulls. The other lines sound like speech."
+  ],
+  "HI-S3": [
+   "pass",
+   "'Never Say \"Come Back Soon\"': English, five words, gives the rule and not the brother. No units in the script."
+  ],
+  "HI-S4": [
+   "pass",
+   "No claim of truth and no made-up note in any line; line 1 limits the rule to 'इस घर में'."
+  ],
+  "HI-S5": [
+   "pass",
+   "logic.md has 15 rows for 15 lines with place, people, belief and reason to stay; I read each against the script and they match. The answers on the city door and on Papa not warning are sensible."
+  ],
+  "HI-S6": [
+   "fail",
+   "The smile in line 3 is a good early clue and gives nothing away alone. It is not the only one: line 6 (his wife pulls you away) and line 7 (silent for years, smiling at the door) follow in a row, so a sharp viewer can guess by about 37 s, 10 s before line 11."
+  ],
+  "HI-S7": [
+   "pass",
+   "Rule broken by 'तुम' in line 2, frozen family and one smile at 10.7 to 15 s, no label. Line 11 starts at 71% but its telling half 'मैं भी ऐसे ही लौटा था' lands at about 76%. The smile is a mild first scare."
+  ],
+  "HI-S8": [
+   "pass",
+   "The death is in the idea the user picked and the batch brief extends the exception to it. 'आख़िरी विदाई' only, no cause, no rite, nothing gory."
+  ],
+  "HI-S9": [
+   "fail",
+   "Whole story, last line runs into line 1, under 70 s. But I count 355 syllables, 65.7 s at 5.4 a second before knocks or held breath, against about 340 and 55 to 65 s. Round 1 asked for a cut from 345; it grew by 10."
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series part; the story is complete with no part 2."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S9",
+   "at": 65.7,
+   "what": "355 syllables, about 66 s before any knock or held breath; over the 340 guide and longer than v1 (345), although round 1 asked for a cut. Take out about 15: line 4 (36 syllables, the longest) and line 7 can lose words.",
+   "weight": "small"
+  },
+  {
+   "id": "S4",
+   "at": 10.7,
+   "what": "Line 3: 'बड़े दादाजी' comes one breath after 'दादाजी' and can be heard as the same man; that he is the brother is only said in line 11. The whole twist rests on him (H6), so say 'उनके बड़े भाई' once, or the picture must show both faces clearly apart. Why Dadaji leaves from this house and not the city is also left to the picture (travel bag).",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S6",
+   "at": 26.7,
+   "what": "Lines 6 and 7 both point at Bade Dadaji before the twist. Better than v1, but the guess is still open about 10 s early. The excuse 'शायद पुराना झगड़ा होगा' is also weak for pulling a child away.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S2",
+   "at": 4.6,
+   "what": "Line 2 'आदत में' should be 'आदत से' or 'आदत के मारे'; line 6 needs 'तुम्हें' before 'खींच लेती हैं'.",
+   "weight": "small"
+  },
+  {
+   "at": 15.0,
+   "what": "Line 4 is a 6.7 s warm memory exactly where No One Cries lost viewers (8 to 30 s), and after the smile no new scare comes until the smell at about 37 s. Shorter words here help both this and the length.",
+   "weight": "small"
+  },
+  {
+   "at": 46.9,
+   "what": "The door opens in line 10, but no line says that Dadaji comes in or what you see; lines 12 and 13 explain, then it is morning. The plan must show him in the doorway, large and held, beside his brother.",
+   "weight": "small"
+  }
+ ],
+ "summary": "A complete, clear story with a strong rule and an excellent last line that turns the loving sentence on the viewer; no serious fault. Best fixed before the voice take: cut about 15 syllables (it grew instead of shrinking), make Bade Dadaji plainly the brother, and correct 'आदत में'. Judged by reading and syllable count only; nothing was heard."
+}

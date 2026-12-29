@@ -1,0 +1,139 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": true,
+ "time": "2026-12-29 07:55 UTC",
+ "subject": "script.txt",
+ "subject_sha": "28cc9e70c1c4a8f64da5649511e4b62d10002e7b7880f0a7a43b78f11dd96b14",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "No line claims a fact; sources.md says the story and rule are invented, and nothing in the 16 lines speaks of a real custom."
+  ],
+  "S2": [
+   "pass",
+   "I ran script-check with --max 70: 13 pass, 1 warn (line 1 is about 4.6 s long), 0 fail."
+  ],
+  "S3": [
+   "pass",
+   "Lines 1-6, 9-12, 15, 16 each have an action or object (door, jalebi, latches, wave). Weakest: line 7 (years of silence) and line 14 (the rule) need a picture invented for them."
+  ],
+  "S4": [
+   "fail",
+   "Read as a stranger. Everyone is introduced before acting, but line 4 has Dadaji living with you in the city while line 2 has him dying in this house: no word says he had moved back. Line 13 'यही कहा था' follows Bade Dadaji's own sentence, so for two seconds 'यही' points at the wrong words."
+  ],
+  "S5": [
+   "fail",
+   "Compared with every Hindi script.txt. Jalebi, the brother who came back and the reversed farewell are new. But line 6 'पूछते हो, \"क्यों?\" तो' is No One Cries line 6 word for word, and line 2 'आज दादाजी नहीं रहे' copies its line 2 'आज तुम्हारे नाना नहीं रहे'. The brief said never reuse its lines."
+  ],
+  "S6": [
+   "pass",
+   "No real person is named. Line 2 says only 'नहीं रहे' and 'ले जाते वक्त'; no dying, no cause, no body in the words."
+  ],
+  "S7": [
+   "pass",
+   "Line 16 ends '...जल्दी आना,\" जबकि' and line 1 answers 'इस घर में \"जल्दी आना\" कहना मना है'. It reads through cleanly; no subscribe or follow line."
+  ],
+  "HI-S1": [
+   "pass",
+   "All Devanagari; words are everyday ones (कुंडी, खुशबू, झगड़ा, आदत). No bookish word found in the 16 lines."
+  ],
+  "HI-S2": [
+   "fail",
+   "Said aloud, two phrases are off: line 2 'आदत से तुम बोल पड़ते हो' (people say 'आदत के मारे' or 'मुँह से निकल जाता है') and line 3 'सब पत्थर बन जाते हैं' (said as 'सब जम जाते हैं'; in a ghost story 'become stone' can be taken literally). The rest is natural."
+  ],
+  "HI-S3": [
+   "pass",
+   "Title 'Never Say \"Come Back Soon\"': English, five words, gives the rule and not the brother. No units in the script."
+  ],
+  "HI-S4": [
+   "pass",
+   "Nowhere 'सच में हुआ था' and no made-up note; line 1 says 'इस घर में', one house only."
+  ],
+  "HI-S5": [
+   "pass",
+   "logic.md has 16 rows for 16 lines with place, people, belief and reason to stay; I read each. Beliefs are sensible (thieves, age, quarrel, bolted door, child at night). The unsaid move from city to village is listed under S4."
+  ],
+  "HI-S6": [
+   "fail",
+   "The smile in line 3 is a good early clue, but it is not the only thing out of place: line 6 (asked why the door must stay shut, all look at him), line 7 (silent and indoors for years) and line 8 (his wife keeps away) follow in a row. A stranger can guess by about 36 s that he is a returned dead man, 10 s before line 12."
+  ],
+  "HI-S7": [
+   "fail",
+   "The odd rule is in line 1, 'तुम' does the forbidden thing in line 2, the first scare is line 3 at about 10 s, no label. But the twist, line 12, starts at about 46 of 64 s = 72%, under the 75-85% asked."
+  ],
+  "HI-S8": [
+   "pass",
+   "The death is in the idea the user picked (batch hindi-2 brief), so the exception is used: 'नहीं रहे' only, not shown happening, no cause, no rite mocked."
+  ],
+  "HI-S9": [
+   "fail",
+   "Under 70 s and complete, the last line runs into line 1. But 345 syllables, about 64 s before any knock or held breath, is over the 'at most about 340'. No One Cries had the same 345."
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series part; a complete story with no part 2."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S6",
+   "at": 26.1,
+   "what": "Lines 6, 7 and 8 all point at Bade Dadaji one after another (everyone looks at him, silent and indoors for years, wife keeps away), so the twist in line 12 can be guessed about 10 s early. Drop or merge one, or give line 6 a different answer.",
+   "weight": "small"
+  },
+  {
+   "id": "S4",
+   "at": 14.4,
+   "what": "Line 4: Dadaji brought jalebi daily in the city, yet he died in this house; nothing says he had come back to live here. A few words close it, or the picture must.",
+   "weight": "small"
+  },
+  {
+   "id": "S4",
+   "at": 49.6,
+   "what": "Line 13 'यही कहा था' comes right after 'मैं भी ऐसे ही लौटा था' and is unclear for a moment, at the key connection (H6: felt simply). Say the words 'जल्दी आना' there; line 14 can then be shorter.",
+   "weight": "small"
+  },
+  {
+   "id": "S5",
+   "at": 26.1,
+   "what": "Line 6 'पूछते हो, \"क्यों?\" तो' is word for word from No One Cries line 6, and line 2 'आज दादाजी नहीं रहे' mirrors its line 2. Reword so viewers of that film do not hear the same script.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S2",
+   "at": 4.6,
+   "what": "'आदत से तुम बोल पड़ते हो' and 'सब पत्थर बन जाते हैं' are not how people say it; e.g. 'आदत के मारे', 'सब जम जाते हैं'.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S7",
+   "at": 46.1,
+   "what": "Twist at about 72%, a little before the 75-85% window; trimming lines 13-14 moves it later.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S9",
+   "at": 60.2,
+   "what": "345 syllables, slightly over about 340, with knocks still to be fitted in. Cut 5 to 15.",
+   "weight": "small"
+  },
+  {
+   "at": 49.6,
+   "what": "The latch opens in line 11, but no line says what comes in or what you see: lines 13 and 14 explain, then it is morning. The scare the film builds up to has no words, so the plan must show Dadaji entering large, during lines 12 to 14.",
+   "weight": "small"
+  },
+  {
+   "at": 56.5,
+   "what": "Line 15 'घर से भागते हो, तो दरवाज़े पर दोनों भाई साथ खड़े हैं' can be heard as the brothers blocking the door in front of you; logic.md means you are outside looking back. Add 'मुड़कर देखते हो'.",
+   "weight": "small"
+  },
+  {
+   "at": 29.3,
+   "what": "Lines 7 and 8 are description with no event, inside the 8-30 s stretch (and just after) where No One Cries lost most viewers; no new scare between line 3 and line 9, about 26 s.",
+   "weight": "small"
+  }
+ ],
+ "summary": "A complete, easily followed story with a strong rule, a new jalebi hook and an excellent last line that turns the loving sentence on the viewer; no serious fault. Small ones are worth fixing before the voice take: the twist is over-signalled in lines 6-8, line 13 is unclear, two phrases sound off, two echo No One Cries, and the opened door has no payoff in words. Judged by reading and syllable count only; nothing was heard."
+}
