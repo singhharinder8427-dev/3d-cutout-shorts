@@ -1,0 +1,9 @@
+# Approvals: Never Overtake This Truck
+- 29 Dec 2026: the user picked this topic in the parent chat of batch `hindi-2` ("Start all five"): fog, a truck whose painted words change, "पीछे रहो।", Papa overtakes, then a line of vehicles follows you. Hindi, Small Tales, horror.
+- The user's standing words for a batch: "under 70 seconds", "A full horror story in one go without pauses", new Indian characters, a connection "felt simply" (H6).
+- Script v1 written 29 Dec 2026. The user's voice take is the approval.
+
+## Rules used on purpose
+- Length limit 70 s (H4): `node tools/script-check.mjs videos/never-overtake --max 70`.
+- 17 lines instead of 10 to 14: many are very short.
+- The last line stops at a comma: line 1 ("पीछे रहो!") is the rest of its sentence. That is the loop.
