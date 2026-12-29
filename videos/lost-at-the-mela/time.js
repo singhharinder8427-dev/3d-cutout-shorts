@@ -6,8 +6,8 @@ export const clamp01 = (u) => Math.min(1, Math.max(0, u)), lerp = (a, b, u) => a
 export const track = (keys) => (t) => { if (t <= keys[0][0]) return keys[0][1]; for (let i = 1; i < keys.length; i++) if (t < keys[i][0]) return lerp(keys[i - 1][1], keys[i][1], sm(keys[i - 1][0], keys[i][0], t)); return keys[keys.length - 1][1]; };
 export const EV = {
   stop: 0.95, horn: W(2), gone: W(7), hand: W(12), counter: W(24), cry2: W(37), ravi: W(41), recoil: 11.2, gola: W(71) + 0.05, land: W(71) + 0.32,
-  memA: 20.06, take: W(75) + 0.1, push: W(77), slip: W(86), grab: W(91), whose: W(95), memB: 25.45, give: W(104) - 0.25, close: W(105) - 0.3, now: 28.22,
-  clasp: 29.02, turn: 29.2, walk: 29.25, there: 32.7, ask: W(142), tight: W(153), fling: W(162), lost: W(169), take2: W(176), warm: W(181), home: 46.7, palmStop: 49.8, palm: W(194), orange: W(197), ice: W(202),
+  memA: 20.13, take: W(75) + 0.1, push: W(77), slip: W(86), grab: W(91), whose: W(95), memB: 25.45, give: W(104) - 0.25, close: W(105) - 0.3, now: 28.22,
+  clasp: 29.05, turn: 29.24, walk: 29.27, there: 32.7, ask: W(142), tight: W(153), fling: W(162), lost: W(169), take2: W(176), warm: W(181), home: 46.7, palmStop: 49.8, palm: W(194), orange: W(197), ice: W(202),
   real: W(206), says: W(217), kneel: 52.05, rise: 54.35, drag: 59.35, both: W(222), again: W(225),
 };
 /** sizes: you, the two small ones, and grown people */
@@ -26,40 +26,44 @@ export function walker(P, { step = 0.36 } = {}) {
 // ================================================================ who is where (x right, z towards the first lens; the lane runs along z)
 export const COUNTER = [-1.55, -5.35], CRY = [-0.12, -4.52], GOLA = [0.38, 0.12], CART = [-2.75, 2.15], GATE = [2.0, 5.2], PALM_AT = -0.45;
 const walks = {
-  you: walker([[-1.2, 0, -0.4], [EV.stop, 0, 0.38], [EV.recoil, 0, 0.38], [EV.recoil + 0.6, 0, -0.06], [EV.walk, 0, -0.06], [EV.there, 0, -3.9], [EV.home, 0, -3.9], [EV.palmStop, 0, PALM_AT], [EV.drag, 0, PALM_AT], [END, 0, 0.0]]),
-  bittu: walker([[-1.2, 0.6, -0.4], [EV.stop, 0.6, 0.38], [EV.recoil + 0.08, 0.6, 0.38], [EV.recoil + 0.68, 0.6, -0.06], [29.4, 0.6, -0.06], [30.4, 0.32, -0.75], [32.95, 0.12, -3.42], [38.4, 0.12, -3.42], [EV.fling + 0.1, 0.12, -3.42], [43.0, 0.0, -2.95], [44.35, -0.35, -1.7]], { step: 0.28 }),
-  other: walker([[0, ...CRY], [44.2, ...CRY], [45.1, 0.3, -4.3], [46.55, 0.3, -4.3], [47.6, 0.58, -3.2], [EV.palmStop, 0.58, PALM_AT], [EV.drag - 0.05, 0.58, PALM_AT], [END, 0.6, 0.0]], { step: 0.28 }),
+  you: walker([[EV.stop, 0, 0.38], [EV.recoil, 0, 0.38], [EV.recoil + 0.6, 0, -0.06], [EV.walk, 0, -0.06], [EV.there, 0, -3.9], [EV.home, 0, -3.9], [EV.palmStop, 0, PALM_AT], [EV.drag, 0, PALM_AT], [END + EV.stop, 0, 0.38]]),
+  bittu: walker([[EV.stop, 0.6, 0.38], [EV.recoil + 0.08, 0.6, 0.38], [EV.recoil + 0.68, 0.6, -0.06], [29.4, 0.6, -0.06], [30.4, 0.32, -0.75], [32.95, 0.12, -3.42], [38.4, 0.12, -3.42], [EV.fling + 0.1, 0.12, -3.42], [42.8, 0.02, -2.98], [43.36, 0.02, -2.95], [44.05, -0.1, -1.72]], { step: 0.28 }),
+  other: walker([[0, ...CRY], [44.2, ...CRY], [45.1, 0.3, -4.3], [46.55, 0.3, -4.3], [47.6, 0.58, -3.2], [EV.palmStop, 0.6, PALM_AT], [EV.drag - 0.05, 0.6, PALM_AT], [END + EV.stop, 0.6, 0.38]], { step: 0.28 }),
 };
-export const MEM = { cart: { you: [-1.45, 1.55], bittu: [-1.98, 1.92] }, gate: { you: [0.3, 3.22], bittu: [1.0, 3.3], maa: [1.12, 3.9] } };
+export const MEM = { cart: { you: [-1.45, 1.55], bittu: [-1.98, 1.92] }, gate: { you: [0.3, 3.22], bittu: [1.0, 3.3], maa: [1.0, 3.66] } };
 /** the memory's little brother is pushed back a step by the crowd and disappears behind people */
-const memB = walker([[0, -1.98, 1.92], [EV.push + 0.5, -1.98, 1.92], [EV.slip + 0.35, -2.1, 2.3]], { step: 0.2 });
+const memB = walker([[0, -1.98, 1.92], [EV.push + 0.5, -1.98, 1.92], [EV.slip + 0.4, -1.98, 2.2]], { step: 0.2 });
 export const RET = [[54.9, -1.3, -6.5], [56.3, -0.3, -6.35], [58.0, ...CRY]];      // the real one, brought back to the counter behind you
 const back = walker(RET, { step: 0.28 });
 export function place(who, T) {
   const m = mem(T);
   if (m && MEM[m][who]) { if (m === 'cart' && who === 'bittu') return memB(T); const p = MEM[m][who]; return { x: p[0], z: p[1], feet: null, dir: null, bob: 0 }; }
   if (who === 'bittu' && T > 46) return back(T);
+  if (T < EV.stop && who !== 'other') return walks[who === 'bittu' ? 'other' : who](T + END);      // the last steps of the film are the first ones
   return walks[who](T);
 }
 export const falls = { you: walks.you.falls, bittu: walks.bittu.falls, other: walks.other.falls };
 /** who is in the world at all */
-export const here = (who, T) => { const m = mem(T); if (who === 'maa') return m === 'gate'; if (who === 'bittu') return T < 44.3 || T > RET[0][0]; if (who === 'other') return !m; return true; };
-export const headOf = (who, T) => { const s = SIZE[who], p = who === 'maa' ? { x: MEM.gate.maa[0], z: MEM.gate.maa[1], bob: 0 } : place(who, T); return [p.x, HEADY * s + (p.bob || 0), p.z, HEADR * s]; };
+export const here = (who, T) => { const m = mem(T); if (who === 'maa') return m === 'gate'; if (who === 'bittu') return T < 44.05 || T > RET[0][0]; if (who === 'other') return !m; return true; };
+/** Maa bends her knees to you */
+export const MAABEND = -0.17;
+export const headOf = (who, T) => { const s = SIZE[who], p = who === 'maa' ? { x: MEM.gate.maa[0], z: MEM.gate.maa[1], bob: MAABEND } : place(who, T); return [p.x, HEADY * s + (p.bob || 0), p.z, HEADR * s]; };
 /** where two hands are joined */
-export function joint(T) { const m = mem(T), a = place('you', T), f = T > 44.8 && !m ? 'other' : 'bittu', b = place(f, T), u = 0.47; return [lerp(a.x, b.x, u), 0.46 + 0.012 * Math.sin(T * 5), lerp(a.z, b.z, u)]; }
+export const JCART = [-1.71, 0.47, 1.76], JGATE = [0.64, 0.47, 3.28], GIVE = [-2.15, 0.78, 2.2];
+export function joint(T) { const m = mem(T); if (m === 'cart') return T < EV.slip ? JCART : [-1.7, 0.47, 1.92]; if (m === 'gate') return JGATE; const a = place('you', T), f = T > 44.8 ? 'other' : 'bittu', b = place(f, T), u = 0.47; return [lerp(a.x, b.x, u), 0.46 + 0.012 * Math.sin((T / END) * Math.PI * 2 * 48), lerp(a.z, b.z, u)]; }
 /** your raised palm while you look at it (the left hand in the picture) */
 export const PALM = [-0.235, 0.8, PALM_AT + 0.2];
 /** kneeling beside the burst gola: 0..1, where the body is then, and where the palm is held over it */
 export const kneel = (T) => sm(EV.kneel, EV.kneel + 0.6, T) * (1 - sm(EV.rise, EV.rise + 0.6, T)), KNEEL = { x: 0.06, z: -0.26, y: -0.27 }, PALM2 = [0.19, 0.17, 0.02];
 // ================================================================ the crowd (present walks; the memories have their own places)
 const EXW = {
-  farmer: [[0, 1.35, -5.2], [7.5, 1.6, 3.4], [41.3, 0.42, -6.6], [44.9, 0.42, -1.3], [47.2, 2.6, 2.6]], skym: [[8.6, 1.5, -6.6], [17.5, 1.7, 3.4], [41.3, 0.36, -7.25], [45.1, 0.38, -1.75], [47.6, 2.8, 2.6]], redw: [[0, -1.5, -0.6], [4.4, -1.55, -2.5], [41.3, 0.5, -7.85], [45.4, 0.4, -2.2], [47.9, 2.8, 2.0], [54.9, -1.62, -6.5], [56.4, -0.62, -6.4], [58.05, -0.55, -4.85]],
+  farmer: [[0.8, 2.6, 2.9], [2.4, 1.6, 1.0], [8.4, 1.4, -7.4], [41.0, 0.42, -6.6], [44.5, 0.42, -1.3], [47.0, 2.6, 2.9]], skym: [[9.6, 2.8, 2.9], [11.2, 1.75, 1.2], [18.5, 1.5, -7.2], [41.0, 0.36, -7.25], [44.7, 0.38, -1.75], [47.3, 2.8, 2.9]], redw: [[8.8, -0.55, -4.85], [11.4, -1.45, -2.7], [41.0, 0.5, -7.85], [45.0, 0.4, -2.2], [47.9, 2.8, 2.0], [54.9, -1.62, -6.5], [56.4, -0.62, -6.4], [58.05, -0.55, -4.85]],
   blueg: [[0, -1.75, -3.75]], orangeg: [[0, -1.72, -4.4]], oldm: [[0, 0.85, -5.6]], balloon: [[0, 2.0, -6.6]], vol: [[0, -1.02, -4.8]], sweet: [[0, -3.2, -2.35]], bangle: [[0, -3.2, -0.35]], vendor: [[0, -3.25, 2.1]],
 };
 /** jumps in a walk (the person is out of the picture then): the second time of the pair */
-const CUTS = { farmer: [41.3], skym: [41.3], redw: [41.3, 54.9] };
+const CUTS = { farmer: [41.0], skym: [41.0], redw: [41.0, 54.9] };
 export const EXTRAS = Object.keys(EXW);
 const EXP = Object.fromEntries(EXTRAS.map((k) => { const segs = [[]]; for (const p of EXW[k]) { if ((CUTS[k] || []).includes(p[0])) segs.push([]); segs[segs.length - 1].push(p); } return [k, segs.map((q) => [q[0][0], walker(q, { step: 0.5 })])]; }));
-export const MEMX = { cart: { farmer: [-1.62, 2.42], redw: [-2.3, 2.62], skym: [-3.2, 3.3], balloon: [-2.6, 0.6], blueg: [-3.0, 3.6], other: [-2.5, 2.95], vendor: [-3.12, 1.62] }, gate: { oldm: [2.0, 4.6], blueg: [0.3, 5.0], orangeg: [-0.3, 5.2], skym: [2.6, 5.8], other: [1.75, 4.35], balloon: [-0.9, 4.9] } };
-export function exAt(k, T) { const m = mem(T); if (m) { const p = MEMX[m][k]; return p ? { x: p[0], z: p[1], feet: null, dir: null, bob: 0 } : null; } let f = EXP[k][0][1]; for (const [t, w] of EXP[k]) if (T >= t) f = w; return f(T); }
+export const MEMX = { cart: { farmer: walker([[20.7, -1.05, 3.5], [22.55, -1.5, 2.2]], { step: 0.42 }), redw: walker([[20.4, -3.4, 3.3], [21.9, -2.75, 3.05]]), skym: [-3.9, 1.1], balloon: [-3.6, 0.55], other: walker([[22.6, -2.24, 2.35], [24.6, -2.26, 1.3]], { step: 0.26 }), vendor: [-2.42, 2.74] }, gate: { oldm: [2.0, 4.6], blueg: [1.75, 5.0], orangeg: [-0.55, 5.5], skym: [2.7, 5.9], other: [0.35, 5.2], balloon: [-1.2, 5.3] } };
+export function exAt(k, T) { const m = mem(T); if (m) { const p = MEMX[m][k]; return typeof p === 'function' ? p(T) : p ? { x: p[0], z: p[1], feet: null, dir: null, bob: 0 } : null; } let f = EXP[k][0][1]; for (const [t, w] of EXP[k]) if (T >= t) f = w; return f(T); }
 export const exFalls = Object.fromEntries(EXTRAS.map((k) => [k, EXP[k].flatMap(([, f]) => f.falls)]));
