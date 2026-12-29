@@ -44,7 +44,7 @@ function build(shot) {
   // ---- steam, dust, mist, breath
   const puff = (at, on, o) => add(noRay(steam({ at, on, n: 9, rise: 0.2, spread: 0.03, size: 0.075, life: 1.2, color: '#fff4e0', opacity: 0.2, wind: [0.01, 0], order: 6, ...o })));
   const haze = [puff(() => { const p = pkA.position; return [p.x, p.y + 0.2, p.z]; }, (T) => (T > 15.7 && T < 17.7 ? 1 : 0), { n: 14, size: 0.09, opacity: 0.32 }),
-    puff((T, i) => [-0.55 + 0.09 * (i % 11), 0.04, -0.12], (T) => sm(30.9, 31.3, T) * (1 - sm(35.4, 36.4, T)), { n: 60, rise: 0.34, spread: 0.14, size: 0.2, life: 2.0, color: '#ffbe5e', opacity: 0.5, wind: [0.2, -0.72] }),
+    puff((T, i) => [-0.55 + 0.09 * (i % 11), 0.04, -0.12], (T) => sm(30.9, 31.3, T) * (1 - sm(35.4, 36.4, T)), { n: 64, rise: 0.6, spread: 0.1, size: 0.14, life: 2.3, color: '#ffce84', opacity: 0.46, wind: [0.17, -0.6] }),
     puff((T, i) => [-0.75 + 0.1 * (i % 16), 0.05, 0.5], (T) => sm(39.15, 39.6, T) * (1 - sm(49.4, 50.6, T)), { n: 46, rise: 0.16, spread: 0.4, size: 0.5, life: 3.0, color: '#a9c0f4', opacity: 0.13, wind: [0.0, -0.42] }),
     ...[EV.knock1, EV.knock2].map((t0) => puff((T, i) => [-0.7 + 0.1 * (i % 15), 1.95, -0.16], (T) => (T > t0 && T < t0 + 0.12 ? 1 : 0), { n: 40, rise: -0.7, spread: 0.05, size: 0.09, life: 1.1, color: '#d8c8b0', opacity: 0.3, wind: [0, -0.05] })),
     puff((T, i) => { const p = all.bade.card.headCenter(); return [p.x - 0.25 + 0.06 * (i % 9), p.y - 0.3, p.z - 0.05]; }, (T) => (T > 37.15 && T < 37.7 ? 1 : 0), { n: 26, rise: -0.4, spread: 0.08, size: 0.12, life: 0.9, color: '#d8ccb8', opacity: 0.28, wind: [0.02, -0.02] }),
@@ -68,7 +68,7 @@ function build(shot) {
     cl.userData.step(T); pet.userData.step(T); web.userData.step(T); mo.userData.step(T, w.camera);
     const hold = (o, n, i, dx, dy, dz, on) => { const q = all[n], h = q.hands[i].userData.at; o.visible = on && q.card.group.visible && !!h; if (o.visible) { o.position.copy(h).add(V(0, dy, 0)).addScaledVector(q.ctx.right, dx).addScaledVector(q.ctx.toCam, dz); o.rotation.y = q.card.group.rotation.y; } };
     hold(pkA, 'dada', 0, 0, 0.0, -0.045, T > 14.8 && T < 18.2); hold(pkX, 'dadaX', 1, 0, 0.0, -0.045, T > 38); hold(bagC, 'chacha', 0, 0, 0.0, -0.05, T < 4); hold(bagD, 'dada', 1, 0, 0.0, -0.05, true);
-    for (const [n, q] of la) { const p = placeOf(n, T); q.visible = T > 28.3 && T < 56; if (n === 'you' ? T < 50.85 : T < 50.8) q.userData.p = [p.x, p.z]; else q.userData.p = n === 'you' ? [-0.5, -2.05] : n === 'papa' ? [-1.22, -1.15] : [-1.6, -1.3]; q.position.set(q.userData.p[0], 0.015, q.userData.p[1] - 0.16); q.scale.y = T > 50.8 ? 0.45 : 1; }
+    for (const [n, q] of la) { const p = placeOf(n, T); q.visible = T > 28.3 && T < 53.1; if (n === 'you' ? T < 50.85 : T < 50.8) q.userData.p = [p.x, p.z]; else q.userData.p = n === 'you' ? [-0.5, -2.05] : n === 'papa' ? [-1.22, -1.15] : [-1.6, -1.3]; q.position.set(q.userData.p[0], 0.015, q.userData.p[1] - 0.16); q.scale.y = T > 50.8 ? 0.45 : 1; }
     for (const o of [...haze, ...grit]) o.userData.step(T, w); if (T > 46) for (const g of grit) g.visible = false;
   });
   rooms(w); checks(w, shot, all, { cl, pkA, pkX, wd }); return w;
