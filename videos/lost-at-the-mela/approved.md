@@ -7,3 +7,4 @@
 - 16 lines instead of 10 to 14: several are very short. "तुम" in more than three lines: the story happens to the viewer.
 - Script v1: sent back by the script gate (the cold hand had no lasting reason: the ice was in the other hand). Script v2: he drops the gola, you lead him by the hand that held it; "cold, wet"; "नारंगी" planted in line 5; the counter boy takes your hand himself.
 - For the storyboard: the first frame shows the held hand large, before the words reach it.
+- Script v2 passed the script gate in round 2 (29 Dec 2026). To carry into the storyboard: the change from his dry hand to the hand that held the gola (line 9) is one clear, large action, orange fingers seen before line 13.

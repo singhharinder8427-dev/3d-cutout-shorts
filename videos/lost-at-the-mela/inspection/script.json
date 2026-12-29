@@ -1,10 +1,10 @@
 {
  "gate": "script",
- "round": 1,
- "passed": false,
- "time": "2026-12-29 07:55 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-29 07:56 UTC",
  "subject": "script.txt",
- "subject_sha": "80ca9e99a09508535917d6d74f9edc2ae447d4dd4dd0f988c0d2fb6dddabb3be",
+ "subject_sha": "a525e3bba9f2f92366b702f1cc3391d6ffc78635ea4d72c512a6966e0c2d6f57",
  "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
  "items": {
   "S1": [
@@ -21,7 +21,7 @@
   ],
   "S4": [
    "pass",
-   "read in order as a stranger: every speaker is brought in before speaking (loudspeaker 1, crying Bittu 3, held boy seen in 5 speaks in 9, Maa in 8) and each line answers the one before. Line 14 skips the moment you take the second boy's hand, noted as small"
+   "lines 5 to 9 and 13 to 15 read again as a stranger: gola falls, the same gola recalls the slipped hand, doubt, Maa's rule, cold wet hand; line 14 now says the counter boy takes your hand, so the missing step is there"
   ],
   "S5": [
    "pass",
@@ -41,7 +41,7 @@
   ],
   "HI-S2": [
    "pass",
-   "said each line aloud in my head: lines 1, 4, 7, 11, 12 are plain speech. Line 14 is the one stiff join, noted as small"
+   "changed lines 5, 6, 8, 9, 13, 14, 16 said aloud in my head: plain speech; the stiff join in line 14 is gone, and line 13 no longer copies break-the-cup's 'डर के मारे'"
   ],
   "HI-S3": [
    "pass",
@@ -52,12 +52,12 @@
    "no line claims truth and none says made up (lines 1-16)"
   ],
   "HI-S5": [
-   "fail",
-   "every line has a row, but the reason for the cold hand (rows 6, 9, 15) does not hold: since the grab Bittu carries the gola in his OTHER hand, so the hand you have been holding for minutes would be warm, and you would have felt the syrup long before line 15"
+   "pass",
+   "The hole is closed. Line 5: the melting gola falls out of his hand; logic.md's hand table has you lead him by that same hand from line 9, about half a minute later, so cold and wet has a real cause. The wetness is now noticed in line 9 and misread as something dead after the doubt of line 7; the colour stays hidden in the grip until line 15. All 16 rows still match their lines"
   ],
   "HI-S6": [
    "pass",
-   "clue is the gola in line 6 (19.8 s), given as why the hand slipped, before the cold hand in line 9 (29.4 s); it does not give the twist away. Its physical logic is judged under HI-S5"
+   "clue is now line 5: the orange gola falls and reads as fright at his own voice; line 6 uses it for the slipped hand, four lines before the cold, wet hand in line 9, so it is fair and does not tell the twist"
   ],
   "HI-S7": [
    "pass",
@@ -69,7 +69,7 @@
   ],
   "HI-S9": [
    "pass",
-   "341 syllables, about 63 s at 5.4 a second, one over the rough 340 but under the 70 s limit; whole story, no part 2; last line runs into line 1"
+   "script-check with --max 70 on v2: 228 words, about 63 s, 0 FAIL; the last line still runs into line 1"
   ],
   "HI-S10": [
    "na",
@@ -79,30 +79,15 @@
  "faults": [
   {
    "id": "HI-S5",
-   "at": 52.8,
-   "weight": "serious",
-   "what": "The proof of the twist contradicts itself. Line 15 says the held hand was cold and sticky from the gola, but logic.md puts the gola in his FREE hand from the first frame on and says the held hand only touched it a few minutes earlier. A hand held that long is warm, its syrup would have been felt at once, and the viewer sees the ice in the other hand. The whole ending rests on this. Needed: a simple, visible reason why THIS hand is cold and orange when line 9 calls it cold and when it is let go in line 13, and why you do not notice the syrup before line 15"
-  },
-  {
-   "at": 48.3,
+   "at": 29.4,
    "weight": "small",
-   "what": "Line 14: 'काउंटर वाले बिट्टू का हाथ गर्म है, तो चैन की साँस लेकर...' never says you took his hand; the join is stiff, although cold against warm must land here"
-  },
-  {
-   "at": 19.8,
-   "weight": "small",
-   "what": "Line 6 does not say the gola is orange, so 'नारंगी' in line 15 hangs only on the picture; a listener has to work out the connection in a second"
-  },
-  {
-   "at": 44.8,
-   "weight": "small",
-   "what": "Line 13 opens 'डर के मारे ... देते हो' at the same story beat as break-the-cup line 11 ('डर के मारे उसे ज़मीन पर पटक देते हो')"
+   "what": "The change from his dry hand (lines 1 to 8) to the hand that held the gola (line 9) is only in logic.md; no word says it. The storyboard must show it as one clear, large action, and show the orange fingers before line 13. Otherwise a viewer who saw the gola in the free hand will think the proof is wrong"
   },
   {
    "at": 0.0,
    "weight": "small",
-   "what": "Line 1 is 5.6 s and the odd thing, his hand in yours, comes only in its second half; the first picture must show the held hand at once"
+   "what": "Line 1 is unchanged at 5.6 s with the odd thing in its second half; approved.md now asks for the held hand large in the first frame, to be checked at the plan gate"
   }
  ],
- "summary": "The hook, pace, first scare, double meaning of 'हाथ मत छोड़ना' and the loop work. It goes back for one hole: the cold, sticky hand that proves the twist is not the hand that carries the gola."
+ "summary": "The serious fault is repaired: the hand that held the melting orange gola is the hand you lead him by, and the listener hears cold, wet and orange before the twist. The other line faults are fixed too; what remains is for the storyboard, above all showing the change of hands."
 }

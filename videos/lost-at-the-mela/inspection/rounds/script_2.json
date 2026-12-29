@@ -1,0 +1,93 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-29 07:56 UTC",
+ "subject": "script.txt",
+ "subject_sha": "a525e3bba9f2f92366b702f1cc3391d6ffc78635ea4d72c512a6966e0c2d6f57",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "sources.md: invented story, no real fair, place, case or number named; no line states a fact as true, so there were no sources to open"
+  ],
+  "S2": [
+   "pass",
+   "ran script-check with --max 70 (limit listed in approved.md): 0 FAIL, 2 WARN (line 1 is 5.6 s, 'you' words). Without the flag only the 55 s length fails"
+  ],
+  "S3": [
+   "pass",
+   "all 16 lines read for a picture: loudspeaker and held hand (1), crying boy at microphone (2-4), silent boy beside you (5), gola cart and slipping hand (6-7), Maa (8), dragging hand (9), two boys (10-12), torn-loose hand (13), orange palm (15)"
+  ],
+  "S4": [
+   "pass",
+   "lines 5 to 9 and 13 to 15 read again as a stranger: gola falls, the same gola recalls the slipped hand, doubt, Maa's rule, cold wet hand; line 14 now says the counter boy takes your hand, so the missing step is there"
+  ],
+  "S5": [
+   "pass",
+   "compared with all Hindi script.txt files: no mela, gola, loudspeaker or let-go-of-the-real-one twist. The double of a loved one is near dont-come-home but was picked by the user, and staging, clue and ending differ. One phrase repeats break-the-cup, noted as small"
+  ],
+  "S6": [
+   "pass",
+   "all 16 lines checked: Ravi, Bittu, Maa and the volunteer are invented, nobody dies"
+  ],
+  "S7": [
+   "pass",
+   "line 16 'और पीछे फिर' runs into line 1 'मेले का लाउडस्पीकर कहता है', and line 1's held hand now means the wrong boy; no subscribe"
+  ],
+  "HI-S1": [
+   "pass",
+   "all lines Devanagari and everyday; काउंटर, स्पीकर, लाउडस्पीकर are words people use; no bookish word found in lines 1-16"
+  ],
+  "HI-S2": [
+   "pass",
+   "changed lines 5, 6, 8, 9, 13, 14, 16 said aloud in my head: plain speech; the stiff join in line 14 is gone, and line 13 no longer copies break-the-cup's 'डर के मारे'"
+  ],
+  "HI-S3": [
+   "pass",
+   "title.txt 'Your Brother Is Lost at the Mela': English, 7 words, one picture, twist not told; no units in the script"
+  ],
+  "HI-S4": [
+   "pass",
+   "no line claims truth and none says made up (lines 1-16)"
+  ],
+  "HI-S5": [
+   "pass",
+   "The hole is closed. Line 5: the melting gola falls out of his hand; logic.md's hand table has you lead him by that same hand from line 9, about half a minute later, so cold and wet has a real cause. The wetness is now noticed in line 9 and misread as something dead after the doubt of line 7; the colour stays hidden in the grip until line 15. All 16 rows still match their lines"
+  ],
+  "HI-S6": [
+   "pass",
+   "clue is now line 5: the orange gola falls and reads as fright at his own voice; line 6 uses it for the slipped hand, four lines before the cold, wet hand in line 9, so it is fair and does not tell the twist"
+  ],
+  "HI-S7": [
+   "pass",
+   "second person and wrong from line 1; first scare line 3 at about 8.7 s, his own name called; twist line 15 at 52.8 of 63 s, 84%; no label asked for"
+  ],
+  "HI-S8": [
+   "pass",
+   "no death in the family; nothing gory in lines 1-16; the real boy is lost in the crowd, not hurt or taken on screen"
+  ],
+  "HI-S9": [
+   "pass",
+   "script-check with --max 70 on v2: 228 words, about 63 s, 0 FAIL; the last line still runs into line 1"
+  ],
+  "HI-S10": [
+   "na",
+   "a single film, not a series part"
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S5",
+   "at": 29.4,
+   "weight": "small",
+   "what": "The change from his dry hand (lines 1 to 8) to the hand that held the gola (line 9) is only in logic.md; no word says it. The storyboard must show it as one clear, large action, and show the orange fingers before line 13. Otherwise a viewer who saw the gola in the free hand will think the proof is wrong"
+  },
+  {
+   "at": 0.0,
+   "weight": "small",
+   "what": "Line 1 is unchanged at 5.6 s with the odd thing in its second half; approved.md now asks for the held hand large in the first frame, to be checked at the plan gate"
+  }
+ ],
+ "summary": "The serious fault is repaired: the hand that held the melting orange gola is the hand you lead him by, and the listener hears cold, wet and orange before the twist. The other line faults are fixed too; what remains is for the storyboard, above all showing the change of hands."
+}
