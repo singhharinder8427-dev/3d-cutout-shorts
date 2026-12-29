@@ -31,7 +31,7 @@ export const map = () => T('map', 500, 620, (c, w, h) => { c.fillStyle = '#d6e6e
 
 // ================================================================ the pages. 768 x 1024 points; a page is 0.30 x 0.40 m
 export const PW = 768, PH = 1024, PAGE = [0.3, 0.4];
-const RED = '#c4101e', LINES = [['कल तुम', 84, 440], ['नहीं आए।', 70, 640]], SIZEP = 176;
+const RED = '#c4101e', LINES = [['कल तुम', 84, 440], ['नहीं आए।', 70, 640]], SIZEP = 164;
 const paper = (c, old) => { c.fillStyle = old ? '#d9c08c' : '#fdfbf3'; c.fillRect(0, 0, PW, PH); if (old) speck(c, PW, PH, 260, (k) => (k > 0.5 ? 'rgba(120,80,36,0.10)' : 'rgba(70,40,16,0.10)'), 8, 70, 5); c.strokeStyle = old ? 'rgba(70,90,120,0.35)' : 'rgba(80,130,200,0.5)'; c.lineWidth = 2.5; for (let y = 250; y < PH; y += 74) { c.beginPath(); c.moveTo(0, y); c.lineTo(PW, y); c.stroke(); } c.strokeStyle = old ? 'rgba(150,40,40,0.4)' : 'rgba(220,60,80,0.6)'; c.beginPath(); c.moveTo(62, 0); c.lineTo(62, PH); c.stroke(); c.lineWidth = 6; c.strokeStyle = old ? '#5a4326' : '#bdb6a4'; c.strokeRect(3, 3, PW - 6, PH - 6); };
 const wipe = (c, s, x, y, px, col, u, right = PW) => { if (u <= 0) return; c.save(); c.font = HAND(px); const w = c.measureText(s).width; c.beginPath(); c.rect(x - 20, y - px * 1.3, 20 + (w + 26) * clamp01(u), px * 2); c.clip(); c.fillStyle = col; c.fillText(s, x, y); c.lineWidth = 5; c.strokeStyle = col; c.strokeText(s, x, y); c.restore(); void right; };
 const widths = {}; const wid = (s, px) => (widths[s + px] ??= (() => { const c = document.createElement('canvas').getContext('2d'); c.font = HAND(px); return c.measureText(s).width; })());

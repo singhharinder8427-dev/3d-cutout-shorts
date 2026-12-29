@@ -16,3 +16,12 @@ Read after your own look.
 ## Small points still open from the plan gate
 - 60.9 s: Maa leaves the picture on the left during her last word.
 - 61.4 s: the storyboard's route line says "left along the lane"; the lens turns right there, as the camera table says.
+
+## Repairs after picture round 1 (all eleven points)
+- **P11 desk:** the fourth desk and your copy stand 21 cm further to the right, you 3 cm to the left: your sitting base ends 6 cm before the desk. You run out between the desks, not round this one. The pencil lies on the desk, never behind your back.
+- **P9 hand:** the copy is now held at its edge next to the body, the arm in full view from the shoulder; in the run it is held at its lower edge over your head.
+- **P4:** you go down much further on your legs before the crossed legs take over. **P10:** the hand goes to the pencil where it lies, lifts it, then writes.
+- **P13:** the copy is held lower (19.8-22.6, 45.6-46.0), you pass before Maa steps out of the dark, no blush at 27.0. **P16:** her door leaves are folded flat, your right leaf outside against the front wall, so neither crosses the lens.
+- **P20:** Ma'am is not in the doorway any more; she walks in from the side while Maa takes you in (36.8-37.8).
+- **P24:** school bags; Maa calm; a knitted muffler with fringe; the presswala walks home ahead of us with his lantern (61-62.5) instead of folding clothes. **Broom:** a real one. **Danda:** the red lines are a little smaller.
+- Not changed: at 3.0-5.2 and 13.3-13.9 the caption still crosses the moving copy; the page is read afterwards, at rest and free, for seven seconds.
