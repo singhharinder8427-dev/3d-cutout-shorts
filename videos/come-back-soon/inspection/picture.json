@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 1,
+ "round": 2,
  "passed": false,
- "time": "2026-12-29 09:21 UTC",
+ "time": "2026-12-29 09:30 UTC",
  "subject": "scene.js",
- "subject_sha": "2b2aa272e9014ceaa47ef620792ac90f0625e92cd50caa20ffd78f1cabd92b26",
- "sources": "649723ae182dfa1cec8a67c42a4d3da1fd14864f793c9091c2e9303bc081de09",
+ "subject_sha": "6c0fbba31806b72db870b6c0dd560e7bf147dce27266a814b5d399d130ac7734",
+ "sources": "2bd15b9df981b87b50c74bac9298c4b1eda34e420c712fc2b73d5d17149c28df",
  "items": {
   "P1": [
    "pass",
@@ -21,15 +21,15 @@
   ],
   "P4": [
    "fail",
-   "48.80 s: Dadaji's legs vanish in one frame, he is a legless torso over the cot until 48.90, then a full seated dhoti pops in at 48.93, centre of the picture. Same for Bade Dadaji rising: dhoti gone at 37.33, no legs until 37.42. Also 39.20 light strip under the door gone in one frame; 45.61 Papa's hair on end, purple face and sweat pop in one frame."
+   "48.90 to 48.93 s: the legless gap is gone, but Dadaji's two bare legs still turn into a full pleated dhoti in one frame, large and in the centre. Same swap on Bade Dadaji 37.30 to 37.32 s, at the left. Light strip under the door now fades 39.25-39.36 s; Papa's hair no longer jumps at 45.61 s."
   ],
   "P5": [
    "pass",
    "Evening to night 29.3-30.6, night to dawn 50.7-52.0, dawn to day 56.5-59.7 s glide; roof shadow over the bearers 8.0-9.6 s belongs to their walk out."
   ],
   "P6": [
-   "fail",
-   "0.0-4.8 s: the little girl floats. Her two feet stand on the mandana with empty floor between them and the frock hem, no legs (clear at 0.95, 3.72, 4.62). The same in the white frock at 8.0-11.3 s. The other walkers take real steps (22.05, 37.65, 51.25, 58.04)."
+   "pass",
+   "Girl has two legs from hem to red shoes at 0.95, 2.0, 2.6, 4.62 s and in the white frock at 10.6 s; feet on the mandana and floor."
   ],
   "P7": [
    "pass",
@@ -44,16 +44,16 @@
    "Black line arms and round hands joined at the shoulders at 0.95, 16.7, 23.85, 57.4 s; grey hands of the dead at 44.4 s; packet and bag are held."
   ],
   "P10": [
-   "fail",
-   "39.2-39.7 s: both door leaves swing open while Bade Dadaji has already turned to us with his hands at his sides; the storyboard has his left hand pushing them. Small: a bolted door opening to the dead reads as part of the horror."
+   "pass",
+   "39.17-39.36 s: seen from behind, his right hand is on the right leaf as it swings and the left is at the left leaf; he turns to us only at 39.63. Bolts 38.2-38.6 s: arm and hand now visible reaching them."
   ],
   "P11": [
    "pass",
    "Bade Dadaji 12.9 and 28.4 s, both brothers 49.0 s: on the cot edge, knees under the dhoti, feet down; you and the parents sit under quilts at 32.0 s."
   ],
   "P12": [
-   "fail",
-   "50.2-51.3 s: on 'raasta' Dadaji does not tilt his head, his whole seated card rotates about 20 degrees: dhoti swings across his brother's, one foot leaves the floor, seat leaves the cot. A tipped flat card, large and held for a second."
+   "pass",
+   "50.2-51.2 s: Dadaji sits upright, dhoti clear of his brother, both feet on the floor; no tipped card."
   ],
   "P13": [
    "pass",
@@ -64,8 +64,8 @@
    "Shadows start at the feet and share a direction at 0.35, 14.42, 52.45 and 57.4 s; none black."
   ],
   "P15": [
-   "fail",
-   "31.8-38.1 s: the jalebi smell is a heap of round golden blobs that piles up behind you at the door (33.62, 36.6 s); it looks like fire or popcorn, never curls along the floor to you. Knock dust is five glowing round dots hanging on the door until 34.9 s. Cloth 42.7-43.4 s falls and lies there: good."
+   "pass",
+   "31.6-36.0 s: the golden balls are gone; a curling pale wisp rises from under the door, reaches the boy's cheek at 32.1 and thins out by 36.6. Knock dust 33.46-34.32 s is fine falling grains, no round dots."
   ],
   "P16": [
    "pass",
@@ -101,7 +101,7 @@
   ],
   "P24": [
    "fail",
-   "Missing against the storyboard: the steam that comes along the floor to you (31-36 s), his hand pushing the door (39.1 s), Mummy seen at 45.2-47 s (wholly hidden behind Badi Dadi), the head tilt at 50.2 s (whole body tips instead)."
+   "Steam to the boy, hand on the door and Mummy (45.6-46.8 s) are now there. The head tilt on 'raasta' (50.2-50.8 s) is not visible: his head stays level. Small."
   ],
   "P25": [
    "pass",
@@ -146,89 +146,43 @@
  },
  "faults": [
   {
-   "id": "P6",
-   "at": 0.0,
-   "what": "The little girl's body floats: a hand's breadth of empty floor between frock hem and feet, legs missing, 0-4.8 s and again 8.0-11.3 s. Give her legs up to the hem or lower the frock.",
+   "id": "P4",
+   "at": 48.93,
+   "what": "Dadaji sitting down: at 48.90 bare legs under a short hem, at 48.93 a full pleated dhoti to the ankles. His whole lower half changes clothes in one frame, large, centre, with nothing else moving. Let the dhoti grow down over the legs during the sit, or hide the swap.",
    "weight": "serious"
   },
   {
    "id": "P4",
-   "at": 48.8,
-   "what": "Dadaji sits down: legs vanish in one frame (48.80), legless torso for 0.13 s, then the seated dhoti pops in (48.93), centre of the picture. Same pop as Bade Dadaji rises, 37.33-37.42 s.",
-   "weight": "serious"
-  },
-  {
-   "id": "P12",
-   "at": 50.2,
-   "what": "Dadaji's whole body tips sideways like a card instead of his head; dhoti cuts across his brother, a foot leaves the floor. Held to 51.3 s.",
-   "weight": "serious"
-  },
-  {
-   "id": "P15",
-   "at": 31.8,
-   "what": "The jalebi smell is a pile of golden balls at the door that looks like fire or popcorn and never reaches you; it stays until 38 s. Needs thin wisps along the floor to the boy.",
-   "weight": "serious"
-  },
-  {
-   "id": "P15",
-   "at": 33.3,
-   "what": "Knock dust: five glowing round dots hang on the door until 34.9 s, like spots on the lens.",
-   "weight": "small"
-  },
-  {
-   "id": "P10",
-   "at": 39.2,
-   "what": "Both door leaves open with no hand on them; he has already turned to us.",
-   "weight": "small"
-  },
-  {
-   "id": "P4",
-   "at": 39.2,
-   "what": "The bright strip of light under the door disappears in one frame as the leaves start to move.",
-   "weight": "small"
-  },
-  {
-   "id": "P4",
-   "at": 45.61,
-   "what": "Papa's hair on end, purple face and sweat appear in one frame, in view.",
+   "at": 37.32,
+   "what": "Bade Dadaji rising: long dhoti at 37.30, short hem and bare legs at 37.32. Same one-frame swap, at the left beside the boy's face.",
    "weight": "small"
   },
   {
    "id": "P24",
-   "at": 45.2,
-   "what": "Mummy is completely hidden behind Badi Dadi; only her hair spikes and sweat drops stick out and look like Badi Dadi's.",
+   "at": 50.2,
+   "what": "The promised head tilt on 'raasta' cannot be seen any more; the head stays level.",
    "weight": "small"
   },
   {
-   "at": 45.4,
-   "what": "Badi Dadi has no feet on the mattress: two leg lines end in it, she looks sunk in.",
+   "at": 45.6,
+   "what": "New from the repair: Mummy is visible, but Papa is now almost wholly hidden behind Badi Dadi, half an eye showing beside her hand.",
    "weight": "small"
   },
   {
-   "at": 1.7,
-   "what": "Her scolding finger on 'mana' is a tiny dark fist in front of the dark chest, no raised finger to be seen.",
+   "at": 45.6,
+   "what": "A hard-edged bright blue patch of light cuts across Mummy's cheek and shoulder until 46.8 s.",
    "weight": "small"
   },
   {
-   "at": 38.2,
-   "what": "Drawing the bolts: his head and body hide the hand, so the bolts seem to slide by themselves.",
+   "at": 45.6,
+   "what": "Badi Dadi still has two leg lines without feet on the mattress.",
    "weight": "small"
   },
   {
-   "at": 39.95,
-   "what": "As Dadaji steps in, a shadow band runs over his face, wholly navy at 40.12, half lit at 40.2, just before his reveal smile.",
-   "weight": "small"
-  },
-  {
-   "at": 43.0,
-   "what": "In the key picture Bade Dadaji's turban and tail touch and are slightly cut by the left edge until 45 s while empty floor fills the bottom; a little to the left would hold him whole.",
-   "weight": "small"
-  },
-  {
-   "at": 6.5,
-   "what": "The cloth over the upper photograph is a flat grey board with no folds; it reads as a panel rather than a cloth.",
+   "at": 40.07,
+   "what": "Dadaji's face is still navy in shadow at 40.07-40.10, lit again by 40.30.",
    "weight": "small"
   }
  ],
- "summary": "The story, camera and the key picture of the two brothers beside their two photographs work, but four things show at normal speed: the girl's missing legs from the first second, Dadaji's popping legs as he sits, his whole body tipping instead of his head, and the smell that looks like a heap of golden balls. Judged from stills only, nothing about sound; comparison with earlier casts was made from their written tables."
+ "summary": "Repair check from stills only, nothing judged about sound: the girl's legs, the tipping body, the smell and the door are repaired. One serious fault is only half repaired: Dadaji's bare legs still become a full dhoti in one frame at 48.93 s, in the centre of the picture."
 }

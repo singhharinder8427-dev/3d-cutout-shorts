@@ -9,3 +9,4 @@
 - **Knocks (changed after round 1):** each knock now lands just after its word "ठक" (33.43, 34.08), not on it: on the word it covered the voice. Door, dust and faces move with it.
 - **Wisp (round 1, serious):** the golden puffs are gone; three thin curling strands grow from under the door along the floor to your nose (30.9-32.2), drift, and thin out by 36.4.
 - **Light strip:** it fades while the leaves open. **Door leaves:** he pushes both, one hand on each, stepping forward; he turns to us at 39.62.
+- **Sitting and rising (round 2, serious):** both old men now have jointed legs all the time, on the cot too; there is no second drawing to swap to any more (37.1-37.5, 48.7-49.1, and wherever Bade Dadaji sits).

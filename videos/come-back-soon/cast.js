@@ -112,7 +112,7 @@ const kurtaPath = (c, hem, wide) => { c.beginPath(); c.moveTo(CX - 68, BT + 12);
 const kurta = (c, col, hem = BB + 66, wide = 132) => { c.beginPath(); c.moveTo(CX - 68, BT + 12); c.quadraticCurveTo(CX, BT - 6, CX + 68, BT + 12); c.quadraticCurveTo(CX + 106, BT + 120, CX + wide, hem); c.quadraticCurveTo(CX, hem + 28, CX - wide, hem); c.quadraticCurveTo(CX - 106, BT + 120, CX - 68, BT + 12); c.closePath(); fill(c, col, 8); for (const [x, y] of [[-70, 150], [62, 168], [-30, 196], [36, 214]]) { c.beginPath(); c.moveTo(CX + x, BT + y); c.quadraticCurveTo(CX + x * 1.1, BT + y + 50, CX + x * 1.3, Math.min(hem, BT + y + 110)); stroke(c, 4, shade); } kurtaPath(c, hem, wide); };
 EXTRA.skin.push((c, g, m) => {
   if (!String(g.id).startsWith('cb-')) return; const back = m.hair === 'back', n = g.nc;
-  c.save(); c.beginPath(); c.rect(-10, -10, 600, 1400); c.arc(CX, CY, R * 1.03, 0, TAU, true); c.clip('evenodd');
+  c.save(); c.beginPath(); c.rect(-10, -10, 600, 1400); c.arc(CX, CY, R * 1.03, 0, TAU, true); c.clip('evenodd'); if (m.headTilt) { c.translate(CX, BT); c.rotate(-m.headTilt); c.translate(-CX, -BT); }
   if (!g.sari) lower(c, g);
   if (n === 'you') {
     kurta(c, g.body, BB - 6, 118); c.save(); c.clip(); if (g.check && !g.kite) checks(c, BT, BB + 30, g.check, 27, 4); c.restore();
