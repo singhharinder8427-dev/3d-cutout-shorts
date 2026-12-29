@@ -15,7 +15,7 @@ Invented or real: invented (no real fair, town, custom or case is named)
 | lines 1-4 | in your hand, dry and ordinary | the gola, syrup running over the fingers | one hand on A |
 | line 5 | in your hand | the gola slips out of it and bursts on the ground | on A |
 | line 8 into 9 | let go only after B is held | taken by your other hand as you turn round towards the counter: cold and wet from half a minute ago | never without a hand on him |
-| lines 9-12 | round your kurta | in your hand, orange | the palm that will be orange |
+| lines 9-12 | holds the tail of your shirt | in your hand, orange | the palm that will be orange |
 | line 13 | free | torn out of your hand | you see your palm only in line 15 |
 
 **Place:** the evening of a big fair at the edge of a small town in the plains of Uttar Pradesh: big wheel, bangle stalls, sweets, a lost-and-found counter with a microphone.
@@ -24,14 +24,14 @@ Invented or real: invented (no real fair, town, custom or case is named)
 
 | Line | When and where | Who is there, and how they got there | What the person believes now | Why they do not leave or act yet |
 |---|---|---|---|---|
-| 1 | early evening, the lane between the stalls | you and Bittu, on the way back to Maa, he with an orange ice gola in his free hand | this cannot be about you, he is right here | nothing has happened; it is only an announcement |
+| 1 | early evening, the lane between the stalls | you and Bittu, on the way back to Maa's stall, he with an orange ice gola in his free hand; the counter lies a little way behind you | this cannot be about you, he is right here | nothing has happened; it is only an announcement |
 | 2 | same moment | the volunteer at the counter, whom a crying boy came to; heard over the loudspeaker | odd: name, age and shirt all fit | you are listening |
 | 3 | same moment | the volunteer lets the crying boy speak into the microphone, as such counters do | another Bittu, it is a common pet name; then the boy says your name | two seconds pass between the easy reason and the shock |
 | 4 | same moment | the same | it is his voice, and he calls you | frozen |
 | 5 | same moment | you and Bittu, who drops his gola | why does he say nothing? | he is your brother; he may only be frightened (which is true: he hears himself crying) |
 | 6 | your memory, a few minutes ago, the gola cart | you, Bittu, a push of the crowd as he reaches for the gola | there was a moment in which you did not have him | you had forgotten it, it was one second |
 | 7 | the memory ends, back in the lane | you grabbed a small hand in the crush without looking | perhaps it was not his hand | the thought has only just come |
-| 8 | the memory of the fair's gate, then the lane | Maa, who then went to the bangle stall | if it is him and you let go, you lose him in this crowd | this is why you do not let go and run; Maa's stall lies beyond the counter |
+| 8 | the memory of the fair's gate, then the lane | Maa, who then went to the bangle stall | if it is him and you let go, you lose him in this crowd | this is why you do not let go and run; the counter is only a few steps back, Maa's stall is further |
 | 9 | turning round and walking to the counter | you, now leading him by the hand that held the gola; he drags his feet | the only way to know is to look at the other one; a cold, wet hand frightens you | you keep hold, as you promised. You feel that it is wet and cold but do not look: your eyes are on the counter, and after line 7 you already think of something dead, not of ice |
 | 10 | the counter | the crying boy, the volunteer turned to his microphone and register; Bittu hides behind your back, so the volunteer never sees the two together | there are two of them | you have just arrived |
 | 11 | same moment | the same | the one who cries is asking what you hold | one second |

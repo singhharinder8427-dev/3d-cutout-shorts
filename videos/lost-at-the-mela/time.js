@@ -1,0 +1,51 @@
+// Film time of "Lost at the Mela": word times, events, places, paths. Pure numbers (no three.js), so node can check them too.
+import WORDS from './words.js';
+export const W = (i) => WORDS[i].start, WE = (i) => WORDS[i].end;
+export const END = 60.8;
+export const clamp01 = (u) => Math.min(1, Math.max(0, u)), lerp = (a, b, u) => a + (b - a) * u, sm = (a, b, x) => { const u = clamp01((x - a) / (b - a)); return u * u * (3 - 2 * u); };
+export const track = (keys) => (t) => { if (t <= keys[0][0]) return keys[0][1]; for (let i = 1; i < keys.length; i++) if (t < keys[i][0]) return lerp(keys[i - 1][1], keys[i][1], sm(keys[i - 1][0], keys[i][0], t)); return keys[keys.length - 1][1]; };
+export const EV = {
+  stop: 0.95, horn: W(2), gone: W(7), hand: W(12), counter: W(24), cry2: W(37), ravi: W(41), gola: W(70) - 0.02, land: W(70) + 0.27,
+  memA: 19.84, take: W(74) + 0.1, push: W(77), slip: W(86), grab: W(91), whose: W(95), memB: 25.45, give: W(104), close: W(106), now: 28.1,
+  clasp: 28.5, turn: 28.72, walk: 28.75, there: 32.7, ask: W(142), tight: W(153), fling: W(162), lost: W(169), take2: W(176), warm: W(181), home: 46.7, palmStop: 49.9, palm: W(194), orange: W(197), ice: W(202),
+  real: W(206), says: W(217), drag: 57.2, both: W(222), again: W(225),
+};
+/** sizes: you, the two small ones, and grown people */
+export const SIZE = { you: 0.72, bittu: 0.56, other: 0.56, maa: 0.93, vol: 0.95, vendor: 0.95 };
+export const HEADY = 1.349, HEADR = 0.3325, HIPY = 0.612;
+/** Is it a memory? 'cart' | 'gate' | null. The lens looks away from the present while it changes. */
+export const mem = (T) => (T > EV.memA && T < EV.memB ? 'cart' : T >= EV.memB && T < EV.now ? 'gate' : null);
+/** 1 = the golden hour of the memories, 0 = this evening */
+export const gold = (T) => sm(19.45, 19.85, T) * (1 - sm(27.95, 28.35, T));
+/** Walks along timed points [[t, x, z], ...]: planted feet, one lifted at a time. */
+export function walker(P, { step = 0.36 } = {}) {
+  const L = []; for (let i = 1; i < P.length; i++) { const a = P[i - 1], b = P[i], d = Math.hypot(b[1] - a[1], b[2] - a[2]); if (d < 0.02) continue; const n = Math.max(2, Math.round(d / step)); L.push({ t0: a[0], t1: b[0], a, b, d, n, tau: (b[0] - a[0]) / (n + 1), L: d / n, dir: [(b[1] - a[1]) / d, (b[2] - a[2]) / d] }); }
+  const at = (T) => { let p = [P[0][1], P[0][2]], dir = null; for (const m of L) { if (T < m.t0) break; dir = m.dir; if (T >= m.t1) { p = [m.b[1], m.b[2]]; continue; } const k = Math.min(m.n, Math.floor((T - m.t0) / m.tau)), s = clamp01((T - m.t0 - k * m.tau) / m.tau), after = (j) => { const u = [0, 0]; for (let i = 0; i < j; i++) { if (i < m.n) u[i % 2] = m.L * (i + 1); else u[m.n % 2] = m.d; } return u; }, A = after(k), B = after(k + 1); const ft = [0, 1].map((f) => { const mv = A[f] !== B[f], u = mv ? lerp(A[f], B[f], sm(0.04, 0.96, s)) : A[f], o = (f ? -1 : 1) * 0.055; return [m.a[1] + m.dir[0] * u - m.dir[1] * o, mv ? 0.06 * Math.sin(Math.PI * s) : 0, m.a[2] + m.dir[1] * u + m.dir[0] * o]; }), mid = lerp((A[0] + A[1]) / 2, (B[0] + B[1]) / 2, s); return { x: m.a[1] + m.dir[0] * mid, z: m.a[2] + m.dir[1] * mid, feet: ft, dir: m.dir, bob: 0.014 * (Math.sin(Math.PI * s) - 0.5), phase: k + s }; } return { x: p[0], z: p[1], feet: null, dir, bob: 0 }; };
+  at.falls = L.flatMap((m) => Array.from({ length: m.n + 1 }, (_, k) => +(m.t0 + m.tau * (k + 1)).toFixed(3))); return at;
+}
+// ================================================================ who is where (x right, z towards the first lens; the lane runs along z)
+export const COUNTER = [-1.55, -5.35], CRY = [-0.12, -4.52], GOLA = [0.68, 0.64], CART = [-2.75, 2.15], GATE = [2.0, 5.2], PALM_AT = -1.2;
+const walks = {
+  you: walker([[-0.95, 0, -0.4], [EV.stop, 0, 0.38], [EV.walk, 0, 0.38], [EV.there, 0, -3.9], [EV.home, 0, -3.9], [EV.palmStop, 0, PALM_AT], [EV.drag, 0, PALM_AT], [END + 0.0, 0, 0.0]]),
+  bittu: walker([[-0.95, 0.6, -0.4], [EV.stop, 0.6, 0.38], [28.95, 0.6, 0.38], [30.2, 0.3, -0.75], [32.95, 0.12, -3.42], [38.4, 0.12, -3.42], [EV.fling + 0.1, 0.12, -3.42], [43.0, -0.12, -2.85], [44.3, -0.75, -2.2]], { step: 0.28 }),
+  other: walker([[0, ...CRY], [44.2, ...CRY], [45.1, 0.3, -4.3], [46.55, 0.3, -4.3], [47.6, 0.58, -3.2], [EV.palmStop, 0.58, PALM_AT], [EV.drag - 0.05, 0.58, PALM_AT], [END, 0.6, 0.0]], { step: 0.28 }),
+};
+export const MEM = { cart: { you: [-1.45, 1.55], bittu: [-1.98, 1.92] }, gate: { you: [0.3, 3.22], bittu: [1.0, 3.3], maa: [1.12, 3.9] } };
+/** the memory's little brother is pushed back a step by the crowd and disappears behind people */
+const memB = walker([[0, -1.98, 1.92], [EV.push + 0.5, -1.98, 1.92], [EV.slip + 0.35, -2.1, 2.3]], { step: 0.2 });
+export const RET = [[55.2, -2.6, -5.9], [57.2, -0.75, -5.0], [58.0, ...CRY]];      // the real one, brought back to the counter behind you
+const back = walker(RET, { step: 0.28 });
+export function place(who, T) {
+  const m = mem(T);
+  if (m && MEM[m][who]) { if (m === 'cart' && who === 'bittu') return memB(T); const p = MEM[m][who]; return { x: p[0], z: p[1], feet: null, dir: null, bob: 0 }; }
+  if (who === 'bittu' && T > 46) return back(T);
+  return walks[who](T);
+}
+export const falls = { you: walks.you.falls, bittu: walks.bittu.falls, other: walks.other.falls };
+/** who is in the world at all */
+export const here = (who, T) => { const m = mem(T); if (who === 'maa') return m === 'gate'; if (who === 'bittu') return T < 44.3 || T > RET[0][0]; if (who === 'other') return !m; return true; };
+export const headOf = (who, T) => { const s = SIZE[who], p = who === 'maa' ? { x: MEM.gate.maa[0], z: MEM.gate.maa[1], bob: 0 } : place(who, T); return [p.x, HEADY * s + (p.bob || 0), p.z, HEADR * s]; };
+/** where two hands are joined */
+export function joint(T) { const m = mem(T), a = place('you', T), f = T > 44.8 && !m ? 'other' : 'bittu', b = place(f, T), u = 0.47; return [lerp(a.x, b.x, u), 0.46 + 0.012 * Math.sin(T * 5), lerp(a.z, b.z, u)]; }
+/** your raised palm while you look at it (the left hand in the picture) */
+export const PALM = [-0.235, 0.8, PALM_AT + 0.2];
