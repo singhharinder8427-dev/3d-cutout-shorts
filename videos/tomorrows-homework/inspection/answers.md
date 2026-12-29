@@ -39,3 +39,8 @@ Read after your own look.
 ## After the picture gate passed (small points repaired before the one render)
 - **50.1-50.9 s:** Ma'am's right hand stays on the edge of the copy. **36.28 s:** the shoes he steps out of have the size of his feet and grow to the size of the row by 36.6 s. **19.7 s:** the pencil stays below the chin.
 - Still there: 55.9 s (legs to sitting base at the picture's edge), 15.0 s (door leaf close to the lens for 0.15 s).
+
+## The finished file: `out/tomorrows-homework.mp4` (LOOKs of film_check, sheets 04_look_here opened)
+- **"Appears, vanishes or jumps":** 4.20, 13.40, 36.37 you turn on the spot; 14.13 the fright leaves the face; 16.27, 22.93, 59.0, 61.97 things enter at the edge while the lens turns; 27.87, 31.3 a step; 54.73 you walk in. 15.0 is the door leaf.
+- **"Suddenly soft" 14.97-15.03 and 58.93-59.03:** plain door and plain wall close to the lens while it turns; nothing to read there.
+- **Sound:** padlock, mat and "she is behind you" were lifted after the first check, until S5 passed. Speech recognition of the whole mix hears every sentence; it mishears single words ("तुम" at 43 s, "छुट्टी" at 57.6 s), the take alone matches the script.
