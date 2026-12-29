@@ -1,124 +1,118 @@
 {
  "gate": "final",
- "round": 1,
+ "round": 2,
  "passed": true,
- "time": "2026-12-29 10:13 UTC",
+ "time": "2026-12-29 10:18 UTC",
  "subject": "out/lost-at-the-mela.mp4",
- "subject_sha": "452931e1d155d2b44a3bf9f98dd0fbab8f92fa1ec3b229f49fc6de527aaa5efb",
+ "subject_sha": "13fba3787698bfbed426bbba0671e2e0b8a63daaf3b459eae046d09f2452c1c5",
  "sources": "66f8da7546ee0f1ad4ca117bf769441d6278fd52bb0f8cad8cc2fc4fde7efab9",
  "items": {
   "F1": [
    "pass",
-   "Report belongs to this file (sha 4529..), no FAIL. LOOKs opened: 0.37, 5.57, 20.03, 20.27, 25.23, 28.07, 28.63 are fast swings of the lens; 29.27 the cards turn round; 52.0 and 53.37 are changes of face. 28.2-28.47 soft: swing past the balloon seller."
+   "Report belongs to this file (sha 13fb..), no FAIL. Its picture LOOKs are the same as in round 1, where they were opened; the picture stream is byte-identical (md5 0c80a8..)."
   ],
   "F2": [
    "pass",
-   "Frame by frame at 19.6-20.27, 25.1-25.77, 27.9-28.57 (day and night blend, no jump), 29.83-30.23, 58.97-59.53. Full size at 0.5, 11.67, 24.5, 35.0, 51.2, 57.5 s: faces, palm and board clean. Small slips are listed as faults."
+   "Not looked at again: picture stream is byte-identical to the film of round 1. Round 1: Frame by frame at 19.6-20.27, 25.1-25.77, 27.9-28.57 (day and night blend, no jump), 29.83-30.23, 58.97-59.53. Full size at 0.5, 11.67, 24.5, 35.0, 51.2, 57.5 s: faces, palm and board clean. Small slips are listed as faults."
   ],
   "F3": [
    "pass",
-   "Film's own audio against the captions: गोला 20.0, किसका 24.6, हाथ 37.35, नारंगी 50.8, असली 54.3-54.5, छोड़ना 59.36, पीछे 60.05: same words, same moment."
+   "Round 1 checked five places. Picture and voice timing unchanged; around the new sound कहता है shows at 57.0-57.3 s and is spoken 56.98-57.40."
   ],
   "F4": [
    "pass",
-   "No thing flies over the lens here. The horn's squeal runs over the loop into 0.0 s and comes at 9.22 s before the child cries at 11.1; it rises from -28.5 to -20.3 dB. Gola -8.5 and tearing hand -7.4 dB against the voice (measured, not heard)."
+   "Difference of the two films: sound changed only from 56.9 to 58.9 s, nearly all before 57.8, so horn, gola and tear are the round 1 sounds (report: -7.0, -8.5, -7.4 dB against the voice). Measured, not heard."
   ],
   "F5": [
    "pass",
-   "Speech recognition on the film's own sound: 222 of 228 words, bare take 225 of 228. Weakest: the last line 21 of 22, lines 13-15 44 of 46."
+   "Speech recognition run again on this film: 222 of 228 words, bare take 225. Last line 21 of 22, the same as before; the words under the new hit, \"ye vala kahata he\", are recognised."
   ],
   "F6": [
    "pass",
-   "Gola lands in the picture at 19.43-19.47, sound 19.445; hands come apart 42.1, tear 42.125; second hand closes 28.97, grip 28.97. The big hit at 34.0 lies on 'रो', no word is lost."
+   "Grin opens between the frames at 56.93 and 56.97 s, the stab starts at 56.95 and peaks near 57.2. It lies under कहता, which is still recognised."
   ],
   "F7": [
    "pass",
-   "1080x1920, 30 fps, H.264, 6.9 Mbit/s, 52 MB, 60.8 s: a little under 8 Mbit/s, full-size faces show no blocks (51.2, 57.5 s)."
+   "Not looked at again: picture stream is byte-identical to the film of round 1. Round 1: 1080x1920, 30 fps, H.264, 6.9 Mbit/s, 52 MB, 60.8 s: a little under 8 Mbit/s, full-size faces show no blocks (51.2, 57.5 s)."
   ],
   "F8": [
    "pass",
-   "publish.md has title and two others, description, pinned comment, sound credit, sources line."
+   "Not looked at again: picture stream is byte-identical to the film of round 1. Round 1: publish.md has title and two others, description, pinned comment, sound credit, sources line."
   ],
   "F9": [
    "pass",
-   "The crying boy shows only his back until 33.2 s; orange fingers seen 28.6-29.3 s before the palm line; breaths kept at 38.1, 49.2, 53.9; under 70 s."
+   "Not looked at again: picture stream is byte-identical to the film of round 1. Round 1: The crying boy shows only his back until 33.2 s; orange fingers seen 28.6-29.3 s before the palm line; breaths kept at 38.1, 49.2, 53.9; under 70 s."
   ],
   "HI-F1": [
    "pass",
-   "sfx_sources.md lists 39 recordings, each CC0 with its freesound number (I read the list, did not open the pages). Bed never stops, heartbeat 66 to 82, then 72 to 142 a minute; breaths, gasps. 199 cues, over half of them footsteps. The weak hit at the grin is under HI-F2."
+   "One cue added (200 now), the stab already used at 34.0 and 59.76 s. The rest of the sound is unchanged; round 1 read the CC0 list in sfx_sources.md."
   ],
   "HI-F2": [
-   "fail",
-   "Near silence is there (54.0-54.4 s: about -30 dB, before it -24). But the scare it prepares, the grin at 56.9 s, gets a low hit at 56.34 that lifts the bed by only 2.6 dB, and by 0 dB above 200 Hz, so a phone will not play it. Hits at 34.0 (+4) and 59.76 (+5) do rise."
+   "pass",
+   "Repaired. Above 200 Hz the bed was -30 dB at 57.0-57.3 s and is now -24 to -20: up 6 to 9 dB. 95% of the added sound lies at 500-4000 Hz, so a phone can play it. Near silence at 54.0-54.4 s is still there."
   ],
   "HI-F3": [
    "pass",
-   "11.0 dB on average. Tighter at the climax: 6.8-9 dB from 28 to 45 s, yet lines 10-12 are recognised 33 of 34."
+   "Report: 10.9 dB on average (was 11.0). Tighter at 30-45 s, 8.0-8.7 dB, as in round 1; the words there are recognised."
   ],
   "HI-F5": [
    "pass",
-   "Measured on the film's sound in every 5 s: 6.8 to 14.4 dB under the voice, no window over 15. Thinnest 7-12 s (14.4). First scare (11.7 s) lies on a bed 14 dB under."
+   "Voice against bed in every 5 s: 8.0 to 13.9 dB up to 60 s, none over 15. Only 55-60 s moved, 11.4 to 10.8 dB."
   ],
   "HI-F4": [
    "pass",
-   "One Hindi line, one English question, headphones line, hashtags."
+   "Not looked at again: picture stream is byte-identical to the film of round 1. Round 1: One Hindi line, one English question, headphones line, hashtags."
   ],
   "P2": [
    "pass",
-   "Camera path 54-60.8 s: at most 0.7 degrees a frame, changes under 0.2. The 'tremble' at 54.5-59.5 is Ravi shivering near the lens; wheel and stalls behind stand still. Whole film 1.5 height changes per 10 s, hardest jolt 9."
+   "Not looked at again: picture stream is byte-identical to the film of round 1. Round 1: Camera path 54-60.8 s: at most 0.7 degrees a frame, changes under 0.2. The 'tremble' at 54.5-59.5 is Ravi shivering near the lens; wheel and stalls behind stand still. Whole film 1.5 height changes per 10 s, hardest jolt 9."
   ],
   "P3": [
    "pass",
-   "Palm and face both sharp at 51.2 s, Bittu 57.5 s, trio 35.0 s; only background is soft. 28.2-28.47 s is a swing with no lead in it."
+   "Not looked at again: picture stream is byte-identical to the film of round 1. Round 1: Palm and face both sharp at 51.2 s, Bittu 57.5 s, trio 35.0 s; only background is soft. 28.2-28.47 s is a swing with no lead in it."
   ],
   "P4": [
    "pass",
-   "All 15 joins opened, before and after alike. Bittu goes behind the farmer and the man in blue 42.9-43.7 s and is not seen to vanish. Lamps go out and come back gradually (53.7, 60.5 s)."
+   "Not looked at again: picture stream is byte-identical to the film of round 1. Round 1: All 15 joins opened, before and after alike. Bittu goes behind the farmer and the man in blue 42.9-43.7 s and is not seen to vanish. Lamps go out and come back gradually (53.7, 60.5 s)."
   ],
   "P9": [
    "pass",
-   "0.5, 11.67, 24.5, 51.2, 59.0 s at full size: thin black arms from the shoulder, round hands, fingers on the open palm; hands lie in front of the shirt and the gola stick."
+   "Not looked at again: picture stream is byte-identical to the film of round 1. Round 1: 0.5, 11.67, 24.5, 51.2, 59.0 s at full size: thin black arms from the shoulder, round hands, fingers on the open palm; hands lie in front of the shirt and the gola stick."
   ],
   "P10": [
    "pass",
-   "Gola leaves the open hand 19.17-19.27 s and falls; every frame opened. Balloons, baby, sack held. The stick swings on the ground only as it lands."
+   "Not looked at again: picture stream is byte-identical to the film of round 1. Round 1: Gola leaves the open hand 19.17-19.27 s and falls; every frame opened. Balloons, baby, sack held. The stick swings on the ground only as it lands."
   ],
   "P13": [
    "pass",
-   "2.0 calm and happy; 14.7 dread; 35.0 drained and crying; 42.1 shriek; 47.3 relief; 57.0 grin. No rope shadow left at 30.7-31.6 and 48.4-48.8 s. Leads clear of the captions."
+   "Not looked at again: picture stream is byte-identical to the film of round 1. Round 1: 2.0 calm and happy; 14.7 dread; 35.0 drained and crying; 42.1 shriek; 47.3 relief; 57.0 grin. No rope shadow left at 30.7-31.6 and 48.4-48.8 s. Leads clear of the captions."
   ],
   "P16": [
    "pass",
-   "25.1-25.5 s passes the farmer with scenery on both sides; 43.0-44.3 s farmer, man in blue and woman walk by large but whole, about half the picture, never through the lens."
+   "Not looked at again: picture stream is byte-identical to the film of round 1. Round 1: 25.1-25.5 s passes the farmer with scenery on both sides; 43.0-44.3 s farmer, man in blue and woman walk by large but whole, about half the picture, never through the lens."
   ]
  },
  "faults": [
   {
-   "id": "HI-F2",
-   "at": 56.34,
-   "weight": "small",
-   "what": "The grin (56.9 s), the last scare after the silence, has a hit made only of low notes: +2.6 dB over the bed, nothing above 200 Hz, so on a phone it has no hit. Add a recorded sound with high notes (the violin stab) as the grin opens, about 56.9 s, in the gap before 'कहता'."
-  },
-  {
    "at": 22.05,
    "weight": "small",
-   "what": "The farmer steps in at the cart: his front foot is a short stump standing on the ground beside the kurta's hem, joined to nothing, for about 0.25 s (21.95-22.2). Again in the crowd at 42.9-43.4 s, and the red sari's foot at 44.4 s."
+   "what": "The farmer steps in at the cart: his front foot is a short stump standing on the ground beside the kurta's hem, joined to nothing, for about 0.25 s (21.95-22.2). Again in the crowd at 42.9-43.4 s, and the red sari's foot at 44.4 s. (left as it was, picture unchanged)"
   },
   {
    "at": 44.2,
    "weight": "small",
-   "what": "The red-sari woman's dark foot shows on top of her gold hem as she strides (44.15-44.25 s)."
+   "what": "The red-sari woman's dark foot shows on top of her gold hem as she strides (44.15-44.25 s). (left as it was, picture unchanged)"
   },
   {
    "at": 43.1,
    "weight": "small",
-   "what": "The farmer's sack between him and the man in blue (43.0-43.6 s) reads as a brown lump without folds or a tie; it is not clear what it is."
+   "what": "The farmer's sack between him and the man in blue (43.0-43.6 s) reads as a brown lump without folds or a tie; it is not clear what it is. (left as it was, picture unchanged)"
   },
   {
    "at": 44.2,
    "weight": "small",
-   "what": "Ravi's pupils shrink to a thin dash at 44.0-44.5 s, so his eyes look blank white, close to a drawing slip instead of shock."
+   "what": "Ravi's pupils shrink to a thin dash at 44.0-44.5 s, so his eyes look blank white, close to a drawing slip instead of shock. (left as it was, picture unchanged)"
   }
  ],
- "summary": "The film holds together: the two boys, the orange hand and the loop read clearly, the camera is calm, and captions sit on the words; I found only small slips, a phone-silent hit at the grin and loose feet under two long garments. I cannot hear: sound was judged by levels and speech recognition only, and CC0 licences by the maker's list."
+ "summary": "Repair check after a passed round: the grin at 56.95 s now has a hit with high notes, 6 to 9 dB over the bed, and no word was lost. The picture is byte-identical to round 1, so its picture answers and four small faults are carried over, not judged again; sound was judged by levels and speech recognition, I cannot hear."
 }
