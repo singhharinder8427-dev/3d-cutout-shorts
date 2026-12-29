@@ -21,3 +21,4 @@
 - "हाथ पकड़ते": Papa holds you off with his left hand, you hang on to that arm with both hands, above the wheel, in front of the light seat.
 - Papa's hair no longer comes through the muffler; the mirror is smaller and shows the cab and the jeep's own lamps behind his head; opening seconds 0-4 each move more than 0.5 m; the turn at 52.5 s is quicker.
 - Left as it is: at 41.0-41.6 s Papa's face covers part of yours while the lens arrives; the line is his foot and the wheel.
+- **One-go LOOK, 35.43 s "driver jumps":** he comes into view inside his cab as the jeep passes it at about 7 m/s; he sits still in the cab and the cab moves evenly.
