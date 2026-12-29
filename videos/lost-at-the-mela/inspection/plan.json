@@ -1,0 +1,199 @@
+{
+ "gate": "plan",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-29 08:43 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "87bea11df66b868e1c67e3d53e7f9638f222c38268296ac4918cd98a269b996e",
+ "sources": "701967a050a63f3c0e922b0cabfc35ff856a4fb27e0967d54866659310dffd64",
+ "items": {
+  "T1": [
+   "pass",
+   "ran speech recognition again on a copy of vo.wav: 228 of 228 script words placed, last word \"फिर\" at 60.39-60.69; only जाओ, रो and मत were heard differently"
+  ],
+  "T2": [
+   "pass",
+   "compared words.json with script.txt word by word: identical, 228 words, and the take says them (raw recognition differs only in spelling)"
+  ],
+  "T3": [
+   "pass",
+   "read tighten.py: only cuts and a 3 dB volume change, no tempo filter; 72.63 s to 60.77 s comes from pauses alone"
+  ],
+  "T4": [
+   "pass",
+   "measured all 39 cuts in take_original.wav: nothing removed is louder than -37 dBFS and cut edges are -38 to -71 dBFS, so no word is clipped; no cut is under 0.1 s"
+  ],
+  "T5": [
+   "pass",
+   "last sentence 56.4-60.7 s: word lengths like the rest (0.2-0.4 s), recognised whole, a 0.59 s breath before it at 53.87"
+  ],
+  "B1": [
+   "pass",
+   "followed route.js: one curve, each jump in time (19.84, 25.45, 28.1) falls inside a turn along the same lane, no cut or fade; the light and prop jump at the loop is under B7"
+  ],
+  "B2": [
+   "pass",
+   "frame 0 hands swinging, horn squeal 0.6, stop 0.95, eyebrows 2.5, hands lifted 3.8: something in each of the first four seconds"
+  ],
+  "B3": [
+   "fail",
+   "most lines have action, result and word, but line 8 loses its action: the hands leave the picture at 27.6, Maa closes the fingers 27.2-28.0"
+  ],
+  "B4": [
+   "fail",
+   "leads, volunteer, sweet-maker, old man and girls have feelings; farmer, balloon seller, bangle seller and the man with the girl have none written"
+  ],
+  "B5": [
+   "pass",
+   "evening fair lane in Uttar Pradesh is not on the used list; the one reused person is under HI-B7"
+  ],
+  "B6": [
+   "pass",
+   "the lane is full: jalebi, bangle cones, pinwheels, kadhai, bulbs, straw, tickets, counter with register, bench and water pot"
+  ],
+  "B7": [
+   "fail",
+   "gola, syrup, dust and tears are finished, but wheel stopped, lights out, tears, wide smile and clean lips at 60.8 have no way back to frame 0"
+  ],
+  "B8": [
+   "fail",
+   "hero sounds are named and 53.9 is a real gap, but the gola burst at 19.25 is under \"जाता\" (19.145-19.445), not in the gap (19.505-19.625)"
+  ],
+  "B9": [
+   "fail",
+   "route.js: height turns at 18.6, 20.3, 24.7, 26.0 and 28.5 s (0.74, 0.92, 0.80, 0.92, 0.70 m): five in ten seconds"
+  ],
+  "B10": [
+   "fail",
+   "ran route_check.mjs: 30.9 m, 2.8 m/s, 175 deg/s as written, but it prints 1 problem (you at 19.84) and it tests no counter, stall or crowd"
+  ],
+  "B12": [
+   "fail",
+   "every prop has a hand and an end, but the second hand laid on the clasp at 58.7-59.8 has no row for how it leaves before frame 0"
+  ],
+  "B11": [
+   "fail",
+   "the picture leaves \"हाथ मत छोड़ना\" (27.17-28.06) at 27.6, and at \"गोले\" (52.835) the gola is still outside the picture"
+  ],
+  "HI-T1": [
+   "pass",
+   "my rough count is 368 syllables in 60.8 s, about 6 a second (it counts some silent vowels), so not slower than 5.2 to 5.5"
+  ],
+  "HI-T2": [
+   "pass",
+   "words.json: only three gaps over 0.21 s: 0.34 at 38.04, 0.34 at 49.13, 0.59 at 53.87, all story breaths; they are listed in the storyboard, not yet in approved.md"
+  ],
+  "HI-B1": [
+   "pass",
+   "far boy with covered face 0-8 s, yellow shirt at the cart 22.9 and gate 26, face at 33, close smile once at 57.6"
+  ],
+  "HI-B2": [
+   "fail",
+   "the gesture is well chosen, but its harmless first showing (27.2-28.0) is mostly outside the picture, so 58.7 repeats something nobody saw"
+  ],
+  "HI-B3": [
+   "pass",
+   "volunteer turned to his register and Bittu behind your back at 33 s explain why nobody sees two boys; yellow shirt at the gate explains the copied sentence"
+  ],
+  "HI-B4": [
+   "pass",
+   "outdoor fair, Indian at a glance: gola cart, kadhai, bangles, Hindi board \"खोया-पाया केंद्र\", steel and cloth stalls, used ground"
+  ],
+  "HI-B6": [
+   "pass",
+   "named in one sentence; computed 33.2-38.2 s: all three heads whole at x 0.13-0.24, 0.43-0.53, 0.77-0.87, hands visible, before at 0 s and after at 59.6 s"
+  ],
+  "HI-B7": [
+   "fail",
+   "compared with earlier Hindi cast tables: Maa has the parrot-green sari and bun of Mummy in The House Is Full (cast.js #3d9a3c); the table does not mention her"
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-B2",
+   "at": 27.4,
+   "what": "The gesture the ending repeats is not seen the first time. Maa closes your fingers at 27.2-28.0, but the turn away starts at 27.35 and the hands are out of the picture at 27.6 (x 1.02), during \"हाथ मत छोड़ना\". Finish the closing by about 27.2 or hold the lens on the hands until about 27.9.",
+   "weight": "serious"
+  },
+  {
+   "id": "B11",
+   "at": 52.84,
+   "what": "The twist picture does not hold together. On \"गोले\" (52.835) the gola is outside the picture (x 1.15 at 52.8); at 52.4, where the plan says it lies in front, it is behind the lens. From 53.0 to 53.9 it sits bottom right (x 0.86-0.90, y 0.82), where the buttons and title of the Shorts player cover it, and your palm is about 90 of 1920 pixels high at x 0.25. Palm and gola must be large, close together, clear of that corner, from \"गोले\" on.",
+   "weight": "serious"
+  },
+  {
+   "id": "B3",
+   "at": 28.3,
+   "what": "The change to the gola hand cannot be seen. It happens at 28.2-28.5 in a turn of 160 to 90 degrees a second; the clasp is outside the picture until about 28.35 and mid-frame only at 28.55. The script gate asked for one clear, large action with orange fingers, noted in approved.md. Without it the orange palm looks unexplained. Let the hand come across after 28.6, in the settled close picture.",
+   "weight": "serious"
+  },
+  {
+   "id": "B7",
+   "at": 60.8,
+   "what": "The end does not become frame 0. At 60.8 the wheel stands dark in mid-picture (x 0.47, y 0.19), the lane lights are out, the boy in front has clean lips and a too-wide smile, and you are in tears. At frame 0 the wheel turns lit, his lips are orange (his face is in frame at x 0.88) and you are cheerful. All of it would snap in one frame. Plan how each comes back or leaves the picture before the join.",
+   "weight": "serious"
+  },
+  {
+   "id": "HI-B7",
+   "at": 25.9,
+   "what": "Maa repeats an earlier mother: parrot-green sari, bun, sindoor or bindi, like Mummy in The House Is Full (parrot-green saree, bun, red bindi). Give her another colour and hair, and compare the cast with that film.",
+   "weight": "serious"
+  },
+  {
+   "id": "B9",
+   "at": 18.6,
+   "what": "Five changes of height in ten seconds (18.6-28.5), each 12 to 23 cm, then up again to 0.93. The film average of 2.5 per 10 s passes, but this stretch is above the limit of 3. Hold one height through cart and gate and tilt down to the hands.",
+   "weight": "small"
+  },
+  {
+   "id": "B8",
+   "at": 19.25,
+   "what": "The gola burst lies under \"जाता\", not in the gap after it; the horn squeal also starts with the first words, not before any word; the hit after \"छोड़ना\" has only 0.055 s (59.775-59.83).",
+   "weight": "small"
+  },
+  {
+   "id": "B12",
+   "at": 59.8,
+   "what": "His second hand closes over yours at 58.7-59.8 and nothing says how it goes away before frame 0, where only two hands are joined.",
+   "weight": "small"
+  },
+  {
+   "id": "B4",
+   "at": 20.8,
+   "what": "The farmer, balloon seller, bangle seller and man with the girl have no feeling or reason written, though two of them fill the picture at 42.9-43.9.",
+   "weight": "small"
+  },
+  {
+   "id": "B10",
+   "at": 19.84,
+   "what": "The storyboard says the jump test is clean, but the tool prints one problem: \"you\" at 19.84 (x 1.25, just outside the edge). Counter, stalls and crowd are not in the test.",
+   "weight": "small"
+  },
+  {
+   "at": 56.4,
+   "weight": "small",
+   "what": "The path of the real Bittu back to the counter runs through the point COUNTER in time.js (-1.55, -5.35) and is in the picture (x 0.02-0.2). If the table stands there, he and the woman in red walk through it. Lead them round it."
+  },
+  {
+   "at": 43.3,
+   "weight": "small",
+   "what": "When he is lost in the crowd, he slides out over the left edge (x 0.12 at 43.3, 0.05 at 43.5) and your face is cut at the right edge (x 0.92-0.94). He should vanish behind people inside the picture. Three adults also pass about a metre from the lens: test that nobody fills it."
+  },
+  {
+   "at": 20.1,
+   "weight": "small",
+   "what": "He takes the gola at 20.1 while the lens still turns at 89 degrees a second and settles at 20.3. Take it slightly later, still on \"गोला\"."
+  },
+  {
+   "at": 26.0,
+   "weight": "small",
+   "what": "The build check says orange on the real one \"in every sample\", but the gate and the first moments at the cart are before the gola: his lips and hand must be clean there."
+  },
+  {
+   "at": 30.0,
+   "weight": "small",
+   "what": "The route says the lens is on your left along the lane. By the numbers (x +2.3, you walking to -z) it is on your right, the side where he is. Correct the text before building."
+  }
+ ],
+ "summary": "The story, the held picture of the two boys and the voice timing are strong, but the three pictures that carry the twist (Maa closing the fingers, the change of hands, palm with gola) are outside the picture or badly placed when they matter, the loop snaps, and Maa repeats an earlier mother. Sound was judged only by numbers and speech recognition, not by ear; the route was judged by its numbers, nothing is drawn yet."
+}
