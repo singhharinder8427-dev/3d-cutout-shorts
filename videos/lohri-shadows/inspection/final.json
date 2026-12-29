@@ -1,10 +1,10 @@
 {
  "gate": "final",
- "round": 1,
- "passed": false,
- "time": "2026-12-29 10:17 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-29 10:24 UTC",
  "subject": "out/lohri-shadows.mp4",
- "subject_sha": "99a74c3bd905278492837264fe59c303dd2c8e8ed8d014f40c83042c5e0fd07e",
+ "subject_sha": "e5d52560f0a57ab9ab018ccee1c03d31eb9571b3d38f75ead14f91ef15e63ba4",
  "sources": "7188ac34d860023f50fe83dbf8ca1cec60fa96c915586ab7e51ba7463892a9f0",
  "items": {
   "F1": [
@@ -24,12 +24,12 @@
    "No sound travels past the lens; the drum plays from frame 1 and is cut at 42.4 s. Hero sounds measure -4.6 to -9.2 dB against the voice"
   ],
   "F5": [
-   "fail",
-   "41.62-41.81 s: 'nahin' is lost under the gate slam. In 5 of 5 windows the film is heard as 'baba rahegi', the bare take as 'baba rahe hi nahin' in 5 of 5"
+   "pass",
+   "'nahin' (41.62-41.81 s) is now heard in all 9 film windows that hold it ('baba rahe hi nahin'), as on the bare take. 'peeche' at 44.63 s is heard right in 5 of 9 windows and as 'beeche' in 4; the take is right in 9 of 9. Better than 0 of 4 last round, still a small fault"
   ],
   "F6": [
-   "fail",
-   "The slam (cue 41.54, second one 41.81) is on the picture, gate shut at 41.57, but sits on the key word 'nahin' (41.62). The hit at 44.625 starts on 'peeche', voice only 0.5 dB over the bed there"
+   "pass",
+   "The slam now starts at 41.81 s, after 'nahin' (effects lie at -29 to -34 dB under the word, then jump to -16). The leaves meet at about 41.6 s, so the sound is about 0.2 s late, as the last verdict allowed; the gate is just leaving the frame. The 44.6 s hit is held down under 'peeche' and strikes again at 45.0 s"
   ],
   "F7": [
    "pass",
@@ -52,8 +52,8 @@
    "Drum cut at 42.4 s, bed falls to 18-20 dB under the voice 42.5-44 s, then the hit at 44.6 is at -7.9 dB; shriek 58.2 at -4.8 dB"
   ],
   "HI-F3": [
-   "fail",
-   "Voice is 10.6 dB over the bed on average, but not every word survives: 'nahin' at 41.62 s is lost (same fault as F5)"
+   "pass",
+   "The lost key word 'nahin' is back in every window. Whole film heard in 8 pieces next to the take; only 'peeche' at 44.63 s is still sometimes heard as 'beeche' (small)"
   ],
   "HI-F5": [
    "pass",
@@ -95,38 +95,16 @@
  "faults": [
   {
    "id": "F5",
-   "at": 41.6,
-   "what": "'nahin' (41.62-41.81 s) is swallowed by the gate slam; without it the line says the opposite, 'baba rahegi'. This is the line that tells that Baba is dead. The gate cue is at 41.54, gain +0.2, the second at 41.81. Speech recognition loses it in every window, and never on the bare take",
-   "weight": "serious"
-  },
-  {
-   "id": "F6",
-   "at": 41.6,
-   "what": "Same fault, its cause: the slam lies on the key word. Start it after 41.81 s, or keep it well down until the word is over; the pictures need no change",
-   "weight": "serious"
-  },
-  {
-   "id": "HI-F3",
-   "at": 41.6,
-   "what": "Same fault: one key word is not recognised in the full mix",
-   "weight": "serious"
-  },
-  {
-   "id": "F6",
    "at": 44.6,
-   "what": "The hit starts on 'peeche'; recognition hears 'beeche' in 4 of 4 windows. The sense survives with picture and caption; a slightly softer hit would clear it",
+   "what": "'peeche' is still heard as 'beeche' in 4 of 9 windows (always right on the bare take); the maker's '4 of 4 right' did not repeat. Picture and caption carry the sense",
    "weight": "small"
   },
   {
-   "at": 19.2,
-   "what": "19.2-20.2 s: you grin broadly beside terrified Bua while she says someone is whispering in her ear, after looking puzzled at 18.95 s; it can read as a wrong face, though it turns grave on 'vo ladka'",
-   "weight": "small"
-  },
-  {
-   "at": 37.3,
-   "what": "37.23-37.33 s: the notes shrink in the hand in front of the jacket instead of sliding behind its edge",
+   "id": "F6",
+   "at": 41.8,
+   "what": "The slam comes about 0.2 s after the leaves meet (about 41.6 s), while the lens already turns away: the price of keeping 'nahin' clear",
    "weight": "small"
   }
  ],
- "summary": "The picture is clean and the scares are placed well, but the gate slam covers 'nahin' at 41.6 s, so the line that says Baba died is heard as its opposite; this is a sound repair only. Motion was judged from frame sheets and numbers, and sound only from measurements and speech recognition: nothing was heard."
+ "summary": "The serious fault is repaired: the gate slam now falls after 'nahin' and speech recognition hears the word in every window; the hero sounds at the gate and behind you still measure loud enough, and the new film check has no FAIL. Two small sound points remain at 41.8 and 44.6 s; sound was judged only from measurements and speech recognition, nothing was heard."
 }

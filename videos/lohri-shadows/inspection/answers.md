@@ -37,6 +37,6 @@
 
 ## Final gate, round 1: repaired in the sound only (the picture is the same)
 - "नहीं" (41.62-41.81): the slam and the bolt now start after the word. Speech recognition on the new mix hears "बाबा रहे ही नहीं" in 3 of 3 windows.
-- "पीछे" (44.63): the hit steps far back under the word and strikes again right after it; heard as "पीछे" in 4 of 4 windows.
+- "पीछे" (44.63): the hit steps far back under the word and strikes again right after it; heard as "पीछे" in 4 of 4 of the maker's windows, in 5 of 9 of the Inspector's.
 - 19.2-20.2 s, you still smile while Bua is afraid: meant (storyboard, beat 5: you lean in smiling, the smile goes on "लड़का"); you think she is joking.
 - 37.3 s, notes at the jacket: known, left.

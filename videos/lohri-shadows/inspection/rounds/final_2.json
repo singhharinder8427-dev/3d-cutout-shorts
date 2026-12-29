@@ -1,0 +1,110 @@
+{
+ "gate": "final",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-29 10:24 UTC",
+ "subject": "out/lohri-shadows.mp4",
+ "subject_sha": "e5d52560f0a57ab9ab018ccee1c03d31eb9571b3d38f75ead14f91ef15e63ba4",
+ "sources": "7188ac34d860023f50fe83dbf8ca1cec60fa96c915586ab7e51ba7463892a9f0",
+ "items": {
+  "F1": [
+   "pass",
+   "Report sha256 matches this file, no FAIL. LOOKs opened: 25.23, 29.13, 41.77, 42.10, 53.63 are fast pans with people entering the frame; the 58-60.5 s tremble is his own shaking, the wall behind stands still at 59.40-59.53"
+  ],
+  "F2": [
+   "pass",
+   "Motion sheets 0-65 s plus full frames at 1.0, 26.0, 31.6, 52.5, 58.6, 62.7: no flicker, no cutting through, faces, hands, 'shubh lohri' sign and the 100 rupee notes read clean. Judged from stills, not live playback"
+  ],
+  "F3": [
+   "pass",
+   "Compared with word times at 9.27 dhol, 28.1 nikla, 41.6 nahin, 58.3 chillate ho, 62.8 saal, 63.6 beta: words as in the script, on their moment"
+  ],
+  "F4": [
+   "na",
+   "No sound travels past the lens; the drum plays from frame 1 and is cut at 42.4 s. Hero sounds measure -4.6 to -9.2 dB against the voice"
+  ],
+  "F5": [
+   "pass",
+   "'nahin' (41.62-41.81 s) is now heard in all 9 film windows that hold it ('baba rahe hi nahin'), as on the bare take. 'peeche' at 44.63 s is heard right in 5 of 9 windows and as 'beeche' in 4; the take is right in 9 of 9. Better than 0 of 4 last round, still a small fault"
+  ],
+  "F6": [
+   "pass",
+   "The slam now starts at 41.81 s, after 'nahin' (effects lie at -29 to -34 dB under the word, then jump to -16). The leaves meet at about 41.6 s, so the sound is about 0.2 s late, as the last verdict allowed; the gate is just leaving the frame. The 44.6 s hit is held down under 'peeche' and strikes again at 45.0 s"
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264, yuv420p, 64.8 MB for 65.2 s, about 8 Mbit/s"
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title, description, pinned comment, sound credit line and posting date; sources.md and sfx_sources.md are filled in"
+  ],
+  "F9": [
+   "pass",
+   "65.2 s, whole story, no part 2, CC0 sounds only; plug in the socket with red light at 8.4-11.0 s, out at 26-28 s; the shadow hand takes the note's shadow at 46.3-47.5 s"
+  ],
+  "HI-F1": [
+   "pass",
+   "65 CC0 clips with ids and one page pattern in sfx_sources.md; score from 0 to 65.2 s, heartbeat rises 66 to 140 a minute, breaths, gasps, hits. 299 cues in all, because steps and heartbeats count. Licences read from the list, not opened online"
+  ],
+  "HI-F2": [
+   "pass",
+   "Drum cut at 42.4 s, bed falls to 18-20 dB under the voice 42.5-44 s, then the hit at 44.6 is at -7.9 dB; shriek 58.2 at -4.8 dB"
+  ],
+  "HI-F3": [
+   "pass",
+   "The lost key word 'nahin' is back in every window. Whole film heard in 8 pieces next to the take; only 'peeche' at 44.63 s is still sometimes heard as 'beeche' (small)"
+  ],
+  "HI-F5": [
+   "pass",
+   "Measured each half second: never more than 15 dB under for over 3 s; the deepest, -20 dB at 42.5 s, is the planned hush"
+  ],
+  "HI-F4": [
+   "pass",
+   "One Hindi line, one English question, headphones line, hashtags"
+  ],
+  "P2": [
+   "pass",
+   "Height turns 0.8 and tilt 2.3 per 10 s, hardest jolt 14, tremble 0.38 deg, no wobble; fastest turn 180 deg/s at 42.0 s on the way back from the gate"
+  ],
+  "P3": [
+   "pass",
+   "Faces sharp at 1.0, 31.6, 52.5, 58.6, 62.7 s; no smear in the pans at 29.1 and 41.8 s"
+  ],
+  "P4": [
+   "pass",
+   "Both sides of all 16 joins seen; wall shadows fade at 33.45-33.63 and 63.8-64.1 s; his fear changes to singing while he is edge-on at 64.0 s"
+  ],
+  "P9": [
+   "pass",
+   "Thin arms, round black hands, joined at the shoulder: 22.75 Dadi's grab, 35.6 notes, 41.5 on the gate, 46.3 note, 58.6 hands at the face"
+  ],
+  "P10": [
+   "pass",
+   "Notes go hand to hand at 35.5-35.7; the gate closes with his hand on it 41.4-41.6; the note leaves his open hand at 47.87 and falls to 48.3"
+  ],
+  "P13": [
+   "pass",
+   "31.6: ten faces, stern, worried or scared; 18.0 Bua terrified; 22.6 Dadi alarmed; 58.6 shriek; 62.7 dread. Captions sit on chests, not faces"
+  ],
+  "P16": [
+   "pass",
+   "25.2 and 29.0: the lens passes beside the little girls; 33.0-33.8 between the ten, the girl's head leaves below the frame without filling it; 42.2 clear of the wall"
+  ]
+ },
+ "faults": [
+  {
+   "id": "F5",
+   "at": 44.6,
+   "what": "'peeche' is still heard as 'beeche' in 4 of 9 windows (always right on the bare take); the maker's '4 of 4 right' did not repeat. Picture and caption carry the sense",
+   "weight": "small"
+  },
+  {
+   "id": "F6",
+   "at": 41.8,
+   "what": "The slam comes about 0.2 s after the leaves meet (about 41.6 s), while the lens already turns away: the price of keeping 'nahin' clear",
+   "weight": "small"
+  }
+ ],
+ "summary": "The serious fault is repaired: the gate slam now falls after 'nahin' and speech recognition hears the word in every window; the hero sounds at the gate and behind you still measure loud enough, and the new film check has no FAIL. Two small sound points remain at 41.8 and 44.6 s; sound was judged only from measurements and speech recognition, nothing was heard."
+}
