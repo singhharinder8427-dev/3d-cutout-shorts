@@ -14,7 +14,9 @@ export function walker(moves, start) {
       const feet = [0, 1].map((f) => { const mv = A[f] !== B[f], u = mv ? lerp(A[f], B[f], sm(0.04, 0.96, s)) : A[f], o = (f ? 1 : -1) * 0.06; return [m.a[0] + m.dir[0] * u - m.dir[1] * o, mv ? (m.run ? 0.15 : 0.075) * Math.sin(Math.PI * s) : 0, m.a[1] + m.dir[1] * u + m.dir[0] * o]; }), mid = lerp((A[0] + A[1]) / 2, (B[0] + B[1]) / 2, s);
       return { x: m.a[0] + m.dir[0] * mid, z: m.a[1] + m.dir[1] * mid, feet, dir: m.dir, run: !!m.run, bob: (m.run ? 0.036 : 0.016) * Math.sin(Math.PI * s) };
     }
-    return { x: p[0], z: p[1], feet: null, dir, run: false, bob: 0 };
+    // just before a first step and just after a last one the feet ease between standing and walking
+    let near = null; for (const m of list) { if (m.at !== undefined) continue; for (const [t, q, u] of [[m.t0, m.a, sm(m.t0 - 0.16, m.t0, T)], [m.t1, m.b, 1 - sm(m.t1, m.t1 + 0.2, T)]]) if (u > 0 && u <= 1 && Math.hypot(q[0] - p[0], q[1] - p[1]) < 0.02 && Math.abs(T - t) < 0.21) near = { k: u, dir: m.dir, feet: [0.06, -0.06].map((o) => [q[0] + m.dir[1] * o, 0, q[1] - m.dir[0] * o]) }; }
+    return { x: p[0], z: p[1], feet: null, near, dir, run: false, bob: 0 };
   };
   at.falls = list.filter((m) => m.t0 !== undefined).flatMap((m) => Array.from({ length: m.n + 1 }, (_, k) => ({ t: +(m.t0 + m.tau * (k + 1)).toFixed(3), run: !!m.run, x: m.a[0] + m.dir[0] * Math.min(m.d, m.L * (k + 1)), z: m.a[1] + m.dir[1] * Math.min(m.d, m.L * (k + 1)) }))); return at;
 }

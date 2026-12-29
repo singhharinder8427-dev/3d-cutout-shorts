@@ -9,7 +9,7 @@ import { CAST } from './cast.js';
 import { HEADR, Person, pick, sideOf } from './folk.js';
 import { placeOf, PHOTO, SEEN, SIZE, STAR } from './plan.js';
 import { CAM } from './route.js';
-import { quilt } from './tex.js';
+import { pleats, quilt } from './tex.js';
 import { bangles, cobweb, cover, jhola, lap, moth, packet, petals, photograph, wisp } from './things.js';
 import { boltAt, byHour, doorAt, END, EV, hour, sm, track, W } from './time.js';
 import WORDS from './words.js';
@@ -32,7 +32,7 @@ function build(shot) {
   const from = shot.from, w = new World({ grade: 'night' }), s = w.scene, add = (o) => { s.add(o); return o; };
   w.cameraFn = (t, c) => { const T = from + t, q = CAM(T); c.position.set(...q.p); c.up.set(0, 1, 0); c.lookAt(q.p[0] + q.f[0], q.p[1] + q.f[1], q.p[2] + q.f[2]); c.fov = q.fov; c.near = 0.06; c.far = 420; c.updateProjectionMatrix(); c.updateMatrixWorld(); };
   const wd = world(w), all = {}, mk = (n, o = {}) => (all[n] = new Person(w, n, SIZE[baseOf[n] || n], o));
-  mk('you', { leg: '#5a4632', legR: 3.4, shoe: '#4a2f22' }); mk('dada', { leg: '#f1ede2', legR: 3.6, shoe: '#5a3522' }); mk('dadaX', { leg: '#b6bec0', legR: 3.6, shoe: '#4a4240', ink: '#75858f', arm: 1.7, handR: 1.8 }); mk('bade', { leg: '#f3eedf', legR: 4.4, shoe: '#5a3522' }); mk('badeX', { leg: '#b4bcbd', legR: 4.4, shoe: '#4a4240', ink: '#75858f', arm: 1.7, handR: 1.8 });
+  mk('you', { leg: '#5a4632', legR: 3.4, shoe: '#4a2f22' }); mk('dada', { leg: '#f1ede2', legR: 3.6, shoe: '#5a3522' }); mk('dadaX', { leg: '#b6bec0', legR: 3.6, shoe: '#4a4240', ink: '#75858f', arm: 1.7, handR: 1.8 }); mk('bade', { folds: pleats('#f3eedf', 'rgba(110,84,60,0.3)'), legR: 3.7, shoe: '#5a3522' }); mk('badeX', { folds: pleats('#b4bcbd', 'rgba(40,52,66,0.32)'), legR: 3.7, shoe: '#4a4240', ink: '#75858f', arm: 1.7, handR: 1.8 });
   mk('badi', { handR: 1.9, shoe: '#a8734d' }); mk('papa', { leg: '#efece2', legR: 3.6, shoe: '#3a2a22' }); mk('mummy', { leg: '#f6f5f1', legR: 3.2, shoe: '#7a4a3a' }); mk('chacha', { leg: '#6a5a4a', legR: 3.8, shoe: '#4a2f22' }); mk('chachi'); mk('girl', { leg: '#c88d62', legR: 2.0, shoe: '#a8322a' }); mk('b1', { leg: '#ece8dc', legR: 3.6 }); mk('b2', { leg: '#f4f0e4', legR: 4.0 });
   for (const h of all.chachi.hands) bangles(h, ['#2f8f5a', '#e2b24a', '#2f8f5a', '#2f8f5a']); for (const h of all.mummy.hands) bangles(h, ['#e2b24a']);
   // ---- the two photographs and the cloth
@@ -63,7 +63,7 @@ function build(shot) {
     // the living hands first, so that a hand on somebody finds them where they are
     for (const n of ['dadaX', 'dada', 'girl', 'mummy', 'you', 'badeX', 'bade', 'papa', 'chacha', 'chachi', 'badi', 'b1', 'b2']) {
       const p = placeOf(baseOf[n] || n, T), f = face(n, T), on = SHOW[n](T), quiet = (n === 'papa' || n === 'mummy') && T > 41.5 && T < 48.5, fr = f.marks?.fear ? tremble(T, f.marks.fear * 0.6) : { lean: 0, dx: 0 }, fl = (FLIP[n] || []).reduce((a, q) => a * Math.max(0.34, Math.min(1, Math.abs(T - q) / 0.05)), 1), dead = n.endsWith('X');
-      all[n].update(T, t, { show: on, extra: extra(n, T), ...(quiet ? { expr: 'breathless', marks: { turn: -0.6 } } : f), look: LOOK[n] ? LOOK[n](T, p.seat) : n, hands: hs[n], light: { ...lightOf(T, dir, dead ? 0.94 : 1), ...{} }, x: p.x + fr.dx, z: p.z, y: p.y + bob(n, T), feet: p.feet, dir: p.dir, seat: p.seat && !OLD[n], knees: OLD[n] ? p.sit : 0, floor: n === 'badi' && T > 28.3 ? 0.082 : 0, point: (n === 'badi' && T > 1.55 && T < 2.55) || (n === 'chacha' && T > 19.35 && T < 21.3) ? 1 : -1, hem: !!HEM[n], flip: fl, lean: (LEAN[n]?.(T) || 0) + fr.lean + (p.feet ? (p.run ? -0.05 : 0) + 0.02 * Math.sin(T * 10) : 0) });
+      all[n].update(T, t, { show: on, extra: extra(n, T), ...(quiet ? { expr: 'breathless', marks: { turn: -0.6 } } : f), look: LOOK[n] ? LOOK[n](T, p.seat) : n, hands: hs[n], light: { ...lightOf(T, dir, dead ? 0.94 : 1), ...{} }, x: p.x + fr.dx, z: p.z, y: p.y + bob(n, T), feet: p.feet, near: p.near, dir: p.dir, seat: p.seat && !OLD[n], knees: OLD[n] ? p.sit : 0, floor: n === 'badi' && T > 28.3 ? 0.082 : 0, point: (n === 'badi' && T > 1.55 && T < 2.55) || (n === 'chacha' && T > 19.35 && T < 21.3) ? 1 : -1, hem: !!HEM[n], flip: fl, lean: (LEAN[n]?.(T) || 0) + fr.lean + (p.feet ? (p.run ? -0.05 : 0) + 0.02 * Math.sin(T * 10) : 0) });
     }
     // no hard moonlight edge across a face at night
     for (const n of ['dadaX', 'badeX', 'papa', 'mummy', 'badi']) { const q = all[n], soft = T > 28.3 && T < 51.2; if (q.soft !== soft) { q.soft = soft; q.card.group.traverse((o) => { if (o.isMesh) { o.userData.rs ??= o.receiveShadow; o.receiveShadow = o.userData.rs && !soft; } }); } }

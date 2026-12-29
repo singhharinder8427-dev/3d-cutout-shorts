@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 2,
- "passed": false,
- "time": "2026-12-29 09:30 UTC",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-29 09:38 UTC",
  "subject": "scene.js",
- "subject_sha": "6c0fbba31806b72db870b6c0dd560e7bf147dce27266a814b5d399d130ac7734",
- "sources": "2bd15b9df981b87b50c74bac9298c4b1eda34e420c712fc2b73d5d17149c28df",
+ "subject_sha": "7411c455ef103fe1d78935d9509e90d78d636914fff63fd3c935bdc870535484",
+ "sources": "4650844db71224211d40cb2bf8601583f0c27de97a1c9e499a4a0c6218c03d22",
  "items": {
   "P1": [
    "pass",
@@ -20,8 +20,8 @@
    "Subjects sharp at full size (0.1, 11.02, 28.4, 44.4, 57.4 s); only backgrounds soften (bearers at 8.32, far house at 53.35)."
   ],
   "P4": [
-   "fail",
-   "48.90 to 48.93 s: the legless gap is gone, but Dadaji's two bare legs still turn into a full pleated dhoti in one frame, large and in the centre. Same swap on Bade Dadaji 37.30 to 37.32 s, at the left. Light strip under the door now fades 39.25-39.36 s; Papa's hair no longer jumps at 45.61 s."
+   "pass",
+   "Drawn frame by frame: 48.567-48.70, 48.85-49.05 s (Dadaji sits) and 37.37-37.50 s (Bade Dadaji rises). The same jointed legs stay on both men throughout; no bare-legs-to-dhoti swap any more. The new night-light switch at 28.27-28.33 and 51.17-51.23 s shows no jump. One small leg snap at 48.67 is listed."
   ],
   "P5": [
    "pass",
@@ -100,8 +100,8 @@
    "Open and shut mouths on the words at 4.0, 9.3, 16.5, 20.6, 41.1, 46.1, 57.5 s; bystanders keep theirs."
   ],
   "P24": [
-   "fail",
-   "Steam to the boy, hand on the door and Mummy (45.6-46.8 s) are now there. The head tilt on 'raasta' (50.2-50.8 s) is not visible: his head stays level. Small."
+   "pass",
+   "50.12-50.40 s: Dadaji's head now tilts clearly on 'raasta', over several frames, body upright and feet on the floor; still tilted at 50.90 s."
   ],
   "P25": [
    "pass",
@@ -147,42 +147,25 @@
  "faults": [
   {
    "id": "P4",
-   "at": 48.93,
-   "what": "Dadaji sitting down: at 48.90 bare legs under a short hem, at 48.93 a full pleated dhoti to the ankles. His whole lower half changes clothes in one frame, large, centre, with nothing else moving. Let the dhoti grow down over the legs during the sit, or hide the swap.",
-   "weight": "serious"
-  },
-  {
-   "id": "P4",
-   "at": 37.32,
-   "what": "Bade Dadaji rising: long dhoti at 37.30, short hem and bare legs at 37.32. Same one-frame swap, at the left beside the boy's face.",
+   "at": 48.67,
+   "what": "End of Dadaji's walk to the cot: at 48.63 knees bent in mid-stride, at 48.67 both legs straight and parallel, in one frame. Same kind of snap when Bade Dadaji starts to rise, 37.40 to 37.43. Thin legs at the lower edge near the caption.",
    "weight": "small"
   },
   {
-   "id": "P24",
-   "at": 50.2,
-   "what": "The promised head tilt on 'raasta' cannot be seen any more; the head stays level.",
+   "at": 28.4,
+   "what": "New from the repair: Bade Dadaji's pleated dhoti is gone whenever he sits. In the closest shot (27.4-29.2 s, also 12.4-12.9) his legs are two smooth pipes with ball knees, wider than the leg, like a wooden puppet or tight trousers. The face holds the eye, and everyone else in the film has such legs, so small; a few drawn folds would bring the dhoti back.",
    "weight": "small"
   },
   {
-   "at": 45.6,
-   "what": "New from the repair: Mummy is visible, but Papa is now almost wholly hidden behind Badi Dadi, half an eye showing beside her hand.",
+   "at": 48.9,
+   "what": "New from the repair: once Dadaji sits, the white hem of his kurta hangs behind his legs like a plate, to 51.2 s.",
    "weight": "small"
   },
   {
-   "at": 45.6,
-   "what": "A hard-edged bright blue patch of light cuts across Mummy's cheek and shoulder until 46.8 s.",
-   "weight": "small"
-  },
-  {
-   "at": 45.6,
-   "what": "Badi Dadi still has two leg lines without feet on the mattress.",
-   "weight": "small"
-  },
-  {
-   "at": 40.07,
-   "what": "Dadaji's face is still navy in shadow at 40.07-40.10, lit again by 40.30.",
+   "at": 46.0,
+   "what": "Papa is seen better than before (whole eye at 45.57), but Badi Dadi's raised hand covers part of his face from 45.8 to 46.5 s.",
    "weight": "small"
   }
  ],
- "summary": "Repair check from stills only, nothing judged about sound: the girl's legs, the tipping body, the smell and the door are repaired. One serious fault is only half repaired: Dadaji's bare legs still become a full dhoti in one frame at 48.93 s, in the centre of the picture."
+ "summary": "Repair check from stills and numbers only, nothing judged about sound: the serious fault is gone, both old men keep the same legs while sitting down and rising, and the head tilt, Mummy's light patch, Badi Dadi's feet and Dadaji's dark face are repaired too. What is left is small: a one-frame leg snap and a dhoti that now looks like smooth pipes in the close shot."
 }
