@@ -1,0 +1,176 @@
+{
+ "gate": "plan",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-29 08:40 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "f2e8c3bb20cde92b2670e4ad86226fc693c94c22ed6c287cbb1490d2653a77ab",
+ "sources": "856cab35f8a96fd8cf9fe7cec44e5960cb27518c57f42645ff780f2515fb903e",
+ "items": {
+  "T1": [
+   "pass",
+   "Speech recognition of the take (out/heard_*.json) finds the lines through to the last one, 'और मैम लाल पेन से नई कॉपी में लिख रही है'; words.json has 234 words, the same as script.txt."
+  ],
+  "T2": [
+   "pass",
+   "Compared script.txt with words.json word by word: no difference. The recogniser's 12/13/1992 and पेंसे are spelling, not other words."
+  ],
+  "T3": [
+   "pass",
+   "tighten.py only removes stretches and joins them; no tempo filter. Words keep their length between words_take.json and words.json."
+  ],
+  "T4": [
+   "pass",
+   "40 cuts, the shortest 0.105 s. By numbers they lie at -41 to -67 dB. Two graze word times (2.38 कल, 18.47 तीन) but are silent there, about -63 dB. Not heard, only measured."
+  ],
+  "T5": [
+   "pass",
+   "60-64.6 s runs at about 4.6 syllables a second by my rough count against about 5.7 for the whole: not rushed."
+  ],
+  "B1": [
+   "fail",
+   "The route line is one connected path and my crossings all lie inside a door (17.9, 38.8, 50.4, 63.9 s). But at 58-59.35 people are swapped in an open doorway instead of behind a closed door: a hidden cut."
+  ],
+  "B2": [
+   "pass",
+   "0-2.35 the pen writes, 2.4-2.8 she underlines, you come into frame from about 1 s, 3.15 she lifts the copy, 3.75 you take it."
+  ],
+  "B3": [
+   "fail",
+   "Most lines have an action on a word. Line 5 (18.0-19.05) does not: you are out of the picture until 19.1, so the shrug has no time to be seen."
+  ],
+  "B4": [
+   "pass",
+   "Read each beat: pupils glad to go home, presswala kind and then no longer smiling, Maa proud and later calm, new girl waiting and swinging her feet, k1-k3 absorbed in writing."
+  ],
+  "B5": [
+   "pass",
+   "Tuition front room and a lane in UP; not in the used list. Clothes, hair and shoes are new."
+  ],
+  "B6": [
+   "pass",
+   "Both houses and the lane have full lists: tied copies, globe, tables on the wall, almirah, razai, tulsi, cycle, cart, hand pump."
+  ],
+  "B7": [
+   "pass",
+   "'Every effect finished' covers ink, cross, webs, prints, steam, dust, mat, door and padlock to their end."
+  ],
+  "B8": [
+   "fail",
+   "Hero sounds are named, but two contradict themselves: the cross slashes at 12.4 and 12.75 are inside लाल (12.34-12.73) and क्रॉस (12.73-13.12), and the gap before चार is only 0.09 s (51.30-51.39)."
+  ],
+  "B9": [
+   "pass",
+   "0.98 to 1.18, down to 1.10, 1.00 at the 1992 page, 1.08-1.10, 0.98: five slow changes, one height through the lane."
+  ],
+  "B10": [
+   "fail",
+   "route_check.mjs ran again: 2.8 m/s, 149 deg/s, doors clear, six small edge notes. It does not test the lens against people and tests Maa only from 59.2: at 58.3 the lens is 0.24 m from where her head is placed."
+  ],
+  "B11": [
+   "fail",
+   "Line 5 plays over a whip through the lane; line 15 speaks of what is written in the copies while the red line is 78-117 px wide. The last lines 16 and 17 match their pictures."
+  ],
+  "B12": [
+   "fail",
+   "The fourth low desk has no row: at 42-43.3 the place is a bare mat, at 56.75 a desk stands there. Ma'am unrolls the mat with 'both hands' while the pen row keeps the pen in her right hand."
+  ],
+  "HI-T1": [
+   "pass",
+   "The maker counts 5.45 a second; my rough count gives about 5.7. Both are fast enough."
+  ],
+  "HI-T2": [
+   "pass",
+   "Silences over 0.18 s: 13.97 (0.31), 34.76 (0.25), 41.81 (0.27), 54.86 (0.36). These are the four breaths listed in approved.md."
+  ],
+  "HI-B1": [
+   "pass",
+   "Shoes without children, backs, a hand writing 1992, Ma'am over the empty mat, your own face 57.3-58.3. The shoes are in frame from 31.6, before you brake at 32.95."
+  ],
+  "HI-B2": [
+   "pass",
+   "Hand on the heart with the red pen on मन: 21.4 tender, 44.3 the same in your home."
+  ],
+  "HI-B3": [
+   "pass",
+   "Dusty prints on the bare step, the copy in your hand as proof, shut curtain to the back room, Maa going to the kitchen."
+  ],
+  "HI-B4": [
+   "pass",
+   "Floor kitchen, razai, TV under crocheted cloth, sweet-shop calendar, tulsi tin, rangoli, press cart, hand pump."
+  ],
+  "HI-B6": [
+   "pass",
+   "Named in plain words. Four pairs with your red laces last, your face above: 51.5 to about 53.2 with the face, shoes to 54.5; before 16.2 and 33.1, after 62.3. The caption touches the row at first (small fault)."
+  ],
+  "HI-B7": [
+   "pass",
+   "Compared the cast table with cast.js and storyboards of the earlier Hindi films, and the cast tables of batch hindi-1. No copy; k1's looped plaits are near the grey girl of Chairs but clothes and colour differ, and the table says so."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B10",
+   "at": 58.4,
+   "weight": "serious",
+   "what": "Maa comes into the doorway at 58.5 while the lens is still right in front of it. It stands at z -2.2 at 58.3 and is backing out, 0.24 m from the place route_check gives her head (5.35, -2.25). If she is there at 58.5-58.65 her head is wider than the whole picture; even in the door plane it fills nearly all of it. Let the lens leave first, or have her come out later or to one side, and test her from her first frame."
+  },
+  {
+   "id": "B1",
+   "at": 58.0,
+   "weight": "serious",
+   "what": "People vanish in an open doorway. The plan has Ma'am 'stands to 58' and k1-k3 'your room 36-58.6', but the door only shuts 58.72-59.35. At 58.0 Ma'am's place is in full view through the door (x 0.38, beside your face). Keep Ma'am, the three, you, the mat and the desks until the door is shut (59.35), and give the four pairs of shoes on the step their moment too: they come into frame again at about 58.8."
+  },
+  {
+   "id": "B3",
+   "at": 18.0,
+   "weight": "serious",
+   "what": "Line 5, 'मैम के बच्चों के होंगे' (17.99-19.05), has no picture. The shoes leave the frame at about 18.0, the lens whips from heading 204 to 339 degrees over an empty lane, and you enter at 19.1. Ma'am is in frame at 19.0, so the shrug and relief have no moment before you jump. This is the harmless explanation the shoe scare rests on. Hold the shoes, or have you in the picture shrugging, while the words are said."
+  },
+  {
+   "id": "B11",
+   "at": 55.4,
+   "weight": "serious",
+   "what": "Line 15, 'जिसकी कॉपी में ये लिख गया': 'ये' is the red sentence, and the script gate asked for it large in the four copies. The plan promises 'the same red line on each', but the lens stays outside the door (nearest z -2.3), about 3-4 m away and behind the four backs. A 0.2 m line is 78-117 px wide there, against about 320 px in beat 2: it cannot be read. Bring the lens to at least your copy, or show the red line large another way on these words."
+  },
+  {
+   "id": "HI-B6",
+   "at": 51.5,
+   "weight": "small",
+   "what": "On 'चार जोड़ी जूते' (51.4-52.5) the row of shoes lies at 0.61-0.77 of the picture height and the caption sits at 0.70, so the words cover part of the shoes. By 53.3, when they are clear, your face is leaving at the top. Tilt a little lower so that shoes and face are both free from 51.5."
+  },
+  {
+   "id": "B12",
+   "at": 56.7,
+   "weight": "small",
+   "what": "The fourth desk has no row and no way in: bare mat at 43, desk with your copy at 56.75. Also say how the three desks came to your home. Ma'am unrolls the mat with both hands while the pen is in her right hand."
+  },
+  {
+   "id": "B8",
+   "at": 12.4,
+   "weight": "small",
+   "what": "The two slashes are said to lie beside the words but fall inside लाल and क्रॉस; the 'half second of nothing' before चार has the voice in it and only a 0.09 s gap. Settle where these hits go, off the key words."
+  },
+  {
+   "at": 31.6,
+   "weight": "small",
+   "what": "The tables put the three pairs on your step from 33 and the door open from 32, but the step is in frame from about 31.6 and the door from about 31.3. Built as written, the shoes would pop in mid-picture."
+  },
+  {
+   "at": 43.7,
+   "weight": "small",
+   "what": "In beat 12 you 'stand shaking your head', but your place (6.86, -4.95) is at x 1.05-1.22, outside the picture, from 43.7 to 45.5, and your head is cut by the right edge just before that."
+  },
+  {
+   "at": 15.8,
+   "weight": "small",
+   "what": "The two pupils walking 'far down the lane' 15.8-17.6: the lens looks straight out of the door and tilts down to the shoes, so by my test point in the lane they would leave the top of the picture at about 16.4. 'Everybody has gone' needs them earlier or lower."
+  },
+  {
+   "at": 63.3,
+   "weight": "small",
+   "what": "The new copy shows only a date. Another child's name on it, as noted after the script gate, would make clear it is a new victim and not Ma'am's own notebook."
+  }
+ ],
+ "summary": "The connection, cast, places and voice are sound, and the numbers of the route hold, but four places fail when the route is set against the words: line 5 has no picture, line 15's red sentence is too small to read, and at 58 s Maa walks into the lens while the others vanish in an open door. The voice was judged by speech recognition and levels only; I cannot hear it."
+}
