@@ -9,9 +9,19 @@
    "2026-12-29 07:57 UTC",
    "waiting_voice",
    "script v2 passed the script gate, about 65 s"
+  ],
+  [
+   "2026-12-29 08:28 UTC",
+   "voice",
+   "take received"
+  ],
+  [
+   "2026-12-29 08:32 UTC",
+   "voice",
+   "take matches word for word; 64.7 s after trimming pauses"
   ]
  ],
- "stage": "waiting_voice",
- "note": "script v2 passed the script gate, about 65 s",
- "time": "2026-12-29 07:57 UTC"
+ "stage": "voice",
+ "note": "take matches word for word; 64.7 s after trimming pauses",
+ "time": "2026-12-29 08:32 UTC"
 }
