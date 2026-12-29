@@ -27,3 +27,10 @@
 10. The money goes into the inside of the jacket, above the caption.
 11. The grin and the eyes sit higher, clear of your hair.
 12. The blot at 11.3: a hand before the face is no longer drawn a second time in the shadow.
+
+## After the picture gate (round 2, three small points): repaired before the final gate, only those parts rendered again
+- 33.4 s (found by the maker in the film check): the shadows on the wall went out in one frame; they now fade until nothing is left. The same for 28.9, 41.9 and 63.8 s.
+- 64.0 s: you spin round once as the lens rises; the fear is gone when your face comes round again, singing: the next Lohri has begun.
+- 61.6-63.7 s: his finger is thicker with a round tip; the stick is drawn into the fist first.
+- 37.3 s, notes at the jacket: left as it is (small, a third of a second).
+- "you flips"/narrow at 63.9-64.2: that spin.
