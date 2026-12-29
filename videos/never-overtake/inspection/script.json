@@ -1,0 +1,134 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-29 07:54 UTC",
+ "subject": "script.txt",
+ "subject_sha": "4b3e28287eb46330522cfc15eea230d873db5b55a83cda25efc6fd21f4feab96",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "Invented story; nothing in the 17 lines is stated as fact, no real road, place or case is named, so there are no sources to open."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check with --max 70: 12 pass, 2 warn (17 lines, four 'you' lines), 0 fail."
+  ],
+  "S3": [
+   "pass",
+   "Went through all 17: changing words, dripping paint, silent mouth in the mirror, the 12 stone, the dead brake, lamps in fog can all be drawn. Only line 14 is pure talk, and an empty road ahead of the jeep can carry it."
+  ],
+  "S4": [
+   "pass",
+   "Nobody speaks before being brought in: you and Papa in line 2, driver in line 6 before he talks in line 12. Line 15's vehicles are the only sudden arrival (see also)."
+  ],
+  "S5": [
+   "fail",
+   "Changing painted words, wet paint and a silent driver are new. The closing turn, you take the trapped one's place and give the next person line 1, is also the end of Last Boat, and House Is Full hands line 1 to a new family."
+  ],
+  "S6": [
+   "pass",
+   "No real or named person. Nobody dies; the driver in line 12 is alive, the overtaking in lines 10-11 has no crash."
+  ],
+  "S7": [
+   "pass",
+   "Line 17 'गीले रंग से लिखा आता है,' is completed by line 1 'पीछे रहो!'. It reads as one sentence; no subscribe."
+  ],
+  "HI-S1": [
+   "pass",
+   "All Devanagari, everyday words; हॉर्न, ब्रेक, ट्रक, जीप, लाइन, ड्राइवर are what people say. Hardest words are घने and कोहरे, both common."
+  ],
+  "HI-S2": [
+   "fail",
+   "Said all 17 aloud. Most are natural. Line 3 'ट्रक पर लिखा बदल जाता है' uses लिखा as a bare noun and sounds clipped, and it is the line that must land at once."
+  ],
+  "HI-S3": [
+   "pass",
+   "'Never Overtake This Truck': English, 4 words, one picture, does not give the twist. Kilometres used in line 8."
+  ],
+  "HI-S4": [
+   "pass",
+   "No claim that it is true and no 'made up' note in any line."
+  ],
+  "HI-S5": [
+   "fail",
+   "All 17 rows are there. Rows 9-10 are thin: Papa follows because the road cannot be seen, then drives blind in front of the only lamp. Row 12: the driver is behind in thick fog, yet he is seen and heard."
+  ],
+  "HI-S6": [
+   "pass",
+   "Clue in line 6 (he shouts, no sound), covered by Papa's singing joke in line 7; it does not reveal that the place changes hands."
+  ],
+  "HI-S7": [
+   "fail",
+   "Line 1 has nothing wrong: a truck that says 'stay back' is an ordinary slogan, and logic.md row 1 itself says 'nothing is wrong'. The first wrong thing is line 3, at about 9 s. First scare is inside 15 s; twist is at 72%."
+  ],
+  "HI-S8": [
+   "pass",
+   "No death anywhere, no blood; the driver is old and alive in line 12."
+  ],
+  "HI-S9": [
+   "fail",
+   "346 syllables against about 340: 62.9 s at 5.5 a second, 66.5 s at 5.2. Under 70 and a complete story, but over the guide."
+  ],
+  "HI-S10": [
+   "na",
+   "One complete story, not a series part."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S7",
+   "at": 0.0,
+   "weight": "serious",
+   "what": "Line 1 shows nothing wrong: 'पीछे रहो' on a truck is a normal slogan, and logic.md row 1 says so. Line 2 is setup too, so about 9 s pass before anything is strange. The user's rule is something already wrong in line 1. The oddness exists in the story (wet, dripping paint; words that change) but comes later. Put one such sign into line 1, without losing the loop: the last line already ends on wet paint."
+  },
+  {
+   "id": "HI-S7",
+   "at": 45.9,
+   "weight": "small",
+   "what": "Twist (line 13) at 72%, asked 75-85%. Level with the finished films (69-82%); a few words off lines 14-17 would close it."
+  },
+  {
+   "id": "HI-S5",
+   "at": 29.8,
+   "weight": "small",
+   "what": "Why overtake? Line 2 says they need the truck's lamp because the road cannot be seen; in lines 9-10 a frightened Papa gives up that lamp and drives blind, when he could drop back or stop. The reason not to stop (being hit from behind) is only in logic.md. Fear of being led in circles half carries it; a few spoken words or lamps seen behind would close it."
+  },
+  {
+   "id": "HI-S5",
+   "at": 41.1,
+   "weight": "small",
+   "what": "Line 12: the jeep moves on and the truck stops behind in fog too thick to see the road, then the driver climbs down, weeps and speaks. How do you see and hear him? It must happen right beside or just behind the jeep."
+  },
+  {
+   "id": "S5",
+   "at": 58.7,
+   "weight": "small",
+   "what": "Same closing turn as Last Boat (you are now the trapped one and say line 1 to the next person), close to House Is Full. The user picked this twist, so it stays; the silent shout and the paint must be what is remembered."
+  },
+  {
+   "id": "HI-S2",
+   "at": 9.3,
+   "weight": "small",
+   "what": "'ट्रक पर लिखा बदल जाता है': people would say 'ट्रक पर जो लिखा है, वो बदल जाता है' or 'ट्रक पर लिखे शब्द बदल जाते हैं'."
+  },
+  {
+   "id": "HI-S9",
+   "at": 64.0,
+   "weight": "small",
+   "what": "346 syllables, about 6 over the guide of 340. Any words added must be paid for elsewhere; lines 2, 12, 15 and 17 are the longest (26-29)."
+  },
+  {
+   "at": 50.7,
+   "weight": "small",
+   "what": "Line 15: a whole line of vehicles appears, though nobody was behind you before. One or two weak lamps behind the jeep early on would make it fair, and would also show why Papa cannot stop."
+  },
+  {
+   "at": 18.9,
+   "weight": "small",
+   "what": "Line 6: not hearing a driver in another vehicle over the engines is normal, so 'बिल्कुल नहीं आती' may not feel strange. The picture must show his shout and the new words together, or the connection with line 17 is lost."
+  }
+ ],
+ "summary": "A clear new device, clean Hindi and a loop that closes in one sentence, with no death or crash. Sent back for one thing: line 1 shows nothing wrong and the first strange event comes at about 9 s; the logic of the overtaking and of hearing the driver should be tightened at the same time. Judged from the text only; timings are estimates from syllables."
+}
