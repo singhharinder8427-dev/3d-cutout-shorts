@@ -1,0 +1,4 @@
+// How much of a head is really seen: parts outside the picture or behind a nearer head do not count. Used by route_check.mjs and by the search for the villagers' places.
+import { CAM, seen } from './route.js';
+const N = []; for (let i = -3; i <= 3; i++) for (let j = -3; j <= 3; j++) if (i * i + j * j <= 9.5) N.push([i / 3.2, j / 3.2]);
+export function visible(T, heads) { const c = CAM(T), k0 = Math.tan(c.fov * Math.PI / 360) * 2, P = Object.entries(heads).map(([n, [q, r]]) => { const s = seen(T, q); return { n, z: s.z, x: s.x, y: s.y, ry: r / (k0 * s.z), rx: r / (k0 * s.z) * 16 / 9 }; }).filter((p) => p.z > 0.3), out = {}; for (const p of P) { let ok = 0; for (const [a, b] of N) { const x = p.x + a * p.rx, y = p.y + b * p.ry; if (x < 0 || x > 1 || y < 0 || y > 1) continue; if (P.some((q) => q !== p && q.z < p.z && ((x - q.x) / q.rx) ** 2 + ((y - q.y) / q.ry) ** 2 < 1)) continue; ok++; } out[p.n] = ok / N.length; } for (const n in heads) out[n] ??= 0; return out; }
