@@ -1,0 +1,134 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-29 07:55 UTC",
+ "subject": "script.txt",
+ "subject_sha": "40c8acc063d1fbf8ff64bac0416d2f72e5cbd6d06cdc0f0a1128fe8425cdcd8e",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Nothing is told as true: no real teacher, town, school or case in any of the 16 lines; sources.md says so. There are no sources to open. 1992 is only a date on an invented copy."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check with --max 70: 12 pass, 2 warn, 0 fail. Warnings: 'you' words, and the loop (last line has no comma; judged under S7)."
+  ],
+  "S3": [
+   "fail",
+   "Line 15 (about 59-62 s) is a saying about days off; nothing in it can be drawn. logic.md puts 'four children writing' under it, but the words do not name that. The other 15 lines each give a picture."
+  ],
+  "S4": [
+   "fail",
+   "Lines 1 to 14 follow and everyone is brought in before speaking (Ma'am line 1, presswala line 8, mother line 10, children line 11). Line 15 breaks it: 'whoever took one day off' comes two lines after 'मैं तो आया था!'. You took no day off."
+  ],
+  "S5": [
+   "fail",
+   "The red ink, tuition, copy and shoes are new. But line 14 (the others' mark is now on you: webs on your shoes too) is the turn of Last Boat line 15 (your feet are wet too), and the ending on a new child is the ending of Last Boat and The House Is Full."
+  ],
+  "S6": [
+   "pass",
+   "Nobody named, nobody dies; the three children only write (line 11) and nobody is touched or hurt."
+  ],
+  "S7": [
+   "pass",
+   "Line 16 ends on Ma'am checking a new child's copy; line 1 is Ma'am having checked tomorrow's page in your copy. It reads round. No subscribe line."
+  ],
+  "HI-S1": [
+   "pass",
+   "All Devanagari, everyday words; ट्यूशन, मैम, कॉपी, चेक, क्रॉस, प्रेस are what people say. No bookish word found."
+  ],
+  "HI-S2": [
+   "fail",
+   "Said every line aloud. Line 11 stumbles: 'एक की कॉपी पर साल है, उन्नीस सौ बानवे' is written, not spoken. The rest sounds like talk."
+  ],
+  "HI-S3": [
+   "pass",
+   "'Tuition Ma'am Checked Tomorrow's Homework': English, 5 words, one picture, does not give the shoes or the fourth mat away. No units used."
+  ],
+  "HI-S4": [
+   "pass",
+   "No line claims it happened and there is no 'made up' note."
+  ],
+  "HI-S5": [
+   "fail",
+   "Every line has a row, but line 3 has no belief that lets him go on: a cross draws itself, row 3 calls it real fright, row 6 calls it 'only a remark in a copy'. Also open: where the three children sat during class on the 12th, and how Ma'am holds your copy in line 13."
+  ],
+  "HI-S6": [
+   "pass",
+   "Clue is line 4, the three cobwebbed pairs; line 5 gives an ordinary reason, line 7 has them missing, line 9 pays off. It does not reveal the fourth pair and would not send anyone running."
+  ],
+  "HI-S7": [
+   "pass",
+   "तुम्हारी is in line 1 and the wrong thing (tomorrow's page checked today) too; the cross in line 3 ends at about 13 s; twist line 14 at 79%. No YOU label planned in the script."
+  ],
+  "HI-S8": [
+   "pass",
+   "No death at all. Line 16 has the mother waiting, not grieving; no gore."
+  ],
+  "HI-S9": [
+   "pass",
+   "The checker estimates 65 s at 5.4 syllables a second, at the top of the 55-65 s aim and slightly over 340 syllables; batch 1 scripts of like size came out at 56 to 63 s. Whole story, no part 2, last line is a whole thought."
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series part."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S5",
+   "at": 11,
+   "what": "Line 3 to 7: a red cross draws itself in front of him and he never explains it, tells nobody and goes back alone the next day. Line 5 explains only the shoes. logic.md contradicts itself (row 3 'real fright', row 6 'only a remark in a copy'). The user found holes of this kind in Closet guest. He needs a belief about the cross, or a spoken reason for going (for example, to prove the line wrong).",
+   "weight": "serious"
+  },
+  {
+   "id": "S4",
+   "at": 60,
+   "what": "Line 15 states the wrong rule: 'जिसने एक दिन छुट्टी की' blames a child who took a day off, but the horror is that he came and was marked absent (lines 7, 13). A stranger is left asking what he did wrong, right at the payoff.",
+   "weight": "serious"
+  },
+  {
+   "id": "S3",
+   "at": 60,
+   "what": "The same line 15 is a moral that explains, with nothing to draw in it. The pun on छुट्टी is good; tie it to the copy or the mats.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S5",
+   "at": 42,
+   "what": "logic.md does not say where the three children were on the 12th. Line 11 has them sitting since 1992 and row 15 puts them in the front room where you have class, so you would have seen them. Settle it before the storyboard.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S5",
+   "at": 52,
+   "what": "Line 13: Ma'am shows the copy, but you got it back in line 1 and nothing says how it reached her hands. Settle it in logic.md.",
+   "weight": "small"
+  },
+  {
+   "id": "S5",
+   "at": 57,
+   "what": "Line 14 repeats the turn of Last Boat (their mark is now on you), made two days ago, and the new-victim ending of Last Boat and The House Is Full. The objects differ, so it is not the same story, but lean on the fourth pair and the red ink.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S2",
+   "at": 44,
+   "what": "Line 11: 'एक की कॉपी पर साल है, उन्नीस सौ बानवे' is not how a person would say it.",
+   "weight": "small"
+  },
+  {
+   "at": 7,
+   "what": "Line 2: with a past verb, 'कल तुम नहीं आए' on the page of the 13th first sounds like 'yesterday', the 12th. Line 1 and 'मैं आऊँगा' rescue it, and the words are the picked hook, so keep them; the picture must show 12 and 13 very large.",
+   "weight": "small"
+  },
+  {
+   "at": 65,
+   "what": "Line 16 is the longest line of the end and holds two scenes, the mother and Ma'am with a new child; the ending could feel rushed.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The hook, the walking shoes and the hour-early turn work, and the length fits. It goes back for two things: the boy sees a cross draw itself and has no belief or reason that carries him on, and line 15 blames a day off he never took. Judged from the text only; no voice take exists yet."
+}

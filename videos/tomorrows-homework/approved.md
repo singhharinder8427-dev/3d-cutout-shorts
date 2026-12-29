@@ -4,8 +4,12 @@
 
 ## Rules used on purpose
 - Length limit 70 s (rule H4 and this batch): `node tools/script-check.mjs videos/tomorrows-homework --max 70`.
-- 16 lines instead of 10 to 14: several are very short.
-- The last line is a whole sentence and does not stop in the middle: "Ma'am is checking a new child's copy" leads into line 1, "Ma'am has already checked tomorrow's page". The checker's loop warning looks only for a comma.
+- 17 lines instead of 10 to 14: several are very short.
+- The last line is a whole sentence and does not stop in the middle: "Ma'am is writing in a new copy with her red pen" leads into line 1, "Ma'am has already checked tomorrow's page". The checker's loop warning looks only for a comma.
 
 ## The one scary connection (rule H6)
 The same three pairs of cobwebbed shoes: first at Ma'am's door, then at yours. Then a fourth pair, your own.
+
+## Script gate
+- v1 sent back (no reason to go back after the cross; line 15 blamed a child who took a day off). v2: he goes to prove Ma'am wrong; whoever gets the line is never let out; the three children sit in the back room; he carries the copy himself.
+- For the storyboard: 12 on the calendar and 13 on the page very large in one picture.
