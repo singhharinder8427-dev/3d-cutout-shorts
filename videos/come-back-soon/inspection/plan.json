@@ -1,0 +1,146 @@
+{
+ "gate": "plan",
+ "round": 2,
+ "passed": false,
+ "time": "2026-12-29 08:50 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "f5aa0fb5ff7ac7e3a6702d8e65ff0a22399793b1724851197d9dcb6373a8bf06",
+ "sources": "127e40d5ee16461e5f613e4c7f04849b81a8790ce505f70c80172b004501ecf4",
+ "items": {
+  "T1": [
+   "pass",
+   "I ran asr_words.py on a copy of the trimmed vo.wav: 216 of 216 words matched, the last one 'जबकि' ending at 59.44 s"
+  ],
+  "T2": [
+   "pass",
+   "script.txt and the recognised take agree word for word; tighten.py also asserts captions equal script"
+  ],
+  "T3": [
+   "pass",
+   "tighten.py only cuts pauses and adds gain; no tempo change anywhere in it"
+  ],
+  "T4": [
+   "pass",
+   "34 cuts, shortest 0.10 s (23.605-23.705 in the take); every word is still recognised after the cuts. By numbers only, not by ear"
+  ],
+  "T5": [
+   "pass",
+   "50-60 s runs at 5.75 syllables a second against 5.87 for the whole film; last word recognised to 59.44 s"
+  ],
+  "B1": [
+   "fail",
+   "Old faults gone: nobody appears, vanishes or is moved in view at 4.9, 30.0 or 52.0, lens clear of Chacha and of the brothers. New from the repair: 6.80-7.30 s Papa's head fills the lens as the camera backs past him"
+  ],
+  "B2": [
+   "pass",
+   "0 s Chacha striding out, 1.55 girl skips, 1.72 the finger, 3.76 the wave; something new in each of the first four seconds"
+  ],
+  "B3": [
+   "pass",
+   "all 15 rows give an action, its result and a landing word; the finger, freeze, bolts, pull, steam and knock read without sound. The twist picture is judged under HI-B6"
+  ],
+  "B4": [
+   "pass",
+   "beats table plus 'Feelings of the background people' give Mummy, Papa, Chachi, girl, bearers and Chacha a feeling, cause and act"
+  ],
+  "B5": [
+   "pass",
+   "cast table: boy now has middle-parted hair to the cheeks, checked shirt, long trousers; girl has short hair, red hairband, teal mirror frock; no longer the Musical Chairs pair"
+  ],
+  "B6": [
+   "pass",
+   "floor plan lists cot, quilts, water pots, niches, pegs, grinding stone, tulsi, dung cakes, wheel, trough; the flat has fridge, shoe rack, meter box"
+  ],
+  "B7": [
+   "pass",
+   "'Effects, to the end' follows steam, knock dust, cobweb, cloth, mist and petals to where they lie"
+  ],
+  "B8": [
+   "pass",
+   "knocks at 33.09 and 33.75, door 39.1-39.6, evening bolts named; measured voice silences 33.24-33.79 and 39.02-39.56 leave room"
+  ],
+  "B9": [
+   "pass",
+   "1.1 m to 26 s, one descent to 0.86 m, one climb back; route_check reports 1 height turn"
+  ],
+  "B10": [
+   "fail",
+   "I ran route_check.mjs again: people in view and heads near the lens are now tested, 5 lines, all explained; but your face in the caption zone at 37.5-38.6 s was removed by shortening the tested window, not admitted, and nothing tests a head too large"
+  ],
+  "B12": [
+   "pass",
+   "followed bag, packet, bolts, leaves, stick, cloth, quilts and moth through the table: each has a start, a hand or a cause, and an end"
+  ],
+  "B11": [
+   "pass",
+   "6.20-6.80 s, on 'विदाई' (6.23-6.55): both frames in the middle at x 0.51, 27-28% high; 18.2 s: door and Chacha (x 0.78) in the picture for the first bolt"
+  ],
+  "HI-T1": [
+   "pass",
+   "349 syllables by kit/lang.js in 59.44 s = 5.87 a second; a little over 5.5, never slow, natural take without speed-up"
+  ],
+  "HI-T2": [
+   "pass",
+   "approved.md and the storyboard now list the breaths with reasons, 40.5 (0.35 s) and 42.4 (0.4 s) included; matches the silences measured in round 1"
+  ],
+  "HI-B1": [
+   "pass",
+   "steam 31.0, shadows of two feet 31-39, voice 34.55, cap and muffler in the dark 39.9, face 40.1; the viewer sees the feet before anyone reacts"
+  ],
+  "HI-B2": [
+   "pass",
+   "the raised waving hand: loving in the flat at 14 s, a slip at 8.0, the threat at 56.4; the jalebi packet does the same"
+  ],
+  "HI-B3": [
+   "pass",
+   "storyboard now says it: girl in the inner room, Chacha asleep before its door, and Badi Dadi, Chacha and Chachi stay because they live here with him"
+  ],
+  "HI-B4": [
+   "pass",
+   "chulha is not needed here: mandana floor, cot with durrie, brass pots, pegs, calendar, tulsi, washing line, cart wheel say India at a glance"
+  ],
+  "HI-B6": [
+   "pass",
+   "computed 42.9-45.0 s: Bade Dadaji x 0.16 and Dadaji x 0.46, heads 14-16% high, both photographs whole at x 0.72-0.97, 15% high, held 2.1 s, nobody in front of the brothers; before-picture at 6.2-6.8 s is 28% high"
+  ],
+  "HI-B7": [
+   "pass",
+   "compared again with the Hindi cast tables: neither child repeats Musical Chairs; middle parting and curtains exist only on two grown men (Break the Cup, Don't Come Home)"
+  ]
+ },
+ "faults": [
+  {
+   "id": "B1",
+   "at": 6.9,
+   "weight": "serious",
+   "what": "Papa's head fills the lens. He now stands at (-0.5, -1.5), 0.57 m from the lens when it starts to back away from the photograph. His head enters from the right at 6.83 s, larger than the picture is high (107%), is 74% at 7.0 and 59% at 7.1, and covers more than half the width until about 7.3 s, over the photograph just shown. It is the only head in the film above 38%. Rule P16: nothing fills the lens. Move Papa out of the way back (at least 1.2 m from the lens path, for example further left and nearer the wall niche, clear of the photographs) or place him only once the lens is past, out of view, and check 6.8-7.6 and 9.9-11.2 again."
+  },
+  {
+   "id": "B10",
+   "at": 37.5,
+   "weight": "small",
+   "what": "Your face still sinks into the caption zone at 37.5-38.6 s (lower edge 0.69 to 0.78 of the height). The check went quiet because the tested window was cut from 38.0 to 37.4 s, and the storyboard does not say so. Raise it or admit it. Also let the test report any head higher than about 40% of the picture: that would have caught Papa."
+  },
+  {
+   "at": 43.5,
+   "weight": "small",
+   "what": "In the key picture a slice of Papa's head (22% high) sits at the right edge from x 0.88 and touches the lower right corner of Dadaji's photograph for the whole 2.1 s. Slide him 0.2 m further so the four faces stand alone."
+  },
+  {
+   "at": 42.5,
+   "weight": "small",
+   "what": "The upper photograph enters at the right edge only at about 42.5 s and is whole at 42.7, while the cloth falls 42.4-42.9: the first part of the fall is outside the picture. Start it at about 42.6."
+  },
+  {
+   "at": 0.6,
+   "weight": "small",
+   "what": "The table still says the bag is held 0-1.8 s in the picture; Chacha is gone by 0.9 s and the wave at 3.8 s goes to the lens, not to him. Say so in beat 1. The 0.3 s in which he hides Chachi is admitted and harmless."
+  },
+  {
+   "at": 8.0,
+   "weight": "small",
+   "what": "'Not like' for You leaves out the middle parting of Break the Cup and the curtains of Don't Come Home. Both are grown men, so no copy, but keep the plaster and the length to the cheeks clearly visible."
+  }
+ ],
+ "summary": "Repair check by computed positions (no pictures exist yet): the pop-ins, the lens through two heads, the weak twist picture, its missing 'before', the two copied children and the loop, pause, jump and jalebi notes are repaired. One new serious fault came with the repair: as the lens backs away from the photographs Papa's head fills the picture at 6.8-7.3 s; sound was not judged in this round."
+}

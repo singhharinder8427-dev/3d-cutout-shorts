@@ -16,3 +16,7 @@
 - Line 2: the child is seen saying it. Line 6: Badi Dadi and Bade Dadaji in one picture, so it is clear who quarrelled; Papa has his back turned.
 - Lines 5 to 7 carry the dread in the picture (bolts, the grab, the stare), but Bade Dadaji looks old, not eerie.
 - Lines 11 to 13: Dadaji large in the open doorway beside his brother, held.
+
+## Voice (29 Dec 2026)
+- The user's take, received through the parent chat (73.4 s, "no change" to the script). All 216 words match. Pauses shortened to 59.6 s (`tighten.py`), speech untouched.
+- Longer breaths kept on purpose, needed by the story: 29.5 (0.3 s), round the two knocks 32.9-34.5, 35.5 (0.75 s), 39.0 (0.55 s, the door opens), 40.5 (0.35 s), 41.25 (0.3 s), 42.4 (0.4 s, the cloth falls).

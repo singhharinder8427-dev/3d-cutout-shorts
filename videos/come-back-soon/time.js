@@ -15,7 +15,7 @@ export const EV = {
   smell: 30.95,                                 // the smell comes under the door
   knock1: W(127), knock2: W(128), voice: W(129),
   rise: W(138), un1: W(142), un2: W(143), un3: W(144), open: 39.12,
-  face: 40.1, cloth: W(162), said: W(171),      // his face in the doorway; the cloth falls off the picture; she says it again
+  face: 40.1, cloth: 42.58, said: W(171),      // his face in the doorway; the cloth falls off the picture; she says it again
   enter: 47.1, sit: 49.0, dawn: 50.7,
   run: 51.3, look: W(194), hand: W(206), last: W(213),
 };

@@ -1,0 +1,205 @@
+{
+ "gate": "plan",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-29 08:45 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "a6c61f6a0217f1832f3ae73317108dae5813112d6dcaf23d07593e831f7e0c74",
+ "sources": "f7e7ecb7bb2ca1f247c6ea0bdb93fe0237dc649bb2b7e01c7a72f6af96fe4a5c",
+ "items": {
+  "T1": [
+   "pass",
+   "I ran asr_words.py on a copy of the trimmed vo.wav: 216 of 216 words matched, the last one 'जबकि' ending at 59.44 s"
+  ],
+  "T2": [
+   "pass",
+   "script.txt and the recognised take agree word for word; tighten.py also asserts captions equal script"
+  ],
+  "T3": [
+   "pass",
+   "tighten.py only cuts pauses and adds gain; no tempo change anywhere in it"
+  ],
+  "T4": [
+   "pass",
+   "34 cuts, shortest 0.10 s (23.605-23.705 in the take); every word is still recognised after the cuts. By numbers only, not by ear"
+  ],
+  "T5": [
+   "pass",
+   "50-60 s runs at 5.75 syllables a second against 5.87 for the whole film; last word recognised to 59.44 s"
+  ],
+  "B1": [
+   "fail",
+   "followed CAM() against PEOPLE(): 5.67 s lens 0.09 m from the centre of Chacha's head; 52.53 s lens at the edge of Dadaji's head; people pop in at 4.9-5.03 and 52.0"
+  ],
+  "B2": [
+   "pass",
+   "0 s Chacha striding out, 1.55 girl skips, 1.72 the finger, 3.76 the wave; something new in each of the first four seconds"
+  ],
+  "B3": [
+   "pass",
+   "all 15 rows give an action, its result and a landing word; the finger, freeze, bolts, pull, steam and knock read without sound. The twist picture is judged under HI-B6"
+  ],
+  "B4": [
+   "pass",
+   "beats table plus 'Feelings of the background people' give Mummy, Papa, Chachi, girl, bearers and Chacha a feeling, cause and act"
+  ],
+  "B5": [
+   "fail",
+   "the Malwa house and the flat are new, but the boy and the cousin repeat children of Musical Chairs (see HI-B7)"
+  ],
+  "B6": [
+   "pass",
+   "floor plan lists cot, quilts, water pots, niches, pegs, grinding stone, tulsi, dung cakes, wheel, trough; the flat has fridge, shoe rack, meter box"
+  ],
+  "B7": [
+   "pass",
+   "'Effects, to the end' follows steam, knock dust, cobweb, cloth, mist and petals to where they lie"
+  ],
+  "B8": [
+   "pass",
+   "knocks at 33.09 and 33.75, door 39.1-39.6, evening bolts named; measured voice silences 33.24-33.79 and 39.02-39.56 leave room"
+  ],
+  "B9": [
+   "pass",
+   "1.1 m to 26 s, one descent to 0.86 m, one climb back; route_check reports 1 height turn"
+  ],
+  "B10": [
+   "fail",
+   "I ran route_check.mjs: speed, turn and walls are fine, but it prints 6 problems, not all admitted, and never tests the lens against people or people appearing in view"
+  ],
+  "B12": [
+   "pass",
+   "followed bag, packet, bolts, leaves, stick, cloth, quilts and moth through the table: each has a start, a hand or a cause, and an end"
+  ],
+  "B11": [
+   "fail",
+   "on 'विदाई' (6.23-6.55) neither photograph is in the picture; at 18.2 the first bolt is outside the frame"
+  ],
+  "HI-T1": [
+   "pass",
+   "349 syllables by kit/lang.js in 59.44 s = 5.87 a second; a little over 5.5, never slow, natural take without speed-up"
+  ],
+  "HI-T2": [
+   "fail",
+   "measured silences at 40.50-40.85 (0.35 s) and 42.40-42.79 (0.39 s) are listed nowhere, and approved.md lists no pauses at all"
+  ],
+  "HI-B1": [
+   "pass",
+   "steam 31.0, shadows of two feet 31-39, voice 34.55, cap and muffler in the dark 39.9, face 40.1; the viewer sees the feet before anyone reacts"
+  ],
+  "HI-B2": [
+   "pass",
+   "the raised waving hand: loving in the flat at 14 s, a slip at 8.0, the threat at 56.4; the jalebi packet does the same"
+  ],
+  "HI-B3": [
+   "fail",
+   "Papa's turned back at 22.8 and the travel bag close two holes, but Chacha, Chachi and the cousin are simply missing at midnight and at dawn"
+  ],
+  "HI-B4": [
+   "pass",
+   "chulha is not needed here: mandana floor, cot with durrie, brass pots, pegs, calendar, tulsi, washing line, cart wheel say India at a glance"
+  ],
+  "HI-B6": [
+   "fail",
+   "computed 42.8-44.5 s: heads about 10-11% and photographs about 6% of the picture height; the cloth is only clear at 43.9, so the pair stands about 0.6 s"
+  ],
+  "HI-B7": [
+   "fail",
+   "compared with the cast tables of the Hindi films: the boy and the cousin are near copies of two children in Musical Chairs"
+  ]
+ },
+ "faults": [
+  {
+   "id": "B1",
+   "at": 5.67,
+   "weight": "serious",
+   "what": "The lens drives through Chacha's head. He stands at (0.06, -0.75) until 6.2 s and the camera passes x -0.02 at that depth: 0.09 m from the centre of a head of radius 0.29. Move him, and keep every head at least 0.5 m from the lens on the way in."
+  },
+  {
+   "id": "B1",
+   "at": 52.0,
+   "weight": "serious",
+   "what": "Both dead brothers appear out of nowhere in front of the lens. At 52.0 s plan.js puts them at (-0.28, 0.32) and (0.42, 0.32) while the camera still looks out of that door from 1.8 m behind: two heads 22% high pop in at x 0.75 and 0.26. At 52.53 s the lens then squeezes between them, touching Dadaji's head (0.29 m from its centre, radius 0.28). It gives away and spoils the look back. Place them only after the lens is past the door and turned away (about 52.9-53.3 s)."
+  },
+  {
+   "id": "B1",
+   "at": 4.9,
+   "weight": "serious",
+   "what": "The doorway fills by magic while the camera drives at it: you at 4.87, Badi Dadi, Chacha, Chachi and the girl jump at 4.90, Papa, Mummy and both bearers at 5.03, all inside the open door in full view. It is a hidden cut in the first five seconds. Have them there from the start and hidden (dark interior, wall, leaf), or change them when the door is out of the picture."
+  },
+  {
+   "id": "HI-B6",
+   "at": 43.1,
+   "weight": "serious",
+   "what": "The one scary connection is neither large nor held. From 4 m away the brothers' heads are about 10-11% of the picture height and a 36 cm photograph about 6% (the face in it about half that). The cloth falls 43.2-43.9 and the lens leaves at 44.3, so four faces are together for about 0.6 s. Go much closer, hang the pictures larger and nearer the door, drop the cloth earlier, and hold both pairs clear for at least 1.5 s. You (x 0.18) also stand in front of Bade Dadaji's body."
+  },
+  {
+   "id": "B11",
+   "at": 6.3,
+   "weight": "serious",
+   "what": "The 'before' of the twist is missing. The storyboard says the lens passes Dadaji's garlanded photograph on 'विदाई' (6.23-6.55), but it is not in the picture until about 7.1 s, then 4 m away and largely behind Papa's and Badi Dadi's heads. Until 36 s it is never both clear and large, so a viewer does not learn whose photograph hangs there and cannot match it at 43 s. Show it close and unhidden here."
+  },
+  {
+   "id": "HI-B7",
+   "at": 0.6,
+   "weight": "serious",
+   "what": "Two people repeat Musical Chairs. The cousin has 'two looped plaits with ribbons' and a cream frock: exactly the ghost girl there. You are again a boy of 9 with a cowlick and big ears, as 'You' there. The user: 'Don't reuse the same old characters.' The 'Not like' column does not mention that film. Give both new hair, face and clothes."
+  },
+  {
+   "id": "B5",
+   "at": 0.6,
+   "weight": "small",
+   "what": "Same finding as HI-B7: the two children need a new look; place and adults are new."
+  },
+  {
+   "id": "B10",
+   "at": 37.5,
+   "weight": "small",
+   "what": "The paper test is reported too kindly: it prints 6 problems, among them your face down in the caption zone at 37.5-37.9 s, which the storyboard does not admit. It should also test lens against heads and people appearing in view; both would have caught the serious faults."
+  },
+  {
+   "id": "B11",
+   "at": 18.2,
+   "weight": "small",
+   "what": "The first of the three bolts (18.2 s) slams outside the frame; the bolts come into the picture just before 18.5 s."
+  },
+  {
+   "id": "HI-T2",
+   "at": 42.4,
+   "weight": "small",
+   "what": "Pauses of 0.35 s (40.50) and 0.39 s (42.40) are not named; list all kept pauses with their reason in approved.md."
+  },
+  {
+   "id": "HI-B3",
+   "at": 30.5,
+   "weight": "small",
+   "what": "Chacha, Chachi and the cousin vanish after evening without a word, and Badi Dadi is left behind at dawn. One picture or line in the plan (asleep in the next room, a shut inner door) closes it."
+  },
+  {
+   "at": 30.0,
+   "weight": "serious",
+   "what": "Papa vanishes in one frame: he stands at the door at x 0.73, fully in the picture, and at 30.00 s plan.js moves him to his night place outside it. Badi Dadi does the same at the right edge at 29.90. Move them while the lens is on Bade Dadaji's face (before 29 s)."
+  },
+  {
+   "at": 60.0,
+   "weight": "small",
+   "what": "The seam of the loop: the brothers are waving in the door at 59.97 s and the living family stands there at 0.00 s, five people swapped in one frame. The plan does not say how this is covered."
+  },
+  {
+   "at": 37.57,
+   "weight": "small",
+   "what": "Bade Dadaji jumps about 0.2 m in one frame between standing up and his first step (cot place 1.72,-0.78, walk starts at 1.6,-0.62)."
+  },
+  {
+   "at": 0.4,
+   "weight": "small",
+   "what": "Chacha leaves the frame on the right within the first second, not at 1.8 s as written, and hides Chachi's face completely at 0.3-0.5 s; by the wave at 3.8 s there is nobody left to wave to."
+  },
+  {
+   "at": 14.95,
+   "weight": "small",
+   "what": "Dadaji is out of sight for 0.23 s and returns with hot jalebi. Without sound this looks as if he turned round, not that he had been away; a change of light or a slightly longer absence helps."
+  }
+ ],
+ "summary": "The idea, the props, the sounds and the camera heights are well planned, but the numbers of route.js and plan.js show the lens going through two heads, people popping in and out in view, and the key picture of brothers and photographs small, hardly held and without a readable 'before'. Judged by computed positions (no pictures exist yet); I cannot hear, so the voice was judged by speech recognition and measured silences only."
+}
