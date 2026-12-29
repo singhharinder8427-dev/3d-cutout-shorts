@@ -22,3 +22,6 @@
 - Papa's hair no longer comes through the muffler; the mirror is smaller and shows the cab and the jeep's own lamps behind his head; opening seconds 0-4 each move more than 0.5 m; the turn at 52.5 s is quicker.
 - Left as it is: at 41.0-41.6 s Papa's face covers part of yours while the lens arrives; the line is his foot and the wheel.
 - **One-go LOOK, 35.43 s "driver jumps":** he comes into view inside his cab as the jeep passes it at about 7 m/s; he sits still in the cab and the cab moves evenly.
+
+# After the picture gate (three small points of round 2, nothing else changed)
+- Papa's muffler now covers the top of his head (the crescent of skin at 35.3 and 41.0 s); the driver's mirror image cries with the same tears as he does; the driver's trousers are lighter khaki.

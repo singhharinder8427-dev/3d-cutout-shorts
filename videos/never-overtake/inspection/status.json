@@ -24,9 +24,14 @@
    "2026-12-29 08:49 UTC",
    "build",
    "camera passes, first one-go running"
+  ],
+  [
+   "2026-12-29 09:27 UTC",
+   "render",
+   "picture gate passed; full render running"
   ]
  ],
- "stage": "build",
- "note": "camera passes, first one-go running",
- "time": "2026-12-29 08:49 UTC"
+ "stage": "render",
+ "note": "picture gate passed; full render running",
+ "time": "2026-12-29 09:27 UTC"
 }

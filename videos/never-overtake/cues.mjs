@@ -20,7 +20,7 @@ F('run', EV.melt2 - 0.25, -8, { duck: 0.4 }); F('climb', W(126) - 0.42, -9, { fr
 // ================================================================ two faces, a horn, a laugh
 F('car_far', 6.95, -21, { duck: 0.4, pan: 0.2 }); F('cloth1', 7.92, -18, { duck: 0.4 }); F('bulb', EV.horn + 0.02, -9, { duck: 0.45, pan: -0.05 }); F('bulb', 9.0, -5.5, { duck: 0.3 });
 F('heart1', 11.6, -14, { dur: 6.0, fade_in: 0.8, fade_out: 0.05, duck: 0.6 }); F('cloth0', 11.95, -18, { duck: 0.4 }); F('gasp0', WE(55) - 0.02, -18, { duck: 0.5 });
-F('stab', W(72) - 0.02, -13, { duck: 0.66 }); F('laugh', 19.62, -17, { dur: 0.9, fade_out: 0.3, duck: 0.6, pan: -0.15 }); F('laugh2', WE(87) + 0.0, -14, { duck: 0.5, pan: -0.15 }); F('knock', 20.0, -16, { duck: 0.4 }); F('knock', 20.5, -17, { duck: 0.4 });
+F('stab', W(72) - 0.02, -13, { duck: 0.66 }); F('laugh', 19.62, -22, { dur: 0.9, fade_out: 0.3, duck: 0.6, pan: -0.15 }); F('laugh2', WE(87) + 0.0, -14, { duck: 0.5, pan: -0.15 }); F('knock', 20.0, -16, { duck: 0.4 }); F('knock', 20.5, -17, { duck: 0.4 });
 // ================================================================ the stone, the fear
 F('pass', STONE[2] - 2.6, -13, { duck: 0.5, pan: -0.4 }); F('bell', W(94) - 0.02, -15, { duck: 0.45 }); F('hit_low', WE(97) + 0.01, -10, { dur: 3, fade_out: 1.6, duck: 0.62 }); F('heart2', 21.7, -13, { dur: 15.0, fade_in: 1.5, fade_out: 0.1, duck: 0.6 }); F('breath', 25.4, -17, { from: 0.4, dur: 3.2, fade_in: 0.4, fade_out: 0.4, duck: 0.6 }); F('cloth2', 25.7, -17, { duck: 0.4 });
 // ================================================================ pulling out, passing
