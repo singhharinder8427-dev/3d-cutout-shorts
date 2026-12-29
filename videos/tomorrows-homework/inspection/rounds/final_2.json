@@ -1,0 +1,127 @@
+{
+ "gate": "final",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-29 13:47 UTC",
+ "subject": "out/tomorrows-homework.mp4",
+ "subject_sha": "9d56205bb09862d62918a9e4dc39f448b9d5996ada2a3585988e445503cd451f",
+ "sources": "2565d438f0bcdc6fbd7bd50906cda6bc90cfdec12f6675fdee3f7503c8895034",
+ "items": {
+  "F1": [
+   "pass",
+   "Report of 13:41 belongs to this file (made 13:40), no FAIL. LOOKs opened: 4.20, 13.40, 36.37 turns on the spot; 14.13 face change; 15.0 door leaf; 16.27, 22.93, 59.0, 61.97 things entering while the lens turns; 31.3 a step; 35.27 Maa and you still moving, nothing pops; 54.73 walking in; soft 14.97 and 58.93 plain door and wall"
+  ],
+  "F2": [
+   "pass",
+   "All motion sheets again, plus 5 to 15 frames a second at 23.2, 30.7, 34.5, 40.2, 42.2, 47.4, 53.2 and 55.6 s; the edges of the newly rendered parts at 18, 30, 36 and 42 s frame by frame: no jump, no colour change. Full size at 23.8, 32.35 and 41.2 s reads clean"
+  ],
+  "F3": [
+   "pass",
+   "Repaired: उन्नीस 40.3, सौ 40.7, बानवे की 40.8 to 41.8 on screen; recognition hears them at 40.28, 40.6, 40.86 and 41.36, in take and film. Also compared at 17, 27.4, 34.1, 52.2, 57.6, 60.0 and 63.5 s: within about 0.1 s"
+  ],
+  "F4": [
+   "pass",
+   "By numbers only: the seven hero sounds are -5.1 to -9.4 dB against the voice at their loudest, all inside the limits; no passing vehicle or wind hero in this film"
+  ],
+  "F5": [
+   "fail",
+   "Film and bare take recognised in the same short pieces from 14 to 31 and 36.8 to 58.5 s, the rest in one pass: 'छुट्टी' at 57.6 s now comes out the same in both, repaired. 'तुम' at 43.42 s is still heard as 'तो' in the film although the heartbeat there is gone"
+  ],
+  "F6": [
+   "pass",
+   "Repaired: the mat's slap now sits at 42.59 s (level jumps from -27 to -14 dB at 42.60), where the roll starts to open in the picture; the school bell starts at 57.95 s, after 'छुट्टी'"
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264, yuv420p, 9.2 Mbit/s video, 76.9 MB, 65.0 s"
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title, description, pinned comment, CC0 and font credits, and a sources line (invented story)"
+  ],
+  "F9": [
+   "pass",
+   "approved.md: under 70 s (65.0), one go without pauses (no silence over 0.45 s), shoes connection shown at 17, 34 and 52 s, Indian clothes throughout"
+  ],
+  "HI-F1": [
+   "pass",
+   "Every recording id in out/used.txt has a CC0 row in sfx_sources.md; score from 0 to 65 s; heartbeat gap closes from 0.81 to 0.38 s by 54.3 s; breaths, gasps, a hit on each scare. 333 cues with steps and heartbeats counted singly"
+  ],
+  "HI-F2": [
+   "pass",
+   "Repaired: the bed falls to between -31 and -44 dB at 54.2 to 54.4 s, then the hit stands at -17 to -15 dB from 54.55 s, clearly louder than the bed before it"
+  ],
+  "HI-F3": [
+   "pass",
+   "Audio report 10.2 dB over the bed, my own subtraction 9.7 dB with the gaps between words counted in; both speaking characters are recognised apart from 'तुम' at 43.4 s"
+  ],
+  "HI-F5": [
+   "pass",
+   "Voice against the effects and music track in sliding 3 s windows: 7.9 to 10.3 dB over the first 5 s, repaired; the widest place is 15.1 dB at 59.5 to 62.5 s, one half-second step only"
+  ],
+  "HI-F4": [
+   "pass",
+   "One Hindi line, one English question, the headphones line, hashtags: the user's shape in publish.md"
+  ],
+  "P2": [
+   "pass",
+   "tools/qa.mjs camera run on the present scene: all seven pass, hardest jolt 15 m/s2, tremble 0.48 deg, fastest turn 233 deg/s; film check 0.21 px; sheets at 23 to 31 and 36 to 42 s glide"
+  ],
+  "P3": [
+   "pass",
+   "Faces and pages sharp at 23.8, 32.35, 41.2, 45 and 58 s; the only soft frames are plain door 14.97 and plain wall 58.97 s"
+  ],
+  "P4": [
+   "fail",
+   "Join pairs and the edges of the new parts clean; the hidden shoes come back out of the picture and slide in at the right edge from about 32.0 s, no pop. Still there: at about 55.95 s his legs change to the sitting base at the lower left edge"
+  ],
+  "P9": [
+   "pass",
+   "Thin black arms, round hands, joined: 5.7, 13.4, 23.8, 32.35, 42.2 to 43.2 and 47.4 to 50.7 s"
+  ],
+  "P10": [
+   "pass",
+   "Copy always in a hand at 3.7 to 5.7, 23.2 to 36.8 and 47.4 to 50.7 s; mat rolled out under her hands 42.6 to 43.2 s; pencil lies on the page until his hand is on it at 56.0 to 56.3 s"
+  ],
+  "P13": [
+   "fail",
+   "Boy proud 24 s, dread 34 s, pleading 46 s, shriek 50 s, empty 58 s; Ma'am sweet 45 s, sorry 47.4 s; Maa glad 35 s; chacha worried 31.2 s: all readable. Unchanged: a shadow edge runs down the middle of the boy's face at 32.35 s and across his cheek at 23.4 to 24.0 s"
+  ],
+  "P16": [
+   "fail",
+   "No passage through person, wall or tree in the sheets, and none in the newly rendered seconds. Unchanged: the green door leaf fills half to two thirds of the picture at 14.97 to 15.03 s"
+  ]
+ },
+ "faults": [
+  {
+   "id": "F5",
+   "at": 43.42,
+   "what": "'तुम' in Ma'am's line is still heard as 'तो' by recognition of the film, as 'तुम' in the bare take; the caption shows it right",
+   "weight": "small"
+  },
+  {
+   "id": "P4",
+   "at": 55.95,
+   "what": "Legs swapped for the sitting base at the lower left edge of the picture",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 32.35,
+   "what": "Shadow edge down the middle of his face for about 0.2 s in the run home; another across his cheek at 23.4 to 24.0 s",
+   "weight": "small"
+  },
+  {
+   "id": "P16",
+   "at": 14.97,
+   "what": "Green door leaf fills half to two thirds of the frame for about 0.15 s",
+   "weight": "small"
+  },
+  {
+   "at": 4.3,
+   "what": "Caption covers the red writing on the moving copy at 3.0-3.3, 4.1-4.5 and 13.3-13.5 s; it is read free later",
+   "weight": "small"
+  }
+ ],
+ "summary": "The serious fault is gone: the year 1992 is captioned on the voice, the doorstep is empty at 23 s, and the repairs broke nothing next to them. Five small faults remain; sound was judged by levels and speech recognition only, I cannot hear it."
+}

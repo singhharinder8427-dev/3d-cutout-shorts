@@ -44,9 +44,14 @@
    "2026-12-29 13:03 UTC",
    "render",
    ""
+  ],
+  [
+   "2026-12-29 13:47 UTC",
+   "done",
+   "65 s, 77 MB, final gate passed"
   ]
  ],
- "stage": "render",
- "note": "",
- "time": "2026-12-29 13:03 UTC"
+ "stage": "done",
+ "note": "65 s, 77 MB, final gate passed",
+ "time": "2026-12-29 13:47 UTC"
 }
