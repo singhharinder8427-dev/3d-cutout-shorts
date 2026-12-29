@@ -9,8 +9,8 @@ export const SIZE = { you: 0.8, dadi: 0.7, dada: 0.86, papa: 0.84, mummy: 0.78, 
 export const EV = {
   throw0: 0.42,                                          // Dada's handful of til and rewri lands in the flames
   chachaStop: W(48), buaStop: W(58), tell: W(65), run: W(76), grab: W(81), speaker: W(92), wire: W(99) , all: W(104), stare: W(109),
-  open: 33.3, money: W(128), pocket: W(133), pat: W(135) + 0.1, bye: W(144) + 0.1, shut: 41.1,
-  hush: W(153) + 0.12, behind: W(160), note: W(165), drop: W(173), land: W(173) + 0.62, seize: W(175), sing: W(179),
+  open: 33.95, money: W(128), pocket: W(133), pat: W(135) + 0.1, bye: W(144) + 0.1, shut: 41.1,
+  hush: W(153) + 0.12, behind: W(160), note: W(165), drop: W(173), land: W(173) + 0.62, seize: W(175), sing: W(179), gone: 49.75,
   sigh: W(190), again: W(193), look: W(196), wave: W(200), shout: W(203), lean: W(209), laugh: W(212), next: W(215), done: WE(219),
 };
 // ================================================================ the ring: how far it has gone round (degrees). One whole round in the film: 270 before the memory, 90 after it
@@ -19,15 +19,15 @@ const S1 = integ([[0, 14], [5, 12.5], [12, 10], [21, 8], [28.6, 6.5], [30.3, 0]]
 export const ring = (T) => (T < 30.3 ? S1.f(T) : 270 + (T > 49.2 ? S2.f(T) : 0));
 export const ringK = [S1.k, S2.k];
 // ================================================================ places in the ring, in degrees from you (+ = to your left hand on the screen, the way the ring goes)
-const SLOT = { you: 0, bua: 58, papa: 81, chachi: 104, fufa: 126, mummy: 148, dadi: -30, chacha: -56, dada: -80, guddi: -106, mini: -129 };
+const SLOT = { you: 0, bua: 56, papa: 81, chachi: 104, fufa: 126, mummy: 148, dadi: -30, chacha: -56, dada: -80, guddi: -106, mini: -129 };
 export const NAMES = Object.keys(SLOT);
-const CROWD = { bua: 112, papa: 124, chachi: 136, fufa: 148, mummy: 160, dadi: -112, chacha: -124, dada: -136, guddi: -148, mini: -160 }, BACKROW = ['papa', 'fufa', 'chacha', 'dada'];      // everyone turned to you, on the far side of the fire
-const gather = (T) => sm(28.8, 30.5, T) * (T < 38 ? 1 : 0);                                     // they are back in the ring while the lens is at the gate
-export function off(who, T) { let a = SLOT[who]; if (who !== 'you') a = lerp(a, CROWD[who], gather(T)); if (who === 'bua') a -= 25 * sm(17.7, 18.75, T) * (1 - sm(22.2, 23.6, T)); if (who === 'dadi') a += 5 * sm(22.0, 22.7, T) * (1 - sm(25.5, 26.5, T)); return a; }
+const CROWD = { bua: [-1.86, 1.86], papa: [-1.34, 2.0], fufa: [-0.68, 1.95], chachi: [-1.0, 1.32], mini: [-0.3, 1.2], guddi: [0.32, 1.22], mummy: [0.68, 1.95], dadi: [1.0, 1.3], dada: [1.34, 2.0], chacha: [1.88, 1.86] };      // everyone together on the far side of the fire, turned to you: two rows, the short ones in front
+const gather = (T, i) => sm(28.75 + 0.05 * i, 30.35 + 0.07 * i, T) * (T < 35.6 ? 1 : 0);      // they are back in the ring while the lens is at the gate
+export function off(who, T) { let a = SLOT[who]; if (who === 'bua') a -= 23 * sm(17.7, 18.75, T) * (1 - sm(22.2, 23.6, T)); if (who === 'dadi') a += 9 * sm(22.0, 22.7, T) * (1 - sm(25.0, 26.0, T)); return a; }
 /** a place in the world: angle 0 = towards +z, 90 = +x; the ring's own frame turns with ring(T), you are at 180 in it */
 export const polar = (deg, r) => [r * Math.sin(deg * D2R), r * Math.cos(deg * D2R)];
-export function radius(who, T) { if (who === 'you') return R + 0.42 * sm(EV.run - 0.1, EV.run + 0.75, T) * (1 - sm(EV.grab + 0.25, EV.grab + 1.1, T)); if (BACKROW.includes(who)) return R + 0.42 * gather(T); if (who === 'mini' || who === 'guddi') return R - 0.06; return R; }
-export function place(who, T) { const [x, z] = polar(180 + ring(T) + off(who, T), radius(who, T)); return { x, z }; }
+export function radius(who, T) { if (who === 'you') return R + 0.42 * sm(EV.run - 0.1, EV.run + 0.75, T) * (1 - sm(EV.grab + 0.25, EV.grab + 1.1, T)); if (who === 'mini' || who === 'guddi') return R - 0.06; return R; }
+export function place(who, T) { let [x, z] = polar(180 + ring(T) + off(who, T), radius(who, T)); if (CROWD[who] && T > 28.7 && T < 35.6) { const g = gather(T, NAMES.indexOf(who) % 5), [cx, cz] = turn(T, ...CROWD[who]), r0 = Math.hypot(x, z); x = lerp(x, cx, g); z = lerp(z, cz, g); const r = Math.hypot(x, z), m = lerp(r0, Math.hypot(cx, cz), g); x *= m / r; z *= m / r; } return { x, z }; }
 /** a point of the ring's turning frame (u right, v towards the lens) in the world */
 export const turn = (T, u, v) => { const a = ring(T) * D2R, c = Math.cos(a), s = Math.sin(a); return [u * c + v * s, -u * s + v * c]; };
 // ================================================================ the twelfth shadow: where its missing owner would stand (degrees from you, radius), how far it leans, what its hands do
@@ -35,9 +35,11 @@ const far = [[0, 30], [11.7, 30], [13.15, -47], [15.95, -47], [17.35, 47.5], [18
 export const ghostOff = track(far);
 export const ghostR = track([[0, R], [11.7, R], [13.15, 2.12], [30, 2.12], [42, 2.0], [44.55, 2.06], [50.9, 1.98], [63.7, 1.98], [64.75, R]]);
 /** the speaker on its stool by the wall (world), and the socket its wire goes to */
-export const SPK = [-3.95, 1.12, 2.75], SOCK = [-4.36, 1.62, 2.42];
+export const SPK = [-3.95, 1.12, 3.3], SOCK = [-4.36, 1.62, 2.95];
 /** your own shadow: on you until he takes it, led away along the wall, back beside you as "next year" begins */
-export const mine = (T) => ({ on: T < 49.35 || T > 63.7, pull: sm(EV.seize + 0.28, 49.35, T) * (T < 60 ? 1 : 0) });
+export const mine = (T) => ({ on: T < EV.gone || T > 63.7, pull: sm(EV.seize + 0.3, EV.gone, T) * (T < 60 ? 1 : 0) });
 // ================================================================ light: last year at the gate (dusk, bulbs) while the lens is there
 export const memory = (T) => sm(32.9, 34.0, T) * (1 - sm(41.75, 42.6, T));
 export const gateAt = (T) => sm(EV.open, EV.open + 0.85, T) * (1 - sm(EV.shut, EV.shut + 0.6, T));
+/** when each voice stops: every one of them in the picture */
+export const MUTE = { chacha: EV.chachaStop, bua: EV.buaStop, mini: 29.5, mummy: 29.62, guddi: 29.78, fufa: 29.98, dadi: 30.1, papa: 30.16, chachi: 30.22, dada: 30.28 };

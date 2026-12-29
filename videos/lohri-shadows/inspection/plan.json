@@ -1,0 +1,193 @@
+{
+ "gate": "plan",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-29 08:44 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "863e1f313652fda392c68dac7b5056057c67f11680cd7b57cc475d92bd6b26ba",
+ "sources": "3ad00fe6d0062d616a62c4d37ded1779173ef9f40d08452fb5f9202cdceb2380",
+ "items": {
+  "T1": [
+   "pass",
+   "Ran speech recognition on a copy of vo.wav: all 220 words found, last line 'अगले साल ले लेना, बेटा' at 62.4-63.8 s; only two mishearings (एक-एक, फिर)."
+  ],
+  "T2": [
+   "pass",
+   "Script and captions are the same words as the take; tighten.py asserts it and my own recognition run agrees."
+  ],
+  "T3": [
+   "pass",
+   "tighten.py only cuts pauses and sets volume; no tempo change anywhere, 76.88 s to 64.11 s is all from the cut list."
+  ],
+  "T4": [
+   "pass",
+   "Cuts under 0.1 s are skipped in tighten.py; the words beside the joins were all recognised. Judged by numbers, not by ear."
+  ],
+  "T5": [
+   "pass",
+   "54-64 s runs slower than the rest by the same rough syllable count (5.5 against 6.5), with 0.23 s before the last quote; every word recognised."
+  ],
+  "B1": [
+   "fail",
+   "Route is one line without a cut, but at 33.0 s last year's you starts to exist at the gate while the gate is already in mid picture (from 30.5 s on): a person pops in."
+  ],
+  "B2": [
+   "pass",
+   "Fire at x 0.50, y 0.57 in frame 0, til bursts at 0.42, ring moving, lens sinking all four seconds; the throwing arm itself is at the right edge (small fault listed)."
+  ],
+  "B3": [
+   "fail",
+   "Line 8 (28.9-32.2 s): the mouths that shut one by one are out of the picture when they shut, and the ten faces are not all in it. Other lines have an action, a result and a word."
+  ],
+  "B4": [
+   "fail",
+   "Beat 8, 30.6-32.2 s: the ten 'turn their heads', but no feeling is named for any of the faces, the film's biggest group picture. Beat 1 gives Chachi, Mummy and Dada nothing of their own."
+  ],
+  "B5": [
+   "pass",
+   "Punjabi courtyard with a Lohri fire is not on the used list; eleven listed people plus Baba with new clothes. Likeness of single items is under HI-B7."
+  ],
+  "B6": [
+   "pass",
+   "Plan of the yard names charpai, chulha, hand pump, cane, dung cakes, ploughs, cycle, rangoli, fields and roofs beyond the wall."
+  ],
+  "B7": [
+   "pass",
+   "'Every effect finished' follows til, smoke, plug, note, breath, tear and Baba's exit to the end; the note at the loop is the one gap, listed under B12."
+  ],
+  "B8": [
+   "pass",
+   "Five hero sounds named; the dhol is cut at 42.4 and 42.74-43.05 s is an empty gap in the take. The scream at 58.3 has only 0.15 s free before the quote."
+  ],
+  "B9": [
+   "pass",
+   "Heights in route.js: 4.1 down to 1.55 m by 6.8 s, 1.50-1.60 m until 63.1 s, one climb at the end."
+  ],
+  "B10": [
+   "pass",
+   "I ran route_check.mjs: 39.0 m, 4.4 m/s, 181 deg/s, no wall, fire or person hit. It prints 6 problems and 3 tilt turns where the storyboard says four and 1, and it does not test who can be seen popping."
+  ],
+  "B12": [
+   "fail",
+   "Your shadow leaves the wall in view at 49.35 s; the note is on the rangoli in the last rise and not in frame 0; Dadi's notes have no place before 34.3 s; the note is held in the hand on the wrong side."
+  ],
+  "B11": [
+   "fail",
+   "28.9-29.7 s 'एक-एक करके' shows wall and nobody; 'दसों लोग' at 30.6-32.2 s shows seven at most. The last ten seconds match the words."
+  ],
+  "HI-T1": [
+   "pass",
+   "Storyboard's 5.3 syllables a second fits 220 words, about 340 syllables in 64.1 s, inside the 5.2-5.5 range."
+  ],
+  "HI-T2": [
+   "pass",
+   "Longest silences under -32 dB are 0.26 s at 42.8 (the hush) and 0.23 s at 62.2 (before the quote), both named in the storyboard; approved.md does not list them yet."
+  ],
+  "HI-B1": [
+   "pass",
+   "Ladder is written with times: shadow 4.5, drum 9.3, Chacha 13.2, Bua 17.3, living man 34.4, behind you 44.6, grin 62.4; no dead face shown."
+  ],
+  "HI-B2": [
+   "pass",
+   "The wagging 'next year' finger at 38.3-39.6 comes back on the wall at 61.4 with the same words."
+  ],
+  "HI-B3": [
+   "pass",
+   "The hanging plug (27.6) shows the dhol is not the speaker, the memory shows the debt, the note on the ground shows he cannot take it."
+  ],
+  "HI-B4": [
+   "pass",
+   "Charpai with quilt, chulha with saag, phulkari on a line, chillies, hand pump, cycle, slippers at the door, all placed on the plan."
+  ],
+  "HI-B6": [
+   "fail",
+   "The sentence is plain and his figure is whole and large at 46.7-49.2 s (head x 0.54-0.62, turban top y 0.15). But the hand that must meet his is planned on the other side of your body, and your shadow then vanishes in view."
+  ],
+  "HI-B7": [
+   "fail",
+   "Cast table leaves Chachi, Bua and Fufa uncompared: Fufa's brown knitted monkey cap is Chhotu's cap (Seven Children, Six Chairs) and Aman's cap and muffler (Manali)."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B1",
+   "at": 33.0,
+   "what": "Last year's you pops into the picture. The storyboard says the gate wall is not in the picture before 32.9 s; by the real camera curve it is there from 30.5 s, near the middle (gate centre x 0.41-0.47, y 0.39). The figure who begins at 33.0 would appear at x 0.39, y 0.44, in clear view between Mini and Mummy. He needs a hidden arrival, for example behind a person or thick smoke, or a gate that opens from outside.",
+   "weight": "serious"
+  },
+  {
+   "id": "B3",
+   "at": 28.9,
+   "what": "The scare 'one by one all fall silent' is not seen. The storyboard shuts the girls' mouths at 28.9, Mummy 29.2, Fufa 29.6, Papa and Chachi 30.1. The camera has no face at all until 29.8; Mummy enters at 30.4, Fufa 30.6, Chachi 31.0, Papa 31.4. Without sound this line shows a wall, then people already silent.",
+   "weight": "serious"
+  },
+  {
+   "id": "B11",
+   "at": 31.3,
+   "what": "'दसों लोग तुम्हें देखने लगते हैं' does not show ten faces. At 31.4-32.2 s Dadi and Chacha are outside the left edge (x -0.03 to -0.11), Bua is outside the right (1.01-1.08), Papa and Dada are cut by the edges. Five are whole. The storyboard promises all ten, and Dadi, Bua and Chacha are the ones the viewer knows.",
+   "weight": "serious"
+  },
+  {
+   "id": "B12",
+   "at": 49.35,
+   "what": "Your shadow is switched off in full view. The storyboard says the picture has turned away at 49.35; in the curve your head is at x 0.54 and your shadow's place at 0.47, his at 0.74, and your place on the wall stays in the picture until about 50.1. It pops in one frame, and gives the twist away seven seconds early. He must be seen leading it out, or it must go after you are out of frame.",
+   "weight": "serious"
+  },
+  {
+   "id": "HI-B6",
+   "at": 46.7,
+   "what": "The key picture's hands do not work as written. You face the lens, his shadow is on the right of the picture (x 0.54-0.62), yours at 0.21-0.32. The props table puts the note in your RIGHT hand, which is on the left of the picture, 'behind you', where your own body hides it, yet it lands to the left of your feet. Say which arm reaches out to which side so that note, both shadow hands and the gap between them are open to the lens.",
+   "weight": "serious"
+  },
+  {
+   "id": "B12",
+   "at": 64.6,
+   "what": "The note lies on the rangoli 'until the last rise', but in the rise it is in the picture (x 0.9-1.0, y 0.63-0.76 at 64.6-65.15) and frame 0 has none: it vanishes at the loop. Dadi's two notes also have no place before 34.3.",
+   "weight": "small"
+  },
+  {
+   "id": "B3",
+   "at": 48.4,
+   "what": "The note lands at y 0.90-0.99, x 0.31-0.36: the bottom edge, under the caption and the phone's own buttons. 'The note is on the ground' will hardly be seen.",
+   "weight": "small"
+  },
+  {
+   "id": "B4",
+   "at": 30.6,
+   "what": "No feeling is named for the ten faces that turn to you; ten blank faces would be weak. Give each one (fear, pity, blame) and a cause.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-B7",
+   "at": 0,
+   "what": "Fufa's brown knitted monkey cap repeats Chhotu and Aman, and the table has '-' for Chachi, Bua and Fufa. Your sleeveless sweater over white with pyjamas is also close to the student in Grandmother's Plate (olive half-sweater, white shirt, pyjama) and is not compared.",
+   "weight": "small"
+  },
+  {
+   "at": 26.3,
+   "what": "At the speaker his fan turban, the mark he is known by, is above the picture (y -0.14 to -0.24) and he has slid out by 27.6; only chest and drum are seen.",
+   "weight": "small"
+  },
+  {
+   "at": 0,
+   "what": "Dada, whose throw is frame 0's action, stands at x 0.97 and is half cut by the right edge, gone by 1.5 s.",
+   "weight": "small"
+  },
+  {
+   "at": 52.3,
+   "what": "The count of shadows 'to the right' is a whip past the wall in about 0.5 s (52.0-52.6): nobody can count, and you without a shadow flash by at 52.2-52.3. The storyboard's own check 'no picture before 54.2 shows you without your shadow' does not hold here or at 53.5.",
+   "weight": "small"
+  },
+  {
+   "at": 7.0,
+   "what": "In the 'before' picture your own shadow is at the right edge (x 1.0) and Bua's is outside: only his is whole, so nothing beside it shows the normal pair of person and shadow. The speaker also stands on the wall under his drum at 7.5-8.5, and could pass for the thing that throws it.",
+   "weight": "small"
+  },
+  {
+   "at": 65.2,
+   "what": "The paper-test paragraph reports 1 tilt turn and four small edge touches; the tool prints 3 and six, Dada 7 % outside.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The idea, the ladder and the giant fan-turban shadow are clear, and the voice take is good by recognition and numbers (I cannot hear it). Sent back because the real camera curve contradicts the storyboard at 28.9-33 s and 46.7-50 s: silences and ten faces are out of the picture, last year's you and your own shadow pop in view, and the hand with the note is on the wrong side."
+}

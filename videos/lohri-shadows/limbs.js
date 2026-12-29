@@ -28,13 +28,14 @@ export function legs({ r = 0.0054, len = 0.66, color = '#1c1a22', shoe = null } 
   const L = [0, 1].map(() => { const o = { a: M(seg, k), b: M(seg, k), n: M(ball, k), f: M(sh, sk) }; for (const m of Object.values(o)) { m.frustumCulled = false; g.add(m); } return o; }), q = new THREE.Quaternion();
   const span = (m, p, t) => { const d = t.clone().sub(p), l = Math.max(1e-4, d.length()); m.position.copy(p).addScaledVector(d, 0.5); m.quaternion.copy(q.setFromUnitVectors(UP, d.divideScalar(l))); m.scale.set(1, l, 1); };
   g.traverse((o) => { o.name = 'walking leg'; o.userData.flies = 'legs carry the body'; o.userData.popOk = 'legs'; });
+  g.userData.pts = [null, null];
   g.userData.update = (hips, feet, forward, size = 1, reach = len) => {
     const half = (reach * size) / 2;
     for (let i = 0; i < 2; i++) {
       const h = hips[i], ankle = feet[i].clone().add(V(0, 0.024 * size, 0)), d = ankle.clone().sub(h), dist = Math.min(d.length(), half * 1.998), u = d.normalize(), out = Math.sqrt(Math.max(0, half * half - (dist / 2) ** 2));
       const bend = forward.clone().addScaledVector(u, -forward.dot(u)); if (bend.lengthSq() < 1e-6) bend.set(0, 0, 1); bend.normalize();
       const knee = h.clone().addScaledVector(u, dist / 2).addScaledVector(bend, out);
-      span(L[i].a, h, knee); span(L[i].b, knee, ankle); L[i].n.position.copy(knee); L[i].f.position.copy(feet[i]); L[i].f.rotation.set(0, Math.atan2(forward.x, forward.z), 0); L[i].f.scale.setScalar(size);
+      g.userData.pts[i] = [h.clone(), knee.clone(), ankle.clone()]; span(L[i].a, h, knee); span(L[i].b, knee, ankle); L[i].n.position.copy(knee); L[i].f.position.copy(feet[i]); L[i].f.rotation.set(0, Math.atan2(forward.x, forward.z), 0); L[i].f.scale.setScalar(size);
     }
   };
   return noRay(g);
