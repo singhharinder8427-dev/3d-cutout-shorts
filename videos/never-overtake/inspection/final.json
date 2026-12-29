@@ -1,0 +1,132 @@
+{
+ "gate": "final",
+ "round": 1,
+ "passed": true,
+ "time": "2026-12-29 09:58 UTC",
+ "subject": "out/never-overtake.mp4",
+ "subject_sha": "ea01b4489caecc7e1b8dd2228d8e8f6097a867deacf08f6eeabece24721a5e39",
+ "sources": "95842960e88e45c58b8e7dab84bdbd84cdf8692766fdde2a3fcf122418b795b0",
+ "items": {
+  "F1": [
+   "pass",
+   "Report belongs to this exact file (sha256 checked), no FAIL. Opened all 18 sheets: one-frame LOOKs at 9.43, 14.13, 19.7, 28.37, 52.47 are the banded tree passing in fast turns; 40.23 is the mirror edge; 50.33 and 50.87 are headlamp flashes with the horn."
+  ],
+  "F2": [
+   "pass",
+   "Drew runs of consecutive frames at 18.9-19.7, 33.5-34.3, 39.9-41.2 and 52.3-53.1 s: the turns move evenly, no flicker or colour jump. Closest faces (driver 39.8, Papa 35.8, you 56.5), hands and the boards are clean at full size. Only a banded tree has jagged paint at 19.7 s (under also)."
+  ],
+  "F3": [
+   "pass",
+   "Captions against words.json: 14.33 रंग तो (14.19), 37.0 जाता है (ends 37.30), 52.0 निकलना है (51.92), 54.33 नहीं (54.37), 56.33 गीले (56.10), 57.0 आता है (57.08). Same words as the script, within 0.1 s."
+  ],
+  "F4": [
+   "pass",
+   "By numbers: bulb horn -4.7, drop -5.6, air brake -7.9, horn behind -5.3 dB against the voice, all over the limit. Far horns at 6.95, 46.9 and 48.3 s announce the horn at 50.33; wind is its own track in the cue list."
+  ],
+  "F5": [
+   "fail",
+   "Speech recognition on film and bare take in short pieces: all lines come through, but at 55.5 and 41.8 s जीप is heard as जीव, at 34.9 s as चीप, and at 56.1 s गीले as घीले or लीले; the bare take gives them right every time."
+  ],
+  "F6": [
+   "fail",
+   "Horn, pedal, air brake and drop cues sit on the picture's own moments (8.64, 41.02 and 41.81, 36.71, 15.94). But the hit at 56.33 s with the paint sound lies on गीले (56.10-56.46), a key word of the last line."
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264, 38.8 MB, 57.9 s. Picture 5.2 Mbit/s, under the usual 8-10; compared with the 8.5 Mbit/s master at 32.8 and 45.2 s, no visible loss."
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title, description, pinned comment, sound credit (CC0) and the sources line."
+  ],
+  "F9": [
+   "pass",
+   "Read approved.md: 57.9 s is under 70, one whole story, silent mouth and new words in one picture at 32.8 s and 56.5 s, open jeep plain by 5 s. Nothing broken."
+  ],
+  "HI-F1": [
+   "pass",
+   "sfx_sources.md lists every recording as CC0 with its number and page pattern. 112 cues; score runs 0-57.9 s, three heartbeats (11.6, 21.7, 42.3 s), gasps, breath, panting, a hit on each change of words. Checked in the cue list, not heard."
+  ],
+  "HI-F2": [
+   "pass",
+   "Bed falls to 22 dB under the voice at 55.0-55.5 s before your words climb, and to 19-24 dB at 18.0-19.0 s for his silent scream. The hit at 33.0 s stands only 3 dB under the voice, against 9-10 around it."
+  ],
+  "HI-F3": [
+   "pass",
+   "Voice over bed 10.2 dB in the report, 9.9 dB in my own measurement of the film. The few blurred consonants are answered under F5."
+  ],
+  "HI-F5": [
+   "pass",
+   "Measured every half second: the 5 s blocks lie 7.8 to 11.7 dB under the voice. Wider than 15 dB only at 18.0-19.0 and 54.5-55.5 s, both planned silences. The first change of words at 10-11 s has the bed 5-10 dB under."
+  ],
+  "HI-F4": [
+   "pass",
+   "publish.md: one Hindi line, one English question, headphones line, hashtags."
+  ],
+  "P2": [
+   "pass",
+   "Tremble while slow 0.41 px (limit 1.3). The 53-55 s LOOK is the boy shaking with fear while board and road move smoothly; no bobbing at 5-8, 25-28 or 47-52 s."
+  ],
+  "P3": [
+   "pass",
+   "Soft frames in the report (9.2, 14.0, 19.2, 28.1, 40.3, 52.6 s) are fog and field during turns. Faces at 5.6, 17.8, 26.6, 39.8, 45.2 and 56.5 s are sharp, no smear."
+  ],
+  "P4": [
+   "pass",
+   "Opened both frames of all 16 joins, 4.17 to 52.47 s: camera, people, lamps and truck carry on. The board at the loop has the same words in the same state and place."
+  ],
+  "P9": [
+   "pass",
+   "Hands at 8.9 (on the horn), 12.8 (Papa waves, you point), 34.6-35.2 (you hold Papa's arm), 39.8 (driver at his face), 45.2 and 54.0 s: black line arms, round hands with fingers, all joined."
+  ],
+  "P10": [
+   "pass",
+   "Horn squeezed by Papa's hand at 8.9 s, wheel held at 41-42 s, windmill in the girl's hand at 50.7 s. Only the paint moves alone, which is the story."
+  ],
+  "P13": [
+   "fail",
+   "Feelings are plain: strained and startled 5.6 s, laughing and worried 21.0 s, both terrified 26.6 and 45.2 s, sobbing 39.8 s. But the windmill's blades lie over the edge of the girl's face at 50.3-51.9 s, and Papa's head hides part of yours at 41.3-42.4 s."
+  ],
+  "P16": [
+   "fail",
+   "The lens never goes through anything, but at 19.27-19.37 s the truck's painted side fills the whole picture, and at 40.17-40.20 s the mirror's edge covers about a third of it as the lens leaves the driver."
+  ]
+ },
+ "faults": [
+  {
+   "id": "F5",
+   "at": 56.1,
+   "what": "गीले is heard as घीले/लीले and जीप as जीव (55.5, 41.8 s) or चीप (34.9 s) in the full mix; right in the bare take. Meaning stays clear. Duck the paint, pedal and engine sounds a little more under these words.",
+   "weight": "small"
+  },
+  {
+   "id": "F6",
+   "at": 56.33,
+   "what": "The hit lies on गीले. Move it to after the word (about 56.47) or lower it.",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 50.7,
+   "what": "Windmill blades overlap the edge of the girl's face for about 1.5 s; Papa's head covers part of yours at 41.3-42.4 s.",
+   "weight": "small"
+  },
+  {
+   "id": "P16",
+   "at": 19.3,
+   "what": "The painted truck side fills the picture for about 0.2 s on the way back from the mirror; the mirror's edge does so in part at 40.2 s.",
+   "weight": "small"
+  },
+  {
+   "at": 19.7,
+   "what": "The white and red bands on a tree by the road have jagged teeth where the bark comes through; about 0.2 s in a fast turn.",
+   "weight": "small"
+  },
+  {
+   "at": 52.6,
+   "what": "The quick turns pass over an empty dark field, here for about 0.4 s while the voice already says तुम ज़ोर से; the same field at 11.6, 14.0 and 28.3 s.",
+   "weight": "small"
+  }
+ ],
+ "summary": "No serious fault: the film moves smoothly, the painted words and the silent screams read without sound, and the loop closes. Six small points, mainly a few consonants blurred by effects in the last line; sound was judged by measurement and speech recognition only, not heard."
+}
