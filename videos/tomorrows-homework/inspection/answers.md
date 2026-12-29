@@ -34,3 +34,4 @@ Read after your own look.
 - **P4:** the legs go down until 55.9 s; the change to the sitting base happens at the picture's edge.
 - **Captions at 13.6-13.9 s** are clear of the red writing now, because the page hangs lower and further out.
 - Not changed, **P16:** 14.93-15.03 s we go out past her open door leaf, folded flat against the wall; it is close to the lens for 0.15 s.
+- **26.3-27.1 s (found by the maker):** his fist lay on his eye; he scratches the side of his head now.
