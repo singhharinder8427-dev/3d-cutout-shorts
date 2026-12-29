@@ -1,0 +1,134 @@
+{
+ "gate": "plan",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-29 08:55 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "fccf983bfb9bf1062af46df4705acc0f53c5133348caee35bbb561f5c9b6445b",
+ "sources": "c675fb47400457ed16d4092d8ccfee57e1c772c088f4f65ae5ab5e3fff541dee",
+ "items": {
+  "T1": [
+   "pass",
+   "I ran asr_words.py on a copy of the trimmed vo.wav: 216 of 216 words matched, the last one 'जबकि' ending at 59.44 s"
+  ],
+  "T2": [
+   "pass",
+   "script.txt and the recognised take agree word for word; tighten.py also asserts captions equal script"
+  ],
+  "T3": [
+   "pass",
+   "tighten.py only cuts pauses and adds gain; no tempo change anywhere in it"
+  ],
+  "T4": [
+   "pass",
+   "34 cuts, shortest 0.10 s (23.605-23.705 in the take); every word is still recognised after the cuts. By numbers only, not by ear"
+  ],
+  "T5": [
+   "pass",
+   "50-60 s runs at 5.75 syllables a second against 5.87 for the whole film; last word recognised to 59.44 s"
+  ],
+  "B1": [
+   "pass",
+   "submitted plan (commit 60000ab), own stills at 6.9, 7.1, 7.3, 7.5, 7.8 s: Papa is gone from the lens path and stands at the left behind you from 7.5 s, at most 26% high in the whole film; the photograph stays clear while the lens backs away. No head above 37% (you, a sliver at 42 s)"
+  ],
+  "B2": [
+   "pass",
+   "0 s Chacha striding out, 1.55 girl skips, 1.72 the finger, 3.76 the wave; something new in each of the first four seconds"
+  ],
+  "B3": [
+   "pass",
+   "all 15 rows give an action, its result and a landing word; the finger, freeze, bolts, pull, steam and knock read without sound. The twist picture is judged under HI-B6"
+  ],
+  "B4": [
+   "pass",
+   "beats table plus 'Feelings of the background people' give Mummy, Papa, Chachi, girl, bearers and Chacha a feeling, cause and act"
+  ],
+  "B5": [
+   "pass",
+   "cast table: boy now has middle-parted hair to the cheeks, checked shirt, long trousers; girl has short hair, red hairband, teal mirror frock; no longer the Musical Chairs pair"
+  ],
+  "B6": [
+   "pass",
+   "floor plan lists cot, quilts, water pots, niches, pegs, grinding stone, tulsi, dung cakes, wheel, trough; the flat has fridge, shoe rack, meter box"
+  ],
+  "B7": [
+   "pass",
+   "'Effects, to the end' follows steam, knock dust, cobweb, cloth, mist and petals to where they lie"
+  ],
+  "B8": [
+   "pass",
+   "knocks at 33.09 and 33.75, door 39.1-39.6, evening bolts named; measured voice silences 33.24-33.79 and 39.02-39.56 leave room"
+  ],
+  "B9": [
+   "pass",
+   "1.1 m to 26 s, one descent to 0.86 m, one climb back; route_check reports 1 height turn"
+  ],
+  "B10": [
+   "pass",
+   "submitted plan (commit 60000ab): I ran route_check.mjs; the window for your face is back to 37.4 s, the sinking at 37.5-38.6 s is admitted in the storyboard and seen in my still at 38.0 s; the test now reports any head above 40% and prints none; the 5 remaining lines are all explained"
+  ],
+  "B12": [
+   "pass",
+   "followed bag, packet, bolts, leaves, stick, cloth, quilts and moth through the table: each has a start, a hand or a cause, and an end"
+  ],
+  "B11": [
+   "pass",
+   "6.20-6.80 s, on 'विदाई' (6.23-6.55): both frames in the middle at x 0.51, 27-28% high; 18.2 s: door and Chacha (x 0.78) in the picture for the first bolt"
+  ],
+  "HI-T1": [
+   "pass",
+   "349 syllables by kit/lang.js in 59.44 s = 5.87 a second; a little over 5.5, never slow, natural take without speed-up"
+  ],
+  "HI-T2": [
+   "pass",
+   "approved.md and the storyboard now list the breaths with reasons, 40.5 (0.35 s) and 42.4 (0.4 s) included; matches the silences measured in round 1"
+  ],
+  "HI-B1": [
+   "pass",
+   "steam 31.0, shadows of two feet 31-39, voice 34.55, cap and muffler in the dark 39.9, face 40.1; the viewer sees the feet before anyone reacts"
+  ],
+  "HI-B2": [
+   "pass",
+   "the raised waving hand: loving in the flat at 14 s, a slip at 8.0, the threat at 56.4; the jalebi packet does the same"
+  ],
+  "HI-B3": [
+   "pass",
+   "storyboard now says it: girl in the inner room, Chacha asleep before its door, and Badi Dadi, Chacha and Chachi stay because they live here with him"
+  ],
+  "HI-B4": [
+   "pass",
+   "chulha is not needed here: mandana floor, cot with durrie, brass pots, pegs, calendar, tulsi, washing line, cart wheel say India at a glance"
+  ],
+  "HI-B6": [
+   "pass",
+   "computed 42.9-45.0 s: Bade Dadaji x 0.16 and Dadaji x 0.46, heads 14-16% high, both photographs whole at x 0.72-0.97, 15% high, held 2.1 s, nobody in front of the brothers; before-picture at 6.2-6.8 s is 28% high"
+  ],
+  "HI-B7": [
+   "pass",
+   "compared again with the Hindi cast tables: neither child repeats Musical Chairs; middle parting and curtains exist only on two grown men (Break the Cup, Don't Come Home)"
+  ]
+ },
+ "faults": [
+  {
+   "at": 43.5,
+   "what": "Papa's head is out of the key picture, but his sweat drops and hair lines still hang at the right edge from 42.9 to 45.0 s, beside Dadaji's photograph, with no head to belong to. Switch his fear marks off until the lens turns to him (45 s).",
+   "weight": "small"
+  },
+  {
+   "at": 7.3,
+   "what": "Badi Dadi now slides in as half a face cut by the right edge, about 7.1-7.8 s, 36% high at most. She does not cover the photograph at 7.3 s. A little further from the lens path would be cleaner.",
+   "weight": "small"
+  },
+  {
+   "at": 10.6,
+   "what": "Your travel bag is only half in the picture at the lower left (10.1-11.1 and 38.0 s) and reads as a blue ball. Move it fully in or fully out, and make it look like a bag.",
+   "weight": "small"
+  },
+  {
+   "at": 44.0,
+   "what": "The storyboard gives the dead Dadaji 'the same smile as in the city'; in the stills at 42.6-45.0 s his mouth turns down. Follow the storyboard or change it.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Judged: the submitted plan, commit 60000ab, by numbers and 18 half-size stills; both sent-back faults and the four small ones are repaired. NOT judged: the maker's uncommitted edits of 08:54 UTC to plan.js, route.js and others, which the sources stamp of this verdict includes; in them route_check.mjs reports you and Mummy moved inside the picture at 50.80-50.87 s and your face cut at the left edge at 32-36 s, and the first would be serious at the picture gate. Sound was not judged."
+}

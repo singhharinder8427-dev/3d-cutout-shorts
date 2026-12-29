@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 2,
- "passed": false,
- "time": "2026-12-29 08:50 UTC",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-29 08:55 UTC",
  "subject": "storyboard.md",
- "subject_sha": "f5aa0fb5ff7ac7e3a6702d8e65ff0a22399793b1724851197d9dcb6373a8bf06",
- "sources": "127e40d5ee16461e5f613e4c7f04849b81a8790ce505f70c80172b004501ecf4",
+ "subject_sha": "fccf983bfb9bf1062af46df4705acc0f53c5133348caee35bbb561f5c9b6445b",
+ "sources": "c675fb47400457ed16d4092d8ccfee57e1c772c088f4f65ae5ab5e3fff541dee",
  "items": {
   "T1": [
    "pass",
@@ -28,8 +28,8 @@
    "50-60 s runs at 5.75 syllables a second against 5.87 for the whole film; last word recognised to 59.44 s"
   ],
   "B1": [
-   "fail",
-   "Old faults gone: nobody appears, vanishes or is moved in view at 4.9, 30.0 or 52.0, lens clear of Chacha and of the brothers. New from the repair: 6.80-7.30 s Papa's head fills the lens as the camera backs past him"
+   "pass",
+   "submitted plan (commit 60000ab), own stills at 6.9, 7.1, 7.3, 7.5, 7.8 s: Papa is gone from the lens path and stands at the left behind you from 7.5 s, at most 26% high in the whole film; the photograph stays clear while the lens backs away. No head above 37% (you, a sliver at 42 s)"
   ],
   "B2": [
    "pass",
@@ -64,8 +64,8 @@
    "1.1 m to 26 s, one descent to 0.86 m, one climb back; route_check reports 1 height turn"
   ],
   "B10": [
-   "fail",
-   "I ran route_check.mjs again: people in view and heads near the lens are now tested, 5 lines, all explained; but your face in the caption zone at 37.5-38.6 s was removed by shortening the tested window, not admitted, and nothing tests a head too large"
+   "pass",
+   "submitted plan (commit 60000ab): I ran route_check.mjs; the window for your face is back to 37.4 s, the sinking at 37.5-38.6 s is admitted in the storyboard and seen in my still at 38.0 s; the test now reports any head above 40% and prints none; the 5 remaining lines are all explained"
   ],
   "B12": [
    "pass",
@@ -110,37 +110,25 @@
  },
  "faults": [
   {
-   "id": "B1",
-   "at": 6.9,
-   "weight": "serious",
-   "what": "Papa's head fills the lens. He now stands at (-0.5, -1.5), 0.57 m from the lens when it starts to back away from the photograph. His head enters from the right at 6.83 s, larger than the picture is high (107%), is 74% at 7.0 and 59% at 7.1, and covers more than half the width until about 7.3 s, over the photograph just shown. It is the only head in the film above 38%. Rule P16: nothing fills the lens. Move Papa out of the way back (at least 1.2 m from the lens path, for example further left and nearer the wall niche, clear of the photographs) or place him only once the lens is past, out of view, and check 6.8-7.6 and 9.9-11.2 again."
-  },
-  {
-   "id": "B10",
-   "at": 37.5,
-   "weight": "small",
-   "what": "Your face still sinks into the caption zone at 37.5-38.6 s (lower edge 0.69 to 0.78 of the height). The check went quiet because the tested window was cut from 38.0 to 37.4 s, and the storyboard does not say so. Raise it or admit it. Also let the test report any head higher than about 40% of the picture: that would have caught Papa."
-  },
-  {
    "at": 43.5,
-   "weight": "small",
-   "what": "In the key picture a slice of Papa's head (22% high) sits at the right edge from x 0.88 and touches the lower right corner of Dadaji's photograph for the whole 2.1 s. Slide him 0.2 m further so the four faces stand alone."
+   "what": "Papa's head is out of the key picture, but his sweat drops and hair lines still hang at the right edge from 42.9 to 45.0 s, beside Dadaji's photograph, with no head to belong to. Switch his fear marks off until the lens turns to him (45 s).",
+   "weight": "small"
   },
   {
-   "at": 42.5,
-   "weight": "small",
-   "what": "The upper photograph enters at the right edge only at about 42.5 s and is whole at 42.7, while the cloth falls 42.4-42.9: the first part of the fall is outside the picture. Start it at about 42.6."
+   "at": 7.3,
+   "what": "Badi Dadi now slides in as half a face cut by the right edge, about 7.1-7.8 s, 36% high at most. She does not cover the photograph at 7.3 s. A little further from the lens path would be cleaner.",
+   "weight": "small"
   },
   {
-   "at": 0.6,
-   "weight": "small",
-   "what": "The table still says the bag is held 0-1.8 s in the picture; Chacha is gone by 0.9 s and the wave at 3.8 s goes to the lens, not to him. Say so in beat 1. The 0.3 s in which he hides Chachi is admitted and harmless."
+   "at": 10.6,
+   "what": "Your travel bag is only half in the picture at the lower left (10.1-11.1 and 38.0 s) and reads as a blue ball. Move it fully in or fully out, and make it look like a bag.",
+   "weight": "small"
   },
   {
-   "at": 8.0,
-   "weight": "small",
-   "what": "'Not like' for You leaves out the middle parting of Break the Cup and the curtains of Don't Come Home. Both are grown men, so no copy, but keep the plaster and the length to the cheeks clearly visible."
+   "at": 44.0,
+   "what": "The storyboard gives the dead Dadaji 'the same smile as in the city'; in the stills at 42.6-45.0 s his mouth turns down. Follow the storyboard or change it.",
+   "weight": "small"
   }
  ],
- "summary": "Repair check by computed positions (no pictures exist yet): the pop-ins, the lens through two heads, the weak twist picture, its missing 'before', the two copied children and the loop, pause, jump and jalebi notes are repaired. One new serious fault came with the repair: as the lens backs away from the photographs Papa's head fills the picture at 6.8-7.3 s; sound was not judged in this round."
+ "summary": "Judged: the submitted plan, commit 60000ab, by numbers and 18 half-size stills; both sent-back faults and the four small ones are repaired. NOT judged: the maker's uncommitted edits of 08:54 UTC to plan.js, route.js and others, which the sources stamp of this verdict includes; in them route_check.mjs reports you and Mummy moved inside the picture at 50.80-50.87 s and your face cut at the left edge at 32-36 s, and the first would be serious at the picture gate. Sound was not judged."
 }
