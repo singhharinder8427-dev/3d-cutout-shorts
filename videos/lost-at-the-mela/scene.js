@@ -39,8 +39,8 @@ function world() {
 
   const lightOf = (T, x, z, k = 1) => { const g = gold(T), d = F.DIR(T), c = CAM(T), side = Math.max(-0.9, Math.min(0.9, (d.x * c.r[0] + d.z * c.r[2]) * 1.3)), L = lamps(T); void x; void z; return { level: lerp(lerp(0.74, 1.0, L), 1.04, g) * k, tint: g > 0.5 ? '#ffe2b4' : hex('#c4cdf6', '#ffe6c4', L), shade: g > 0.5 ? '#c98a78' : hex('#4d5ab0', '#8a78b4', L), shadeK: lerp(0.72, 0.8, g), side, cast: 1.35, rim: lerp(0.3, 0.2, g), rimTint: g > 0.5 ? '#ffd080' : '#ff9a60' }; };
 
-  /** a body that turns round is narrow for a moment: 1 -> 0.25 -> 1 over a quarter of a second */
-  const FLIPS = {}, turnK = (who, T) => { if (!FLIPS[who]) { const l = []; for (let i = 1; i < END * 30; i++) if (backAt(who, i / 30) !== backAt(who, (i - 1) / 30) && ![EV.memA, EV.memB, EV.now].some((q) => Math.abs(q - i / 30) < 0.06)) l.push(i / 30 - 1 / 60); FLIPS[who] = l; } return FLIPS[who].reduce((a, q) => Math.min(a, Math.max(0.25, Math.min(1, Math.abs(T - q) / 0.13))), 1); };
+  /** a body that turns round is a little narrower for a moment */
+  const FLIPS = {}, turnK = (who, T) => { if (!FLIPS[who]) { const l = []; for (let i = 1; i < END * 30; i++) if (backAt(who, i / 30) !== backAt(who, (i - 1) / 30) && ![EV.memA, EV.memB, EV.now].some((q) => Math.abs(q - i / 30) < 0.06)) l.push(i / 30 - 1 / 60); FLIPS[who] = l; } return FLIPS[who].reduce((a, q) => Math.min(a, Math.max(0.7, Math.min(1, 0.7 + Math.abs(T - q) * 3))), 1); };
   w.onUpdate((T) => {
     const cam = w.camera.position, m = mem(T), jv = joint(T); w.T = T; w.dof.focus = focusAt(T); vg.material.opacity = lerp(0.24, 0.5, sm(33, 40, T) * (1 - sm(45, 47, T)) + sm(50, 54, T) * (1 - sm(60, 60.7, T)));
     const fx = clamp01(1) && (m === 'cart' ? [-1.7, 0, 1.8] : m === 'gate' ? [0.8, 0, 3.4] : [lerp(CAM(T).p[0] + CAM(T).f[0] * 2.2, 0.2, 0.5), 0, CAM(T).p[2] + CAM(T).f[2] * 2.2]); F.step(T, w.camera, fx);
