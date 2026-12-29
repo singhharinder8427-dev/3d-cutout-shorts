@@ -137,16 +137,18 @@ EXTRA.over.push((c, g, m) => {
   if (n === 'baba') {
     age('rgba(60,26,14,0.65)'); if (!back) for (let i = 0; i < 2; i++) line(c, [fx - R * 0.26, CY - R * (0.44 + i * 0.09), fx, CY - R * (0.48 + i * 0.09), fx + R * 0.26, CY - R * (0.44 + i * 0.09)], 3.5, 'rgba(60,26,14,0.6)'); tache(0.62, 0.0, 0.26, 0.12); turban('#f08a1c', 'rgba(130,40,4,0.6)', 'rgba(255,232,150,0.7)', 1.38); if (!back) { c.beginPath(); c.moveTo(fx - R * 0.5, CY - R * 0.62); c.quadraticCurveTo(fx, CY - R * 0.94, fx + R * 0.5, CY - R * 0.62); stroke(c, 9, '#d6246a'); }
     if (back) line(c, [CX + 66, BT + 6, CX - 10, BT + 110, CX - 112, BB - 60], 17, '#6a3a1e'); else drum(c);
-    if (back) { c.beginPath(); c.ellipse(CX - 128, BB - 30, 40, 74, 0.1, 0, TAU); fill(c, '#7a3f1e', 7); c.beginPath(); c.ellipse(CX - 134, BB - 30, 28, 60, 0.1, 0, TAU); fill(c, '#efe0c2', 5); c.beginPath(); c.ellipse(CX + 128, BB - 34, 40, 70, -0.1, 0, TAU); fill(c, '#7a3f1e', 7); }
+    if (back) { c.beginPath(); c.ellipse(CX - 134, BT + 160, 44, 74, 0.1, 0, TAU); fill(c, '#7a3f1e', 7); c.beginPath(); c.ellipse(CX - 142, BT + 160, 30, 60, 0.1, 0, TAU); fill(c, '#efe0c2', 5); c.beginPath(); c.ellipse(CX + 134, BT + 140, 44, 70, -0.1, 0, TAU); fill(c, '#7a3f1e', 7); }
   }
   mouthHole();
 });
 /** the dhol: a fat wooden barrel across the belly, two skins, zigzag rope, tassels */
-export const DRUM = { x: 172, y: BB - 34, r: 84 };
+export const DRUM = { x: 205, y: BT + 152, r: 80 };
 function drum(c) {
+  c.save(); c.translate(CX, DRUM.y); c.rotate(-0.13); c.translate(-CX, -DRUM.y);
   const { x, y, r } = DRUM, P = () => { c.beginPath(); c.moveTo(CX - x, y - r * 0.8); c.bezierCurveTo(CX - 80, y - r * 1.24, CX + 80, y - r * 1.24, CX + x, y - r * 0.8); c.lineTo(CX + x, y + r * 0.8); c.bezierCurveTo(CX + 80, y + r * 1.24, CX - 80, y + r * 1.24, CX - x, y + r * 0.8); c.closePath(); }; P(); fill(c, '#8a4620', 8); c.save(); c.clip(); const gr = c.createLinearGradient(0, y - r * 1.1, 0, y + r * 1.1); gr.addColorStop(0, 'rgba(255,190,110,0.45)'); gr.addColorStop(0.5, 'rgba(0,0,0,0)'); gr.addColorStop(1, 'rgba(30,6,0,0.55)'); c.fillStyle = gr; c.fillRect(0, y - 130, 512, 260); c.beginPath(); for (let i = 0; i <= 12; i++) c.lineTo(CX - x + 22 + i * ((2 * x - 44) / 12), y + (i % 2 ? r * 0.96 : -r * 0.96)); stroke(c, 6, '#f4e6c4'); line(c, [CX - x, y, CX + x, y], 13, '#d6246a'); line(c, [CX - x, y, CX + x, y], 4, '#ffd23c'); c.restore();
   for (const s of [-1, 1]) { c.beginPath(); c.ellipse(CX + s * x, y, 27, r * 0.88, 0, 0, TAU); fill(c, '#f3e6cb', 8); c.beginPath(); c.ellipse(CX + s * x, y, 14, r * 0.5, 0, 0, TAU); stroke(c, 5, 'rgba(120,80,40,0.6)'); }
   for (let i = 0; i < 3; i++) { const a = CX - 40 + i * 40; line(c, [a, y + r * 0.98, a - 3, y + r * 1.42], 6, ['#d6246a', '#ffd23c', '#1f8a4c'][i]); inkEll(c, a - 3, y + r * 1.5, 10, 14, ['#d6246a', '#ffd23c', '#1f8a4c'][i], 4); }
+  c.restore();
 }
 /** Light one card by film time. card.lightNow = { level, tint, side, shade, rim, rimTint }. */
 export function cardLight(card) {

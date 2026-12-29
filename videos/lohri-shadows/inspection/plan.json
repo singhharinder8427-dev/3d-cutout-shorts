@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 1,
+ "round": 2,
  "passed": false,
- "time": "2026-12-29 08:44 UTC",
+ "time": "2026-12-29 08:51 UTC",
  "subject": "storyboard.md",
- "subject_sha": "863e1f313652fda392c68dac7b5056057c67f11680cd7b57cc475d92bd6b26ba",
- "sources": "3ad00fe6d0062d616a62c4d37ded1779173ef9f40d08452fb5f9202cdceb2380",
+ "subject_sha": "c65a5fa3790f939fe0fec334af4427450c6811057d422bc65ac94b9a423c6251",
+ "sources": "15dee40d40b6ca2240277b441dd3f4f8892c7fbca9d97fa05a5e040ff054956e",
  "items": {
   "T1": [
    "pass",
@@ -28,20 +28,20 @@
    "54-64 s runs slower than the rest by the same rough syllable count (5.5 against 6.5), with 0.23 s before the last quote; every word recognised."
   ],
   "B1": [
-   "fail",
-   "Route is one line without a cut, but at 33.0 s last year's you starts to exist at the gate while the gate is already in mid picture (from 30.5 s on): a person pops in."
+   "pass",
+   "Last year's you is switched on at 33.3 s at x -0.19, behind the crowd's edge and outside the picture, and walks in at 33.7; Dadi starts at x 1.16 and enters about 34.2. The gate people go at 42.35 outside the picture. My own arithmetic agrees with route_check.mjs. One line, no cut."
   ],
   "B2": [
    "pass",
    "Fire at x 0.50, y 0.57 in frame 0, til bursts at 0.42, ring moving, lens sinking all four seconds; the throwing arm itself is at the right edge (small fault listed)."
   ],
   "B3": [
-   "fail",
-   "Line 8 (28.9-32.2 s): the mouths that shut one by one are out of the picture when they shut, and the ten faces are not all in it. Other lines have an action, a result and a word."
+   "pass",
+   "28.9-30.3 s: the lens now finds Mini (x 0.41), Mummy (0.71), Fufa (0.92) and the others inside the picture as each voice stops, from 29.5 on 'करके सब चुप'. Dada (0.04), Dadi (0.09) and Guddi (0.06) are half cut at that moment: small."
   ],
   "B4": [
-   "fail",
-   "Beat 8, 30.6-32.2 s: the ten 'turn their heads', but no feeling is named for any of the faces, the film's biggest group picture. Beat 1 gives Chachi, Mummy and Dada nothing of their own."
+   "pass",
+   "Beat 8 names a feeling for each of the ten faces and acts.js has them; in beat 1 Mummy, Chachi and Dada still only sing and clap, at the picture's edges."
   ],
   "B5": [
    "pass",
@@ -68,12 +68,12 @@
    "I ran route_check.mjs: 39.0 m, 4.4 m/s, 181 deg/s, no wall, fire or person hit. It prints 6 problems and 3 tilt turns where the storyboard says four and 1, and it does not test who can be seen popping."
   ],
   "B12": [
-   "fail",
-   "Your shadow leaves the wall in view at 49.35 s; the note is on the rangoli in the last rise and not in frame 0; Dadi's notes have no place before 34.3 s; the note is held in the hand on the wrong side."
+   "pass",
+   "Your shadow goes at 49.75 when its place is at x 1.5, well outside; the note slides to the cane sheaf at 62.2-63.4 far outside the picture and is not in the rise or frame 0; Dadi's notes are in her fist from her first frame."
   ],
   "B11": [
-   "fail",
-   "28.9-29.7 s 'एक-एक करके' shows wall and nobody; 'दसों लोग' at 30.6-32.2 s shows seven at most. The last ten seconds match the words."
+   "pass",
+   "30.9-32.2 s: all ten heads are ahead of the lens and at or inside the edges (Chacha x 0.05, Bua 0.92), your own head below them at y 0.69. Papa is half covered by Chachi: small."
   ],
   "HI-T1": [
    "pass",
@@ -101,93 +101,58 @@
   ],
   "HI-B6": [
    "fail",
-   "The sentence is plain and his figure is whole and large at 46.7-49.2 s (head x 0.54-0.62, turban top y 0.15). But the hand that must meet his is planned on the other side of your body, and your shadow then vanishes in view."
+   "46.3-48.6 s: your arm is now on the open side, but your shadow's hand lands in the middle of his chest shadow (x 0.64 to 0.56, his chest 0.54-0.70 to 0.45-0.62) and the two head shadows overlap. Dark on dark: the hand that takes your hand cannot be seen."
   ],
   "HI-B7": [
-   "fail",
-   "Cast table leaves Chachi, Bua and Fufa uncompared: Fufa's brown knitted monkey cap is Chhotu's cap (Seven Children, Six Chairs) and Aman's cap and muffler (Manali)."
+   "pass",
+   "Chachi, Bua and Fufa are now compared; Fufa wears a green striped muffler tied over the head, you a turquoise quilted jacket. I looked at every figure on out/cast.png: Punjabi clothes, ten different heads."
   ]
  },
  "faults": [
   {
-   "id": "B1",
-   "at": 33.0,
-   "what": "Last year's you pops into the picture. The storyboard says the gate wall is not in the picture before 32.9 s; by the real camera curve it is there from 30.5 s, near the middle (gate centre x 0.41-0.47, y 0.39). The figure who begins at 33.0 would appear at x 0.39, y 0.44, in clear view between Mini and Mummy. He needs a hidden arrival, for example behind a person or thick smoke, or a gate that opens from outside.",
+   "id": "HI-B6",
+   "at": 46.7,
+   "what": "The clasp is not in 'the free wall between the two heads', because there is no free wall. The note hand is 13.5 degrees round from you and he stands 12.5 degrees round, so the fire throws your shadow's hand on his own breast: x 0.64 at 46.7, 0.56 at 48.3, while his chest shadow covers 0.54-0.70 and 0.45-0.62 at that height (y 0.44). The two head shadows also run into each other (at 46.7 yours ends at 0.51, his begins at 0.42; at 48.3 0.42 and 0.32). Both are the same plum brown, so the held key picture is one dark lump and nobody sees a hand closing on a hand. Move him further round (or the lens and wall so the gap opens), let your hand end clearly short of his body, and have his arm come out into bare wall; then test in route_check.mjs that both hands lie outside both bodies and heads for 46.7-49.1.",
    "weight": "serious"
   },
   {
-   "id": "B3",
-   "at": 28.9,
-   "what": "The scare 'one by one all fall silent' is not seen. The storyboard shuts the girls' mouths at 28.9, Mummy 29.2, Fufa 29.6, Papa and Chachi 30.1. The camera has no face at all until 29.8; Mummy enters at 30.4, Fufa 30.6, Chachi 31.0, Papa 31.4. Without sound this line shows a wall, then people already silent.",
-   "weight": "serious"
+   "id": "B12",
+   "at": 36.9,
+   "what": "The props table still sends last year's notes 'into your sweater pocket'; you wear a quilted jacket now.",
+   "weight": "small"
   },
   {
    "id": "B11",
-   "at": 31.3,
-   "what": "'दसों लोग तुम्हें देखने लगते हैं' does not show ten faces. At 31.4-32.2 s Dadi and Chacha are outside the left edge (x -0.03 to -0.11), Bua is outside the right (1.01-1.08), Papa and Dada are cut by the edges. Five are whole. The storyboard promises all ten, and Dadi, Bua and Chacha are the ones the viewer knows.",
-   "weight": "serious"
-  },
-  {
-   "id": "B12",
-   "at": 49.35,
-   "what": "Your shadow is switched off in full view. The storyboard says the picture has turned away at 49.35; in the curve your head is at x 0.54 and your shadow's place at 0.47, his at 0.74, and your place on the wall stays in the picture until about 50.1. It pops in one frame, and gives the twist away seven seconds early. He must be seen leading it out, or it must go after you are out of frame.",
-   "weight": "serious"
-  },
-  {
-   "id": "HI-B6",
-   "at": 46.7,
-   "what": "The key picture's hands do not work as written. You face the lens, his shadow is on the right of the picture (x 0.54-0.62), yours at 0.21-0.32. The props table puts the note in your RIGHT hand, which is on the left of the picture, 'behind you', where your own body hides it, yet it lands to the left of your feet. Say which arm reaches out to which side so that note, both shadow hands and the gap between them are open to the lens.",
-   "weight": "serious"
-  },
-  {
-   "id": "B12",
-   "at": 64.6,
-   "what": "The note lies on the rangoli 'until the last rise', but in the rise it is in the picture (x 0.9-1.0, y 0.63-0.76 at 64.6-65.15) and frame 0 has none: it vanishes at the loop. Dadi's two notes also have no place before 34.3.",
+   "at": 31.0,
+   "what": "Chachi stands in front of Papa and covers about half of his face, the mouth included, for the whole look (30.6-32.2). The storyboard says the opposite, that she hides half behind him. Move one of them sideways.",
    "weight": "small"
   },
   {
    "id": "B3",
+   "at": 30.1,
+   "what": "Dada (x 0.04), Dadi (0.09) and Guddi (0.06) are cut by the left edge at the moment their mouths shut, and five voices stop within 0.3 s; only the first few read as 'one by one'.",
+   "weight": "small"
+  },
+  {
+   "at": 27.4,
+   "what": "The lens now has room for his turban, but the wall does not: measured from the drawing on cast.png, the fan's top would fall at 3.4-3.7 m on a 3 m wall, its base at 2.9-3.1 m. At the speaker most or all of the fan is missing. The same happens in the 'before' picture (top 3.3 m at 7.0 s, 3.8 m at 8.3 s) and at your ear (3.8 m at 61.0 s). It is the mark he is known by.",
+   "weight": "small"
+  },
+  {
+   "at": 33.4,
+   "what": "Beat 9 has the sides swapped: by the camera, last year's you comes in from the LEFT edge (x 0.00 at 33.7) and stops at x 0.2, Dadi comes from the RIGHT (x 0.95 at 34.3).",
+   "weight": "small"
+  },
+  {
    "at": 48.4,
-   "what": "The note lands at y 0.90-0.99, x 0.31-0.36: the bottom edge, under the caption and the phone's own buttons. 'The note is on the ground' will hardly be seen.",
+   "what": "The fallen note is better placed (x 0.66, y 0.75) but still in the caption band (0.64-0.77); a word can sit against it.",
    "weight": "small"
   },
   {
-   "id": "B4",
-   "at": 30.6,
-   "what": "No feeling is named for the ten faces that turn to you; ten blank faces would be weak. Give each one (fear, pity, blame) and a cause.",
-   "weight": "small"
-  },
-  {
-   "id": "HI-B7",
-   "at": 0,
-   "what": "Fufa's brown knitted monkey cap repeats Chhotu and Aman, and the table has '-' for Chachi, Bua and Fufa. Your sleeveless sweater over white with pyjamas is also close to the student in Grandmother's Plate (olive half-sweater, white shirt, pyjama) and is not compared.",
-   "weight": "small"
-  },
-  {
-   "at": 26.3,
-   "what": "At the speaker his fan turban, the mark he is known by, is above the picture (y -0.14 to -0.24) and he has slid out by 27.6; only chest and drum are seen.",
-   "weight": "small"
-  },
-  {
-   "at": 0,
-   "what": "Dada, whose throw is frame 0's action, stands at x 0.97 and is half cut by the right edge, gone by 1.5 s.",
-   "weight": "small"
-  },
-  {
-   "at": 52.3,
-   "what": "The count of shadows 'to the right' is a whip past the wall in about 0.5 s (52.0-52.6): nobody can count, and you without a shadow flash by at 52.2-52.3. The storyboard's own check 'no picture before 54.2 shows you without your shadow' does not hold here or at 53.5.",
-   "weight": "small"
-  },
-  {
-   "at": 7.0,
-   "what": "In the 'before' picture your own shadow is at the right edge (x 1.0) and Bua's is outside: only his is whole, so nothing beside it shows the normal pair of person and shadow. The speaker also stands on the wall under his drum at 7.5-8.5, and could pass for the thing that throws it.",
-   "weight": "small"
-  },
-  {
-   "at": 65.2,
-   "what": "The paper-test paragraph reports 1 tilt turn and four small edge touches; the tool prints 3 and six, Dada 7 % outside.",
+   "at": 53.7,
+   "what": "The bare wall behind you is in the picture from about 53.6 (x 0.4-0.7), not from 54.2 as the storyboard's own check says; the twist shows during 'चैन'.",
    "weight": "small"
   }
  ],
- "summary": "The idea, the ladder and the giant fan-turban shadow are clear, and the voice take is good by recognition and numbers (I cannot hear it). Sent back because the real camera curve contradicts the storyboard at 28.9-33 s and 46.7-50 s: silences and ten faces are out of the picture, last year's you and your own shadow pop in view, and the hand with the note is on the wrong side."
+ "summary": "Six of the seven checks sent back are repaired: nobody and no shadow pops in view any more, the silences and all ten faces are in the picture, and the new clothes are compared. The key picture is still not right: in the numbers your shadow's hand falls on his own chest and the two shadows merge, so the hand that takes yours cannot be seen. Judged from the storyboard, the camera curve and the cast sheet; no picture of the scene exists yet."
 }

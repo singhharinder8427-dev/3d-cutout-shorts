@@ -4,7 +4,7 @@ export const W = (i) => WORDS[i].start, WE = (i) => WORDS[i].end;
 export const END = 65.2, D2R = Math.PI / 180;
 export const clamp01 = (u) => Math.min(1, Math.max(0, u)), lerp = (a, b, u) => a + (b - a) * u, sm = (a, b, x) => { const u = clamp01((x - a) / (b - a)); return u * u * (3 - 2 * u); };
 export const track = (keys) => (T) => { if (T <= keys[0][0]) return keys[0][1]; for (let i = 1; i < keys.length; i++) if (T < keys[i][0]) return lerp(keys[i - 1][1], keys[i][1], sm(keys[i - 1][0], keys[i][0], T)); return keys[keys.length - 1][1]; };
-export const R = 1.9, WALL = 4.4, WALLH = 3.0, FIREY = 0.75;       // the ring, the courtyard's half width, its walls, the height the firelight comes from
+export const R = 1.9, WALL = 4.4, WALLH = 3.4, FIREY = 0.55;       // the ring, the courtyard's half width, its walls, the height the firelight comes from
 export const SIZE = { you: 0.8, dadi: 0.7, dada: 0.86, papa: 0.84, mummy: 0.78, chacha: 0.84, chachi: 0.77, bua: 0.79, fufa: 0.82, guddi: 0.58, mini: 0.47, baba: 0.92 };
 export const EV = {
   throw0: 0.42,                                          // Dada's handful of til and rewri lands in the flames
@@ -21,9 +21,9 @@ export const ringK = [S1.k, S2.k];
 // ================================================================ places in the ring, in degrees from you (+ = to your left hand on the screen, the way the ring goes)
 const SLOT = { you: 0, bua: 56, papa: 81, chachi: 104, fufa: 126, mummy: 148, dadi: -30, chacha: -56, dada: -80, guddi: -106, mini: -129 };
 export const NAMES = Object.keys(SLOT);
-const CROWD = { bua: [-1.86, 1.86], papa: [-1.34, 2.0], fufa: [-0.68, 1.95], chachi: [-1.0, 1.32], mini: [-0.3, 1.2], guddi: [0.32, 1.22], mummy: [0.68, 1.95], dadi: [1.0, 1.3], dada: [1.34, 2.0], chacha: [1.88, 1.86] };      // everyone together on the far side of the fire, turned to you: two rows, the short ones in front
+const CROWD = { bua: [-1.86, 1.86], papa: [-1.34, 2.0], fufa: [-0.68, 1.95], chachi: [-0.84, 1.32], mini: [-0.3, 1.2], guddi: [0.32, 1.22], mummy: [0.68, 1.95], dadi: [0.95, 1.3], dada: [1.34, 2.0], chacha: [1.88, 1.86] };      // everyone together on the far side of the fire, turned to you: two rows, the short ones in front
 const gather = (T, i) => sm(28.75 + 0.05 * i, 30.35 + 0.07 * i, T) * (T < 35.6 ? 1 : 0);      // they are back in the ring while the lens is at the gate
-export function off(who, T) { let a = SLOT[who]; if (who === 'bua') a -= 23 * sm(17.7, 18.75, T) * (1 - sm(22.2, 23.6, T)); if (who === 'dadi') a += 9 * sm(22.0, 22.7, T) * (1 - sm(25.0, 26.0, T)); return a; }
+export function off(who, T) { let a = SLOT[who]; if (who === 'bua') a -= 23 * sm(17.7, 18.75, T) * (1 - sm(22.2, 23.6, T)); if (who === 'dadi') a += 9 * sm(22.0, 22.7, T) * (1 - sm(25.0, 26.0, T)); const wide = sm(36, 37, T) * (1 - sm(50.2, 52.4, T)); if (who === 'dadi') a -= 21 * wide; if (who === 'chacha') a -= 16 * wide; if (who === 'dada') a -= 10 * wide; return a; }      // they draw away from you at the gate's end
 /** a place in the world: angle 0 = towards +z, 90 = +x; the ring's own frame turns with ring(T), you are at 180 in it */
 export const polar = (deg, r) => [r * Math.sin(deg * D2R), r * Math.cos(deg * D2R)];
 export function radius(who, T) { if (who === 'you') return R + 0.42 * sm(EV.run - 0.1, EV.run + 0.75, T) * (1 - sm(EV.grab + 0.25, EV.grab + 1.1, T)); if (who === 'mini' || who === 'guddi') return R - 0.06; return R; }
@@ -31,9 +31,9 @@ export function place(who, T) { let [x, z] = polar(180 + ring(T) + off(who, T), 
 /** a point of the ring's turning frame (u right, v towards the lens) in the world */
 export const turn = (T, u, v) => { const a = ring(T) * D2R, c = Math.cos(a), s = Math.sin(a); return [u * c + v * s, -u * s + v * c]; };
 // ================================================================ the twelfth shadow: where its missing owner would stand (degrees from you, radius), how far it leans, what its hands do
-const far = [[0, 30], [11.7, 30], [13.15, -47], [15.95, -47], [17.35, 47.5], [18.0, 47.5], [18.75, 23.5], [21.6, 23.5], [24.7, 60], [25.2, 175], [26.2, 236], [28.75, 236], [29.2, 260], [30.6, 330], [31.5, 372], [42.0, 390], [43.2, 390], [44.55, 347.5], [47.9, 347.5], [63.7, 350.5], [64.75, 390]];
+const far = [[0, 30], [11.7, 30], [13.15, -39], [15.95, -39], [17.35, 38], [18.0, 38], [18.75, 17], [21.6, 17], [24.7, 60], [25.2, 175], [26.2, 236], [28.75, 236], [29.2, 260], [30.6, 330], [31.5, 372], [42.0, 390], [43.2, 390], [44.55, 347.5], [45.2, 347.5], [46.25, 329], [49.6, 329], [50.8, 350.5], [63.7, 350.5], [64.75, 390]];
 export const ghostOff = track(far);
-export const ghostR = track([[0, R], [11.7, R], [13.15, 2.12], [30, 2.12], [42, 2.0], [44.55, 2.06], [50.9, 1.98], [63.7, 1.98], [64.75, R]]);
+export const ghostR = track([[0, R], [11.7, R], [13.15, 2.12], [30, 2.12], [42, 2.0], [44.55, 2.06], [46.25, 1.92], [49.6, 1.92], [50.9, 1.98], [63.7, 1.98], [64.75, R]]);
 /** the speaker on its stool by the wall (world), and the socket its wire goes to */
 export const SPK = [-3.95, 1.12, 3.3], SOCK = [-4.36, 1.62, 2.95];
 /** your own shadow: on you until he takes it, led away along the wall, back beside you as "next year" begins */
@@ -42,4 +42,4 @@ export const mine = (T) => ({ on: T < EV.gone || T > 63.7, pull: sm(EV.seize + 0
 export const memory = (T) => sm(32.9, 34.0, T) * (1 - sm(41.75, 42.6, T));
 export const gateAt = (T) => sm(EV.open, EV.open + 0.85, T) * (1 - sm(EV.shut, EV.shut + 0.6, T));
 /** when each voice stops: every one of them in the picture */
-export const MUTE = { chacha: EV.chachaStop, bua: EV.buaStop, mini: 29.5, mummy: 29.62, guddi: 29.78, fufa: 29.98, dadi: 30.1, papa: 30.16, chachi: 30.22, dada: 30.28 };
+export const MUTE = { chacha: EV.chachaStop, bua: EV.buaStop, mini: 29.35, mummy: 29.7, guddi: 29.95, fufa: 30.12, dadi: 30.26, papa: 30.4, chachi: 30.52, dada: 30.65 };

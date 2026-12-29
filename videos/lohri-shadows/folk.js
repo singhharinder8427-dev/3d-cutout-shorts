@@ -4,7 +4,7 @@ import { cardTextures, Card, CARD_H, GEO, PX_M } from 'cutout';
 import { M, noRay, SD, V } from './base.js';
 import { cardLight, LEG, LOOK } from './cast.js';
 import { hand, legs, pose } from './limbs.js';
-import { Shade } from './shadow.js';
+import { blob, Shade } from './shadow.js';
 export const HIPY = (CARD_H - GEO.BODY_BOT) * PX_M, HEADY = (CARD_H - GEO.CY) * PX_M, HEADR = GEO.R * PX_M;
 /** Every face is three large pictures the kit keeps for good: only the newest 72 stay, an older one is emptied and painted again (under a new key) when it comes back. */
 let CLOCK = 0; const FACES = new Map(), KEEP = 72;
@@ -39,7 +39,7 @@ export class Person {
   throw(o = {}) {
     const st = this.card.group.position, L = o.L || V(0, 0.75, 0), rd = V(st.x - L.x, 0, st.z - L.z).normalize(); let t = V(rd.z, 0, -rd.x); if (t.dot(this.right) < 0) t.negate(); const at = { x: st.x + t.x * (o.shift || 0), z: st.z + t.z * (o.shift || 0) }, s = this.s;
     const put = (p) => { const d = p.clone().sub(st), x = d.dot(this.right); return V(at.x + t.x * x, Math.max(0.002, p.y), at.z + t.z * x); }, S = [];
-    for (const h of this.hands) { const u = h.userData; S.push({ pts: u.pts.map(put), w: 0.017 * s }, { pts: [put(u.at), put(u.at.clone().add(V(0, 0.012, 0)))], w: 0.034 * s }); } for (const l of this.legs.userData.pts) S.push({ pts: l.map(put), w: 0.03 * s }); for (const e of o.strips || []) S.push({ pts: e.pts.map((p) => (e.raw ? p : put(p))), w: e.w });
-    this.shade.set({ at, right: t, s, tex: this.face.tex.map, lean: this.card.motion.lean, y0: st.y, strips: S, L, room: o.room, k: o.k ?? 0.8, bend: o.bend });
+    for (const h of this.hands) { const u = h.userData; S.push({ pts: u.pts.map(put), w: 0.017 * s }, blob(put(u.at), 0.034 * s)); } for (const l of this.legs.userData.pts) S.push({ pts: l.map(put), w: 0.03 * s }); for (const e of o.strips || []) S.push({ pts: e.pts.map((p) => (e.raw ? p : put(p))), w: e.w });
+    this.shade.set({ at, right: t, s, tex: this.face.tex.map, lean: this.card.motion.lean, y0: st.y, strips: S, L, room: o.room, k: o.k ?? 0.86, bend: o.bend });
   }
 }
