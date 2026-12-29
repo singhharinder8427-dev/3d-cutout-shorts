@@ -1,0 +1,11 @@
+# Approvals: Tuition Ma'am Checked Tomorrow's Homework
+- 29 Dec 2026: the user picked this topic in the parent chat of batch `hindi-2` ("Start all five"). Hindi, Small Tales, horror. Only the hook is picked; the twist is ours. The voice take will be the approval of the script.
+- The user's standing words for a batch (27 Dec 2026): "under 70 seconds", "A full horror story in one go without pauses", "this connection should be felt simply", "Don't reuse the same old characters. Use Indian attires, Indian culture".
+
+## Rules used on purpose
+- Length limit 70 s (rule H4 and this batch): `node tools/script-check.mjs videos/tomorrows-homework --max 70`.
+- 16 lines instead of 10 to 14: several are very short.
+- The last line is a whole sentence and does not stop in the middle: "Ma'am is checking a new child's copy" leads into line 1, "Ma'am has already checked tomorrow's page". The checker's loop warning looks only for a comma.
+
+## The one scary connection (rule H6)
+The same three pairs of cobwebbed shoes: first at Ma'am's door, then at yours. Then a fourth pair, your own.
