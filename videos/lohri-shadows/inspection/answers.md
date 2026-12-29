@@ -13,3 +13,17 @@
 - 37.27 last year's notes "change size": they slide into the jacket pocket.
 - 39.80 drum stick "jumps": he takes the second stick back into his right hand as he turns to leave.
 - Stuck test (stuck.mjs, every 0.35 s, whole film): nobody cuts through anything. "Baba covered by the gate" at 33.3-34.0 and 41.4-41.7 is the shut gate in front of him, as meant.
+
+## Picture, round 1: all twelve repaired
+1. The shriek (59.2-60.1): new mouth for its open sounds, narrow above, corners pulled down, no tongue, no smile; the round sounds are a tall dark oval.
+2. Mini's leg (29.3) and every other leg: a leg can no longer grow, the foot comes along.
+3. Dadi's trailing foot (36.8): goes with her out of the picture.
+4. Gate (from 40.9): you step out to the leaf, the hand is on it when it starts to move, and you walk back with it.
+5. Hair on end, sweat, pale face at the end: go in two steps while the lens rises (64.0, 64.2).
+6. Your shadow at 63.7: fades in over half a second behind him.
+7. Baba's blessing: the open hand is raised beside his head, not across his face.
+8. Baba's empty palm (37.8-39.2): held out beside the drum against the bare wall, then closed.
+9. His finger (61.6-63.6): a round fist with one short finger, no stick in that hand.
+10. The money goes into the inside of the jacket, above the caption.
+11. The grin and the eyes sit higher, clear of your hair.
+12. The blot at 11.3: a hand before the face is no longer drawn a second time in the shadow.

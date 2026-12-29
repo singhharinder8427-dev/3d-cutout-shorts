@@ -9,7 +9,7 @@ export const SIZE = { you: 0.8, dadi: 0.7, dada: 0.86, papa: 0.84, mummy: 0.78, 
 export const EV = {
   throw0: 0.42,                                          // Dada's handful of til and rewri lands in the flames
   chachaStop: W(48), buaStop: W(58), tell: W(65), run: W(76), grab: W(81), speaker: W(92), wire: W(99) , all: W(104), stare: W(109),
-  open: 33.95, money: W(128), pocket: W(133), pat: W(135) + 0.1, bye: W(144) + 0.1, shut: 41.1,
+  open: 33.95, money: W(128), pocket: W(133), pat: W(135) + 0.1, bye: W(144) + 0.1, shut: 40.9,
   hush: W(153) + 0.12, behind: W(160), note: W(165), drop: W(173), land: W(173) + 0.62, seize: W(175), sing: W(179), gone: 49.75,
   sigh: W(190), again: W(193), look: W(196), wave: W(200), shout: W(203), lean: W(209), laugh: W(212), next: W(215), done: WE(219),
 };
@@ -38,9 +38,9 @@ export const ghostR = track([[0, R], [11.7, R], [13.15, 2.12], [30, 2.12], [42, 
 /** the speaker on three bricks by the wall (world), and the socket its wire goes to */
 export const SPK = [-3.95, 0.5, 3.3], SOCK = [-4.36, 1.22, 2.92];
 /** your own shadow: on you until he takes it, led away along the wall, back beside you as "next year" begins */
-export const mine = (T) => ({ on: T < EV.gone || T > 63.7, pull: sm(EV.seize + 0.3, EV.gone, T) * (T < 60 ? 1 : 0) });
+export const mine = (T) => ({ on: T < EV.gone || T > 63.7, fade: T > 60 ? sm(63.72, 64.2, T) : 1, pull: sm(EV.seize + 0.3, EV.gone, T) * (T < 60 ? 1 : 0) });
 // ================================================================ light: last year at the gate (dusk, bulbs) while the lens is there
 export const memory = (T) => sm(32.9, 34.0, T) * (1 - sm(41.75, 42.6, T));
-export const gateAt = (T) => sm(EV.open, EV.open + 0.85, T) * (1 - sm(EV.shut, EV.shut + 0.6, T));
+export const gateAt = (T) => sm(EV.open, EV.open + 0.85, T) * (1 - sm(EV.shut, EV.shut + 0.7, T));
 /** when each voice stops: every one of them in the picture */
 export const MUTE = { chacha: EV.chachaStop, bua: EV.buaStop, mini: 29.35, mummy: 29.7, guddi: 29.95, fufa: 30.12, dadi: 30.26, papa: 30.4, chachi: 30.52, dada: 30.65 };
