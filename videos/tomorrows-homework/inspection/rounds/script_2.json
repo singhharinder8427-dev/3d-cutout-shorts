@@ -1,0 +1,105 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-29 07:57 UTC",
+ "subject": "script.txt",
+ "subject_sha": "dda08c9f663a4b6ad19febc6e68119c7935729575fc279d3a732e9c6f1b67b10",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Nothing is told as true: no real teacher, town, school or case in any of the 16 lines; sources.md says so. There are no sources to open. 1992 is only a date on an invented copy."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check with --max 70: 12 pass, 2 warn, 0 fail. Warnings: 'you' words, and the loop (last line has no comma; judged under S7)."
+  ],
+  "S3": [
+   "pass",
+   "Line 15 (about 60 s) now names a copy with the red line written in it; logic row 15 draws four bent heads over four open copies. The new line 17 is Ma'am, red pen, new copy. Lines 16 and 17 are one picture each."
+  ],
+  "S4": [
+   "pass",
+   "Read v2 line by line. Line 15 now says 'whoever gets this written in the copy', which follows from line 13 ('it is written in here') and no longer blames a day off he never took. Line 7's 'to prove Ma'am wrong' follows from the cross and line 6."
+  ],
+  "S5": [
+   "fail",
+   "Unchanged: line 14 (the others' mark is now on you) is the turn of Last Boat line 15, and line 17 (it starts again with someone new) is the ending of Last Boat and The House Is Full. Tuition, red ink, copy and mats are in no other script."
+  ],
+  "S6": [
+   "pass",
+   "Nobody named, nobody dies; the three children only write (line 11) and nobody is touched or hurt."
+  ],
+  "S7": [
+   "pass",
+   "Judged again because the ending is new: line 17, Ma'am writing in red in a new copy, runs into line 1, the page she has checked. The tool's loop warning is only about the full stop. No subscribe line."
+  ],
+  "HI-S1": [
+   "pass",
+   "All Devanagari, everyday words; ट्यूशन, मैम, कॉपी, चेक, क्रॉस, प्रेस are what people say. No bookish word found."
+  ],
+  "HI-S2": [
+   "pass",
+   "Said the changed lines aloud: line 11 'एक ने तारीख डाली है, उन्नीस सौ बानवे की' is how people talk; lines 7, 13, 15 and 17 are plain speech too."
+  ],
+  "HI-S3": [
+   "pass",
+   "'Tuition Ma'am Checked Tomorrow's Homework': English, 5 words, one picture, does not give the shoes or the fourth mat away. No units used."
+  ],
+  "HI-S4": [
+   "pass",
+   "No line claims it happened and there is no 'made up' note."
+  ],
+  "HI-S5": [
+   "pass",
+   "17 rows for 17 lines. Line 7 says aloud why he goes back: to prove Ma'am wrong. Row 6 says why he tells nobody, row 11 puts the children in the back room on the 12th, row 13 has the copy in his hand since line 7."
+  ],
+  "HI-S6": [
+   "pass",
+   "Clue is line 4, the three cobwebbed pairs; line 5 gives an ordinary reason, line 7 has them missing, line 9 pays off. It does not reveal the fourth pair and would not send anyone running."
+  ],
+  "HI-S7": [
+   "pass",
+   "तुम्हारी is in line 1 and the wrong thing (tomorrow's page checked today) too; the cross in line 3 ends at about 13 s; twist line 14 at 79%. No YOU label planned in the script."
+  ],
+  "HI-S8": [
+   "pass",
+   "No death at all. Line 16 has the mother waiting, not grieving; no gore."
+  ],
+  "HI-S9": [
+   "pass",
+   "The checker estimates 65 s at 5.4 syllables a second, at the top of the 55-65 s aim and slightly over 340 syllables; batch 1 scripts of like size came out at 56 to 63 s. Whole story, no part 2, last line is a whole thought."
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series part."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S5",
+   "at": 57,
+   "what": "Line 14 still repeats the turn of Last Boat, and line 17 the new-victim ending of Last Boat and The House Is Full. The objects differ, so it is not the same story: let the picture lean on the fourth pair and the red ink.",
+   "weight": "small"
+  },
+  {
+   "id": "S4",
+   "at": 60,
+   "what": "Line 15: 'ये' points back to 'कल तुम नहीं आए', last read out in line 2, with the shoes of line 14 in between. The picture must show that red sentence large in the copies.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S5",
+   "at": 11,
+   "what": "logic.md now says day pupils 'only ever see their shoes', so the three webbed pairs stand there every day; it does not say why he wonders about them only today. One sentence in logic.md is enough (for example, usually lost among the other children's shoes).",
+   "weight": "small"
+  },
+  {
+   "at": 65,
+   "what": "Line 17 says 'नई कॉपी', no longer 'a new child's copy': it can sound like Ma'am's own new notebook. The picture must show another child's name on it, or a new child.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check of script v2, from the text only: both serious faults are gone, he now has a spoken reason to go back and line 15 no longer blames a day off he never took. What is left is small: a turn and an ending shared with earlier films, and three things for the pictures or logic.md to make clear."
+}

@@ -13,3 +13,4 @@ The same three pairs of cobwebbed shoes: first at Ma'am's door, then at yours. T
 ## Script gate
 - v1 sent back (no reason to go back after the cross; line 15 blamed a child who took a day off). v2: he goes to prove Ma'am wrong; whoever gets the line is never let out; the three children sit in the back room; he carries the copy himself.
 - For the storyboard: 12 on the calendar and 13 on the page very large in one picture.
+- v2 passed in round 2 (29 Dec 2026). Small points kept for the storyboard: lean on the fourth pair and the red ink (lines 14, 17); show "कल तुम नहीं आए" large again in the four copies (line 15); another child's name on the new copy (line 17).

@@ -4,9 +4,14 @@
    "2026-12-29 07:54 UTC",
    "script",
    "script v1 written, to the gate"
+  ],
+  [
+   "2026-12-29 07:57 UTC",
+   "waiting_voice",
+   "script v2 passed the script gate, about 65 s"
   ]
  ],
- "stage": "script",
- "note": "script v1 written, to the gate",
- "time": "2026-12-29 07:54 UTC"
+ "stage": "waiting_voice",
+ "note": "script v2 passed the script gate, about 65 s",
+ "time": "2026-12-29 07:57 UTC"
 }

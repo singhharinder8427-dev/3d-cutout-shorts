@@ -1,10 +1,10 @@
 {
  "gate": "script",
- "round": 1,
- "passed": false,
- "time": "2026-12-29 07:55 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-29 07:57 UTC",
  "subject": "script.txt",
- "subject_sha": "40c8acc063d1fbf8ff64bac0416d2f72e5cbd6d06cdc0f0a1128fe8425cdcd8e",
+ "subject_sha": "dda08c9f663a4b6ad19febc6e68119c7935729575fc279d3a732e9c6f1b67b10",
  "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
  "items": {
   "S1": [
@@ -16,16 +16,16 @@
    "Ran script-check with --max 70: 12 pass, 2 warn, 0 fail. Warnings: 'you' words, and the loop (last line has no comma; judged under S7)."
   ],
   "S3": [
-   "fail",
-   "Line 15 (about 59-62 s) is a saying about days off; nothing in it can be drawn. logic.md puts 'four children writing' under it, but the words do not name that. The other 15 lines each give a picture."
+   "pass",
+   "Line 15 (about 60 s) now names a copy with the red line written in it; logic row 15 draws four bent heads over four open copies. The new line 17 is Ma'am, red pen, new copy. Lines 16 and 17 are one picture each."
   ],
   "S4": [
-   "fail",
-   "Lines 1 to 14 follow and everyone is brought in before speaking (Ma'am line 1, presswala line 8, mother line 10, children line 11). Line 15 breaks it: 'whoever took one day off' comes two lines after 'मैं तो आया था!'. You took no day off."
+   "pass",
+   "Read v2 line by line. Line 15 now says 'whoever gets this written in the copy', which follows from line 13 ('it is written in here') and no longer blames a day off he never took. Line 7's 'to prove Ma'am wrong' follows from the cross and line 6."
   ],
   "S5": [
    "fail",
-   "The red ink, tuition, copy and shoes are new. But line 14 (the others' mark is now on you: webs on your shoes too) is the turn of Last Boat line 15 (your feet are wet too), and the ending on a new child is the ending of Last Boat and The House Is Full."
+   "Unchanged: line 14 (the others' mark is now on you) is the turn of Last Boat line 15, and line 17 (it starts again with someone new) is the ending of Last Boat and The House Is Full. Tuition, red ink, copy and mats are in no other script."
   ],
   "S6": [
    "pass",
@@ -33,15 +33,15 @@
   ],
   "S7": [
    "pass",
-   "Line 16 ends on Ma'am checking a new child's copy; line 1 is Ma'am having checked tomorrow's page in your copy. It reads round. No subscribe line."
+   "Judged again because the ending is new: line 17, Ma'am writing in red in a new copy, runs into line 1, the page she has checked. The tool's loop warning is only about the full stop. No subscribe line."
   ],
   "HI-S1": [
    "pass",
    "All Devanagari, everyday words; ट्यूशन, मैम, कॉपी, चेक, क्रॉस, प्रेस are what people say. No bookish word found."
   ],
   "HI-S2": [
-   "fail",
-   "Said every line aloud. Line 11 stumbles: 'एक की कॉपी पर साल है, उन्नीस सौ बानवे' is written, not spoken. The rest sounds like talk."
+   "pass",
+   "Said the changed lines aloud: line 11 'एक ने तारीख डाली है, उन्नीस सौ बानवे की' is how people talk; lines 7, 13, 15 and 17 are plain speech too."
   ],
   "HI-S3": [
    "pass",
@@ -52,8 +52,8 @@
    "No line claims it happened and there is no 'made up' note."
   ],
   "HI-S5": [
-   "fail",
-   "Every line has a row, but line 3 has no belief that lets him go on: a cross draws itself, row 3 calls it real fright, row 6 calls it 'only a remark in a copy'. Also open: where the three children sat during class on the 12th, and how Ma'am holds your copy in line 13."
+   "pass",
+   "17 rows for 17 lines. Line 7 says aloud why he goes back: to prove Ma'am wrong. Row 6 says why he tells nobody, row 11 puts the children in the back room on the 12th, row 13 has the copy in his hand since line 7."
   ],
   "HI-S6": [
    "pass",
@@ -78,57 +78,28 @@
  },
  "faults": [
   {
-   "id": "HI-S5",
-   "at": 11,
-   "what": "Line 3 to 7: a red cross draws itself in front of him and he never explains it, tells nobody and goes back alone the next day. Line 5 explains only the shoes. logic.md contradicts itself (row 3 'real fright', row 6 'only a remark in a copy'). The user found holes of this kind in Closet guest. He needs a belief about the cross, or a spoken reason for going (for example, to prove the line wrong).",
-   "weight": "serious"
+   "id": "S5",
+   "at": 57,
+   "what": "Line 14 still repeats the turn of Last Boat, and line 17 the new-victim ending of Last Boat and The House Is Full. The objects differ, so it is not the same story: let the picture lean on the fourth pair and the red ink.",
+   "weight": "small"
   },
   {
    "id": "S4",
    "at": 60,
-   "what": "Line 15 states the wrong rule: 'जिसने एक दिन छुट्टी की' blames a child who took a day off, but the horror is that he came and was marked absent (lines 7, 13). A stranger is left asking what he did wrong, right at the payoff.",
-   "weight": "serious"
-  },
-  {
-   "id": "S3",
-   "at": 60,
-   "what": "The same line 15 is a moral that explains, with nothing to draw in it. The pun on छुट्टी is good; tie it to the copy or the mats.",
+   "what": "Line 15: 'ये' points back to 'कल तुम नहीं आए', last read out in line 2, with the shoes of line 14 in between. The picture must show that red sentence large in the copies.",
    "weight": "small"
   },
   {
    "id": "HI-S5",
-   "at": 42,
-   "what": "logic.md does not say where the three children were on the 12th. Line 11 has them sitting since 1992 and row 15 puts them in the front room where you have class, so you would have seen them. Settle it before the storyboard.",
-   "weight": "small"
-  },
-  {
-   "id": "HI-S5",
-   "at": 52,
-   "what": "Line 13: Ma'am shows the copy, but you got it back in line 1 and nothing says how it reached her hands. Settle it in logic.md.",
-   "weight": "small"
-  },
-  {
-   "id": "S5",
-   "at": 57,
-   "what": "Line 14 repeats the turn of Last Boat (their mark is now on you), made two days ago, and the new-victim ending of Last Boat and The House Is Full. The objects differ, so it is not the same story, but lean on the fourth pair and the red ink.",
-   "weight": "small"
-  },
-  {
-   "id": "HI-S2",
-   "at": 44,
-   "what": "Line 11: 'एक की कॉपी पर साल है, उन्नीस सौ बानवे' is not how a person would say it.",
-   "weight": "small"
-  },
-  {
-   "at": 7,
-   "what": "Line 2: with a past verb, 'कल तुम नहीं आए' on the page of the 13th first sounds like 'yesterday', the 12th. Line 1 and 'मैं आऊँगा' rescue it, and the words are the picked hook, so keep them; the picture must show 12 and 13 very large.",
+   "at": 11,
+   "what": "logic.md now says day pupils 'only ever see their shoes', so the three webbed pairs stand there every day; it does not say why he wonders about them only today. One sentence in logic.md is enough (for example, usually lost among the other children's shoes).",
    "weight": "small"
   },
   {
    "at": 65,
-   "what": "Line 16 is the longest line of the end and holds two scenes, the mother and Ma'am with a new child; the ending could feel rushed.",
+   "what": "Line 17 says 'नई कॉपी', no longer 'a new child's copy': it can sound like Ma'am's own new notebook. The picture must show another child's name on it, or a new child.",
    "weight": "small"
   }
  ],
- "summary": "The hook, the walking shoes and the hour-early turn work, and the length fits. It goes back for two things: the boy sees a cross draw itself and has no belief or reason that carries him on, and line 15 blames a day off he never took. Judged from the text only; no voice take exists yet."
+ "summary": "Repair check of script v2, from the text only: both serious faults are gone, he now has a spoken reason to go back and line 15 no longer blames a day off he never took. What is left is small: a turn and an ending shared with earlier films, and three things for the pictures or logic.md to make clear."
 }
