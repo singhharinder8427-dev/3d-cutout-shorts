@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 1,
+ "round": 2,
  "passed": false,
- "time": "2026-12-29 12:36 UTC",
+ "time": "2026-12-29 12:48 UTC",
  "subject": "scene.js",
- "subject_sha": "43c475351505b7214300e3fc3681abb4cc60e202fcf41984cc1b5690cbc0f9fc",
- "sources": "9787a859539ada5b3a9f980fba0dcc0853ef63ad957d77f2144755594866bab1",
+ "subject_sha": "cfbf8fadfd25151d294d1021398adba866cf4d28de9387db81ef3cf717db0f32",
+ "sources": "e2480af8bd1e27a8e9d1dafe163f3c45096910485d17c341f2ccb1163d5c73a3",
  "items": {
   "P1": [
    "pass",
@@ -21,7 +21,7 @@
   ],
   "P4": [
    "fail",
-   "55.74 to 55.77 s: standing legs become the round sitting base in one frame, close to the lens; the other joins (4.2, 9.1, 13.9, 17.9, 22.5, 27.2, 31.0, 34.7, 36.8, 41.7, 45.5, 49.9, 54.8, 58.4, 61.1) are clean"
+   "55.82 to 55.85 s: he now goes down on bent legs first, but both legs are still replaced by the round blue sitting base in one frame, lower left near the lens"
   ],
   "P5": [
    "pass",
@@ -41,23 +41,23 @@
   ],
   "P9": [
    "fail",
-   "25.4, 29.0, 35.17 s: your hand sits on the top left corner of the copy and its arm sinks into the middle of the white paper; no arm is seen from there to the shoulder. Same from about 13.5 to 30 and 31.4 to 41 s"
+   "The hand moved to the copy's right edge, but the arm still goes through the paper: at 25.4 s the shoulder stub goes behind the page and the forearm comes out of the middle of the white sheet up to the hand. Same at 13.9, 19.8, 27.2, 28.97, 32.47, 33.97 (a hooked line over the red words) and 35.17 s. Overhead at 24.0-25.0 s and at 45.8 s it is right"
   ],
   "P10": [
-   "fail",
-   "56.0 to 56.2 s: the yellow pencil rises off the desk upright and slides across the page into a hand that is already lying elsewhere on the page"
+   "pass",
+   "55.82 to 56.3 s frame by frame: hand reaches the lying pencil at about 55.9, stays beside it while it tilts up at 56.07-56.2 and holds it from 56.23; no more sliding across the page alone"
   ],
   "P11": [
    "fail",
-   "56.0 to 57.3 s: the front edge of the fourth desk runs through your jacket and sitting base, base visible above and below the board; at 55.77 s a pencil end sticks out of your back"
+   "55.85 to 57.6 s: sitting base and jacket now end clear of the fourth desk, he sits on the mat; but at 55.72-55.78 s the pencil end of the boy with the 7 still pokes out through the back of your jacket"
   ],
   "P12": [
    "pass",
    "nobody lies or falls; turns at 4.2, 13.3, 36.35, 36.9 and 57.35 s are edge-on for about two frames, as in earlier films"
   ],
   "P13": [
-   "fail",
-   "19.8 to 22.6 s the copy covers your cheek, half the nose and part of the mouth; 45.6 to 46.0 s it covers your mouth; 35.1 to 35.35 s your head hides Maa's face on the words 'khush hai'; 27.0 to 27.9 s blushing squint with puffed cheeks does not read as worry"
+   "pass",
+   "19.6-22.3 and 45.8-46.4 s: copy is below the chin, whole face free; 35.14 s Maa's laughing face is clear on 'khush hai'; 27.2-27.6 s wide eyes and wavy mouth read as worry"
   ],
   "P14": [
    "pass",
@@ -69,7 +69,7 @@
   ],
   "P16": [
    "fail",
-   "58.9 to 59.0 s the navy door leaf fills most of the frame, 15.0 s the green leaf does the same; no passage through a leaf, wall or person was seen, the lens passes beside them"
+   "58.8-59.05 s is repaired: window wall, then Maa, no leaf. 14.93-15.03 s: the green door leaf still fills about half to two thirds of the frame for some 0.15 s; the lens passes beside it, not through"
   ],
   "P17": [
    "pass",
@@ -84,8 +84,8 @@
    "report: fastest camera turn 235 deg/s at 58.7 s; no push under 0.3 s seen in the 0.1 s frames"
   ],
   "P20": [
-   "fail",
-   "32.2 to 34.7 s: Ma'am's smiling face and the children's backs can be recognised in your dark doorway beside the shoes, 3 s before Maa says that Ma'am has come and 5 s before the three children are named"
+   "pass",
+   "32.3-34.6 s: Ma'am is gone from the doorway, only two dark backs at desks can be guessed, even with the picture brightened at 33.0 and 33.97 s; she enters at 37.5 s"
   ],
   "P21": [
    "pass",
@@ -100,8 +100,8 @@
    "Ma'am 20.2-22.3, 43.4-45.0 and 48.6-49.8, presswala 28.6-30.9, Maa 35.5-36.4 and 59.7-61.0, you 46.6 s open and close; listeners' mouths hold an expression"
   ],
   "P24": [
-   "fail",
-   "15.2-15.8 s: the pupils carry no school bags, the storyboard has them on their backs; 59-61 s Maa looks worried, promised calm and smiling; her muffler is a stiff striped slab; the presswala by his lantern is not seen at 61-62 s"
+   "pass",
+   "15.2-15.6 s blue and orange school bags on the pupils' backs; 59.1-60.8 s Maa smiles calmly with a fringed muffler over her arm; 61.87-62.1 s the presswala walks ahead with a lit lantern"
   ],
   "P25": [
    "pass",
@@ -146,68 +146,44 @@
  },
  "faults": [
   {
-   "id": "P11",
-   "at": 56.0,
-   "what": "You are stuck in the fourth desk: 56.0-57.3 s its front edge runs through your jacket and sitting base beside the page everyone is reading; at 55.77 s a pencil end pokes out through your back. The user's rule H3: nobody is stuck inside things",
-   "weight": "serious"
-  },
-  {
    "id": "P9",
    "at": 25.4,
-   "what": "The hand holding the copy sits on its top left corner and the arm disappears into the middle of the paper, with no arm on to the shoulder. The copy is the main prop and is held like this for about 25 s (13.5-30, 31.4-41 s; plain at 25.4, 29.0, 35.17)",
+   "what": "The arm holding the copy still pierces the paper: upper arm goes behind the page, forearm comes out of the middle of the sheet to the hand at the edge. Plain at 25.4, 28.97, 32.47, 33.97 (hook-shaped line over the writing), also 13.9, 19.8, 27.2, 35.17 s, on the brightest and most watched prop. Standing Order 15: the arm bends out to the side. Keep the elbow outside the page's edge, or the whole arm behind the page with only the hand in front",
    "weight": "serious"
   },
   {
    "id": "P4",
+   "at": 55.85,
+   "what": "Sitting down: legs are still swapped for the sitting base in one frame, now lower and mostly at the picture's edge",
+   "weight": "small"
+  },
+  {
+   "id": "P11",
    "at": 55.75,
-   "what": "Sitting down: legs are swapped for the sitting base in one frame, near the lens",
-   "weight": "small"
-  },
-  {
-   "id": "P10",
-   "at": 56.1,
-   "what": "The pencil travels upright over the page to your hand by itself for about 0.2 s",
-   "weight": "small"
-  },
-  {
-   "id": "P13",
-   "at": 19.8,
-   "what": "The copy covers part of your face 19.8-22.6 s and your mouth 45.6-46.0 s; your head hides Maa's happy face 35.1-35.35 s; the blushing squint 27.0-27.9 s is the wrong feeling",
+   "what": "The red end of the neighbour's pencil sticks out through the back of your jacket for about three frames (55.72-55.78 s)",
    "weight": "small"
   },
   {
    "id": "P16",
-   "at": 58.9,
-   "what": "A door leaf fills most of the frame for a moment at 58.9-59.0 s and at 15.0 s",
+   "at": 14.97,
+   "what": "The green door leaf still fills half to two thirds of the frame for about 0.15 s",
    "weight": "small"
   },
   {
-   "id": "P20",
-   "at": 32.2,
-   "what": "Ma'am's smiling face is recognisable in your doorway before Maa says she has come; darker, or only the children's outlines, would keep the line's surprise",
+   "at": 30.3,
+   "what": "While the copy swings in front of you it covers your lower lip, and the hand lies in the middle of the page on the word 'kal'",
    "weight": "small"
   },
   {
-   "id": "P24",
-   "at": 15.4,
-   "what": "Pupils without their school bags; Maa at 59-61 s worried instead of calm; muffler looks like a stiff striped box; no presswala with lantern",
+   "at": 50.13,
+   "what": "Ma'am's red pen lies across the copy and seems stuck through the page while she holds it (50.10-50.13 s)",
    "weight": "small"
   },
   {
-   "at": 25.4,
-   "what": "The broom beside Ma'am's door is a smooth beige cone and does not read as a broom (18.5-27.5 s)",
-   "weight": "small"
-  },
-  {
-   "at": 11.5,
-   "what": "The danda after 'aae' touches the right edge of the copy",
-   "weight": "small"
-  },
-  {
-   "at": 4.2,
-   "what": "Captions lie over the red writing on the copy at 3.0-5.2 and 13.3-13.9 s, two texts on top of each other",
+   "at": 13.6,
+   "what": "The caption still lies over the red writing on the moving copy at 13.4-13.9 s (left unchanged by the maker)",
    "weight": "small"
   }
  ],
- "summary": "The story reads without words and the row of four shoes works, but you sit inside the fourth desk at 56 s and the arm holding the copy vanishes into the paper for much of the film. Judged from still frames (every 0.4 s, 0.1 s or closer at the busy places), not from motion; sound was not judged at this gate."
+ "summary": "Repair check: the desk, faces, doorway surprise, bags, Maa's calm smile, lantern, broom and danda are repaired, but the arm that holds the copy still runs through the paper for much of the film, so it goes back for that one point. Judged from still frames, single-frame steps at the joins, not from motion; sound was not judged."
 }

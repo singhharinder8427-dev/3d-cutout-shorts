@@ -19,10 +19,18 @@ Read after your own look.
 
 ## Repairs after picture round 1 (all eleven points)
 - **P11 desk:** the fourth desk and your copy stand 21 cm further to the right, you 3 cm to the left: your sitting base ends 6 cm before the desk. You run out between the desks, not round this one. The pencil lies on the desk, never behind your back.
-- **P9 hand:** the copy is now held at its edge next to the body, the arm in full view from the shoulder; in the run it is held at its lower edge over your head.
+- **P9 hand:** the copy is now held at its edge next to the body, the arm with the hand on its right edge (the arm still came through the sheet; repaired after round 2, see below); in the run it is held at its lower edge over your head.
 - **P4:** you go down much further on your legs before the crossed legs take over. **P10:** the hand goes to the pencil where it lies, lifts it, then writes.
 - **P13:** the copy is held lower (19.8-22.6, 45.6-46.0), you pass before Maa steps out of the dark, no blush at 27.0. **P16:** her door leaves are folded flat, your right leaf outside against the front wall, so neither crosses the lens.
 - **P20:** Ma'am is not in the doorway any more; she walks in from the side while Maa takes you in (36.8-37.8).
 - **P24:** school bags; Maa calm; a knitted muffler with fringe; the presswala walks home ahead of us with his lantern (61-62.5) instead of folding clothes. **Broom:** a real one. **Danda:** the red lines are a little smaller.
 - Not changed: at 3.0-5.2 and 13.3-13.9 the caption still crosses the moving copy; the page is read afterwards, at rest and free, for seven seconds.
 - **Found by the maker afterwards:** Ma'am had no mouth on "मुस्कुराती हैं" and in every smiling second (the drawing was missing); she smiles now (19.0, 22.6, 43.2-48, 50.9). Her door leaf cut into the wall at 15.0, and the copy hung without a hand at 33-34: both repaired.
+
+## Repairs after picture round 2
+- **P9 arm through the paper:** the copy now hangs 7 to 10 cm further out from the body, and the elbow stays in the gap between body and page (13.4-22.9, 25.35-41.5 s): the whole bent arm is seen, nothing crosses the writing. The same fault was in Ma'am's pointing arm (48-50.3 s, found by the maker): her arm now comes round the left edge from outside, in front of the page. **50.1 s:** the red pen leaves over the left edge with the hand.
+- **30.3 s:** the hand keeps its hold on the right edge and the copy stays at his side: it no longer swings in front of the chin.
+- **P11:** the neighbour's pencil stands upright when you come back; nothing pokes through the jacket.
+- **P4:** the legs go down until 55.9 s; the change to the sitting base happens at the picture's edge.
+- **Captions at 13.6-13.9 s** are clear of the red writing now, because the page hangs lower and further out.
+- Not changed, **P16:** 14.93-15.03 s we go out past her open door leaf, folded flat against the wall; it is close to the lens for 0.15 s.
