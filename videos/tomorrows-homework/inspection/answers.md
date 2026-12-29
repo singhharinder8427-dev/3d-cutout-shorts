@@ -35,3 +35,7 @@ Read after your own look.
 - **Captions at 13.6-13.9 s** are clear of the red writing now, because the page hangs lower and further out.
 - Not changed, **P16:** 14.93-15.03 s we go out past her open door leaf, folded flat against the wall; it is close to the lens for 0.15 s.
 - **26.3-27.1 s (found by the maker):** his fist lay on his eye; he scratches the side of his head now.
+
+## After the picture gate passed (small points repaired before the one render)
+- **50.1-50.9 s:** Ma'am's right hand stays on the edge of the copy. **36.28 s:** the shoes he steps out of have the size of his feet and grow to the size of the row by 36.6 s. **19.7 s:** the pencil stays below the chin.
+- Still there: 55.9 s (legs to sitting base at the picture's edge), 15.0 s (door leaf close to the lens for 0.15 s).
