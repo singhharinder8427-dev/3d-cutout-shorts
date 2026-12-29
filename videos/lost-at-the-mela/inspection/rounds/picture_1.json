@@ -1,0 +1,241 @@
+{
+ "gate": "picture",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-29 09:29 UTC",
+ "subject": "scene.js",
+ "subject_sha": "591d870ea034b42b1f6fb037bb0dd66d38546295f74454e21712d75ff957e644",
+ "sources": "fef160424b102162022d85c5e1568754422f4f771ae95212cb161cb5a4e31562",
+ "items": {
+  "P1": [
+   "pass",
+   "Ran it again: qa.mjs --beats 1..16 all PASS (without --beats it measures nothing: 'no beats found'); qa.mjs camera passes with calm.json, all seven numbers."
+  ],
+  "P2": [
+   "pass",
+   "Measured: height 1.5 changes per 10 s, tilt 2.1, tremble 0.46 deg, hardest jolt 9 m/s2, stop-and-go 2.0; stills every 0.4 s glide."
+  ],
+  "P3": [
+   "fail",
+   "50.5-52.3 s: Ravi's face, eyes and shirt, half the picture, are visibly out of focus while his palm beside his cheek is razor sharp. Other faces (13.8, 35.0, 57.2 s) are sharp."
+  ],
+  "P4": [
+   "pass",
+   "Opened both frames of all 15 joins and the memory jumps (20.10/20.13, 25.40/25.47, 28.17/28.23): nothing changes in one frame. 29.23/29.27 is the card's turn, listed as small."
+  ],
+  "P5": [
+   "fail",
+   "The light between evening and memory glides (19.80-20.13, 28.03-28.50 s), but in the cart memory a hard shadow edge wanders over Bittu's face from 21.1 to 22.1 s."
+  ],
+  "P6": [
+   "pass",
+   "Walks at 46.6-48.0 s (every 0.1 s), 31.6-32.7 and 43.3-43.6 s: legs alternate, feet on the ground; qa float clean."
+  ],
+  "P7": [
+   "pass",
+   "29.27-30.07 s: you and Bittu walk to the counter seen from behind; man with the girl seen from behind 15.4-17.8 s. 42.2 s Bittu stumbles back facing you, as meant."
+  ],
+  "P8": [
+   "na",
+   "No animals in the film: checked stills every 0.4 s."
+  ],
+  "P9": [
+   "pass",
+   "Joined hands at 0.0, 27.4, 29.0, 59.2 s; palm at 51.2 s: thin black arms from the shoulder, round hands, in front of what they hold."
+  ],
+  "P10": [
+   "pass",
+   "Gola slips from an open hand 19.1-19.4 s; pinwheel, sack and balloons have a hand on them."
+  ],
+  "P11": [
+   "na",
+   "Nobody sits anywhere: checked stills every 0.4 s from 0 to 60.8 s."
+  ],
+  "P12": [
+   "pass",
+   "Nobody lies or falls. The kneel at 52.2-53.9 s has bent knees and shins behind."
+  ],
+  "P13": [
+   "fail",
+   "Three places: Maa's face is never whole, Ravi's head and ear cover her eye and cheek all through her line (25.8-27.9 s); Bittu's face is split into a dark and a light half (21.1-22.1 s); the farmer stands large without eyes (22.2-25.35 s). Elsewhere whole and readable: fear at 35.0, wide smile at 57.2 s."
+  ],
+  "P14": [
+   "pass",
+   "Shadows start at the feet and are soft at 17.0, 29.0, 45.7, 57.2 s."
+  ],
+  "P15": [
+   "pass",
+   "Gola: contact 19.47, splash and drops 19.55-19.8, puddle 29.0, melted 49.4 and 53.3 s."
+  ],
+  "P16": [
+   "fail",
+   "25.07-25.35 s: the farmer's body fills the middle of the picture from chin to hem, his face above the frame, on the word हाथ? and into माँ ने."
+  ],
+  "P17": [
+   "fail",
+   "खोया-पाया केंद्र is spelled right and whole at 45.0-45.7 s, but in its own shot (5.8-8.6 s) the frame cuts it to 'पाया केंद्र', then 'केंद्र'. बर्फ़ का गोला and मेला are right."
+  ],
+  "P18": [
+   "fail",
+   "43.3-43.7 s: of the girl on the man's shoulders only a chin and an open mouth with teeth hang in at the top edge, like a mouth without a head."
+  ],
+  "P19": [
+   "pass",
+   "Fastest turn 239 deg/s at 28.3 s; pushes at 3.8-5.0 and 38.6-39.8 s are longer than 0.3 s."
+  ],
+  "P20": [
+   "pass",
+   "The second boy shows only his back until 33.27 s, on सच में; a pinwheel hides the face at the gate. The orange palm is seen from 42.2 s only as a clue."
+  ],
+  "P21": [
+   "fail",
+   "28.07-28.27 s only bare earth and sky, then dark empty stalls to 28.45 s: about 0.4 s without anybody."
+  ],
+  "P22": [
+   "pass",
+   "Textured earth with straw and paper, lit wheel, bunting, stalls with bangles and laddus, marigolds at the gate (6.6, 20.1, 27.4, 47.0 s)."
+  ],
+  "P23": [
+   "pass",
+   "Volunteer 6.1-8.1, Maa 26.3-27.9, Bittu 31.7-32.7 and 40.2-41.0, the other boy 36.6-37.8 and 57.6-59.6 s: lips open and close on their own lines; others keep still."
+  ],
+  "P24": [
+   "fail",
+   "Compared beat by beat: all beats are there, but the baby on the hip of the woman in red is a blank white ball without a face (7.8, 44.0 s), and Bittu's shirt has orange drips at the gate, before any gola (26.4-27.9 s); the plan says clean."
+  ],
+  "P25": [
+   "pass",
+   "Last word ends 60.69 s, the film 60.80: the sentence is approved to run into line 1. The hands are held from 60.3 s and 60.77 equals 0.00 (loop sheet)."
+  ],
+  "P26": [
+   "pass",
+   "Volunteer's armband says सेवक (7.8 s); no cross, logo or real badge seen."
+  ],
+  "HI-P1": [
+   "pass",
+   "Saris, bindi, sindoor, bangles, turban, white cap, kajal spot (6.6, 27.4, 43.5 s)."
+  ],
+  "HI-P2": [
+   "pass",
+   "Approved evening fair: violet sky, coloured bulbs, darker from 33 s and lamps out from 54 s; faces readable at 35.0 and 57.2 s."
+  ],
+  "HI-P3": [
+   "pass",
+   "Dread 14.6, drained face with hair on end 34.43-35.8, shriek 42.03-42.6, gritted teeth 54.6 s."
+  ],
+  "HI-P4": [
+   "pass",
+   "White captions all through, as in the storyboard."
+  ],
+  "HI-P5": [
+   "pass",
+   "Matka and register on the counter (6.6), gola cart with syrup bottles (22.8), bangle cones (20.13), laddus (31.8), marigold garlands (26.5 s)."
+  ],
+  "HI-P6": [
+   "pass",
+   "Every number inside calm/hindi.json (jolt 9/105, tremble 0.46/1.25, stops 2.0/4.2, turn 239/345)."
+  ],
+  "HI-P7": [
+   "pass",
+   "33.3-38.3 s without words: he holds a small boy's hand and the same boy stands crying on his other side. Clear and held 5 s."
+  ],
+  "HI-P8": [
+   "pass",
+   "Rendered four stills each of eight earlier Hindi films and compared: nobody is repeated (quiff with checked shirt, tuft with kajal spot, henna beard are new). Second Lamp, Manali, Plate only by the cast table."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P13",
+   "at": 26.0,
+   "weight": "serious",
+   "what": "Maa's face is never seen whole. Ravi's head and ear cover her right eye and cheek during her whole line (25.8-27.9 s), Bittu her chin at first. She is the heart of the story, speaks the key sentence, and her gesture comes back at the end. Move her or the lens so that her face and the three hands are free."
+  },
+  {
+   "id": "P13",
+   "at": 25.0,
+   "weight": "serious",
+   "what": "22.2-25.35 s: the farmer stands at the left as a huge body without eyes, cut at the top; from 24.0 s Ravi's face is cut to one eye as well. At 25.07-25.35 s (P16) the headless body fills the middle just on किसका हाथ?, and the clasped hand, which is the clue, slides to the edge. The clasp is also black on the black cart wheel and hard to see."
+  },
+  {
+   "id": "P3",
+   "at": 51.2,
+   "weight": "serious",
+   "what": "50.5-52.3 s: Ravi's face and shirt, half of the picture, are blurred while the palm at his cheek is sharp. It looks like a focus mistake at the moment he understands. Keep the face sharp together with the palm."
+  },
+  {
+   "id": "P13",
+   "at": 21.5,
+   "weight": "serious",
+   "what": "21.1-22.1 s: a hard vertical shadow edge splits Bittu's face into a dark and a light half and wanders across it (also P5); the gola covers his cheek and at 22.1 s the farmer's arm crosses his eyes. The user has named half-dark faces."
+  },
+  {
+   "id": "P18",
+   "at": 43.5,
+   "weight": "small",
+   "what": "43.3-43.7 s: only the chin and toothy open mouth of the girl on the shoulders are in the picture, at the top edge above the man's head."
+  },
+  {
+   "id": "P24",
+   "at": 7.8,
+   "weight": "small",
+   "what": "The baby of the woman in red is a blank white ball without face or cloth folds (5.8-8.4 and 43.7-44.3 s); it reads as a bag."
+  },
+  {
+   "id": "P24",
+   "at": 27.4,
+   "weight": "small",
+   "what": "Orange drips on Bittu's shirt at the gate, before he has had a gola (26.4-27.9 s)."
+  },
+  {
+   "id": "P21",
+   "at": 28.2,
+   "weight": "small",
+   "what": "28.07-28.45 s: bare field and sky, then dark empty stalls, nobody in the picture during the swing back."
+  },
+  {
+   "id": "P17",
+   "at": 7.0,
+   "weight": "small",
+   "what": "5.8-8.6 s: the board of the lost-and-found counter is cut to 'पाया केंद्र', later 'केंद्र', in the shot that introduces it."
+  },
+  {
+   "id": "P16",
+   "at": 25.2,
+   "weight": "small",
+   "what": "25.07-25.35 s: the farmer's body fills the middle of the picture as the lens swings past him; repaired together with the farmer fault under P13."
+  },
+  {
+   "id": "P5",
+   "at": 21.5,
+   "weight": "small",
+   "what": "21.1-22.1 s: the shadow edge wanders over Bittu's face; same repair as the split face under P13."
+  },
+  {
+   "at": 8.4,
+   "weight": "small",
+   "what": "A bamboo pole in front of the lens crosses the woman's face at 5.8 s, the crying boy at 6.1 s and him again at 8.4-8.6 s, in the first view of him."
+  },
+  {
+   "at": 29.25,
+   "weight": "small",
+   "what": "Both leads, large, change from full front to full back in one frame (29.23 to 29.27 s); the bodies hardly narrow before it. A few narrower frames would make it a turn."
+  },
+  {
+   "at": 30.1,
+   "weight": "small",
+   "what": "30.0-30.3 s: Bittu stands exactly in front of Ravi and hides his face as you feel the cold hand."
+  },
+  {
+   "at": 54.97,
+   "weight": "small",
+   "what": "Ravi's skin jumps from grey to healthy brown in one frame as he starts to cry (54.93 to 54.97 s), grey again by 55.8 s, brown by 59.3 s: the terror seems to go off and on."
+  },
+  {
+   "at": 53.3,
+   "weight": "small",
+   "what": "52.6-54.3 s: Ravi's face is cut above the mouth while he understands. Palm and gola read well, but his feeling is missing until 54.6 s."
+  }
+ ],
+ "summary": "Rich, clearly Indian fair and a strong, simple key picture (33-38 s) with a chilling end; the numbers and the camera are clean. Four repairs before the render: Maa's covered face, the faceless farmer over the clue, the blurred face at the palm, the split shadow on Bittu's face. Judged from stills only, nothing about the sound was judged at this gate."
+}

@@ -16,3 +16,17 @@ Nothing is defended; every point is repaired and now has its own line in `route_
 - "flips front to back": a person who turns round; the body narrows for 0.2 s. 33.27 is the reveal.
 - 43.53, 43.87, 44.27: passers-by and Bittu in the crowd surge, walking fast.
 - 52.33: you kneel down.
+
+# Picture gate, round 1: what was repaired (nothing defended)
+Serious
+- 25.8-27.9 Maa's face: places at the gate moved (Maa to 0.78, 3.5; Bittu 1.12, 3.3; you 0.12, 3.25). Both her eyes, nose and mouth are free all through her line; your hair touches only the outer edge of her cheek.
+- 22.2-25.35 farmer: the lens stands 0.8-1 m farther back and wider; his face and turban are in the picture, your face stays whole to 25.05, then the lens turns away. Cart wheels are cream and red, so the black hands are clear. No shadow edge on his face.
+- 50.5-52.3: the depth blur is almost off while the palm is up; your face is sharp and whole, the lens stands farther back.
+- 21.1-22.1: no hard shadow on Bittu's face; he holds the gola lower, away from his cheek, and the farmer's arm passes below his eyes.
+Small
+- The board खोया-पाया केंद्र is whole through 5.8-8.6. The bamboo pole is gone: the horn hangs from a rope across the lane.
+- The baby has a face. Bittu's shirt is clean at the gate.
+- 28.07-28.45: the woman in red stands there (28.0-28.2), then the balloon seller (28.23-28.45). At the jump (28.22) only the edge of her sari is still in the picture, at 239 degrees a second.
+- 29.25 and 30.1: people narrow more as they turn. 30.0-30.3: the lens rises to 1.2 there; your face is seen over Bittu's head, the overlap is short.
+- 43.3-43.7: the girl is not on the man's shoulders in the crowd surge, so no face hangs in from the top edge.
+- 52.6-54.3: your head is whole while you kneel. 54.93: the skin stays pale from the kneel to the end; the colour comes back at 60.53, when only the chin is still in a corner of the picture.
