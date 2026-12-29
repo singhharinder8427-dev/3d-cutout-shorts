@@ -49,6 +49,7 @@ Object.assign(EXTRA.mouths, {
   bite(c, x, y) { c.beginPath(); c.moveTo(x - R * 0.19, y + 6); c.quadraticCurveTo(x, y - R * 0.09, x + R * 0.19, y + 6); stroke(c, 8); c.beginPath(); c.roundRect(x - R * 0.12, y - R * 0.02, R * 0.24, R * 0.07, 6); c.fillStyle = '#fffaf0'; c.fill(); stroke(c, 5); },
   press(c, x, y) { c.beginPath(); c.moveTo(x - R * 0.15, y + 4); c.quadraticCurveTo(x, y - 4, x + R * 0.15, y + 4); stroke(c, 9); },
   none() {},
+  smile(c, x, y) { c.beginPath(); c.moveTo(x - R * 0.27, y - R * 0.05); c.quadraticCurveTo(x, y + R * 0.21, x + R * 0.27, y - R * 0.05); stroke(c, 10); for (const s of [-1, 1]) { c.beginPath(); c.moveTo(x + s * R * 0.23, y - R * 0.08); c.lineTo(x + s * R * 0.31, y - R * 0.035); stroke(c, 7); } },
   talkS(c, x, y) { ell(c, x, y + 4, R * 0.15, R * 0.1, '#3a0f12'); c.beginPath(); c.ellipse(x, y + 4, R * 0.15, R * 0.1, 0, 0, TAU); stroke(c, 7); ell(c, x, y + 12, R * 0.08, R * 0.04, '#c95a5a'); },
 });
 Object.assign(EXTRA.arms, { none: { L: EXTRA.arms.stand.L, omit: 'both' } });
