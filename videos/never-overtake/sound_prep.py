@@ -34,8 +34,8 @@ def onsets(x, n, gap=.18, dur=.3):
 
 # ---------------------------------------------------------------- engines, road, wind
 def eq(x, lo, hi): return lp(hp(x, lo), hi)
-save('jeep', ring(eq(pad(rms(ring(raw(149193), LEN), -20), .5 * rms(ring(raw(186936), LEN, 1), -22)), 55, 3200), LEN))
-tk = rms(ring(speed(raw(125169)[int(2.4 * SR):], .74), LEN), -20) + .8 * rms(ring(speed(raw(186936), .6), LEN, 1.1), -21); save('truck', ring(eq(tk, 45, 2600), LEN))
+save('jeep', ring(eq(pad(rms(ring(raw(149193), LEN), -20), .5 * rms(ring(raw(186936), LEN, 1), -22)), 110, 3400), LEN))
+tk = rms(ring(speed(raw(125169)[int(2.4 * SR):], .74), LEN), -20) + .8 * rms(ring(speed(raw(186936), .6), LEN, 1.1), -21); save('truck', ring(eq(tk, 80, 2800), LEN))
 rv = raw(256808); save('rev', fade(eq(speed(cut(rv, 1.2, 6.8), .95), 60, 4200), .5, .8)); save('strain', fade(np.concatenate([speed(cut(raw(162188), 3.2 + k * .16, 3.62 + k * .16, .02, .02), .8 + .07 * k) for k in range(9)]), .3, .5))
 off = speed(cut(raw(125169), 3, 5.2, .02, .02), .74); n = len(off); y = np.concatenate([speed(off[k * n // 7:(k + 1) * n // 7], 1 - .11 * k) * (1 - .11 * k) for k in range(7)]); save('engine_off', fade(eq(y, 45, 2400), .05, .5))
 save('wind', ring(eq(raw(69509), 90, 3000), LEN)); save('air', ring(lp(raw(386574), 1500), LEN)); save('crickets', ring(hp(raw(129678), 900), LEN)); rush = eq(pad(speed(raw(69509), .8), .6 * np.tile(raw(386574), 2)[:len(speed(raw(69509), .8))]), 120, 5200); save('pass', fade(cut(rush, 0, 3.4), 1.3, 1.4))
@@ -74,6 +74,7 @@ sw = .74 + .26 * np.sin(2 * np.pi * t * 31 / LEN)
 mus = didg * (.35 + .65 * q(.1, .6)) * np.clip(ten / .1, 0, 1) + didg2 * .5 * q(.4, .9) + cel * (.25 + .9 * q(.12, .7)) * np.clip(ten / .1, 0, 1) * sw + trem * q(.32, .85) * 1.15 + high * q(.55, 1) * .95 + hrm * .7 * q(.05, .3)
 b = 1.0; mus = np.tanh(mus * 1.3) / 1.3; w = fftconvolve(np.concatenate([mus[-SR * 2:], mus]), np.exp(-np.arange(SR * 2) / SR * 3.4) * rng.standard_normal(SR * 2) * .012)[SR * 2:SR * 2 + N]; mus = mus + lp(w, 5000) * np.clip(ten / .06, .15, 1)
 # the bed never sinks far under the voice (HI-F5): quiet stretches are lifted to a floor, except the two planned near silences
+mus = hp(mus, 170) * 1.25 + .3 * mus          # weight where a phone plays it
 env = np.sqrt(np.maximum(1e-12, np.interp(t, np.arange(0, LEN, .25), [np.mean(np.take(mus, np.arange(int((q_ - 1) * SR), int((q_ + 1) * SR), 7), mode='wrap') ** 2) for q_ in np.arange(0, LEN, .25)])))
-FLOOR = .8 * env.max(); keep = np.clip((ten - .04) / .08, 0, 1); mus = mus * (1 + keep * (np.maximum(1, FLOOR / env) - 1)); save('score', mus, -3)
+FLOOR = .95 * env.max(); keep = np.clip((ten - .04) / .08, 0, 1); mus = mus * (1 + keep * (np.maximum(1, FLOOR / env) - 1)); save('score', mus, -3)
 print('sounds:', len(os.listdir(O)))
