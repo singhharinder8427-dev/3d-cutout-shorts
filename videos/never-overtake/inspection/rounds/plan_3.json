@@ -1,0 +1,165 @@
+{
+ "gate": "plan",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-29 08:58 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "9d13ee44621d27750330c1914f26be9e6306a9f2a1e894fea05fef8b8d9b0f95",
+ "sources": "1d15085d47f117bc679f13e4e6afda1473c42b0b5451c13ac5676e2642672a09",
+ "items": {
+  "T1": [
+   "pass",
+   "Ran my own speech recognition on the trimmed vo.wav: all 17 lines heard in order, last line 'लिखा आता है' ends 57.4 s. Only spelling variants (हॉन, केते)."
+  ],
+  "T2": [
+   "pass",
+   "Script and captions equal the heard words, 216 of 216; no line of the take differs from script.txt."
+  ],
+  "T3": [
+   "pass",
+   "tighten.py only removes pauses: 67.02 s minus 10.4 s of cuts plus the kept breaths gives 57.5 s, no tempo filter."
+  ],
+  "T4": [
+   "pass",
+   "Measured the 33 cuts: shortest 0.125 s, loudest 10 ms inside any cut is 27 dB under speech (20.68 s of the take), so no word is cut."
+  ],
+  "T5": [
+   "pass",
+   "Last 8 s run slightly slower than the opening by my syllable count, last sentence recognised whole, 0.38 s breath kept at 54.92."
+  ],
+  "B1": [
+   "pass",
+   "Followed the route in route.js: one unbroken curve 0 to 57.9 s, never inside truck, mirror or jeep. The loop join itself is not seamless, see also."
+  ],
+  "B2": [
+   "pass",
+   "0 to 0.52 s the word रहो! climbs, the lens backs off, stone 12 passes on the left to 3.0 s, turn to the faces from 3.8 s."
+  ],
+  "B3": [
+   "pass",
+   "Drew 36.0-41.9 s. The truck's front wheel is whole and clear from 36.5 s, its yellow bolts turn until about 37.1 and then stand (truck speed 2.2 m/s at 36.7, 0.3 at 37.2); at 36.85-37.05 the cab tips forward and the driver goes with it, at 37.2 it is back up. The stop can be read without sound. Pedal foot and jeep wheel share one picture at 41.4-42.4."
+  ],
+  "B4": [
+   "pass",
+   "You, Papa, driver, mother and girl each have a feeling and a cause in every beat, e.g. 50 s mother tired and impatient, girl curious; the rest of the line is only lamps."
+  ],
+  "B5": [
+   "pass",
+   "Canal road in winter fog, open jeep and painted truck: no earlier Hindi film has this place. Clothes are compared under HI-B7."
+  ],
+  "B6": [
+   "pass",
+   "Named: patched tar, edge line, wet grass, mustard, banded shisham trunks, poles, stone with red thread, trunk, quilt and milk can in the jeep."
+  ],
+  "B7": [
+   "pass",
+   "15.68-15.75 s: bumper stripes are now red, black and white, so the yellow spots stand out; the drop falls and splashes in small dots just above the bumper. Contact and trace are both there, the splash itself is still tiny."
+  ],
+  "B8": [
+   "pass",
+   "The brake line in the storyboard now says loudest at 36.75, ducked under जाता है, a hero by level and not by a gap: that fits the word times (है ends 37.30, और starts 37.35). The false gap at 38.33 is gone. Judged by numbers, not heard."
+  ],
+  "B9": [
+   "pass",
+   "1.78 to 1.6, up to 1.95, down to 1.5, up to 1.98, down to 1.34, up to 1.74, down to 0.97 m. One 14 cm dip at 33-35 s (1.74, 1.6, 1.98) is not in the height plan; slow enough."
+  ],
+  "B10": [
+   "pass",
+   "Ran route_check.mjs: no problems, 242 deg/s at most, 5.9 m/s. It does not sample the wheel, pedal, horn, bumper or the passing truck; those are where the faults are."
+  ],
+  "B12": [
+   "pass",
+   "Read all rows: wheel, horn, shawl, sleeve, handbrake, pedal, mother's horn and windmill have a hand and an end; the shawl is left on the seat off screen 45.3-52.4 s."
+  ],
+  "B11": [
+   "pass",
+   "39.0-40.15 s: the old man's crying face fills the picture through बाद, ब्रेक (39.70) and लगा (39.95). He is covered only on the last है, from about 40.2. Papa is in the picture on his own ब्रेक (40.80), foot on the pedal by 41.0."
+  ],
+  "HI-T1": [
+   "pass",
+   "About 5.5 syllables a second by my estimate over 57.5 s, faster in the first 30 s than in the last 20."
+  ],
+  "HI-T2": [
+   "pass",
+   "Longest gaps 0.49 s at 33.0, 0.38 at 54.9 and 0.35 at 11.1, all meant for a scare. They are listed in storyboard.md, not in approved.md: copy them there."
+  ],
+  "HI-B1": [
+   "pass",
+   "Words change 9.4 s, wet drips 15 s, screaming face in the mirror 17.3-18.9 s (its only close view), stone 23.5 s; the viewer sees the board change before Papa believes it."
+  ],
+  "HI-B2": [
+   "pass",
+   "A horn asks politely at 8.6 s and comes back as the threat at 50.3 s; the silent scream is 'singing' at 20 s and yours at 53.9 s."
+  ],
+  "HI-B3": [
+   "pass",
+   "Two lamps behind at 5-8 s explain why they cannot stop and become the line at 46 s; beard, dry garland and old calendar show the twenty years."
+  ],
+  "HI-B4": [
+   "pass",
+   "Painted truck with lotuses, peacocks, lemon and chillies, kilometre stone in Hindi, gamchha, milk can, quilt: Indian at a glance, outdoors only."
+  ],
+  "HI-B6": [
+   "pass",
+   "32.8 s: board with all three lines and the mirror with the screaming old man in one picture. His mouth is still tiny there; the close view at 17-19 s and the jeep's end picture carry the connection. Unchanged since the last round."
+  ],
+  "HI-B7": [
+   "pass",
+   "Cast table and stills 8.7 s: You now has a black spiky crop and red ear muffs on a yellow band; no Hindi storyboard I searched has ear muffs; the monkey cap is gone and its reuse is stated."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B11",
+   "at": 36.5,
+   "what": "The jeep's own board is still seen early: 36.45-36.75 s its black face with the yellow and red border stands large in the lower right quarter, and again edge-on at 40.65. It is empty, slanted and brief, and the eye is on the driver, so it does not give the ending away; but the storyboard says it is never seen before 52 s and that the lens never looks at the jeep's tail. Move the lens out a little or correct the text.",
+   "weight": "small"
+  },
+  {
+   "id": "B11",
+   "at": 40.45,
+   "what": "The turn back runs at up to 8.4 m/s: the back of the mirror covers the left half at 40.2, then 40.45-40.62 there is only dark field and road on पापा भी. About 0.2 s, no longer on the key word, but it may feel like a whip or a hidden cut. Look at it in motion.",
+   "weight": "small"
+  },
+  {
+   "id": "B3",
+   "at": 36.95,
+   "what": "As he lets go of the wheel his hands pass straight across his face (36.95-37.05), one over his eye, just when his surprise should be read. Before that, 36.5-36.8, the near hand looks as if it hangs in the air beside the wheel. Let the hands come down below the chin.",
+   "weight": "small"
+  },
+  {
+   "id": "B3",
+   "at": 36.9,
+   "what": "The caption lies over the lower half of the wheel's hub during the stop. The turning bolts above it are still seen; brighter bolts or a lighter hub would help on a phone.",
+   "weight": "small"
+  },
+  {
+   "id": "B7",
+   "at": 15.72,
+   "what": "The splash is still a handful of dots about 10 px wide, and the letters above are cropped at the top and both sides.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-B6",
+   "at": 32.8,
+   "what": "His mouth in the shared picture is still a few pixels on a phone.",
+   "weight": "small"
+  },
+  {
+   "at": 36.8,
+   "what": "Storyboard text: beat 12 still says his tail lamps flare, but they are out of the picture; the red glow at the right edge is the jeep's own lamp. It also says the road line slides on under the truck after the stop, which must not happen: in the stills it rightly stays with the truck. Correct the words so nobody builds it.",
+   "weight": "small"
+  },
+  {
+   "at": 41.15,
+   "what": "Papa's head is cut by the left edge at 41.1-41.2 s as the lens arrives. Listed in the storyboard, about 0.2 s.",
+   "weight": "small"
+  },
+  {
+   "at": 9.4,
+   "what": "Not repaired, now called a glimpse in the storyboard: the second pass of the stone is gone in about 0.1 s, so the third time stays half prepared.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check of the seconds sent back, in stills I drew: the truck's stop can now be read (whole wheel, dipping cab) and the driver's face stays through ब्रेक लगा. Only small faults remain, mainly an early slanted look at the jeep's empty board and a fast way back; stills cannot prove how that fast move feels, and sound was judged by word times only."
+}
