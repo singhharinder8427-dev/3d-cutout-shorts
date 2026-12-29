@@ -29,9 +29,14 @@
    "2026-12-29 09:27 UTC",
    "render",
    "picture gate passed; full render running"
+  ],
+  [
+   "2026-12-29 09:43 UTC",
+   "sound",
+   "rendered, mixed, joined; film check"
   ]
  ],
- "stage": "render",
- "note": "picture gate passed; full render running",
- "time": "2026-12-29 09:27 UTC"
+ "stage": "sound",
+ "note": "rendered, mixed, joined; film check",
+ "time": "2026-12-29 09:43 UTC"
 }
