@@ -93,6 +93,7 @@
 {"file":"out/sfx/child_breath.wav","t":57.275,"gain_db":-15,"duck":0.55,"pan":0.2,"dur":3.2,"fade_out":0.6},
 {"file":"out/sfx/double.wav","t":57.465,"gain_db":-13.5,"duck":0.2,"dur":3.335,"fade_out":0.003},
 {"file":"out/sfx/double.wav","t":0,"gain_db":-13.5,"duck":0.2,"from":3.335,"dur":0.165,"fade_in":0.003},
+{"file":"out/sfx/stab.wav","t":56.95,"gain_db":-7,"duck":0.4,"dur":0.9,"fade_out":0.6},
 {"file":"out/sfx/heart3.wav","t":56.4,"gain_db":-13,"fade_in":0.5,"fade_out":0.1,"duck":0.6},
 {"file":"out/sfx/grip.wav","t":58.98,"gain_db":-12,"duck":0.5},
 {"file":"out/sfx/stab.wav","t":59.755,"gain_db":-10,"duck":0.7,"dur":1.045,"fade_out":0.003},

@@ -45,3 +45,7 @@ Correction: the maker's one-go runs between 09:14 and 09:49 never started (the h
 - P7 (54.5-56, 59-59.5): the frightened brother shivers, close to the lens; the background stands still.
 - P8 (28.2-28.47): the swing back from the gate to now passes empty ground and a blurred stall.
 - Heard only by machine (speech recogniser 222 of 228 words in the film, 224 in the bare voice; levels measured), not by ear.
+
+# Final gate, round 1 (passed, 5 small)
+- Repaired: a short sharp hit with high notes (`stab`) at 56.95 as the grin opens. Sound only; the picture is the same, not one frame drawn again.
+- Left as they are, listed in the last message: the farmer's foot, the red-sari woman's foot, the sack, Ravi's small pupils (all within 21.9-22.2 and 42.9-44.5 s).
