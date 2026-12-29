@@ -25,7 +25,7 @@ Invented or real: invented (no real road, place, company or registration number)
 | 9 | same moment | Papa, frightened for the first time | the truck is leading them in circles | so he acts: he wants to get away from it. This is fear, not showing off |
 | 10 | the fog thins for a moment and some road shows; Papa steers out to pass, slowly | the driver sees you in his mirror and shouts to you; the picture holds his silent mouth and the new words together | the words are speaking to you | Papa can see road at last and wants to be rid of the truck; dropping back is no good with cars behind. You have one second |
 | 11 | the next second | you grab Papa's arm | you believe the truck now | too late, the jeep is in front |
-| 12 | right beside the jeep, as it draws level with the cab and passes | the driver at his window; the truck rolls to a stop on the verge, his voice is back | he could not stop for twenty years | he is free: somebody else is first |
+| 12 | right after line 11: the jeep's nose is in front, the driver's window is just beside its back seat | the driver at his window; the truck rolls to a stop on the verge, his voice is back | he could not stop for twenty years | he is free: somebody else is first |
 | 13 | the front of the line | you and Papa | Papa wants to go back and ask | the brake does nothing |
 | 14 | same moment | the same | you understand it: the first one can never stop | it has already happened |
 | 15 | the same road; the fog closes again | the vehicles that were behind the truck and you all along (the weak lamps of line 2); they go round the stopped truck, which stands off the road | they follow your lamp as you followed his | they cannot see the road either |

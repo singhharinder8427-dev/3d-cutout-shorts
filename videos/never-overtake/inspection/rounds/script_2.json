@@ -1,0 +1,105 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-29 07:56 UTC",
+ "subject": "script.txt",
+ "subject_sha": "9fdfac1a05b5e89a24e039f9aa45d1a58f966bbc7ed6630f4b6f2e9b06a4c0c4",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "Invented story; nothing in the 17 lines is stated as fact, no real road, place or case is named, so there are no sources to open."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check with --max 70: 12 pass, 2 warn (17 lines, four 'you' lines), 0 fail."
+  ],
+  "S3": [
+   "pass",
+   "Went through all 17: changing words, dripping paint, silent mouth in the mirror, the 12 stone, the dead brake, lamps in fog can all be drawn. Only line 14 is pure talk, and an empty road ahead of the jeep can carry it."
+  ],
+  "S4": [
+   "pass",
+   "Nobody speaks before being brought in: you and Papa in line 2, driver in line 6 before he talks in line 12. Line 15's vehicles are the only sudden arrival (see also)."
+  ],
+  "S5": [
+   "pass",
+   "Compared the end with Last Boat again: the inherited place is the twist the user picked, so it stays. Line 17's silent shout turning into wet paint on your own jeep is not in the other scripts; line 1's words writing themselves are new too."
+  ],
+  "S6": [
+   "pass",
+   "No real or named person. Nobody dies; the driver in line 12 is alive, the overtaking in lines 10-11 has no crash."
+  ],
+  "S7": [
+   "pass",
+   "Line 17 'गीले रंग से लिखा आता है,' is completed by line 1 'पीछे रहो!'. It reads as one sentence; no subscribe."
+  ],
+  "HI-S1": [
+   "pass",
+   "All Devanagari, everyday words; हॉर्न, ब्रेक, ट्रक, जीप, लाइन, ड्राइवर are what people say. Hardest words are घने and कोहरे, both common."
+  ],
+  "HI-S2": [
+   "fail",
+   "Line 3 is repaired: 'तो शब्द बदल जाते हैं' is how people talk. New line 2 is not: two 'तो' clauses in one breath, and 'जीप चलाते हैं' sounds like a daily habit. Lines 10, 12, 13, 15, 17 read naturally."
+  ],
+  "HI-S3": [
+   "pass",
+   "'Never Overtake This Truck': English, 4 words, one picture, does not give the twist. Kilometres used in line 8."
+  ],
+  "HI-S4": [
+   "pass",
+   "No claim that it is true and no 'made up' note in any line."
+  ],
+  "HI-S5": [
+   "pass",
+   "Rows 1, 2, 4, 10, 12, 15 re-read against the lines. Stopping is dangerous (line 2, spoken), the fog thins before Papa passes (line 10), the truck stops 'वहीं' beside the jeep (line 12), and the vehicles behind are there from line 2. One small order slip in rows 11-12."
+  ],
+  "HI-S6": [
+   "pass",
+   "Clue in line 6 (he shouts, no sound), covered by Papa's singing joke in line 7; it does not reveal that the place changes hands."
+  ],
+  "HI-S7": [
+   "pass",
+   "Line 1 (0-4 s) now has the wrong thing in it: the words have just written themselves on the truck ahead. The first change follows at about 11 s. Twist at line 13, 46.7 of 63.5 s, 74%: a hair under 75 and level with finished films."
+  ],
+  "HI-S8": [
+   "pass",
+   "No death anywhere, no blood; the driver is old and alive in line 12."
+  ],
+  "HI-S9": [
+   "fail",
+   "349 syllables by the kit's counter (346 before) against about 340: 63.5 s at 5.5 a second, 67.1 s at 5.2. Under the 70 limit, complete story, still over the guide."
+  ],
+  "HI-S10": [
+   "na",
+   "One complete story, not a series part."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S2",
+   "at": 4.2,
+   "weight": "small",
+   "what": "Line 2 is now the longest line (36 syllables, about 6.5 s): '..., रुके तो पीछे वाले ठोक देंगे, तो तुम्हारे पापा उसी ट्रक के पीछे जीप चलाते हैं'. Two 'तो' in a row, a habitual verb, and it no longer says that you are in the jeep (v1 did; the next sign is line 11). It is pure explanation just before the 8-30 s stretch where viewers left No One Cries. Shorter, with you in the jeep, would fix all of it."
+  },
+  {
+   "id": "HI-S9",
+   "at": 63.5,
+   "weight": "small",
+   "what": "349 syllables, about 9 over the guide and 3 more than round 1. Shortening line 2 would pay for most of it."
+  },
+  {
+   "id": "HI-S5",
+   "at": 42.7,
+   "weight": "small",
+   "what": "Line 11 and row 11 say the jeep is already in front; row 12 has it still drawing level with the driver's window. The storyboard must settle one order so that he is seen and heard beside the jeep."
+  },
+  {
+   "at": 0.0,
+   "weight": "small",
+   "what": "'अपने आप लिखे गए हैं' joins 'by themselves' to a passive (written by someone). 'अपने आप लिख गए हैं' or 'उभर आए हैं' is closer to speech. The meaning is clear as it is, and the loop from line 17 still closes."
+  }
+ ],
+ "summary": "The serious fault is gone: something is wrong in line 1, and the reasons for following, overtaking and hearing the driver are now in the spoken lines. What is left is small, mostly the new line 2, which is long and slightly awkward. Repair check from the text only; times are estimates from syllables."
+}
