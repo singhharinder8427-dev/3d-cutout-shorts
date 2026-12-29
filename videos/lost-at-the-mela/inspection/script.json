@@ -1,0 +1,108 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-29 07:55 UTC",
+ "subject": "script.txt",
+ "subject_sha": "80ca9e99a09508535917d6d74f9edc2ae447d4dd4dd0f988c0d2fb6dddabb3be",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "sources.md: invented story, no real fair, place, case or number named; no line states a fact as true, so there were no sources to open"
+  ],
+  "S2": [
+   "pass",
+   "ran script-check with --max 70 (limit listed in approved.md): 0 FAIL, 2 WARN (line 1 is 5.6 s, 'you' words). Without the flag only the 55 s length fails"
+  ],
+  "S3": [
+   "pass",
+   "all 16 lines read for a picture: loudspeaker and held hand (1), crying boy at microphone (2-4), silent boy beside you (5), gola cart and slipping hand (6-7), Maa (8), dragging hand (9), two boys (10-12), torn-loose hand (13), orange palm (15)"
+  ],
+  "S4": [
+   "pass",
+   "read in order as a stranger: every speaker is brought in before speaking (loudspeaker 1, crying Bittu 3, held boy seen in 5 speaks in 9, Maa in 8) and each line answers the one before. Line 14 skips the moment you take the second boy's hand, noted as small"
+  ],
+  "S5": [
+   "pass",
+   "compared with all Hindi script.txt files: no mela, gola, loudspeaker or let-go-of-the-real-one twist. The double of a loved one is near dont-come-home but was picked by the user, and staging, clue and ending differ. One phrase repeats break-the-cup, noted as small"
+  ],
+  "S6": [
+   "pass",
+   "all 16 lines checked: Ravi, Bittu, Maa and the volunteer are invented, nobody dies"
+  ],
+  "S7": [
+   "pass",
+   "line 16 'और पीछे फिर' runs into line 1 'मेले का लाउडस्पीकर कहता है', and line 1's held hand now means the wrong boy; no subscribe"
+  ],
+  "HI-S1": [
+   "pass",
+   "all lines Devanagari and everyday; काउंटर, स्पीकर, लाउडस्पीकर are words people use; no bookish word found in lines 1-16"
+  ],
+  "HI-S2": [
+   "pass",
+   "said each line aloud in my head: lines 1, 4, 7, 11, 12 are plain speech. Line 14 is the one stiff join, noted as small"
+  ],
+  "HI-S3": [
+   "pass",
+   "title.txt 'Your Brother Is Lost at the Mela': English, 7 words, one picture, twist not told; no units in the script"
+  ],
+  "HI-S4": [
+   "pass",
+   "no line claims truth and none says made up (lines 1-16)"
+  ],
+  "HI-S5": [
+   "fail",
+   "every line has a row, but the reason for the cold hand (rows 6, 9, 15) does not hold: since the grab Bittu carries the gola in his OTHER hand, so the hand you have been holding for minutes would be warm, and you would have felt the syrup long before line 15"
+  ],
+  "HI-S6": [
+   "pass",
+   "clue is the gola in line 6 (19.8 s), given as why the hand slipped, before the cold hand in line 9 (29.4 s); it does not give the twist away. Its physical logic is judged under HI-S5"
+  ],
+  "HI-S7": [
+   "pass",
+   "second person and wrong from line 1; first scare line 3 at about 8.7 s, his own name called; twist line 15 at 52.8 of 63 s, 84%; no label asked for"
+  ],
+  "HI-S8": [
+   "pass",
+   "no death in the family; nothing gory in lines 1-16; the real boy is lost in the crowd, not hurt or taken on screen"
+  ],
+  "HI-S9": [
+   "pass",
+   "341 syllables, about 63 s at 5.4 a second, one over the rough 340 but under the 70 s limit; whole story, no part 2; last line runs into line 1"
+  ],
+  "HI-S10": [
+   "na",
+   "a single film, not a series part"
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S5",
+   "at": 52.8,
+   "weight": "serious",
+   "what": "The proof of the twist contradicts itself. Line 15 says the held hand was cold and sticky from the gola, but logic.md puts the gola in his FREE hand from the first frame on and says the held hand only touched it a few minutes earlier. A hand held that long is warm, its syrup would have been felt at once, and the viewer sees the ice in the other hand. The whole ending rests on this. Needed: a simple, visible reason why THIS hand is cold and orange when line 9 calls it cold and when it is let go in line 13, and why you do not notice the syrup before line 15"
+  },
+  {
+   "at": 48.3,
+   "weight": "small",
+   "what": "Line 14: 'काउंटर वाले बिट्टू का हाथ गर्म है, तो चैन की साँस लेकर...' never says you took his hand; the join is stiff, although cold against warm must land here"
+  },
+  {
+   "at": 19.8,
+   "weight": "small",
+   "what": "Line 6 does not say the gola is orange, so 'नारंगी' in line 15 hangs only on the picture; a listener has to work out the connection in a second"
+  },
+  {
+   "at": 44.8,
+   "weight": "small",
+   "what": "Line 13 opens 'डर के मारे ... देते हो' at the same story beat as break-the-cup line 11 ('डर के मारे उसे ज़मीन पर पटक देते हो')"
+  },
+  {
+   "at": 0.0,
+   "weight": "small",
+   "what": "Line 1 is 5.6 s and the odd thing, his hand in yours, comes only in its second half; the first picture must show the held hand at once"
+  }
+ ],
+ "summary": "The hook, pace, first scare, double meaning of 'हाथ मत छोड़ना' and the loop work. It goes back for one hole: the cold, sticky hand that proves the twist is not the hand that carries the gola."
+}

@@ -5,3 +5,5 @@
 ## Rules used on purpose
 - Length limit 70 s (H4 and this batch): `node tools/script-check.mjs videos/lost-at-the-mela --max 70`.
 - 16 lines instead of 10 to 14: several are very short. "तुम" in more than three lines: the story happens to the viewer.
+- Script v1: sent back by the script gate (the cold hand had no lasting reason: the ice was in the other hand). Script v2: he drops the gola, you lead him by the hand that held it; "cold, wet"; "नारंगी" planted in line 5; the counter boy takes your hand himself.
+- For the storyboard: the first frame shows the held hand large, before the words reach it.
