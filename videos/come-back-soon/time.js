@@ -13,7 +13,7 @@ export const EV = {
   grab: W(90), pull: W(93),                     // Badi Dadi's hand, the pull
   moth: W(107) + 0.1,                           // a moth sits down on his face
   smell: 30.95,                                 // the smell comes under the door
-  knock1: W(127), knock2: W(128), voice: W(129),
+  knock1: WE(127) + 0.03, knock2: WE(128) + 0.05, voice: W(129),
   rise: W(138), un1: W(142), un2: W(143), un3: W(144), open: 39.12,
   face: 40.1, cloth: 42.58, said: W(171),      // his face in the doorway; the cloth falls off the picture; she says it again
   enter: 47.1, sit: 49.0, dawn: 50.7,
