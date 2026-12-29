@@ -44,3 +44,10 @@ Read after your own look.
 - **"Appears, vanishes or jumps":** 4.20, 13.40, 36.37 you turn on the spot; 14.13 the fright leaves the face; 16.27, 22.93, 59.0, 61.97 things enter at the edge while the lens turns; 27.87, 31.3 a step; 54.73 you walk in. 15.0 is the door leaf.
 - **"Suddenly soft" 14.97-15.03 and 58.93-59.03:** plain door and plain wall close to the lens while it turns; nothing to read there.
 - **Sound:** padlock, mat and "she is behind you" were lifted after the first check, until S5 passed. Speech recognition of the whole mix hears every sentence; it mishears single words ("तुम" at 43 s, "छुट्टी" at 57.6 s), the take alone matches the script.
+
+## Repairs after the final gate, round 1 (seconds 18-30 and 36-42 rendered again, the sound mixed again)
+- **F3 captions of 1992:** true times measured in the take (उन्नीस 40.32, सौ 40.66, बानवे 40.84, की 41.385); captions follow the voice.
+- **23.4-24.3 s:** your doorstep is empty; the three pairs and their web are there from 30.9 s, when the step is out of the picture.
+- **Before the fourth pair (54.2-54.5 s):** score, wind, crickets, heart, thread and riser stop 0.3 s before the hit. **Opening:** score 2 dB stronger for the first 4 s and the last (it loops).
+- **Mat:** the slap comes when the roll hits the floor and opens (42.6 s). **School bell** rings after "छुट्टी", not on it. No heartbeat on "तुम" (43.4 s).
+- Not changed: 55.93 s legs at the picture's edge; 14.97 s door leaf for 0.15 s; 32.25-32.45 s he runs from the shadow of the house into the sun, the edge crosses his face; captions over the moving copy at 3.0-4.5 s.
