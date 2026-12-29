@@ -1,75 +1,75 @@
 {
  "gate": "script",
- "round": 2,
+ "round": 3,
  "passed": true,
- "time": "2026-12-29 07:56 UTC",
+ "time": "2026-12-29 07:57 UTC",
  "subject": "script.txt",
- "subject_sha": "9fdfac1a05b5e89a24e039f9aa45d1a58f966bbc7ed6630f4b6f2e9b06a4c0c4",
+ "subject_sha": "e14153131fda87e049b95644adaef4f75f7a3d61103c3cfc3e2f2af3756a93ee",
  "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
  "items": {
   "S1": [
    "na",
-   "Invented story; nothing in the 17 lines is stated as fact, no real road, place or case is named, so there are no sources to open."
+   "Invented story: no real road, place, person or case is named in the 17 lines and nothing is told as fact. Changed lines 1, 2 and 11 add no claim."
   ],
   "S2": [
    "pass",
-   "Ran script-check with --max 70: 12 pass, 2 warn (17 lines, four 'you' lines), 0 fail."
+   "Ran script-check with --max 70 (listed in approved.md): 12 pass, 2 warn (17 lines, four 'you' lines), 0 fail."
   ],
   "S3": [
    "pass",
-   "Went through all 17: changing words, dripping paint, silent mouth in the mirror, the 12 stone, the dead brake, lamps in fog can all be drawn. Only line 14 is pure talk, and an empty road ahead of the jeep can carry it."
+   "Line 1 words surfacing on the truck, line 2 two people following it in fog with cars behind, line 11 hand on Papa's arm as the jeep goes ahead: all drawable. Line 14 is the only pure talk; the empty road ahead can carry it."
   ],
   "S4": [
    "pass",
-   "Nobody speaks before being brought in: you and Papa in line 2, driver in line 6 before he talks in line 12. Line 15's vehicles are the only sudden arrival (see also)."
+   "Read through as a stranger: you, Papa and the vehicles behind all arrive in line 2, the driver in line 6 before he speaks in line 12. Line 11 'निकल जाती है' now leads straight into line 12 'वहीं रुक जाता है'."
   ],
   "S5": [
    "pass",
-   "Compared the end with Last Boat again: the inherited place is the twist the user picked, so it stays. Line 17's silent shout turning into wet paint on your own jeep is not in the other scripts; line 1's words writing themselves are new too."
+   "Compared with the Last Boat script and searched all scripts for truck, jeep and wet paint: taking the trapped one's place is shared with Last Boat, which answers.md says the user picked with the topic. The silent shout that becomes paint is only here."
   ],
   "S6": [
    "pass",
-   "No real or named person. Nobody dies; the driver in line 12 is alive, the overtaking in lines 10-11 has no crash."
+   "No real or named person. Nobody dies, the overtaking in lines 10-11 has no crash and the driver is alive in line 12."
   ],
   "S7": [
    "pass",
-   "Line 17 'गीले रंग से लिखा आता है,' is completed by line 1 'पीछे रहो!'. It reads as one sentence; no subscribe."
+   "Line 17 'गीले रंग से लिखा आता है,' runs into line 1 'पीछे रहो!', and new line 1 'ये शब्द अभी अपने आप उभर आए हैं' still fits after it. No subscribe."
   ],
   "HI-S1": [
    "pass",
-   "All Devanagari, everyday words; हॉर्न, ब्रेक, ट्रक, जीप, लाइन, ड्राइवर are what people say. Hardest words are घने and कोहरे, both common."
+   "All Devanagari and everyday words. New words उभर आए and घने are common speech; हॉर्न, ब्रेक, ट्रक, जीप are what people say."
   ],
   "HI-S2": [
-   "fail",
-   "Line 3 is repaired: 'तो शब्द बदल जाते हैं' is how people talk. New line 2 is not: two 'तो' clauses in one breath, and 'जीप चलाते हैं' sounds like a daily habit. Lines 10, 12, 13, 15, 17 read naturally."
+   "pass",
+   "Line 2 repaired: one 'तो' clause, present action 'चल रहे हो', and you are in it again. Line 1 'उभर आए हैं' replaces the odd passive. Line 11 reads naturally too."
   ],
   "HI-S3": [
    "pass",
-   "'Never Overtake This Truck': English, 4 words, one picture, does not give the twist. Kilometres used in line 8."
+   "'Never Overtake This Truck': English, 4 words, one picture, does not tell the twist. Kilometres in line 8."
   ],
   "HI-S4": [
    "pass",
-   "No claim that it is true and no 'made up' note in any line."
+   "No claim that it is true and no 'made up' note in any of the 17 lines."
   ],
   "HI-S5": [
    "pass",
-   "Rows 1, 2, 4, 10, 12, 15 re-read against the lines. Stopping is dangerous (line 2, spoken), the fog thins before Papa passes (line 10), the truck stops 'वहीं' beside the jeep (line 12), and the vehicles behind are there from line 2. One small order slip in rows 11-12."
+   "17 rows for 17 lines. Row 12 now follows row 11 in one order: jeep's nose in front, driver's window beside its back seat, then the truck stops. Row 2's reason not to stop is spoken in line 2."
   ],
   "HI-S6": [
    "pass",
-   "Clue in line 6 (he shouts, no sound), covered by Papa's singing joke in line 7; it does not reveal that the place changes hands."
+   "Clue in line 6 (he shouts, no sound), covered by Papa's singing joke in line 7; it does not say that the first one cannot stop or that the place changes hands."
   ],
   "HI-S7": [
    "pass",
-   "Line 1 (0-4 s) now has the wrong thing in it: the words have just written themselves on the truck ahead. The first change follows at about 11 s. Twist at line 13, 46.7 of 63.5 s, 74%: a hair under 75 and level with finished films."
+   "Wrong from line 1 (words surface by themselves), first change in line 3 at about 9 s. Twist at line 13, 45.3 of 62 s = 73%, just under 75; the paint's meaning lands only in line 17, as answers.md says."
   ],
   "HI-S8": [
    "pass",
-   "No death anywhere, no blood; the driver is old and alive in line 12."
+   "No death in the family or anywhere else, no blood; the old driver lives and is freed in line 12."
   ],
   "HI-S9": [
-   "fail",
-   "349 syllables by the kit's counter (346 before) against about 340: 63.5 s at 5.5 a second, 67.1 s at 5.2. Under the 70 limit, complete story, still over the guide."
+   "pass",
+   "341 syllables by the kit's counter (349 before), line 2 down from 36 to 28: 62.0 s at 5.5 a second, 65.6 s at 5.2. At the guide of about 340 and under 70. Whole story, closed loop."
   ],
   "HI-S10": [
    "na",
@@ -78,28 +78,10 @@
  },
  "faults": [
   {
-   "id": "HI-S2",
    "at": 4.2,
    "weight": "small",
-   "what": "Line 2 is now the longest line (36 syllables, about 6.5 s): '..., रुके तो पीछे वाले ठोक देंगे, तो तुम्हारे पापा उसी ट्रक के पीछे जीप चलाते हैं'. Two 'तो' in a row, a habitual verb, and it no longer says that you are in the jeep (v1 did; the next sign is line 11). It is pure explanation just before the 8-30 s stretch where viewers left No One Cries. Shorter, with you in the jeep, would fix all of it."
-  },
-  {
-   "id": "HI-S9",
-   "at": 63.5,
-   "weight": "small",
-   "what": "349 syllables, about 9 over the guide and 3 more than round 1. Shortening line 2 would pay for most of it."
-  },
-  {
-   "id": "HI-S5",
-   "at": 42.7,
-   "weight": "small",
-   "what": "Line 11 and row 11 say the jeep is already in front; row 12 has it still drawing level with the driver's window. The storyboard must settle one order so that he is seen and heard beside the jeep."
-  },
-  {
-   "at": 0.0,
-   "weight": "small",
-   "what": "'अपने आप लिखे गए हैं' joins 'by themselves' to a passive (written by someone). 'अपने आप लिख गए हैं' or 'उभर आए हैं' is closer to speech. The meaning is clear as it is, and the loop from line 17 still closes."
+   "what": "With the shorter line 2 the spoken words no longer say you are in a jeep: 'तुम और पापा उसी के पीछे चल रहे हो' could be on foot until 'जीप' in line 11 (38 s). The horn in line 3 helps, but the picture must show the jeep clearly by line 2."
   }
  ],
- "summary": "The serious fault is gone: something is wrong in line 1, and the reasons for following, overtaking and hearing the driver are now in the spoken lines. What is left is small, mostly the new line 2, which is long and slightly awkward. Repair check from the text only; times are estimates from syllables."
+ "summary": "The three listed faults and the line 1 wording are repaired, and the changed lines broke nothing serious; one small new point is that the jeep is not named before line 11. Judged from the text only; times are estimates from syllables. The tool refuses --repair because round 2 had passed, so all 17 checks were answered again on the changed file."
 }

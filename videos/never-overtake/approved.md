@@ -7,3 +7,4 @@
 - Length limit 70 s (H4): `node tools/script-check.mjs videos/never-overtake --max 70`.
 - 17 lines instead of 10 to 14: many are very short.
 - The last line stops at a comma: line 1 ("पीछे रहो!") is the rest of its sentence. That is the loop.
+- Script v3 (29 Dec 2026) passed the script gate. For the storyboard: the open jeep must be plain to see by line 2; the driver's silent mouth and the new words stand in one picture (lines 6, 10), and yours in line 17.

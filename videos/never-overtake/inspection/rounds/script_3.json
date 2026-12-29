@@ -1,0 +1,87 @@
+{
+ "gate": "script",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-29 07:57 UTC",
+ "subject": "script.txt",
+ "subject_sha": "e14153131fda87e049b95644adaef4f75f7a3d61103c3cfc3e2f2af3756a93ee",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "Invented story: no real road, place, person or case is named in the 17 lines and nothing is told as fact. Changed lines 1, 2 and 11 add no claim."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check with --max 70 (listed in approved.md): 12 pass, 2 warn (17 lines, four 'you' lines), 0 fail."
+  ],
+  "S3": [
+   "pass",
+   "Line 1 words surfacing on the truck, line 2 two people following it in fog with cars behind, line 11 hand on Papa's arm as the jeep goes ahead: all drawable. Line 14 is the only pure talk; the empty road ahead can carry it."
+  ],
+  "S4": [
+   "pass",
+   "Read through as a stranger: you, Papa and the vehicles behind all arrive in line 2, the driver in line 6 before he speaks in line 12. Line 11 'निकल जाती है' now leads straight into line 12 'वहीं रुक जाता है'."
+  ],
+  "S5": [
+   "pass",
+   "Compared with the Last Boat script and searched all scripts for truck, jeep and wet paint: taking the trapped one's place is shared with Last Boat, which answers.md says the user picked with the topic. The silent shout that becomes paint is only here."
+  ],
+  "S6": [
+   "pass",
+   "No real or named person. Nobody dies, the overtaking in lines 10-11 has no crash and the driver is alive in line 12."
+  ],
+  "S7": [
+   "pass",
+   "Line 17 'गीले रंग से लिखा आता है,' runs into line 1 'पीछे रहो!', and new line 1 'ये शब्द अभी अपने आप उभर आए हैं' still fits after it. No subscribe."
+  ],
+  "HI-S1": [
+   "pass",
+   "All Devanagari and everyday words. New words उभर आए and घने are common speech; हॉर्न, ब्रेक, ट्रक, जीप are what people say."
+  ],
+  "HI-S2": [
+   "pass",
+   "Line 2 repaired: one 'तो' clause, present action 'चल रहे हो', and you are in it again. Line 1 'उभर आए हैं' replaces the odd passive. Line 11 reads naturally too."
+  ],
+  "HI-S3": [
+   "pass",
+   "'Never Overtake This Truck': English, 4 words, one picture, does not tell the twist. Kilometres in line 8."
+  ],
+  "HI-S4": [
+   "pass",
+   "No claim that it is true and no 'made up' note in any of the 17 lines."
+  ],
+  "HI-S5": [
+   "pass",
+   "17 rows for 17 lines. Row 12 now follows row 11 in one order: jeep's nose in front, driver's window beside its back seat, then the truck stops. Row 2's reason not to stop is spoken in line 2."
+  ],
+  "HI-S6": [
+   "pass",
+   "Clue in line 6 (he shouts, no sound), covered by Papa's singing joke in line 7; it does not say that the first one cannot stop or that the place changes hands."
+  ],
+  "HI-S7": [
+   "pass",
+   "Wrong from line 1 (words surface by themselves), first change in line 3 at about 9 s. Twist at line 13, 45.3 of 62 s = 73%, just under 75; the paint's meaning lands only in line 17, as answers.md says."
+  ],
+  "HI-S8": [
+   "pass",
+   "No death in the family or anywhere else, no blood; the old driver lives and is freed in line 12."
+  ],
+  "HI-S9": [
+   "pass",
+   "341 syllables by the kit's counter (349 before), line 2 down from 36 to 28: 62.0 s at 5.5 a second, 65.6 s at 5.2. At the guide of about 340 and under 70. Whole story, closed loop."
+  ],
+  "HI-S10": [
+   "na",
+   "One complete story, not a series part."
+  ]
+ },
+ "faults": [
+  {
+   "at": 4.2,
+   "weight": "small",
+   "what": "With the shorter line 2 the spoken words no longer say you are in a jeep: 'तुम और पापा उसी के पीछे चल रहे हो' could be on foot until 'जीप' in line 11 (38 s). The horn in line 3 helps, but the picture must show the jeep clearly by line 2."
+  }
+ ],
+ "summary": "The three listed faults and the line 1 wording are repaired, and the changed lines broke nothing serious; one small new point is that the jeep is not named before line 11. Judged from the text only; times are estimates from syllables. The tool refuses --repair because round 2 had passed, so all 17 checks were answered again on the changed file."
+}
