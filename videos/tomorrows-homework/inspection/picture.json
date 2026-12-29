@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 2,
- "passed": false,
- "time": "2026-12-29 12:48 UTC",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-29 13:00 UTC",
  "subject": "scene.js",
- "subject_sha": "cfbf8fadfd25151d294d1021398adba866cf4d28de9387db81ef3cf717db0f32",
- "sources": "e2480af8bd1e27a8e9d1dafe163f3c45096910485d17c341f2ccb1163d5c73a3",
+ "subject_sha": "9811266a2949b48b94a2d367284393165e833846f6937aa94c824fa1203621a1",
+ "sources": "bc1c9c0269249702ba31688ac07c52171aef9db98e525c8be478d9daf758187c",
  "items": {
   "P1": [
    "pass",
@@ -21,7 +21,7 @@
   ],
   "P4": [
    "fail",
-   "55.82 to 55.85 s: he now goes down on bent legs first, but both legs are still replaced by the round blue sitting base in one frame, lower left near the lens"
+   "55.90 to 55.93 s: the bent legs still turn into the blue sitting base in one frame, now lower left at the picture's edge while the eye is on the hand and the copy. Also 36.27 to 36.30 s, his small shoes become a big pair in one frame"
   ],
   "P5": [
    "pass",
@@ -40,16 +40,16 @@
    "no animals in the film, only a small spider on the shoes at 17 and 54 s"
   ],
   "P9": [
-   "fail",
-   "The hand moved to the copy's right edge, but the arm still goes through the paper: at 25.4 s the shoulder stub goes behind the page and the forearm comes out of the middle of the white sheet up to the hand. Same at 13.9, 19.8, 27.2, 28.97, 32.47, 33.97 (a hooked line over the red words) and 35.17 s. Overhead at 24.0-25.0 s and at 45.8 s it is right"
+   "pass",
+   "The arm no longer goes through the paper: full-size 19.8, 20.6, 25.4, 30.6, 35.17, 36.0, 36.27 s and half-size 27.2, 28.97, 32.47, 33.97 s show the whole bent arm in the gap between jacket and page, hand on the right edge, writing free. Ma'am's pointing arm at 48.9, 49.6 and 50.0 s comes round the left edge in front of the page"
   ],
   "P10": [
    "pass",
    "55.82 to 56.3 s frame by frame: hand reaches the lying pencil at about 55.9, stays beside it while it tilts up at 56.07-56.2 and holds it from 56.23; no more sliding across the page alone"
   ],
   "P11": [
-   "fail",
-   "55.85 to 57.6 s: sitting base and jacket now end clear of the fourth desk, he sits on the mat; but at 55.72-55.78 s the pencil end of the boy with the 7 still pokes out through the back of your jacket"
+   "pass",
+   "55.70, 55.73, 55.77, 55.80 s frame by frame: no pencil end through the jacket; at 55.93-56.0 s the base sits on the mat, clear of the desk"
   ],
   "P12": [
    "pass",
@@ -69,7 +69,7 @@
   ],
   "P16": [
    "fail",
-   "58.8-59.05 s is repaired: window wall, then Maa, no leaf. 14.93-15.03 s: the green door leaf still fills about half to two thirds of the frame for some 0.15 s; the lens passes beside it, not through"
+   "14.93 to 15.03 s unchanged: the green door leaf fills about half to two thirds of the frame for some 0.15 s; the lens goes past it, not through"
   ],
   "P17": [
    "pass",
@@ -146,21 +146,15 @@
  },
  "faults": [
   {
-   "id": "P9",
-   "at": 25.4,
-   "what": "The arm holding the copy still pierces the paper: upper arm goes behind the page, forearm comes out of the middle of the sheet to the hand at the edge. Plain at 25.4, 28.97, 32.47, 33.97 (hook-shaped line over the writing), also 13.9, 19.8, 27.2, 35.17 s, on the brightest and most watched prop. Standing Order 15: the arm bends out to the side. Keep the elbow outside the page's edge, or the whole arm behind the page with only the hand in front",
-   "weight": "serious"
-  },
-  {
    "id": "P4",
-   "at": 55.85,
-   "what": "Sitting down: legs are still swapped for the sitting base in one frame, now lower and mostly at the picture's edge",
+   "at": 55.93,
+   "what": "Legs swapped for the sitting base in one frame, at the lower left edge of the picture",
    "weight": "small"
   },
   {
-   "id": "P11",
-   "at": 55.75,
-   "what": "The red end of the neighbour's pencil sticks out through the back of your jacket for about three frames (55.72-55.78 s)",
+   "id": "P4",
+   "at": 36.3,
+   "what": "Taking the shoes off: between 36.27 and 36.30 s his small shoes are replaced in one frame by the pair on the step, which is clearly bigger, while the picture is almost still. He then steps back out of them",
    "weight": "small"
   },
   {
@@ -170,20 +164,15 @@
    "weight": "small"
   },
   {
-   "at": 30.3,
-   "what": "While the copy swings in front of you it covers your lower lip, and the hand lies in the middle of the page on the word 'kal'",
+   "at": 50.3,
+   "what": "Ma'am's right hand has left the copy by 50.1 s and her left hand by 50.2 s, but the copy goes on hanging upright in front of her sari with no hand seen on it until he covers it at about 50.85 s. The eye is on his scream and run. Keep her right hand on the edge until 50.9 s",
    "weight": "small"
   },
   {
-   "at": 50.13,
-   "what": "Ma'am's red pen lies across the copy and seems stuck through the page while she holds it (50.10-50.13 s)",
-   "weight": "small"
-  },
-  {
-   "at": 13.6,
-   "what": "The caption still lies over the red writing on the moving copy at 13.4-13.9 s (left unchanged by the maker)",
+   "at": 19.8,
+   "what": "The pencil passes over his chin to the corner of his mouth for a few frames as the hand crosses to the page (19.77-19.80 s)",
    "weight": "small"
   }
  ],
- "summary": "Repair check: the desk, faces, doorway surprise, bags, Maa's calm smile, lantern, broom and danda are repaired, but the arm that holds the copy still runs through the paper for much of the film, so it goes back for that one point. Judged from still frames, single-frame steps at the joins, not from motion; sound was not judged."
+ "summary": "Repair check: the serious fault is gone, the arm holding the copy now bends beside the page and nothing crosses the writing, and the pencil through the jacket, the covered lip at 30.3 s and the caption over the red words at 13.6 s are repaired too. Only small things remain (two one-frame swaps, the near door leaf, the copy without a hand for about 0.7 s at 50 s); judged from stills and single-frame steps, not from motion, and sound was not judged."
 }
