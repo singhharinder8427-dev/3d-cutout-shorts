@@ -64,7 +64,7 @@ function build(shot) {
       all.you.legs.userData.bare(T > 36.28); }
     // ---------------- Ma'am
     { const g = GO.maam(T), sit = SITS.maam(T), low = T < 5.6 || end, kn = !low && sit > 0; put('maam', { x: g.x, z: g.z, y: low ? seatY(0.15, SIZE.maam) + 0.004 * Math.sin(T * 9) * (T < 2.9 ? 1 : 0) : g.bob - 0.42 * sit, seat: low || kn, look: low ? 'maamSit' : 'maam', hem: true, feet: g.feet, dir: g.dir, lean: 0.03 * Math.sin(T * 0.9) + (T > 19.8 && T < 22.4 ? 0.03 : 0) - (kn ? 0.08 * sit : 0) }); }
-    { const g = GO.maa(T), laugh = T > 34.9 && T < 36.8 ? 0.012 * Math.abs(Math.sin(T * 8.5)) : 0; put('maa', { show: SEEN.maa(T), x: g.x, z: g.z, y: g.bob + laugh, feet: g.feet, dir: g.dir, hem: true, lean: 0.02 * Math.sin(T * 1.7) }); }
+    { const g = GO.maa(T), laugh = T > 34.9 && T < 36.8 ? 0.012 * Math.abs(Math.sin(T * 8.5)) : 0; put('maa', { show: SEEN.maa(T), x: g.x, z: g.z, y: g.bob + laugh, feet: g.feet, dir: g.dir, hem: true, flip: flip([36.88]), lean: 0.02 * Math.sin(T * 1.7) }); }
     put('press', { show: SEEN.press(T), x: P.press[0], z: P.press[1], hem: true, lean: 0.03 * Math.sin(T * 3.1) * (T < 28.2 ? 1 : 0.2) });
     for (const n of ['k1', 'k2', 'k3']) { const [x, z] = end ? BACK[n] : KIDS[n]; put(n, { show: SEEN.kids(T), x: x - (n === 'k2' && !end ? 0.03 : 0), z, y: seatY(end && n !== 'k3' ? 0.52 : 0.14, SIZE[n]), seat: true, hem: true, lean: 0.018 * Math.sin(T * 1.6) * (T > 49.2 && T < 54.9 ? 0 : 1) }); }
     for (const n of ['p1', 'p2']) { const g = GO[n](T), sit = SITS.p(T); put(n, { show: SEEN.pupils(T), x: g.x, z: g.z, y: sit > 0 ? seatY(0.13, SIZE[n]) * sit : g.bob, seat: sit > 0.45, look: n, feet: g.feet, dir: g.dir, lean: T < 3 ? 0.04 * Math.sin(T * 6 + (n === 'p1' ? 0 : 2)) : 0 }); }
