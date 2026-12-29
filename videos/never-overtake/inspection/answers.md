@@ -12,3 +12,12 @@
 
 # Answers to the one-go report
 - **34.50 s "truck at right jumps":** it is the truck's painted side sliding into the picture as the jeep passes at about 7 m/s; it enters at the edge and moves on evenly (no jump in the stills 34.47, 34.50, 34.65).
+
+# Answers to the picture gate, round 1: repaired
+- Your scream and the driver's are new mouths (`howl`, `oldHowl`): a tall open throat, corners down, teeth above, never the laughing mouth. Also at 34-35.4 s.
+- The driver now cries: tears run over cheeks and beard, sobbing mouth, wet eyes.
+- He sits on a higher, longer bench and goes down with the cab as it dips; his fists hold the wheel. Papa's too (41 s).
+- The shawl is a woven cloth over the knees with a border and a fringe; it no longer rises.
+- "हाथ पकड़ते": Papa holds you off with his left hand, you hang on to that arm with both hands, above the wheel, in front of the light seat.
+- Papa's hair no longer comes through the muffler; the mirror is smaller and shows the cab and the jeep's own lamps behind his head; opening seconds 0-4 each move more than 0.5 m; the turn at 52.5 s is quicker.
+- Left as it is: at 41.0-41.6 s Papa's face covers part of yours while the lens arrives; the line is his foot and the wheel.

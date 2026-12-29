@@ -18,6 +18,8 @@ export const EV = {
 export const roadX = track([[0, 0], [EV.out, 0], [31.7, -1.15], [33.1, -1.15], [34.3, -2.4], [37.2, -2.4], [44.5, 0]]);
 /** the truck: the same crawl all the time, never backwards; on "ruk" it brakes and stands. It keeps its lane, so across it moves only as the road does. */
 export const truckRoll = (T) => V0 * Math.min(T, EV.brake - 0.1) + (T > EV.brake - 0.1 ? 0.5 * (1 - Math.exp(-(T - EV.brake + 0.1) * V0 / 0.5)) : 0), truckX = (T) => roadX(T), truckZ = (T) => -6.2 + dist(T) - truckRoll(T);
+/** the truck's nose goes down as it brakes, and springs back (radians) */
+export const dip = (T) => { const u = T - EV.brake + 0.02; return u > 0 ? 0.034 * Math.sin(Math.min(u, 1.6) * 7.5) * Math.exp(-u * 2.6) : 0; }, dipY = (T) => -4.28 * dip(T) - 0.7 * Math.abs(dip(T));
 /** the wheel in Papa's hands, + = right */
 export const steer = (T) => 0.03 * Math.sin(T * 1.9) + track([[29.3, 0], [30.2, 0.42], [31.3, 0], [32.9, 0], [33.6, 0.4], [34.3, 0], [35.2, -0.3], [38, 0], [41.2, 0], [41.5, 0.3], [41.9, -0.3], [42.3, 0.2], [42.8, 0]])(T);
 /** the kilometre stone: the same one, again and again; z where it stands at time T */
