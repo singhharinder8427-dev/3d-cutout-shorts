@@ -34,9 +34,14 @@
    "2026-12-29 12:00 UTC",
    "storyboard",
    "fourth plan check, allowed by the user"
+  ],
+  [
+   "2026-12-29 12:03 UTC",
+   "build",
+   "scene written, first pictures"
   ]
  ],
- "stage": "storyboard",
- "note": "fourth plan check, allowed by the user",
- "time": "2026-12-29 12:00 UTC"
+ "stage": "build",
+ "note": "scene written, first pictures",
+ "time": "2026-12-29 12:03 UTC"
 }
