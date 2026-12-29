@@ -1,0 +1,14 @@
+// The real camera curve, checked by arithmetic before anything is drawn: node videos/come-back-soon/route_check.mjs [v]
+import { CAM, seen } from './route.js'; import { visible } from './cover.mjs'; import { END } from './time.js';
+import { PEOPLE } from './plan.js';
+let bad = 0; const say = (s) => { bad++; console.log('  ' + s); }, dt = 1 / 30; let v = 0, w = 0, tv, tw, ty = 0, tp = 0, sy = 0, sp = 0, still = 0, sm = 0, len = 0, p = CAM(0);
+for (let i = 1; i <= END * 30; i++) { const T = i * dt, c = CAM(T), d = Math.hypot(...c.p.map((q, k) => q - p.p[k])), a = Math.hypot(c.h - p.h, c.v - p.v) * 180 / Math.PI; len += d; if (d / dt > v) { v = d / dt; tv = T; } if (a / dt > w) { w = a / dt; tw = T; } const dy = c.p[1] - p.p[1], dv = c.v - p.v; if (Math.abs(dy) > 2e-4) { if (sy * dy < 0) ty++; sy = dy; } if (Math.abs(dv) > 3e-3) { if (sp * dv < 0) tp++; sp = dv; } if (d / dt < 0.05 && a / dt < 0.8) { still += dt; sm = Math.max(sm, still); } else { if (still > 1) console.log(`  slow until ${T.toFixed(1)} for ${still.toFixed(1)} s`); still = 0; }
+  // walls: the front wall z 0 (door x -0.75..0.75), the wall to the city x 3 (doorway z -4.35..-3.1)
+  if (c.p[2] * p.p[2] <= 0 && Math.abs(c.p[0]) > 0.5) say(`${T.toFixed(1)} s: through the front wall at x ${c.p[0].toFixed(2)}`);
+  if ((c.p[0] - 3) * (p.p[0] - 3) <= 0 && (c.p[2] < -4.1 || c.p[2] > -3.35)) say(`${T.toFixed(1)} s: through the side wall at z ${c.p[2].toFixed(2)}`); p = c; }
+// every named face: whole, above the captions, and how much of it nearer heads hide
+const row = {}, HIDE = {};
+for (let T = 0; T <= END; T += 0.1) { const on = PEOPLE(T), heads = Object.fromEntries(Object.entries(on).map(([n, q]) => [n, [q.p, q.r]])), vis = visible(T, heads);
+  for (const [n, q] of Object.entries(on)) { if (!q.star) continue; const s = seen(T, q.p), c = CAM(T), k = Math.tan(c.fov * Math.PI / 360) * s.z * 2, hy = q.r / k, hx = hy * 16 / 9, e = []; if (s.z < 0.5) e.push('behind or on the lens'); else { if (s.x - hx < 0.004) e.push(`left ${(s.x - hx).toFixed(2)}`); if (s.x + hx > 0.996) e.push(`right ${(s.x + hx).toFixed(2)}`); if (s.y - hy < 0.01) e.push(`top ${(s.y - hy).toFixed(2)}`); if (s.y + hy > 0.645) e.push(`low ${(s.y + hy).toFixed(2)}`); if (!e.length && vis[n] < 0.72) e.push(`hidden ${(100 * vis[n]).toFixed(0)}% seen`); if (hy * 2 < 0.075) e.push(`small ${(hy * 2).toFixed(3)}`); } if (e.length) (row[n] ||= []).push(`${T.toFixed(1)}: ${e.join(' ')}`); } }
+for (const k in row) say(`${k}: ${row[k].length} bad: ${row[k].filter((_, i, a) => i < 3 || i > a.length - 3 || i % 4 === 0).join(' | ')}`); void HIDE;
+console.log(`${len.toFixed(1)} m, fastest ${v.toFixed(1)} m/s at ${tv.toFixed(1)}, fastest turn ${w.toFixed(0)} deg/s at ${tw.toFixed(1)}, still at most ${sm.toFixed(1)} s, height turns ${ty}, tilt turns ${tp}; ${bad} problems`);

@@ -9,9 +9,19 @@
    "2026-12-29 08:01 UTC",
    "waiting_voice",
    "script v5 passed the gate, about 65 s"
+  ],
+  [
+   "2026-12-29 08:28 UTC",
+   "voice",
+   "take received, 73.4 s as recorded"
+  ],
+  [
+   "2026-12-29 08:40 UTC",
+   "storyboard",
+   "storyboard written, route tested on paper"
   ]
  ],
- "stage": "waiting_voice",
- "note": "script v5 passed the gate, about 65 s",
- "time": "2026-12-29 08:01 UTC"
+ "stage": "storyboard",
+ "note": "storyboard written, route tested on paper",
+ "time": "2026-12-29 08:40 UTC"
 }

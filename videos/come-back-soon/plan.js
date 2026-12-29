@@ -1,0 +1,46 @@
+// Who is where, when. Pure numbers (no three.js): used by the scene, by route_check.mjs and by the props table. Metres; the door is x -0.75..0.75 in the wall z 0, the hall is z < 0, the porch and the lane z > 0.
+import { clamp01, END, EV, lerp, sm } from './time.js';
+export const SIZE = { you: 0.62, dada: 0.84, bade: 0.86, badi: 0.74, papa: 0.88, mummy: 0.8, chacha: 0.86, chachi: 0.8, girl: 0.5, b1: 0.86, b2: 0.84 };
+export const HIPK = 0.611, HEADK = 1.349, RK = 0.3325, seatY = (h, s) => h - HIPK * s;
+/** Walks: [t0, t1, [x, z] from, to, run?]. Between them a person stands where the last one ended; { at: t, to: [x, z] } moves somebody nobody can see. */
+export function walker(moves, start) {
+  const list = moves.map((m) => { if (!Array.isArray(m)) return m; const [t0, t1, a, b, run] = m, d = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.max(2, Math.round(d / (run ? 0.5 : 0.42))), tau = (t1 - t0) / (n + 1); return { t0, t1, a, b, run, d, n, tau, dir: [(b[0] - a[0]) / d, (b[1] - a[1]) / d], L: d / n }; });
+  const at = (T) => {
+    let p = start, dir = null;
+    for (const m of list) {
+      if (m.at !== undefined) { if (T >= m.at) p = m.to; continue; }
+      if (T < m.t0) break; dir = m.dir; if (T >= m.t1) { p = m.b; continue; }
+      const k = Math.min(m.n, Math.floor((T - m.t0) / m.tau)), s = clamp01((T - m.t0 - k * m.tau) / m.tau), after = (j) => { const u = [0, 0]; for (let i = 0; i < j; i++) { if (i < m.n) u[i % 2] = m.L * (i + 1); else u[m.n % 2] = m.d; } return u; }, A = after(k), B = after(k + 1);
+      const feet = [0, 1].map((f) => { const mv = A[f] !== B[f], u = mv ? lerp(A[f], B[f], sm(0.04, 0.96, s)) : A[f], o = (f ? 1 : -1) * 0.06; return [m.a[0] + m.dir[0] * u - m.dir[1] * o, mv ? (m.run ? 0.15 : 0.075) * Math.sin(Math.PI * s) : 0, m.a[1] + m.dir[1] * u + m.dir[0] * o]; }), mid = lerp((A[0] + A[1]) / 2, (B[0] + B[1]) / 2, s);
+      return { x: m.a[0] + m.dir[0] * mid, z: m.a[1] + m.dir[1] * mid, feet, dir: m.dir, run: !!m.run, bob: (m.run ? 0.036 : 0.016) * Math.sin(Math.PI * s) };
+    }
+    return { x: p[0], z: p[1], feet: null, dir, run: false, bob: 0 };
+  };
+  at.falls = list.filter((m) => m.t0 !== undefined).flatMap((m) => Array.from({ length: m.n + 1 }, (_, k) => ({ t: +(m.t0 + m.tau * (k + 1)).toFixed(3), run: !!m.run, x: m.a[0] + m.dir[0] * Math.min(m.d, m.L * (k + 1)), z: m.a[1] + m.dir[1] * Math.min(m.d, m.L * (k + 1)) }))); return at;
+}
+export const COT = { y: 0.42, bade: [1.72, -0.78], dada: [1.24, -0.78] };
+export const GO = {
+  you: walker([{ at: 13.45, to: [5.6, -4.12] }, { at: 18.0, to: [-0.5, -1.4] }, [21.45, 22.75, [-0.5, -1.4], [1.16, -1.3]], [24.18, 24.72, [1.16, -1.3], [0.9, -1.55]], { at: 28.3, to: [0.42, -1.85] }, { at: 50.85, to: [0.28, -1.0] }, [51.02, 52.8, [0.28, -1.0], [-0.5, 2.0], 1], [57.95, 58.95, [-0.5, 2.0], [-1.25, 4.2], 1]], [0.55, -1.5]),
+  dada: walker([{ at: 13, to: [6.42, -3.42] }, [14.0, 14.72, [6.42, -3.42], [7.5, -4.6]], { at: 14.8, to: [7.5, -4.6] }, [14.95, 15.85, [7.5, -4.6], [6.3, -3.42]], { at: 30, to: [-0.28, 0.98] }, [39.85, 40.5, [-0.28, 0.98], [-0.28, -0.12]], [47.1, 48.65, [-0.28, -0.12], [1.18, -0.7]], { at: 52.0, to: [-0.28, 0.32] }], [6.42, -3.42]),
+  bade: walker([[37.55, 38.42, [1.6, -0.62], [0.5, -0.36]], [45.7, 46.85, [0.5, -0.36], [1.68, -0.68]], { at: 52.0, to: [0.42, 0.32] }], COT.bade),
+  badi: walker([{ at: 4.9, to: [-1.08, -0.95] }, { at: 18, to: [-1.2, -1.5] }, [22.55, 23.55, [-1.2, -1.5], [0.7, -1.2]], [24.2, 24.75, [0.7, -1.2], [0.42, -1.4]], { at: 29.9, to: [-1.62, -1.75] }], [-0.84, 0.7]),
+  papa: walker([{ at: 15, to: [0.5, -0.42] }, { at: 30, to: [-0.6, -1.15] }, { at: 50.8, to: [-0.1, 0.75] }, [51.0, 53.4, [-0.1, 0.75], [1.1, 6.2], 1]], [-0.52, -1.25]),
+  mummy: walker([{ at: 15, to: [-1.75, -2.4] }, { at: 30, to: [-0.98, -1.3] }, { at: 50.8, to: [0.42, 0.95] }, [51.0, 53.4, [0.42, 0.95], [1.75, 6.5], 1]], [-1.6, -2.75]),
+  chacha: walker([[0.0, 1.75, [0.2, 1.5], [1.6, 4.3]], { at: 4.9, to: [0.06, -0.75] }, [6.2, 9.6, [0.06, -0.75], [-0.02, 0.55]], { at: 15, to: [-0.16, -0.42] }], [0.2, 1.5]),
+  chachi: walker([{ at: 4.9, to: [1.0, -1.0] }], [0.87, 0.55]),
+  girl: walker([[1.55, 2.1, [0.38, 1.2], [0.6, 0.95]], { at: 4.9, to: [0.97, -1.75] }], [0.38, 1.2]),
+  b1: walker([[6.4, 9.6, [-0.42, -0.5], [-0.42, 0.95]]], [-0.42, -0.5]), b2: walker([[6.4, 9.6, [0.36, -0.2], [0.34, 1.15]]], [0.36, -0.2]),
+};
+/** how deep somebody sits: 1 on the seat, 0 on their feet */
+export const SIT = { bade: (T) => 1 - sm(37.12, 37.5, T) + sm(46.9, 47.25, T), dada: (T) => sm(48.7, 49.1, T) * (T < 52 ? 1 : 0), you: (T) => (T > 28.3 && T < 50.8 ? 1 : 0), papa: (T) => (T > 30 && T < 50 ? 1 : 0), mummy: (T) => (T > 30 && T < 50 || T < 14 ? 1 : 0) };
+export const seatH = { bade: COT.y, dada: COT.y, you: 0.13, papa: 0.13, mummy: 0.13 };
+export const SEEN = {
+  you: (T) => T > 4.85 && T < 59.2, dada: (T) => T > 13 && T < 18.2 || T > 38.9, bade: () => true, badi: (T) => T < 50.5, papa: (T) => T > 5 && T < 55, mummy: (T) => T > 5 && T < 55, chacha: (T) => T < 29, chachi: (T) => T < 14, girl: (T) => T < 14, b1: (T) => T > 5 && T < 13.4, b2: (T) => T > 5 && T < 13.4,
+};
+/** they shrink back along the floor when the door opens */
+export const scoot = (T) => -0.62 * sm(39.15, 39.75, T);
+export function placeOf(n, T) { const g = GO[n](T), k = SIT[n] ? SIT[n](T) : 0; let { x, z } = g; if ((n === 'papa' || n === 'mummy') && T > 30 && T < 50) x += scoot(T); if (n === 'bade' && k > 0 && T < 52) { const c = COT.bade; x = lerp(x, T < 40 ? c[0] : c[0], T < 40 ? k : k); z = lerp(z, c[1], k); } if (n === 'dada' && k > 0) { x = lerp(x, COT.dada[0], k); z = lerp(z, COT.dada[1], k); } const y = k ? lerp(g.bob, seatY(seatH[n], SIZE[n]), k) : g.bob; return { ...g, x, y, z, seat: k > 0.5, sit: k }; }
+/** the times in which a face is meant to be read whole */
+export const STAR = { badi: [[0, 4.4], [9.9, 11.1], [23.5, 26], [44.9, 46.7]], chachi: [[0, 4.4], [9.9, 11.0]], girl: [[0.6, 4.3], [9.9, 11.0]], you: [[8.0, 11.2], [14.4, 17.2], [22.8, 26], [30.4, 38.0], [54.2, 57.9]], papa: [[10, 11.2], [36.6, 37.2]], mummy: [[6.4, 6.8], [36.6, 37.2]], bade: [[12.0, 13.1], [22.8, 36], [37.6, 38.3], [39.9, 44.2], [48.4, 50.7], [53.9, END]].filter((q) => q[0] !== 22.8).concat([[22.8, 29.3]]), dada: [[15.8, 17.2], [40.45, 44.2], [47.6, 50.7], [53.9, END]], chacha: [[0, 0.4], [19.3, 21.3]] };
+export const PEOPLE = (T) => Object.fromEntries(Object.keys(GO).filter((n) => SEEN[n](T)).map((n) => { const p = placeOf(n, T), s = SIZE[n]; return [n, { p: [p.x, p.y + HEADK * s, p.z], r: RK * s, star: (STAR[n] || []).some(([a, b]) => T >= a && T <= b) }]; }));
+void EV;
