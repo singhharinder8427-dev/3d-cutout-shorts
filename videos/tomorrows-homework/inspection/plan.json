@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 3,
- "passed": false,
- "time": "2026-12-29 08:50 UTC",
+ "round": 4,
+ "passed": true,
+ "time": "2026-12-29 12:02 UTC",
  "subject": "storyboard.md",
- "subject_sha": "ca3c5534d8b0c0e5ad1caa55617d175a07d23ae6b0b0e5a852b6fb8a81f3d477",
- "sources": "6a37b6d8707705cd30c972f73018bf1bfda87b517c730dc75d6a74b00306c9bf",
+ "subject_sha": "78dda23f0cc4042964085f3938b650d39468ce249e336c384ec739a6f39e7380",
+ "sources": "5e43cc4564e6387c30db66ff0b9808dd73fe3581ff1550005980084980f199b2",
  "items": {
   "T1": [
    "pass",
@@ -29,7 +29,7 @@
   ],
   "B1": [
    "pass",
-   "The open-door swap is gone. By my own projection of the curve, you, Ma'am, k1-k3, the mat, the desks and the step are all outside the picture from 58.65 to 59.0, so the change at 58.75 lies behind the lens. Your door stays open and the shoes on your step are only in frame again after the change."
+   "I computed the turned leaves from world.js myself (rotation 3.0, tips at x 4.25 and 6.55, z -3.02): they lie against the wall inside the room. Clear distance from lens to leaf: 0.22 m at 50.24 s, 0.26 m at 55.62 s; to the door posts 0.24 m at 50.23 and 0.27 m at 55.64. The other passages (39.1, 46.9, 57.7, 61.2) stay at 0.26 m or more. The lens no longer goes through the door."
   ],
   "B2": [
    "pass",
@@ -65,11 +65,11 @@
   ],
   "B10": [
    "pass",
-   "route_check.mjs ran again: 39.5 m, 3.1 m/s, 240 deg/s at 58.7, doors clear, 8 edge notes. Maa is first in frame at about 59.05, 1.7 m from the lens, head whole to 60.1; the lens passes about 0.5 m beside her. The check does not test whether a head hides a page (see B11)."
+   "route_check.mjs ran again and prints what the storyboard now says: 40.3 m, 3.6 m/s at 61.7, 245 deg/s at 58.7, 15 tilt turns, nearest leaf or frame 21 cm. The leaves are in the test as boxes. 9 edge notes of a few frames remain."
   ],
   "B11": [
    "pass",
-   "56.1-57.0: I traced lines from the lens (6.96, 1.0, -3.7) to 285 points of your page. With the head at x 6.6 or 6.55 none is hidden; with 7 cm of hair added about 1%; leaning 6 cm towards the page about 15%, at its left edge. The page stands at x 0.31-0.70, y 0.46 of the picture on 'ये लिख गया' (55.95-56.63). route_check.mjs now has a test for heads over pages."
+   "The new key at 55.55 does not spoil the red line: the page stands at x 0.50-0.53, y 0.46 from 56.1 to 57.0, the nearest head edge is 12 cm from the line of sight."
   ],
   "B12": [
    "pass",
@@ -110,26 +110,15 @@
  },
  "faults": [
   {
-   "id": "B1",
-   "at": 55.5,
-   "weight": "serious",
-   "what": "The lens goes through the open right-hand leaf of your door. In world.js that leaf stands at right angles into the room (hinge x 5.98, z -2.94, rotation 1.62, tip z -3.5, 1.93 m high); the lens crosses it at 55.52 s at (5.99, 1.07, -3.04) on the way in to your copy, and again at 50.10 s at (6.00, 1.09, -3.17) on the way out. The old route had the same fault (55.83 and 50.10) and round 2 missed it; route_check tests only the wall opening, not the leaves. At 55.5 the lens is also only a few cm from the door frame. Fold the leaves flat against the wall AND take the lens further into the room before it turns right (and the same at 50.1), then add the leaves to route_check."
-  },
-  {
    "at": 60.9,
    "weight": "small",
-   "what": "The sides are named the wrong way round for Maa. Looking out of the door, picture right is the post at x 4.8, and that is the side where the lens leaves (x 5.27 to 5.0); Maa slides off to the LEFT of the picture. As written ('hand on the post on the right of the picture, the lens leaves on the left') her arm would lie across the lens's way, and that post is outside the picture (x 1.3-1.5). It must be the post at x 6.0, on the LEFT of the picture. The idea is right, only the label is wrong; the camera table ('past her on the left') needs the same correction."
+   "what": "Maa is held longer, but not quite to the last word as the storyboard says (61.1): her head touches the left edge at 60.9, half of it is gone at 61.0, and her face centre is outside at 61.1; 'होगा' ends at 61.095. About 0.1 s more would do."
   },
   {
-   "at": 60.9,
+   "at": 61.4,
    "weight": "small",
-   "what": "The lens does not quite stay until the last word: 'होगा' runs 60.82-61.10, but she is cut by the left edge from about 60.8 and gone just after 60.9. Give her about 0.2 s more."
-  },
-  {
-   "at": 60.9,
-   "weight": "small",
-   "what": "The paper test in the storyboard is out of date: it says 40.2 m, 3.1 m/s, 247 degrees, 17 tilt turns; the check prints 40.3 m, 3.4 m/s at 60.9, 245 degrees, 15."
+   "what": "The route line still says 'left along the lane' after Maa. Coming out of the door towards Ma'am's house the lens turns right, as the camera table and route.js have it. Only the word is wrong."
   }
  ],
- "summary": "Both faults that were sent back are repaired: the red sentence is free of your head and every pencil has a row; time.js and the camera table agree with the plan again, and the pupils stay in the picture longer. But the lens cuts through the open leaf of your door at 55.5 s, inside the repaired stretch, and at 50.1 s, which round 2 missed. Judged from the plan, world.js and the numbers of the route; there are no pictures yet and I cannot hear the sound."
+ "summary": "Repair check: the lens now clears both open leaves of your door at 50.1 and 55.5 s by more than 20 cm, and nothing next to it broke; Maa's side and the paper test are corrected. Judged from the plan, world.js and my own numbers from the route; no film pictures exist yet and I cannot hear the sound."
 }
