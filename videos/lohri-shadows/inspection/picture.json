@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 1,
- "passed": false,
- "time": "2026-12-29 09:25 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-29 09:33 UTC",
  "subject": "scene.js",
- "subject_sha": "dd109495b0f786b4314f928d7d16a0e1a122653e2d526eedd9c9402b2e85960c",
- "sources": "21e7f30fed0963faf4524ccba3f4adf49fd82a8ab1b3115cfa483d72436e66c5",
+ "subject_sha": "d242b00d37d0d9960dcf9381c96bdbc16893dca34f51dbd2074f32c6f9fd5845",
+ "sources": "43368ffdee32668ab9ce1eaaf7fcbeca06f405d5930e50dab6fb943ef36e6c95",
  "items": {
   "P1": [
    "pass",
@@ -21,15 +21,15 @@
   ],
   "P4": [
    "fail",
-   "63.87 to 63.90 s: hair on end, sweat and pale face all vanish in one frame in mid picture; 63.70 to 63.73 s: his shadow pops out behind the turban, spikes first. The 16 joins themselves are clean"
+   "63.98 to 64.00 s: pale face, hair spikes and sweat still switch off together in one frame, only later and smaller than before; the blue lines stay until 64.17 s. His own shadow is repaired: it fades in from 63.94 to 64.30 s"
   ],
   "P5": [
    "pass",
    "32.7-33.6 s warm memory light glides in; 41.6-42.7 s glides back; fire breathes at 0.4-0.5 s; no jumping patch seen"
   ],
   "P6": [
-   "fail",
-   "29.27-29.43 s: Mini hangs in the air with one leg stretched as long as her whole body to a planted foot; 36.75-36.92 s: Dadi's trailing leg lies alone as a stick in the lower right corner. Others step properly (2.90-3.23, 21.6-22.3 s)"
+   "pass",
+   "29.23-29.53 s: Mini's legs keep their length and her feet rise with the hop; 36.70-36.92 s: Dadi's legs stay under her and nothing is left in the corner; 41.00-41.47 s you step at the gate, feet alternating"
   ],
   "P7": [
    "pass",
@@ -44,8 +44,8 @@
    "Full size 36.95, 39.15, 48.30, 62.50 s: thin arms, round black hands, joined at the shoulder, in front of the note; 22.70 s Dadi's hand is on your arm"
   ],
   "P10": [
-   "fail",
-   "41.13-41.33 s: the gate leaf swings about half shut while both your arms hang down; the hand is first on it at 41.37 s. Note 35.4-37.2 s and 45.8-47.7 s is always in a hand"
+   "pass",
+   "41.00-41.17 s: the leaf edge moves while the hand is still hidden behind your head; at 41.23 s the hand is seen on that edge and stays on it to 41.60 s. The right leaf follows by the bar the storyboard names"
   ],
   "P11": [
    "na",
@@ -56,8 +56,8 @@
    "Nobody lies or falls; turns at 9.13, 21.37, 39.87, 55.33 s go narrow then wide over several frames; high view at 0.0 s reads"
   ],
   "P13": [
-   "fail",
-   "39.55-39.80 s: Baba's blessing hand and arm run as a black line straight over his eye and cheek. Else named: ten faces at 31.20 s angry, stern, sad, worried, small o, teeth chattering, scared, dread; Dadi laughing at 24.0 s"
+   "pass",
+   "39.50-39.77 s: Baba's open hand is beside his head, eyes shut, whole face clear; 38.20-39.30 s his face is clear too"
   ],
   "P14": [
    "pass",
@@ -101,7 +101,7 @@
   ],
   "P24": [
    "fail",
-   "37.8-39.3 s: Baba never shows the open empty palm the storyboard promises, only the drum and one hand at its end; 61.7-63.7 s his shadow wags a drumstick, not the finger. Bricks and cane changes are listed and not worse"
+   "37.90-39.10 s: Baba's open palm is now held out beside the drum and closes at 39.30 s. But the shadow's finger, 61.7-63.7 s, is a straight square-ended bar on a ball: at 61.70 s it is still the long stick, afterwards it looks like a stump of one"
   ],
   "P25": [
    "pass",
@@ -120,8 +120,8 @@
    "0.0, 5.2, 31.2 s: deep blue sky, dark trees, the fire is the only near light, every face readable"
   ],
   "HI-P3": [
-   "fail",
-   "59.20, 59.83, 60.00 and 60.10 s, full size: while you scream the line, the mouth is a wide upturned laugh with a tongue; you look delighted. 58.17-58.53 s, just before, is right"
+   "pass",
+   "59.17, 59.20, 59.82, 60.02, 60.10 and 60.15 s: open mouth is narrow above with corners pulled down, no tongue; 59.50 s a tall dark oval; with wide eyes and raised inner brows he is terrified, not laughing"
   ],
   "HI-P4": [
    "pass",
@@ -146,74 +146,22 @@
  },
  "faults": [
   {
-   "id": "HI-P3",
-   "at": 59.2,
-   "what": "59.2-60.1 s, \"meri parchhai kahan hai\": the open mouth is a happy laugh shape (upturned, tongue) at 59.20, 59.83, 60.00, 60.10 s, so the one shriek of the film looks joyful in the largest face shot. Use the frightened open mouth of 58.2-58.5 s for the open sounds",
-   "weight": "serious"
-  },
-  {
-   "id": "P6",
-   "at": 29.3,
-   "what": "29.27-29.43 s: Mini hops and her left leg stretches to about her full body height to reach its planted foot",
-   "weight": "small"
-  },
-  {
-   "id": "P6",
-   "at": 36.8,
-   "what": "36.75-36.92 s: Dadi has left the picture but her overlong trailing leg lies alone in the lower right corner like a stick, next to the money being pocketed",
-   "weight": "small"
-  },
-  {
-   "id": "P10",
-   "at": 41.2,
-   "what": "41.13-41.33 s: the gate starts to close by itself, your hand reaches it only at 41.37 s",
-   "weight": "small"
-  },
-  {
    "id": "P4",
-   "at": 63.88,
-   "what": "63.87 to 63.90 s: hair on end, sweat drops and pale face switch off in one frame during \"beta\"",
-   "weight": "small"
-  },
-  {
-   "id": "P4",
-   "at": 63.73,
-   "what": "63.70 to 63.73 s: your own shadow switches on and its hair spikes stick out left of his turban",
-   "weight": "small"
-  },
-  {
-   "id": "P13",
-   "at": 39.65,
-   "what": "39.55-39.80 s: Baba's arm crosses his own eye and cheek as he touches his forehead",
-   "weight": "small"
-  },
-  {
-   "id": "P24",
-   "at": 38.2,
-   "what": "37.8-39.3 s: Baba's empty open palm, promised in the storyboard, is not to be seen; he just stands with the drum",
+   "at": 64.0,
+   "what": "63.98 to 64.00 s: pale face, hair on end and sweat vanish in one frame while he is still in the middle of the picture during \"beta\"; the lens has not left him yet",
    "weight": "small"
   },
   {
    "id": "P24",
    "at": 62.5,
-   "what": "61.7-63.7 s: the shadow raises a drumstick, not the wagging finger that should echo yours from 38.8 s",
+   "what": "61.7-63.7 s: the shadow's wagging finger is a square-ended bar and still reads as a piece of drumstick (at 61.70 s the whole stick); a round tip and a slightly thicker finger would tell it",
    "weight": "small"
   },
   {
-   "at": 37.15,
-   "what": "37.07-37.3 s: the notes go into the pocket behind the caption, so the theft itself is half hidden",
-   "weight": "small"
-  },
-  {
-   "at": 62.5,
-   "what": "61.7-63.2 s: your hair covers the lower edge of the grin in the shadow, the last scare",
-   "weight": "small"
-  },
-  {
-   "at": 11.3,
-   "what": "11.30 s: your hand's shadow shows as a small dark blot on your shadow's head",
+   "at": 37.3,
+   "what": "37.25-37.35 s: the notes shrink inside the hand on the front of the jacket instead of sliding behind its edge; clear of the caption now, but the pocketing is not quite seen",
    "weight": "small"
   }
  ],
- "summary": "The shadow idea reads without words and the joins are clean, but in the one shriek (59.2-60.1 s) the boy looks as if he is laughing, so it goes back for that; the rest is small. Judged from stills and the numbers in the report: no motion was watched and nothing was heard."
+ "summary": "Repair check: the shriek is now frightened, and ten of the twelve faults are gone; the one-frame loss of the pale face at 64.0 s and the shadow finger that looks like a stick are only half repaired, both small. Judged from the repaired sheets, 45 extra half-size stills and the numbers in the report: no motion was watched and nothing was heard."
 }

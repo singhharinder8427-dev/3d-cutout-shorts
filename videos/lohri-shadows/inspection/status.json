@@ -39,9 +39,14 @@
    "2026-12-29 09:00 UTC",
    "build",
    "world, people, shadows built; first one-go check"
+  ],
+  [
+   "2026-12-29 09:34 UTC",
+   "render",
+   "picture gate open, full render running"
   ]
  ],
- "stage": "build",
- "note": "world, people, shadows built; first one-go check",
- "time": "2026-12-29 09:00 UTC"
+ "stage": "render",
+ "note": "picture gate open, full render running",
+ "time": "2026-12-29 09:34 UTC"
 }

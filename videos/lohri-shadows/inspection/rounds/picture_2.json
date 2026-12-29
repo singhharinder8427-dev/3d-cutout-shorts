@@ -1,0 +1,167 @@
+{
+ "gate": "picture",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-29 09:33 UTC",
+ "subject": "scene.js",
+ "subject_sha": "d242b00d37d0d9960dcf9381c96bdbc16893dca34f51dbd2074f32c6f9fd5845",
+ "sources": "43368ffdee32668ab9ce1eaaf7fcbeca06f405d5930e50dab6fb943ef36e6c95",
+ "items": {
+  "P1": [
+   "pass",
+   "Read the one-go report for this exact scene, did not rerun qa.mjs myself: all 17 beats and all 7 camera numbers pass (0.8 height turns, 2.3 tilt turns per 10 s)"
+  ],
+  "P2": [
+   "pass",
+   "By numbers: tremble 0.38 of 1.25 deg, hardest jolt 14 of 105 at 28.5 s, 1.4 stops per 10 s; frames 2.90-3.23 and 48.4-49.4 s travel smoothly. Not seen in motion"
+  ],
+  "P3": [
+   "pass",
+   "Full-size 31.20, 39.15, 59.20, 62.50 s: faces sharp; only Guddi goes soft as the lens passes her at 33.6 s. Motion blur is not in stills"
+  ],
+  "P4": [
+   "fail",
+   "63.98 to 64.00 s: pale face, hair spikes and sweat still switch off together in one frame, only later and smaller than before; the blue lines stay until 64.17 s. His own shadow is repaired: it fades in from 63.94 to 64.30 s"
+  ],
+  "P5": [
+   "pass",
+   "32.7-33.6 s warm memory light glides in; 41.6-42.7 s glides back; fire breathes at 0.4-0.5 s; no jumping patch seen"
+  ],
+  "P6": [
+   "pass",
+   "29.23-29.53 s: Mini's legs keep their length and her feet rise with the hop; 36.70-36.92 s: Dadi's legs stay under her and nothing is left in the corner; 41.00-41.47 s you step at the gate, feet alternating"
+  ],
+  "P7": [
+   "pass",
+   "39.87-41.3 s Baba goes down the lane seen from behind; 21.4-22.8 s you run off seen from behind; 33.83 s last year's you too"
+  ],
+  "P8": [
+   "na",
+   "no animals in the film, only painted peacocks"
+  ],
+  "P9": [
+   "pass",
+   "Full size 36.95, 39.15, 48.30, 62.50 s: thin arms, round black hands, joined at the shoulder, in front of the note; 22.70 s Dadi's hand is on your arm"
+  ],
+  "P10": [
+   "pass",
+   "41.00-41.17 s: the leaf edge moves while the hand is still hidden behind your head; at 41.23 s the hand is seen on that edge and stays on it to 41.60 s. The right leaf follows by the bar the storyboard names"
+  ],
+  "P11": [
+   "na",
+   "nobody sits in this film"
+  ],
+  "P12": [
+   "pass",
+   "Nobody lies or falls; turns at 9.13, 21.37, 39.87, 55.33 s go narrow then wide over several frames; high view at 0.0 s reads"
+  ],
+  "P13": [
+   "pass",
+   "39.50-39.77 s: Baba's open hand is beside his head, eyes shut, whole face clear; 38.20-39.30 s his face is clear too"
+  ],
+  "P14": [
+   "pass",
+   "0.0, 14.98, 48.30 s: wall shadows run from the feet away from the fire, soft brown; the twelfth is darker on purpose"
+  ],
+  "P15": [
+   "pass",
+   "Til: thrown 0.2-0.4 s, flames jump 0.5 s, sparks 1.5 s; note: held 47.7, falling 48.1, lying 48.4-49.1 s; smoke 10.15 to 11.9 s thins"
+  ],
+  "P16": [
+   "pass",
+   "33.2-33.85 s: lens goes over Guddi, her head fills the lower quarter but is not entered; 42.27-42.5 s passes the ten at a distance; 34.4 s stays inside the gate"
+  ],
+  "P17": [
+   "pass",
+   "Note reads Rs 100 at 36.95 s full size, held about a second; shubh lohri over the door at 52.2-52.7 s inside its edges"
+  ],
+  "P18": [
+   "pass",
+   "Checked behind you at 44.5, 48.3, 54.5, 62.5 s: wall, cane, pots; no empty coat or bag looks like a person"
+  ],
+  "P19": [
+   "pass",
+   "Report: fastest turn 180 deg/s at 42.0 s of 345 allowed"
+  ],
+  "P20": [
+   "pass",
+   "Speaker light is on at 9.13 s, plug out only from 25.7 s; the bare wall at 53.8 s comes half a second before the words, as the approved plan says"
+  ],
+  "P21": [
+   "pass",
+   "41.77-42.2 s and 28.7-28.9 s are mostly wall and floor, but the speaker, cycle, shadows or Mini are in the picture; under half a second each"
+  ],
+  "P22": [
+   "pass",
+   "Stained walls, cracks, rangoli, cycle, hand pump, charpai, chulha, plates of til, slippers in a row (0.0, 24.6, 58.2 s)"
+  ],
+  "P23": [
+   "pass",
+   "Bua 19.4-20.6 s, Dadi 23.5-24.6 s, you 38.8-39.6 and 59.0-60.1 s open and shut with the words; the others sing or are shut. Shape at 59.2 s is judged under HI-P3"
+  ],
+  "P24": [
+   "fail",
+   "37.90-39.10 s: Baba's open palm is now held out beside the drum and closes at 39.30 s. But the shadow's finger, 61.7-63.7 s, is a straight square-ended bar on a ball: at 61.70 s it is still the long stick, afterwards it looks like a stump of one"
+  ],
+  "P25": [
+   "pass",
+   "Caption is gone by 64.23 s; 65.17 s and 0.00 s show the same picture"
+  ],
+  "P26": [
+   "pass",
+   "Looked at clothes, note and speaker full size: a white heart on the sweater, no logo, cross or badge"
+  ],
+  "HI-P1": [
+   "pass",
+   "31.20 s: turbans, phulkari, bindi, bridal bangles, nose ring, kurta and Pathani; Punjabi at a glance"
+  ],
+  "HI-P2": [
+   "pass",
+   "0.0, 5.2, 31.2 s: deep blue sky, dark trees, the fire is the only near light, every face readable"
+  ],
+  "HI-P3": [
+   "pass",
+   "59.17, 59.20, 59.82, 60.02, 60.10 and 60.15 s: open mouth is narrow above with corners pulled down, no tongue; 59.50 s a tall dark oval; with wide eyes and raised inner brows he is terrified, not laughing"
+  ],
+  "HI-P4": [
+   "pass",
+   "Captions are white throughout, as the storyboard says"
+  ],
+  "HI-P5": [
+   "pass",
+   "Rangoli, slippers by the door 64.4 s, dung cakes 48.9 s, phulkari on the line 24.6 s, plates of til 58.2 s"
+  ],
+  "HI-P6": [
+   "pass",
+   "Report against 105 / 1.25 / 4.2 / 345: 14, 0.38, 1.4, 180; all inside"
+  ],
+  "HI-P7": [
+   "pass",
+   "48.3 s without words: a drummer's shadow with no owner holds the hand of the boy's shadow. 57.4 s: he waves and the only shadow behind him is not his"
+  ],
+  "HI-P8": [
+   "pass",
+   "Compared with the cast tables of earlier Hindi films, not with their pictures: none has this jacket, fan turban, phulkari Dadi or bob with a grey streak. Punjabi clothes in every scene"
+  ]
+ },
+ "faults": [
+  {
+   "id": "P4",
+   "at": 64.0,
+   "what": "63.98 to 64.00 s: pale face, hair on end and sweat vanish in one frame while he is still in the middle of the picture during \"beta\"; the lens has not left him yet",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 62.5,
+   "what": "61.7-63.7 s: the shadow's wagging finger is a square-ended bar and still reads as a piece of drumstick (at 61.70 s the whole stick); a round tip and a slightly thicker finger would tell it",
+   "weight": "small"
+  },
+  {
+   "at": 37.3,
+   "what": "37.25-37.35 s: the notes shrink inside the hand on the front of the jacket instead of sliding behind its edge; clear of the caption now, but the pocketing is not quite seen",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check: the shriek is now frightened, and ten of the twelve faults are gone; the one-frame loss of the pale face at 64.0 s and the shadow finger that looks like a stick are only half repaired, both small. Judged from the repaired sheets, 45 extra half-size stills and the numbers in the report: no motion was watched and nothing was heard."
+}
