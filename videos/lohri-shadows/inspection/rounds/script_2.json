@@ -1,0 +1,98 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-29 07:56 UTC",
+ "subject": "script.txt",
+ "subject_sha": "257f62dfb2c867940e0cfeaf56c6975b99733850a7fc0297a1f2014d0f924873",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Read all 17 lines: nothing is told as true, no real place, family, case or date. sources.md lists only everyday Lohri background, so there were no source links to open; line 7 is Dadi's own habit, not claimed as a custom."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check with --max 70 (the user's limit): 0 FAIL, 3 warnings (17 lines, 'you' words, last line stops). The only FAIL without it is the old 55 s length."
+  ],
+  "S3": [
+   "pass",
+   "Every line can be drawn: twelve shadows, dhol shape, Chacha falling silent, pulled plug, ten faces, the kept money, the note falling, bare ground at your feet. Line 12 (Baba is gone) needs an empty place where he stood."
+  ],
+  "S4": [
+   "pass",
+   "Read lines 1 to 17 in order as a stranger. The rule 'a shadow can only hold a shadow' is no longer spoken, and line 17 is now a whisper in your ear, the same thing Bua reports in line 5, so the last scare follows the story's own behaviour. Line 16 asks 'where is my shadow?' and line 17 answers it. Chacha, Bua, Dadi and Baba are each brought in before they matter."
+  ],
+  "S5": [
+   "pass",
+   "Compared with the finished Hindi scripts and searched all scripts for shadow, speaker, shoulder pat and 'next year': none used. Closest are Seven Children (count wrong by one, something missing at the end) and Last Boat (payment refused); game, place and ending differ."
+  ],
+  "S6": [
+   "pass",
+   "No real named person. Baba is invented, his death is one plain line (12), no cause, nothing shown."
+  ],
+  "S7": [
+   "pass",
+   "Line 17 'next year' answers line 1: next Lohri ten others, his and yours make twelve again. No subscribe. It answers rather than runs on, which the check allows."
+  ],
+  "HI-S1": [
+   "pass",
+   "All Devanagari, everyday words; speaker and note are the only borrowed ones and people say them."
+  ],
+  "HI-S2": [
+   "pass",
+   "Line 13 is now one action and its result (note given, note falls), no lesson. Line 5 says her singing stops and then she speaks, no contradiction. Line 1 uses 'मगर परछाइयाँ हैं बारह', the double sound is gone. New lines 7, 9, 10, 16 and 17 sound spoken, not written. Line 5 is the longest breath but breaks naturally at the quote."
+  ],
+  "HI-S3": [
+   "pass",
+   "'Eleven People, Twelve Shadows': English, four words, one picture, tells the hook and not the missing shadow. No units in the script."
+  ],
+  "HI-S4": [
+   "pass",
+   "No line claims it happened and no line says it is made up."
+  ],
+  "HI-S5": [
+   "pass",
+   "logic.md v2 has a row for all 17 lines. The rule now reads: he can whisper, cannot hold or touch real things or people, can only take hold of a shadow; rows 13 and 17 both obey it. Row 8 answers why ten people look at you: he asks for 'that boy' and you are the only boy in the ring. Why you do not think of Baba at line 3 has its own answer."
+  ],
+  "HI-S6": [
+   "pass",
+   "Line 3: the dhol round the shadow's neck, explained by the speaker in the same line and by smoke in line 4. It points to a dhol player, not to your debt or to what he takes."
+  ],
+  "HI-S7": [
+   "fail",
+   "First scare repaired: line 4 starts at about 11 s and Chacha is silent by about 15 s. The twist is not: logic.md marks line 13 (73% by the tool, under the 75-85% aim), while the words that turn the story, 'गायब तुम्हारी है', end line 15 at about 90%."
+  ],
+  "HI-S8": [
+   "pass",
+   "The dead man is the old dhol player, not family; one line, no cause, not shown. Nothing gory, nobody is hurt, the fire harms no one."
+  ],
+  "HI-S9": [
+   "pass",
+   "The tool gives 219 words, about 64 s at 5.4 syllables a second, the same as the finished films of batch hindi-1. Whole story, no part 2, last line is a whole thought."
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series part, one complete story."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S7",
+   "at": 57,
+   "what": "Left over from round 1: the spoken twist (your shadow is the missing one, end of line 15) comes at about 90%, later than 75 to 85%; the marked one, line 13, is at 73% and is only seen in the picture. It works if the grab of your shadow in line 13 is large and clear on the ground.",
+   "weight": "small"
+  },
+  {
+   "at": 27,
+   "what": "New with the repair: line 3 no longer mentions the speaker, so a listener first hears of it in line 7, in the same sentence that says its wire is out. The surprise needs the speaker already known: show it clearly by the wall, wire in, during lines 1 to 3.",
+   "weight": "small"
+  },
+  {
+   "at": 17,
+   "what": "New with the repair: the answer to 'why you' rests on you being the only boy in the ring, which is written only in logic.md. The cast must keep to it: no second boy or young man among the other ten, or the hole opens again.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check of script v2: the serious hole is closed, because the rule is no longer spoken and the last scare is a whisper that obeys it; why all ten look at you and the late first scare are settled too. Three small points remain, the late spoken twist and two things the picture must carry (speaker seen early, only one boy); timings are the script tool's estimate and shares of the text, as there is no voice take yet."
+}

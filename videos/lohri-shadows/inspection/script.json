@@ -1,10 +1,10 @@
 {
  "gate": "script",
- "round": 1,
- "passed": false,
- "time": "2026-12-29 07:55 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-29 07:56 UTC",
  "subject": "script.txt",
- "subject_sha": "ab879e8487cdcb9c5ab850c418320b2a0fff72f1e5a612920245b9648f50b592",
+ "subject_sha": "257f62dfb2c867940e0cfeaf56c6975b99733850a7fc0297a1f2014d0f924873",
  "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
  "items": {
   "S1": [
@@ -20,8 +20,8 @@
    "Every line can be drawn: twelve shadows, dhol shape, Chacha falling silent, pulled plug, ten faces, the kept money, the note falling, bare ground at your feet. Line 12 (Baba is gone) needs an empty place where he stood."
   ],
   "S4": [
-   "fail",
-   "Line 14 to line 17: the narrator says a shadow can only hold a shadow and the note falls through him; three lines later a hand really pats your shoulder. A stranger hears the story break its own rule on its last scare. People are otherwise introduced properly: Chacha, Bua and Dadi belong to the family in line 2."
+   "pass",
+   "Read lines 1 to 17 in order as a stranger. The rule 'a shadow can only hold a shadow' is no longer spoken, and line 17 is now a whisper in your ear, the same thing Bua reports in line 5, so the last scare follows the story's own behaviour. Line 16 asks 'where is my shadow?' and line 17 answers it. Chacha, Bua, Dadi and Baba are each brought in before they matter."
   ],
   "S5": [
    "pass",
@@ -40,8 +40,8 @@
    "All Devanagari, everyday words; speaker and note are the only borrowed ones and people say them."
   ],
   "HI-S2": [
-   "fail",
-   "Said aloud: line 14 is four clauses in one breath and ends in a narrator's rule; line 6 says Bua goes silent and speaks in the same breath; line 1 stumbles on 'पर परछाइयाँ'. The rest sounds like a friend telling it."
+   "pass",
+   "Line 13 is now one action and its result (note given, note falls), no lesson. Line 5 says her singing stops and then she speaks, no contradiction. Line 1 uses 'मगर परछाइयाँ हैं बारह', the double sound is gone. New lines 7, 9, 10, 16 and 17 sound spoken, not written. Line 5 is the longest breath but breaks naturally at the quote."
   ],
   "HI-S3": [
    "pass",
@@ -52,8 +52,8 @@
    "No line claims it happened and no line says it is made up."
   ],
   "HI-S5": [
-   "fail",
-   "logic.md has a row for all 17 lines, but rows 14 and 17 contradict each other: 'it cannot hold real things', then 'a hand pats your shoulder', with no answer in the questions. Also row 9: nobody else knew about the money, yet all ten know to look at you."
+   "pass",
+   "logic.md v2 has a row for all 17 lines. The rule now reads: he can whisper, cannot hold or touch real things or people, can only take hold of a shadow; rows 13 and 17 both obey it. Row 8 answers why ten people look at you: he asks for 'that boy' and you are the only boy in the ring. Why you do not think of Baba at line 3 has its own answer."
   ],
   "HI-S6": [
    "pass",
@@ -61,7 +61,7 @@
   ],
   "HI-S7": [
    "fail",
-   "You are in it from the first word and line 1 is already wrong. But line 5 only starts at about 14 s and Chacha falls silent at its end, about 17 s; the marked twist (line 14) begins at 73%, the real one (your shadow is gone) comes in line 16, about 90%."
+   "First scare repaired: line 4 starts at about 11 s and Chacha is silent by about 15 s. The twist is not: logic.md marks line 13 (73% by the tool, under the 75-85% aim), while the words that turn the story, 'गायब तुम्हारी है', end line 15 at about 90%."
   ],
   "HI-S8": [
    "pass",
@@ -78,58 +78,21 @@
  },
  "faults": [
   {
-   "id": "HI-S5",
-   "at": 56,
-   "what": "Lines 14 and 17: the story states that a shadow can only hold a shadow (the note falls through), then he pats your real shoulder. Its only stated rule is broken by its last scare, and logic.md does not explain it. The user named exactly this kind of hole five times on Closet guest. Either the rule is not said that absolutely, or the pat must obey it.",
-   "weight": "serious"
-  },
-  {
-   "id": "S4",
-   "at": 64,
-   "what": "Same fault heard as a stranger: line 17 does not follow from line 14. One repair settles both.",
-   "weight": "serious"
-  },
-  {
-   "id": "HI-S5",
-   "at": 36,
-   "what": "Line 9: he asks 'where is he?' and all ten look at you, but logic.md says nobody else knew about the money and Bua does not know who is meant. Why they pick you is not answered.",
-   "weight": "small"
-  },
-  {
-   "id": "HI-S2",
-   "at": 54,
-   "what": "Line 14 is the longest line and carries four things (hand, note, fall, rule). The rule is explained like a lesson, not told, and half gives away line 16.",
-   "weight": "small"
-  },
-  {
-   "id": "HI-S2",
-   "at": 21,
-   "what": "Line 6: 'बुआ चुप, और काँपकर कहती हैं' makes her silent and speaking at once; she stops singing, she does not fall silent.",
-   "weight": "small"
-  },
-  {
-   "id": "HI-S2",
-   "at": 2,
-   "what": "Line 1: 'पर परछाइयाँ' is a tongue-twister in the hook, the same sound twice.",
-   "weight": "small"
-  },
-  {
    "id": "HI-S7",
+   "at": 57,
+   "what": "Left over from round 1: the spoken twist (your shadow is the missing one, end of line 15) comes at about 90%, later than 75 to 85%; the marked one, line 13, is at 73% and is only seen in the picture. It works if the grab of your shadow in line 13 is large and clear on the ground.",
+   "weight": "small"
+  },
+  {
+   "at": 27,
+   "what": "New with the repair: line 3 no longer mentions the speaker, so a listener first hears of it in line 7, in the same sentence that says its wire is out. The surprise needs the speaker already known: show it clearly by the wall, wire in, during lines 1 to 3.",
+   "weight": "small"
+  },
+  {
    "at": 17,
-   "what": "The first scare lands at about 17 s, not by 15 s, after line 2 has mostly repeated line 1. This is inside the 8 to 30 s stretch where No One Cries lost its viewers.",
-   "weight": "small"
-  },
-  {
-   "id": "HI-S7",
-   "at": 60,
-   "what": "The real twist (your shadow is missing) comes at about 90%, later than 75 to 85%; logic.md marks line 14 instead.",
-   "weight": "small"
-  },
-  {
-   "at": 10,
-   "what": "You know the dhol player you cheated is dead, you see a shadow wearing a dhol in line 3, yet you think of him only in line 10. A viewer may ask why it took so long.",
+   "what": "New with the repair: the answer to 'why you' rests on you being the only boy in the ring, which is written only in logic.md. The cast must keep to it: no second boy or young man among the other ten, or the hole opens again.",
    "weight": "small"
   }
  ],
- "summary": "The idea, the count, the pulled speaker wire and 'अगले साल ले लेना' coming back are strong, clear and drawable, and the length fits. It goes back for one hole: line 14 says a shadow can only hold a shadow, and line 17 has him pat your real shoulder. Judged by reading and by the script tool's timing estimate; there is no voice take yet."
+ "summary": "Repair check of script v2: the serious hole is closed, because the rule is no longer spoken and the last scare is a whisper that obeys it; why all ten look at you and the late first scare are settled too. Three small points remain, the late spoken twist and two things the picture must carry (speaker seen early, only one boy); timings are the script tool's estimate and shares of the text, as there is no voice take yet."
 }

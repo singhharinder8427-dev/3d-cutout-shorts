@@ -3,3 +3,5 @@
 - Limits from the user: "under 70 seconds", "A full horror story in one go without pauses", connection "felt simply", new Indian characters.
 - CC0 sounds only (H5). Standard characters (our advice; not the user's words).
 - The script is ours and is waiting for the user's voice take; the take is the approval.
+- For the storyboard (from the script gate, 29 Dec 2026): (1) line 13, his shadow's hand closing on your shadow's hand, large and clear on the ground; (2) the speaker by the wall is seen with its wire IN during lines 1 to 3; (3) you are the only boy: the other ten are grown men, women, old people and small girls.
+- Known and accepted at the script gate: the spoken twist (line 15) comes at about 90% of the text.
