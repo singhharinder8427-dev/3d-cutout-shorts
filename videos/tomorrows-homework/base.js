@@ -21,7 +21,7 @@ export const tubeZ = (r, l, x = 0, y = 0, z = 0, seg = 18) => new THREE.Cylinder
 export class Kit {
   constructor() { this.m = new Map(); }
   add(mat, ...geos) { if (!this.m.has(mat)) this.m.set(mat, []); this.m.get(mat).push(...geos.map((g) => { const n = g.index ? g.toNonIndexed() : g; for (const k of Object.keys(n.attributes)) if (!['position', 'normal', 'uv'].includes(k)) n.deleteAttribute(k); return n; })); return this; }
-  build(cast = true) { const g = new THREE.Group(); for (const [mat, list] of this.m) g.add(M(merge(list), mat, cast, true)); return g; }
+  build(cast = true) { const g = new THREE.Group(); for (const [mat, list] of this.m) if (list.length) g.add(M(merge(list), mat, cast, true)); return g; }
 }
 
 const BB = new THREE.PlaneGeometry(1, 1);

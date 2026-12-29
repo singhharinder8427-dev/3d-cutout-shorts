@@ -13,13 +13,11 @@ export const EV = {
   lock: W(93), bare: W(96), points: W(105),
   stop: 32.95, step: 36.2,                                  // you stop at your own door; you step out of your shoes
   mat0: 42.35, mat1: 43.3, heart2: W(163), takes: 47.25, opens: W(177), shows: W(180),
-  run: 49.98, sees: W(189), sees2: W(194), goes: 54.75, sits: 56.75, turns: W(208),
-  maa: 58.45, shut0: 58.72, shut1: 59.35, date0: 63.6, date1: 64.75,
+  run: 49.98, sees: W(189), sees2: W(194), goes: 54.2, sits: 56.0, turns: W(208),
+  swap: 58.75, push0: 63.15, push1: 63.55, date0: 63.95, date1: 64.8,      // everything of theirs changes places behind the lens; the new girl pushes her copy over
 };
 /** eve (the 12th, dusk outside, lamp inside) | day (the 13th, late afternoon) | dim (your home, one lamp) as weights that add up to 1 */
-export function hour(T) { const a = sm(22.5, 23.7, T), b = sm(36.9, 38.4, T), c = sm(58.6, 60.0, T); return { eve: 1 - a + c, day: a * (1 - b), dim: b * (1 - c) }; }
+export function hour(T) { const a = sm(22.5, 23.7, T), b = sm(36.9, 38.4, T), c = sm(58.35, 59.05, T); return { eve: 1 - a + c, day: a * (1 - b), dim: b * (1 - c) }; }
 export const byHour = (o) => (T) => { const h = hour(T); let v = 0; for (const k in h) v += h[k] * o[k]; return v; };
 /** Ma'am's door: 1 open, 0 shut and padlocked (only on the 13th, turned to while the lens looks down the lane) */
 export const doorA = (T) => (T > 23.35 && T < 60 ? 0 : 1);
-/** your door: open from the first time it is seen; your mother pulls it shut behind her */
-export const doorB = (T) => 1 - sm(EV.shut0, EV.shut1, T);

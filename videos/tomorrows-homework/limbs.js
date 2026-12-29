@@ -23,11 +23,12 @@ export function pose(hd, at, fingers, palm, elbow, bend = null) {
 
 const UP = V(0, 1, 0);
 /** legs.update(hips[2], feet[2], forward): world points; knees bend towards `forward`. A foot is its sole on the ground. */
-export function legs({ r = 0.0054, len = 0.66, color = '#1c1a22', shoe = null } = {}) {
+export function legs({ r = 0.0054, len = 0.66, color = '#1c1a22', shoe = null, lace = null } = {}) {
   const k = SD(color, { roughness: 0.75 }), sk = shoe ? SD(shoe, { roughness: 0.6 }) : k, g = new THREE.Group(), seg = new THREE.CylinderGeometry(r, r, 1, 8), ball = new THREE.SphereGeometry(r * 1.25, 10, 8), sh = new THREE.SphereGeometry(1, 16, 10).scale(0.026, 0.021, 0.05).translate(0, 0.018, 0.018);
-  const L = [0, 1].map(() => { const o = { a: M(seg, k), b: M(seg, k), n: M(ball, k), f: M(sh, sk) }; for (const m of Object.values(o)) { m.frustumCulled = false; g.add(m); } return o; }), q = new THREE.Quaternion();
+  const L = [0, 1].map(() => { const o = { a: M(seg, k), b: M(seg, k), n: M(ball, k), f: M(sh, sk) }; if (lace) { const q = M(new THREE.BoxGeometry(0.026, 0.006, 0.034).translate(0, 0.036, 0.026), SD(lace)); q.name = 'lace'; o.f.add(q); } for (const m of Object.values(o)) { m.frustumCulled = false; g.add(m); } return o; }), q = new THREE.Quaternion();
   const span = (m, p, t) => { const d = t.clone().sub(p), l = Math.max(1e-4, d.length()); m.position.copy(p).addScaledVector(d, 0.5); m.quaternion.copy(q.setFromUnitVectors(UP, d.divideScalar(l))); m.scale.set(1, l, 1); };
   g.traverse((o) => { o.name = 'walking leg'; o.userData.flies = 'legs carry the body'; o.userData.popOk = 'legs'; });
+  g.userData.bare = (on) => { sk.color.set(on ? color === '#1c1a22' ? '#1c1a22' : '#17151c' : shoe || color); for (const o of L) o.f.children.forEach((q) => { q.visible = !on; }); };
   g.userData.update = (hips, feet, forward, size = 1, reach = len) => {
     const half = (reach * size) / 2;
     for (let i = 0; i < 2; i++) {

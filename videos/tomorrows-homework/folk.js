@@ -29,11 +29,11 @@ export const reach = (keys) => (T, ctx) => { let i = 0; while (i + 1 < keys.leng
 export const pick = (list, T) => { let k = list[0]; for (const q of list) if (q[0] <= T) k = q; else break; return k; };
 
 export class Person {
-  constructor(w, name, scale, { shoe = null, legLen, handR = 1.5, look = name, ink, arm = 1, leg = null, legR = 1 } = {}) {
+  constructor(w, name, scale, { shoe = null, legLen, handR = 1.5, look = name, ink, arm = 1, leg = null, legR = 1, lace = null } = {}) {
     this.w = w; this.name = name; this.look = look; this.s = scale; const c = this.card = w.addCard(new Card(CAST[look], { pose: 'none', expr: 'neutral', marks: { noLegs: true }, name, contact: false })); c.motion.rock = c.motion.bob = 0; c.group.scale.setScalar(scale); cardLight(c); c.behind = true;
     c.headCenter = (v = V(0, 0, 0)) => { c.pivot.updateWorldMatrix(true, false); return c.pivot.localToWorld(v.set(0, HEADY, 0)); }; c.headRadius = () => HEADR * scale; c.bodyPoint = (v) => c.headCenter(v).lerp(c.group.position, 0.4);
     this.hands = [hand({ left: true, r: handR * scale * 1.05, color: ink, arm }), hand({ r: handR * scale * 1.05, color: ink, arm })]; for (const h of this.hands) { h.traverse((o) => { o.frustumCulled = false; o.name = `${name} hand`; }); w.scene.add(h); }
-    this.legs = legs({ r: 0.0066 * legR * scale / 0.8, ...(leg ? { color: leg } : {}), len: legLen ?? HIPY * scale * 1.03, shoe }); w.scene.add(this.legs); this.sh = new THREE.Mesh(new THREE.CircleGeometry(0.2 * scale / 0.8, 28).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ color: '#120804', transparent: true, opacity: 0.34, depthWrite: false })); this.sh.position.y = 0.012; this.sh.name = 'shade at the feet'; this.sh.userData.flies = this.sh.userData.popOk = 'shade'; w.scene.add(noRay(this.sh));
+    this.legs = legs({ r: 0.0066 * legR * scale / 0.8, ...(leg ? { color: leg } : {}), len: legLen ?? HIPY * scale * 1.03, shoe, lace }); w.scene.add(this.legs); this.sh = new THREE.Mesh(new THREE.CircleGeometry(0.2 * scale / 0.8, 28).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ color: '#120804', transparent: true, opacity: 0.34, depthWrite: false })); this.sh.position.y = 0.012; this.sh.name = 'shade at the feet'; this.sh.userData.flies = this.sh.userData.popOk = 'shade'; w.scene.add(noRay(this.sh));
   }
   /** st: { show, extra, look, expr, marks, x, z, y, lean, feet, dir, seat, hem, hands: [L, R] from reach(), light, arms } */
   update(T, t, st) {

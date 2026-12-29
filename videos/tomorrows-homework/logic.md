@@ -41,3 +41,4 @@ Invented or real: invented (never claimed as true, no real teacher, town or scho
 - **Did he take a day off?** No, and that is the point: he came, but the page counts, not he.
 - **Is a teacher or tuition mocked?** No. She is an invented figure, loving to the end; that is the horror.
 - **He comes every day: why does he wonder about the shoes only today?** Every other day he leaves in the crowd, among twenty shoes. Today he stayed behind with his page, so for the first time the step is empty except for those three pairs.
+- **How do the children's desks and mats come to your home?** They carried them here themselves, folded, under their arms; the fourth was brought for you.
