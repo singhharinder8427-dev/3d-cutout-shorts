@@ -25,3 +25,4 @@ Read after your own look.
 - **P20:** Ma'am is not in the doorway any more; she walks in from the side while Maa takes you in (36.8-37.8).
 - **P24:** school bags; Maa calm; a knitted muffler with fringe; the presswala walks home ahead of us with his lantern (61-62.5) instead of folding clothes. **Broom:** a real one. **Danda:** the red lines are a little smaller.
 - Not changed: at 3.0-5.2 and 13.3-13.9 the caption still crosses the moving copy; the page is read afterwards, at rest and free, for seven seconds.
+- **Found by the maker afterwards:** Ma'am had no mouth on "मुस्कुराती हैं" and in every smiling second (the drawing was missing); she smiles now (19.0, 22.6, 43.2-48, 50.9). Her door leaf cut into the wall at 15.0, and the copy hung without a hand at 33-34: both repaired.
