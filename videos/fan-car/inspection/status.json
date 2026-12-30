@@ -9,9 +9,19 @@
    "2026-12-30 01:12 UTC",
    "waiting_voice",
    "script passed its gate; waiting for the user's voice take"
+  ],
+  [
+   "2026-12-30 01:36 UTC",
+   "voice",
+   "take received, timing the words"
+  ],
+  [
+   "2026-12-30 01:46 UTC",
+   "storyboard",
+   "storyboard and measured camera route, going to the plan gate"
   ]
  ],
- "stage": "waiting_voice",
- "note": "script passed its gate; waiting for the user's voice take",
- "time": "2026-12-30 01:12 UTC"
+ "stage": "storyboard",
+ "note": "storyboard and measured camera route, going to the plan gate",
+ "time": "2026-12-30 01:46 UTC"
 }
