@@ -17,7 +17,7 @@ c(W(32, -0.1), 'whoosh', -17, dur=0.7); c(E(35, 0.0), 'chuckle', -15, pitch=150)
 # ---- 4: one more
 c(W(44), 'whoosh', -18, dur=0.6); c(W(47), 'wood_scrape', -9, 0.5, dur=0.75); c(W(47), 'ratchet', -14, 0.5, dur=0.75); c(E(48, 0.03), 'pop', -8); c(E(49, 0.0), 'breath', -14, 0.4)
 # ---- 5: out to the fish and back; a purse snaps
-c(W(50, 0.05), 'whoosh', -13, dur=1.4); c(EV['leap'], 'splash', -9, 0.5); c(EV['leap'] + 0.8, 'splash', -8, 0.5); c(W(56, 0.05), 'whoosh', -13, dur=1.3); c(E(61, 0.0), 'snuffs', -14, 0.4); c(W(62, 0.25), 'flop', -11); c(W(63, -0.03), 'clicks', -7, n=1); c(W(63, 0.0), 'key_drop', -15); c(E(65, 0.0), 'sob', -14, 0.4, pitch=250, pan=-0.3)
+c(W(50, 0.05), 'whoosh', -13, dur=1.4); c(EV['leap'], 'splash', -9, 0.5); c(EV['leap'] + 0.8, 'splash', -8, 0.5); c(W(56, 0.05), 'whoosh', -13, dur=1.3); c(E(61, 0.0), 'snuffs', -14, 0.4); c(W(62, 0.0), 'whoosh', -17, dur=0.4); c(W(62, 0.50), 'flop', -10); c(W(62, 0.51), 'thud', -15, pitch=150); c(W(63, -0.03), 'clicks', -7, n=1); c(W(63, 0.0), 'key_drop', -15); c(E(65, 0.0), 'sob', -14, 0.4, pitch=250, pan=-0.3)
 # ---- 6: two corks
 c(W(66, -0.05), 'whoosh', -14, dur=0.9); c(E(72, 0.0), 'knock', -13, n=1); c(W(73, 0.22), 'knock', -10, n=2); c(E(73, 0.05), 'rustle', -16, dur=0.35); c(W(79, 0.05), 'slidewhistle', -20, 0.5); c(E(79, 0.0), 'chuckle', -11, 0.4, pitch=150)
 # ---- 7: LAUNCH. The slip rumbles, the sea answers, it gushes in, the quay howls
