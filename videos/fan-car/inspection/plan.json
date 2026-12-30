@@ -1,0 +1,201 @@
+{
+ "gate": "plan",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-30 01:49 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "e1515d46c03395516c52267bc3957397652f3b2e0e7193ab9bef7cced0a5b811",
+ "sources": "f07518cd01049f2f40b3054c0eb87589f32c71027747338543cf4756aedb6b48",
+ "items": {
+  "T1": [
+   "pass",
+   "words.json against script.txt: all 255 words present and in order, last line to 'carpet' 72.54 s; the raw recogniser output (out/heard_*.json) also ends on 'his own carpet'"
+  ],
+  "T2": [
+   "pass",
+   "No difference between take and script; only the recogniser's spelling 'trashcan' and '%'"
+  ],
+  "T3": [
+   "pass",
+   "trim.py only cuts silences, it never resamples or stretches; no speed-up"
+  ],
+  "T4": [
+   "fail",
+   "tighten_cuts.json: 24 of 64 cuts take out less than 0.1 s (the shortest 0.02 s); the rule leaves those alone. All words are still recognised"
+  ],
+  "T5": [
+   "pass",
+   "Last line 68.08-72.54 s: 21 words in 4.5 s, same pace as the rest, 0.2 s before it"
+  ],
+  "B1": [
+   "pass",
+   "Followed every arrow in the storyboard and map.js ROUTE: one curve, all travel over connected ground, no cut or fade; the longest ride is 40.3-40.9 along the straight"
+  ],
+  "B2": [
+   "pass",
+   "0-4 s: fan swings at the lens, thud 2.12, wrench 2.2-3.1, fan spins 3.22; camera moves 0.7, 1.4, 0.6, 3.6 m in the four seconds. (Who is seen doing it: see B4)"
+  ],
+  "B3": [
+   "fail",
+   "14 s juice box: the object of the joke is behind the fence. 10.7-13.4 s: the hands' owners and the trash can are out of the picture"
+  ],
+  "B4": [
+   "fail",
+   "Feelings are written for all, but in 0-3.6 s and 11-13.4 s the people who have them are cut by the picture's edge or outside it"
+  ],
+  "B5": [
+   "fail",
+   "Racetrack 1978 is new, cast is new, but the mocker again has a big handlebar moustache and purple clothes, as in Frozen fruit"
+  ],
+  "B6": [
+   "pass",
+   "Pit lane, garages, hut, tents, kiosk, parked cars, cottages, lupins and lake are all named in the plan and drawing"
+  ],
+  "B7": [
+   "pass",
+   "'Every effect to its end' covers fan air, smoke, torn grass, rug dust, oil, flame, box; each has a remainder"
+  ],
+  "B8": [
+   "pass",
+   "Three hero sounds named; free gaps measured on vo.wav: 0.35 s at 37.36, 0.35 s at 47.54, 0.40 s at 57.20"
+  ],
+  "B9": [
+   "pass",
+   "route_check: height turns 2.0 per 10 s (limit 3); scenes are held at 1.42 to 1.48"
+  ],
+  "B10": [
+   "fail",
+   "I ran route_check.mjs: it ends in PROBLEMS (board; boss, rug) although the storyboard says there are none, and it never tests the lens against the bosses, mechanics, chief, official or child. My own test finds the lens inside the rival boss at 7.37 s"
+  ],
+  "B11": [
+   "pass",
+   "Read line by line against the cue times: lid 66.5 on 'never', van 68.9 on 'rolls', vacuum 71.4 on 'vacuums'; the last ten seconds show their words"
+  ],
+  "B12": [
+   "fail",
+   "57.6-58.1 s: the hose is on a car that is still spinning; lid has no holder named 33-63 s; van, trailer and ramp have no row"
+  ],
+  "EN-T1": [
+   "pass",
+   "Measured on vo.wav: longest silences 0.40, 0.35, 0.35 (kept on purpose), all others 0.20 or less"
+  ],
+  "EN-B1": [
+   "pass",
+   "Season table: green grass with buttercups, lupins, daisies; light changes from morning to late afternoon; lake glint only, no water in the story"
+  ],
+  "EN-B2": [
+   "pass",
+   "Cast table and signs: no mascot, no channel character anywhere"
+  ],
+  "EN-B3": [
+   "pass",
+   "Comparison table present; pace.py run by me: travel 4.8, turning 17.8, 28.4 moves a minute (limit 28, Frozen fruit 37), nearly still 19%. Moves only just pass"
+  ],
+  "EN-B4": [
+   "pass",
+   "Season, light per beat and natural colours of asphalt, earth, birch, wood are named; no veil, orange rim turned down"
+  ],
+  "EN-B5": [
+   "fail",
+   "Planned at 3.6 s with two mechanics leaning away, but there A is outside the picture (x -16%), B is on its edge (95%), and the lens has already started its fast swing"
+  ]
+ },
+ "faults": [
+  {
+   "id": "B10",
+   "at": 7.37,
+   "weight": "serious",
+   "what": "The camera flies through the rival boss. Going from the skirt (-5.3,-10.6) back behind the car it passes 0.05 m from BOSS1 (-5.55,-10.35) at 0.5 m height, through his legs and belly. On the way in, 3.8-4.0 s, it passes 0.7 m from his head, which sweeps across the whole picture on 'onto its car', and it stays 0.7-0.8 m from him to 5 s. The storyboard says the lens never enters a person; route_check tests only the lap man and flag woman. Move him or the path, and test everybody who stands in each scene."
+  },
+  {
+   "id": "B4",
+   "at": 0.0,
+   "weight": "serious",
+   "what": "Frame 0 and the first 3.6 s cut both mechanics' faces. Head centres: A at -4 to 4% of the width (then -28 to -40% from 2.0 s), B at 91 to 99% (then 130 to 150%). So the straining, the fear, the wiped brow and the shock at 3.2 are half or fully outside the picture. The chief's nod is never in it (-41 to -179%), nor the boss who stops eating, except as the blur at 3.9. route_check looks only at the fan here."
+  },
+  {
+   "id": "B3",
+   "at": 11.0,
+   "weight": "serious",
+   "what": "The hiding of the fan has no visible hiders. From 11.0 to 13.4 A's head is at 8% going to -24%, B's at 100 to 130%, the boss 'leaning in' at 190% and more; the trash can is never in the picture (-47% or further), so where the lid comes from is not seen. Without sound this is a lid sliding in from the edge."
+  },
+  {
+   "id": "B3",
+   "at": 52.9,
+   "weight": "serious",
+   "what": "The juice box is behind the fence. The child stands at z 7.9, the fence is at z 8.9 and 1.1 m high, the lens at z 9.8-12.4 and 1.28 m: the line to a box at about 0.8 m height meets the fence at 0.95-1.06 m, below its top, on 'suck' and on 'squeezed'. It also puts the child on the racing side of the fence, while the storyboard says the car passes behind the fence and the child is in front of it. Put the child on the spectators' side, between lens and fence."
+  },
+  {
+   "id": "B10",
+   "at": 30.4,
+   "weight": "serious",
+   "what": "Rug gag: the boss's head centre is at 3 to 9% of the width from 30.4 to 31.4 s, so his face is cut in half by the left edge for a second, at the end of the unrolling. route_check itself reports this ('OUT boss, rug') and ends in PROBLEMS; the storyboard says every named face is inside."
+  },
+  {
+   "id": "B12",
+   "at": 57.8,
+   "weight": "serious",
+   "what": "The hose from dial to fan ring hangs on a car that is still turning. The winner is in the picture at 57.7-57.85 and spins until 57.95 (map.js spin, still rolling to 58.1), official and dial are in the picture from 57.8, and the needle climbs at 58.02. Nobody can have hooked the hose on. Let the car stand before the lens gets there, or let the official hook it on in the picture."
+  },
+  {
+   "id": "B12",
+   "at": 33.0,
+   "weight": "small",
+   "what": "Props table gaps: the lid has no named holder from 33 to 63 s (A hugs B at 62, the chief has the cup) and nobody is said to take it off the fan before 28.6; van, trailer, ramp and the hooking of the winch rope have no row (the spot is seen empty at 57.4-57.6). The hot dog is both laid down by the boss and rolled out from inside the rug."
+  },
+  {
+   "id": "B5",
+   "at": 13.6,
+   "weight": "small",
+   "what": "The mocker with a big handlebar moustache and purple clothes is close to the neighbour of Frozen fruit (handlebar moustache, purple gown). Give him another moustache or another colour."
+  },
+  {
+   "id": "T4",
+   "at": 0.0,
+   "weight": "small",
+   "what": "24 of the 64 trims remove less than 0.1 s, down to 0.02 s; the rule leaves such gaps alone. No word is lost."
+  },
+  {
+   "id": "EN-B5",
+   "at": 3.6,
+   "weight": "small",
+   "what": "Thumbnail second 3.6: mechanic A is outside the picture, B on its edge, and the camera is already swinging (46 degrees in that second), so motion blur. Choose a second in the hold at 3.3-3.45 once the framing is repaired."
+  },
+  {
+   "at": 35.3,
+   "weight": "small",
+   "what": "The leader's mistake, the turning point of the race, happens about 30 m from the lens on its word: a car seen from the front is about a tenth of the picture's width there. On a phone it may be missed; bring it nearer or go in on it."
+  },
+  {
+   "at": 33.4,
+   "weight": "small",
+   "what": "LAP 38 / 70 has a hold of only about 0.5 s (33.4-33.9) before a 140 degrees a second turn; make the digits very large."
+  },
+  {
+   "at": 44.5,
+   "weight": "small",
+   "what": "The two real cows that carry the joke on 'cows' have no position in map.js and no line in the route check."
+  },
+  {
+   "at": 57.4,
+   "weight": "small",
+   "what": "'Spins once for the crowd' is a half turn in map.js (PI), and only its last 0.3 s are in the picture."
+  },
+  {
+   "at": 69.0,
+   "weight": "small",
+   "what": "'One of the five waves a hanky' is never seen: they stand at x 24-26, behind the lens, which looks west from x 16.8 on."
+  },
+  {
+   "at": 73.2,
+   "weight": "small",
+   "what": "Loop: the lens passes 0.54 m from the grey boss and his vacuum. The boss of frame 0 stands in the picture's path at 73.0-73.6 (27-54% of the width), and A and B, just seen leaving on the trailer, are at the hoist again. Plan when these second copies are drawn."
+  },
+  {
+   "at": 54.96,
+   "weight": "small",
+   "what": "The lens crosses the line of the clock bridge four times (33.35, 36.67, 40.62, 54.96 at z 6.6) and again at 73.6, but its posts have no position and are not in the test."
+  }
+ ],
+ "summary": "The story, order, light, voice timing and pace are right, and the route is one connected path. But the numbers do not say what the storyboard says: the lens goes through the rival boss at 7.4 s, key faces are cut in the opening, the lid and the rug beats, the juice box is hidden by the fence, and the hose hangs on a spinning car. Sound was judged only from silence measurements and speech recognition, not heard."
+}
