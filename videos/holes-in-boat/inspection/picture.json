@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 2,
- "passed": false,
- "time": "2026-12-30 05:23 UTC",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-30 05:34 UTC",
  "subject": "scene.js",
- "subject_sha": "d933c8bd4bb0bdaaf52dd0a38ca647bd1c963d5a0c1021bd2384585aaab31fdb",
- "sources": "f12bc82bdb79205226612250d7cdbc255c62b5e7368f79e2e925f5a6929253e3",
+ "subject_sha": "dd35432bd03dea20f763e355419eb11ac4f7665d1f1f5c2016961cfeb15da7d3",
+ "sources": "d88d9be4370d6e01b9ecbb4f764b80f520c4474052c0d5b5ea856ce9794ed2c0",
  "items": {
   "P1": [
    "pass",
@@ -20,8 +20,8 @@
    "Faces sharp at 8.4, 18.7, 26.6, 58.0, 72.6 s; blur only on the hull and rudder passed at 14.9-15.05 s. Stills carry no motion blur, so smear must be judged on the film."
   ],
   "P4": [
-   "fail",
-   "Sent-back pops are gone: drill in the rival's arms at 74.90, 74.93, 74.95 and 75.03 until he leaves; sky 53.30-53.40 comes in behind a real waterline; the cod drops into the barrel and stays, 18.5-18.8. New: 64.567 to 64.600 s the fleet's reflection appears in one frame."
+   "pass",
+   "64.57, 64.60, 64.63, 64.67, 64.70, 64.73, 64.77 s in a row: no sails at 64.60, only the tips of the reflections at the top edge at 64.63, then they grow down with the lens until the hulls come in at 64.90. No one-frame switch left; boats keep their order and size to 65.8 s."
   ],
   "P5": [
    "pass",
@@ -37,7 +37,7 @@
   ],
   "P8": [
    "fail",
-   "One eye a side now and barbel on the chin (52.2, 52.75, 68.3 s). But the snout is an open pipe: 52.37-53.20 s the nearest cod has a round hole through its nose with the red wall, another fish or the water seen through it."
+   "52.45, 52.48, 52.52 nose-on and 52.62-53.17 s from the side: the snout is closed and rounded, nothing seen through it, tail root closed too, one eye a side. Left over: the skin's colours are upside down, 51.6-53.2 s: pale back, dark mottled belly, side line bowed the wrong way."
   ],
   "P9": [
    "pass",
@@ -57,7 +57,7 @@
   ],
   "P13": [
    "fail",
-   "43.6-44.0 s: the boy's face is clear of the rope. New next to a repair: 64.8-64.9 s the caption 'from three' lies on the shipwright's and girl's faces, and the forestay runs over her face 63.3-64.5 s."
+   "63.3-64.5 s: no rope over the girl's face any more. Still there: at 64.77-64.90 s the caption 'from three' lies on the shipwright's and the girl's faces; clear at 64.70 and 64.93. The maker left it on purpose."
   ],
   "P14": [
    "pass",
@@ -135,37 +135,26 @@
  "faults": [
   {
    "id": "P8",
-   "at": 52.45,
-   "what": "The cod's nose is an open tube you can see through. In the hero close-up, 52.37-53.20 s, the nearest fish turns its face to the lens at 52.45 with a round hole where its mouth should be and the red wall behind it; from 52.65 to 53.17 it looks as if a bite was taken out of its snout (white water through it at 53.07), including the planned thumbnail at 53.0. Smaller fish show the same notch. Close the front end of the body with a rounded snout and a real mouth; check nose-on at 52.45, and the tail end too.",
-   "weight": "serious"
-  },
-  {
-   "id": "P4",
-   "at": 64.6,
-   "what": "Reflections of the fleet's sails appear in one frame across the top quarter (none at 64.567, full at 64.600). Switch the fleet on while it and its reflection are out of view, or fade the reflection in with the lift.",
+   "at": 52.8,
+   "what": "The cod wear their skin upside down: white where the back is, olive mottling on the belly (51.6-53.2 s, clearest at 51.60 and from below at 53.20; the leaping cod at 68.2 looks right only because it is belly up there). A real cod is dark above and pale below. Under water it passes for light from above, so few would name it, but it is the hero and the thumbnail at 53.0. Cause: colorTex draws v from the top of the canvas, the body's uv counts from the belly; turn v round in the cod's skin (eye, gill, mouth and side line then need one look). Was there in earlier rounds, not made by this repair.",
    "weight": "small"
   },
   {
    "id": "P13",
    "at": 64.85,
-   "what": "Caption 'from three' covers the faces of the shipwright and the girl, 64.8-64.9 s; the middle boat's forestay runs down the girl's face, 63.3-64.5 s.",
+   "what": "Caption 'from three' passes over the shipwright's and the girl's faces for about 0.15 s, 64.77-64.90 s, while the lens lifts.",
    "weight": "small"
   },
   {
-   "at": 38.07,
-   "what": "Not repaired: a black dash floats in the cut water at 38.07, and tiny dashes lie along the bottom edge at 34.0-34.4 s.",
+   "at": 53.25,
+   "what": "The nearest cod is cut by the water surface as the lens rises: a pale ghost of its head with loose bits of fin, 53.23-53.33 s, about 0.1 s. Same before the repair.",
    "weight": "small"
   },
   {
-   "at": 52.4,
-   "what": "Not fully repaired: a grey, hazy see-through corner still stands in the tank at the lower left, 52.2-52.9 s; fainter than before.",
-   "weight": "small"
-  },
-  {
-   "at": 18.45,
-   "what": "The thrown cod's tail sweeps over the buyer's eyes for about 0.1 s, 18.40-18.50 s.",
+   "at": 52.5,
+   "what": "A last faint grey smudge stays in the lower left corner of the tank, 52.4-52.7 s; no box edges any more.",
    "weight": "small"
   }
  ],
- "summary": "Repair check: every earlier serious fault is gone except the cod: its two eyes are right now, but its snout is an open pipe you can see through, in the hero close-up and the thumbnail frame, so it goes back once more for that. Judged on the ten repaired sheets plus 82 half-size stills of my own; no film exists, so sound and motion blur are not judged."
+ "summary": "Repair check: the see-through snout is gone in every frame looked at, the fleet glides in, the dashes in the water at 34 and 38 s are gone and the thrown cod stays below the buyer's eyes; nothing beside the repairs broke. Only small things are left, first of them the cod's upside-down colours. Judged on the six repaired sheets and 44 half-size stills of my own; no film exists, so motion blur and sound are not judged."
 }
