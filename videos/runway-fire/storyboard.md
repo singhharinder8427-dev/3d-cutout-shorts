@@ -19,7 +19,7 @@ A small wartime airfield in the English countryside in November, all built at on
 
 **No cuts, fades, flashes or wipes.** Time passes inside moves (day comes while the lens runs along the pipe; the morning lies behind the hedge). **Three trips through fog**, each about half a second and never empty: down beside the parachute at 22.3 (the fog is thinning to dusk there and the ground shows through), up along the searchlight beam at 30.7, down on the glow of the torches at 36.0.
 
-**Tested in numbers before building** (`node route_check.mjs`, it ends with "no problems found"): travel 5.6 m/s, 14 degrees a second, 29 clear moves a minute, 4% nearly still; hardest jolt 142 m/s2 (limit 420), fastest turn 121 deg/s (limit 375); height changes direction 2.6 times per 10 s (limit 3), tilt 3.4 (limit 7). Every face and key object listed there is inside the frame and above the caption band **for the seconds the test names**; between those the lens is on its way.
+**Tested in numbers before building** (`node route_check.mjs`, it ends with "no problems found"): travel 5.6 m/s, 14 degrees a second, 30 clear moves a minute, 4% nearly still; hardest jolt 142 m/s2 (limit 420), fastest turn 121 deg/s (limit 375); height changes direction 2.6 times per 10 s (limit 3), tilt 3.4 (limit 7). Every face and key object listed there is inside the frame and above the caption band **for the seconds the test names**; between those the lens is on its way.
 The test now also keeps the lens 0.75 m from **every person** at every frame, 1.9 m from the jeep, 3.4 m from the fire engines, clear of all four bombers while they roll, and off the searchlight, tank, board, torches, hedges. It checks the bombers' distance to each other, the jeep's speed (23 m/s at most) and the chief's (5 m/s).
 **Height plan:** 1.5 m is home and is held through whole scenes (1 to 4, 6 to 7, 9 to 12, 15, 16). Five long climbs: over the airfield (21 m), above the fog (20 m), with the melting fog and over the landings (4 to 8.6 m), over the hedge (4 m), over the lane (5 m).
 
@@ -28,7 +28,7 @@ The test now also keeps the lens 0.75 m from **every person** at every frame, 1.
 |---|---|---|
 | Travel, metres a second | 3.3 | 5.6 |
 | Turning, degrees a second | 12 | 14 |
-| Clear moves a minute | 37 | 29 |
+| Clear moves a minute | 37 | 30 |
 | Nearly still | 37% | 4% |
 | Opening | sprinkler beside the lens, race down the field with the jets | torch beside the lens, race along the pipe with the flame |
 | Moves per line | one into the next line, one or two inside it | the same: 70 landings on 17 lines |
