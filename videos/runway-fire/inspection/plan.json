@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 1,
+ "round": 2,
  "passed": false,
- "time": "2026-12-30 01:47 UTC",
+ "time": "2026-12-30 01:56 UTC",
  "subject": "storyboard.md",
- "subject_sha": "c5ba3bd877acc5e0a2fea9cc9e7d172b00e25ac21d124ac6738eafa1e08feba5",
- "sources": "bb71330b3a0a78fe7da61ba506111ae42b9c79d5fcd62f353d7ada8e0a1a4aa5",
+ "subject_sha": "76b55290600b5025453b33d4dc01f25606729f41508e8ce32ab813d43dcd1287",
+ "sources": "bb1fa553c46988b47d389ebd9c29cd69d492ca1b65b88b379bb04cacf750ae2a",
  "items": {
   "T1": [
    "pass",
@@ -28,32 +28,32 @@
    "Last line 73.44-75.02 s: same pace as the rest, gap of about 0.2 s before 'Hands off', then 1.15 s of tail."
   ],
   "B1": [
-   "fail",
-   "Followed the route arrow by arrow in camAt: one curve, no cuts, but two arrows go through a person: at 15.13 s the lens is 0.24 m from the chief's spot at head height, and at 46.9-47.2 s it stands 0.26 m from the chief's spot."
+   "pass",
+   "Both walks through the chief are gone: my own run of camAt gives 0.83 m at the nearest, 15.0 s, passing on his right, and 2.65 m at 46.8 s; the engineer 1.50 m at 46.8 s. Still one curve, loop gap 0.002."
   ],
   "B2": [
-   "fail",
-   "0-2.4 s is good (torch, sparks, flame running). From 2.9 to 4.5 s the frame has no fire, no person and no bomber yet: only fog and grass."
+   "pass",
+   "I drew 0.05, 1.0, 2.0, 2.6, 3.1, 3.7, 4.3, 4.9, 5.4 s with the film's own fire and lens: fire in every one from 1.0 on, the front running to 3.5 s, then both lines standing; the bomber enters at 5.0 s."
   ],
   "B3": [
-   "fail",
-   "Most lines have an action, result and word. Line 1 fails: 'runway on fire' is spoken with no fire in frame. Line 13/14 fails: the landing cannot be read as planned (first bomber stops in about 1.2 s, the next lands behind it on the same strip)."
+   "pass",
+   "Line 1 now reads without sound: 3.7 and 4.3 s show a runway with a burning line on each side. Landing: 56.0-57.0 s all four bombers lie at x 44-70%, one above the other, each with its own place."
   ],
   "B4": [
    "pass",
    "Read cast and all 17 beats: chief, engineer, mechanic, jumpers, pilot, gunners, chalkboard woman and firemen each have a feeling and an act (mechanic giggles then stops when she looks, 14.4 s)."
   ],
   "B5": [
-   "fail",
-   "Airfield, engineer and mechanic are new. The chief is the fifth mocker with a walrus moustache (Ghost army, Iceland, Empty crossroads, Stolen sun: 'silver buttons, grey walrus moustache, loud, sure of himself')."
+   "pass",
+   "Cast text: bare chin, silver mutton chops, wine-red tunic, cream collar, no metal buttons. No earlier mocker in the storyboards has that; the nearest is a hero with brown side whiskers and moustache (Rising street)."
   ],
   "B6": [
    "pass",
    "The floor plan furnishes the land: oaks, hedges, church, hut, windsock, crates, tank, board, rack, gate, lane; grass with tufts, leaves, daisies, ragwort."
   ],
   "B7": [
-   "fail",
-   "Fire, water, smoke, fog and drops are planned to their end. The four bombers are not: nowhere is written where the first goes before the second lands on the same strip at 56.4 s, nor where the four stand at the end."
+   "pass",
+   "LAND in map.js: touch at z -60, -82, -104, -126, rest at z -15, -37, -59, -81; 45 m of braking in 3.2 s; never under 15 m apart. Where they are at the loop is still thin, see the small fault at 75.7 s."
   ],
   "B8": [
    "pass",
@@ -65,15 +65,15 @@
   ],
   "B10": [
    "fail",
-   "I ran route_check.mjs: it ends with PROBLEMS (engineer hears it 13.2 s, jeep 39.4 s) although the storyboard says every face and object lands inside. It has no test for lens against people, the right pipe in beat 1, the crew, the firemen and engines, or the jeep's speed (peak 60 m/s at 39.35 s)."
+   "Ran route_check: no problems found; jeep 23 m/s and inside the frame 37.8-40.9 s; flyers whole 57.6-58.6 s; firemen whole 72.2-73.5 s. But only the first fire engine is tested, and the second and third never enter the frame."
   ],
   "B12": [
-   "fail",
-   "Bucket, torches, wrench and searchlight are traced well. No row for: the chief's hanky (beat 10), the mechanic's cap (beat 1), the fireman's helmet that comes off (beat 17), or her new torch at the first burner in the loop."
+   "pass",
+   "Rows for the hanky (42.0-43.5, back in the pocket) and torch 3 for the loop are there; the mechanic has no cap and the firemen no helmets any more, so nothing is left without a hand."
   ],
   "B11": [
-   "fail",
-   "Checked line by line against camAt. 'on fire' (3.0-4.0 s): no fire in the picture. The other lines and the last ten seconds show what is said, apart from the unseen firemen."
+   "pass",
+   "'on fire' (3.0-4.0 s) now has the burning lines in the picture, drawn at 3.1 and 3.7 s; the right one is only at the very edge on 'on' (98%) and clear by 'fire' (86%). For 'fire engines' see B10."
   ],
   "EN-T1": [
    "pass",
@@ -102,91 +102,44 @@
  },
  "faults": [
   {
-   "id": "B11",
-   "at": 3.0,
-   "what": "'sets her own runway on fire': the fire leaves the picture exactly on 'on fire'. By the route the left burning pipe (z 0 to -14) is outside the left edge from about 2.9 to 5.0 s, and the right-hand pipe is never in frame at all in beat 1 (its nearest point to the frame is x 127% of the width), so 'two short low lines glowing in the fog' is never seen. The bomber also passes over with no fire below it. Turn or place the lens so both burning lines are in frame from 'on' (3.0) to 'bombers' (5.2), and test both lines in route_check.",
-   "weight": "serious"
-  },
-  {
-   "id": "B2",
-   "at": 3.0,
-   "what": "2.9 to about 4.5 s: no fire, no person, no bomber in the frame (engineer gone from 1.5 s, mechanic never inside it, bomber only from 4.6 s). An empty foggy field in the third and fourth second.",
-   "weight": "serious"
-  },
-  {
-   "id": "B3",
-   "at": 3.0,
-   "what": "Without sound the first line does not say 'a runway on fire', only one pipe beside grass, then fog. Same cause as B11.",
-   "weight": "serious"
-  },
-  {
-   "id": "B1",
-   "at": 15.13,
-   "what": "The lens goes through the chief: 0.24 m from his spot (-7.15, 1.35) at 1.5 m height, his head is at 1.36 m, on the way from the insult to the day. He fills the picture and is cut open or vanishes in front of us.",
-   "weight": "serious"
-  },
-  {
-   "id": "B1",
-   "at": 47.0,
-   "what": "The lens again stands in the chief: at 46.9-47.2 s it is 0.26-0.38 m from his spot (-7.5, 1.95) at 1 m height, going down to the glowing pipe while he and she are still there. Go round them, or move them, and test the lens against every person.",
+   "id": "B10",
+   "at": 69.9,
+   "what": "Left over from the gate fault of round 1: the plan says a second engine races behind the first and a third comes the other way (69.8-71.2), but neither is ever in the picture. By map.js the front of the second is never further right than x -121% (left of the frame) and the third never further left than x 152% (right of it), from 69 to 76 s, braking and standing included. Only the front half of one engine is seen (69.9-71.8), while the voice says 'fire engines race in from miles around' and several bells ring. route_check tests ENGINE(0) only. Bring at least a second engine into the frame between 69.9 and 71.8 s (closer behind the first, or the third passing through the picture), and test it.",
    "weight": "serious"
   },
   {
    "id": "B7",
-   "at": 56.4,
-   "what": "The four landings do not fit the strip. The first bomber touches down at 53.9 and has stopped at the runway's end by about 55 s (from landing speed to nothing in about 1.2 s); 2.5 s after its wheels touch the second lands behind it on the same strip, fenced by burning pipes on both sides, straight at the parked plane and its crew. No place is given where any of them turns off or ends, yet 'four bombers stand safe' at the gate. Plan touch-down point, run, turn-off and parking place for each, and their wing span against the 19 m between the pipes.",
-   "weight": "serious"
+   "at": 75.7,
+   "what": "New because the bombers now have places: the first stands at z -15, 17-20 m from the first burner. As the lens comes over the gate it crosses the frame (x 91-109% at 75.6-75.7, wing tip 64-94% until 76.16), and the wing tip's place is inside frame 0 at x 94%. The fog there (0.062 per metre) still lets about a third through at that distance, so it can be seen going or pop at the loop. Write how the fog covers it, or stop the four further north.",
+   "weight": "small"
   },
   {
    "id": "B10",
-   "at": 55.2,
-   "what": "The first crew who 'tumble out and hug' have no position and no test. With the lens at 2.8-5 m looking level, a head beside the nose lies at 63-97% of the frame height, in or under the caption band, and by 56.4 s below the picture. A crew by the tail is about 58% down, tiny, and may be hidden by wing and engines. The joy of the landing would not be seen.",
-   "weight": "serious"
-  },
-  {
-   "id": "B10",
-   "at": 39.35,
-   "what": "The jeep's own path peaks at 60 m/s (216 km/h) at 39.35 s, 16 m across the runway in about 0.4 s, after 6-9 m/s before it, and it is out of the picture at 39.4 s (x 109%). It will look like a teleport between left and right pipe, just where the line says 'both pipes'. The other test failure is her reaction at 13.2 s, whose head is cut at the left edge.",
-   "weight": "serious"
-  },
-  {
-   "id": "B10",
-   "at": 72.2,
-   "what": "The gate scene has no places for the engines and firemen. The lens crosses the lane (z 22) and stays in it from 73 s, 2.9-4 m from the chief, with a frame only about 1.9 m wide at him: three engines 'in a row at the gate' stand where the lens flies or behind it, and the firemen who bump into each other, look puzzled and take a helmet off are outside the picture. Give positions, test them, keep at least two firemen in frame on 'blocks' or drop that action.",
-   "weight": "serious"
+   "at": 13.2,
+   "what": "The engineer's reaction is tested only until 13.03 s now (it was 13.5). From 13.2 to 13.9 s her head centre is at x 5-12% with a head about 25% wide: cut by the left edge while he says 'Who's landing here'.",
+   "weight": "small"
   },
   {
    "id": "B12",
-   "at": 40.9,
-   "what": "Missing rows: the chief's hanky (out of the pocket in beat 10, and back?), the mechanic's cap in beat 1 (the cast gives him a bare mullet), the fireman's helmet in beat 17, her new torch at the first burner in the loop (from where, when she last left the picture in the morning field?).",
+   "at": 75.9,
+   "what": "Torch 3 is called 'the last of the three' in the rack, but only torch 2 was ever taken from it: two should be left.",
    "weight": "small"
   },
   {
-   "id": "B5",
-   "at": 8.6,
-   "what": "Another loud mocker with a big grey walrus moustache and rows of metal buttons, very near to the cable car man of Stolen sun; also Ghost army, Iceland, Empty crossroads. Another beard would make him new.",
+   "at": 6.2,
+   "what": "The mechanic's acting in beats 1 to 3 is written but hardly in the picture: x -5 to 4% while he shouts at the bomber (6.0-6.6), -3 to -8% at the splash, about -28% for the giggle (12.6-14.8). Move him or drop the lines.",
    "weight": "small"
   },
   {
-   "at": 8.3,
-   "what": "The chief is tested only from 10.56 s. The lens already looks at the place where he should appear from 7.9 s, and his listed start (5.4, 3.6) lies outside the frame then: write his path into the map and test him from 'fire chief' on.",
+   "at": 42.6,
+   "what": "'The jeep rolls in behind him, seen at 42.6': its parking place is at about x 118-200% from 41.6 to 46.4 s, outside the frame.",
    "weight": "small"
   },
   {
-   "at": 57.9,
-   "what": "She chalks the fourth line while the text says the fourth bomber is still a pair of lights in the air.",
-   "weight": "small"
-  },
-  {
-   "at": 22.4,
-   "what": "The plan speaks of two trips through the fog; there is a third with the parachute (15.5 m to 1.1 m in about 0.5 s) in which thick fog becomes thin mist at dusk. Say what is seen in it.",
-   "weight": "small"
-  },
-  {
-   "at": 60.0,
-   "what": "The middle of the tank's writing sits at 20-28% of the width with about 1.2 m to the left edge: '100,000 GALLONS' in one line wider than 2.4 m would be cut off. Test the text's ends, the board's too.",
+   "at": 57.7,
+   "what": "The first crew hug at the board half a second after their bomber stops (57.1), while bombers 3 and 4 still roll behind them at x 56-94% until 58.6 s: the 'time jumps ahead' is contradicted by the background. Let the train stand by then.",
    "weight": "small"
   }
  ],
- "summary": "Story, voice, light and feelings are well planned, but the route's numbers do not show what the text promises: no fire in frame on 'on fire', the lens passing through the chief twice, a jeep at 60 m/s, and landings, crew and firemen without places. Judged by arithmetic on the camera curve, measured silence and speech recognition; I cannot hear, and nothing has been drawn yet."
+ "summary": "Eight of the nine serious faults are repaired; I checked them with my own arithmetic on the lens and by drawing 18 stills with the film's fire and land, no people or planes in them. One remains in part: of three planned fire engines only one is ever in the picture. Nothing about sound was judged in this round."
 }

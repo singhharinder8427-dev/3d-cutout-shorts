@@ -8,3 +8,7 @@
 6. The jeep: 23 m/s at most (tested), reaches the right pipe at 40.0 s, in the frame all the way.
 7. The gate: engines and firemen have places, the lens stands south of the lane at 7 m, both firemen whole in the frame until "bucket".
 Small: rows for hanky and loop torch; no cap, no fireman's helmet; the chief has whiskers instead of a moustache and a wine-red tunic without metal buttons; his run is tested from 8.3 s; chalk after the fourth touch-down; three fog trips named; both ends of the board and of the tank's letters tested.
+
+## Plan gate, round 2 (1 serious, 6 small): repaired in storyboard v3 and `map.js`
+Serious: the convoy. All three engines now come from the left in one line and the lens looks back along the lane at them: noses of all three in the frame 69.7 to 70.6 s, two until 70.9 (now in `route_check.mjs`).
+Small: 1 bombers park 12 m further north, fog of the loop described; 2 the engineer is whole in the frame through the whole insult (tested 12.6 to 14.8 s); 3 "one of the two that are left"; 4 the mechanic moved into the picture (frame 0 and beat 3, tested); 5 the jeep is no longer said to be seen rolling in; 6 the two at the board are ground crew who waited there, not the bomber's crew.
