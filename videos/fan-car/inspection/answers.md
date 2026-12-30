@@ -26,3 +26,10 @@
 - **Thumbnail**: 48.50 s in place of the planned 3.40 s, which measures +5.3 (too warm for a thumbnail).
 - **Left as they are**: the sleeve over the jacket at 29.7 s and the falling paper half at 64.4 s.
 - **The film check's LOOK moments** (27.27, 29.03, 31.60, 33.33, 34.17, 37.00, 37.67, 49.33, 50.90, 51.27, 51.47, 54.40, 56.93, 73.73 s) are the fast camera or the fast car; each was opened.
+
+## Final gate, round 1: what was repaired (only the parts 48-54, 54-60 and 66-72 s were rendered again)
+1. **The straw (52.0 to 54.3 s)**: shorter, bent towards the face; its tip sits at the kit's own mouth position in every expression, and it no longer sinks when the box crumples.
+2. **The chief's far hand (66.3 to 67.1 s)**: it walks over the top edge of the lid to her side as the lid turns; both hands have their arms, and there is no jump at 67.0 s any more.
+3. **The tyre smoke (57.0 to 57.8 s)**: each puff fades in above the asphalt, so the ground does not cut it into steps.
+4. **The lid on the open track (57.2 s)**: it is not there until the car is being loaded.
+- **Left as they are (small)**: the ring over part of Mechanic B's face (0.3 to 1.0 s), Mechanic A's long arm across the lid (12.8 to 13.4 s), the empty track at 64.67 s.
