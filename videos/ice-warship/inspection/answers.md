@@ -16,3 +16,12 @@ Why the rest is right:
 - **Beat 5, "camera inside solid geometry" (first run):** a toy plane that was already switched off still stood in the way of the lens; it is parked under the ground now, and the submarine glides aside before the race along the ice.
 
 Changed from the storyboard: the engineer lays her hook on the rim at about 18 s; the JASPER sign stands on tall posts above the crew; the ice stack with the trout moved closer to them; one skater twirls; the bullet spins in its crater and then flies with the lens; the pick lies on the block while he drinks. Three cuts of 0.07 to 0.09 s in the voice were kept as they are.
+
+# Repairs after picture round 1
+- **Bullet in the glass (serious):** it is smaller once it is in the glass (it shrinks in the last 0.2 s of its flight), stands up in it and stays inside its walls, also while he shakes it.
+- **Glass in his hand (serious):** the fist now holds the side of the glass in every pose, so the bullet stays visible; for the dry slurp his forearm comes over the beard and the straw reaches his mouth. When he looks into the empty glass he tips it away from his face (73.3 to 73.9 s).
+- Skater: long stride and visible blades on both. Flag: smaller letters inside the border. Puddles: they show the sky and end in wet mud. Hubcap: lies clear of the snow, no white crescent. Beard: shorter, ends above the seat. Tank lettering: small, at the tank's left end, away from the captions. Engineer: worried from her first word. Submarine: stops short of the freighter.
+- Both shots: the lens stands farther back, the corporal, his pistol and the block are in one picture.
+- Glass and straw grow out of his jacket and his fist over 4 frames.
+- Changed from the storyboard: no marmot in beat 10 (the skaters are the surprise there).
+- **43.4 to 44.2 s, the bullet spins in its crater for 0.8 s:** on purpose. The voice says "bounces" at 44.2 s; the bullet has to wait for the word, and the spin shows that it did not get in.
