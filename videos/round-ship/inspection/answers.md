@@ -22,6 +22,7 @@ What the machine marks as LOOK and why it stays. Everything else it found (five 
 - **Pops, arms at 13.13, 25.27, 57.40, 58.47, 70.40, 72:** a drawn arm changes into the reaching one, or back, with a new pose; one drawing for the next, hand in the same place.
 - **Rival changes card at 9.00, 56.67 and 58.00:** boots off inside the wave; turned to the ladder (seen from behind); turned back at the rail. Each is one person in one place.
 - **FRAM on the new hull, 74.67:** after the last word the film goes back to its first frame. The next hull has no name until then, so that two ships called FRAM never stand in one readable picture.
-- **Porridge bowl 38.20, spoon 38.73 and 71.53, hammer arm 60.13:** thrown, eaten from, licked, lowered: quick moves of a second's fraction, not jumps. 74.80: the lens moves, not the spoon.
+- **Coconut arm 3.70, porridge bowl 38.20, spoon 71.53, hammer arm 60.13:** thrown, eaten from, licked, lowered: quick moves of a second's fraction, not jumps. 74.80: the lens moves, not the spoon.
 - **Slow stretches 18.2-20.8 and 23.1-25.2:** held on purpose: the chart must be read, and the coconut crosses the pole.
 - **Changed against the storyboard, not worse:** at the chart (beat 5) nobody leans in at the edges, because their faces were cut by the top of the picture; they walk up as the lens rises. The crew run from the table to the rail in real steps at 39.4. The rope ladder is let down at 50.8, in the picture.
+- **Sharp ship 52.57:** it is 15 m down, under the ice, when it is switched off; nothing of it shows.

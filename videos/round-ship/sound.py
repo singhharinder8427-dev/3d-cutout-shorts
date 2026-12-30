@@ -43,6 +43,7 @@ c(W(119), 'tinkle', -16, dur=.6); c(W(121), 'tinkle', -14, dur=.6); c(W(119, .2)
 c(SLIDE, 'wood_scrape', -11, .5, dur=.6); c(SLIDE + .1, 'tinkle', -9, .5, dur=.6); c(CRASH, 'crash', -8, .5); c(CRASH + .03, 'glass', -13, .5); c(CRASH + .12, 'squelch', -8, .5, dur=.3); c(CRASH + .3, 'pail', -13); c(E(127, .02), 'slurp', -9, .4)
 # ---- 10: the ice closes
 c(CLOSE0 - .2, 'whoosh', -13, dur=1.0); c(CLOSE0, 'grind', -9, .55, dur=1.8, pan=-.5); c(CLOSE0 + .1, 'grind', -9, .55, dur=1.8, pan=.5); c(W(130), 'ice_groan', -11, .5, dur=1.3); c(CLOSE1 - .15, 'impact', -9, .5); c(CLOSE1, 'rocks', -13, .5, dur=.9); c(CLOSE1 + .05, 'gasp', -18, pitch=230)
+for i in range(12): c(39.42 + .075 * i, 'footsteps', -13, .6, n=1, pan=-.3 + .05 * i)                                       # everyone runs from the table to the rail
 # ---- 11: THE CRACK
 c(W(134), 'timber', -10, .5, dur=.7); c(W(134, .1), 'creak', -9, .5, dur=.6, pitch=.7); c(CRACK, 'rock_crack', 1, .45); c(CRACK + .02, 'slam', -5, .5); c(CRACK + .03, 'timber', -4, .5, dur=1.2); c(CRACK + .12, 'crash', -10, .5); c(CRACK + .4, 'twang', -8, .5); c(CRACK + .55, 'twang', -9, .5, pitch=260, pan=.4); c(CRACK + .7, 'creak', -11, .5, dur=1.0, pitch=.7); c(CRACK + .75, 'timber', -10, .5, dur=1.0)
 c(LEAP, 'yell', -15, .5, pitch=200, pan=-.3); c(LEAP + .12, 'howl', -14, .5, pitch=280, pan=.3); c(LEAP + .3, 'yell', -15, .5, pitch=160)
@@ -55,6 +56,7 @@ c(W(150), 'timber', -13, .5, dur=.9); c(W(156), 'ice_ping', -9); c(W(156, .1), '
 c(W(159, .1), 'squeak', -12, .5); c(W(160), 'squeak', -12, .5, pitch=.8); c(W(160, .1), 'screech', -15, .5, dur=.5); c(W(161), 'grind', -9, .5, dur=1.2); c(W(163), 'whoosh', -12, dur=.7); c(W(163), 'rocks', -8, .5, dur=.9); c(W(164), 'ice_groan', -11, .5, dur=1.8)
 c(LIFT0 - .06, 'boom', -8, .5); c(LIFT0, 'ice_groan', -9, .55, dur=1.5); c(LIFT0 + .05, 'grind', -10, .5, dur=1.6); c(LIFT0 + .15, 'timber', -14, .5, dur=1.2); c(W(168), 'riser', -14, .5, dur=.75); c(LIFT0 + .1, 'cheer', -15, .5, dur=.9)
 c(E(169, -.05), 'boom', -2, .3); c(E(169), 'water_rush', -1, .5, dur=.6); c(E(169, .02), 'rocks', -4, .5, dur=.5); c(E(169, .02), 'cheer', -9, .5, dur=.6)
+c(W(167), 'winch', -15, .5, dur=.4); c(W(167, .42), 'clank', -13, .5); c(51.75, 'footsteps', -12, .5, n=4, gap=.12)            # the ladder is let down; the cook runs to his tub
 # ---- 14: soap
 c(W(172), 'squeeze', -11, dur=.6); c(W(173), 'squeak', -11); c(W(174), 'squelch', -14, dur=.3); c(W(176), 'squeak', -10, pitch=1.2); c(W(178), 'squeeze', -9, dur=.5); c(W(178, .2), 'squeak', -9, pitch=1.4); c(SOAP - .02, 'pop', -3, .4); c(SOAP, 'slidewhistle', -13, .5); c(SOAP + .02, 'squelch', -8, .5, dur=.2); c(SOAP + .35, 'gasp', -17, pitch=180)
 # ---- 15: plop; up the ladder; the bubble
