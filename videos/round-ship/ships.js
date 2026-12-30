@@ -13,7 +13,7 @@ const wood = (key, base, dark, light, seam, rows, paint) => paintedTexture(key, 
   if (paint) paint(ctx, w, h);
 });
 // hull sheet: across = bow to stern, down = rail (0) to keel (1)
-const hullTex = () => wood('rs-hull', '#a8713e', '#6d4220', '#d09a5e', '#4a2c16', 22, (ctx, w, h) => {
+const hullTex = () => wood('rs-hull', '#9c7554', '#64452e', '#c49e78', '#48321f', 22, (ctx, w, h) => {
   ctx.globalAlpha = 0.92; ctx.fillStyle = '#f3ead8'; ctx.fillRect(0, h * 0.0, w, h * 0.035); ctx.fillStyle = '#b8392f'; ctx.fillRect(0, h * 0.125, w, h * 0.05); ctx.globalAlpha = 0.32; ctx.fillStyle = '#2c1a10'; ctx.fillRect(0, h * 0.50, w, h * 0.5); ctx.globalAlpha = 0.5; ctx.fillStyle = '#56603a'; for (let i = 0; i < 90; i++) { ctx.fillRect(w * hash(i, 1), h * 0.485, 6 + 26 * hash(i, 2), 5 + 16 * hash(i, 3)); } ctx.globalAlpha = 1; });
 const sharpTex = () => wood('rs-sharp', '#23262f', '#12141a', '#3d4350', '#0b0c10', 20, (ctx, w, h) => { ctx.fillStyle = '#e8b63c'; ctx.fillRect(0, h * 0.02, w, h * 0.03); ctx.fillRect(0, h * 0.18, w, h * 0.018); ctx.fillStyle = '#f2efe6'; ctx.fillRect(0, h * 0.085, w, h * 0.055); ctx.fillStyle = '#7a2a24'; ctx.fillRect(0, h * 0.56, w, h * 0.44); });
 const deckTex = () => { const t = wood('rs-deck', '#d3b07c', '#a47c46', '#ecd3a4', '#6a4a28', 16); return t; };
