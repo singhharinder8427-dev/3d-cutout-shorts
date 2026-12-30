@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import { addDaylight, barkMat, cloudSprites, colorTex, fbm, fitSun, foliageMat, grassTufts, leafAtlas, makeSky, merge, paintedTexture, plant, realTree, rng, softSprite, woodTexture } from 'cutout';
 import { paint } from '/kit/english/figure.js';
 import { box, clamp01, cyl, hash, Kit, LEN, lerp, M, mapped, mix3, noRay, rgb, rod, SD, sm, TAU, track, V, W } from './base.js';
-import { BAY, FENCE, HUT, KID, LINE, POST, WALLX } from './map.js';
+import { camAt, BAY, FENCE, HUT, KID, LINE, POST, WALLX } from './map.js';
 import { CROWD } from './cast.js';
 
 // ---------------------------------------------------------------- where things are
@@ -142,6 +142,8 @@ export function land(w) {
   { const K = new Kit(), red = SD('#a5402c'), wh = SD('#f4f4f0'), rf = SD('#4b4d57'); for (const [x, z, k] of [[-44, -86, 1.4], [-20, -92, 1.2], [22, -88, 1.5], [48, -80, 1.3], [-84, -40, 1.4], [-88, -8, 1.2]]) { const y = landY(x, z) - 0.2; K.add(red, box(6 * k, 3 * k, 4.4 * k, x, y + 1.5 * k, z)); for (const s of [-1, 1]) { K.add(rf, box(6.6 * k, 0.12, 2.9 * k).rotateX(s * 0.62).translate(x, y + 3.75 * k, z + s * 1.12 * k)); K.add(wh, box(0.25 * k, 3 * k, 0.25 * k, x + s * 3 * k, y + 1.5 * k, z + 2.2 * k), box(1.0 * k, 1.0 * k, 0.1, x + s * 1.4 * k, y + 1.7 * k, z + 2.24 * k)); } K.add(SD('#8a4a3a'), box(0.6 * k, 1.2 * k, 0.6 * k, x + 1.2 * k, y + 4.8 * k, z)); } add(whole(K.build())); }
   // ---- spectators
   const L = []; { let k = 0; while (L.length < 230 && k++ < 9000) { const x = -45 + 88 * R(), z = FENCE + 0.75 + 9 * R() ** 1.25; if (x > -25.5 && x < 5.5 && z < 14.6 && !(z < FENCE + 1.3 && (x < -22.2 || (x > -15.6 && x < 5)))) continue; if (x < -29 && z < 11) continue; if (L.some((q) => Math.hypot(q.x - x, (q.z - z) * 1.5) < 0.72)) continue; L.push({ x, z, s: 0.94 + 0.12 * R(), side: 1 }); } for (let i = 0; i < 26; i++) { const x = 20.5 + 11 * R(), z = -13.0 - 1.4 * R(); if (L.some((q) => Math.hypot(q.x - x, q.z - z) < 0.7)) continue; L.push({ x, z, s: 1, side: 0 }); } }
+  // the lens leaves the child and flies along the fence at 54.4 to 55.1 s: nobody stands in its way (kept in the list, so the others keep their places)
+  for (let T = 54.4; T < 55.15; T += 0.02) { const k = camAt(T); for (const q of L) if (Math.hypot(q.x - k[0], q.z - k[2]) < 1.5) q.s = 0.001; }
   const roar = track([[0, 0.12], [33.4, 0.2], [34.6, 0.55], [37.4, 0.85], [39, 0.2], [W(150), 0.05], [W(160), 0.3], [W(175), 0.9], [W(178), 0.5], [W(191), 0.6], [W(192), 1], [W(200), 0.7], [W(210), 0.25], [W(213), 0.8], [W(216), 0.2], [W(238), 0.45], [LEN, 0.12]]); api.cheer = (T) => clamp01(roar(T)); add(crowd(L, api)); api.crowdList = L;
   void at; void BAY; return api;
 }

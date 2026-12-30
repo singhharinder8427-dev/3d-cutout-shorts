@@ -44,9 +44,14 @@
    "2026-12-30 06:47 UTC",
    "render",
    "pictures passed; one full render in 6 s parts"
+  ],
+  [
+   "2026-12-30 07:27 UTC",
+   "sound",
+   "film joined with the mix"
   ]
  ],
- "stage": "render",
- "note": "pictures passed; one full render in 6 s parts",
- "time": "2026-12-30 06:47 UTC"
+ "stage": "sound",
+ "note": "film joined with the mix",
+ "time": "2026-12-30 07:27 UTC"
 }

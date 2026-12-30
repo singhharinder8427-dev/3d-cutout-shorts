@@ -18,4 +18,4 @@ Voice: AI generated. Animation: three.js, code-built world. Music and all sound 
 
 **Pinned comment:** Would you have banned it, or built one too? 🌀
 
-**Thumbnail:** `thumbnail.png`, the film at 3.40 s.
+**Thumbnail:** `thumbnail.png`, the film at 48.50 s (planned at 3.40 s, but that frame is too warm for the channel: +5.3, limit 0).
