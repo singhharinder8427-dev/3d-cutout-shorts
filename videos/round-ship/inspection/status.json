@@ -39,9 +39,14 @@
    "2026-12-30 04:24 UTC",
    "build",
    "plan gate open (round 4), building the scene"
+  ],
+  [
+   "2026-12-30 07:11 UTC",
+   "render",
+   "picture gate open; one full render running"
   ]
  ],
- "stage": "build",
- "note": "plan gate open (round 4), building the scene",
- "time": "2026-12-30 04:24 UTC"
+ "stage": "render",
+ "note": "picture gate open; one full render running",
+ "time": "2026-12-30 07:11 UTC"
 }
