@@ -13,6 +13,6 @@ Why the rest is right:
 - **Cooling pipe (68.13 s):** in his hands as he lays it down.
 - **Silver plane (69.23 s "vanishes"):** for an instant it is behind his hair; its string snaps at 69.6 s and it flies off to the right.
 - **s2 (54.47 s) flips front to back:** the twirl on the word "floats".
-- **Beat 5, "camera inside solid geometry in 1 sample":** not found again when the beat is measured alone, at twice as many samples (nearest thing 0.23 m); measured once more in the repair run.
+- **Beat 5, "camera inside solid geometry" (first run):** a toy plane that was already switched off still stood in the way of the lens; it is parked under the ground now, and the submarine glides aside before the race along the ice.
 
 Changed from the storyboard: the engineer lays her hook on the rim at about 18 s; the JASPER sign stands on tall posts above the crew; the ice stack with the trout moved closer to them; one skater twirls; the bullet spins in its crater and then flies with the lens; the pick lies on the block while he drinks. Three cuts of 0.07 to 0.09 s in the voice were kept as they are.
