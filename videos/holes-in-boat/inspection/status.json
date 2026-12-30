@@ -39,9 +39,14 @@
    "2026-12-30 05:35 UTC",
    "render",
    "picture gate open; cod's skin turned right way up; full-size render running"
+  ],
+  [
+   "2026-12-30 06:10 UTC",
+   "done",
+   "75.8 s, 72 MB; final gate passed, small points in final.json"
   ]
  ],
- "stage": "render",
- "note": "picture gate open; cod's skin turned right way up; full-size render running",
- "time": "2026-12-30 05:35 UTC"
+ "stage": "done",
+ "note": "75.8 s, 72 MB; final gate passed, small points in final.json",
+ "time": "2026-12-30 06:10 UTC"
 }
