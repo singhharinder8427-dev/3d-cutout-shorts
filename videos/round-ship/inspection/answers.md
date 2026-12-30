@@ -1,3 +1,9 @@
 # Answers: script gate, round 1 (all five small points taken)
 1. Line 8 now "races him north". 2. The storyboard will show the rival's whole crew taken aboard (noted in `sources.md`). 3. Line 18 now "the spoon"; the storyboard hands it back at line 15.
 4. "like a fist" cut from line 10. 5. "bits of it"; relics, not hull parts, noted in `sources.md`. Second source for ice over the rail added.
+
+# Answers: plan gate, round 1 (all twelve points taken; `map.js`, `route_check.mjs`, new `previz.mjs`)
+**Serious.** 1. No turn any more: she is re-moored bow south at 66.3 s while the lens looks at the boards (she is 55 degrees outside the picture), sails straight, and the fjord comes out of a haze (`haze(T)`) from 200 m ahead and slides in along her side; the check steps through it and she never touches quay or slip.
+2 and 3. The rival stands at the north end of the quay in both scenes, and the lens looks along the ship from her end: he on the left, the whole round hull beside him, rail to rail (12.4 and 72.1, the same framing on purpose). She floats 0.85 m higher when empty, so more of the bowl shows. 4. The cook stands closer, the lens further back: he is whole from 38.0, tested. 5. The three stand side by side at the rail; both moments test all three heads and that none hides another. 6. The lift is seen from her end: both sides of the hull are inside the frame at 51.1 to 51.7. The crew are small there, and the text now says so.
+**Small.** Tests added for people hiding people, for the round shape, for the cook, for ship against quay and slip, for sails and crane. Deck chair row corrected, rows for the skis (no skates any more) and the old man's hat. The splash: the lens is up 0.2 s earlier and stays with the bow until 7.7. Board at rest 59.3 to 60.4, name 61.2 to 61.8. The rival's sharp ship is not in the harbour at all (`seen`).
+Known and left: the caption lies over the keel at 51.1 s; the belly above it is free.

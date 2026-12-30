@@ -13,4 +13,4 @@ export const track = (keys) => (t) => {
   return keys[keys.length - 1][1];
 };
 export const W = (i) => WORDS[i].start, E = (i) => WORDS[i].end, END = WORDS[WORDS.length - 1].end;
-export const LEN = +(END + 1.4).toFixed(3);      // 0.45 s on the last picture, then along the quay to the slip of frame 0
+export const LEN = +(END + 1.8).toFixed(3);      // 0.45 s on the last picture, then along the quay to the slip of frame 0
