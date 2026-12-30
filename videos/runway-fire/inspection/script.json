@@ -1,0 +1,102 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-30 01:07 UTC",
+ "subject": "script.txt",
+ "subject_sha": "77e7d852aee3d9dc2b0475adf734481d3b1f59123e44790cbc64631f278983f9",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "fail",
+   "Line 5 'fly home with nearly empty tanks' has one source by the maker's own table (S4, tanks ran dry circling). Checked by opening the pages: four Halifaxes, Nov 1943 (MiGFlug, Amusing Planet); 100,000 gallons an hour (RAF Museum, Wikipedia, MiGFlug); bail-out (Wikipedia, Amusing Planet); torch and jeep (Wikipedia, MiGFlug); black smoke then clear (Time 1949, Graveley log 1509 to 1520). Those hold."
+  ],
+  "S2": [
+   "fail",
+   "script-check run: FAIL length, 265 words, about 76 s, limit 245. approved.md lists no exemption. The other 12 checks pass."
+  ],
+  "S3": [
+   "pass",
+   "Went line by line: each has a thing to draw, also line 14 (four bombers between flames), 15 (droplets vanishing), 16 (sun on a misty field)."
+  ],
+  "S4": [
+   "fail",
+   "Line 1 already has the runway burning on a foggy night to bring bombers home; line 8 starts 'One night' with the pipes unlit, and line 10 has them fail. No line says the first fire was a test or how it ended. Everyone is introduced before speaking (chief in 2, quote in 3)."
+  ],
+  "S5": [
+   "fail",
+   "Searched every script.txt here and on the inspector branches. Dragon and one-bucket fire gag are new. The lost sandwich in line 2 is not: Buried underwear line 2 has a crow stealing the neighbor's sandwich, same place in the script."
+  ],
+  "S6": [
+   "pass",
+   "No real person is named or quoted; line 5 says 'may have to jump', line 13 the bomber lands; nobody dies."
+  ],
+  "S7": [
+   "pass",
+   "Line 17 'Hands off my dragon!' answers line 3 and returns to the burning runway of line 1. No subscribe."
+  ],
+  "EN-S1": [
+   "pass",
+   "sources.md lists engineer, chief, bucket, searchlight, dragon and quotes as invented and says to name the mocker in the description; the real event is set apart in line 14. The description itself does not exist yet."
+  ],
+  "EN-S2": [
+   "fail",
+   "265 words, about 76 s, against 225-240. The ten finished English scripts I counted run from 226 to 252 words."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: sets her own runway on fire, 'not to stop the bombers, but to bring them home'."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery 3, calm hero 4, stakes 5, gag 6/11/17, searchlight against pipes 7-12, fact with number 14, 'It's like' 16, gag in last line 17."
+  ],
+  "EN-S5": [
+   "pass",
+   "'Why Pilots Landed Between Walls of Fire': seven plain words, Why shape, does not say that the heat clears fog."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S2",
+   "at": 0,
+   "what": "script-check fails on length: 265 words, limit 245, no exemption written down",
+   "weight": "serious"
+  },
+  {
+   "id": "EN-S2",
+   "at": 0,
+   "what": "25 words over the 240 ceiling. Longest lines: 1 (24), 14 (23), 5 (22), 17 (21); lines 7, 9, 12 and 16 also carry spare words",
+   "weight": "serious"
+  },
+  {
+   "id": "S4",
+   "at": 0,
+   "what": "Lines 1 to 8: two nights are mixed. The runway burns in line 1, then is unlit in line 8 with no word that the first fire was a test",
+   "weight": "small"
+  },
+  {
+   "id": "S1",
+   "at": 0,
+   "what": "Line 5 'nearly empty tanks' rests on one source: find a second or say less",
+   "weight": "small"
+  },
+  {
+   "id": "S5",
+   "at": 0,
+   "what": "Line 2: dropped sandwich repeats the sandwich gag in line 2 of Buried underwear",
+   "weight": "small"
+  },
+  {
+   "at": 0,
+   "what": "Line 7: nobody says why the chief aims a searchlight at the fog, so his rival try may not read as one",
+   "weight": "small"
+  },
+  {
+   "at": 0,
+   "what": "The mocker is a firefighter and the pipes 'cough' smoke, then 'whoosh': close to Jet tank (champion firefighter, tank coughs soot, whoosh)",
+   "weight": "small"
+  }
+ ],
+ "summary": "Sent back for length only: 265 words where 225-240 is the rule, and script-check fails. The story, the dragon gag and the main facts hold up; the small points can go in the same cut. Judged from text and opened sources, no audio exists."
+}

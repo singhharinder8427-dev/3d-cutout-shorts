@@ -1,6 +1,6 @@
 # Sources: Why Pilots Landed Between Walls of Fire
 
-Pages opened and read on 30 Dec 2026. **Invented staging:** the woman engineer, the fire chief, his sandwich, bucket and searchlight, the dragon joke, the engineer riding the jeep herself, her pipes being tested before that night, the needle touching empty in the first bomber, and every quoted line. No real, named person speaks.
+Pages opened and read on 30 Dec 2026. **Invented staging:** the woman engineer, the fire chief, his bucket and searchlight, the dragon joke, the engineer riding the jeep herself, her pipes being tested before that night, the needle touching empty in the first bomber, and every quoted line. No real, named person speaks.
 
 - S1: RAF Museum: https://rafmuseum.org.uk/research/archive-exhibitions/worth-a-thousand-words-air-diagrams/fog-dispersal
 - S2: Wikipedia, FIDO: https://en.wikipedia.org/wiki/Fog_Investigation_and_Dispersal_Operation
@@ -13,7 +13,7 @@ Pages opened and read on 30 Dec 2026. **Invented staging:** the woman engineer, 
 | Fact (script line) | Sources |
 |---|---|
 | Runways were lined with burning fuel in 1943 so bombers could land in fog (1) | S1, S4, S5 |
-| Bombers came back to fogged-in fields and ran low on fuel (5, 8) | S4 ("circled above a white nothing until their tanks ran dry", 16 Dec 1943). Low fuel: one source |
+| Bombers came back to fogged-in fields and could not stay up (5) | S2 and S5 (land or jump); S4 ("circled above a white nothing until their tanks ran dry", 16 Dec 1943). The needle at empty (8) is staged |
 | Crews could be told to bail out when they could not land (5) | S2, S5 (the procedure before FIDO: point the plane at the sea and jump) |
 | Pipes along both sides, lit from a jeep with a burning torch driven fast down both sides (9) | S2, S4; S5 (torch, "run or drive") |
 | Black smoke first, then it clears and burns properly (10, 12) | S7 ("billows of black smoke"), S6 (first lighting 1509, "smoke cleared and apparatus fully functioning", all clear by 1520) |
