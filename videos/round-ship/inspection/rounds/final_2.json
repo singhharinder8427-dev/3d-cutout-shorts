@@ -1,0 +1,126 @@
+{
+ "gate": "final",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-30 08:25 UTC",
+ "subject": "out/round-ship.mp4",
+ "subject_sha": "185c1736bdf25a4c57885d15f40a1a9b5d2fbd30751cc5dd0d539caf744eea05",
+ "sources": "1a673b0acfe41b1277b7882018f6ee4578079e253cb1c75f6a0c7fd16ccda47a",
+ "items": {
+  "F1": [
+   "pass",
+   "Report belongs to this exact file (sha 185c1736), no FAIL. Newly named LOOKs seen: 22.87, 25.73, 26.07, 34.73 s the lens turning (34.73 also a face change); 56.67 s the rival turns to the ladder; 68.0 s the hull sinks into the water. No fault among them."
+  ],
+  "F2": [
+   "pass",
+   "Sheets at 1/3 s for the whole film, plus rows of every 1st to 3rd frame through most fast stretches: no flicker, no water or ground cutting through people, signs clean at 27.9 s (THE FORUM), 61.5 s (FRAM), 66.3 s (1893-1896). The face at 7.40 s is judged under P16."
+  ],
+  "F3": [
+   "pass",
+   "Against words.json: 11.07-11.90 'that's / not / a ship', 31.13 'north', 47.0 'as the rail', 71.47 'the rival', 73.4-73.7 'licking / the spoon'. Words are the script's, each up to about 0.06 s early."
+  ],
+  "F4": [
+   "pass",
+   "By numbers only: launch splash peaks -8.3 dB against the voice, crack -8.4, lift -1.7, drop -6.8. A rumble runs from 0.7 s before the launch at 6.84 s, ice groan and grind from 50.4 s before the lift boom at 51.73 s; wind is a separate cue at 29.6, 44, 56, 58.6 and 66.9 s. Not heard by ear."
+  ],
+  "F5": [
+   "pass",
+   "Speech recognition on take and film. Whole-film pass garbled 'a ship, that's a' at 11.5 s in the mix, but the same passage alone came back word for word. 'Fram' and 'light her' are misheard in the bare take too; 'rival' at 71.5 s is misheard in both when cut out alone."
+  ],
+  "F6": [
+   "pass",
+   "Cue list against frames: mallet 0.22 s, wave 8.76 s, crack 41.92 s with first puff at 42.0, soap out 55.63 s, soap in mouth 56.42 s, sign blows 59.40 and 59.70 s, hull into water 68.02 s. All within about 0.1 s of the contact."
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264, 7.9 Mbit/s video (8.2 in all), 77.6 MB, 76.1 s."
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title, description, true/invented, pinned comment, sources, voice and music credits, thumbnail second."
+  ],
+  "F9": [
+   "pass",
+   "The user's own lines there: the take is approved word for word, no speed-up, one more plan round. Recognition gives the script's words and voice offset is 0 ms. The maker's own note 'the rival's whole crew is taken aboard' is not kept, see also."
+  ],
+  "EN-F1": [
+   "pass",
+   "Report: voice 13.3 dB over the bed (limit 13), a tension curve drives the music. 314 cues, far over 70-90, but many are single footsteps, clicks and creaks; density 248 a minute against a limit of 260. The lift peaks above the 5-9 dB band, mostly in the held gap after 'ship!'. Not heard by ear."
+  ],
+  "EN-F3": [
+   "pass",
+   "cool.py: film +3.0, new thumbnail -0.6. Harbour is green summer with brown wood and grey stone, ice is white and blue. Thumbnail replaced during this check (08:08): the moment of 46.9 s, drawn closer and without caption; publish.md names 46.9 s; at 60 px wide the four heads over the ice still read."
+  ],
+  "EN-F2": [
+   "pass",
+   "True part, invented part, sources, 'Voice: AI generated', 7 hashtags, one question ('Would you have signed on...')."
+  ],
+  "P2": [
+   "pass",
+   "Measured 0.66 px a frame while slow; frame rows at 34.8-35.4, 39.5-40.1 and 41.3-41.6 s move evenly, no jolt or bob. The rocking at 36-39 s is the ship rolling."
+  ],
+  "P3": [
+   "pass",
+   "Full-size faces at 0.0, 9.7, 15.4, 27.9, 47.3, 54.7, 73.9 s are sharp; no smear, no focus jump."
+  ],
+  "P4": [
+   "pass",
+   "Repaired seconds 0-12: part joins 5.97/6.00 and 11.97/12.00 s match, his turn from the tub to off-screen at 6.75 s runs smoothly, he does not pop in at 8.3 s in view; loop 76.07 to 0.00 s fits."
+  ],
+  "P9": [
+   "fail",
+   "5.8-6.7 s, as sent back: repaired, his hand stays on the little flag and tugs, the arm passes over bowl and ice, no stub inside. But 3.7-4.8 s: his arm goes in through the side of the coconut and the hand comes up from inside it before it reaches the flag. The same path was there in round 1 and I did not list it."
+  ],
+  "P10": [
+   "pass",
+   "The bowl shakes at 6.03 s with his hand on its flag; boots carried off by the wave at 9.3 s."
+  ],
+  "P13": [
+   "pass",
+   "Repaired seconds: explorer startled at 5.9 s, pleased at 6.4 s, whole face, clear of the caption; rival shouting at 8.5 s, furious at 11.2 s."
+  ],
+  "P16": [
+   "pass",
+   "Every second frame 6.83-8.8 s and every frame 7.30-7.57 s: only quay, hull, water and a small bollard; the giant face is gone, nobody near the lens. The explorer is next seen small and far off at the crates about 14 s."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P9",
+   "at": 4.1,
+   "what": "The explorer's arm goes through the coconut shell and the hand rises out of the bowl, 3.7-4.8 s, before he takes the flag. Dark on dark, reads almost as a hand in the bowl.",
+   "weight": "small"
+  },
+  {
+   "at": 58.8,
+   "what": "The rival's crew stand frightened on the ice as he goes aboard and night falls, and are never seen again, neither at 62 s nor on the way home. A viewer may ask what happened to them. (left from round 1)",
+   "weight": "small"
+  },
+  {
+   "at": 51.1,
+   "what": "White spray at the lift is cut by the hull in hard curved edges, 50.9-51.4 s, in the key picture; the smoke at the crack has a straight edge at 42.9 s too. (left from round 1)",
+   "weight": "small"
+  },
+  {
+   "at": 61.5,
+   "what": "Unlit lamps hang as brown discs in the green sky, their string hardly visible, 58.7-64.7 s: look like floating dots until they light. (left from round 1)",
+   "weight": "small"
+  },
+  {
+   "at": 57.8,
+   "what": "The rival passes through the rail rather than over it: half his body gone at 57.77-57.83 s. (left from round 1)",
+   "weight": "small"
+  },
+  {
+   "at": 70.2,
+   "what": "A second identical round hull stands on the slip right behind the ship that came home; needed for the loop, puzzling for a moment. (left from round 1)",
+   "weight": "small"
+  },
+  {
+   "at": 73.9,
+   "what": "The tongue is a pink oval lying on the beard beside the mouth, not coming out of it. (left from round 1)",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check of seconds 0-12: the giant face at 7.40 s is gone and the arm at 5.83-6.50 s is repaired, with nothing new broken beside them. One older small slip remains at 3.7-4.8 s (arm through the coconut shell); sound judged by the report's numbers only, not by ear."
+}

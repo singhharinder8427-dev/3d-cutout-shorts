@@ -49,9 +49,14 @@
    "2026-12-30 07:56 UTC",
    "sound",
    "film rendered; mix and film check"
+  ],
+  [
+   "2026-12-30 08:26 UTC",
+   "done",
+   "76.1 s, 78 MB, final gate passed round 2"
   ]
  ],
- "stage": "sound",
- "note": "film rendered; mix and film check",
- "time": "2026-12-30 07:56 UTC"
+ "stage": "done",
+ "note": "76.1 s, 78 MB, final gate passed round 2",
+ "time": "2026-12-30 08:26 UTC"
 }

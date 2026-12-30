@@ -1,15 +1,15 @@
 {
  "gate": "final",
- "round": 1,
- "passed": false,
- "time": "2026-12-30 08:13 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-30 08:25 UTC",
  "subject": "out/round-ship.mp4",
- "subject_sha": "9fd72399964d853e72d1f7b7ed57594647f1c326a544a8fbcc36a2b7402b94e1",
- "sources": "aa49aef34f803b0c1ac95092a401b0f03a6d77d9f263656f3cf78a25958c1094",
+ "subject_sha": "185c1736bdf25a4c57885d15f40a1a9b5d2fbd30751cc5dd0d539caf744eea05",
+ "sources": "1a673b0acfe41b1277b7882018f6ee4578079e253cb1c75f6a0c7fd16ccda47a",
  "items": {
   "F1": [
    "pass",
-   "Run again on this exact file (sha 9fd72399): no FAIL. P3/P5 marks at 6.87, 22.77, 25.73, 34.77, 35.33, 44.73, 52.30, 60.47, 62.00, 66.83 s are the lens turning; 54 s is the cook squeezing; the soft spells at 58.9 and 60.5 s are open snow. The tool did not mark the real fault at 7.40 s (see P16)."
+   "Report belongs to this exact file (sha 185c1736), no FAIL. Newly named LOOKs seen: 22.87, 25.73, 26.07, 34.73 s the lens turning (34.73 also a face change); 56.67 s the rival turns to the ladder; 68.0 s the hull sinks into the water. No fault among them."
   ],
   "F2": [
    "pass",
@@ -65,68 +65,62 @@
   ],
   "P4": [
    "pass",
-   "Joins 52.10/52.13 and 55.93/55.97 s match; ice and fjord swap in haze about 68.87 s with sails and flag unbroken; loop 76.07 to 0.00 s fits. The rival's card turning front at 58.0 s is a turn, not a pop."
+   "Repaired seconds 0-12: part joins 5.97/6.00 and 11.97/12.00 s match, his turn from the tub to off-screen at 6.75 s runs smoothly, he does not pop in at 8.3 s in view; loop 76.07 to 0.00 s fits."
   ],
   "P9": [
    "fail",
-   "5.83-6.50 s: letting go of the flag, the explorer's black arm swings through the coconut and the ice block; the hand leaves the picture at 5.90-6.27 s while a black stub and a bit of blue sleeve stick up inside the coconut, then the arm lashes back across the bowl. Elsewhere clean: 15.4, 27.9, 54.7, 73.9 s."
+   "5.8-6.7 s, as sent back: repaired, his hand stays on the little flag and tugs, the arm passes over bowl and ice, no stub inside. But 3.7-4.8 s: his arm goes in through the side of the coconut and the hand comes up from inside it before it reaches the flag. The same path was there in round 1 and I did not list it."
   ],
   "P10": [
    "pass",
-   "Spoon leaves the rival's hand at 32.9 s and is caught at 33.6 s; pot slides on a tilting table 37.7-38.6 s; soap is squeezed out at 55.67 s; boots carried by the wave at 9.4 s; plank held by two villagers 69.3-70.3 s."
+   "The bowl shakes at 6.03 s with his hand on its flag; boots carried off by the wave at 9.3 s."
   ],
   "P13": [
    "pass",
-   "Explorer proud 2.6, rival furious 11.3, bearers straining 15.4, reader startled 27.9, crew scared 47.3, cook squeezing 54.7, rival happy 73.9 s. Small: caption over two small faces at 65.5 s, ice tip on the explorer's chin 47-48.8 s."
+   "Repaired seconds: explorer startled at 5.9 s, pleased at 6.4 s, whole face, clear of the caption; rival shouting at 8.5 s, furious at 11.2 s."
   ],
   "P16": [
-   "fail",
-   "7.40-7.47 s, on 'splashes': the lens sweeps right past the explorer. Nothing at 7.37 s; at 7.40 s his face, cut at the moustache, fills the lower right, about half the picture's width; at 7.43 s it is lower left; at 7.47 s only an edge; gone at 7.50 s. Also he stood at the tub at 6.7 s, left of this. Sails at 39.7 and 41.4 s and heads at 58.8 s pass clear."
+   "pass",
+   "Every second frame 6.83-8.8 s and every frame 7.30-7.57 s: only quay, hull, water and a small bollard; the giant face is gone, nobody near the lens. The explorer is next seen small and far off at the crates about 14 s."
   ]
  },
  "faults": [
   {
-   "id": "P16",
-   "at": 7.4,
-   "what": "A giant cut-off explorer's face flashes across the bottom of the picture for three frames (7.40-7.47 s) in the middle of the launch splash, under the word 'splashes'. Reads as a glitch in the opening. Take him out of the lens's path between 6.8 and 8.2 s and draw those frames again; check the neighbours for the next person in the way.",
-   "weight": "serious"
-  },
-  {
    "id": "P9",
-   "at": 5.87,
-   "what": "The explorer's arm swings through the coconut and the ice, 5.83-6.50 s; stub and blue sleeve visible inside the bowl, hand out of the picture. Let the hand lift off the flag upwards, or rest behind the tub.",
+   "at": 4.1,
+   "what": "The explorer's arm goes through the coconut shell and the hand rises out of the bowl, 3.7-4.8 s, before he takes the flag. Dark on dark, reads almost as a hand in the bowl.",
    "weight": "small"
   },
   {
    "at": 58.8,
-   "what": "The rival's crew stand frightened on the ice as he goes aboard and night falls, and are never seen again, neither at 62 s nor on the way home. A viewer may ask what happened to them.",
+   "what": "The rival's crew stand frightened on the ice as he goes aboard and night falls, and are never seen again, neither at 62 s nor on the way home. A viewer may ask what happened to them. (left from round 1)",
    "weight": "small"
   },
   {
    "at": 51.1,
-   "what": "White spray at the lift is cut by the hull in hard curved edges, 50.9-51.4 s, in the key picture; the smoke at the crack has a straight edge at 42.9 s too.",
+   "what": "White spray at the lift is cut by the hull in hard curved edges, 50.9-51.4 s, in the key picture; the smoke at the crack has a straight edge at 42.9 s too. (left from round 1)",
    "weight": "small"
   },
   {
    "at": 61.5,
-   "what": "Unlit lamps hang as brown discs in the green sky, their string hardly visible, 58.7-64.7 s: look like floating dots until they light.",
+   "what": "Unlit lamps hang as brown discs in the green sky, their string hardly visible, 58.7-64.7 s: look like floating dots until they light. (left from round 1)",
    "weight": "small"
   },
   {
    "at": 57.8,
-   "what": "The rival passes through the rail rather than over it: half his body gone at 57.77-57.83 s.",
+   "what": "The rival passes through the rail rather than over it: half his body gone at 57.77-57.83 s. (left from round 1)",
    "weight": "small"
   },
   {
    "at": 70.2,
-   "what": "A second identical round hull stands on the slip right behind the ship that came home; needed for the loop, puzzling for a moment.",
+   "what": "A second identical round hull stands on the slip right behind the ship that came home; needed for the loop, puzzling for a moment. (left from round 1)",
    "weight": "small"
   },
   {
    "at": 73.9,
-   "what": "The tongue is a pink oval lying on the beard beside the mouth, not coming out of it.",
+   "what": "The tongue is a pink oval lying on the beard beside the mouth, not coming out of it. (left from round 1)",
    "weight": "small"
   }
  ],
- "summary": "One serious fault: a giant cut-off face flashes through the launch splash at 7.40-7.47 s; the coconut arm just before it is small but sits in the same stretch, so repair both together. The rest is clean, clear and lively; sound was judged only by numbers and speech recognition, not by ear."
+ "summary": "Repair check of seconds 0-12: the giant face at 7.40 s is gone and the arm at 5.83-6.50 s is repaired, with nothing new broken beside them. One older small slip remains at 3.7-4.8 s (arm through the coconut shell); sound judged by the report's numbers only, not by ear."
 }
