@@ -49,9 +49,14 @@
    "2026-12-30 07:27 UTC",
    "sound",
    "film joined with the mix"
+  ],
+  [
+   "2026-12-30 08:05 UTC",
+   "done",
+   "film 74.1 s, 87 MB; final gate passed in round 2"
   ]
  ],
- "stage": "sound",
- "note": "film joined with the mix",
- "time": "2026-12-30 07:27 UTC"
+ "stage": "done",
+ "note": "film 74.1 s, 87 MB; final gate passed in round 2",
+ "time": "2026-12-30 08:05 UTC"
 }
