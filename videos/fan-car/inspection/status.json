@@ -29,9 +29,14 @@
    "2026-12-30 02:05 UTC",
    "stuck",
    "plan sent back 3 times (last: the trash can hid the fan at 0.6-2.1 s); repaired and measured, needs leave for a 4th plan inspection"
+  ],
+  [
+   "2026-12-30 04:18 UTC",
+   "storyboard",
+   "4th plan inspection allowed by the user; running"
   ]
  ],
- "stage": "stuck",
- "note": "plan sent back 3 times (last: the trash can hid the fan at 0.6-2.1 s); repaired and measured, needs leave for a 4th plan inspection",
- "time": "2026-12-30 02:05 UTC"
+ "stage": "storyboard",
+ "note": "4th plan inspection allowed by the user; running",
+ "time": "2026-12-30 04:18 UTC"
 }
