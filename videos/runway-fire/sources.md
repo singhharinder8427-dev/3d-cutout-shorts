@@ -18,10 +18,10 @@ Pages opened and read on 30 Dec 2026. **Invented staging:** the woman engineer, 
 | Pipes along both sides, lit from a jeep with a burning torch driven fast down both sides (9) | S2, S4; S5 (torch, "run or drive") |
 | Black smoke first, then it clears and burns properly (10, 12) | S7 ("billows of black smoke"), S6 (first lighting 1509, "smoke cleared and apparatus fully functioning", all clear by 1520) |
 | Two walls of flame (12) | S2, S4 |
-| Four Halifaxes of 35 Squadron landed at RAF Graveley in November 1943 (15) | S3, S4 (19 November), S5 (four Halifaxes, November 1943, field not named) |
-| 100,000 gallons an hour (15) | S1, S2, S4. Imperial gallons, about 120,000 US gallons |
-| Heat evaporates the droplets (16) | S2, S4, S5 |
-| Fire engines raced in from miles around (18) | S4 only (first full test at Graveley, January 1943: "most of the fire brigades within a fifty-mile radius, all of them convinced the airfield was ablaze"). Told here as part of the staged story, on another night |
+| Four Halifaxes of 35 Squadron landed at RAF Graveley in November 1943 (14) | S3, S4 (19 November), S5 (four Halifaxes, November 1943, field not named) |
+| 100,000 gallons an hour (14) | S1, S2, S4. Imperial gallons, about 120,000 US gallons |
+| Heat evaporates the droplets (15) | S2, S4, S5 |
+| Fire engines raced in from miles around (17) | S4 only (first full test at Graveley, January 1943: "most of the fire brigades within a fifty-mile radius, all of them convinced the airfield was ablaze"). Told here as part of the staged story, on another night |
 
 Caveats
 - **Left out on purpose:** "2,500 aircraft, 10,000 men saved". S1 says it, S4 calls it hard to trace to a primary document.
