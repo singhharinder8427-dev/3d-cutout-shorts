@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 1,
- "passed": false,
- "time": "2026-12-30 01:51 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-30 01:57 UTC",
  "subject": "storyboard.md",
- "subject_sha": "78ed2d72f84d04fab593aa0f43b433bcb262de7d6314b14c105d7989bbc3c154",
- "sources": "cf201fbfa5a694568ee84555110a208891d17f95a6391b67d1405be8b33399e9",
+ "subject_sha": "1b778935f40d867757a37e3fb5f0db7c702fa8f7e06320c70b5a8b122a171f24",
+ "sources": "4a48877328b52680cd7e1265a212a23c25b59677ce0cd437b0a0de5b6e514a4f",
  "items": {
   "T1": [
    "pass",
@@ -36,8 +36,8 @@
    "0.0 s bit turning at 53% x, 46% y; break-through 0.94, face by 1 s, hull with holes 2.4, head shake 3.4, tub 4.4 s. The boat is cropped at 2.4-3.2 s, see also"
   ],
   "B3": [
-   "fail",
-   "projected the promised actions through the camera curve: the boy's bucket scene and the crowd falling silent (24.9-25.5 and 27.9-29.2 s) are outside the frame, and so are the boot gag, the boy at 9-15 s and her run out to sea at 35 s"
+   "pass",
+   "projected again through the new curve: 24.7-25.5 s the boy with the bucket stands behind the hatch at 53-58% x, head 21-26% y; 28.0-28.9 s he and the flat water are in one picture (head 15-26%, water 67-71%). 35.0-35.35 s she is in the picture on 'sea', bow at 5-32%. Curls now fall towards us on the grass, glare and drilling-behind lines are gone; whole hull 2-99% at 2.4-2.9 s"
   ],
   "B4": [
    "pass",
@@ -72,8 +72,8 @@
    "read each beat against words.json: water flat on 'stops' 28.56, walls on 'walls' 31.44, hole on 'in' 51.46, board on '1712' 59.3, corks on 'one' and 'each' 71.94 and 72.6, drill on 'borrows' 73.56"
   ],
   "B12": [
-   "fail",
-   "69.2 s: 'a second, full purse' has no place it comes from; 73.18 s: the boat itself appears on the slip inside the picture; 72.6-73.3 s the drill is fetched from too far away; 29.3 s the boy changes rooms without a way"
+   "pass",
+   "boat: heroAt moves her at 67.5 s; hull and mast points projected every 0.2 s from 66.0 to 70.0 s are all outside the frame, so the pop is gone. Purse: one, on her belt from beat 5 (18.3 s), taken 68.95, on the table 69.2. Drill: on his belt 19.6-73.2, no trip to the stall. Glass hangs on a ribbon. Ladders give both men a way; their speed is a small fault below"
   ],
   "EN-T1": [
    "pass",
@@ -96,85 +96,40 @@
    "no mascot or branding character anywhere in the storyboard or cast"
   ],
   "EN-B3": [
-   "fail",
-   "the section headed 'beat by beat' is one paragraph, no beat is set beside a Frozen fruit beat; measured 29 clear moves a minute against 37 (limit 28), travel 3.15 against 3.3"
+   "pass",
+   "the comparison is now a table, 16 rows, each Frozen fruit beat beside ours with its moves; route_check run myself: 32 clear moves a minute (limit 28, Frozen fruit 37), travel 3.18, no problems"
   ]
  },
  "faults": [
   {
-   "id": "B12",
-   "at": 73.18,
-   "weight": "serious",
-   "what": "The boat pops onto the slip in one frame while it is in the picture. heroAt() moves her from the open sea to the slip at E(238) = 73.18 s; the lens then looks north over the two men and the slip lies behind the rival's left shoulder: her stern (x 2.5 to 3) projects to 0-17% of the width and about 5-60% of the height from 73.2 to 74.9 s. From 70.2 to 73.18 the same place shows an empty slip. The storyboard's 'the lens has been looking the other way since 66 s' is wrong. Needed: she is not in view at the switch, or the switch happens while the slip is out of frame (66.8-69.6 s it is)."
-  },
-  {
-   "id": "B12",
-   "at": 69.2,
-   "weight": "serious",
-   "what": "The buyer's 'second, full purse' comes from nowhere: the row gives no place it lies or hangs before, and the same right hand puts the magnifying glass down at 69.0, 0.2 s earlier. It is the punch of 'sold!' with the lens pushing in on her. Needed: where the purse is before, which hand takes it and when."
-  },
-  {
-   "id": "B3",
-   "at": 28.56,
-   "weight": "serious",
-   "what": "The human half of 'Then the water just stops' cannot be seen. Over the hatch the lens looks down 45 to 53 degrees: the boy's head on the deck projects above or left of the frame wherever he stands at the hatch edge from 27.9 to 29.3 s, and the quay crowd whose laugh 'breaks off' is behind the lens. The same for his panic with the bucket from 24.9 to 25.5 s (head at -4% to -25% height at the far edge). What is left is 1.4 s of water without a person. route_check only tests the middle of the hatch."
-  },
-  {
-   "id": "B3",
-   "at": 35.0,
+   "id": "B1",
+   "at": 35.15,
    "weight": "small",
-   "what": "'Her sails fill and she runs out to sea, spray at the bow (35)': she has left the right edge by 34.95 s, before the word 'sea' (35.04), and stays out until about 38 s; the lens overtakes her over bare water until the rival's boat enters at about 35.4. The route line 'out to sea beside her, sails full' is not what the curve shows."
+   "what": "New in the repaired seconds: the cutting plane jumps in one frame. cutAt() goes from z -14.6 (35.133 s, about 1 m before the lens, whole sea visible) to z -19.9 (35.167 s, about 5.9 m before the lens), because the closing cut ends at 35.15 while the second one already began at 35.06 and is half hidden behind it. By numbers the sea in about the lowest quarter of the picture is sliced off at once, with the boat in full view. The storyboard promises a slide. Start the second cut from the lens after the first has ended, and look at 35.10-35.20 frame by frame; if it is visible in the picture check it will be serious."
+  },
+  {
+   "id": "B12",
+   "at": 34.8,
+   "weight": "small",
+   "what": "The crew climbs about 2 m of ladder in 0.3 s (34.7-35.0), and since the repair she is in the middle of the picture then: they would shoot up out of the deck like corks. Going down is hurried too: the boy is still seen at the hatch at 28.9 and must walk 1.6 m and climb down by 29.9, in view from 29.5. The mug (to 34.8, 'out of the picture with him') has no place to stay either. Simplest: he sets it on the chest, both stay below while the hull closes, and come up after about 35.5 when she has left the frame."
   },
   {
    "id": "B3",
+   "at": 3.4,
+   "weight": "small",
+   "what": "The price of the whole boat in frame: at 'not to sink it' (3.26-3.6) the fisherman is 6 m away, his head 8-9% of the height (12% before), so the head shake is small. Let it run on to about 4.0, when the lens is near him."
+  },
+  {
+   "id": "B12",
    "at": 14.3,
    "weight": "small",
-   "what": "The curls landing on the rival's boot are out of the frame: he stands behind the lens's right shoulder from 13.1 s on, and his boots are below the frame. The boy counting his fingers in the same beat is out too (x about -30%). The running gag has no visible victim."
+   "what": "Leftover: the props row 'Oak curls' still ends with 'one on the rival's boot'; the beat no longer has it and the boot is not in the picture. Delete it so nobody builds it."
   },
   {
-   "id": "B3",
-   "at": 9.4,
+   "at": 17.0,
    "weight": "small",
-   "what": "'On the left the boy glares, still plugged in' (9.2-12.6 s) and 'the fisherman goes on drilling behind him' (6.9-8.9 s) are both far outside the frame. The second also contradicts the props table, where the drill hangs at his side from 3.2 to 12.9 s."
-  },
-  {
-   "id": "B12",
-   "at": 29.3,
-   "weight": "small",
-   "what": "The boy is on deck with the full bucket to 28.7 and in the closed bow room from 29.4, the fisherman likewise from deck to stern room; the deck comes back into the frame from about 29.3 s, so their legs would vanish in view. No path or hidden moment is given. The way back on deck at 34.8 is out of frame."
-  },
-  {
-   "id": "B12",
-   "at": 73.0,
-   "weight": "small",
-   "what": "The fisherman puts the second cork in at 72.62 and holds the drill out at 73.3, but it leans on the stall's left leg about 1.7 m away: there and back in 0.7 s. Keep the drill within his reach."
-  },
-  {
-   "id": "EN-B3",
-   "at": 0,
-   "weight": "small",
-   "what": "The comparison with Frozen fruit is one paragraph, not beat by beat, and clear moves are at the low edge (29 a minute against 37). The user has twice called this camera too slow; the margin is one move."
-  },
-  {
-   "at": 2.6,
-   "weight": "small",
-   "what": "'The whole boat stands there' is not so: bow at -25% and stern at 110% of the width, so about three quarters of the hull is in frame and the mast is cut. Judge on the board whether a stranger reads 'boat' at once."
-  },
-  {
-   "at": 16.4,
-   "weight": "small",
-   "what": "'Days from market' has no picture of its own: the shoal lies about 15 m from the quay and the harbour, back in frame at 16.8 s, is 7 m away, so the sea looks a stone's throw from the stall."
-  },
-  {
-   "at": 70.0,
-   "weight": "small",
-   "what": "The fisherman's 'two steps' from the stall to the rival are 2.0 m in 0.7 s, a run; part of it is in frame from 69.8 s."
-  },
-  {
-   "at": 53.7,
-   "weight": "small",
-   "what": "The lens rises out of the hatch beside the slack sail and its boom, turning over 250 deg/s; the storyboard does not say where sail and boom hang and the route check only tests the mast."
+   "what": "'The harbour lies small across the open water' is still not what the curve gives: the buyer's stall is about 10 m away at 17.0 s. The storyboard now says openly that the flight stands for the days, which is enough; only do not expect a far harbour on the board."
   }
  ],
- "summary": "The idea, the order of pictures, the cut-open boat and the timing on the words hold up, and the voice is clean by numbers and speech recognition (I cannot hear it). Sent back because three things in the plan fail when put through the camera curve or the props table: the boat popping onto the slip in view at 73.18 s, a purse from nowhere at 69.2 s, and the boy's and crowd's reactions to the stopping water lying outside the frame."
+ "summary": "Repair check of storyboard v2, by numbers through the new camera curve and by reading the tables: all three serious faults are gone (the boat changes place out of frame, the purse has an origin, the boy is in the picture when the water stops). The repair brought a one-frame jump of the cutting plane at 35.15 s and a too fast ladder climb at 34.8 s, both small in the plan, to be fixed before the picture check. Sound was not judged again."
 }
