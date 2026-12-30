@@ -67,7 +67,7 @@ export function onShip(T, [px, py, pz]) {
 // ---------------------------------------------------------------- the sharp ship: at the quay, racing beside us, in the ice
 export const SHARP = { L: 21, B: 2.4, deck: 2.0, rail: 2.85, x: -9.7 };
 const SR = curve([[W(94), -11.8, 30], [W(97), -11.2, 13], [W(101), -10.1, 3.5], [W(104), -9.8, 0.4], [W(115), -9.7, 0], [W(128), -9.7, 0], [LEN, -9.7, 0]]);
-export const sharp = (T) => { const [x, z] = SR(T), h = heaveSea(T); return { x, z, seen: T > W(94) && T < W(166), y: h * 0.5 * Math.sin(T * 1.7 + 2), roll: 0.07 * h * Math.sin(T * 1.5), crack: sm(EV.crack, EV.crack + 0.5, T), fold: sm(EV.crack, EV.crack + 1.5, T), sink: sm(E(144) + 0.5, W(166), T) }; };
+export const sharp = (T) => { const [x, z] = SR(T), h = heaveSea(T); return { x, z, seen: T > W(94) && T < W(172), y: h * 0.5 * Math.sin(T * 1.7 + 2), roll: 0.07 * h * Math.sin(T * 1.5), crack: sm(EV.crack, EV.crack + 0.5, T), fold: sm(EV.crack, EV.crack + 1.5, T), sink: sm(E(144) + 0.5, W(166), T) }; };
 // ---------------------------------------------------------------- what comes and goes: the fjord (its offset), the ice (how far each field still is from the ships)
 /** The last ten metres of the way home, 0..1: slower and slower, to a stop. The rest of the voyage passes while the lens looks up into the falling sails (EV.swap: nothing at or below the horizon is in the picture). */
 const homeway = (T) => { const u = clamp01((T - EV.swap) / (EV.dock - EV.swap)); return 1 - (1 - u) ** 2; };

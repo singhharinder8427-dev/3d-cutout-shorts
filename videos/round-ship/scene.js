@@ -62,7 +62,7 @@ const BEATS = [
   [183, { rival: [[EV.mouth, EV.up0]] }, (a, C) => ({ keys: [186, 190], focus: [['rival', C.rival.mesh, [185], 0.03, 0.05]] }), true],
   [194, { boy: [[W(196) + 0.1, W(197) + 0.8]], explorer: [[W(202) + 0.1, E(204)]] }, (a) => ({ keys: [196, 199, 202, 207, 212], focus: [['board', a.board, [197], 0.03, 0.4], ['name', () => a.ship.nameplate, [199], 0.01], ['mill', a.ship.wheel, [208], 0.02]] }), true],
   [214, {}, (a) => ({ keys: [215, 219, 224, 227], focus: [['board', a.board, [215], 0.03, 0.4], ['ship', a.ship.hull, [220, 228], 0.1]] }), true],
-  [229, { rivalRound: [[W(232), END + 0.4]] }, (a, C) => ({ keys: [232, 236, 242], focus: [['rival', C.rivalRound.mesh, [234, 238, 243], 0.02], ['ship', a.ship.hull, [238], 0.15]] }), true],
+  [229, { rivalRound: [[W(232), END + 0.3]] }, (a, C) => ({ keys: [232, 236, 242], focus: [['rival', C.rivalRound.mesh, [234, 238, 243], 0.02], ['ship', a.ship.hull, [238], 0.15]] }), true],
 ].map(([word, stars, st, wide]) => ({ word, size: wide ? 'wide' : undefined, build: (s) => beat(s, stars, st) }));
 const SHOTS = onWords(WORDS, BEATS); SHOTS[SHOTS.length - 1].to = LEN; void clamp01; void hash;
 export default film({ words: WORDS, tech: { pcss: true, ao: true, sunSize: 0.018 }, shots: SHOTS.map((s) => ({ from: s.from, to: s.to, size: s.size, build: () => s.build(s) })) });
