@@ -14,9 +14,19 @@
    "2026-12-30 01:36 UTC",
    "voice",
    "take received (87.2 s), timing the words"
+  ],
+  [
+   "2026-12-30 01:38 UTC",
+   "storyboard",
+   "voice trimmed to 74.5 s; planning"
+  ],
+  [
+   "2026-12-30 01:47 UTC",
+   "storyboard",
+   "storyboard v1, at the plan gate"
   ]
  ],
- "stage": "voice",
- "note": "take received (87.2 s), timing the words",
- "time": "2026-12-30 01:36 UTC"
+ "stage": "storyboard",
+ "note": "storyboard v1, at the plan gate",
+ "time": "2026-12-30 01:47 UTC"
 }
