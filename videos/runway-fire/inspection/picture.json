@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 1,
- "passed": false,
- "time": "2026-12-30 03:43 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-30 04:03 UTC",
  "subject": "scene.js",
- "subject_sha": "3ce6b6d462474b41fd2faf4c0ae0e8e7123461531e7e63157a6d71330682a30d",
- "sources": "cbed685b264cc19abde36a0d9c1299726524e64cdfba76688e3b74cb052f80a2",
+ "subject_sha": "9feb59d7700eef23ff9648cb9df5c1367d4285fa4668292f8c7d07aa79055333",
+ "sources": "856a92f9b77e07931da62f6e77b5d2c6e94a57b21296b0c141e9bca88de5e1f9",
  "items": {
   "P1": [
    "pass",
@@ -56,8 +56,8 @@
    "21.4-22.4 s parachutists hang from their lines facing us, legs dangling; nobody lies or is seen edge-on"
   ],
   "P13": [
-   "fail",
-   "34.0-35.9 s: the cockpit post stands over the pilot's eye in the close-up (34.5 s one eye gone, 35.2 s half of it). 69.4-70.9 s: the brass bell covers the drivers' faces"
+   "pass",
+   "33.8-35.8 s: the upright post now stands between the two flyers, over the edge of the gauge; both faces and all four eyes are free at 34.33, 34.5, 35.2 and 35.8 s, needle and E readable. 69.5-70.6 s: the bell sits low on the bonnet, both drivers' faces are free"
   ],
   "P14": [
    "pass",
@@ -68,8 +68,8 @@
    "water: 11.20 leaves bucket, 11.35 arc, 11.6 splash, 11.8-12.8 steam; slop 45.2-46.4 s falls to the grass; smoke 40.3-42.4 s then lifts 47-48.5 s; tyre puffs 54.05-54.55 s"
   ],
   "P16": [
-   "fail",
-   "65.60-65.77 s: the fuel tank sweeps across the lens, five frames in a row are only wall and giant pieces of letters (65.67 'ONS', 65.70 'LLO')"
+   "pass",
+   "65.50-66.00 s, frame by frame: no tank in front of the lens, it swings over the meadow from her to the hedge and the sun. The tank leaves at 63.0 s and returns at 68.72 s, both out of frame (62.97/63.00/63.03 and 68.70/68.73 s match)"
   ],
   "P17": [
    "pass",
@@ -88,8 +88,8 @@
    "fire walls rise 48.5-50 s on 'two walls of fire shoot up', smoke starts 40.3 s on 'out', needle reaches E about 34.9-35.2 s; the board shows 1943 a third of a second early, harmless"
   ],
   "P21": [
-   "fail",
-   "65.63-65.73 s: nothing but tank wall in the frame; the fog trips at 30.8 and 36.2 s stay readable (runway, plane, moon)"
+   "pass",
+   "65.60-65.83 s: trees, hedge, grass and flowers in every frame, the grey fog between night and morning stays readable"
   ],
   "P22": [
    "pass",
@@ -100,8 +100,8 @@
    "chief's mouth changes on his words 11.8-14.8, 25.0-25.7 and 74.0-75.0 s, hers on 'Wait' (45.35 open, 45.88 teeth); others hold a shout or a smile, judged from stills only"
   ],
   "P24": [
-   "fail",
-   "beat 12-14 promise two walls of fire 150 m long; at the near end the fire is cut into flat-topped, straight-sided panels (57.2-58.8 s). Convoy, four landings, board, drops, gate are there"
+   "pass",
+   "57.0-58.8 s and 63.25 s: the walls of fire now end in tongues with rounded sides, no square corner over the chalkboard woman at 57.83 s, no slices at 63.25 s. A nearly straight foot remains for about 0.2 s, listed as small"
   ],
   "P26": [
    "pass",
@@ -134,90 +134,26 @@
  },
  "faults": [
   {
-   "id": "P16",
-   "at": 65.6,
-   "weight": "serious",
-   "what": "The fuel tank sweeps right across the lens on 'It's': 65.60-65.77 s is wall, then only giant cut letters ('ONS', 'LLO'). It looks like a glitch between two scenes. The storyboard goes up over the hedge; take the lens clear of the tank."
-  },
-  {
-   "id": "P21",
-   "at": 65.67,
-   "weight": "serious",
-   "what": "Same moment: 65.63-65.73 s the frame holds nothing but tank wall."
-  },
-  {
    "id": "P24",
-   "at": 57.26,
-   "weight": "serious",
-   "what": "The near end of the big fire is visibly made of flat panels: straight vertical left edge, flat cut-off tops, straight bottom edge (57.2-58.8 s, filling a third of the frame at 57.26; hard square corner over the chalkboard woman at 57.83; horizontal slices in the flames at 63.25 s). Flames need tapering ends and tops."
-  },
-  {
-   "id": "P13",
-   "at": 34.5,
-   "weight": "serious",
-   "what": "Close-up of the pilot on 'fuel needle touches empty': the upright cockpit post runs over his eye (34.5 s fully, 35.2-35.8 s half), so he looks one-eyed in the shot that carries the danger. Move the post or his head."
-  },
-  {
-   "id": "P13",
-   "at": 70.4,
+   "at": 57.33,
    "weight": "small",
-   "what": "The brass bell on the first two fire engines hangs exactly in front of the drivers' faces, 69.4-70.9 s; it reads as a brass snout."
+   "what": "The nearest flame still has a nearly straight lower edge that hovers a little above the burner and a blunt right side, 57.27-57.43 s, while the lens swings past. Faint horizontal streaks inside it. Reads as fire at normal speed."
   },
   {
    "at": 49.75,
-   "weight": "serious",
-   "what": "Firelight on the runway, 49.5-55.4 s, the hero shot: it is drawn as a regular grid of orange dots and stops at two dead-straight vertical lines left and right of the centre line (49.75, 50.6, 53.57 s). It looks like a screen fault and is likely to shimmer in motion. Make it a soft smear that fades to the middle."
+   "weight": "small",
+   "what": "Judged again: the grid of orange dots and its straight borders on the runway are gone. 49.75, 50.6, 51.5, 53.57-53.67 and 55.4 s show soft broken streaks of firelight that fade to the middle and hold still from frame to frame. Nothing left to repair."
   },
   {
-   "at": 53.6,
+   "at": 10.02,
    "weight": "small",
-   "what": "Leafy tree tops without trunks or hill hang in the sky behind the landing bombers, 52-57 s (also 40.0-40.3 s): the fog hides what they stand on."
+   "what": "The chief now runs in front of the torch rack, so no pole crosses his face, but at 9.95-10.1 s the left edge of the frame cuts his face in half for a few frames."
   },
   {
-   "at": 31.2,
+   "at": 57.43,
    "weight": "small",
-   "what": "The searchlight beam seen from above the fog is a pale block with a straight vertical edge, 31.0-31.3 s."
-  },
-  {
-   "at": 43.67,
-   "weight": "small",
-   "what": "'Lifts his bucket': the bucket goes grass, belly, over the shoulder in two single-frame jumps (43.67-43.70, 43.83-43.87 s). In his hands all the time, but no swing."
-  },
-  {
-   "at": 14.95,
-   "weight": "small",
-   "what": "The lens rushes past the chief's face, which fills most of the frame for 2-3 frames; the whole push takes about 0.27 s."
-  },
-  {
-   "at": 10.1,
-   "weight": "small",
-   "what": "A torch pole and its flame cross the chief's face and helmet as he runs in, 9.9-10.2 s."
-  },
-  {
-   "at": 30.55,
-   "weight": "small",
-   "what": "The caption 'his face.' lies on his face as the lens tips up, 30.5-30.65 s; the same with 'she grabs' at 36.42 s."
-  },
-  {
-   "at": 40.7,
-   "weight": "small",
-   "what": "Her torch flame shines on alone through solid black smoke, 40.57-40.9 s."
-  },
-  {
-   "at": 73.3,
-   "weight": "small",
-   "what": "The firemen's nozzles lean across their bodies, their hands are at the belt beside the hose and do not clearly hold it. The platinum hair spikes out of the nightcap look like cat ears."
-  },
-  {
-   "at": 57.3,
-   "weight": "small",
-   "what": "Stars shine through the disc of the moon (31.1, 57.3 s), and at 65.78 s the fading moon and the sun are both in the sky."
-  },
-  {
-   "at": 76.13,
-   "weight": "small",
-   "what": "Loop: at 76.13 s the mechanic smiles, flames lick the first burner and a green wing light glows at the right; at 0.00 s he is worried and both are gone."
+   "what": "A bomber's wing and lights show through the flame at the right edge, 57.40-57.5 s."
   }
  ],
- "summary": "A rich, lively film with sound steps, props in hands and a calm camera, but five serious entries (four spots) should be repaired before the render: the tank wiping over the lens at 65.6 s, square-cut fire panels at 57.2-58.8 s, the post over the pilot's eye at 34-35.9 s, and the dotted, straight-edged fire reflection on the runway at 49.5-55.4 s. Judged from stills and numbers only; motion between frames and sound were not judged."
+ "summary": "All five serious entries are repaired: tank out of the lens, both flyers' faces free, fire with tongues instead of square panels, soft firelight on the runway instead of the dot grid. Three small points remain; judged from stills and numbers only, motion blur and sound were not judged."
 }
