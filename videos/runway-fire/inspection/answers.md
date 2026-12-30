@@ -24,3 +24,8 @@ What is still listed, and why it is right:
 - **people** 14.97: see above. 40.90 the jeep turns round, far away in the smoke. 43.77 he straightens up. 44.77 her running step.
 - **hands**: the poses are this film's own (`cast.js`), which the trace does not know; the drawn round hands are now marked for it.
 The first goes hung at the pictures: the browsers ran out of memory at about 280 pictures. Nothing was skipped: the last picture was drawn on its own and the check ran to its end.
+
+## Picture gate, round 1 (4 serious spots, 11 small): repaired together
+Serious: (P16, P21) the tank is taken away while the lens is among the drops, so nothing crosses the lens at 65.5 to 65.8. (P24) every flame now ends in moving tongues inside its own panel: no straight top, side or foot. (P13) the cockpit's upright post stands in front of the pilot's cheek no more; both faces are free from 33.9 to 35.9. (`also`) the runway no longer mirrors in a grid: soft broken streaks of firelight that die out towards the middle.
+Small, repaired: the bell sits on the bonnet; no tree tops in the night sky; the searchlight beam has faded before the lens looks down on it; her torch goes out of sight in the smoke; the man in the nightcap has no spikes; no stars in front of the moon, and the moon is gone before the sun comes; loop: the mechanic's face, the flames and the wing lights of the last frame are those of frame 0; the chief runs in front of the rack.
+Small, left as they are: the bucket lift is pose to pose (three held poses, always in his hands). The pass by the chief's face at 14.9 is on purpose: his face hides the change to the next day and place. The caption touches a face for 0.15 s at 30.5 and 36.4 while the lens dives; no word or face is lost.

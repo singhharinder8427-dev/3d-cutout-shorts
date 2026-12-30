@@ -69,7 +69,7 @@ export const camAt = (() => {
   return (T) => { const u = clamp01(T / LEN) * LEN * H, i = Math.min(n - 2, Math.floor(u)), f = u - i; return tab[i].map((v, d) => v + (tab[i + 1][d] - v) * f); };
 })();
 /** The chief's charge out of the fog (x, z): 17 steps of three quarters of a metre. */
-export const CHARGE_T = W(24) - 0.85, CHARGE_X = 5.6, CHARGE = (T) => { const x = lerp(CHARGE_X, CH2[0], clamp01((T - CHARGE_T) / 3.45)); return [x, lerp(CH2[1], 1.85, sm(CH2[0], CH2[0] + 2.4, x))]; };
+export const CHARGE_T = W(24) - 0.85, CHARGE_X = 5.6, CHARGE = (T) => { const x = lerp(CHARGE_X, CH2[0], clamp01((T - CHARGE_T) / 3.45)); return [x, lerp(CH2[1], 2.05, sm(CH2[0] + 0.1, CH2[0] + 1.3, x))]; };
 /** The jeep: x, z, heading (radians, 0 = north, + = left). */
 export const JEEP = (() => { const c = curve([[EV.hop - 0.1, ...JEEP0, 0.35], [EV.hop + 0.3, -4.4, -0.8, 0.7], [EV.light1 - 0.02, -8.0, -5.0, 0.25], [EV.light1 + 0.22, -7.8, -7.6, -0.3], [W(126), -1.6, -11.2, -0.95], [EV.light2 - 0.05, 6.5, -15.6, -0.6], [EV.light2 + 0.35, 7.9, -19.5, 0.05], [EV.light2 + 1.5, 2.5, -32, 1.5]]); return (T) => c(T); })();
 /** The four bombers on their way in: [z, height, level 0..1]. Each touches 45 m short of its place and rolls up behind the one in front, nose to tail. */
