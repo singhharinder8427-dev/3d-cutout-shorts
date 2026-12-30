@@ -9,9 +9,14 @@
    "2026-12-30 01:07 UTC",
    "waiting_voice",
    "script ready"
+  ],
+  [
+   "2026-12-30 01:36 UTC",
+   "voice",
+   "take in, timing"
   ]
  ],
- "stage": "waiting_voice",
- "note": "script ready",
- "time": "2026-12-30 01:07 UTC"
+ "stage": "voice",
+ "note": "take in, timing",
+ "time": "2026-12-30 01:36 UTC"
 }
