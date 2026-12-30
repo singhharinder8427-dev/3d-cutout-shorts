@@ -15,3 +15,12 @@ Small: 1 bombers park 12 m further north, fog of the loop described; 2 the engin
 
 ## Plan gate, round 3: PASSED. Small points, carried into the build (the storyboard file itself is not edited any more)
 1. The mechanic in the smoke stands at (-8.6, -0.3), left behind the chief, inside the frame. 2. The first engine does not pass the lens: it brakes beside it; the sound is a roar that swells and brakes. 3. "Moustache blows" (beat 7) is his whiskers and hanky: he has no moustache.
+
+## Before the picture gate: my own pass over every LOOK of `onego.mjs`
+Repaired after the first go: the black smoke now rolls out on the words "black smoke"; the flames rise twice as high on "shoot up"; the jumpers leave the bomber's door instead of appearing in the sky; she no longer jumps back while she walks off (68.7); the bomber of beat 1 and the four that land fade into and out of the haze; the bucket is set down and lifted in his hands; nobody changes place in view (15.0 happens behind the chief's face, which fills the frame); the chief stays inside the frame at the searchlight; the lens climbs higher over the landings so all four planes can be counted; the end of the runway lies in haze.
+What is still listed, and why it is right:
+- **pops** 11.27 thrown water: it lands. 14.97 wrench and feed pipe: far away, hidden by the chief's face in that frame. 21.23, 21.47 parachutes: two folded packs leaving the bomber's door, about 1% of the picture. 35.5 to 36.0 and 56.7 to 59.1 propellers: the spinning disc and the standing blades take turns as an engine coughs or slows down, and the lens drops past the wing. 43.70 bucket: from the grass into his hands. 50.43 bomber: 190 m away in the fog, no light on yet.
+- **swaps, jumps** of bucket, torch and wrench: they are in a hand, and the hand changes pose (these people act pose to pose, without in-between drawings).
+- **people** 14.97: see above. 40.90 the jeep turns round, far away in the smoke. 43.77 he straightens up. 44.77 her running step.
+- **hands**: the poses are this film's own (`cast.js`), which the trace does not know; the drawn round hands are now marked for it.
+The first goes hung at the pictures: the browsers ran out of memory at about 280 pictures. Nothing was skipped: the last picture was drawn on its own and the check ran to its end.
