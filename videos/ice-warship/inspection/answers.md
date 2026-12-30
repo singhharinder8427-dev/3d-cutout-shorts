@@ -39,3 +39,6 @@ Hubcap: dark, dull metal. Broom: both fists on the handle while he knocks; the h
 - **Planes nearly silent (serious) and late (small):** the engines now start at 7.4 s, rise with the planes and are loudest at 8.6 to 8.7 s, as they pass over the lens; they are gone by 9.7 s. The window in `hero.json` is 8.4 to 8.9 s, while the planes are in the picture.
 - Hands on cheeks (44.0, 63.3 to 64.2 s): other poses, forearms visible. Frost: fades over 0.6 s. June has 30 days. Newspaper: goes into the mould over 0.35 s in his hand.
 - Broom at 58.55 and 59.13 s: left as it is; he changes from leaning to knocking with a change of pose, like every pose in this style.
+
+# After final round 2 (passed): two small faults repaired, one part (42 to 48 s) rendered again
+The newspaper is gone one frame before his pose changes, so it no longer flashes back at 42.83 s. The frost starts to fade earlier (42.5 s) and is gone as the sides fall. Left as they are: the broom's change of pose (58.57, 59.13 s), the beads of the lemonade splash.

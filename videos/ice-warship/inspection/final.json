@@ -1,15 +1,15 @@
 {
  "gate": "final",
- "round": 1,
- "passed": false,
- "time": "2026-12-30 04:50 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-30 05:24 UTC",
  "subject": "out/ice-warship.mp4",
- "subject_sha": "cec9889106b65183cfc5eb87d0d1345cd872bd75b3b348cb22762da74776a1ae",
- "sources": "d74bbf9a1f88a032e9577fba12fe7b6766940d49c2b88f1015649762aa4cd975",
+ "subject_sha": "76e3e24a26e9c211448ddf1b15661f4e9549cdb8cd4a7dd4c5dabe7de51e2795",
+ "sources": "15fe31bb68679d41e7376770f09c5867916ea5588d9ddbd988c9672f38a7a806",
  "items": {
   "F1": [
    "pass",
-   "film_check: report carries the same sha256 as the file, no FAIL. LOOKs judged: 8.70 s fighters pass over the lens, 15.07 s calendar post in a pan, 13.53 / 42.50 / 50.77 s pose or colour change on the word, 52.17 / 55.10 / 75.67 s fast lens moves, 32.5 s his laughing body"
+   "film_check report has this file's sha256 (76e3e24a), no FAIL. LOOKs opened: 8.70 fighters, 15.07 calendar post in a pan, 33.8 / 52.17 / 55.1 / 75.67 lens moves, 13.53 / 38.43 / 50.77 pose or face steps: all right"
   ],
   "F2": [
    "pass",
@@ -20,16 +20,16 @@
    "5.3 sun, 31.4 a glass, 46.43 legs, 71.0 the little, 73.0 his empty, 74.67 his drink: right words, on time to about 0.07 s"
   ],
   "F4": [
-   "fail",
-   "numbers only: the fighters are in the picture from about 7.6 to 8.9 s, but the effects there lie 20 to 32 dB under the voice (8.5-8.8 s, over the lens: -22 to -27). The sound only peaks at 9.0-9.3 s (-1 to -6 dB), when the sky is empty. hero.json measures 8.7-9.6 s, so film_check passed on the sound after they had gone"
+   "pass",
+   "numbers only, not heard: effects rise from -41 dB at 7.2 s to -23 dB at 8.5-8.7 s, loudest at 8.6-8.7 s, exactly when the fighters cross the lens (frames 8.5-8.85 s), and fall away by 9.3 s. Film check: loudest -3.4, on the whole -4.0 dB against the voice, window 8.4-8.9 s now matches the picture"
   ],
   "F5": [
    "pass",
-   "speech recognition on film and bare take: 243 against 244 words, differences only his/as at 11.46 s and one missed 'and' at 57.1 s, no content word lost"
+   "speech recognition again on the new mix: 244 words against 244, only as/his, one missed 'and', one extra 'yay'; no content word lost"
   ],
   "F6": [
-   "fail",
-   "hat splash 12.5 s, shot 36.9 s and bang 43.4 s start within a frame or two of the picture, but the fly-over peaks 0.3 to 0.5 s after the planes cross the lens (see F4)"
+   "pass",
+   "numbers: fly-over peak 8.6-8.7 s on the crossing at 8.67 s; hat splash still 12.5 s, shot 36.9 s, bang 43.3-43.4 s"
   ],
   "F7": [
    "pass",
@@ -45,7 +45,7 @@
   ],
   "EN-F1": [
    "pass",
-   "numbers: voice 13.0 dB over the bed (just at the limit), score with tension curve, hero peaks -2.9 to -7.2 dB. 250 cues, far more than 70-90, because of ice ticks and ambience; no word lost to them. The -2.9 of the planes is their late peak, see F4"
+   "numbers: voice 13.1 dB over the bed; hero peaks -3.4 to -8.4 dB, the planes a little louder than the 5-9 dB guide, in a gap of the voice; loudness -14.2 LUFS"
   ],
   "EN-F3": [
    "pass",
@@ -64,16 +64,16 @@
    "no soft frames by the numbers; faces sharp at 7.0, 26.17, 44.1, 64.3, 75.55 s, no smear"
   ],
   "P4": [
-   "pass",
-   "all 15 joins compared before/after: nothing appears or vanishes. Only a quick frost-to-wood change of the mould at 42.93-43.00 s (small, listed)"
+   "fail",
+   "42.83 s: the newspaper, already gone into the mould at 42.73 s, is back on his chest for exactly one frame. Joins of the re-rendered pieces (30, 36, 42, 48, 60, 66, 72 s) are clean"
   ],
   "P9": [
-   "fail",
-   "6.1-7.5 s, his biggest close-up in the hook: the raised arm ends in an empty cuff, the forearm is hidden behind the head, and the hand is a lone black ball on his chin, like a goatee. It is not joined to the arm and the ice drops from the ball"
+   "pass",
+   "6.0-7.6 s, full-size crops at 6.2, 6.7, 7.0, 7.17, 7.33, 7.6: the forearm crosses the chest with sleeve and cuff, the hand with the lump sits over the glass below the bow tie, chin clear. Between 7.0 and 7.6 s the hand is mostly behind the lemon slice, reads as holding it. 44.0 s and 63.3-64.2 s: raised forearms now seen from sleeve to head"
   ],
   "P10": [
    "pass",
-   "hat 11.9 s is thrown off by the laugh, jug 39.67, pail 41.0, newspaper 42.53, pin 42.9, chair 29.0 s all have the hand on them; the calendar page at 49.0 s flies by itself as a time gag"
+   "glass, lump, jug and pin have the hand on them; the newspaper slides away from the fist for its last 0.2 s (42.57-42.7 s), inside a quick gesture, listed as small"
   ],
   "P13": [
    "pass",
@@ -86,55 +86,33 @@
  },
  "faults": [
   {
-   "id": "P9",
-   "at": 6.8,
-   "what": "6.1-7.5 s (pose icedrop): the inventor's raised arm ends in an empty cuff and the hand sits alone on his chin as a black ball, like a goatee; the forearm is hidden behind the head. 1.4 s in the closest view of the hero in the hook. Forearm and hand must be seen joined, in front of the face or beside it over the glass",
-   "weight": "serious"
-  },
-  {
-   "id": "F4",
-   "at": 8.7,
-   "what": "two fighters cross the lens at 8.5-8.85 s almost without sound (effects 22 to 27 dB under the voice), then the roar comes at 9.0-9.3 s over an empty sky. The user's one complaint about Cherry helicopter. The engine must be heard coming from about 7.6 s and be loudest at 8.7 s, with less ducking; set hero.json to about 8.4-8.9 s so the check measures the right moment. Sound only, no render needed",
-   "weight": "serious"
-  },
-  {
-   "id": "F6",
-   "at": 9.1,
-   "what": "same fault as F4: the fly-over sound lands 0.3 to 0.5 s after the picture",
-   "weight": "small"
-  },
-  {
-   "id": "P9",
-   "at": 44.0,
-   "what": "44.0-44.1 s inventor and 63.3-64.2 s three builders: hands on the cheeks are two black marks with no forearm seen, same cause, short or small in the picture",
+   "id": "P4",
+   "at": 42.83,
+   "what": "new, from the repair: the newspaper flashes on the inventor's chest for one frame after it has gone into the mould. scene.js keeps it visible until W(127)+0.02 (42.84) but the pose changes at W(127) (42.82); end it at W(127)-0.01. One frame, one prop: not noticed at normal speed",
    "weight": "small"
   },
   {
    "id": "P4",
-   "at": 42.97,
-   "what": "white frost on the mould turns to bare wood in about two frames (42.93 to 43.00 s)",
+   "at": 42.98,
+   "what": "frost on the mould still turns from grey to wood in about two frames (42.93-43.0 s), the longer fade does not show",
    "weight": "small"
   },
   {
-   "at": 28.63,
-   "what": "the JUNE calendar has a 31st (also 15.1 and 19.7 s); readable if paused, a commenter could name it",
-   "weight": "small"
-  },
-  {
-   "at": 58.55,
-   "what": "the keeper's broom goes from upright to level in two frames, and back at 59.13 s",
-   "weight": "small"
-  },
-  {
+   "id": "P10",
    "at": 42.6,
-   "what": "the newspaper leaves his hand and slips behind the mould within 0.2 s, hard to read as an action",
+   "what": "newspaper leaves the fist and slides into the mould alone for about 0.2 s; slower than before and easier to read, but his hand stays up",
    "weight": "small"
   },
   {
-   "at": 7.0,
-   "what": "his grip on the lemonade glass shows as one round dot on the front, like a printed logo",
+   "at": 58.57,
+   "what": "broom goes from upright to level in one frame and back at 59.13 s; left on purpose by the maker",
+   "weight": "small"
+  },
+  {
+   "at": 7.1,
+   "what": "the lemonade splash is round cream-coloured beads that fall down his vest, a little like popcorn",
    "weight": "small"
   }
  ],
- "summary": "Two serious faults: at 6.1-7.5 s the hero's hand is a loose black ball on his chin and his arm ends in an empty cuff, and at 8.7 s the fighters pass over the lens nearly silent, their roar coming after they have gone. The rest of the picture, joins, camera and colours hold; sound was judged only by numbers and speech recognition, not heard."
+ "summary": "Repair check: both serious faults are gone. The hero's hand and arm at 6.1-7.5 s are joined and clear of his chin, and the fighters' sound now peaks as they cross the lens (judged by numbers and speech recognition, not heard); one new small slip, a newspaper back for a single frame at 42.83 s."
 }
