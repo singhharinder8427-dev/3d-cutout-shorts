@@ -1,6 +1,8 @@
 """Contact sheets for onego.mjs: python inspector/sheets.py videos/<slug>. Each picture carries its second."""
 import glob, json, os, sys, cv2, numpy as np
-V = sys.argv[1]; d = json.load(open(f'{V}/out/onego/sets.json')); files = sorted(glob.glob(f'{V}/out/stills/f*.png')); by = dict(zip(d['ts'], files)); out = f'{V}/out/onego/sheets'; n = 0
+V = sys.argv[1]; d = json.load(open(f'{V}/out/onego/sets.json')); files = sorted(glob.glob(f'{V}/out/stills/f*.png'), key=lambda f: (float(f.rsplit('_t', 1)[1][:-4]), os.path.getmtime(f)))   # by time: each batch of onego.mjs counts from f000 again (fan-car, 30 Dec 2026)
+if len(files) != len(d['ts']) or any(abs(float(f.rsplit('_t', 1)[1][:-4]) - float(t)) > 0.011 for t, f in zip(d['ts'], files)): sys.exit('sheets: the pictures do not match the list of times; run onego again')
+by = dict(zip(d['ts'], files)); out = f'{V}/out/onego/sheets'; n = 0
 for name, ts in d['sets'].items():
     cols = {'suspicious': 6, 'repaired': 4, 'joins': 6, 'opening': 5, 'words': 6, 'poses': 6, 'loop': 4}[name]; per = cols * (3 if cols > 4 else 4)
     for k in range(0, len(ts), per):
