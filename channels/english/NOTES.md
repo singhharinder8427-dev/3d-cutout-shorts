@@ -141,3 +141,8 @@ Only for English videos. Never apply these to a Hindi one. Moved here from `DIRE
 - **On the way:** one extra plan inspection was allowed for the two films that had used three ("Only the two paused"); two small faults in the Chicago film were left on purpose ("Leave Chicago as it is").
 - **Later the same day, on the colours:** "That doesn't mean I told you to remove the orange color from the background from the essential things like soil, like floor ... I just wanted you to remove the excessive orange color, the hue of the video. Now the video looks like they are all shooted in winter season. So I don't want you to do anything with these videos right now. Just save the instructions for next time."
 - **Why it happened (ours):** "a little toward cold" was turned into limits that only pushed one way (balance at most 0, orange-brown at most 30%), and the briefs asked for blue mud, grey sawdust and cool brick. E8 is rewritten and the meter now has two sides.
+
+## New character style (user, 28 to 30 Dec 2026). Approved, now rule E10
+- **28 Dec, on the tests:** paper-white skin; "Dont use black hairs use orange"; strokes "somewhere they are thick and somewhere thin", changing with the face direction, "from dark black to little light black"; "instead of real looking legs use black strokes ... with shoes".
+- **30 Dec, after a side-by-side with the old people:** "Use new style and lock this style merge to main ... use american hair colors and hairstyles use more items on shirts like tie belt a ha ky pocket patches".
+- **To watch (ours):** Frozen fruit's 25.1K views came with the old people. Compare the first film in the new style with it before drawing conclusions.

@@ -14,7 +14,7 @@ Not read, because other chats were still making them: Avalanche cannon, Chicken 
 **EN-B4** The storyboard names, for every beat, the season, the light and the natural colour of the ground and the main things. No orange tint over the picture, and no blue one either: soil is brown, wood is wood, summer looks like summer. Blue all through only for a story really set in snow, night or storm. (user, E8 as corrected: "like they are all shooted in winter season")
 **EN-B5** The thumbnail frame is planned: which second, one big subject, a little toward cold, natural colours. (user, E8)
 **EN-B2** No mascot, no character in the branding. (user)
-**EN-P1** Skin tones light, neutral and different for every person: paint lighter than you think, the grade darkens them. (user, E3, Elephant fence: "too much of brown")
+**EN-P1** The people are the locked new style in `kit/english/` (read its README): paper-white skin, brush line in soft black, stroke legs with boots, American hair colours and hairstyles that differ from person to person, at least three items on every main person's shirt (tie, belt, hanky, pocket, patches). `node kit/english/lock.mjs` says LOCKED. (user, E10, 30 Dec 2026; replaces the older rule on skin tones)
 **EN-P2** No glowing red eyes (`furious`) on ordinary people. (found, Ice trucker)
 **EN-B3** The storyboard was compared with Frozen fruit beat by beat (`videos/frozen-fruit/storyboard.md`): as many camera moves, the same drive, a clear move on nearly every line. (user, E7, Buried underwear: "the camera is too slow")
 **EN-P4** `python inspector/pace.py videos/<slug>` passes: the camera is about as lively as Frozen fruit's. Name any stretch where the picture only drifts. (user, E7)

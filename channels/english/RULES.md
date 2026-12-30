@@ -11,7 +11,8 @@ The channel's line is "True stories you missed." Every fact stated as true has t
 ## E2. Length: like Frozen Fruit, about 69 s (user, 26 Dec 2026)
 225-240 words, not shorter. Said after Frozen Fruit's first results: "double down" on that style. Longer when the user approves it (Avalanche cannon: 79.5 s).
 
-## E3. Skin tones: light, neutral, varied (user, 26 Dec 2026, Elephant fence)
+## E3. Skin tones: light, neutral, varied (user, 26 Dec 2026, Elephant fence). REPLACED by E10 on 30 Dec 2026
+**No longer in force for new films: everyone's skin is paper white (E10).** Kept for the record:
 "Don't make the skin colour this dark, it is too much of brown, some make neutral, make variation." The day grade darkens and saturates skin, so paint it lighter and less orange than you think. (Hindi films follow their own rule: people read as Indian at a glance.)
 
 ## E4. The voice step: just ask for the audio file (user, 26 Dec 2026, Fish plane)
@@ -51,3 +52,12 @@ Unused ideas for both are in `NOTES.md` in this folder.
 ## E9. Never offer or make an idea twice (user, 27 Dec 2026)
 "A few of the ideas we have already made the videos on them. Please don't repeat these mistakes. Our past video won't come in any new chat." (The duck vineyard was offered again a day after it was made: it lay on another branch.)
 - Before offering any idea: `bash tools/made.sh` lists every video on every branch and every topic given to a maker. `main` alone is not enough. "Other ideas" lists in old sources go stale: check them against it too.
+
+## E10. The new people: every English film uses them. LOCKED (user, 30 Dec 2026)
+"Use new style and lock this style merge to main with important instructions use american hair colors and hairstyles use more items on shirts like tie belt a ha ky pocket patches like this ok" ("a ha ky": a hanky). Said after seeing old and new side by side.
+**Read `kit/english/README.md` before writing a cast.** The people are in `kit/english/`; `node kit/english/lock.mjs` must say LOCKED.
+- **Same for everyone:** paper-white skin, thick-and-thin brush line in soft black, black stroke legs with real boots, black stroke arms and round hands, our own faces and expressions.
+- **Hair: American colours and hairstyles.** Blondes, browns, ginger, auburn, grey and more (`HAIR` in `kit/english/palette.js`), different for each person. This replaces "orange hair for everyone" of 28 Dec 2026. No pure black hair ("Dont use black hairs", 28 Dec 2026).
+- **More items on shirts:** tie, belt, a hanky in the pocket, pockets, patches, suspenders, pens, badges. At least three on every main person, two on background people (our numbers, to be corrected by the user), fitting the job and the year.
+- **People must not look alike:** own hair, silhouette, clothing colour and boots. New people in every film (Standing Order 25).
+- **English only.** Never in a Hindi film. Finished English films are not changed.

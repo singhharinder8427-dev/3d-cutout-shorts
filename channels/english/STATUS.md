@@ -6,6 +6,8 @@ Only English videos. Update after every English Short. Moved here from `START_HE
 **Story Not Heard**, @storynotheard, "True stories you missed." (was "Blob the Brilliant"). Logo: a blue mystery book wearing headphones on coral.
 The channel has **no mascot: never put a character in the branding.** Files, colours and the about text are in `brand/README.md`. Use this name in publish notes and end cards.
 
+**New people since 30 Dec 2026 (rule E10):** every new film uses the locked style in `kit/english/`. No film has been made with it yet; views from behind, sitting, running and more arm poses are still to be built (list in its README).
+
 ## Being made in other chats: do not touch (Standing Order 30)
 Each belongs to the chat that is making it. Do not open its folder, use its notes or report on it, unless the user started this chat for that video. Its progress is in its own folder, not here.
 - Why Ski Towns Fired Cannons at Mountains: `videos/avalanche-cannon/`, listed 26 Dec 2026

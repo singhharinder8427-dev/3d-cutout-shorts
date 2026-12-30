@@ -1,11 +1,12 @@
 // Puts a new-style figure into a finished film's own world, in place of one of its people. The film itself is not touched.
 import { LIT } from 'cutout';
 import * as THREE from 'three';
-import { Figure } from './figure.js';
+import { Figure } from '/kit/english/figure.js';
 import * as LAB from './cast.js';
 import * as OURS from './ours.js';
-const CAST = { ...LAB, ...OURS };
-import { walker } from './walk.js';
+import { SAMPLE } from '/kit/english/sample.js';
+const CAST = { ...LAB, ...OURS, ...Object.fromEntries(SAMPLE.map((p) => [p.id, p])) };
+import { walker } from '/kit/english/walk.js';
 import { LEN, WALKS } from './clip.mjs';
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
 /** list: one entry per picture: { T: film second to borrow, star: whose place to take (or at: [x, y, z]), who: cast name, style, dist, h, side, yaw, keep: names that stay }. Picture n is drawn at second n + 0.5. */

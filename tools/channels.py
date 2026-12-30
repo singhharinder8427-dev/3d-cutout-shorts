@@ -15,7 +15,7 @@ def text(p):      # as it will be committed, else as it was (a deleted file stil
     return git('show', f':{p}') or git('show', f'HEAD:{p}')
 def side(p):
     """'hindi', 'english', or None for the engine both share."""
-    m = re.match(r'(?:channels/|inspector/calm/|inspector/MEASURED-|inspector/)(hindi|english)(?:/|\.|$)', p)
+    m = re.match(r'(?:channels/|kit/|inspector/calm/|inspector/MEASURED-|inspector/)(hindi|english)(?:/|\.|$)', p)
     if m: return m.group(1)
     if p.startswith(HINDI_ONLY): return 'hindi'
     m = re.match(r'videos/([^/]+)/', p)
