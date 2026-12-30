@@ -1,6 +1,6 @@
 // The boat as arithmetic: every plank, wall, hole and fish uses this one shape. Boat space: x along the boat (bow at -x), y = 0 is the water when she floats, z across. Metres.
 import { clamp01, sm } from './time.js';
-export const L = 3.0, WELL = 0.98, WALL = 0.11, HATCH = { x: 0.62, z: 0.46 }, DECK = 1.16, FLOOR = -0.86;      // half length; the two walls stand at x = -WELL and +WELL
+export const L = 3.0, WELL = 0.98, WALL = 0.11, HATCH = { x: 0.68, z: 0.60 }, DECK = 1.16, FLOOR = -0.86;      // half length; the two walls stand at x = -WELL and +WELL
 export const keelY = (x) => { const u = x / L; return -1.2 + 1.25 * Math.max(0, (-u - 0.5) / 0.5) ** 2.2 + 0.4 * Math.max(0, (u - 0.6) / 0.4) ** 2; };
 export const deckY = (x) => { const u = x / L; return DECK + 0.42 * Math.max(0, -u - 0.2) ** 1.8 + 0.22 * Math.max(0, u - 0.3) ** 1.8; };
 export const beam = (x) => { const u = x / L; return 1.32 * (u < 0 ? Math.max(0, 1 - (-u) ** 2.7) ** 0.62 : 1 - 0.3 * u ** 2.6); };
