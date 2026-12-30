@@ -19,9 +19,14 @@
    "2026-12-30 01:46 UTC",
    "storyboard",
    "storyboard and measured camera route, going to the plan gate"
+  ],
+  [
+   "2026-12-30 02:00 UTC",
+   "storyboard",
+   "plan sent back twice, repaired; building the world meanwhile"
   ]
  ],
  "stage": "storyboard",
- "note": "storyboard and measured camera route, going to the plan gate",
- "time": "2026-12-30 01:46 UTC"
+ "note": "plan sent back twice, repaired; building the world meanwhile",
+ "time": "2026-12-30 02:00 UTC"
 }

@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 1,
+ "round": 2,
  "passed": false,
- "time": "2026-12-30 01:49 UTC",
+ "time": "2026-12-30 01:56 UTC",
  "subject": "storyboard.md",
- "subject_sha": "e1515d46c03395516c52267bc3957397652f3b2e0e7193ab9bef7cced0a5b811",
- "sources": "f07518cd01049f2f40b3054c0eb87589f32c71027747338543cf4756aedb6b48",
+ "subject_sha": "75aeaeb9f1fb1017c3944fe5a57993929c03bde69aeb5043e03ad67a7c546035",
+ "sources": "208eb83ab6b1f9bcf44539448d90f2b7c1eadd558794f8137ae34c00c24aa6a7",
  "items": {
   "T1": [
    "pass",
@@ -21,7 +21,7 @@
   ],
   "T4": [
    "fail",
-   "tighten_cuts.json: 24 of 64 cuts take out less than 0.1 s (the shortest 0.02 s); the rule leaves those alone. All words are still recognised"
+   "The 24 trims under 0.1 s stay. I measured them on take_original.wav: 20 are silence, but 4 hold sound of -25 to -34 dB, two of them right at 'team' (74.42 s of the take) and 'its' (80.53 s). Words are all still recognised"
   ],
   "T5": [
    "pass",
@@ -37,15 +37,15 @@
   ],
   "B3": [
    "fail",
-   "14 s juice box: the object of the joke is behind the fence. 10.7-13.4 s: the hands' owners and the trash can are out of the picture"
+   "Repaired: the hiders, boss and trash can share one picture 11.0-12.6 s, and the child at z 8.5 stands on our side of the fence at z 7.6, box unhidden at 52.0-54.2. New: at 58.0-61.5 s the dial that must show the 55 percent is half hidden behind the car's rear wing"
   ],
   "B4": [
-   "fail",
-   "Feelings are written for all, but in 0-3.6 s and 11-13.4 s the people who have them are cut by the picture's edge or outside it"
+   "pass",
+   "Projected by me: mechanic A at 16-22% and B at 76-84% of the width from 0 to 3.5 s, heads whole; the chief's nod at 17% at 5.56 s; A 11-14%, B 54-59%, boss 79-91% from 11.0 to 13.2 s. Two small gestures are still outside the picture (flag woman, the hug), listed under also"
   ],
   "B5": [
-   "fail",
-   "Racetrack 1978 is new, cast is new, but the mocker again has a big handlebar moustache and purple clothes, as in Frozen fruit"
+   "pass",
+   "The mocker now has silver slicked hair, sideburns, no moustache, crimson jacket and amber sunglasses (cast table): no longer the Frozen fruit neighbour"
   ],
   "B6": [
    "pass",
@@ -64,16 +64,16 @@
    "route_check: height turns 2.0 per 10 s (limit 3); scenes are held at 1.42 to 1.48"
   ],
   "B10": [
-   "fail",
-   "I ran route_check.mjs: it ends in PROBLEMS (board; boss, rug) although the storyboard says there are none, and it never tests the lens against the bosses, mechanics, chief, official or child. My own test finds the lens inside the rival boss at 7.37 s"
+   "pass",
+   "route_check.mjs run by me: 'no problems found'. My own test at 600 steps a second agrees: rival boss never nearer than 1.64 m (20.5 s), mechanics 2.04, child 1.86, clock post 1.16, last-shot boss 1.80 m; fence crossed at 1.29 m height, above its 1.1 m. Rug boss is at 15-20% of the width from 29.4 to 31.4 s, whole"
   ],
   "B11": [
    "pass",
    "Read line by line against the cue times: lid 66.5 on 'never', van 68.9 on 'rolls', vacuum 71.4 on 'vacuums'; the last ten seconds show their words"
   ],
   "B12": [
-   "fail",
-   "57.6-58.1 s: the hose is on a car that is still spinning; lid has no holder named 33-63 s; van, trailer and ramp have no row"
+   "pass",
+   "Hose removed: the dial stands on its own stand, the winner stands still from 57.4 s and enters the picture at about 57.75. Lid has a holder for every stretch; van, trailer, ramp and winch rope have rows; hot dog gone"
   ],
   "EN-T1": [
    "pass",
@@ -96,106 +96,48 @@
    "Season, light per beat and natural colours of asphalt, earth, birch, wood are named; no veil, orange rim turned down"
   ],
   "EN-B5": [
-   "fail",
-   "Planned at 3.6 s with two mechanics leaning away, but there A is outside the picture (x -16%), B is on its edge (95%), and the lens has already started its fast swing"
+   "pass",
+   "Moved to 3.40 s: A's head at 16%, B's at 84%, both whole, fan at 52%; the camera turns only 13 degrees a second there"
   ]
  },
  "faults": [
   {
-   "id": "B10",
-   "at": 7.37,
-   "weight": "serious",
-   "what": "The camera flies through the rival boss. Going from the skirt (-5.3,-10.6) back behind the car it passes 0.05 m from BOSS1 (-5.55,-10.35) at 0.5 m height, through his legs and belly. On the way in, 3.8-4.0 s, it passes 0.7 m from his head, which sweeps across the whole picture on 'onto its car', and it stays 0.7-0.8 m from him to 5 s. The storyboard says the lens never enters a person; route_check tests only the lap man and flag woman. Move him or the path, and test everybody who stands in each scene."
-  },
-  {
-   "id": "B4",
-   "at": 0.0,
-   "weight": "serious",
-   "what": "Frame 0 and the first 3.6 s cut both mechanics' faces. Head centres: A at -4 to 4% of the width (then -28 to -40% from 2.0 s), B at 91 to 99% (then 130 to 150%). So the straining, the fear, the wiped brow and the shock at 3.2 are half or fully outside the picture. The chief's nod is never in it (-41 to -179%), nor the boss who stops eating, except as the blur at 3.9. route_check looks only at the fan here."
-  },
-  {
    "id": "B3",
-   "at": 11.0,
+   "at": 58.14,
    "weight": "serious",
-   "what": "The hiding of the fan has no visible hiders. From 11.0 to 13.4 A's head is at 8% going to -24%, B's at 100 to 130%, the boss 'leaning in' at 190% and more; the trash can is never in the picture (-47% or further), so where the lid comes from is not seen. Without sound this is a lid sliding in from the edge."
-  },
-  {
-   "id": "B3",
-   "at": 52.9,
-   "weight": "serious",
-   "what": "The juice box is behind the fence. The child stands at z 7.9, the fence is at z 8.9 and 1.1 m high, the lens at z 9.8-12.4 and 1.28 m: the line to a box at about 0.8 m height meets the fence at 0.95-1.06 m, below its top, on 'suck' and on 'squeezed'. It also puts the child on the racing side of the fence, while the storyboard says the car passes behind the fence and the child is in front of it. Put the child on the spectators' side, between lens and fence."
-  },
-  {
-   "id": "B10",
-   "at": 30.4,
-   "weight": "serious",
-   "what": "Rug gag: the boss's head centre is at 3 to 9% of the width from 30.4 to 31.4 s, so his face is cut in half by the left edge for a second, at the end of the unrolling. route_check itself reports this ('OUT boss, rug') and ends in PROBLEMS; the storyboard says every named face is inside."
-  },
-  {
-   "id": "B12",
-   "at": 57.8,
-   "weight": "serious",
-   "what": "The hose from dial to fan ring hangs on a car that is still turning. The winner is in the picture at 57.7-57.85 and spins until 57.95 (map.js spin, still rolling to 58.1), official and dial are in the picture from 57.8, and the needle climbs at 58.02. Nobody can have hooked the hose on. Let the car stand before the lens gets there, or let the official hook it on in the picture."
-  },
-  {
-   "id": "B12",
-   "at": 33.0,
-   "weight": "small",
-   "what": "Props table gaps: the lid has no named holder from 33 to 63 s (A hugs B at 62, the chief has the cup) and nobody is said to take it off the fan before 28.6; van, trailer, ramp and the hooking of the winch rope have no row (the spot is seen empty at 57.4-57.6). The hot dog is both laid down by the boss and rolled out from inside the rug."
-  },
-  {
-   "id": "B5",
-   "at": 13.6,
-   "weight": "small",
-   "what": "The mocker with a big handlebar moustache and purple clothes is close to the neighbour of Frozen fruit (handlebar moustache, purple gown). Give him another moustache or another colour."
+   "what": "The dial is half hidden behind the winner's rear wing, on the words it exists for. The car (x 20, nose west) stands between lens and dial, and its rear wing (car.js: end plates 1.00-1.275 m high, x 21.6-22.1) and fan cowl lie on the line to the dial (22.3, -5.6, centre 1.1 m). Ray test with a dial of 0.3-0.4 m radius: 47-62% hidden at 58.1-58.4 on '55', 27-35% at 58.7-59.6, 55-66% from 59.9 to 61.4; always the lower and left part, up to the dial's centre. route_check tests only that the centre is inside the picture, not what stands in front. Put the dial clear of the wing (to the east of the tail or on a stand with its centre at about 1.7 m, then check the framing), or on the lens's side of the car, and add a line-of-sight test."
   },
   {
    "id": "T4",
-   "at": 0.0,
+   "at": 65.13,
    "weight": "small",
-   "what": "24 of the 64 trims remove less than 0.1 s, down to 0.02 s; the rule leaves such gaps alone. No word is lost."
+   "what": "The answer 'every one lies under -39 dBFS' is not right for 4 of the 24 small trims; the ones at 'team' (65.1 s in vo.wav) and after 'its' (70.4 s) take out 0.03 and 0.065 s holding -25 dB of sound, probably the edge of a t and an s. Undo these two; the rest can stay."
   },
   {
-   "id": "EN-B5",
-   "at": 3.6,
+   "at": 72.6,
    "weight": "small",
-   "what": "Thumbnail second 3.6: mechanic A is outside the picture, B on its edge, and the camera is already swinging (46 degrees in that second), so motion blur. Choose a second in the hold at 3.3-3.45 once the framing is repaired."
+   "what": "A, B and the chief 'take their places at 72.6 s' while the bay is in the picture: the storyboard says it comes into view at 73.2, but it is in view from about 70.9 (bay car at 71-80% of the width). The chief would pop up at 64%, beside the boss's face, small (head 4%), in the held last picture. Have them there at 70.0-70.6, when the bay is outside the picture."
   },
   {
-   "at": 35.3,
+   "at": 55.48,
    "weight": "small",
-   "what": "The leader's mistake, the turning point of the race, happens about 30 m from the lens on its word: a car seen from the front is about a tenth of the picture's width there. On a phone it may be missed; bring it nearer or go in on it."
+   "what": "The flag woman is never in the picture: her head is at 145% of the width on 'wins' and 115% at the nearest (56.2 s), so neither the chequered flag nor her puzzled look is seen. Not in route_check's list. (Same in round 1, missed there.) Move her into the frame."
   },
   {
-   "at": 33.4,
+   "at": 61.9,
    "weight": "small",
-   "what": "LAP 38 / 70 has a hold of only about 0.5 s (33.4-33.9) before a 140 degrees a second turn; make the digits very large."
+   "what": "'A and B hug' is outside the picture: A at -37%, B at -5% of the width. Stand them nearer the chief or drop it."
   },
   {
-   "at": 44.5,
+   "at": 13.9,
    "weight": "small",
-   "what": "The two real cows that carry the joke on 'cows' have no position in map.js and no line in the route check."
+   "what": "The boss 'points past the lens at the lidded fan', but the fan is behind him to the left of the picture (he at -6.2,-10.4, fan at -8,-11.65). He should point back over his shoulder."
   },
   {
-   "at": 57.4,
+   "at": 13.0,
    "weight": "small",
-   "what": "'Spins once for the crowd' is a half turn in map.js (PI), and only its last 0.3 s are in the picture."
-  },
-  {
-   "at": 69.0,
-   "weight": "small",
-   "what": "'One of the five waves a hanky' is never seen: they stand at x 24-26, behind the lens, which looks west from x 16.8 on."
-  },
-  {
-   "at": 73.2,
-   "weight": "small",
-   "what": "Loop: the lens passes 0.54 m from the grey boss and his vacuum. The boss of frame 0 stands in the picture's path at 73.0-73.6 (27-54% of the width), and A and B, just seen leaving on the trailer, are at the hoist again. Plan when these second copies are drawn."
-  },
-  {
-   "at": 54.96,
-   "weight": "small",
-   "what": "The lens crosses the line of the clock bridge four times (33.35, 36.67, 40.62, 54.96 at z 6.6) and again at 73.6, but its posts have no position and are not in the test."
+   "what": "The trash can slides half out at the left edge from 12.7 to 13.3 s (centre at 1-4% of the width), just before 'lid'. The word 'can' itself at 12.79 is on the edge."
   }
  ],
- "summary": "The story, order, light, voice timing and pace are right, and the route is one connected path. But the numbers do not say what the storyboard says: the lens goes through the rival boss at 7.4 s, key faces are cut in the opening, the lid and the rug beats, the juice box is hidden by the fence, and the hose hangs on a spinning car. Sound was judged only from silence measurements and speech recognition, not heard."
+ "summary": "All six serious faults of round 1 are gone, checked with my own projection and clearance numbers. One new serious fault in the repaired dial scene: the winner's rear wing hides about half of the dial on '55 percent'. Sound was judged only from levels and speech recognition data, not heard."
 }

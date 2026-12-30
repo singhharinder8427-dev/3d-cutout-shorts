@@ -21,6 +21,7 @@ for g in gaps:
 between = lambda k: (ws[k]['end'] + ws[k + 1]['start']) / 2
 ends = [between(k) for k in range(len(ws) - 1) if ws[k]['w'].rstrip('"')[-1] in '.!?:']; hold = {between(k): v for k, v in HOLD.items()}
 CUT = None
+KEEP = (74.43, 80.56)      # two small gaps that hold a soft consonant: left as recorded (inspector, 30 Dec 2026)
 near = lambda e: min((g for g in m if g[1] - g[0] > 0.12), key=lambda g: abs((g[0] + g[1]) / 2 - e)); GA = GB = (-1, -1)
 out, t, log = [], 0.0, []
 for a, b in m:
@@ -31,7 +32,7 @@ for a, b in m:
     g = [v for e, v in ((between(q), v) for q, v in GAP.items()) if a - 0.12 < e < b + 0.12]
     if g and b - a < g[0]:
         out.append(x[int(t * sr):int(b * sr)]); tone = x[int((a + .03) * sr):int((b - .03) * sr)]; need = int((g[0] - (b - a)) * sr); out.append(np.concatenate([tone, tone[::-1]] * 9)[:need]); t = b; log.append((round(a, 3), round(b, 3), 'room tone added')); continue
-    if b - a <= k + 0.02: continue
+    if b - a <= k + 0.02 or any(a - 0.1 < q < b + 0.1 for q in KEEP): continue
     out.append(x[int(t * sr):int((a + k / 2) * sr)]); t = b - k / 2; log.append((round(a + k / 2, 3), round(b - k / 2, 3), k))
 out.append(x[int(t * sr):]); y = out[0]; xf = int(.008 * sr); r = np.linspace(0, 1, xf)
 for s in out[1:]: y = np.concatenate([y[:-xf], y[-xf:] * (1 - r) + s[:xf] * r, s[xf:]])
