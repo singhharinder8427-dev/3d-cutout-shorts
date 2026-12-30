@@ -1,0 +1,80 @@
+{
+ "gate": "script",
+ "round": 4,
+ "passed": true,
+ "time": "2026-12-30 01:11 UTC",
+ "subject": "script.txt",
+ "subject_sha": "ca0b2198c5675c841e15f11876924f62d35f85e36bcea70e1dc9a33d48ebe14d",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "fail",
+   "Opened Motor Sport 1978, The Race, Top Gear, RacingNews365, Supercars, both Wikipedia pages. Motor1 gave 403; Motorsport.com not opened. Hold: squat, dustbin lid, five protests turned down, lead after 37 of 70 laps, leader's error, 1:41:00.606 against 1:41:34.625 = 34 s, 55% for cooling, withdrawn by its team, oil (Top Gear, Wikipedia). Not held: 'Later' in line 10. Wikipedia's race page puts the pass before the oil, Wikipedia's car page tells the oil first, then the pass. One source for, one against."
+  ],
+  "S2": [
+   "pass",
+   "Ran it on this file: 12 pass, 1 warning (255 words, about 73 s), 0 FAIL."
+  ],
+  "S3": [
+   "pass",
+   "Lines 1-18: squatting car, lid, rug, pass, dust, oil, juice box, vacuuming all draw. Line 5 (the rule) and line 16 (55 percent) are talk and need a prop."
+  ],
+  "S4": [
+   "pass",
+   "Boss (3), mechanic (4), officials (6), leader (8), driver (12) arrive as they act. Lines 9 and 15 name 'the rival boss' and 'the fan car', so both are clear by ear. Two loose places, lines 2-3 and 7-9, are under 'also'."
+  ],
+  "S5": [
+   "pass",
+   "Searched videos/*/script.txt here and on every remote branch for juice box, frog, cows on ice, trash can, vacuum, carpet: only Duck army line 16, 'like a vacuum cleaner', a comparison. Here it is the rivals' documented insult with a carpet joke."
+  ],
+  "S6": [
+   "pass",
+   "No real person or team named. Quotes in lines 3, 4, 7 belong to invented roles. Line 9 costs a face full of dust, nobody is hurt."
+  ],
+  "S7": [
+   "pass",
+   "Line 18 brings back the lid (2) and the carpet (3, 7), and the hidden fan leads back to line 1. No 'subscribe'."
+  ],
+  "EN-S1": [
+   "pass",
+   "True story; sources.md lists boss, words, rug, vacuum cleaner and mechanic as invented and the dust as disputed. The description is not written yet, so its wording is unchecked."
+  ],
+  "EN-S2": [
+   "fail",
+   "255 words, 15 over the 225-240 aim and longer than any accepted film I counted (Stolen sun: 252 words, 75.3 s). At that pace this lands at about 76 s, the edge of what was accepted."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: bolts a giant fan onto its car, 'not just to cool the engine, but to suck it onto the road'."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery 3, shrug 4, 'You see' stakes 5, carpet gag 7, 9, 18, both sides on the oil 11-13, juice box 14, 'You see' with 55 percent 16, gag in the last line."
+  ],
+  "EN-S5": [
+   "pass",
+   "'The Race Car That Hid a Giant Fan': 8 plain words, right shape, does not say what the fan does or who wins."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S1",
+   "what": "Line 10 'Later, another car spills oil': the order pass-then-oil rests on Wikipedia's race page alone, and Wikipedia's car page (source J) tells it the other way round. sources.md says 'as told in I' but not that J disagrees. 'Then another car spills oil' has the same problem; 'In the same race, another car spills oil' claims no order. At least note the conflict in sources.md.",
+   "weight": "small"
+  },
+  {
+   "id": "EN-S2",
+   "what": "255 words, 15 over the aim, up from 250 in round 1 (250, 249, 254, 255). A slow take passes 76 s. Easy cuts: 'the air rushes out from under the car' (line 14 says it again), 'So' and 'Then' openers.",
+   "weight": "small"
+  },
+  {
+   "what": "Lines 2-3: the lid hides the fan, and in the next breath the boss jokes about it. By ear he mocks something he cannot see. The picture must show him seeing it first, with the fan stopped before the lid goes on.",
+   "weight": "small"
+  },
+  {
+   "what": "Lines 7-9: the rug is rolled out behind the parked fan, then flaps as the car passes at race speed. The words never move the boss to the track; the picture must.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The script passes: the main facts hold on the seven source pages I opened, and the story runs clearly from joke to win to payback. Four small points: one time order the sources disagree on, 15 words over the aim, and two places the picture must explain; judged by reading, there is no sound yet."
+}

@@ -1,0 +1,79 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": true,
+ "time": "2026-12-30 01:07 UTC",
+ "subject": "script.txt",
+ "subject_sha": "8349856d4d3e72ba878fad41e19476916ace80f675938f7e81553af9de9593dd",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Opened both Wikipedia pages, Motor Sport 1978, The Race, RacingNews365, Supercars, Motorsport.com. Five protests rejected, lead on lap 38 of 70, 1:41:00.606 against 1:41:34.625 = 34 s, leader's error, 55% cooling, squat, bin lid and withdrawal all hold. Thinnest: the oil (line 10-12). Both Wikipedia pages rest on the winner's own book; Top Gear is the independent one and gave me a 403, so I could not confirm it."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 12 pass, 1 warn (250 words), 0 fail."
+  ],
+  "S3": [
+   "pass",
+   "Every line has a picture: squatting car, lid, rug, oil, lost hat, juice box. Hardest are line 5 (the rule) and line 15 (55 percent, 'the win counts'); both need a prop, not talk."
+  ],
+  "S4": [
+   "pass",
+   "Read line by line. Rival boss, mechanic, officials, leader and driver each arrive before they act or as they act. One loose join: line 16 'It's like an empty juice box' follows a line about cooling and the win counting, so 'It' has no clear owner (listed as small)."
+  ],
+  "S5": [
+   "pass",
+   "Searched all scripts for rug, carpet, vacuum, lid, hat, frog, ice, juice. Only overlap: Duck army line 16 'like a vacuum cleaner with two thousand feet', a one-line comparison; here it is the rivals' documented insult and the object is a rug. No hair dryer."
+  ],
+  "S6": [
+   "pass",
+   "No names in the script; boss and mechanic are roles, the vacuum insult is close to what a rival driver really said. Nobody is hurt."
+  ],
+  "S7": [
+   "pass",
+   "Last line: car rolls home under its lid, boss vacuums his own carpet. It answers lines 2, 3 and 7, and the hidden fan leads back to line 1. No 'subscribe'."
+  ],
+  "EN-S1": [
+   "pass",
+   "True story; sources.md lists boss, his words, hat, rug and vacuum as invented, for the description. The description itself does not exist yet."
+  ],
+  "EN-S2": [
+   "pass",
+   "250 words, about 71 s by script-check: over the 225-240 aim, inside the accepted range (Stolen sun 252, Sawdust snow 248 words; up to 76 s)."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: 'bolts a giant fan onto its car, not just to cool the engine, but to suck it onto the road'. Right shape, and honest because of 'just'."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery line 3, shrug line 4, 'You see' stakes line 5, rug gag lines 7 and 17-18, others against the fan car on oil lines 11-13, 55 percent line 15, juice box line 16, gag in last line."
+  ],
+  "EN-S5": [
+   "pass",
+   "'The Race Car That Hid a Giant Fan': 8 plain words, right shape, does not say what the fan does or how it ends."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S4",
+   "what": "Line 16: 'It's like an empty juice box' comes right after 'so the win counts', so it seems to compare the cooling or the win. Name the thing, e.g. 'And the grip? It's like an empty juice box: ...', or move it next to line 13.",
+   "weight": "small"
+  },
+  {
+   "what": "250 words: 10 over the aim. Trimming a few would also make room for the line 16 fix.",
+   "weight": "small"
+  },
+  {
+   "what": "'howls' twice: the boss in line 3, the car in line 8. Also 'Then' opens both line 8 and line 10.",
+   "weight": "small"
+  },
+  {
+   "what": "For the storyboard: line 2 slams a lid over the fan while the engine is revving and the fan is turning. Show the engine dying first, or it looks dangerous and spoils the squat.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The facts hold against the pages I opened, and the story runs clearly from joke to win to payback; the oil has the thinnest sourcing, since Top Gear refused me. Only small points: a loose 'It's like' in line 16, 10 words over, a repeated 'howls', and the lid on a turning fan. Judged by reading only; there is no sound yet."
+}
