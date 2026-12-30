@@ -18,4 +18,4 @@ Voice: AI generated. Animation: three.js, code-built world. Music made in code. 
 
 **Pinned comment:** The chief started with one bucket AGAINST the fire and ended up guarding it. Whose side were you on? 🪣🐉
 
-**Thumbnail:** thumbnail.png, about second 53.8 of the film (the bomber between the two walls of fire).
+**Thumbnail:** thumbnail.png, second 54.7 of the film, without the caption (the bomber between the two walls of fire).
