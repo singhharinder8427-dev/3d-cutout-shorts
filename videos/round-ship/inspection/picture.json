@@ -1,0 +1,233 @@
+{
+ "gate": "picture",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-30 06:22 UTC",
+ "subject": "scene.js",
+ "subject_sha": "c6f247409c5e3570f6b92b1424e15906de0f4bc0df16b8f45e2ec1c15943822c",
+ "sources": "a54294753cd4a03e1c870e84352967083bd7949fdd0c40dc2da6cee7a7d8907c",
+ "items": {
+  "P1": [
+   "pass",
+   "Full one-go check run again on this scene: all 18 beats and every camera line PASS; what the numbers missed is listed under P4, P9 and others."
+  ],
+  "P2": [
+   "pass",
+   "Measured: no wobble, trembling 0.70 deg (max 1), hardest jolt 153 at 41.1 s; frame rows at 6.1-7.3, 39.2-41.9 and 68.3-69.5 s move smoothly."
+  ],
+  "P3": [
+   "pass",
+   "Faces sharp in full-size stills at 2.6, 11.3, 28.1, 47.9 and 74.4 s; no focus jump in the rows I drew. Stills have no motion blur, so smear is for the final gate."
+  ],
+  "P4": [
+   "fail",
+   "9.80 to 9.83 s: a large pale dry-looking patch of quay under the draining wave turns dark in one frame; edge is hard from 9.6 s."
+  ],
+  "P5": [
+   "fail",
+   "Same place, 9.53-9.83 s: bright patch with a hard edge on the wet quay, gone in one frame. Elsewhere light glides (57.8-59.3 dusk to night, 65.5-66.1 sunrise)."
+  ],
+  "P6": [
+   "fail",
+   "70.17-70.47 s the rival rises from behind the rail to full height with still legs, like a lift; the explorer the same way 70.73-70.97 s. Porters at 14.9-15.5 s and the walk down 70.8-71.9 s are real steps."
+  ],
+  "P7": [
+   "pass",
+   "56.67-57.97 s: the rival climbs the ladder seen from behind; nobody walks backwards at 14.9-15.5, 39.6-40.2 or 70.8-72 s."
+  ],
+  "P8": [
+   "na",
+   "There are no animals in this film."
+  ],
+  "P9": [
+   "fail",
+   "52.4-55.9 s, close-up: the cook has four hands, two big fists on the soap with no arms and his own two arms and hands below (at 52.8 s one of them waves beside him)."
+  ],
+  "P10": [
+   "fail",
+   "10.03-10.45 s: the empty boots move over the timber after the water has gone, with nothing pushing them. Mallet, crane net, spoon and soap all have a cause."
+  ],
+  "P11": [
+   "pass",
+   "36.5 s: three at the table on the bench, lower bodies hidden by the table; 62.7 s: explorer in the deck chair, knees bent, boots on the snow."
+  ],
+  "P12": [
+   "pass",
+   "No one lies or faints; jump at 43.3-44.0 s shows limbs spread, high view at 40.1-41.1 s keeps the people whole and small."
+  ],
+  "P13": [
+   "fail",
+   "57.0-58.7 s a rigging line runs straight down the explorer's face; 65.5 s the caption lies on the explorer and doctor. Other faces read: grim shipwright 0 s, shocked rival 9.6 s, dread 29.1 s, terror 43.7 s, bliss 74.4 s."
+  ],
+  "P14": [
+   "pass",
+   "Shadows start at the feet and fall one way at 26.7, 60.1 and 74.4 s; soft and never black."
+  ],
+  "P15": [
+   "pass",
+   "Wave: rises 8.5, falls 8.9, runs off 9.5 s, wet stones after; lift 50.7-52 s spray then drips; drop 68.3 s spray and rocking floes. The run-off fault is under P4."
+  ],
+  "P16": [
+   "fail",
+   "10.10-10.43 s: both boots sink through the solid quay timber. The lens itself passes close to sails at 39.6 and 41.4-41.6 s but goes through nothing."
+  ],
+  "P17": [
+   "fail",
+   "28.1 s: DESTRUCTION is set smaller than the rest and its closing quote mark is under the sailor's hand. 1893 board (59.4-60.4 s), YEAR crates and map names are spelled right and readable."
+  ],
+  "P18": [
+   "pass",
+   "Backgrounds checked at 2.6, 12.6, 26.7, 62.7 and 72.3 s; the next hull on the slip has no name until 74.67 s; no empty coat or headless shape."
+  ],
+  "P19": [
+   "pass",
+   "Fastest turn measured 308 deg/s at 35.0 s; pushes at 13.6-14.4 and 73.1-73.8 s last longer than 0.3 s."
+  ],
+  "P20": [
+   "fail",
+   "0-52 s: FRAM stands in big white letters on the hull from the first frame, but the story keeps the real name for 61.3 s."
+  ],
+  "P21": [
+   "pass",
+   "Emptiest moments: 60.5-60.8 s snow under aurora and 68.8-69.0 s sky with sails and flag; both have a subject or movement and are short."
+  ],
+  "P22": [
+   "pass",
+   "Plank seams and nails on the hull, cobbles, window boxes, waterfall, rigging, reflections at 12.6 and 72.3 s; only the slope behind 26-29.8 s is plain."
+  ],
+  "P23": [
+   "pass",
+   "11.1-13.0 s the rival's mouth opens and shuts through the line (open 11.26, 11.61, 12.26, teeth 11.30); 34.49 s open on bowl; no one else mouths words."
+  ],
+  "P24": [
+   "pass",
+   "All 18 beats of the storyboard are there; changes in answers.md (nobody leaning over the chart, ladder let down at 50.8 s) are not worse."
+  ],
+  "P25": [
+   "pass",
+   "Last word ends 74.30 s, picture held to about 74.6 s, then back along the quay; 76.07 s meets frame 0 with the mallet up."
+  ],
+  "P26": [
+   "pass",
+   "Norwegian flag is the true one for this ship's country; anchor cap badge and N patch are invented; no red cross or logo seen."
+  ],
+  "EN-P1": [
+   "pass",
+   "lock.mjs says LOCKED; white faces, stroke legs, boots, hair from blonde to auburn to silver, three or more items on explorer, rival, cook, doctor at 2.6, 11.3, 26.7, 62.7 s."
+  ],
+  "EN-P2": [
+   "pass",
+   "Angry faces at 0.1, 11.3 and 53.9 s have black eyes; no red glow anywhere."
+  ],
+  "EN-P4": [
+   "pass",
+   "pace.py passes: 5.3 m/s, 24.1 deg/s, 28.4 moves a minute, just over the 28 limit. Slow at 18.2-20.8 s (chart is read) and 23.1-25.2 s (coconut crosses the pole)."
+  ],
+  "EN-P5": [
+   "fail",
+   "cool.py fails: +9.6 on out/stills, +7.1 on 212 evenly spaced frames (limit +6); warmest 0-30 s at about +16. By eye: green summer, brown wood, white whites, no veil in the harbour; peach cast on the ice at 45-57 s."
+  ],
+  "EN-P3": [
+   "pass",
+   "All seven camera numbers are inside the limits; closest are height changes 2.9 of 3 and stop-and-go 5.1 of 5.5."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P9",
+   "at": 52.4,
+   "what": "52.4-55.9 s, the close-up of the soap simile: the cook has four hands. Two big black fists without arms hold the soap while his drawn arms end in two more hands below; at 52.8 s one waves beside him, at 55.77 s all four are bare. Hide the drawn hands, or let the drawn arms reach the soap.",
+   "weight": "serious"
+  },
+  {
+   "id": "P4",
+   "at": 9.53,
+   "what": "9.53-9.83 s, rival soaked: under the draining wave the quay looks pale and dry with a hard edge, then the whole patch turns dark in ONE frame (9.80 to 9.83). In the first ten seconds, middle of the picture. The wet stones must already be dark under the water.",
+   "weight": "serious"
+  },
+  {
+   "id": "EN-P5",
+   "at": 0,
+   "what": "Measured too orange: +7.1 over 212 evenly spaced frames, +9.6 on the check's own stills; limit +6. The stills left in out before this check passed at -5.9 only because 7 of the 28 were polar night at 59.6-60.3 s. The film check would fail after the full render. 0-17 s +15.9, 17-30 s +15.8 (sunny deck), 39.5-58 s +7.3 (peach sky and ice), 69-76 s +11.7. Take a little yellow from the light on the deck and ice; keep wood brown and grass green.",
+   "weight": "serious"
+  },
+  {
+   "id": "P5",
+   "at": 9.53,
+   "what": "Same patch as P4.",
+   "weight": "small"
+  },
+  {
+   "id": "P10",
+   "at": 10.03,
+   "what": "The boots slide off with no water under them; the quay has drained by 9.8 s.",
+   "weight": "small"
+  },
+  {
+   "id": "P16",
+   "at": 10.1,
+   "what": "10.10-10.43 s: the boots sink through the solid quay timber instead of going over it.",
+   "weight": "small"
+  },
+  {
+   "id": "P6",
+   "at": 70.17,
+   "what": "The rival (70.17-70.47 s) and the explorer (70.73-70.97 s) rise onto the plank like a lift, legs still. One or two steps up would do.",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 57.0,
+   "what": "57.0-58.7 s: a rigging line runs down the middle of the explorer's face. Also 65.5 s: caption over the faces of explorer and doctor.",
+   "weight": "small"
+  },
+  {
+   "id": "P17",
+   "at": 28.1,
+   "what": "Quote page: DESTRUCTION is smaller than the other words and the closing quote mark is under the sailor's thumb.",
+   "weight": "small"
+  },
+  {
+   "id": "P20",
+   "at": 0,
+   "what": "FRAM is on the hull from frame 0, big at 4, 11 and 30 s; the voice reveals the real ship only at 61.3 s. Letting the name appear from the polar night on would keep the reveal.",
+   "weight": "small"
+  },
+  {
+   "at": 73.8,
+   "what": "Last joke: the spoon goes up and down in front of his beard with the mouth closed, and at 73.8 and 74.4 s it is below the mouth. No tongue, so 'licking' is only half seen.",
+   "weight": "small"
+  },
+  {
+   "at": 74.4,
+   "what": "His left boot (right in the picture) is cut by the end of the gangway and stands higher than the other.",
+   "weight": "small"
+  },
+  {
+   "at": 56.67,
+   "what": "The rival turns from front to back in one frame, and the soap in his mouth is gone with it.",
+   "weight": "small"
+  },
+  {
+   "at": 5.4,
+   "what": "5.2-5.8 s: the explorer's hand in the coconut is a black ball with no visible arm; it reads as a ball in the bowl.",
+   "weight": "small"
+  },
+  {
+   "at": 34.7,
+   "what": "The rival leaves the picture while his line 'For your bowl!' is still sounding (34.72 s).",
+   "weight": "small"
+  },
+  {
+   "at": 26.0,
+   "what": "26-29.8 s: the slope behind the three readers is plain blurred green, the poorest background of the summer part.",
+   "weight": "small"
+  },
+  {
+   "at": 43.3,
+   "what": "Just before the leap the rival's face is behind the broken rail.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Rich, clear and funny, with a smooth camera and a story that reads without sound; sent back for a cook with four hands, a wet patch that pops at 9.83 s, and a colour balance that would fail the film check. Judged from stills and numbers only: sound and motion blur were not judged."
+}

@@ -19,7 +19,7 @@ c(0.0, 'shout', -14, .4, pitch=300, dur=.3); c(HIT, 'knock', -3, .4, n=1, pitch=
 c(W(13), 'chuckle', -20, pitch=200); c(W(15, .1), 'whoosh', -20, dur=.35); c(W(17, -.05), 'tinkle', -13, dur=.5); c(STUCK, 'ice_ping', -10); c(STUCK + .01, 'clank', -12); c(STUCK + .12, 'squeak', -13); c(STUCK + .3, 'wobble', -17)
 # ---- 2: THE SPLASH, the wave on the rival, socks
 c(6.1, 'whoosh', -13, dur=.8); c(BOW - .02, 'splash', 0, .5, dur=1.2); c(BOW, 'boom', -9, .5); c(BOW + .1, 'water_rush', -10, .55, dur=2.2); c(BOW + .35, 'splash', -5, .5, dur=1.2, pan=-.4); c(BOW + .5, 'splash', -6, .5, dur=1.2, pan=.4); c(BOW + .8, 'creak', -13, .5, dur=.9); c(BOW + .7, 'cheer', -15, .5, dur=1.0)
-c(WAVE - 1.0, 'wave', -9, .55, rise=1.0, dur=2.4); c(WAVE - .35, 'gasp', -17, pitch=170); c(WAVE, 'splash', -2, .5, dur=1.0); c(WAVE + .15, 'glug', -12, n=4); c(W(33), 'water_rush', -9, .5, dur=1.1); c(W(35, .02), 'flop', -13); c(W(35, .12), 'splash', -11, dur=.4, pan=.4); c(W(35, .3), 'splash', -12, dur=.4, pan=.5); c(E(35, .02), 'squeak', -14); c(E(35, .15), 'squelch', -12, dur=.25)
+c(WAVE - 1.0, 'wave', -9, .55, rise=1.0, dur=2.4); c(WAVE - .35, 'gasp', -17, pitch=170); c(WAVE, 'splash', -2, .5, dur=1.0); c(WAVE + .15, 'glug', -12, n=4); c(W(33), 'water_rush', -9, .5, dur=1.1); c(W(35, -.27), 'flop', -13); c(W(35, -.24), 'splash', -11, dur=.4, pan=.4); c(W(35, -.08), 'splash', -12, dur=.4, pan=.5); c(E(35, .02), 'squeak', -14); c(E(35, .15), 'squelch', -12, dur=.25)
 # ---- 3: he yells; they laugh
 for t in (W(37, .1), W(40), W(42, .2)): c(t, 'drip', -13)
 c(W(41, .1), 'creak', -16, .5, dur=.9); c(W(44), 'squirt', -14); c(E(43, .02), 'boing', -19); c(W(45, .05), 'laugh', -18, pitch=330, n=5, pan=.4); c(E(45, .02), 'laugh', -17, pitch=250, n=4, pan=.5)

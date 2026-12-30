@@ -7,12 +7,12 @@ import { EV, haze, heaveSea, ship } from './map.js';
 const C = (h) => new THREE.Color(h);
 //            zenith     horizon    glow      sun colour  sun  hemi sky   ground   hemi  sea deep  sea light  fog
 const LOOK = {
-  day:   ['#2f78d0', '#c6e2f4', '#fff6dc', '#fff6e6', 2.0, '#c0d6f6', '#8f9a74', 1.65, '#0f4f5c', '#5fb0b0', 0.0016],
-  sea:   ['#2c70c4', '#bcd9ea', '#fff6dc', '#fff6e8', 2.0, '#c0d6f6', '#86a0a8', 1.6, '#0d4a66', '#4aa3b2', 0.0022],
-  low:   ['#4a86cc', '#f1dfc4', '#ffdf9e', '#ffe6bc', 2.0, '#b2c8f0', '#b9c6d8', 1.2, '#123f58', '#5d9db4', 0.0024],
-  mid:   ['#5583c6', '#f3cdb0', '#ffc988', '#ffdcae', 1.95, '#a9bfee', '#b4bfda', 1.15, '#12364f', '#6d93b0', 0.0026],
+  day:   ['#2f78d0', '#c6e2f6', '#fff8ec', '#f4f7ff', 2.0, '#bcd3f8', '#8a98a0', 1.65, '#0f4f5c', '#5fb0b0', 0.0016],
+  sea:   ['#2c70c4', '#bcd9ea', '#fff8ec', '#f6f8ff', 2.0, '#c0d6f6', '#86a0a8', 1.6, '#0d4a66', '#4aa3b2', 0.0022],
+  low:   ['#4a86cc', '#e9dfd8', '#ffe3b4', '#fff0dc', 2.0, '#b2c8f0', '#b9c6d8', 1.2, '#123f58', '#5d9db4', 0.0024],
+  mid:   ['#5583c6', '#ecd0c6', '#ffd0a4', '#ffe6cc', 1.95, '#a9bfee', '#b4bfda', 1.15, '#12364f', '#6d93b0', 0.0026],
   night: ['#071434', '#234a78', '#5f8fd0', '#a9c2ff', 1.5, '#86a6ea', '#5f78b4', 1.75, '#071a30', '#234a68', 0.0034],
-  dawn:  ['#4d74b8', '#f6cbbb', '#ffd9a8', '#ffd9bc', 1.75, '#a8bbe8', '#a9b0cc', 1.15, '#143a54', '#7fa0b6', 0.0030],
+  dawn:  ['#4d74b8', '#f2cdc6', '#ffdcb8', '#ffe2d0', 1.75, '#a8bbe8', '#a9b0cc', 1.15, '#143a54', '#7fa0b6', 0.0030],
 };
 const PLAN = [[0, 'day'], [W(76), 'day'], [W(99), 'sea'], [W(127), 'sea'], [W(132), 'low'], [W(144), 'low'], [W(150), 'mid'], [W(188), 'mid'], [W(196), 'night'], [W(213) + 0.15, 'night'], [W(216), 'dawn'], [W(221), 'dawn'], [W(226), 'day']];
 const mix = [C('#000'), C('#000'), C('#000'), C('#000'), 0, C('#000'), C('#000'), 0, C('#000'), C('#000'), 0];
