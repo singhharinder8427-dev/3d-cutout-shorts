@@ -8,3 +8,5 @@ __pycache__/
 *.mov
 *.webm
 *.mkv
+# working folders of videos/character-lab/shoot.sh (links to other films)
+videos/lab-*/
