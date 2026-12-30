@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 2,
+ "round": 3,
  "passed": false,
- "time": "2026-12-30 01:56 UTC",
+ "time": "2026-12-30 02:02 UTC",
  "subject": "storyboard.md",
- "subject_sha": "75aeaeb9f1fb1017c3944fe5a57993929c03bde69aeb5043e03ad67a7c546035",
- "sources": "208eb83ab6b1f9bcf44539448d90f2b7c1eadd558794f8137ae34c00c24aa6a7",
+ "subject_sha": "107c1d0a9ffb1755c52b466038fb217c872235ed6a72b6718a62b36b8d8b3970",
+ "sources": "3db3ac3ad826550886b4ac1bc6016ac4cb0765fc16c3ea343dfffe43e64994a7",
  "items": {
   "T1": [
    "pass",
@@ -20,8 +20,8 @@
    "trim.py only cuts silences, it never resamples or stretches; no speed-up"
   ],
   "T4": [
-   "fail",
-   "The 24 trims under 0.1 s stay. I measured them on take_original.wav: 20 are silence, but 4 hold sound of -25 to -34 dB, two of them right at 'team' (74.42 s of the take) and 'its' (80.53 s). Words are all still recognised"
+   "pass",
+   "Measured on take_original.wav: the cuts at 74.4 and 80.5 s are gone from tighten_cuts.json; the loudest remaining cut holds -37.5 dB. All 255 words recognised in the new vo.wav, longest silence 0.40 s"
   ],
   "T5": [
    "pass",
@@ -32,12 +32,12 @@
    "Followed every arrow in the storyboard and map.js ROUTE: one curve, all travel over connected ground, no cut or fade; the longest ride is 40.3-40.9 along the straight"
   ],
   "B2": [
-   "pass",
-   "0-4 s: fan swings at the lens, thud 2.12, wrench 2.2-3.1, fan spins 3.22; camera moves 0.7, 1.4, 0.6, 3.6 m in the four seconds. (Who is seen doing it: see B4)"
+   "fail",
+   "New from this repair: the trash can, moved to (-8.62,-10.0), stands between lens and fan from about 0.6 to 2.1 s; the opening's subject and A's hand on the ring are covered"
   ],
   "B3": [
-   "fail",
-   "Repaired: the hiders, boss and trash can share one picture 11.0-12.6 s, and the child at z 8.5 stands on our side of the fence at z 7.6, box unhidden at 52.0-54.2. New: at 58.0-61.5 s the dial that must show the 55 percent is half hidden behind the car's rear wing"
+   "pass",
+   "Old fault gone: dial at (23.75,-4.3), centre 1.42 m, 46-85% of the width from 58.1 to 61.1 s, east of the wing; the car hides 0% of it (route_check run by me, box sizes match car.js), and the official's head at 32-45% does not cover it. Flag woman now at 90% on 'wins', 76-81% from 55.6, A and B at 25% and 43% at 62.1 s: whole"
   ],
   "B4": [
    "pass",
@@ -102,42 +102,21 @@
  },
  "faults": [
   {
-   "id": "B3",
-   "at": 58.14,
+   "id": "B2",
+   "at": 1.2,
    "weight": "serious",
-   "what": "The dial is half hidden behind the winner's rear wing, on the words it exists for. The car (x 20, nose west) stands between lens and dial, and its rear wing (car.js: end plates 1.00-1.275 m high, x 21.6-22.1) and fan cowl lie on the line to the dial (22.3, -5.6, centre 1.1 m). Ray test with a dial of 0.3-0.4 m radius: 47-62% hidden at 58.1-58.4 on '55', 27-35% at 58.7-59.6, 55-66% from 59.9 to 61.4; always the lower and left part, up to the dial's centre. route_check tests only that the centre is inside the picture, not what stands in front. Put the dial clear of the wing (to the east of the tail or on a stand with its centre at about 1.7 m, then check the framing), or on the lens's side of the car, and add a line-of-sight test."
-  },
-  {
-   "id": "T4",
-   "at": 65.13,
-   "weight": "small",
-   "what": "The answer 'every one lies under -39 dBFS' is not right for 4 of the 24 small trims; the ones at 'team' (65.1 s in vo.wav) and after 'its' (70.4 s) take out 0.03 and 0.065 s holding -25 dB of sound, probably the edge of a t and an s. Undo these two; the rest can stay."
-  },
-  {
-   "at": 72.6,
-   "weight": "small",
-   "what": "A, B and the chief 'take their places at 72.6 s' while the bay is in the picture: the storyboard says it comes into view at 73.2, but it is in view from about 70.9 (bay car at 71-80% of the width). The chief would pop up at 64%, beside the boss's face, small (head 4%), in the held last picture. Have them there at 70.0-70.6, when the bay is outside the picture."
-  },
-  {
-   "at": 55.48,
-   "weight": "small",
-   "what": "The flag woman is never in the picture: her head is at 145% of the width on 'wins' and 115% at the nearest (56.2 s), so neither the chequered flag nor her puzzled look is seen. Not in route_check's list. (Same in round 1, missed there.) Move her into the frame."
+   "what": "The moved trash can covers the giant fan in the opening. From 0.6 to 2.1 s the lens is at about (-9.0,-7.15) and the can at (-8.62,-10.0) is right between it and the fan. The plan gives no can size, but its lid has to fit a fan 1 m across: with a can 0.9 m wide and 0.95 m high my ray test hides 57% of the fan disc at 0.8 s, 79% at 1.2, 45% at 1.8 and 20% at the thud (2.12). Even a can only 0.6 x 0.8 m hides 34-38% at 1.0-1.2 s. A's body and his hand on the ring are behind it too. The old place hid 26% at most with the bigger can. route_check does not test this. Put the can beside or behind the ring, e.g. about (-9.4,-12.4): there it hides 0% of the fan in 0-3.5 s and 11.0-13.2 s and is whole or nearly whole in the picture at 11.0-13.1 (check A's body does not cover it, and the chief at (-9.7,-13.2) and the lens's distance). Write its size in the plan and add a line-of-sight test of fan and hands for 0-3.5 s."
   },
   {
    "at": 61.9,
    "weight": "small",
-   "what": "'A and B hug' is outside the picture: A at -37%, B at -5% of the width. Stand them nearer the chief or drop it."
+   "what": "The official 'lifts the green flag on win counts (61.9)', but he leaves the picture at about 61.6 and is at 132% of the width at 61.9. Raise it at 61.2-61.5 or drop it; the gold cup carries the words."
   },
   {
-   "at": 13.9,
+   "at": 68.1,
    "weight": "small",
-   "what": "The boss 'points past the lens at the lidded fan', but the fan is behind him to the left of the picture (he at -6.2,-10.4, fan at -8,-11.65). He should point back over his shoulder."
-  },
-  {
-   "at": 13.0,
-   "weight": "small",
-   "what": "The trash can slides half out at the left edge from 12.7 to 13.3 s (centre at 1-4% of the width), just before 'lid'. The word 'can' itself at 12.79 is on the edge."
+   "what": "The chief 'looks after it from the roadside, one hand half raised' on 'rolls', but she is out of the picture from 68.0 s (103%, then 153% at 68.4). Nobody sees the gesture. Do it at 67.5-67.9 or move her."
   }
  ],
- "summary": "All six serious faults of round 1 are gone, checked with my own projection and clearance numbers. One new serious fault in the repaired dial scene: the winner's rear wing hides about half of the dial on '55 percent'. Sound was judged only from levels and speech recognition data, not heard."
+ "summary": "The dial fault and all small faults of round 2 are repaired, checked with my own projection. The new place of the trash can hides much of the giant fan in the first two seconds, so the plan goes back once more. The voice was judged only by levels and speech recognition data, not heard."
 }

@@ -1,0 +1,122 @@
+{
+ "gate": "plan",
+ "round": 3,
+ "passed": false,
+ "time": "2026-12-30 02:02 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "107c1d0a9ffb1755c52b466038fb217c872235ed6a72b6718a62b36b8d8b3970",
+ "sources": "3db3ac3ad826550886b4ac1bc6016ac4cb0765fc16c3ea343dfffe43e64994a7",
+ "items": {
+  "T1": [
+   "pass",
+   "words.json against script.txt: all 255 words present and in order, last line to 'carpet' 72.54 s; the raw recogniser output (out/heard_*.json) also ends on 'his own carpet'"
+  ],
+  "T2": [
+   "pass",
+   "No difference between take and script; only the recogniser's spelling 'trashcan' and '%'"
+  ],
+  "T3": [
+   "pass",
+   "trim.py only cuts silences, it never resamples or stretches; no speed-up"
+  ],
+  "T4": [
+   "pass",
+   "Measured on take_original.wav: the cuts at 74.4 and 80.5 s are gone from tighten_cuts.json; the loudest remaining cut holds -37.5 dB. All 255 words recognised in the new vo.wav, longest silence 0.40 s"
+  ],
+  "T5": [
+   "pass",
+   "Last line 68.08-72.54 s: 21 words in 4.5 s, same pace as the rest, 0.2 s before it"
+  ],
+  "B1": [
+   "pass",
+   "Followed every arrow in the storyboard and map.js ROUTE: one curve, all travel over connected ground, no cut or fade; the longest ride is 40.3-40.9 along the straight"
+  ],
+  "B2": [
+   "fail",
+   "New from this repair: the trash can, moved to (-8.62,-10.0), stands between lens and fan from about 0.6 to 2.1 s; the opening's subject and A's hand on the ring are covered"
+  ],
+  "B3": [
+   "pass",
+   "Old fault gone: dial at (23.75,-4.3), centre 1.42 m, 46-85% of the width from 58.1 to 61.1 s, east of the wing; the car hides 0% of it (route_check run by me, box sizes match car.js), and the official's head at 32-45% does not cover it. Flag woman now at 90% on 'wins', 76-81% from 55.6, A and B at 25% and 43% at 62.1 s: whole"
+  ],
+  "B4": [
+   "pass",
+   "Projected by me: mechanic A at 16-22% and B at 76-84% of the width from 0 to 3.5 s, heads whole; the chief's nod at 17% at 5.56 s; A 11-14%, B 54-59%, boss 79-91% from 11.0 to 13.2 s. Two small gestures are still outside the picture (flag woman, the hug), listed under also"
+  ],
+  "B5": [
+   "pass",
+   "The mocker now has silver slicked hair, sideburns, no moustache, crimson jacket and amber sunglasses (cast table): no longer the Frozen fruit neighbour"
+  ],
+  "B6": [
+   "pass",
+   "Pit lane, garages, hut, tents, kiosk, parked cars, cottages, lupins and lake are all named in the plan and drawing"
+  ],
+  "B7": [
+   "pass",
+   "'Every effect to its end' covers fan air, smoke, torn grass, rug dust, oil, flame, box; each has a remainder"
+  ],
+  "B8": [
+   "pass",
+   "Three hero sounds named; free gaps measured on vo.wav: 0.35 s at 37.36, 0.35 s at 47.54, 0.40 s at 57.20"
+  ],
+  "B9": [
+   "pass",
+   "route_check: height turns 2.0 per 10 s (limit 3); scenes are held at 1.42 to 1.48"
+  ],
+  "B10": [
+   "pass",
+   "route_check.mjs run by me: 'no problems found'. My own test at 600 steps a second agrees: rival boss never nearer than 1.64 m (20.5 s), mechanics 2.04, child 1.86, clock post 1.16, last-shot boss 1.80 m; fence crossed at 1.29 m height, above its 1.1 m. Rug boss is at 15-20% of the width from 29.4 to 31.4 s, whole"
+  ],
+  "B11": [
+   "pass",
+   "Read line by line against the cue times: lid 66.5 on 'never', van 68.9 on 'rolls', vacuum 71.4 on 'vacuums'; the last ten seconds show their words"
+  ],
+  "B12": [
+   "pass",
+   "Hose removed: the dial stands on its own stand, the winner stands still from 57.4 s and enters the picture at about 57.75. Lid has a holder for every stretch; van, trailer, ramp and winch rope have rows; hot dog gone"
+  ],
+  "EN-T1": [
+   "pass",
+   "Measured on vo.wav: longest silences 0.40, 0.35, 0.35 (kept on purpose), all others 0.20 or less"
+  ],
+  "EN-B1": [
+   "pass",
+   "Season table: green grass with buttercups, lupins, daisies; light changes from morning to late afternoon; lake glint only, no water in the story"
+  ],
+  "EN-B2": [
+   "pass",
+   "Cast table and signs: no mascot, no channel character anywhere"
+  ],
+  "EN-B3": [
+   "pass",
+   "Comparison table present; pace.py run by me: travel 4.8, turning 17.8, 28.4 moves a minute (limit 28, Frozen fruit 37), nearly still 19%. Moves only just pass"
+  ],
+  "EN-B4": [
+   "pass",
+   "Season, light per beat and natural colours of asphalt, earth, birch, wood are named; no veil, orange rim turned down"
+  ],
+  "EN-B5": [
+   "pass",
+   "Moved to 3.40 s: A's head at 16%, B's at 84%, both whole, fan at 52%; the camera turns only 13 degrees a second there"
+  ]
+ },
+ "faults": [
+  {
+   "id": "B2",
+   "at": 1.2,
+   "weight": "serious",
+   "what": "The moved trash can covers the giant fan in the opening. From 0.6 to 2.1 s the lens is at about (-9.0,-7.15) and the can at (-8.62,-10.0) is right between it and the fan. The plan gives no can size, but its lid has to fit a fan 1 m across: with a can 0.9 m wide and 0.95 m high my ray test hides 57% of the fan disc at 0.8 s, 79% at 1.2, 45% at 1.8 and 20% at the thud (2.12). Even a can only 0.6 x 0.8 m hides 34-38% at 1.0-1.2 s. A's body and his hand on the ring are behind it too. The old place hid 26% at most with the bigger can. route_check does not test this. Put the can beside or behind the ring, e.g. about (-9.4,-12.4): there it hides 0% of the fan in 0-3.5 s and 11.0-13.2 s and is whole or nearly whole in the picture at 11.0-13.1 (check A's body does not cover it, and the chief at (-9.7,-13.2) and the lens's distance). Write its size in the plan and add a line-of-sight test of fan and hands for 0-3.5 s."
+  },
+  {
+   "at": 61.9,
+   "weight": "small",
+   "what": "The official 'lifts the green flag on win counts (61.9)', but he leaves the picture at about 61.6 and is at 132% of the width at 61.9. Raise it at 61.2-61.5 or drop it; the gold cup carries the words."
+  },
+  {
+   "at": 68.1,
+   "weight": "small",
+   "what": "The chief 'looks after it from the roadside, one hand half raised' on 'rolls', but she is out of the picture from 68.0 s (103%, then 153% at 68.4). Nobody sees the gesture. Do it at 67.5-67.9 or move her."
+  }
+ ],
+ "summary": "The dial fault and all small faults of round 2 are repaired, checked with my own projection. The new place of the trash can hides much of the giant fan in the first two seconds, so the plan goes back once more. The voice was judged only by levels and speech recognition data, not heard."
+}
