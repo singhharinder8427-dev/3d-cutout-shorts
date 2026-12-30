@@ -44,9 +44,14 @@
    "2026-12-30 07:11 UTC",
    "render",
    "picture gate open; one full render running"
+  ],
+  [
+   "2026-12-30 07:56 UTC",
+   "sound",
+   "film rendered; mix and film check"
   ]
  ],
- "stage": "render",
- "note": "picture gate open; one full render running",
- "time": "2026-12-30 07:11 UTC"
+ "stage": "sound",
+ "note": "film rendered; mix and film check",
+ "time": "2026-12-30 07:56 UTC"
 }
