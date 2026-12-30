@@ -1,0 +1,70 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-30 01:07 UTC",
+ "subject": "script.txt",
+ "subject_sha": "2d5a470a95b9230296a2b299c7554002379723096ce6cb4152e54b9840724470",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Script round 2. Fetched and read Holdsworth 1874 (well-smack pages and p. 231) and the VCH Harwich PDF myself: 1712 Harwich, auger holes in the bottom, three vessels by 1715, 96 in 1798 are in both or in Holdsworth plus the sources listed. The reordered lines 14-15 claim nothing new and the line numbers in sources.md now match."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 13 pass, 0 warn, 0 fail, 244 words, about 70 s."
+  ],
+  "S3": [
+   "pass",
+   "Line 7 is now 'the sea gushes in': still a picture; the storyboard must show it coming through the holes. Line 14, the window, now sits beside the water it explains. Every other line names a thing to draw."
+  ],
+  "S4": [
+   "pass",
+   "The fault is gone: line 13 'fresh seawater keeps washing in and out' leads straight into 14 'It's like opening a window ... stale air out, fresh air in'. Then 15 gives the real history and 16 goes to the market; no new loose joint."
+  ],
+  "S5": [
+   "pass",
+   "Searched all videos/*/script.txt for strainer, cork, nostril, seagull, window, slaps: only Cow magnets matches, already judged another joke in round 1. The repair added no joke."
+  ],
+  "S6": [
+   "pass",
+   "Nobody is named, both quotes (lines 3 and 6) belong to invented roles, nobody dies. Unchanged by the repair."
+  ],
+  "S7": [
+   "pass",
+   "Line 17 'the rival borrows the drill' runs into line 1 'A fisherman drills holes'. No subscribe line."
+  ],
+  "EN-S1": [
+   "pass",
+   "Line 15 marks the true part with 'really'; sources.md lists the roles, corks, quotes, race and slap as invented, for the description."
+  ],
+  "EN-S2": [
+   "pass",
+   "244 words, about 70 s by the tool, down from 247: 4 over the 225-240 aim, about the 69 s target and well under the accepted 76 s."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: 'not to sink it, but to bring his fish home alive', the proven shape, unchanged."
+  ],
+  "EN-S4": [
+   "pass",
+   "All beats still there after the move: mockery 3, calm hero 4, stakes 5, corks 6 and 17, both boats 10-13, 'It's like' 14, 'You see' with 1712 and 96 in 15, gag 17."
+  ],
+  "EN-S5": [
+   "pass",
+   "'Why Fishermen Drilled Holes in Their Own Boats': 8 plain words, starts with Why, answer not given away."
+  ]
+ },
+ "faults": [
+  {
+   "what": "Carried over from round 1, not a script repair: the cabin boy is never heard of after line 2; the storyboard should keep him in the pictures.",
+   "weight": "small"
+  },
+  {
+   "what": "Carried over from round 1: 'grew from three to 96' gives no time span. sources.md now notes the 86 years for the description, which is not written yet; check it there.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Check of the repairs after a round 1 that had passed with small points only: the window line now follows the water it explains, the script is 3 words shorter, and nothing next to the changes broke. Recorded as a full verdict because the tool allows --repair only after a film was sent back."
+}

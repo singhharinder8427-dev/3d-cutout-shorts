@@ -4,9 +4,14 @@
    "2026-12-30 01:04 UTC",
    "script",
    "facts found, script written"
+  ],
+  [
+   "2026-12-30 01:07 UTC",
+   "waiting_voice",
+   "script gate open, 244 words"
   ]
  ],
- "stage": "script",
- "note": "facts found, script written",
- "time": "2026-12-30 01:04 UTC"
+ "stage": "waiting_voice",
+ "note": "script gate open, 244 words",
+ "time": "2026-12-30 01:07 UTC"
 }

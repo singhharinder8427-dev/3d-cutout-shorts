@@ -19,10 +19,10 @@ Opened and read on 30 Dec 2026 unless marked. Real place and time: Harwich, Esse
 | Buyers paid more for fresh, live-landed cod (5: "only pays for fresh" is the cartoon buyer's rule) | S1 p. 151-152 ("These cod command the highest price"), S5 (dead cod sold "at a knock-down price"; "in such demand for the tables of gentlemen") |
 | Two watertight walls right across the ship, the flooded part in the middle (9) | S1 p. 140 ("Two strong water-tight bulkheads are built entirely across the vessel from keelson to deck, enclosing a large space in the centre"), S8 (buoyant fore and aft, the well amidships) |
 | The water in the well keeps a level: it stops (8) | S1 p. 140 (level of the water kept within limits by the well-deck); plain physics: it rises to the level of the sea outside |
-| Fresh sea water keeps moving through (13, 15) | S1 ("a constant supply and circulation of water from the sea"), S4 ("fresh water could flow through the well") |
+| Fresh sea water keeps moving through (13, 14) | S1 ("a constant supply and circulation of water from the sea"), S4 ("fresh water could flow through the well") |
 | Cod easily live three days in it (11, 13) | S1 ("they will live a long time without deterioration"), S5 ("almost indefinitely"; one was found swimming months later) |
-| 1712, Harwich (14) | S1 pp. 139, 231, S2 (c. 1712), S3, S6 |
-| From three to 96 (14) | S1 p. 231 (three built 1712-15; 96 smacks in 1798), S2 (three smacks c. 1712; fishing vessels peaked at 96 in 1798) |
+| 1712, Harwich (15) | S1 pp. 139, 231, S2 (c. 1712), S3, S6 |
+| From three to 96 (15) | S1 p. 231 (three built 1712-15; 96 smacks in 1798), S2 (three smacks c. 1712; fishing vessels peaked at 96 in 1798) |
 
 ## Invented staging (say so in the description)
 The fisherman, the cabin boy, the rival, the buyer, the corks, every quoted line, the launch-day crowd, the race, the three windless days, the slap, the rival borrowing the drill.
@@ -34,4 +34,5 @@ The fisherman, the cabin boy, the rival, the buyer, the corks, every quoted line
 - The cod were killed at or near port before sale; a live one slapping the buyer is the cartoon.
 - A real mocker existed: a Barking fisherman told Defoe in 1722 that the new "fish-pool" sloops could do nothing his own smack could not (S7, S3). For the description, not quoted in the film.
 - Not used, only one weak source: "about 300 holes".
+- The growth took 86 years (1712 to 1798): say so in the description.
 - Harwich is said "HARR-itch".
