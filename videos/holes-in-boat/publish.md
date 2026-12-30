@@ -17,4 +17,4 @@ Voice: AI generated. Animation: three.js, code-built world. Music and all sound 
 
 **Pinned comment:** Two corks, free to a good nose. Who needs them most? 👃
 
-**Thumbnail:** thumbnail.png, the film at 33.0 s (the boat cut open: the sea stands in her middle, the boy and the fisherman stay dry).
+**Thumbnail:** thumbnail.png, the film's moment at 0.90 s (he grins and drills a hole in his own boat; the boy cannot believe it), drawn again without the caption and with the lens lower and further left than in the film, so the sky cools it. The exact same view is not in the film: upload the picture as a file. Lens: thumbnail_lens.txt.
