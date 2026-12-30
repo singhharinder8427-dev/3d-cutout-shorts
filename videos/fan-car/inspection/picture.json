@@ -1,0 +1,195 @@
+{
+ "gate": "picture",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-30 06:15 UTC",
+ "subject": "scene.js",
+ "subject_sha": "1a336238ca949e60095960bb398bb0ddc7d574d68c9d56b95ea8a18cc4d03bd1",
+ "sources": "4c6a6853db24329fd2b64e9b025df19a291397cc93379f2fc6c99c7b9e2c4e01",
+ "items": {
+  "P1": [
+   "pass",
+   "one-go report for this scene: all 18 beats pass the numbers, camera rows all PASS; beat 13 (47.7-51.4 s) looked at in 16 stills, nothing broken in the picture"
+  ],
+  "P2": [
+   "pass",
+   "measured: height turns 1.6 and tilt 2.6 per 10 s, tremble 0.60 deg, hardest jolt 132 m/s2 at 40.7 s; stop-and-go 5.4 against a limit of 5.5, so just inside. Stills in a row at 32.8-33.4, 40.45-41.0 and 73.0-73.5 s move evenly. Judged on stills and numbers, no film exists yet"
+  ],
+  "P3": [
+   "pass",
+   "faces sharp at 19.6 s (chief), 32.7 s (boss), 47.1 s (driver), 54.0 s (child); no focus hunting in the rows at 32.8-33.4 and 73.0-73.5 s"
+  ],
+  "P4": [
+   "fail",
+   "wrench: at 2.23 s it hangs at the lower left of the fan ring beside Mechanic A's shin, at 2.27 s it lies across the upper left of the ring under his other hand; about 0.6 m in one frame. The bridge clock also flips from +34 to a dim 00:00 in one frame between 69.90 and 70.00 s. All 17 joins looked at: clean"
+  ],
+  "P5": [
+   "pass",
+   "light row of the report is clean; joins at 7.6, 20.2, 45.3, 54.9 and 68.0 s have the same light before and after; shade on the bend at 42-46 s is soft"
+  ],
+  "P6": [
+   "pass",
+   "boss walks in 11.1-11.7 s with alternating planted feet; both mechanics stride behind the car at 64.70-65.05 s with feet on the ground; frog hop at 10.5 s lands"
+  ],
+  "P7": [
+   "pass",
+   "64.70-65.05 s: mechanics follow the car to the left with boots pointing left; the car and van leave tail towards us at 68.3-70.8 s; nobody walks backwards (the boss only staggers back from the rug at 38.2-39.5 s)"
+  ],
+  "P8": [
+   "pass",
+   "brown cow at 44.5-44.97 s: real head, ears, bell, four separate legs, standing; black and white cow grazes behind; frog at 9.6-10.5 s has proper legs and squats at 10.3 s. No animal walks"
+  ],
+  "P9": [
+   "fail",
+   "29.6-30.6 s: the boss stands upright and his arms stretch like two long rods down to the rug, about twice to three times the length they have at 30.9 s. Also 64.75-65.05 s: Mechanic A walks behind the car with no arm or hand visible"
+  ],
+  "P10": [
+   "fail",
+   "from 29.9 s the roll runs away from his hands: at 30.2 and 30.5 s the hands hang still over the rug, up to 1 m behind the roll, while it keeps unrolling. Stamp (22.6 and 23.0 s) and green flag (28.0 s) do have the hand on the pole as pivot"
+  ],
+  "P11": [
+   "pass",
+   "only drivers sit: inside the cockpit at 46.2-47.4 s and 62.3 s, hands at the wheel, not standing through the seat"
+  ],
+  "P12": [
+   "na",
+   "nobody lies, falls or faints in the finished picture; the turned mechanics at 64.8 s keep their shape"
+  ],
+  "P13": [
+   "fail",
+   "lap-board man, 33.4-33.9 s: the board covers his mouth and chin. Others are whole and readable: chief dry then wink at 20.1 s, boss gleeful at 32.4 s, driver shocked 46.2, grim 46.6, grinning 47.1 s, child amazed 54.2 s"
+  ],
+  "P14": [
+   "pass",
+   "shadows start at the feet and fall to the right and back at 14.96, 32.7 and 54.0 s; shade is blue-grey and soft, not black"
+  ],
+  "P15": [
+   "pass",
+   "rug dust: contact 38.4 s, cloud 39.5-40.1 s, thinning with a grey boss 40.3-40.45 s, still grey at 71.4 s; oil ribbon 42.8 s, pool 45.2 s, still there 50.6 s; juice box flat from 54.25 s"
+  ],
+  "P16": [
+   "pass",
+   "closest passages looked at frame by frame: end of the pit wall 32.97-33.17, 40.57-40.75 and 73.1-73.5 s, over the fence 54.4-54.65 s, past the fan car 37.3-37.65 s; the lens goes round or over, never through"
+  ],
+  "P17": [
+   "pass",
+   "THE RULE, NO, OK, PROTEST, LAP 38 OF 70, COOLING 55%, +34, JUICE, GARAGE 7, OFFICIALS all spelled right and inside their edges; lap board readable 33.4-33.9 s, +34 from 56.6 to 56.9 s and again 69-69.9 s"
+  ],
+  "P18": [
+   "pass",
+   "the second car in the bay at 71-73 s is explained in the plan and sits far behind the boss; no empty clothes; parked cars and tents fit 1978"
+  ],
+  "P19": [
+   "pass",
+   "fastest turn 293 deg/s at 57.1 s, below 375; stills 56.85-57.4 s follow the winning car round"
+  ],
+  "P20": [
+   "pass",
+   "NO is stamped at 22.8 s on banned, OK at 25.1 s on something, the box collapses at 54.15-54.25 s on squeezed, +34 stands at 56.6 s on seconds, the dust comes at 39.3 s after gets"
+  ],
+  "P21": [
+   "pass",
+   "the grey pit wall takes the lower half at 33.07-33.2 and 40.66-40.8 s but garages and flags stay above it; the dust at 40.11 s leaves boots, roof and flags visible"
+  ],
+  "P22": [
+   "pass",
+   "cracked asphalt, bolts on the ring, shelves with cans, lupins, buttercups, birches with bark, rainbow oil at 45.15 s, suspension arms at 46.6 s"
+  ],
+  "P23": [
+   "pass",
+   "boss speaks at 13.7-15.5 s and 31.8-32.7 s, chief at 19.6-20.0 s with changing mouth shapes; nobody beside them speaks the words. His mouth closes at 32.80 s while next is ending, hardly visible"
+  ],
+  "P24": [
+   "fail",
+   "not listed as changed: the boss should kneel at the rug (29.0-30.5 s) and he stands; in beat 17 the five should tear their papers, stamp and faint, but at 63.0-64.4 s they stand in the same place with whole papers and the same poses as at 26.0-27.0 s"
+  ],
+  "P25": [
+   "pass",
+   "carpet ends at about 72.7 s, the boss is held until 73.03 s, then past him to the hoist; 74.07 s matches 0.00 s in people, fan, frog and clouds"
+  ],
+  "P26": [
+   "pass",
+   "flags carry stripes, checks and a plain white oval on red; no cross on white, no sponsor, no real team colours; caps and shirts have stars, hearts and numbers"
+  ],
+  "EN-P1": [
+   "pass",
+   "lock.mjs says LOCKED; chief has collar, pens, round patch, belt; A suspenders, star, pocket flap; B heart, hanky, square patch; boss medallion, hanky, patch, belt; hair colours all differ"
+  ],
+  "EN-P2": [
+   "pass",
+   "angry faces at 26.4, 36.4-37.3, 58.6 and 71.8 s have dark ordinary eyes, no red glow"
+  ],
+  "EN-P4": [
+   "pass",
+   "pace.py run again: 5.2 m/s, 19.4 deg/s, 32.4 clear moves a minute, 20.4% nearly still; the only slow stretch is 11.2-13.1 s, where the lid is carried and the boss walks in"
+  ],
+  "EN-P5": [
+   "pass",
+   "cool.py on the stills: +5.3, inside -6 to +6 but near the warm edge. By eye at 7.6, 26.4, 44.5, 54.0 and 68.3 s: early summer, brown earth, grey asphalt, red-brown wood, white stays white"
+  ],
+  "EN-P3": [
+   "pass",
+   "every camera number is inside the film's calm.json (jolt 420, tremble 1.0, stops 5.5, turn 375); stops at 5.4 is the tightest"
+  ]
+ },
+ "faults": [
+  {
+   "id": "P9",
+   "at": 29.6,
+   "what": "29.6-30.6 s, the running gag's main action: the rival boss stands upright and his arms stretch into two long rods down to the rug, two to three times their normal length. Bring him down to the rug (kneel or bend, as the storyboard says) or let him walk along with the roll, arms at normal length.",
+   "weight": "serious"
+  },
+  {
+   "id": "P4",
+   "at": 2.27,
+   "what": "In the hook, on 'bolts': the wrench jumps in one frame (2.23 to 2.27 s) from the lower left of the ring to its upper left, into the other hand position. scene.js places it at the ring until W(5)+0.12 and at the bolt after that, with nothing in between. Glide it there with the hand on it.",
+   "weight": "serious"
+  },
+  {
+   "id": "P10",
+   "at": 30.2,
+   "what": "The rug roll keeps unrolling up to a metre ahead of the boss's still hands (29.9-30.6 s). Repair together with P9.",
+   "weight": "small"
+  },
+  {
+   "id": "P4",
+   "at": 70.0,
+   "what": "The bridge clock, in the upper middle of the picture, flips from +34 to a dim 00:00 in one frame between 69.90 and 70.00 s. Reset it after it leaves the picture (about 70.9 s).",
+   "weight": "small"
+  },
+  {
+   "id": "P9",
+   "at": 64.8,
+   "what": "Mechanic A 'pushes' the car at 64.75-65.05 s with no arm or hand visible: he only walks behind it.",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 33.6,
+   "what": "The lap board covers the mouth and chin of the man who holds it, 33.4-33.9 s.",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 63.5,
+   "what": "The furious five repeat beat 6: same row, same poses, whole papers. The promised torn papers, stamping foot and fainting are missing and the change is not listed.",
+   "weight": "small"
+  },
+  {
+   "at": 62.3,
+   "what": "Mechanic B sobs with streams of tears while the team wins and the cup goes up (62.15-62.7 s); without the promised hug it reads as grief.",
+   "weight": "small"
+  },
+  {
+   "at": 0.5,
+   "what": "0.0-1.7 s: Mechanic A's upper arms lie across his throat like a scarf while he holds the ring.",
+   "weight": "small"
+  },
+  {
+   "at": 50.5,
+   "what": "A hard white disc on the oil under the car at 49.99-50.6 s (sun reflection) looks like a hole or a lamp.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Lively, clean and well detailed, with sharp faces, right signs and good joins, but the boss's rod-like arms at the rug and the wrench that jumps in the first three seconds must be repaired. Judged from the 171 one-go stills re-sorted by the time in their file names plus 259 of my own, because the official sheets carry wrong times: sheets.py pairs times with alphabetically sorted files and onego.mjs now restarts the numbering every 80 pictures. No film and no sound were judged."
+}

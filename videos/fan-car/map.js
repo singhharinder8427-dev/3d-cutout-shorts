@@ -7,7 +7,7 @@ import { curve } from './curve.js';
 export const HEAD = 1.36, R = 20, X0 = -26, X1 = 40, HALF = 5, STR = X1 - X0, ARC = Math.PI * R, LAP = 2 * STR + 2 * ARC, LINE = -4;
 export const BAY = [-8, -14], FANZ = -11.65, FANY = 0.66, CHIEF0 = [-9.7, -13.2], CHIEF = [-10.2, -10.6], MEC1 = [-8.86, -11.2], MEC2 = [-7.12, -11.25], MEC2G = [-6.95, -14.7], BOSS1 = [-6.2, -10.4], CAN = [-9.52, -11.5], WALLX = -4.0, FROG = [-6.55, -10.75];
 export const HUT = [13, -15.4], RBOARD = [13.7, -13.1], OFF1 = [12.2, -12.7], RIV1 = [[15.35, -12.9], [15.95, -12.1], [16.55, -12.95], [17.15, -12.1], [17.75, -12.9]];
-export const RUG = [2.65, -6.95], BOSS2 = [1.05, -7.05], EXIT = [6.4, -7.3], LAPMAN = [-5.6, -6.05], FLAGMAN = [-6.3, -6.0];
+export const RUG = [2.65, -6.95], BOSS2 = [1.20, -7.05], EXIT = [6.4, -7.3], LAPMAN = [-5.6, -6.05], FLAGMAN = [-6.3, -6.0];
 export const PARK = [20, -3.5], OFF2 = [22.9, -5.2], DIAL = [23.75, -4.3], DIALY = 1.42, CHIEF2 = [21.0, -5.45], MEC1B = [19.25, -5.9], MEC2B = [19.9, -6.0], TRAIL = [12.2, -3.5], CHIEF3 = [14.98, -4.7], KID = [-19, 8.5], FENCE = 7.6, CLOCK = [-4, -2.2], POST = [-4, -7.2], COW1 = [-51.1, -9.75], COW2 = [-52.6, -12.3];
 export const RIV2 = [[24.9, -6.9], [25.5, -6.1], [26.1, -6.95], [26.7, -6.1], [27.3, -6.9]];
 /** A point s metres along the lap (0 = the west end of the straight), lat metres towards the infield. Returns x, z and the way it points (0 = east, + = towards north). */
