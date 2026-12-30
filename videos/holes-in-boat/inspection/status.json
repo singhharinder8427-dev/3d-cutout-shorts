@@ -9,9 +9,19 @@
    "2026-12-30 01:07 UTC",
    "waiting_voice",
    "script gate open, 244 words"
+  ],
+  [
+   "2026-12-30 01:36 UTC",
+   "voice",
+   "take received"
+  ],
+  [
+   "2026-12-30 01:46 UTC",
+   "storyboard",
+   "route tested in numbers, storyboard v1"
   ]
  ],
- "stage": "waiting_voice",
- "note": "script gate open, 244 words",
- "time": "2026-12-30 01:07 UTC"
+ "stage": "storyboard",
+ "note": "route tested in numbers, storyboard v1",
+ "time": "2026-12-30 01:46 UTC"
 }

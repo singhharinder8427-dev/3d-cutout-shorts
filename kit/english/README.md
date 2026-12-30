@@ -34,20 +34,23 @@ Hats, beards, glasses and things to hold: `wear.js`. Whole people to read: `samp
 
 ## Using them in a film
 ```js
-import { Figure } from '/kit/english/figure.js';
+import { Figure, SEAT_H } from '/kit/english/figure.js';
 import { HAIR } from '/kit/english/palette.js';
-const boss = w.addCard(new Figure({ id: 'my-boss', ... }));   // a Figure is a kit Card with a new drawing
-boss.redraw({ expr: 'laugh', turn: 0.6 });                     // change face, turn or step with redraw(), NOT with card.set()
+const boss = w.addCard(new Figure({ id: 'my-boss', ... }, { pose: 'hips', expr: 'smug' }));
+boss.set('point', 'shout', { turn: 0.6, flush: 0.5 });   // exactly as on a kit card
 ```
+A `Figure` is a kit `Card`: **every kit pose and expression works** (`set`, `swaps`, `hold`, lip sync by swapping faces, tears, flush), so scene code written for cards needs no change.
+- **From behind:** expression `back`. **Sitting, facing the lens:** `marks.legs: 'seat'`; the boots stay on the floor, the seat's top is `SEAT_H` (0.41 m) above it; put a real chair there, its back behind the person (Standing Order 26). **Running:** poses `run` and `runL` in turn, or better:
+- **Walking:** `walker()` in `walk.js`; its `at(T)` gives `turn` and `gait` for `redraw({ turn, gait, expr })`. Planted boots do not slide. Example: `videos/character-lab/stage.js`. The next `set()` ends the walk.
 - Every person needs an `id` of their own: drawings are remembered by `id`, so two people with one `id` look the same.
-- Walking: `walker()` in `walk.js`; its `at(T)` gives `turn` and `gait` for `redraw`. Planted boots do not slide. Example: `videos/character-lab/stage.js`.
+- **Speed:** a new drawing takes about 0.35 s in the cloud, one already drawn nothing. So change face and pose on words, not on every frame, and give people who stay far away `res: 1` (four times faster and lighter).
+- A drawing depends only on its settings, never on the frame before: always `set` or `redraw` from film time.
+- `node kit/english/lock.mjs poses out.jpg` shows back views, sitting, running and a dozen kit poses.
 - `videos/character-lab/` is the test bench: it puts a person into a finished film's world for a still.
 
-## Not built yet (build when a film needs it, here, for everyone)
-- People seen from behind, sitting, running, lying down (Standing Orders 16, 20, 26 still apply).
-- More arm poses: point, push, pull, carry, drill, slap, clutch the head. There are `down, hip, wave, hold, up, out, pocket`.
-- `card.set(pose, expr)` and lip sync by the kit's way do not reach the new drawing; both go through `redraw`.
-- Speed: one redraw takes a good part of a second in the cloud. Remember finished drawings by face, turn and pose, and redraw only when one of them changes. Settle this before a whole film is built.
+## Not built yet (build when a film needs it, tell the parent chat)
+- A person truly from the side, lying down or falling with real depth (Standing Order 20).
+- Sweat drops and dizzy marks that sit outside the head. Costume parts of the kit's own cards (`hat: 'police'` and so on) do not exist here: hats are drawings in `wear.js`.
 
 ## The lock
 `node kit/english/lock.mjs` (about 10 s) draws ten sample people and compares them with the approved drawing `lock.png`. Run it after any edit in this folder or in `kit/card.js`, and before a push to `main`.
