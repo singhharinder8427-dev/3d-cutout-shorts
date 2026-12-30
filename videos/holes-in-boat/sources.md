@@ -15,7 +15,7 @@ Opened and read on 30 Dec 2026 unless marked. Real place and time: Harwich, Esse
 |---|---|
 | Holes bored in the bottom of the boat, on purpose, with an auger (1, 4) | S1 p. 140 ("large auger holes bored in the bottom of the vessel"), S4 ("Holes were drilled into the hull"), S8 |
 | ... to bring the fish home alive (1, 13) | S1, S3 ("designed to bring the fish into port alive"), S4 |
-| The good cod grounds were days away (5) | S2 (Dogger Bank), S5 (fourteen-day Dogger voyages, about 60 miles off) |
+| The good cod grounds were days from market (5) | S2 (Dogger Bank), S5 (fourteen-day Dogger voyages, about 60 miles off) |
 | Buyers paid more for fresh, live-landed cod (5: "only pays for fresh" is the cartoon buyer's rule) | S1 p. 151-152 ("These cod command the highest price"), S5 (dead cod sold "at a knock-down price"; "in such demand for the tables of gentlemen") |
 | Two watertight walls right across the ship, the flooded part in the middle (9) | S1 p. 140 ("Two strong water-tight bulkheads are built entirely across the vessel from keelson to deck, enclosing a large space in the centre"), S8 (buoyant fore and aft, the well amidships) |
 | The water in the well keeps a level: it stops (8) | S1 p. 140 (level of the water kept within limits by the well-deck); plain physics: it rises to the level of the sea outside |
