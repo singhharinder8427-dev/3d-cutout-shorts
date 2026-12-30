@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 1,
- "passed": false,
- "time": "2026-12-30 06:22 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-30 07:06 UTC",
  "subject": "scene.js",
- "subject_sha": "c6f247409c5e3570f6b92b1424e15906de0f4bc0df16b8f45e2ec1c15943822c",
- "sources": "a54294753cd4a03e1c870e84352967083bd7949fdd0c40dc2da6cee7a7d8907c",
+ "subject_sha": "d7989e6bde918e58efcc8ff84521bbc0d25eba2df38fad41e970fdd641b7955b",
+ "sources": "f503383eb29962a32f0b3e3f81b3cc57425cbf5f2fa9dbcc0eee859402124fef",
  "items": {
   "P1": [
    "pass",
@@ -20,16 +20,16 @@
    "Faces sharp in full-size stills at 2.6, 11.3, 28.1, 47.9 and 74.4 s; no focus jump in the rows I drew. Stills have no motion blur, so smear is for the final gate."
   ],
   "P4": [
-   "fail",
-   "9.80 to 9.83 s: a large pale dry-looking patch of quay under the draining wave turns dark in one frame; edge is hard from 9.6 s."
+   "pass",
+   "9.57, 9.60, 9.63, 9.67, 9.70, 9.73, 9.77, 9.80 s: the stones are already dark under the wave and the sheet of water thins out over several frames; no patch changes in one frame."
   ],
   "P5": [
-   "fail",
-   "Same place, 9.53-9.83 s: bright patch with a hard edge on the wet quay, gone in one frame. Elsewhere light glides (57.8-59.3 dusk to night, 65.5-66.1 sunrise)."
+   "pass",
+   "Same frames, 9.57-9.87 s: the bright patch with the hard edge is gone; the wet quay keeps one tone to 10.6 s."
   ],
   "P6": [
    "fail",
-   "70.17-70.47 s the rival rises from behind the rail to full height with still legs, like a lift; the explorer the same way 70.73-70.97 s. Porters at 14.9-15.5 s and the walk down 70.8-71.9 s are real steps."
+   "Rival repaired: legs step up to the plank at 70.3-70.5 s. The explorer still rises evenly from behind the rail, 70.72-71.05 s, about half his height in 0.3 s with no step visible, one boot on the rail at 71.15 s."
   ],
   "P7": [
    "pass",
@@ -40,12 +40,12 @@
    "There are no animals in this film."
   ],
   "P9": [
-   "fail",
-   "52.4-55.9 s, close-up: the cook has four hands, two big fists on the soap with no arms and his own two arms and hands below (at 52.8 s one of them waves beside him)."
+   "pass",
+   "52.5-55.8 s full size: two sleeves from the shoulders, each ending in a black fist on the soap; nobody waves, and the fists stay until it flies at 55.7 s. It reads as two hands; leftovers are listed under also."
   ],
   "P10": [
-   "fail",
-   "10.03-10.45 s: the empty boots move over the timber after the water has gone, with nothing pushing them. Mallet, crane net, spoon and soap all have a cause."
+   "pass",
+   "9.57-9.87 s: the boots travel with the sheet of water and are tossed over the edge as it drains; their last hop is about 0.1 s after the water, not noticeable."
   ],
   "P11": [
    "pass",
@@ -57,7 +57,7 @@
   ],
   "P13": [
    "fail",
-   "57.0-58.7 s a rigging line runs straight down the explorer's face; 65.5 s the caption lies on the explorer and doctor. Other faces read: grim shipwright 0 s, shocked rival 9.6 s, dread 29.1 s, terror 43.7 s, bliss 74.4 s."
+   "57.2-58.7 s: no line on the explorer's face any more. 65.5 s: 'her lamps.' still covers the doctor's whole upper face and touches the explorer's; left on purpose by the maker, about 0.2 s, small figures."
   ],
   "P14": [
    "pass",
@@ -68,12 +68,12 @@
    "Wave: rises 8.5, falls 8.9, runs off 9.5 s, wet stones after; lift 50.7-52 s spray then drips; drop 68.3 s spray and rocking floes. The run-off fault is under P4."
   ],
   "P16": [
-   "fail",
-   "10.10-10.43 s: both boots sink through the solid quay timber. The lens itself passes close to sails at 39.6 and 41.4-41.6 s but goes through nothing."
+   "pass",
+   "9.80-10.13 s: the boots go over the timber and drop on the water side, they no longer sink through it; both float at 12.3 s."
   ],
   "P17": [
-   "fail",
-   "28.1 s: DESTRUCTION is set smaller than the rest and its closing quote mark is under the sailor's hand. 1893 board (59.4-60.4 s), YEAR crates and map names are spelled right and readable."
+   "pass",
+   "27.9-28.3 s: ILLOGICAL SCHEME OF SELF-DESTRUCTION in one size, closing quote mark free, hands below the text."
   ],
   "P18": [
    "pass",
@@ -84,8 +84,8 @@
    "Fastest turn measured 308 deg/s at 35.0 s; pushes at 13.6-14.4 and 73.1-73.8 s last longer than 0.3 s."
   ],
   "P20": [
-   "fail",
-   "0-52 s: FRAM stands in big white letters on the hull from the first frame, but the story keeps the real name for 61.3 s."
+   "pass",
+   "No name on the hull at 0, 2.6, 4, 11.6, 30.3, 51 or 58.4 s; FRAM first seen about 61.1 s as the voice says Norway's Fram; the next hull at 75-76 s has none."
   ],
   "P21": [
    "pass",
@@ -124,8 +124,8 @@
    "pace.py passes: 5.3 m/s, 24.1 deg/s, 28.4 moves a minute, just over the 28 limit. Slow at 18.2-20.8 s (chart is read) and 23.1-25.2 s (coconut crosses the pole)."
   ],
   "EN-P5": [
-   "fail",
-   "cool.py fails: +9.6 on out/stills, +7.1 on 212 evenly spaced frames (limit +6); warmest 0-30 s at about +16. By eye: green summer, brown wood, white whites, no veil in the harbour; peach cast on the ice at 45-57 s."
+   "pass",
+   "cool.py on 105 evenly spaced frames: +2.9 (limit 6); on the maker's own stills +5.6. By eye brown wood, green grass, white faces, no veil; sunny deck still warmest (+22 at 16.7 and 26.7 s) but natural."
   ],
   "EN-P3": [
    "pass",
@@ -134,100 +134,37 @@
  },
  "faults": [
   {
-   "id": "P9",
-   "at": 52.4,
-   "what": "52.4-55.9 s, the close-up of the soap simile: the cook has four hands. Two big black fists without arms hold the soap while his drawn arms end in two more hands below; at 52.8 s one waves beside him, at 55.77 s all four are bare. Hide the drawn hands, or let the drawn arms reach the soap.",
-   "weight": "serious"
-  },
-  {
-   "id": "P4",
-   "at": 9.53,
-   "what": "9.53-9.83 s, rival soaked: under the draining wave the quay looks pale and dry with a hard edge, then the whole patch turns dark in ONE frame (9.80 to 9.83). In the first ten seconds, middle of the picture. The wet stones must already be dark under the water.",
-   "weight": "serious"
-  },
-  {
-   "id": "EN-P5",
-   "at": 0,
-   "what": "Measured too orange: +7.1 over 212 evenly spaced frames, +9.6 on the check's own stills; limit +6. The stills left in out before this check passed at -5.9 only because 7 of the 28 were polar night at 59.6-60.3 s. The film check would fail after the full render. 0-17 s +15.9, 17-30 s +15.8 (sunny deck), 39.5-58 s +7.3 (peach sky and ice), 69-76 s +11.7. Take a little yellow from the light on the deck and ice; keep wood brown and grass green.",
-   "weight": "serious"
-  },
-  {
-   "id": "P5",
-   "at": 9.53,
-   "what": "Same patch as P4.",
-   "weight": "small"
-  },
-  {
-   "id": "P10",
-   "at": 10.03,
-   "what": "The boots slide off with no water under them; the quay has drained by 9.8 s.",
-   "weight": "small"
-  },
-  {
-   "id": "P16",
-   "at": 10.1,
-   "what": "10.10-10.43 s: the boots sink through the solid quay timber instead of going over it.",
-   "weight": "small"
-  },
-  {
    "id": "P6",
-   "at": 70.17,
-   "what": "The rival (70.17-70.47 s) and the explorer (70.73-70.97 s) rise onto the plank like a lift, legs still. One or two steps up would do.",
+   "at": 70.72,
+   "what": "The explorer rises from behind the rail like a lift, 70.72-71.05 s. He is behind the rival, who draws the eye.",
    "weight": "small"
   },
   {
    "id": "P13",
-   "at": 57.0,
-   "what": "57.0-58.7 s: a rigging line runs down the middle of the explorer's face. Also 65.5 s: caption over the faces of explorer and doctor.",
+   "at": 65.5,
+   "what": "Caption 'her lamps.' over the doctor's face for about 0.2 s.",
    "weight": "small"
   },
   {
-   "id": "P17",
-   "at": 28.1,
-   "what": "Quote page: DESTRUCTION is smaller than the other words and the closing quote mark is under the sailor's thumb.",
+   "at": 73.5,
+   "what": "New tongue: a pink oval with a dark rim lying on the beard below a closed smile, joined to no mouth (73.3-74.7 s). Reads as licking at phone size, close up as a sticker on the spoon. Moving it up to the mouth line would do.",
    "weight": "small"
   },
   {
-   "id": "P20",
-   "at": 0,
-   "what": "FRAM is on the hull from frame 0, big at 4, 11 and 30 s; the voice reveals the real ship only at 61.3 s. Letting the name appear from the polar night on would keep the reveal.",
+   "at": 54.3,
+   "what": "54.1-55.8 s: beside each fist the end of the drawn arm shows as a second dark lump, and at 52.4-52.8 s a small dark bit sits on top of the soap; the sleeves also spring from in front of him to his sides at 54.10-54.13 s.",
    "weight": "small"
   },
   {
-   "at": 73.8,
-   "what": "Last joke: the spoon goes up and down in front of his beard with the mouth closed, and at 73.8 and 74.4 s it is below the mouth. No tongue, so 'licking' is only half seen.",
+   "at": 58.32,
+   "what": "58.3-58.55 s: the spoon he has just been given crosses the rival's eye and nose, with a bubble over his mouth.",
    "weight": "small"
   },
   {
-   "at": 74.4,
-   "what": "His left boot (right in the picture) is cut by the end of the gangway and stands higher than the other.",
-   "weight": "small"
-  },
-  {
-   "at": 56.67,
-   "what": "The rival turns from front to back in one frame, and the soap in his mouth is gone with it.",
-   "weight": "small"
-  },
-  {
-   "at": 5.4,
-   "what": "5.2-5.8 s: the explorer's hand in the coconut is a black ball with no visible arm; it reads as a ball in the bowl.",
-   "weight": "small"
-  },
-  {
-   "at": 34.7,
-   "what": "The rival leaves the picture while his line 'For your bowl!' is still sounding (34.72 s).",
-   "weight": "small"
-  },
-  {
-   "at": 26.0,
-   "what": "26-29.8 s: the slope behind the three readers is plain blurred green, the poorest background of the summer part.",
-   "weight": "small"
-  },
-  {
-   "at": 43.3,
-   "what": "Just before the leap the rival's face is behind the broken rail.",
+   "at": 74.37,
+   "what": "One still of the maker's check (f045, sheet repaired_03) has a solid black block, 46x80 px at half size, at the right edge. Drawn again at 74.37 s and the frames around it: gone, and none in 229 other stills. A one-off slip of the software renderer, not the scene; search every frame of the finished film for black blocks and draw such frames again.",
    "weight": "small"
   }
  ],
- "summary": "Rich, clear and funny, with a smooth camera and a story that reads without sound; sent back for a cook with four hands, a wet patch that pops at 9.83 s, and a colour balance that would fail the film check. Judged from stills and numbers only: sound and motion blur were not judged."
+ "summary": "Repair check: the three serious faults are gone (cook's four hands, wet patch popping at 9.83 s, orange balance now +2.9), and the repairs broke nothing serious. Two small faults remain, plus a loose-looking tongue and a one-off black block in one still that the film check must look for; judged from stills and numbers, no sound or motion blur."
 }
