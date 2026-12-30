@@ -34,3 +34,8 @@ Small, left as they are: the bucket lift is pose to pose (three held poses, alwa
 P3, P4, P5, P8 (1.5, 6.2, 9.6, 11.2, 15.0, 25.9, 30.5, 36.0 to 36.5, 46.8, 62.3, 65.6 to 65.9, 69.2, 75.4): each is the lens moving fast, opened frame by frame in `04_look_here_*`; nothing appears or vanishes by itself. 15.0 is the pass by the chief's face on purpose. The soft seconds are fog the story flies through (36.2, 65.7).
 P7 (74.0, 74.5): the chief shouts and shakes; the picture around him is steady. S4 (54.4, 0.62 s): the first bomber roars past; the gap is the hero sound's place.
 Speech recognition hears the same words in the full mix as in the voice alone. The second file, `runway-fire_effects_only.mp4`, has the same picture without music.
+
+## Final gate, round 1 (2 serious, 6 small): repaired together
+Serious: (6.3 to 6.9, and its milder twin at 57.3) a flame close to the lens is now drawn as one: a narrow foot on its burner and long licking tongues, no flat top, side or foot. (42.5 to 43.4) the chief now holds his white, blue-dotted hanky to his mouth, with the forearm in front of his whiskers; in between he waves the smoke away with it.
+Small: the thumbnail is second 56.3 (passes `cool.py`, one big bomber, both walls of fire, drawn at double size); the pose after the throw has an in-between (11.6); the burner behind the chalkboard woman no longer glows. Left on purpose: the pass by the chief's face at 15.0, the caption for 0.1 s at 36.45.
+Rendered again: the parts 0-16, 40-48, 56-68 and 72-76 (every part in which a flame comes close to the lens, so the fire looks the same everywhere).

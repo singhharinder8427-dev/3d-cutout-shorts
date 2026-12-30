@@ -1,0 +1,105 @@
+{
+ "gate": "final",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-30 04:53 UTC",
+ "subject": "out/runway-fire.mp4",
+ "subject_sha": "9bbfaf2e17390822832d375610a7df466e31c5282955040cc9363a6e464c45c1",
+ "sources": "856a92f9b77e07931da62f6e77b5d2c6e94a57b21296b0c141e9bca88de5e1f9",
+ "items": {
+  "F1": [
+   "pass",
+   "film_check has no FAIL for this exact file (9bbfaf2e1739). Every LOOK opened: 1.5, 6.2, 9.57, 11.23, 15.0, 25.87, 30.53, 35.97-36.5, 46.8, 62.3, 65.6-65.9, 69.17, 75.37 are the lens moving fast or fog; 74-74.5 is the chief shaking while he shouts. The 0.62 s voice gap at 54.4 is the bomber passing."
+  ],
+  "F2": [
+   "fail",
+   "No shaking or flicker, colours change smoothly (15.0-15.4 night to day, 65.7-66.0, 69.0-69.7). But two close pictures do not read clean: 6.3-6.9 s the near flame is a flat box beside her face, and 42.50-43.40 s a black ball sits on the chief's chin."
+  ],
+  "F3": [
+   "pass",
+   "Captions against word times at 11.76 'Fire', 36.68 'a burning', 57.68 'in', 68.12 'she couldn't', 69.84 'engines', 72.24 'blocks', 74.02 'Hands', 74.68 'my dragon': right words, right moment. At 68.0 recognition wavers between 'she' and 'you' in long clips, but hears 'she' (0.85 to 0.99) in short clips, so the caption stands."
+  ],
+  "F4": [
+   "pass",
+   "By numbers only. Effects track rises from 4.3 s, the bomber enters the picture at about 5.0 and the level peaks at 5.5 as it has just crossed the lens; report gives -8.3 dB loudest against the voice. The landing swells 54.4 to 54.8. Whether its wind is a sound of its own cannot be told from numbers."
+  ],
+  "F5": [
+   "pass",
+   "small.en on the film and on vo.wav: same 243 words, only spelling differs (searchlight / search light, 100,000 / a hundred thousand)."
+  ],
+  "F6": [
+   "pass",
+   "Sharpest rise in the effects track: bucket set down 23.07 (picture 23.0-23.1), lamp on 27.65 (picture lit by 27.67), wheels 53.88, bucket lifted 43.70, arm grabbed 45.10 (picture 45.13). No word is lost to an effect. The splash at 11.28 could not be separated from the fire."
+  ],
+  "F7": [
+   "pass",
+   "ffprobe: 1080x1920, 30 fps, h264 yuv420p, 8.08 Mbit/s, 77 MB."
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title, description, pinned comment, sound credits, sources, thumbnail second."
+  ],
+  "F9": [
+   "pass",
+   "approved.md: new locked style, American hair colours, shirt items. Seen at 6.6 (bandana, pens, patches, belt), 23.6 (cross-belt, hanky, patch, belt), 58.4 (tie, waistcoat, apron), 72.8 (two firemen)."
+  ],
+  "EN-F1": [
+   "pass",
+   "By numbers: voice 14.1 dB over the bed, 153 cues (more than the usual 70-90). Bomber, fog and engines peak 8.2 to 9.9 dB under the voice; burners -2.9 and landing -1.9 are louder than 5 to 9, but both sit in voice gaps (50.0-50.4, 54.4-55.0)."
+  ],
+  "EN-F3": [
+   "fail",
+   "The film passes cool.py (+3.4) and seasons read right: autumn day 15.7-19, blue night 31-36, pale autumn morning 66-69, soil brown, concrete grey. thumbnail.png fails cool.py: +0.6, limit 0, 'TOO ORANGE'. At stamp size the moon and two fires read, the dark bomber hardly does. It matches 54.7 s, framed closer."
+  ],
+  "EN-F2": [
+   "pass",
+   "What is true, what is invented, sources, 'Voice: AI generated', 7 hashtags, one question ('Would you have dared to land between the flames?')."
+  ]
+ },
+ "faults": [
+  {
+   "id": "F2",
+   "at": 6.3,
+   "what": "6.3-6.9 s, in the hook: the nearest flame is a glowing white-yellow box beside her face, about half the picture wide, with a nearly flat top, a ruler-straight bottom edge hanging in the air behind the burner and a blunt right side. The film is about fire and here it looks like a sheet of card.",
+   "weight": "serious"
+  },
+  {
+   "id": "F2",
+   "at": 42.5,
+   "what": "42.50-43.40 s, 'even darker': the chief coughs, his forearm is hidden behind his head and only the round black fist shows on his chin. It reads as a black ball or wart on the largest face in the picture for 0.9 s. The white hanky of the storyboard is not in his hand.",
+   "weight": "serious"
+  },
+  {
+   "id": "EN-F3",
+   "at": 54.7,
+   "what": "thumbnail.png fails cool.py (+0.6, limit 0), the bomber is dark and small at stamp size, half the picture is empty concrete, and edges of wings and road marks are jagged at full size.",
+   "weight": "small"
+  },
+  {
+   "at": 11.67,
+   "what": "In one frame (11.63 to 11.67) the bucket jumps from in front of his chin to his hanging other hand, and the whole pose changes with it.",
+   "weight": "small"
+  },
+  {
+   "at": 15.0,
+   "what": "14.97-15.03: the lens lunges at the chief's face and is past him in three frames; it feels like a bump more than a move.",
+   "weight": "small"
+  },
+  {
+   "at": 57.33,
+   "what": "The near flame again has a straight lower edge and blunt side, 57.2-57.5, while the lens swings past. Same cause as 6.3.",
+   "weight": "small"
+  },
+  {
+   "at": 58.4,
+   "what": "A glowing orange burner sticks out behind the chalkboard woman's hip like a tail, 57.7-58.5.",
+   "weight": "small"
+  },
+  {
+   "at": 36.45,
+   "what": "The caption 'she grabs' lies across her face for about 0.1 s while the lens drops.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Sent back for two short spots: the box-shaped flame in the hook (6.3-6.9 s) and the black fist on the chief's chin (42.5-43.4 s); the thumbnail also misses its colour limit slightly. Everything else holds up in pictures; sound was judged only by numbers and speech recognition, I cannot hear it."
+}

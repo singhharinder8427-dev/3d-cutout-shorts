@@ -34,9 +34,14 @@
    "2026-12-30 04:03 UTC",
    "render",
    "picture gate passed"
+  ],
+  [
+   "2026-12-30 04:49 UTC",
+   "sound",
+   "film joined, final gate"
   ]
  ],
- "stage": "render",
- "note": "picture gate passed",
- "time": "2026-12-30 04:03 UTC"
+ "stage": "sound",
+ "note": "film joined, final gate",
+ "time": "2026-12-30 04:49 UTC"
 }
