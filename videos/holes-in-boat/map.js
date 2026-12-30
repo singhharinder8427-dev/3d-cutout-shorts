@@ -19,7 +19,7 @@ export const rivalAt = (T) => { const calm = sm(W(134), W(137), T); return T < W
 export const cutAt = (T) => { const a = P1(T), b = P2(T); if (a > 0.0005) { const z = heroAt(T)[2]; return z + 0.03 + 9.2 * (1 - a); } if (b > 0.0005) return SEAZ + 0.03 + (T < W(120) ? 17.5 : 8.6) * (1 - b); return 99; };
 
 // people who matter to the camera: [x, z] on the ground
-export const FISH1 = [0.24, -2.2], FISH1B = [0.50, -2.2], BOY1 = [-0.5, -2.32], RIV1 = [3.35, -1.75], FISH2 = [1.76, -1.05], RIV2 = [2.66, -1.0], CROWD = [6.35, -11.4], BUYER = [6.8, -3.3], FISH3 = [5.66, -2.95], FISH4 = [4.82, -1.24], RIV4 = [4.14, -1.55];
+export const FISH1 = [0.37, -2.2], FISH1B = [0.56, -2.2], BOY1 = [-0.5, -2.32], RIV1 = [3.35, -1.75], FISH2 = [1.76, -1.05], RIV2 = [2.66, -1.0], CROWD = [6.35, -11.4], BUYER = [6.8, -3.3], FISH3 = [5.66, -2.95], FISH4 = [4.82, -1.24], RIV4 = [4.14, -1.55];
 export const SHOAL = [-3.2, -19.6], TUB = [1.12, -1.5];
 const K = (T, pos, look, fov = 58, f) => ({ T, pos, look, fov, f });
 /** Aim so that the head ([x, z] on the ground, or [x, y, z]) sits `frac` of the frame height from the top; dx shifts the aim sideways (+ = right). */
@@ -38,7 +38,7 @@ export const ROUTE = [
   // 4: left, one more hole
   K(W(46), [2.76, 2.4, -0.3], [0.96, 2.24, -2.5], 59, 2.6), K(W(48) + 0.05, [2.36, 2.4, -0.7], [0.48, 2.2, -2.65], 57, 2.2), K(E(49) + 0.05, [2.41, 2.4, -0.55], [0.48, 2.22, -2.6], 57, 2.3),
   // 5: out over the water to the fish, and all the way back to the buyer
-  K(W(52), [4.0, 2.75, -5.2], [-1.0, 1.4, -14], 62, 9), K(W(54), [-1.4, 2.65, -14.4], [-3.0, 0.4, -19.8], 60, 5), K(W(55) + 0.36, [-2.5, 2.6, -15.7], [-3.2, 0.4, -19.8], 59, 4), K(W(58), [0.4, 2.6, -11.6], [6.2, 2.2, -4.0], 62, 9), K(W(61), [5.3, 2.58, -7.2], [6.75, 2.1, -3.2], 59, 4.2), KH(W(62), [5.75, 2.58, -6.9], BUYER, 0.42, 57, 0), KH(W(63) + 0.12, [6.2, 2.58, -5.6], BUYER, 0.42, 57, 0), KH(E(65), [6.4, 2.58, -5.5], BUYER, 0.42, 57, 0),
+  K(W(50) + 0.07, [4.45, 3.3, -2.5], [1.2, 1.9, -10], 60, 7), K(W(52) + 0.02, [4.6, 2.85, -5.4], [-1.0, 1.4, -14], 62, 9), K(W(54), [-1.4, 2.65, -14.4], [-3.0, 0.4, -19.8], 60, 5), K(W(55) + 0.36, [-2.5, 2.6, -15.7], [-3.2, 0.4, -19.8], 59, 4), K(W(58), [0.4, 2.6, -11.6], [6.2, 2.2, -4.0], 62, 9), K(W(61), [5.3, 2.58, -7.2], [6.75, 2.1, -3.2], 59, 4.2), KH(W(62), [5.75, 2.58, -6.9], BUYER, 0.42, 57, 0), KH(W(63) + 0.12, [6.2, 2.58, -5.6], BUYER, 0.42, 57, 0), KH(E(65), [6.4, 2.58, -5.5], BUYER, 0.42, 57, 0),
   // 6: over the yard: two corks
   K(W(68) + 0.05, [2.7, 2.46, 2.9], [2.25, 2.2, -1], 58, 3.8), K(W(71) + 0.05, [2.35, 2.44, 2.35], [2.21, 2.15, -1], 57, 3.3), K(E(73) + 0.02, [2.15, 2.42, 1.5], [2.21, 2.16, -1], 57, 2.5), KH(W(75) + 0.12, [2.45, 2.42, 1.15], RIV2, 0.43, 57, 0), KH(W(78), [2.55, 2.44, 1.1], RIV2, 0.43, 57, 0.03), KH(W(79) + 0.12, [2.65, 2.44, 0.6], RIV2, 0.43, 57, 0.04), KH(E(79) - 0.02, [2.65, 2.45, 0.66], RIV2, 0.43, 57, 0.04),
   // 7: launch: down she goes; into the hatch; the whole quay
@@ -74,5 +74,5 @@ export const camAt = (() => {
   return (T) => { const u = clamp01(T / LEN) * LEN * H, i = Math.min(n - 2, Math.floor(u)), f = u - i; return tab[i].map((v, d) => v + (tab[i + 1][d] - v) * f); };
 })();
 /** How deep under water the lens is, 0..1 (for fog and colour); it glides over 12 cm. */
-export const underAt = (T) => (T > W(158) && T < W(178) ? T > W(176) ? sm(0.20, -0.16, camAt(T)[1]) : sm(0.06, -0.06, camAt(T)[1]) : 0);
+export const underAt = (T) => (T > W(158) && T < W(178) ? T > W(176) ? sm(0.12, -0.24, camAt(T)[1]) : sm(0.06, -0.06, camAt(T)[1]) : 0);
 void beam; void keelY; void HOLES;

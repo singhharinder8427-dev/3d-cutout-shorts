@@ -8,3 +8,14 @@
 - **19.43 purse "jumps":** the lens sweeps past the buyer; she is three quarters out of the picture and behind the stall's post, and her card turns to the lens. The purse does not leave her hand.
 - **24.77-25.6 bucket:** he throws water overboard; the tip of the bucket is a fast throw, spread over five frames, hands on it.
 - **25.67, 25.70, 27.73 drill and cork "by themselves":** they hang on the fisherman's belt and at his ear, and move because he and the deck move.
+
+# Answers to picture round 1 (all points repaired in one go)
+
+- Cod (P8): the fish's skin was built inside out, so the lens looked through the near cheek at the far eye. Turned the right way round; one eye a side, barbel on the chin.
+- Tub, basket and table: the cod is centred on its own length, smaller in the basket, and rises clear of the rim before it turns.
+- Drill at the end: the rival keeps it until he is out of the picture. Hatch view: nobody stands there any more. Sky and water now melt into each other over the 36 cm around the surface.
+- Jetty: the three cards stand in the picture's own plane, upright. The fleet (and its reflection) waits until the lens lifts.
+- Colour: wood, tiles, tank walls, hull bottom, grass, plaster and sails repainted cooler; sunlight nearer white. `cool.py` on 151 even stills: +4.8.
+- 8.4 holes: both his hands lie in front of his curls, over the two holes beside his head; the one above stays open, because he has only two hands.
+- Declared changes against the storyboard: the dead cod is now thrown into the waste barrel (as planned); nobody stands at the slip on launch day (the crowd is on the quay); the gull faints without spitting; the fisherman is sleepy, not asleep, in the calm.
+- 29.5 "sliver": he was cut by the frame's edge while he goes down his hatch; he now walks to it from beside it.
