@@ -1,118 +1,121 @@
 {
  "gate": "final",
- "round": 2,
+ "round": 3,
  "passed": true,
- "time": "2026-12-30 05:24 UTC",
+ "time": "2026-12-30 05:35 UTC",
  "subject": "out/ice-warship.mp4",
- "subject_sha": "76e3e24a26e9c211448ddf1b15661f4e9549cdb8cd4a7dd4c5dabe7de51e2795",
- "sources": "15fe31bb68679d41e7376770f09c5867916ea5588d9ddbd988c9672f38a7a806",
+ "subject_sha": "70c68c1a0e9d61cc892eb9d42f1ef42fc54e19043aa9434b20469fef1d11bb31",
+ "sources": "a151fcc55f162467257710494acc9a4009109453c5ddea0dc8cf00f7107f3376",
  "items": {
   "F1": [
    "pass",
-   "film_check report has this file's sha256 (76e3e24a), no FAIL. LOOKs opened: 8.70 fighters, 15.07 calendar post in a pan, 33.8 / 52.17 / 55.1 / 75.67 lens moves, 13.53 / 38.43 / 50.77 pose or face steps: all right"
+   "report carries this file's sha256 (70c68c1a), no FAIL; LOOKs opened: 8.70 fighters, 15.07 post in a pan, 13.53 and 50.57 pose steps, 33.83, 52.17, 55.1, 75.67 lens moves: all right"
   ],
   "F2": [
    "pass",
-   "all motion sheets and 17 dense frame rows: no flicker, no water or soil through things, light and colours steady; faces at 7.0, 16.67, 51.0, 62.8, 75.55 s and signs at 20.3, 48.7, 64.3 s clean at full size (hands: see P9)"
+   "all 13 motion sheets, joins, loop, plus every frame 42.4-44.1 s: no flicker, no water or soil through things; faces at 7.0, 16.67, 51.3, 75.55 s and signs at 48.3, 64.0 s clean"
   ],
   "F3": [
    "pass",
-   "5.3 sun, 31.4 a glass, 46.43 legs, 71.0 the little, 73.0 his empty, 74.67 his drink: right words, on time to about 0.07 s"
+   "5.35 sun, 31.45 a glass, 46.45 legs, 71.05 the little, 73.05 his empty, 74.72 his drink: right words at their times in words.json"
   ],
   "F4": [
    "pass",
-   "numbers only, not heard: effects rise from -41 dB at 7.2 s to -23 dB at 8.5-8.7 s, loudest at 8.6-8.7 s, exactly when the fighters cross the lens (frames 8.5-8.85 s), and fall away by 9.3 s. Film check: loudest -3.4, on the whole -4.0 dB against the voice, window 8.4-8.9 s now matches the picture"
+   "numbers only: effects climb from -41 dB at 7.2 s to -20 dB at 8.6 s, when the fighters cross the lens (8.6-8.75 s), down to -33 at 9.3 s; film check loudest -3.4 against the voice"
   ],
   "F5": [
    "pass",
-   "speech recognition again on the new mix: 244 words against 244, only as/his, one missed 'and', one extra 'yay'; no content word lost"
+   "speech recognition on film and bare take: 243 words each, not one difference"
   ],
   "F6": [
    "pass",
-   "numbers: fly-over peak 8.6-8.7 s on the crossing at 8.67 s; hat splash still 12.5 s, shot 36.9 s, bang 43.3-43.4 s"
+   "numbers: planes peak 8.6 s, hat splash 12.5 s, shot 36.9 s with the burst, bang 43.3-43.4 s with the flash at 43.39 s"
   ],
   "F7": [
    "pass",
-   "1080x1920, 30 fps, h264 yuv420p, 91 MB, about 9.5 Mbit/s"
+   "film check: 1080x1920, 30 fps, h264 yuv420p, 91 MB for 76.3 s, about 9.5 Mbit/s"
   ],
   "F8": [
    "pass",
-   "publish.md: title, description, pinned comment, sources, voice, animation and music credits, thumbnail second all there"
+   "publish.md read: title, description, pinned comment, sources, voice and animation credits, thumbnail second are there"
   ],
   "F9": [
    "pass",
-   "approved.md read after my look: lake ice and pulp block kept apart (block brown at 43.2 s, ship blue), cut line stays out"
+   "approved.md read after my look: ship is lake ice, wood pulp only in the block at 41-44 s, cut line stays out"
   ],
   "EN-F1": [
    "pass",
-   "numbers: voice 13.1 dB over the bed; hero peaks -3.4 to -8.4 dB, the planes a little louder than the 5-9 dB guide, in a gap of the voice; loudness -14.2 LUFS"
+   "numbers only: loudness -14.2 LUFS, hero peaks -3.4 to -8.4 dB, planes a little over the 5-9 dB guide in a gap of the voice; sound.py unchanged since round 2, which measured voice 13.1 dB over the bed"
   ],
   "EN-F3": [
    "pass",
-   "cool.py: film +4.8, thumbnail -6.3, both PASS. By eye 28.6 path brown, 47.7 grass green, 57.3 lot brown: summer. Thumbnail is the 4.8 s frame, one big ice ship, reads small; second is named"
+   "cool.py run again: film +4.8, thumbnail -6.3, both PASS; 28.7 path brown, 47.7 grass green, 57.3 lot brown; thumbnail opened, one big ice ship, second 4.8 named"
   ],
   "EN-F2": [
    "pass",
-   "says what is invented and what is real, sources, 'Voice: AI generated', 7 hashtags, one question"
+   "publish.md says what is invented and what is real, sources, 'Voice: AI generated', 7 hashtags, one question"
   ],
   "P2": [
    "pass",
-   "no tremble by the numbers (1.10 px); frame rows 14.6-15.6, 28.3-29.2, 54.9-55.6, 75.2-76.3 s move evenly one way"
+   "tremble 1.16 px, under the limit; frame rows 42.4-44.1 and 47.85-48.2 s glide evenly one way"
   ],
   "P3": [
    "pass",
-   "no soft frames by the numbers; faces sharp at 7.0, 26.17, 44.1, 64.3, 75.55 s, no smear"
+   "no suddenly soft frame by the numbers; faces sharp at 7.0, 44.0, 51.3, 74.35, 75.55 s"
   ],
   "P4": [
-   "fail",
-   "42.83 s: the newspaper, already gone into the mould at 42.73 s, is back on his chest for exactly one frame. Joins of the re-rendered pieces (30, 36, 42, 48, 60, 66, 72 s) are clean"
+   "pass",
+   "every frame 42.40-43.37 s: newspaper sinks into the mould by 42.70 and does not come back at 42.83; frost fades step by step 42.6-43.0 s. Both faults gone; joins at 42 and 48 s of the new piece clean. Pail and rim steps are small, see also"
   ],
   "P9": [
    "pass",
-   "6.0-7.6 s, full-size crops at 6.2, 6.7, 7.0, 7.17, 7.33, 7.6: the forearm crosses the chest with sleeve and cuff, the hand with the lump sits over the glass below the bow tie, chin clear. Between 7.0 and 7.6 s the hand is mostly behind the lemon slice, reads as holding it. 44.0 s and 63.3-64.2 s: raised forearms now seen from sleeve to head"
+   "full-size 7.0, 44.0, 45.68, 64.0, 73.85, 75.1 s: hands joined to sleeves. 74.0-74.9 s: folded forearm hides the upper arm, looks stubby but its outline reaches the body, listed small"
   ],
   "P10": [
    "pass",
-   "glass, lump, jug and pin have the hand on them; the newspaper slides away from the fist for its last 0.2 s (42.57-42.7 s), inside a quick gesture, listed as small"
+   "jug 39.67, pail 41.0-41.85, pin 42.87 s have the hand on them; newspaper glides from the fist into the mould alone at 42.57-42.70 s, listed small"
   ],
   "P13": [
    "pass",
-   "inventor glad 7.0, engineer worried 16.67, both amazed 27.0, admiral smug 32.3, corporal scared 37.0, admiral furious 51.3 s; all clear of the captions. Flag over the inventor's mouth only at 26.1-26.2 s in passing"
+   "glad 7.0, worried 16.67, smug 32.3, scared 37.0, furious 51.3, puzzled 64.0 s; clear of captions; bullet crosses his face for an instant about 47.25 s, part of the gag"
   ],
   "P16": [
    "pass",
-   "8.67 s fighters above the lens, 24.7-25.7 s along the runway, 55.1 s over the crew's heads, 75.6-75.73 s past the admiral's shoulder: close, nothing is cut through or fills the picture"
+   "8.7 s fighters above the lens, 55.1 s over the crew's heads, 75.67 s past the admiral's shoulder: close, nothing cut through or filling the picture"
   ]
  },
  "faults": [
   {
-   "id": "P4",
-   "at": 42.83,
-   "what": "new, from the repair: the newspaper flashes on the inventor's chest for one frame after it has gone into the mould. scene.js keeps it visible until W(127)+0.02 (42.84) but the pose changes at W(127) (42.82); end it at W(127)-0.01. One frame, one prop: not noticed at normal speed",
-   "weight": "small"
-  },
-  {
-   "id": "P4",
-   "at": 42.98,
-   "what": "frost on the mould still turns from grey to wood in about two frames (42.93-43.0 s), the longer fade does not show",
-   "weight": "small"
-  },
-  {
-   "id": "P10",
    "at": 42.6,
-   "what": "newspaper leaves the fist and slides into the mould alone for about 0.2 s; slower than before and easier to read, but his hand stays up",
+   "what": "newspaper leaves the fist and slides into the mould by itself for about 0.15 s, hand stays up; unchanged",
+   "weight": "small",
+   "id": "P10"
+  },
+  {
+   "at": 41.87,
+   "what": "pail goes from his raised hand to its place on the bench in one frame, with the change of pose",
+   "weight": "small"
+  },
+  {
+   "at": 42.47,
+   "what": "wooden rim of the mould turns to frost in one frame",
+   "weight": "small"
+  },
+  {
+   "at": 74.4,
+   "what": "admiral's folded sleeve looks like a short white stub beside the glass, upper arm hidden (74.0-74.9 s)",
    "weight": "small"
   },
   {
    "at": 58.57,
-   "what": "broom goes from upright to level in one frame and back at 59.13 s; left on purpose by the maker",
+   "what": "broom upright to level in one frame and back at 59.13 s; left on purpose by the maker",
    "weight": "small"
   },
   {
    "at": 7.1,
-   "what": "the lemonade splash is round cream-coloured beads that fall down his vest, a little like popcorn",
+   "what": "lemonade splash is round cream beads, a little like popcorn",
    "weight": "small"
   }
  ],
- "summary": "Repair check: both serious faults are gone. The hero's hand and arm at 6.1-7.5 s are joined and clear of his chin, and the fighters' sound now peaks as they cross the lens (judged by numbers and speech recognition, not heard); one new small slip, a newspaper back for a single frame at 42.83 s."
+ "summary": "Repair check of the piece 42-48 s: the newspaper no longer flashes back at 42.83 s and the frost now fades gradually; nothing next to them broke. Only small points remain; sound judged by numbers and speech recognition, not heard."
 }
