@@ -31,7 +31,7 @@ Hubcap: dark, dull metal. Broom: both fists on the handle while he knocks; the h
 
 # Final film: the LOOK rows of film_check
 - **P3 8.7 s:** the two fighters roar over the lens. **15.07 s:** the pan from the dock to the tank passes the calendar post.
-- **P5 13.53, 42.5, 50.77 s:** a face or pose changes on its word. **52.17, 55.1, 75.67 s:** fast moves of the lens past the post, the crew and the admiral.
+- **P5 13.53, 38.43, 42.5, 50.77 s:** a face or pose changes on its word. **33.8, 52.17, 55.1, 75.67 s:** fast moves of the lens past the post, the crew and the admiral.
 - **P7 32.5 s:** he laughs in his chair (his body shakes), the lens glides.
 
 # Repairs after final round 1
