@@ -19,7 +19,7 @@ export const rivalAt = (T) => { const calm = sm(W(134), W(137), T); return T < W
 export const cutAt = (T) => { const a = P1(T), b = P2(T); if (a > 0.0005) { const z = heroAt(T)[2]; return z + 0.03 + 9.2 * (1 - a); } if (b > 0.0005) return SEAZ + 0.03 + (T < W(120) ? 17.5 : 8.6) * (1 - b); return 99; };
 
 // people who matter to the camera: [x, z] on the ground
-export const FISH1 = [0.24, -2.2], FISH1B = [0.50, -2.2], BOY1 = [-0.5, -2.32], RIV1 = [3.35, -1.75], FISH2 = [1.76, -1.05], RIV2 = [2.66, -1.0], CROWD = [6.35, -11.4], BUYER = [6.8, -3.3], FISH3 = [5.66, -2.95], FISH4 = [4.84, -1.2], RIV4 = [4.14, -1.55];
+export const FISH1 = [0.24, -2.2], FISH1B = [0.50, -2.2], BOY1 = [-0.5, -2.32], RIV1 = [3.35, -1.75], FISH2 = [1.76, -1.05], RIV2 = [2.66, -1.0], CROWD = [6.35, -11.4], BUYER = [6.8, -3.3], FISH3 = [5.66, -2.95], FISH4 = [4.82, -1.24], RIV4 = [4.14, -1.55];
 export const SHOAL = [-3.2, -19.6], TUB = [1.12, -1.5];
 const K = (T, pos, look, fov = 58, f) => ({ T, pos, look, fov, f });
 /** Aim so that the head ([x, z] on the ground, or [x, y, z]) sits `frac` of the frame height from the top; dx shifts the aim sideways (+ = right). */
@@ -62,7 +62,7 @@ export const ROUTE = [
   // 16: back over the roofs to the market: slap
   K(W(217) - 0.02, [7.0, 6.2, 0.6], [6.4, 2.2, -4.5], 61, 6), K(W(219) - 0.1, [6.15, 2.58, 0.6], [6.22, 2.26, -3.1], 58, 3.8), K(W(221) + 0.2, [6.25, 2.57, 0.3], [6.24, 2.3, -3.1], 57, 3.4), KH(EV.slap + 0.05, [6.65, 2.56, -0.75], BUYER, 0.42, 57, 0), KH(W(226) + 0.1, [6.35, 2.56, -0.3], BUYER, 0.42, 57, 0), KH(E(226) + 0.1, [6.55, 2.56, -0.55], BUYER, 0.42, 57, 0),
   // 17: the corks go home; and he takes the drill
-  K(W(229), [4.8, 2.5, 1.7], [4.48, 2.3, -1.55], 58, 3.3), K(W(231) + 0.1, [4.6, 2.5, 1.35], [4.48, 2.32, -1.55], 57, 3), K(W(232) + 0.3, [4.5, 2.5, 0.9], [4.46, 2.34, -1.55], 57, 2.6), KH(W(234) + 0.1, [4.25, 2.5, 0.3], RIV4, 0.42, 57, 0), KH(W(237), [4.05, 2.5, 0.15], RIV4, 0.42, 57, 0), KH(E(237) + 0.05, [4.05, 2.5, 0.2], RIV4, 0.42, 57, 0), KH(W(240) + 0.1, [4.5, 2.5, 1.3], [4.48, -1.5], 0.41, 57, 0), KH(E(243), [4.38, 2.5, 1.0], [4.47, -1.5], 0.41, 57, 0), KH(END + 0.34, [4.36, 2.5, 0.98], [4.48, -1.5], 0.41, 57, 0), { ...F0, T: LEN },
+  K(W(229), [4.8, 2.5, 1.7], [4.48, 2.3, -1.55], 58, 3.3), K(W(231) + 0.1, [4.6, 2.5, 1.35], [4.48, 2.32, -1.55], 57, 3), K(W(232) + 0.3, [4.5, 2.5, 0.9], [4.46, 2.34, -1.55], 57, 2.6), KH(W(234) + 0.1, [4.25, 2.5, 0.3], RIV4, 0.42, 57, 0), KH(W(237), [4.05, 2.5, 0.15], RIV4, 0.42, 57, 0), KH(E(237) + 0.05, [4.05, 2.5, 0.2], RIV4, 0.42, 57, 0), KH(W(240) + 0.1, [4.5, 2.5, 1.3], [4.52, -1.45], 0.41, 58, 0), KH(E(243), [4.4, 2.5, 1.2], [4.52, -1.45], 0.41, 57, 0), KH(END + 0.34, [4.4, 2.5, 1.18], [4.54, -1.45], 0.41, 57, 0), { ...F0, T: LEN },
 ];
 const CK = (() => { let py = 0; return ROUTE.map((k, i) => { const d = k.look.map((v, q) => v - k.pos[q]), h = Math.hypot(d[0], d[2]); let yaw = Math.atan2(-d[0], -d[2]); if (i) { while (yaw - py > Math.PI) yaw -= 2 * Math.PI; while (yaw - py < -Math.PI) yaw += 2 * Math.PI; } py = yaw; return [k.T, ...k.pos, yaw, Math.atan2(d[1], h), k.fov, k.f || Math.min(12, Math.hypot(...d))]; }); })();
 /** The lens: the landings' curve averaged over about half a second (a Gaussian, SMOOTH = its width in s), so speed never jumps; the film's end runs into its start. */
