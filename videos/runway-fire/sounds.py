@@ -26,7 +26,7 @@ h = int(0.05 * SR); e = np.array([(b25[i:i + h * 6] ** 2).mean() for i in range(
 def passby(d, t0, near_s, dop=0.12, pan=(-0.2, 0.2)):                      # loudest at t0; falls in pitch as it goes by
     t = T(d); s = (t - t0) / near_s; amp = 1 / (1 + s ** 2) ** 0.8; rate = 1 - dop * s / np.sqrt(1 + s * s); body = warp(growl(four(d * 1.3)), rate); r = b25[max(0, pk - int(t0 * SR)):pk + int((d - t0) * SR)]; r = np.pad(r, (0, len(t) - len(r))); r = r / np.abs(r).max() * 5
     air = norm(band(noise(d), 300, 4200)) * amp ** 1.6 * wander(d, 9, 0.6, 1.1); y = body * amp * 1.0 + growl(r) * amp ** 0.5 * 0.9 + 0.35 * air; p = key(t, [0, t0 - .4, t0 + .4, d], [pan[0], pan[0], pan[1], pan[1]]); return np.stack([y * np.cos((p + 1) * np.pi / 4), y * np.sin((p + 1) * np.pi / 4)])
-save('over', fade(np.tanh(0.5 * passby(4.2, 1.7, 0.42)), 0.3, 0.6))
+save('over', fade(np.tanh(0.5 * passby(4.2, 1.7, 0.6)), 0.3, 0.6))
 # landing: t = 0 is 3.4 s before the wheels touch
 d = 7.6; t = T(d); touch = 3.4; amp = key(t, [0, 1.4, 2.8, 3.4, 4.0, 4.6, 5.6, 7.6], [.05, .16, .42, .62, .9, 1.0, .55, .16]); rate = key(t, [0, 3.2, 4.4, 7.6], [1.08, 1.05, .92, .62]); y = warp(growl(four(d * 1.3)), rate) * amp; roll = norm(band(noise(d), 70, 1500)) * wander(d, 24, 0.6, 1.2) * key(t, [touch - .01, touch + .05, 4.8, 7.4], [0, .7, .6, 0]); ch = np.zeros(len(t))
 for q, f0 in ((touch, 1350), (touch + 0.11, 1180), (touch + 0.34, 1500)): i = int(q * SR); u = T(0.26); ch[i:i + len(u)] += (np.sin(2 * np.pi * np.cumsum(f0 * (1 - 0.35 * u / 0.26)) / SR) + 0.8 * norm(band(noise(0.26), 900, 4200))[:len(u)]) * np.exp(-u / 0.07)
