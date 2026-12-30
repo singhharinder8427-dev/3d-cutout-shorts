@@ -19,3 +19,4 @@
 - 8.4 holes: both his hands lie in front of his curls, over the two holes beside his head; the one above stays open, because he has only two hands.
 - Declared changes against the storyboard: the dead cod is now thrown into the waste barrel (as planned); nobody stands at the slip on launch day (the crowd is on the quay); the gull faints without spitting; the fisherman is sleepy, not asleep, in the calm.
 - 29.5 "sliver": he was cut by the frame's edge while he goes down his hatch; he now walks to it from beside it.
+- One-go after the repair: **74.93 drill "appears"**: the same drill in the same place in the rival's arms, drawn by a second copy from the frame in which the first one is already in the plank for the loop; compare 74.90 with 74.95. **23.17-27.80 drill and corks "by themselves":** they hang at the fisherman's belt and ear while the boat slides and rocks under him.
