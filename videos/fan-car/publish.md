@@ -18,4 +18,4 @@ Voice: AI generated. Animation: three.js, code-built world. Music and all sound 
 
 **Pinned comment:** Would you have banned it, or built one too? 🌀
 
-**Thumbnail:** `thumbnail.png`, the film at 48.50 s (planned at 3.40 s, but that frame is too warm for the channel: +5.3, limit 0).
+**Thumbnail:** `thumbnail.png`: the rival boss as he laughs at 32.60 s, the fan car beside him, no caption. The exact view is NOT in the film: drawn from the film's own scene with its own lens, the boss, the car and the track moved together (`thumbnail.py`).
