@@ -6,7 +6,7 @@ V = os.path.dirname(os.path.abspath(__file__)); _v = wave.open(V + '/vo.wav'); V
 W = lambda i, d=0.0: round(w[i]['start'] + d, 3); E = lambda i, d=0.0: round(w[i]['end'] + d, 3)
 def c(t, kind, gain, duck=0.72, **k): S.append({'t': round(max(0, t), 3), 'kind': kind, **k, 'gain_db': gain - 1.5, **({'duck': duck} if duck else {})})
 def f(name, gain, duck, pan=0): S.append({'file': f'out/sfx/{name}.wav', 't': 0, 'gain_db': gain, 'fade_in': 0.004, 'fade_out': 0.02, 'duck': duck, **({'pan': pan} if pan else {})})
-f('engine', -20.0, 0.80); f('revs', -10.5, 0.80); f('fan', -19.5, 0.80); f('wind', -23.0, 0.74); f('leader', -19.0, 0.7, -0.2); f('broken', -18.0, 0.7); f('slow', -22.0, 0.7); f('vacuum', -17.0, 0.7)
+f('engine', -20.8, 0.80); f('revs', -10.5, 0.80); f('fan', -19.5, 0.80); f('wind', -23.0, 0.74); f('leader', -19.0, 0.7, -0.2); f('broken', -18.0, 0.7); f('slow', -22.0, 0.7); f('vacuum', -17.0, 0.7)
 # ---- air: birds, the crowd
 c(0, 'birds', -29, 0.4, dur=33); c(33.2, 'crowd', -27, 0.4, dur=7.5); c(42.2, 'birds', -30, 0.4, dur=4); c(52, 'birds', -29, 0.4, dur=3); c(57.5, 'crowd', -29, 0.4, dur=5); c(62.5, 'birds', -29, 0.4, dur=11)
 # ---- 1: the fan is walked home and bolted on
@@ -51,7 +51,7 @@ c(W(219), 'stomp' if False else 'thud', -12); c(W(219, 0.25), 'thud', -13); c(W(
 # ---- 18: home; the vacuum
 c(EV['roll'] - 0.62, 'timber', -17); c(EV['roll'] - 0.36, 'slam', -14); c(EV['roll'], 'car', -14, dur=3.0); c(W(249), 'whoosh', -19, dur=0.5); c(W(251), 'clicks', -11, n=1); c(END + 0.55, 'whoosh', -15, dur=0.8)
 # ---- the band: fast and cheeky, thin under the jokes, silent for the pass and the howl
-music = {'style': 'score', 'loop': LEN, 'seed': 34, 'gain_db': -14.0, 'chords': ['Em', 'G', 'D', 'A', 'Em', 'C', 'G', 'D', 'Em', 'G', 'C', 'D', 'Em', 'C', 'D', 'Em', 'Am', 'C', 'D', 'Em', 'Em', 'G', 'D', 'A', 'C', 'G', 'D', 'G', 'C', 'D', 'Em', 'D'], 'hits': [round(EV['clunk'], 2), round(EV['no'], 2), round(EV['stick'], 2), round(EV['win'], 2)],
+music = {'style': 'score', 'loop': LEN, 'seed': 34, 'gain_db': -15.0, 'chords': ['Em', 'G', 'D', 'A', 'Em', 'C', 'G', 'D', 'Em', 'G', 'C', 'D', 'Em', 'C', 'D', 'Em', 'Am', 'C', 'D', 'Em', 'Em', 'G', 'D', 'A', 'C', 'G', 'D', 'G', 'C', 'D', 'Em', 'D'], 'hits': [round(EV['clunk'], 2), round(EV['no'], 2), round(EV['stick'], 2), round(EV['win'], 2)],
          'breaks': [[EV['rev'] - 0.1, EV['cut'], 0.25], [E(52), W(57), 0.3], [W(61), E(65) + 0.2, 0.15], [36.6, 39.2, 0.08], [E(137) - 0.1, W(139), 0.15], [W(151), W(154), 0.2], [EV['gas'], W(168), 0.12], [W(184), E(188) + 0.2, 0.15], [W(198), W(200) + 0.3, 0.3], [W(229), E(235), 0.35], [END + 0.02, END + 0.45, 0.2]]}
 tension = [[0, .8], [W(8), .9], [W(11), .55], [W(20), .7], [W(27), .8], [W(35), .55], [W(44), .4], [W(57), .3], [W(66), .4], [W(76), .6], [W(84), .65], [W(93), .5], [W(97), .4], [W(109), .7], [W(117), .95], [W(124), 1], [W(131), .6], [W(138), .6], [W(146), .45], [W(154), .65], [W(161), 1], [W(175), .95], [W(179), .4], [W(189), .8], [W(192), .95], [W(197), .45], [W(212), .8], [W(214), .7], [W(219), .75], [W(227), .35], [W(235), .25], [W(240), .4], [W(251), .5], [LEN, .7]]
 json.dump({'tail': round(LEN - VO, 3), 'lufs': -14, 'limit': 0.80, 'voice_margin': 13, 'max_density': 170, 'music': music, 'tension': [[round(a, 2), b] for a, b in tension], 'sfx': S}, open(V + '/audio.json', 'w'), indent=1); print(len(S), 'effects')

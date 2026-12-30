@@ -8,7 +8,7 @@
   "style": "score",
   "loop": 74.09,
   "seed": 34,
-  "gain_db": -14.0,
+  "gain_db": -15.0,
   "chords": [
    "Em",
    "G",
@@ -249,7 +249,7 @@
   {
    "file": "out/sfx/engine.wav",
    "t": 0,
-   "gain_db": -20.0,
+   "gain_db": -20.8,
    "fade_in": 0.004,
    "fade_out": 0.02,
    "duck": 0.8
