@@ -11,7 +11,7 @@ export function H(x, z) {
   if (inl < 0) return Math.max(-4, inl * 0.35 - 0.05);
   let y = SLOPE * Math.min(inl, 30) * (inl < 30 ? 1 : 1); if (s > 0 && s === inl) y = landY(x, z) > y ? landY(x, z) : y; if (e === inl) y = 0.35 + 0.10 * Math.min(inl, 16) + 0.95 * sm(0, 2, inl);
   const valley = s === inl ? sm(60, 150, s) * 0.9 + 0.55 * sm(16, 70, Math.abs(x + 6)) * sm(4, 50, s) : e === inl ? sm(20, 95, e) : sm(2, 70, w), r = ridged(x * 0.011 + 3, z * 0.011 + 7, 4, 4), f = fbm(x * 0.045, z * 0.045, 8, 3);
-  y += valley * (34 + 105 * r * r) + (f - 0.5) * 5 * sm(8, 40, inl); const d = Math.hypot(x, z); return y * (1 - 0.25 * sm(260, 330, d));
+  y += valley * (34 + 105 * r * r) + (f - 0.5) * 5 * sm(8, 40, inl); const d = Math.hypot(x, z); return lerp(-7, y * (1 - 0.25 * sm(260, 330, d)), sm(-322, -205, z));      // at its mouth the fjord runs down into the sea
 }
 const mixC = (a, b, u, o) => o.copy(a).lerp(b, clamp01(u));
 const grassTex = () => colorTex('rs-grass', 512, 512, (u, v) => { const t = fbm(u * 40, v * 40, 41, 3), s = fbm(u * 128, v * 128, 42, 2), k = 0.72 + 0.36 * t + 0.28 * (s - 0.5); return [255 * k, 255 * k * 1.0, 240 * k]; });

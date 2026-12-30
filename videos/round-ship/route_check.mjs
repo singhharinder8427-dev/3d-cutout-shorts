@@ -42,3 +42,7 @@ for (let T = M.EV.drop; T < M.EV.swap; T += 1 / 30) if ((M.iceGap(T + 1 / 30) - 
 // she never lies across the quay or the slip: the fjord comes in along her side
 for (let T = M.EV.drop; T < M.EV.dock + 1; T += 0.05) { const f = M.fjord(T); if (f[0] !== 0 || (f[1] < -0.01) || (f[1] > 0 && SLIP(f[1]) < 9.2)) bad.push(`ship on the slip at ${T.toFixed(1)}`); } function SLIP(z) { return M.SLIPZ + z - 1; }
 const uniq = [...new Set(bad)]; console.log(uniq.length ? 'PROBLEMS\n ' + uniq.join('\n ') : 'no problems found');
+// stop-and-go, measured as tools/qa.mjs does it (added 30 Dec 2026)
+{ const deg = 180 / Math.PI, n = Math.round(LEN * 30) - 1, P = Array.from({ length: n }, (_, i) => M.camAt(i / 30)), g = (a) => a.map((_, i) => { let s = 0, w = 0; for (let k = -9; k <= 9; k++) { const j = Math.min(n - 1, Math.max(0, i + k)), q = Math.exp(-0.5 * (k / 3) ** 2); s += q * (a[j] ?? a[a.length - 1]); w += q; } return s / w; }), sp = [];
+  for (let i = 1; i < n; i++) sp.push(30 * Math.hypot((P[i][3] - P[i - 1][3]) * deg * Math.cos(P[i][4]), (P[i][4] - P[i - 1][4]) * deg) + 240 * Math.hypot(...[0, 1, 2].map((k) => P[i][k] - P[i - 1][k])));
+  const s = g(sp), o = []; for (let i = 3; i < s.length - 3; i++) if (s[i] === Math.min(...s.slice(i - 3, i + 4))) { const a = Math.min(Math.max(...s.slice(Math.max(0, i - 20), i + 1)), Math.max(...s.slice(i, i + 20))); if (s[i] < 0.5 * a) o.push(`${(i / 30).toFixed(1)}:${(s[i] / a).toFixed(2)}`); } console.log(`stop-and-go ${((o.length / LEN) * 10).toFixed(1)}/10 s (max 5.5)`, o.join(' ')); }

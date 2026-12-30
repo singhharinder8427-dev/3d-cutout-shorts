@@ -20,15 +20,15 @@ function world() {
   sky(w, api); sea(w, api); land(w, api); ice(w, api);
   const A = (api.ship = roundShip()), B = (api.sharp = sharpShip()), N = roundShip({ rigged: false }); A.name = 'round ship'; B.name = 'sharp ship'; N.name = 'the next hull on the slip'; s.add(A, B, N);
   water(w, api); folk(w, api); api.mirror.hide.push(...w.cards.map((c) => c.contact).filter(Boolean));
-  const lamps = [[0, 7.5, -3], [2.6, 5.2, 1.5], [1.5, 4.6, -8.5]].map((p) => { const l = new THREE.PointLight('#ffb066', 0, 26, 1.6); l.position.set(...p); s.add(l); return l; });
+  const lamps = [[2.5, 7.4, -4.4], [2.6, 5.2, 1.5], [1.5, 4.6, -8.5]].map((p) => { const l = new THREE.PointLight('#ffb066', 0, 26, 1.6); l.position.set(...p); s.add(l); return l; });
   // breath in the cold: a small cloud from every mouth
   const NB = 60, br = noRay(new THREE.InstancedMesh(new THREE.PlaneGeometry(1, 1), blendKeepAlpha(new THREE.MeshBasicMaterial({ map: softSprite(), transparent: true, opacity: 0.2, depthWrite: false, color: '#ffffff' })), NB)), mx = new THREE.Matrix4(), bs = V(1, 1, 1), bp = V(0, 0, 0), hc = V(0, 0, 0); br.name = 'breath'; br.userData.flies = true; br.frustumCulled = false; s.add(br);
   w.after.push((T, ww) => { const cold = sm(W(134), W(140), T) * (1 - sm(W(214), W(218), T)); br.visible = cold > 0.01; if (!br.visible) return; const L = w.cards.filter((c) => c.group.visible && c.name !== 'rivalBack').slice(0, 12); for (let i = 0; i < NB; i++) { const c = L[i % 12]; let r = 0; if (c) { const n = Math.floor(i / 12), u = ((T + 0.37 * (i % 12)) / 1.5 + n * 0.06) % 1, k = u < 0.7 ? u / 0.7 : 0; c.headCenter(hc); if (k > 0) { r = 0.32 * c.size * (0.35 + k) * Math.sin(Math.PI * k) * cold; bp.copy(hc).add(V((0.2 + 0.26 * k) * c.size, -0.20 * c.size + 0.16 * k + 0.02 * n, 0)); bp.addScaledVector(dirV.copy(ww.camera.position).sub(hc).normalize(), 0.2); } } if (!r) bp.set(0, -40, 0); bs.setScalar(Math.max(r, 1e-4)); mx.compose(bp, ww.camera.quaternion, bs); br.setMatrixAt(i, mx); } br.instanceMatrix.needsUpdate = true; });
   const place = (g, T) => { const q = ship(T); g.position.set(0, q.y, q.z); g.rotation.set(q.pitch, q.yaw, q.roll, 'YXZ'); g.updateMatrixWorld(true); };
   api.steps.push((T, ww) => { const wrap = T > END + 0.62; place(A, T); A.visible = true; A.rig.visible = T > 14.72; A.userData.popOk = 'the masts go in while she is out of the picture'; A.nameplate.visible = true;
     A.sails(sm(24.2, 26, T) * (1 - sm(W(134), W(141), T)) + (T > EV.drop ? sm(EV.drop + 0.36, EV.drop + 0.86, T) * (1 - sm(EV.furl0, EV.furl1, T)) : 0)); A.flag(T); const wind = 0.9 + 1.6 * sm(24, 30, T) * (1 - sm(W(131), W(134), T)) + 2.4 * night(T); A.wheel.rotation.z = -(T * 1.1) - 1.2 * Math.max(0, Math.min(T, W(131)) - 24) - 3.2 * Math.max(0, Math.min(T, 66) - 58.5); void wind; void wrap; const k = sm(EV.lamps, EV.lamps + 0.95, T) * (1 - sm(W(213) + 0.1, W(215) + 0.2, T)); A.lamps(k, T > W(186) && T < EV.flip, ww.camera); lamps.forEach((l, i) => (l.intensity = 34 * sm(0.15 + 0.25 * i, 0.5 + 0.25 * i, k)));
-    N.visible = T > EV.swap; if (N.visible) place(N, 0.0);
-    const c = sharp(T); B.visible = c.seen; B.position.set(c.x, c.y - 7.5 * c.sink ** 1.4, c.z); B.rotation.z = c.roll; B.fold(c.fold, T); B.sails(1 - 0.0 * c.fold); });
+    N.visible = T > EV.swap; if (N.visible) place(N, 0.0); for (const q of N.plates) { const k = sm(END + 0.1, END + 0.9, T); q.visible = k > 0.21; q.material.opacity = k; }      // the next hull gets its name as the film goes back to its start
+    const c = sharp(T); B.visible = c.seen; B.position.set(c.x, c.y - 15 * c.sink ** 1.3, c.z); B.rotation.z = c.roll; B.fold(c.fold, T); B.sails(1 - 0.0 * c.fold); });
   w.run = (T, cam) => {
     w.camera = cam; w.T = T; const k = camAt(T); cam.position.set(k[0], k[1], k[2]); cam.rotation.set(k[4], k[3], 0, 'YXZ'); cam.fov = k[5]; cam.updateProjectionMatrix(); cam.updateMatrixWorld(true);
     for (const f of api.steps) f(T, w); for (const f of w.early) f(T, w);
@@ -40,11 +40,12 @@ function world() {
 /** One beat: a window on the shared world. stars: whom the beat is about, and when (everyone else is background for the framing audit). */
 function beat(s, stars = {}, st = () => ({})) {
   const g = world(), w = new World(); w.scene = g.scene; w.cards = g.cards.slice(); w.sun = g.sun; w.grade = g.grade; w.C = g.C; w.api = g.api; w.mirror = g.api.mirror; w.len = s.to - s.from;
+  w.cameraFn = (t, c) => { const k = camAt(s.from + t); c.position.set(k[0], k[1], k[2]); c.rotation.set(k[4], k[3], 0, 'YXZ'); c.fov = k[5]; c.updateProjectionMatrix(); };      // the lens alone, for the camera check
   w.update = (t) => { const T = s.from + t; w.T = T; for (const c of g.cards) { const q = stars[c.name]; c.extra = !(q && q.some((r) => within(T, r))); } const f = g.run(T, w.camera); w.dof = { focus: f, strength: 0.15 * f }; };
   const { keys = [], focus = [], asserts = [] } = st(g.api, g.C), at = (i) => wordAt(WORDS, s, i); w.keyTimes = keys.map(at); w.focus = focus.map(([name, obj, words, minArea = 0.02, dt = 0.2]) => ({ name, obj: typeof obj === 'function' ? obj : () => obj, minArea, times: words.map((i) => Math.min(w.len, at(i) + dt)) })); w.asserts = asserts.map(([name, fn]) => ({ name, fn: (t) => fn(s.from + t) })); return w;
 }
 const BEATS = [
-  [0, { wright: [[0, 0.7]], explorer: [[W(8), W(16)]] }, (a, C) => ({ keys: [4, 8, 13, 20], focus: [['hull', a.ship.hull, [1, 6], 0.15], ['explorer', C.explorer.mesh, [8, 10], 0.04]] }), true],
+  [0, { wright: [[0, 0.55]], explorer: [[W(8), W(16)]] }, (a, C) => ({ keys: [4, 8, 13, 20], focus: [['hull', a.ship.hull, [1, 6], 0.15], ['explorer', C.explorer.mesh, [8, 10], 0.04]] }), true],
   [23, { rival: [[W(29), EV.wave - 0.1]], rivalSocks: [[W(33), W(35) + 0.2]] }, (a, C) => ({ keys: [24, 29, 35], focus: [['hull', a.ship.hull, [24], 0.1], ['rival', C.rivalSocks.mesh, [34], 0.05]] }), true],
   [36, { rivalSocks: [[W(36), E(45)]] }, (a, C) => ({ keys: [37, 42, 45], focus: [['bowl', a.ship.hull, [42], 0.15], ['rival', C.rivalSocks.mesh, [37, 39], 0.06]] }), true],
   [46, { explorer: [[W(47) + 0.1, W(49)]] }, (a) => ({ keys: [47, 50, 53], focus: [['year 5', a.stacks[4], [51], 0.01]] }), true],
