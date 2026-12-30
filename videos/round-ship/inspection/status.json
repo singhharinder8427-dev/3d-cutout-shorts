@@ -24,9 +24,14 @@
    "2026-12-30 01:47 UTC",
    "storyboard",
    "storyboard v1, at the plan gate"
+  ],
+  [
+   "2026-12-30 02:07 UTC",
+   "stuck",
+   "plan gate: 3 rounds used, last one 2 serious (way home 68-70 s). Repaired and tested, needs the user's or parent's leave for a 4th plan inspection"
   ]
  ],
- "stage": "storyboard",
- "note": "storyboard v1, at the plan gate",
- "time": "2026-12-30 01:47 UTC"
+ "stage": "stuck",
+ "note": "plan gate: 3 rounds used, last one 2 serious (way home 68-70 s). Repaired and tested, needs the user's or parent's leave for a 4th plan inspection",
+ "time": "2026-12-30 02:07 UTC"
 }

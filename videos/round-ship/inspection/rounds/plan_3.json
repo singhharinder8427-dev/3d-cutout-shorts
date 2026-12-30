@@ -1,0 +1,134 @@
+{
+ "gate": "plan",
+ "round": 3,
+ "passed": false,
+ "time": "2026-12-30 02:03 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "72a301111a7e1cae58d046542eebde0fde775fb4596d10667f85370898f4e72c",
+ "sources": "62d7b9fd02471fb3eb45e40af300714edd575557744bfd28be3ac6b2457d3af5",
+ "items": {
+  "T1": [
+   "pass",
+   "words_take.json and the speech recognition of vo.wav hold all 245 script words, last line 'still licking the spoon' included, no stray lines (last word ends 74.30)."
+  ],
+  "T2": [
+   "pass",
+   "Take and script agree word for word in words.js; 'Next,' and both quoted lines as written."
+  ],
+  "T3": [
+   "pass",
+   "tighten_cuts.json: 87.15 s to 74.53 s by pause cuts only; trim.py has no stretch."
+  ],
+  "T4": [
+   "pass",
+   "trim.py cuts only stretches under -39 dB, keeps half of the kept pause on each side with an 8 ms crossfade; speech recognition still hears every word. By numbers, not by ear."
+  ],
+  "T5": [
+   "pass",
+   "70.38-74.30: 16 words in 3.9 s, no faster than the rest; 0.28 s before 'And'."
+  ],
+  "EN-T1": [
+   "pass",
+   "silencedetect on vo.wav: 0.15-0.42 s, the longest 0.42 s at 51.9-52.3, held on purpose for the lift."
+  ],
+  "B1": [
+   "pass",
+   "Followed all arrows on camAt(): one unbroken curve, no cut or fade planned, loop gap 0.000 m. (What the world does at 68.2 is under B3.)"
+  ],
+  "B2": [
+   "pass",
+   "0.0 mallet falling beside the hull, 0.22 chock, 1.5 lens runs round the bow, 2.0-3.4 round bow with the explorer in front of it, 4.0 head shake. Traced block pictures at 0, 0.7, 1.5, 2.0, 2.7, 3.4 all differ."
+  ],
+  "B3": [
+   "fail",
+   "Previz and fjord(T), 68.0-70.5: the stop itself is repaired (13 m/s at 69.8, 1 at 70.0, 0 at 70.06, no jump). But the harbour still races in while it can be seen: 72 m/s at 69.0, 61 at 69.2, 46 at 69.4, 29 at 69.6, and the haze as written in sky.js hides almost nothing at that distance. See faults."
+  ],
+  "B4": [
+   "pass",
+   "26.4-26.8 and 29.1-29.6: cook, sailor and boy side by side, three whole heads, none behind another; at 28.9 the boy's head touches the right edge, clear by 29.1."
+  ],
+  "B5": [
+   "pass",
+   "Compared with the used list: fjord yard, round ship, pack ice, porridge spoon and soap are new; twelve people described with own hair, clothes and boots."
+  ],
+  "B6": [
+   "pass",
+   "Yard, quay with stacks, houses with window boxes, waterfall, flowers in three colours; deck with table, tub, mill, lamps."
+  ],
+  "B7": [
+   "pass",
+   "Effects list: launch wave runs off the stones and leaves them wet to 17 s, net dips her, wreck leaves planks, lift pours then drips, drop rings out; each has contact, reaction, rest."
+  ],
+  "B8": [
+   "pass",
+   "Four hero sounds named. Voice level measured: about -45 dB at 8.35-8.45 just before the wave, and -58 to -66 dB at 51.85-52.2 for the lift. The wave itself falls at 8.76, on 'soaks', not in the gap."
+  ],
+  "B9": [
+   "pass",
+   "Height turns 2.5 per 10 s (limit 3); held level through 3, 5, 6, 9, 14. At the upper end of what the rule allows."
+  ],
+  "B10": [
+   "fail",
+   "route_check.mjs run again on this version: it prints PROBLEMS, boy with hammer, 66 of 67, out of the picture from 60.4; the storyboard says 'no problems found'. Hull outline tests are in and right: x 32-99% at 12.4, 11-98% at 51.3, 33-101% at 72.1."
+  ],
+  "B12": [
+   "pass",
+   "Gangway row and beat 18: plank upright on the quay in two villagers' hands, its foot in the picture at x 27% at 69.5 and 10% at 70.0; swings from x 9% to the rail at x 73% by 70.42 in the picture; rival steps on at 70.52. A hand and a path for every moment; tight, see small fault."
+  ],
+  "B11": [
+   "pass",
+   "72.1-73.0: rival at x 12-15%, head 8% high, beside the hull seen from its end, x 36% to the right edge, fully round underneath; same framing as 12.4. The two shapes can be compared if his belly is drawn wide."
+  ],
+  "EN-B1": [
+   "pass",
+   "Beats 1-4: thick grass, buttercups, harebells, red clover, green water with mountains in it; light goes from summer day to midnight sun, polar night, sunrise, summer."
+  ],
+  "EN-B4": [
+   "pass",
+   "Table names season, light and own colours for every beat; brown oak, grey stone, green slopes; blue only in the ice and polar night, which the story has."
+  ],
+  "EN-B5": [
+   "pass",
+   "51.3-51.7: the round end of the hull fills x 9-14% to the right edge, high out of the ice, one big subject. Crew are specks, as the text now says."
+  ],
+  "EN-B2": [
+   "pass",
+   "No mascot or branding character anywhere in the plan."
+  ],
+  "EN-B3": [
+   "pass",
+   "Compared beat by beat; travel 4.8 m/s (3.3), turning 24.9 deg/s (12.1), 30 moves a minute (37), nearly still 25% (37%). Longest near-still stretch 2.3 s at 23.1, while the coconut is pushed."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B3",
+   "at": 69.2,
+   "weight": "serious",
+   "what": "The fjord still rushes in, in plain sight. The storyboard says 'from 69.2 she only glides, slower and slower'; map.js gives 61 m/s at 69.2, 54 at 69.3, 46 at 69.4, 38 at 69.5: the last 35 m of quay with people on it go by in 0.8 s. The answer says the haze is thick through the fast part, but sky.js fog (density about 0.002 + 0.017 x haze) leaves the quay's end 57% visible at 69.0 (48 m off, 72 m/s), 86% at 69.2, 97% at 69.4. The last round asked for the last 30 m slow, or haze until she is nearly there; neither is so. Make the whole way much shorter (30 to 40 m instead of 100), and/or make the haze really hide the quay until it is about 10 m away; then correct the text."
+  },
+  {
+   "id": "B3",
+   "at": 68.05,
+   "weight": "serious",
+   "what": "New, made by the repair: right at the drop the ice field on the left, about a fifth of the picture and near the lens, shoots out sideways. iceGap goes 1.1 m at 67.95, 2.1 at 68.05, 4.7 at 68.15 (33 m/s) and 50 m/s by 68.4; in the previz the white field is large at 67.95 and gone at 68.10, four or five frames, while the ship is still dropping. Haze does not cover it (92% visible at 15 m). It hides the ring wave rocking the floes, which the plan promises. Let the floes rock and drift apart slowly, and take them away only when the lens no longer sees them or behind real haze."
+  },
+  {
+   "id": "B10",
+   "at": 60.4,
+   "weight": "small",
+   "what": "route_check.mjs ends with PROBLEMS (boy with hammer out at 60.4-60.5; at 60.4 his head is at x 110%). End that test at 60.3 or hold the lens 0.1 s longer, and do not write 'no problems found' before it says so. The new speed test allows 4 + 95 m/s per second left, about 80 m/s at 0.8 s before the quay, so it cannot catch the rush above; test speed together with how visible the quay is."
+  },
+  {
+   "at": 70.2,
+   "weight": "small",
+   "what": "A plank of about 6 m goes from upright to the rail in 0.42 s, and its foot with the two people holding it leaves the picture at the left at about 70.3, before it lands. Start lowering at about 69.8 or stand them a little further right, so that hands and landing are seen together."
+  },
+  {
+   "at": 70.06,
+   "weight": "small",
+   "what": "The text says she stops 'with a nod', but ship(T) fades her bobbing to nothing exactly at the dock (y 0.86-0.87 from 70.0 to 70.4, no pitch). Put the nod into the map."
+  }
+ ],
+ "summary": "Repair check. Gone: the one-frame stop, the gangway without hands, the cut hull outlines, hammer blows and board, the sails without anyone, the late joy, the ice under the quay. Not gone: the harbour still comes in at 40 to 70 m/s while clearly visible, because the haze is far too thin at that distance; and clearing the ice for it now throws a whole ice field out of the picture in about 0.15 s at the drop. Judged from map.js and sky.js numbers and previz stand-ins (the previz draws no haze); nothing judged by ear."
+}

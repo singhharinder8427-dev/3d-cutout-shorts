@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 2,
+ "round": 3,
  "passed": false,
- "time": "2026-12-30 02:00 UTC",
+ "time": "2026-12-30 02:03 UTC",
  "subject": "storyboard.md",
- "subject_sha": "23726a8506be0755894b2f9a6eb86aeb589e1a523921530fe46c6d329476ff7b",
- "sources": "032129f6067c4bca88bc3fc5266b1ebd3fb7b46ada93f44006328e90e81a52d6",
+ "subject_sha": "72a301111a7e1cae58d046542eebde0fde775fb4596d10667f85370898f4e72c",
+ "sources": "62d7b9fd02471fb3eb45e40af300714edd575557744bfd28be3ac6b2457d3af5",
  "items": {
   "T1": [
    "pass",
@@ -41,7 +41,7 @@
   ],
   "B3": [
    "fail",
-   "Previz with real hulls: 12.4 the round hull stands beside the rival (gone); 38.2-39.2 the cook is whole at the table's end (gone); 68.2 no more spin, she lies bow south and her line clears quay and slip (gone). Still failing: the arrival. From fjord(T): 71 m/s at 69.4, 46 m/s at 69.8 with the haze already down to 0.16, 13 m/s at 70.30, then 0 at 70.33. See fault."
+   "Previz and fjord(T), 68.0-70.5: the stop itself is repaired (13 m/s at 69.8, 1 at 70.0, 0 at 70.06, no jump). But the harbour still races in while it can be seen: 72 m/s at 69.0, 61 at 69.2, 46 at 69.4, 29 at 69.6, and the haze as written in sky.js hides almost nothing at that distance. See faults."
   ],
   "B4": [
    "pass",
@@ -68,12 +68,12 @@
    "Height turns 2.5 per 10 s (limit 3); held level through 3, 5, 6, 9, 14. At the upper end of what the rule allows."
   ],
   "B10": [
-   "pass",
-   "route_check.mjs run again: no problems, 66 of 66 things in the picture; tests for hidden heads, cook, sails, ship against slip are there, and previz.mjs draws the real hulls. Two gaps, small, see fault."
+   "fail",
+   "route_check.mjs run again on this version: it prints PROBLEMS, boy with hammer, 66 of 67, out of the picture from 60.4; the storyboard says 'no problems found'. Hull outline tests are in and right: x 32-99% at 12.4, 11-98% at 51.3, 33-101% at 72.1."
   ],
   "B12": [
-   "fail",
-   "Chair, skis and hat rows are right now. The new gangway row is not: it says the plank is up 'when the lens arrives', but the lens is on that spot from 69.8 without a break and the quay still moves until 70.33. See fault."
+   "pass",
+   "Gangway row and beat 18: plank upright on the quay in two villagers' hands, its foot in the picture at x 27% at 69.5 and 10% at 70.0; swings from x 9% to the rail at x 73% by 70.42 in the picture; rival steps on at 70.52. A hand and a path for every moment; tight, see small fault."
   ],
   "B11": [
    "pass",
@@ -103,42 +103,32 @@
  "faults": [
   {
    "id": "B3",
-   "at": 69.8,
+   "at": 69.2,
    "weight": "serious",
-   "what": "The fjord still rushes in and then stops dead. Storyboard: it 'comes slowly out of the spring haze'. map.js fjord(): 71 m/s at 69.4 (haze 0.52), 59 at 69.6, 46 at 69.8 (haze 0.16), 34 at 70.0 (haze 0.04), 13 at 70.30, then 0 from 70.33 in one frame, with the quay edge about 2 m beside the lens (x 3.4 against 5). The whole harbour whips past in clear air and halts with a jerk while the ship does not react. The curve must end at zero speed (no '10 * b' term) and the last 30 m must be slow, or stay in haze until she is nearly there; let the ship nod as she stops."
+   "what": "The fjord still rushes in, in plain sight. The storyboard says 'from 69.2 she only glides, slower and slower'; map.js gives 61 m/s at 69.2, 54 at 69.3, 46 at 69.4, 38 at 69.5: the last 35 m of quay with people on it go by in 0.8 s. The answer says the haze is thick through the fast part, but sky.js fog (density about 0.002 + 0.017 x haze) leaves the quay's end 57% visible at 69.0 (48 m off, 72 m/s), 86% at 69.2, 97% at 69.4. The last round asked for the last 30 m slow, or haze until she is nearly there; neither is so. Make the whole way much shorter (30 to 40 m instead of 100), and/or make the haze really hide the quay until it is about 10 m away; then correct the text."
   },
   {
-   "id": "B12",
-   "at": 70.4,
+   "id": "B3",
+   "at": 68.05,
    "weight": "serious",
-   "what": "The gangway has no moment to be put up. Ship's end and quay are both in the picture without a break from 69.8 to 70.7; the quay slides against the ship until 70.33 and the villagers have 'just let go' of the plank at 70.4, with the rival stepping on it at 70.5. A plank of about 6 m would appear in one frame in the middle of the picture, right before its word. Show it: dock earlier and let two villagers lower it from the quay (or the crew push it out from the rail) with hands on it, or take that spot out of the picture while it is laid."
+   "what": "New, made by the repair: right at the drop the ice field on the left, about a fifth of the picture and near the lens, shoots out sideways. iceGap goes 1.1 m at 67.95, 2.1 at 68.05, 4.7 at 68.15 (33 m/s) and 50 m/s by 68.4; in the previz the white field is large at 67.95 and gone at 68.10, four or five frames, while the ship is still dropping. Haze does not cover it (92% visible at 15 m). It hides the ring wave rocking the floes, which the plan promises. Let the floes rock and drift apart slowly, and take them away only when the lens no longer sees them or behind real haze."
   },
   {
    "id": "B10",
-   "at": 70.3,
+   "at": 60.4,
    "weight": "small",
-   "what": "route_check has no test for the world's own speed or its stop (fjord), and the 'round hull' test measures points at her middle, hidden behind the near end: the real outline runs to x 103-108% at 12.4, 51.1-51.7 and 72.1, so the right side is cut by a few percent although the plan says 'both sides inside'. She still reads round. Aim a little to the right."
+   "what": "route_check.mjs ends with PROBLEMS (boy with hammer out at 60.4-60.5; at 60.4 his head is at x 110%). End that test at 60.3 or hold the lens 0.1 s longer, and do not write 'no problems found' before it says so. The new speed test allows 4 + 95 m/s per second left, about 80 m/s at 0.8 s before the quay, so it cannot catch the rush above; test speed together with how visible the quay is."
   },
   {
-   "at": 59.0,
-   "what": "First hammer blow at 59.0 falls outside the picture (board at x 217%), and at 59.3 the boy is half in at the right edge. Put the blows at about 59.4 and 59.7. The boy's head also touches the board's right edge from 59.3 to 60.3: move him a little to the right or behind the post, so all of PLEASE DO NOT RESCUE can be read.",
-   "weight": "small"
+   "at": 70.2,
+   "weight": "small",
+   "what": "A plank of about 6 m goes from upright to the rail in 0.42 s, and its foot with the two people holding it leaves the picture at the left at about 70.3, before it lands. Start lowering at about 69.8 or stand them a little further right, so that hands and landing are seen together."
   },
   {
-   "at": 69.4,
-   "what": "The quay slides through the ice field: at 69.4 the field still reaches z 41 on the quay's side while the quay's end is at z 12; a white patch lies under the quay in the previz. Clear the ice on that side earlier.",
-   "weight": "small"
-  },
-  {
-   "at": 70.5,
-   "what": "Sails are full at 70.53 and furled at 70.6 in the previz, in the picture, and the storyboard has nobody taking them in. Say who furls them and when, or leave them set until they are out of the picture.",
-   "weight": "small"
-  },
-  {
-   "at": 51.5,
-   "what": "Beat 13 still lists the boy's scream, the lift by the sailor and the kissed ladle, but from 50.8 to 51.9 the crew are specks behind the rail. Start their joy at 50.4, while heads are still readable, or let the cook's relief carry it at 52.",
-   "weight": "small"
+   "at": 70.06,
+   "weight": "small",
+   "what": "The text says she stops 'with a nod', but ship(T) fades her bobbing to nothing exactly at the dock (y 0.86-0.87 from 70.0 to 70.4, no pitch). Put the nod into the map."
   }
  ],
- "summary": "Five of the six serious points of round one are repaired: the round hull is there on 'porridge bowl', at the lift and on 'as round as the ship', the three men and the cook are seen, and the spin is gone. The new way home still fails: the harbour races past in clear air and stops in one frame at 70.33, and the gangway has no way of getting there while we look at the spot. Judged from map.js numbers and previz pictures with stand-ins; nothing judged by ear."
+ "summary": "Repair check. Gone: the one-frame stop, the gangway without hands, the cut hull outlines, hammer blows and board, the sails without anyone, the late joy, the ice under the quay. Not gone: the harbour still comes in at 40 to 70 m/s while clearly visible, because the haze is far too thin at that distance; and clearing the ice for it now throws a whole ice field out of the picture in about 0.15 s at the drop. Judged from map.js and sky.js numbers and previz stand-ins (the previz draws no haze); nothing judged by ear."
 }

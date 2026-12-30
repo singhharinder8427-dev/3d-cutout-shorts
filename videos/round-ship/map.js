@@ -30,7 +30,7 @@ export const EV = {
   up0: W(186), up1: W(191) - 0.02, give: W(191) + 0.12,
   lamps: W(211) - 0.1,
   open: W(218), drop: W(221) + 0.08,
-  flip: W(216) + 0.1, home: W(221) + 0.1, dock: W(228) + 0.32, plank0: W(228) + 0.26, plank1: W(229) + 0.04, furl0: W(226) + 0.1, furl1: W(230),
+  flip: W(216) + 0.1, swap: W(224) + 0.36, dock: W(228) + 0.32, plank0: W(228) - 0.12, plank1: W(229) - 0.04, home: W(222), furl0: W(227) + 0.1, furl1: W(230) + 0.1,
 };
 // ---------------------------------------------------------------- the round ship
 /** How far the hull has come down the slip: its middle's z. */
@@ -51,9 +51,9 @@ export function ship(T) {
   if (T > W(115)) pitch *= 1 - sm(W(115), W(119), T);
   if (T > EV.close1) {
     const up = sm(EV.lift0, EV.lift1, T) - sm(EV.drop, EV.drop + 0.26, T), q = T - EV.close1, sq = q < 7 ? 0.012 * Math.sin(T * 23) * (1 - sm(0, 1.2, q)) : 0;
-    y = LIFT * up + HIGH * sm(EV.drop, EV.home + 0.6, T) + (T > EV.lift0 && T < EV.lift1 + 1 ? 0.05 * Math.sin((T - EV.lift0) * 13) * (1 - sm(EV.lift0, EV.lift1 + 0.6, T)) : 0);
+    y = LIFT * up + HIGH * sm(EV.drop, EV.swap, T) + (T > EV.lift0 && T < EV.lift1 + 1 ? 0.05 * Math.sin((T - EV.lift0) * 13) * (1 - sm(EV.lift0, EV.lift1 + 0.6, T)) : 0);
     roll = sq + 0.075 * up * (1 + 0.9 * (1 - sm(EV.lift1, EV.lift1 + 0.7, T)) * Math.sin((T - EV.lift0) * 3)); pitch = -0.035 * up;
-    const d = T - EV.drop - 0.26; if (d > 0) { y += -0.5 * Math.exp(-d * 1.5) * Math.sin(d * 5.2) + 0.08 * Math.sin(T * 1.8) * sm(0, 1.5, d) * (1 - sm(EV.dock - 0.6, EV.dock, T)); roll += 0.12 * Math.exp(-d * 0.9) * Math.sin(d * 4.2); }
+    const d = T - EV.drop - 0.26; if (d > 0) { y += -0.5 * Math.exp(-d * 1.5) * Math.sin(d * 5.2) + 0.08 * Math.sin(T * 1.8) * sm(0, 1.5, d) * (1 - sm(EV.dock - 0.6, EV.dock, T)); roll += 0.12 * Math.exp(-d * 0.9) * Math.sin(d * 4.2); const n = T - EV.dock; if (n > 0) { pitch += 0.045 * Math.exp(-n * 1.7) * Math.sin(n * 5.5); y += 0.10 * Math.exp(-n * 1.5) * Math.sin(n * 5.5 + 1.2) * sm(0, 0.15, n); } }
     yaw = T > EV.flip ? Math.PI : 0;      // turned round while the lens looks at the boards of the years: she comes home bow first
   }
   return { y, z, roll, pitch, yaw };
@@ -69,16 +69,15 @@ export const SHARP = { L: 21, B: 2.4, deck: 2.0, rail: 2.85, x: -9.7 };
 const SR = curve([[W(94), -11.8, 30], [W(97), -11.2, 13], [W(101), -10.1, 3.5], [W(104), -9.8, 0.4], [W(115), -9.7, 0], [W(128), -9.7, 0], [LEN, -9.7, 0]]);
 export const sharp = (T) => { const [x, z] = SR(T), h = heaveSea(T); return { x, z, seen: T > W(94) && T < W(166), y: h * 0.5 * Math.sin(T * 1.7 + 2), roll: 0.07 * h * Math.sin(T * 1.5), crack: sm(EV.crack, EV.crack + 0.5, T), fold: sm(EV.crack, EV.crack + 1.5, T), sink: sm(E(144) + 0.5, W(166), T) }; };
 // ---------------------------------------------------------------- what comes and goes: the fjord (its offset), the ice (how far each field still is from the ships)
-/** The way home, 0..1: she gathers way, and glides to a stop (speed 0 at both ends, slow at the quay). */
-const homeway = (T) => { const u = clamp01((T - EV.home) / (EV.dock - EV.home)), p = 2.6; return 1 - (1 - u) ** p * (1 + p * u); };
-export const fjord = (T) => { const a = T - EV.sail; if (a <= 0) return [0, 0]; if (T < W(140)) return [0, 0.9 * a * a + 1.4 * Math.max(0, a - 3) ** 2.35]; return [0, 100 * (1 - homeway(T))]; };
-export const fjordSeen = (T) => T < EV.close0 + 0.3 || T > EV.drop + 0.3;
+/** The last ten metres of the way home, 0..1: slower and slower, to a stop. The rest of the voyage passes while the lens looks up into the falling sails (EV.swap: nothing at or below the horizon is in the picture). */
+const homeway = (T) => { const u = clamp01((T - EV.swap) / (EV.dock - EV.swap)); return 1 - (1 - u) ** 2; };
+export const fjord = (T) => { const a = T - EV.sail; if (a <= 0) return [0, 0]; if (T < W(140)) return [0, 0.9 * a * a + 1.4 * Math.max(0, a - 3) ** 2.35]; return [0, 10 * (1 - homeway(T))]; };
+export const fjordSeen = (T) => T < EV.close0 + 0.3 || T > EV.swap;
 /** The spring haze that hides the fjord until she is near: 1 = thick .. 0 = clear. */
-export const haze = (T) => sm(EV.open, EV.drop + 0.2, T) * (1 - sm(EV.home + 0.75, EV.dock - 0.25, T));
-export const iceGap = (T) => (T < W(170) ? 34 * (1 - sm(EV.close0 - 0.2, EV.close1 + 0.02, T) ** 0.8) : 0) + 1.1 * sm(EV.open, EV.drop, T) + 33 * sm(EV.drop + 0.05, EV.home + 1.0, T);
-/** When she sails home the ice stays behind: it goes north. */
-export const iceZ = (T) => -100 * homeway(T);
-export const iceSeen = (T) => T > W(123) && T < EV.dock - 0.1;
+export const haze = (T) => sm(EV.open, EV.drop + 0.2, T) * (1 - sm(EV.swap + 0.1, EV.dock - 0.35, T));
+export const iceGap = (T) => (T < W(170) ? 34 * (1 - sm(EV.close0 - 0.2, EV.close1 + 0.02, T) ** 0.8) : 0) + 1.1 * sm(EV.open, EV.drop, T) + 1.5 * sm(EV.drop + 0.1, EV.swap + 0.3, T);
+export const iceZ = () => 0;
+export const iceSeen = (T) => T > W(123) && T < EV.swap;
 // ---------------------------------------------------------------- people's places
 export const EXPL1 = [5.95, 13.1], TUB = [6.8, 12.75], WRIGHT = [-5.75, 21.2], PIN = [-4.75, 21.5], RIVAL = [5.5, -12], CLERK = [8.35, 3.7], STACKS = [12.3, 11.2, 10.1, 9, 7.9].map((x) => [x, 7.6]);
 export const TABLE = [0, DECK + 0.76, 1.2], CREW7 = [[3.0, 2.95], [3.1, 2.1], [3.05, 3.8]], RX = -7.95, EXP8 = [-3.35, 0.2];
@@ -134,7 +133,7 @@ export const ROUTE = [
   // 16: the board; her name; out over the ice; up to the mill; back until every lamp is lit
   K(W(195) + 0.3, [10.5, 2.5, -7.2], [11.75, 1.45, -11.6], 58, 4.5), K(W(197) + 1.0, [10.3, 2.3, -7.7], [11.75, 1.4, -11.6], 58, 4), K(W(199) - 0.05, [7.0, 3.05, -11.7], [2.0, 3.8, -7.0], 57, 7), K(W(200) + 0.24, [7.1, 3.1, -11.8], [1.9, 3.75, -7.0], 57, 7), K(W(202), [9.6, 3.1, -14.8], [4.9, 1.25, -8.6], 59, 7.4), K(E(204), [9.2, 3.12, -14.9], [4.7, 1.3, -8.4], 59, 7.4), K(W(207) + 0.12, [5.2, 8.2, -16.2], [-1.6, 7.6, -4.2], 60, 13), K(W(209), [5.2, 8.4, -16.4], [-1.5, 7.6, -4.2], 60, 13), K(W(212), [7.6, 8.6, -21.5], [0.4, 5.0, -2.0], 64, 20), K(E(213), [8.2, 8.6, -22.0], [0.6, 4.9, -2.0], 64, 20),
   // 17: the boards of the years; round to her end: the ice opens, she drops; behind her, and the fjord comes out of the haze
-  K(W(215) + 0.12, [9.9, 2.8, -16.1], [11.35, 1.55, -11.6], 58, 4.7), K(W(217) + 0.12, [10.4, 2.6, -15.9], [11.4, 1.6, -11.6], 58, 4.4), K(W(219) + 0.1, [7.4, 3.2, -18.2], [0.9, 2.5, -2.0], 63, 15), K(W(222), [7.1, 3.3, -18.4], [0.8, 2.4, -2.0], 63, 15), K(W(225), [3.4, 5.9, -23.0], [1.4, 4.9, 6], 64, 22), K(W(228), [3.6, 5.6, -22.0], [2.0, 4.6, 6], 64, 22),
+  K(W(215) + 0.12, [9.9, 2.8, -16.1], [11.35, 1.55, -11.6], 58, 4.7), K(W(217) + 0.12, [10.4, 2.6, -15.9], [11.4, 1.6, -11.6], 58, 4.4), K(W(219) + 0.1, [7.4, 3.2, -18.2], [0.9, 2.5, -2.0], 63, 15), K(W(222), [7.1, 3.3, -18.4], [0.8, 2.4, -2.0], 63, 15), K(W(224) + 0.14, [5.0, 3.8, -15.6], [0.7, 14.6, -2.5], 60, 14), K(W(225) + 0.12, [4.5, 4.3, -15.8], [0.6, 14.9, -2], 60, 14), K(W(227) + 0.14, [3.5, 5.6, -21.0], [3.75, 2.75, -6], 65, 14), K(W(228) + 0.3, [3.5, 5.3, -20.6], [3.85, 2.45, -6], 65, 14),
   // 18: down the gangway toward us; the two round shapes side by side; the spoon; then along the quay to the slip of frame 0
   K(W(231) + 0.05, [4.2, 3.6, -16.2], [3.3, 2.75, -8.5], 62, 6), K(W(234), [4.35, 3.3, -16.6], [3.9, 2.4, -8.5], 62, 6), K(W(236) + 0.02, [4.5, 2.95, -17.8], [1.4, 2.1, 0], 79, 5.4), K(E(240), [4.45, 2.93, -17.9], [1.35, 2.1, 0], 79, 5.4), KH(W(242), [5.25, 2.85, -15.5], [GANG.b[0], QY, GANG.b[2]], 0.41, 56, 0), KH(END + 0.45, [5.3, 2.84, -15.45], [GANG.b[0], QY, GANG.b[2]], 0.41, 56, 0), K(END + 0.95, [10.2, 4.0, -3.5], [5.5, 3.2, 14], 63, 16), K(END + 1.28, [8.6, 3.5, 8.3], [0.2, 3.7, 21.5], 63, 14), K(END + 1.5, [0.2, 3.15, 12.7], [-2.0, 3.7, 22.0], 62, 10), { ...F0, T: LEN },
 ];
