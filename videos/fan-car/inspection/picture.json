@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 1,
- "passed": false,
- "time": "2026-12-30 06:15 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-30 06:45 UTC",
  "subject": "scene.js",
- "subject_sha": "1a336238ca949e60095960bb398bb0ddc7d574d68c9d56b95ea8a18cc4d03bd1",
- "sources": "4c6a6853db24329fd2b64e9b025df19a291397cc93379f2fc6c99c7b9e2c4e01",
+ "subject_sha": "ef880548766ce84364eafe9f6584b9cdc2deafa3c1344584d819c2a2d775f8a7",
+ "sources": "b15ae2bfb4aa7f21c6e5dee58c9b7d70c9537c1756507d38a116151341d80429",
  "items": {
   "P1": [
    "pass",
@@ -20,8 +20,8 @@
    "faces sharp at 19.6 s (chief), 32.7 s (boss), 47.1 s (driver), 54.0 s (child); no focus hunting in the rows at 32.8-33.4 and 73.0-73.5 s"
   ],
   "P4": [
-   "fail",
-   "wrench: at 2.23 s it hangs at the lower left of the fan ring beside Mechanic A's shin, at 2.27 s it lies across the upper left of the ring under his other hand; about 0.6 m in one frame. The bridge clock also flips from +34 to a dim 00:00 in one frame between 69.90 and 70.00 s. All 17 joins looked at: clean"
+   "pass",
+   "13 stills from 2.17 to 2.60 s: the wrench swings in one path from the ring, past Mechanic A's belt, up to the bolt, no jump. 70.00-70.87 s: +34 stays lit until the clock leaves the picture. 73.90 s against 0.03 s: wrench, people and frog agree"
   ],
   "P5": [
    "pass",
@@ -40,12 +40,12 @@
    "brown cow at 44.5-44.97 s: real head, ears, bell, four separate legs, standing; black and white cow grazes behind; frog at 9.6-10.5 s has proper legs and squats at 10.3 s. No animal walks"
   ],
   "P9": [
-   "fail",
-   "29.6-30.6 s: the boss stands upright and his arms stretch like two long rods down to the rug, about twice to three times the length they have at 30.9 s. Also 64.75-65.05 s: Mechanic A walks behind the car with no arm or hand visible"
+   "pass",
+   "29.37-30.20 s full size: the boss crouches on both boots, arms of normal length on the roll, then on his knees; 30.63-30.93 s he stands up in two steps with the boots in place. 64.75-65.20 s: both arms of Mechanic A are joined to him and visible at the tyre, then the tail"
   ],
   "P10": [
-   "fail",
-   "from 29.9 s the roll runs away from his hands: at 30.2 and 30.5 s the hands hang still over the rug, up to 1 m behind the roll, while it keeps unrolling. Stamp (22.6 and 23.0 s) and green flag (28.0 s) do have the hand on the pole as pivot"
+   "pass",
+   "29.57-29.70 s: both hands are on the roll when it starts to move; from 29.77 s it runs on from that shove and slows down while his hands come back to him. 2.23-2.60 s: a hand is on the wrench all the way"
   ],
   "P11": [
    "pass",
@@ -56,8 +56,8 @@
    "nobody lies, falls or faints in the finished picture; the turned mechanics at 64.8 s keep their shape"
   ],
   "P13": [
-   "fail",
-   "lap-board man, 33.4-33.9 s: the board covers his mouth and chin. Others are whole and readable: chief dry then wink at 20.1 s, boss gleeful at 32.4 s, driver shocked 46.2, grim 46.6, grinning 47.1 s, child amazed 54.2 s"
+   "pass",
+   "33.40-33.80 s: the lap board hangs under his chin, eyes and open mouth free, LAP 38 OF 70 readable above the caption"
   ],
   "P14": [
    "pass",
@@ -100,8 +100,8 @@
    "boss speaks at 13.7-15.5 s and 31.8-32.7 s, chief at 19.6-20.0 s with changing mouth shapes; nobody beside them speaks the words. His mouth closes at 32.80 s while next is ending, hardly visible"
   ],
   "P24": [
-   "fail",
-   "not listed as changed: the boss should kneel at the rug (29.0-30.5 s) and he stands; in beat 17 the five should tear their papers, stamp and faint, but at 63.0-64.4 s they stand in the same place with whole papers and the same poses as at 26.0-27.0 s"
+   "pass",
+   "29.4 s: he crouches at the rug and shoves it. 63.80-64.40 s: papers torn in two, halves falling, bosses hopping off the ground. The fainting is dropped and listed in answers.md; the scene works without it"
   ],
   "P25": [
    "pass",
@@ -134,62 +134,20 @@
  },
  "faults": [
   {
-   "id": "P9",
-   "at": 29.6,
-   "what": "29.6-30.6 s, the running gag's main action: the rival boss stands upright and his arms stretch into two long rods down to the rug, two to three times their normal length. Bring him down to the rug (kneel or bend, as the storyboard says) or let him walk along with the roll, arms at normal length.",
-   "weight": "serious"
-  },
-  {
-   "id": "P4",
-   "at": 2.27,
-   "what": "In the hook, on 'bolts': the wrench jumps in one frame (2.23 to 2.27 s) from the lower left of the ring to its upper left, into the other hand position. scene.js places it at the ring until W(5)+0.12 and at the bolt after that, with nothing in between. Glide it there with the hand on it.",
-   "weight": "serious"
-  },
-  {
-   "id": "P10",
-   "at": 30.2,
-   "what": "The rug roll keeps unrolling up to a metre ahead of the boss's still hands (29.9-30.6 s). Repair together with P9.",
+   "at": 50.2,
+   "what": "50.13-50.30 s: a gap in the oil slides past in the foreground as a light grey patch with hard, straight-cut corners, behind the caption. Reads as a low-detail hole for about 0.2 s. Round the edge or fill the gap.",
    "weight": "small"
   },
   {
-   "id": "P4",
-   "at": 70.0,
-   "what": "The bridge clock, in the upper middle of the picture, flips from +34 to a dim 00:00 in one frame between 69.90 and 70.00 s. Reset it after it leaves the picture (about 70.9 s).",
+   "at": 29.7,
+   "what": "29.70-29.83 s: his right sleeve pokes through the jacket front as a black and red scribble over the chest badge. Only visible in a still.",
    "weight": "small"
   },
   {
-   "id": "P9",
-   "at": 64.8,
-   "what": "Mechanic A 'pushes' the car at 64.75-65.05 s with no arm or hand visible: he only walks behind it.",
-   "weight": "small"
-  },
-  {
-   "id": "P13",
-   "at": 33.6,
-   "what": "The lap board covers the mouth and chin of the man who holds it, 33.4-33.9 s.",
-   "weight": "small"
-  },
-  {
-   "id": "P24",
-   "at": 63.5,
-   "what": "The furious five repeat beat 6: same row, same poses, whole papers. The promised torn papers, stamping foot and fainting are missing and the change is not listed.",
-   "weight": "small"
-  },
-  {
-   "at": 62.3,
-   "what": "Mechanic B sobs with streams of tears while the team wins and the cup goes up (62.15-62.7 s); without the promised hug it reads as grief.",
-   "weight": "small"
-  },
-  {
-   "at": 0.5,
-   "what": "0.0-1.7 s: Mechanic A's upper arms lie across his throat like a scarf while he holds the ring.",
-   "weight": "small"
-  },
-  {
-   "at": 50.5,
-   "what": "A hard white disc on the oil under the car at 49.99-50.6 s (sun reflection) looks like a hole or a lamp.",
+   "at": 64.4,
+   "what": "64.40 s: a falling torn half crosses the crying woman's face at the right edge while the camera already leaves her.",
    "weight": "small"
   }
  ],
- "summary": "Lively, clean and well detailed, with sharp faces, right signs and good joins, but the boss's rod-like arms at the rug and the wrench that jumps in the first three seconds must be repaired. Judged from the 171 one-go stills re-sorted by the time in their file names plus 259 of my own, because the official sheets carry wrong times: sheets.py pairs times with alphabetically sorted files and onego.mjs now restarts the numbering every 80 pictures. No film and no sound were judged."
+ "summary": "Both serious faults (rod arms at the rug, jumping wrench) and all the small ones sent back are gone, and nothing serious broke beside them; three small blemishes remain. Judged from the four repair sheets plus 83 stills of my own, only for the repaired seconds; no film exists and no sound was judged."
 }
