@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 3,
- "passed": false,
- "time": "2026-12-30 02:03 UTC",
+ "round": 4,
+ "passed": true,
+ "time": "2026-12-30 04:21 UTC",
  "subject": "storyboard.md",
- "subject_sha": "72a301111a7e1cae58d046542eebde0fde775fb4596d10667f85370898f4e72c",
- "sources": "62d7b9fd02471fb3eb45e40af300714edd575557744bfd28be3ac6b2457d3af5",
+ "subject_sha": "ecfa111bc99fee1811b753e968ae36f954b454090090dafe41d9999fa40c1a8c",
+ "sources": "ada1a825bdcb9f48f81b0c351f574e8f5745d0f3270b3acd3889969ef9e3a7ec",
  "items": {
   "T1": [
    "pass",
@@ -40,8 +40,8 @@
    "0.0 mallet falling beside the hull, 0.22 chock, 1.5 lens runs round the bow, 2.0-3.4 round bow with the explorer in front of it, 4.0 head shake. Traced block pictures at 0, 0.7, 1.5, 2.0, 2.7, 3.4 all differ."
   ],
   "B3": [
-   "fail",
-   "Previz and fjord(T), 68.0-70.5: the stop itself is repaired (13 m/s at 69.8, 1 at 70.0, 0 at 70.06, no jump). But the harbour still races in while it can be seen: 72 m/s at 69.0, 61 at 69.2, 46 at 69.4, 29 at 69.6, and the haze as written in sky.js hides almost nothing at that distance. See faults."
+   "pass",
+   "fjord(T) and stills 68.7-70.4 drawn with the film's own sky.js, land.js, ice.js: the rush is gone. The quay comes into the picture at about 69.15-69.2 at 12 m/s with 5 m to go, 7 at 69.5, 3.5 at 69.8, 0 at 70.06, no jump. The ice beside her parts at 2 m/s at most from 67.9 to 68.87, and still lies there while she drops. Sails, home, stop and gangway each have an action on their word."
   ],
   "B4": [
    "pass",
@@ -68,8 +68,8 @@
    "Height turns 2.5 per 10 s (limit 3); held level through 3, 5, 6, 9, 14. At the upper end of what the rule allows."
   ],
   "B10": [
-   "fail",
-   "route_check.mjs run again on this version: it prints PROBLEMS, boy with hammer, 66 of 67, out of the picture from 60.4; the storyboard says 'no problems found'. Hull outline tests are in and right: x 32-99% at 12.4, 11-98% at 51.3, 33-101% at 72.1."
+   "pass",
+   "route_check.mjs run again: 'no problems found', 68 of 68 things in the picture, boy with hammer tested to 60.35, new tests for her speed at the quay, the ice and the horizon at the swap. The horizon test does not cover land that stands above the horizon, see the small fault at 68.88."
   ],
   "B12": [
    "pass",
@@ -102,33 +102,25 @@
  },
  "faults": [
   {
-   "id": "B3",
-   "at": 69.2,
-   "weight": "serious",
-   "what": "The fjord still rushes in, in plain sight. The storyboard says 'from 69.2 she only glides, slower and slower'; map.js gives 61 m/s at 69.2, 54 at 69.3, 46 at 69.4, 38 at 69.5: the last 35 m of quay with people on it go by in 0.8 s. The answer says the haze is thick through the fast part, but sky.js fog (density about 0.002 + 0.017 x haze) leaves the quay's end 57% visible at 69.0 (48 m off, 72 m/s), 86% at 69.2, 97% at 69.4. The last round asked for the last 30 m slow, or haze until she is nearly there; neither is so. Make the whole way much shorter (30 to 40 m instead of 100), and/or make the haze really hide the quay until it is about 10 m away; then correct the text."
-  },
-  {
-   "id": "B3",
-   "at": 68.05,
-   "weight": "serious",
-   "what": "New, made by the repair: right at the drop the ice field on the left, about a fifth of the picture and near the lens, shoots out sideways. iceGap goes 1.1 m at 67.95, 2.1 at 68.05, 4.7 at 68.15 (33 m/s) and 50 m/s by 68.4; in the previz the white field is large at 67.95 and gone at 68.10, four or five frames, while the ship is still dropping. Haze does not cover it (92% visible at 15 m). It hides the ring wave rocking the floes, which the plan promises. Let the floes rock and drift apart slowly, and take them away only when the lens no longer sees them or behind real haze."
-  },
-  {
-   "id": "B10",
-   "at": 60.4,
+   "at": 68.88,
    "weight": "small",
-   "what": "route_check.mjs ends with PROBLEMS (boy with hammer out at 60.4-60.5; at 60.4 his head is at x 110%). End that test at 60.3 or hold the lens 0.1 s longer, and do not write 'no problems found' before it says so. The new speed test allows 4 + 95 m/s per second left, about 80 m/s at 0.8 s before the quay, so it cannot catch the rush above; test speed together with how visible the quay is."
+   "what": "The fjord appears in one frame. The storyboard says there is nothing but sails and sky in the picture, but the mountains reach 25-30 degrees up and the lens only looks away from what is below 6 degrees: at 68.87 bare sky, at 68.90 a mountain skyline over almost half the picture, and pale trees and a red house behind the rigging at the bottom, while the lens is nearly still. In the haze it is faint (about 10-15 of 255 on the mountains, about 30 on the trees and house, with my copy of the kit's lit grade), hence small; in clearer air it would be a visible pop. Make the haze at the swap thick enough to hide even the near trees and match the sky colour, then thin it from 68.95; test the skyline, not only the horizon; correct the sentence."
   },
   {
-   "at": 70.2,
+   "at": 68.15,
    "weight": "small",
-   "what": "A plank of about 6 m goes from upright to the rail in 0.42 s, and its foot with the two people holding it leaves the picture at the left at about 70.3, before it lands. Start lowering at about 69.8 or stand them a little further right, so that hands and landing are seen together."
+   "what": "Now that the ice stays, her near end drops into what looks like a closed white sheet: with ice.js as it stands, from 68.0 to 68.3 the only dark water is the narrow crack at the left, and water round her shows from about 68.35, just as the lens goes up. The promised opening, splash and ring wave are hardly seen. Open a dark pool round her near end before 67.9 so that she falls into water."
   },
   {
-   "at": 70.06,
+   "at": 70.3,
    "weight": "small",
-   "what": "The text says she stops 'with a nod', but ship(T) fades her bobbing to nothing exactly at the dock (y 0.86-0.87 from 70.0 to 70.4, no pitch). Put the nod into the map."
+   "what": "The two who lower the plank are better placed (x 17% from 69.7 to 69.9) but slide out at the left before it lands: 10% at 70.2, 5% at 70.3, outside at 70.4; their hands and the plank's foot are in or near the caption band. Hold the lens until 70.4 or stand them 0.5 m further right."
+  },
+  {
+   "at": 0,
+   "weight": "small",
+   "what": "The storyboard's test numbers are a little old: it says jolt 153, 67 things, turning 23.7, 29 moves; the check now prints 150, 68, 24.9, 30."
   }
  ],
- "summary": "Repair check. Gone: the one-frame stop, the gangway without hands, the cut hull outlines, hammer blows and board, the sails without anyone, the late joy, the ice under the quay. Not gone: the harbour still comes in at 40 to 70 m/s while clearly visible, because the haze is far too thin at that distance; and clearing the ice for it now throws a whole ice field out of the picture in about 0.15 s at the drop. Judged from map.js and sky.js numbers and previz stand-ins (the previz draws no haze); nothing judged by ear."
+ "summary": "Repair check: both serious faults are gone; she glides the last ten metres slowly and the ice no longer shoots away at the drop. The nod is in the map and the hammer test is clean. Four small points remain, chiefly the faint one-frame arrival of the mountains at 68.88. Judged from map numbers, previz and trial stills made with the film's own sky, land and ice files without the kit renderer and without people; nothing judged by ear."
 }

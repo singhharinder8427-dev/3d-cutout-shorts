@@ -7,40 +7,40 @@ import { EV, haze, heaveSea, ship } from './map.js';
 const C = (h) => new THREE.Color(h);
 //            zenith     horizon    glow      sun colour  sun  hemi sky   ground   hemi  sea deep  sea light  fog
 const LOOK = {
-  day:   ['#2f78d0', '#c6e2f4', '#fff6dc', '#fff6e6', 2.05, '#b4cdf2', '#7d8a62', 1.25, '#0f4f5c', '#5fb0b0', 0.0016],
-  sea:   ['#2c70c4', '#bcd9ea', '#fff6dc', '#fff6e8', 2.05, '#b4cdf2', '#6f8a94', 1.25, '#0d4a66', '#4aa3b2', 0.0022],
+  day:   ['#2f78d0', '#c6e2f4', '#fff6dc', '#fff6e6', 2.0, '#c0d6f6', '#8f9a74', 1.65, '#0f4f5c', '#5fb0b0', 0.0016],
+  sea:   ['#2c70c4', '#bcd9ea', '#fff6dc', '#fff6e8', 2.0, '#c0d6f6', '#86a0a8', 1.6, '#0d4a66', '#4aa3b2', 0.0022],
   low:   ['#4a86cc', '#f1dfc4', '#ffdf9e', '#ffe6bc', 2.0, '#b2c8f0', '#b9c6d8', 1.2, '#123f58', '#5d9db4', 0.0024],
   mid:   ['#5583c6', '#f3cdb0', '#ffc988', '#ffdcae', 1.95, '#a9bfee', '#b4bfda', 1.15, '#12364f', '#6d93b0', 0.0026],
-  night: ['#071434', '#234a78', '#5f8fd0', '#a9c2ff', 1.05, '#5f86d8', '#3a4f80', 1.0, '#071a30', '#234a68', 0.0034],
+  night: ['#071434', '#234a78', '#5f8fd0', '#a9c2ff', 1.5, '#86a6ea', '#5f78b4', 1.75, '#071a30', '#234a68', 0.0034],
   dawn:  ['#4d74b8', '#f6cbbb', '#ffd9a8', '#ffd9bc', 1.75, '#a8bbe8', '#a9b0cc', 1.15, '#143a54', '#7fa0b6', 0.0030],
 };
-const PLAN = [[0, 'day'], [W(76), 'day'], [W(99), 'sea'], [W(127), 'sea'], [W(132), 'low'], [W(144), 'low'], [W(150), 'mid'], [W(188), 'mid'], [W(196), 'night'], [W(212), 'night'], [W(215) + 0.1, 'dawn'], [W(221), 'dawn'], [W(226), 'day']];
+const PLAN = [[0, 'day'], [W(76), 'day'], [W(99), 'sea'], [W(127), 'sea'], [W(132), 'low'], [W(144), 'low'], [W(150), 'mid'], [W(188), 'mid'], [W(196), 'night'], [W(213) + 0.15, 'night'], [W(216), 'dawn'], [W(221), 'dawn'], [W(226), 'day']];
 const mix = [C('#000'), C('#000'), C('#000'), C('#000'), 0, C('#000'), C('#000'), 0, C('#000'), C('#000'), 0];
 /** The look of the light at T: colours and numbers in the order of LOOK. */
 export function lookAt(T) { let i = 0; while (i + 1 < PLAN.length && PLAN[i + 1][0] <= T) i++; const a = LOOK[PLAN[i][1]], b = LOOK[(PLAN[i + 1] || PLAN[i])[1]], u = PLAN[i + 1] ? sm(PLAN[i][0], PLAN[i + 1][0], T) : 0; a.forEach((v, k) => { if (typeof v === 'number') mix[k] = lerp(v, b[k], u); else mix[k].set(v).lerp(tmp.set(b[k]), u); }); return mix; }
 const tmp = C('#000');
 /** Toward the sun (or the moon). It stands east of north by day, then goes round low in the north: midnight sun. */
-const DIR = track([[0, [0.62, 0.72, -0.34]], [W(128), [0.62, 0.72, -0.34]], [W(133), [-0.52, 0.40, -0.66]], [W(144), [-0.50, 0.38, -0.68]], [W(149), [0.56, 0.36, -0.66]], [W(188), [0.60, 0.38, -0.62]], [W(196), [0.45, 0.62, -0.62]], [W(213), [0.45, 0.62, -0.62]], [W(216), [0.66, 0.30, -0.62]], [W(222), [0.66, 0.36, -0.60]], [W(228), [0.62, 0.72, -0.34]]]);
+const DIR = track([[0, [0.32, 0.74, -0.58]], [W(128), [0.32, 0.74, -0.58]], [W(133), [-0.52, 0.40, -0.66]], [W(144), [-0.50, 0.38, -0.68]], [W(149), [0.56, 0.36, -0.66]], [W(188), [0.60, 0.38, -0.62]], [W(196), [0.45, 0.62, -0.62]], [W(213), [0.45, 0.62, -0.62]], [W(216), [0.66, 0.30, -0.62]], [W(222), [0.66, 0.36, -0.60]], [W(228), [0.32, 0.74, -0.58]]]);
 export const sunDir = (T, v = V(0, 0, 0)) => v.set(...DIR(T)).normalize();
-export const night = (T) => sm(W(189), W(196), T) * (1 - sm(W(213), W(215), T));
+export const night = (T) => sm(W(189), W(196), T) * (1 - sm(W(213) + 0.15, W(216), T));
 
 export function sky(w, api) {
-  const s = w.scene, U = { top: { value: C('#000') }, hor: { value: C('#000') }, glow: { value: C('#000') }, sun: { value: V(0, 1, 0) }, uN: { value: 0 }, uT: { value: 0 }, uH: { value: 0 } };
+  const s = w.scene, U = { top: { value: C('#000') }, hor: { value: C('#000') }, glow: { value: C('#000') }, sun: { value: V(0, 1, 0) }, uN: { value: 0 }, uT: { value: 0 }, uH: { value: 0 }, fogC: { value: s.fog ? s.fog.color : C('#000') } };
   const dome = noRay(new THREE.Mesh(new THREE.SphereGeometry(700, 48, 32), new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, fog: false, uniforms: U,
     vertexShader: 'varying vec3 vD; void main(){ vD = position; vec4 p = projectionMatrix * modelViewMatrix * vec4(position, 1.0); gl_Position = p; }',
-    fragmentShader: `uniform vec3 top, hor, glow, sun; uniform float uN, uT, uH; varying vec3 vD;
+    fragmentShader: `uniform vec3 top, hor, glow, sun, fogC; uniform float uN, uT, uH; varying vec3 vD;
 float h(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); } float n(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f); return mix(mix(h(i), h(i + vec2(1, 0)), f.x), mix(h(i + vec2(0, 1)), h(i + vec2(1, 1)), f.x), f.y); }
 void main(){ vec3 d = normalize(vD); float y = max(d.y, 0.0); vec3 c = mix(hor, top, pow(smoothstep(0.0, 0.62, y), 0.72)); float s = max(dot(d, normalize(sun)), 0.0);
   c += glow * (0.55 * pow(s, 340.0) * 6.0 + 0.22 * pow(s, 22.0) + 0.16 * pow(s, 5.0) * (1.0 - y)) * (1.0 - 0.75 * uN); c = mix(c, vec3(1.0, 0.98, 0.9) * 1.6, smoothstep(0.9993, 0.9996, s) * (1.0 - uN * 0.2));
   if (uN > 0.0) { vec2 g = vec2(atan(d.x, d.z) * 90.0, d.y * 170.0), i = floor(g); float r = h(i); vec2 f = fract(g) - 0.5 - 0.6 * (vec2(h(i + 3.1), h(i + 7.7)) - 0.5); float st = step(0.955, r) * smoothstep(0.17, 0.0, length(f)) * (0.6 + 0.4 * sin(uT * (2.0 + 5.0 * h(i + 1.3)) + r * 90.0)); c += uN * st * vec3(0.85, 0.92, 1.0) * smoothstep(0.03, 0.2, d.y);
     // three curtains of green light that wave slowly; rays in them; violet at the top
     float a = atan(d.x, d.z); for (int k = 0; k < 3; k++) { float q = float(k), base = 0.20 + 0.13 * q + 0.075 * sin(a * (2.0 + q) + uT * 0.35 + q * 2.1) + 0.03 * sin(a * 7.0 - uT * 0.6 + q); float t = (d.y - base) / (0.24 + 0.05 * q); float ray = 0.55 + 0.45 * n(vec2(a * 34.0 + uT * 0.8 + q * 9.0, q * 5.0)); float body = smoothstep(0.0, 0.06, t) * exp(-max(t, 0.0) * 3.4) * ray * (0.65 + 0.35 * sin(a * 3.0 + q * 1.7 + uT * 0.5)); c += uN * body * mix(vec3(0.16, 1.0, 0.52), vec3(0.55, 0.32, 0.95), smoothstep(0.25, 0.95, t)) * (0.85 - 0.17 * q); } }
-  c = mix(c, hor, uH * 0.75); gl_FragColor = vec4(c, 0.0); }` }))); dome.name = 'sky'; dome.renderOrder = -10; dome.frustumCulled = false; s.add(dome);
+  c = mix(c, fogC, uH); gl_FragColor = vec4(c, 0.0); }` }))); dome.name = 'sky'; dome.renderOrder = -10; dome.frustumCulled = false; s.add(dome);
   s.fog = new THREE.FogExp2('#cfe0ee', 0.002);
   const sun = new THREE.DirectionalLight('#fff', 2); sun.castShadow = true; sun.userData.dir = V(0, 1, 0); sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -0.0005; sun.shadow.normalBias = 0.04; s.add(sun, sun.target); const hemi = new THREE.HemisphereLight('#fff', '#888', 1); s.add(hemi); w.sun = sun; w.grade = 'exterior'; api.sun = sun;
   // clouds: big soft ones, far round the horizon; they drift, and fade for the night and in the haze
   const puffs = noRay(new THREE.InstancedMesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: cloudTex2(), transparent: true, depthWrite: false, fog: false, opacity: 0.9 }), 34)); blendKeepAlpha(puffs.material); puffs.name = 'clouds'; puffs.renderOrder = -9; puffs.frustumCulled = false; puffs.userData.flies = true; s.add(puffs); const mx = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler();
-  api.steps.push((T, ww) => { const L = lookAt(T), nn = night(T), hz = haze(T); dome.position.copy(ww.camera.position); U.top.value.copy(L[0]); U.hor.value.copy(L[1]); U.glow.value.copy(L[2]); sunDir(T, U.sun.value); U.uN.value = nn; U.uT.value = T; U.uH.value = hz; s.fog.color.copy(L[1]).lerp(tmp.copy(L[0]), 0.12); s.fog.density = L[10] + 0.017 * hz;
+  api.steps.push((T, ww) => { const L = lookAt(T), nn = night(T), hz = haze(T); dome.position.copy(ww.camera.position); U.top.value.copy(L[0]); U.hor.value.copy(L[1]); U.glow.value.copy(L[2]); sunDir(T, U.sun.value); U.uN.value = nn; U.uT.value = T; U.uH.value = hz; s.fog.color.copy(L[1]).lerp(tmp.copy(L[0]), 0.12); U.fogC.value.copy(s.fog.color); s.fog.density = L[10] + 0.03 * hz;
     sunDir(T, sun.userData.dir); sun.color.copy(L[3]); sun.intensity = L[4] * LIT.daylight.sunK; hemi.color.copy(L[5]); hemi.groundColor.copy(L[6]); hemi.intensity = L[7];
     puffs.material.opacity = 0.92 * (1 - nn) * (1 - 0.7 * hz) * (1 - 0.45 * sm(W(131), W(136), T) * (1 - sm(W(224), W(228), T))); puffs.visible = puffs.material.opacity > 0.01; puffs.material.color.copy(L[2]).lerp(tmp.set('#ffffff'), 0.72);
     for (let i = 0; i < 34; i++) { const a = (i / 34) * TAU + 0.12 * hash(i, 2) + T * 0.0016, el = 0.07 + 0.42 * hash(i, 3) ** 1.7, R = 560, wd = 120 + 170 * hash(i, 4); e.set(0, a + Math.PI, 0); q.setFromEuler(e); mx.compose(V(ww.camera.position.x + Math.sin(a) * R * Math.cos(el), ww.camera.position.y + R * Math.sin(el), ww.camera.position.z + Math.cos(a) * R * Math.cos(el)), q, V(wd * (i % 2 ? 1 : -1), wd * (0.3 + 0.14 * hash(i, 6)), 1)); puffs.setMatrixAt(i, mx); } puffs.instanceMatrix.needsUpdate = true; });
