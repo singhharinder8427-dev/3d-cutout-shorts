@@ -4,3 +4,4 @@
 - Script: waiting for the user's voice take, which is the approval.
 - **Script gate open** (30 Dec 2026, round 2). To settle when the voice comes: the quotation in line 7 begins at "illogical" ("an" is ours), so set the marks that way in the captions, the script and the description. The voice does not change.
 - For the storyboard: the rival's whole crew is taken aboard at line 15 and the spoon goes back to him there; line 5 shows small relics on a floe, not hull parts.
+- 30 Dec 2026: the user's voice take (87.2 s) came through the parent chat: script APPROVED, word for word. Pauses shortened with `trim.py` to 74.5 s, no speed-up, no line cut. Held longer on purpose: after "fjord" (splash), "leap off" (wreck), "whole ship" (lift).
