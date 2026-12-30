@@ -4,9 +4,14 @@
    "2026-12-30 01:07 UTC",
    "script",
    "script and sources ready for the gate"
+  ],
+  [
+   "2026-12-30 01:09 UTC",
+   "waiting_voice",
+   "script gate open, 245 words, about 70 s"
   ]
  ],
- "stage": "script",
- "note": "script and sources ready for the gate",
- "time": "2026-12-30 01:07 UTC"
+ "stage": "waiting_voice",
+ "note": "script gate open, 245 words, about 70 s",
+ "time": "2026-12-30 01:09 UTC"
 }

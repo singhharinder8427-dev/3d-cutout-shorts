@@ -19,14 +19,14 @@ Opened and read on 30 Dec 2026 unless marked. Short names:
 | 6 | He wanted to ride that ice across the polar sea | WikiShip, WikiExp; WHOI "For three years, the ship was carried by the ice across the Arctic" |
 | 7 | "an illogical scheme of self-destruction" | Adolphus Greely, The Forum, August 1891: quoted word for word in Nansen1 ("...without bearing the burden of Dr. Nansen's illogical scheme of self-destruction"); WikiExp. NatGeo: leading authorities "considered it suicidal". Spoken by the narrator as a quotation; no character on screen says it. Not opened: the 1891 magazine itself |
 | 9 | The round ship rolled badly in open sea | FramShip "roll most uncomfortably in the open sea"; WikiShip; Nansen1 "The ship rolled like a log" |
-| 12 | Ice climbed as high as the rail | Nansen2, 5 Jan 1895: the hummock "was bearing down on us violently, reaching as high as the rail"; FramExp: the crew got ready to abandon ship that month |
+| 12 | Ice climbed as high as the rail | Nansen2, 5 Jan 1895: the hummock "was bearing down on us violently, reaching as high as the rail"; FramExp, about the drift as a whole: ice "thrust their way onto the deck"; in January 1895 the crew got ready to abandon ship |
 | 13 | The ice found nothing to grip, went under and lifted her | Nansen1, 9 Oct 1893: "down under us it had to go, and we were slowly lifted up", "lifted several feet"; Nansen2, Aug 1895: 22 inches "as if she had been a feather"; WikiExp "nothing upon which the ice could get a grip"; FramExp "eased upwards, out of the crushing grip"; NatGeo "simply rose up, unharmed" |
 | 16 | Froze in on purpose in 1893 | Nansen1 contents: "(September 25, 1893)"; NatGeo "locked fast in the ice in September"; FramExp |
 | 16 | A windmill on deck ran the electric light | FramShip, WikiShip, NatGeo; Nansen1: port side of the fore-deck; in calm weather petroleum lamps |
 | 17 | Almost three years in the ice | 25 Sept 1893 to 13 Aug 1896 (Nansen1, Nansen2 "Behind us lay three years of work", FramExp): 2 years 10 1/2 months |
 | 17 | Home in one piece | WikiExp "emerged unscathed after three years"; NatGeo "returned safely"; all 13 men lived (NatGeo, FramExp) |
 
-**For the pictures:** 39 m long, 11 m wide (FramShip); three masts, a tall mainmast with a crow's nest; saloon with lamps, a crank organ, an accordion, cards (Nansen1); arc lamp under the skylight; 13 men.
+**For the pictures:** the finds in Greenland were small relics of the crew (papers, clothing), so show those on a floe, never big pieces of hull. The rival's whole crew is taken aboard with him, and the spoon is given back there. 39 m long, 11 m wide (FramShip); three masts, a tall mainmast with a crow's nest; saloon with lamps, a crank organ, an accordion, cards (Nansen1); arc lamp under the skylight; 13 men.
 Green aurora, a deep blue sky behind the dark mill sails (Nansen1). Ice noise "like thunder", then "like all the pipes of an organ" (Nansen1). Launch was in October; the green summer fjord is staging.
 
 ## Invented (say so in the description)
