@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 1,
- "passed": false,
- "time": "2026-12-30 03:40 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-30 04:01 UTC",
  "subject": "scene.js",
- "subject_sha": "ebb63926f17dc206eb1ba4d4945d4c62914331b9195da2e5411ac4b1725f74e4",
- "sources": "998b3ed969534bf6dbca70240324815425e8d2ebf215d926839f81ef71f3cd2f",
+ "subject_sha": "d2e789f0fdf90f12c362f2498cb2e250aba55859d298821a1bab5a849ea94a6f",
+ "sources": "0d5924d0d4eb66c5e8422f2a4d78537d98014fc7352d9da746056b52981ce81f",
  "items": {
   "P1": [
    "pass",
@@ -28,8 +28,8 @@
    "report: light none; joins 47.91/47.94, 59.61/59.64, 70.35/70.38 have the same light and shadows"
   ],
   "P6": [
-   "fail",
-   "53.8-54.8 s: the blonde skater slides along the deck standing upright on two flat boots, no blades and no stride (the other one has a blade and a lifted leg). Admiral 28.9-30.0 and inventor 37.9-38.2 do take steps"
+   "pass",
+   "53.6-54.8 s: both skaters now have one bent, lifted leg, blade seen under her boot at 53.80 and his at 53.60; the twirl at 54.45 s follows through to his back"
   ],
   "P7": [
    "pass",
@@ -40,8 +40,8 @@
    "no walking animal; only two chicks in the nest and a trout in ice"
   ],
   "P9": [
-   "fail",
-   "73.97-74.73 s: the admiral's sleeve ends to the right of the glass, his fist is a loose dark disc seen through the glass, and the glass hangs in front of his beard held by nothing"
+   "pass",
+   "73.97, 74.40, 74.60, 74.73 s at full size: fist on the side of the glass, black forearm folds back from the cuff, sleeve joined to the body; same grip at 47.55, 72.6, 73.93, 75.65 s"
   ],
   "P10": [
    "pass",
@@ -72,8 +72,8 @@
    "nearest passes looked at: runway 24.8-25.9, admiral 75.5-75.72 s (lens goes by his shoulder, chair edge only); planes pass above at 8.6-8.9 s"
   ],
   "P17": [
-   "fail",
-   "2,000 FT flag, 23.6-26.3 s and 65-68 s: spelled right and readable, but the 2 and the T run into the black border on both sides (full size 23.75, 25.75 s). STEEL, BRITAIN, JASPER, JULY, 60 FT are inside their edges"
+   "pass",
+   "23.75, 25.75, 65.4, 67.9 s: 2,000 FT sits inside the black border with yellow all round"
   ],
   "P18": [
    "pass",
@@ -93,15 +93,15 @@
   ],
   "P22": [
    "fail",
-   "56-59.6 s, the parking lot: the melted heaps are flat even blue-grey discs without reflection or wet edge (58.3, 59.15), and the hubcap in the big heap is a dark knob on a pure white torn crescent, like a hole. The rest of the film is rich"
+   "56.4-58.8 s: puddles now show sky and mud (58.6, 59.2), but the hubcap is still a pure white ring with a grey knob, like an eyeball in the snow, and from 58.57 to 58.70 s it flares up into a white glowing blob"
   ],
   "P23": [
    "pass",
    "admiral's mouth works at 13.58-14.37 and 32.78-33.13 s; the others only smile or gasp"
   ],
   "P24": [
-   "fail",
-   "storyboard beat 9 says the corporal and the block are both in the picture for the flash: at 43.37-43.70 and also 36.93 s only the gun's tip is at the left edge, the shooter is out of the picture. The marmot of beat 10 is missing. In beat 16 he does not suck at the straw. None of these is in the maker's list of changes"
+   "pass",
+   "36.5-37.13 and 43.37-43.60 s: corporal, pistol and block in one picture at both flashes (he is cut by the left edge at 43.3-43.4); straw reaches the moustache at 73.97-74.73 s; the missing marmot is now listed"
   ],
   "P26": [
    "pass",
@@ -134,75 +134,26 @@
  },
  "faults": [
   {
-   "id": "P9",
-   "at": 74.0,
-   "what": "73.97-74.73 s, on 'still waiting for': the glass is not in his hand. Sleeve ends beside it, the fist is a loose disc behind the glass. Closest prop in the last joke, for 0.8 s",
-   "weight": "serious"
-  },
-  {
-   "id": "P6",
-   "at": 54.0,
-   "what": "53.8-54.8 s: blonde skater slides upright on two boots without blades or a stride",
-   "weight": "small"
-  },
-  {
-   "id": "P17",
-   "at": 25.7,
-   "what": "2,000 FT lettering touches the flag's black border left and right",
-   "weight": "small"
-  },
-  {
    "id": "P22",
-   "at": 58.3,
-   "what": "56-59.6 s: puddles are flat blue-grey discs; hubcap in the big heap has a torn pure white crescent round it",
+   "at": 58.6,
+   "what": "hubcap in the big heap: white ring with a grey knob, looks like an eye; its highlight blooms to a glowing white blob within 0.2 s at 58.57-58.8 s. Darker, rougher metal would cure it",
    "weight": "small"
   },
   {
-   "id": "P24",
-   "at": 43.4,
-   "what": "the shooter is out of the picture at both shots (36.93, 43.40 s), only the gun tip shows; marmot missing; no list entry",
+   "at": 58.65,
+   "what": "58.6-58.85 s: he knocks with the broom but both his hands are below and beside the handle, no fist round it",
    "weight": "small"
   },
   {
-   "at": 47.5,
-   "what": "The bullet sticks out through the side wall of the glass. It is longer than the glass is wide and lies across it: 47.5-47.9, 49.8-51.9 and the whole last gag 70.8-75.65 s, where the lens passes right by it (75.60). 'Only the bullet in his empty glass' is the joke, and it reads as a glass pierced by a brass spike",
-   "weight": "serious"
-  },
-  {
-   "at": 74.4,
-   "what": "73.3-74.7 s: the straw points at his cheek and eye, beside a closed moustache; the dry slurp cannot be seen",
+   "at": 16.5,
+   "what": "15.4-17.3 s: the upper end of the boat hook ends in front of her sleeve, her fists are beside it, not on it",
    "weight": "small"
   },
   {
-   "at": 72.6,
-   "what": "the point of the beard comes out again below the seat, between his legs (72.5-75.5 s)",
-   "weight": "small"
-  },
-  {
-   "at": 31.7,
-   "what": "glass at 31.30 and straw at 31.67 s are there from one frame to the next, not drawn out of the jacket",
-   "weight": "small"
-  },
-  {
-   "at": 16.45,
-   "what": "16.3-16.7 s: the waves cut the submarine's hull so that it looks bent, its bow lies inside the freighter",
-   "weight": "small"
-  },
-  {
-   "at": 68.3,
-   "what": "captions sit on the lettering ICE TEST TANK (17.97, 18.5, 22.4, 67.9-69.3 s), both harder to read",
-   "weight": "small"
-  },
-  {
-   "at": 15.5,
-   "what": "15.4-15.8 s: the engineer smiles on 'submarines'; the storyboard has her biting her lip",
-   "weight": "small"
-  },
-  {
-   "at": 43.6,
-   "what": "43.4-44.2 s: the bullet spins in front of the block for 0.8 s before it bounces; the bounce comes late, though on its word",
+   "at": 31.8,
+   "what": "straw goes from the hand at the left armrest to the glass on his other side in one frame (31.77 to 31.80 s), with the change of pose",
    "weight": "small"
   }
  ],
- "summary": "Camera, joins, light, colours and signs hold up in every sheet and about 125 extra stills; sound and real motion were not judged. Two cheap repairs are needed in the closing gag: the bullet pokes through the glass wall, and the glass leaves his hand at 74 s."
+ "summary": "Repair check of round 1: both serious faults are gone. The bullet stands inside the glass in every still from 47.5 to 75.65 s and his fist holds the glass at 74 s; of the small ones only the hubcap is still wrong. Judged from the repaired sheets and 64 extra stills; real motion, motion blur and sound were not judged."
 }

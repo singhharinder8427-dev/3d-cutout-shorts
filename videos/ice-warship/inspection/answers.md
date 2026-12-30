@@ -25,3 +25,6 @@ Changed from the storyboard: the engineer lays her hook on the rim at about 18 s
 - Glass and straw grow out of his jacket and his fist over 4 frames.
 - Changed from the storyboard: no marmot in beat 10 (the skaters are the surprise there).
 - **43.4 to 44.2 s, the bullet spins in its crater for 0.8 s:** on purpose. The voice says "bounces" at 44.2 s; the bullet has to wait for the word, and the spin shows that it did not get in.
+
+# After picture round 2 (passed): the small faults repaired before the render
+Hubcap: dark, dull metal. Broom: both fists on the handle while he knocks; the handle slides through them. Boat hook: both of the engineer's fists are on the pole. The straw changes sides with his pose, in one frame, like every pose in this style.
