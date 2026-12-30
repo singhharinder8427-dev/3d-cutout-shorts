@@ -38,3 +38,7 @@ What the machine marks as LOOK and why it stays. Everything else it found (five 
 **Black blocks:** every one of the 2283 frames of the finished file searched: none.
 **Speech recognition on the finished mix:** every word heard, "Fram" only spelled otherwise.
 **Two files:** `out/round-ship.mp4` with music and effects, `out/round-ship-effects-only.mp4` without music, same picture.
+
+# Answers: final gate, round 1
+**Serious.** The explorer now takes his place at the crates only at 8.3 s, after the lens has passed there and before it looks back (8.5 s); 6.6 to 8.5 s looked at step by step: nobody near the lens. **Small, repaired:** his hand stays on the little flag and pulls at it twice; the arm no longer goes through bowl or ice. Seconds 0 to 12 are drawn again, the rest of the film is unchanged.
+**Left, small:** crew on the ice at 58.8 s (one of them waves from the deck at 62-64 s), soft edges of the spray at 51 s, unlit lamps, the rail at 57.8 s, the next hull on the slip (the loop needs it), the tongue.
