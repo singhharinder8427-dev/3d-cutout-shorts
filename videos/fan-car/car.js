@@ -43,7 +43,7 @@ export function fanUnit() {
 }
 /** A dented trash can lid, handle towards -x. */
 export function lid() {
-  const g = new THREE.Group(), K = new Kit(), gal = SD('#b9c2c6', { roughness: 0.34, metalness: 0.5, side: THREE.DoubleSide }), dk = SD('#7d878c', { roughness: 0.4, metalness: 0.5 }), R = FR * 1.10; K.add(gal, new THREE.LatheGeometry([[0, 0.085], [0.12, 0.083], [0.16, 0.07], [0.28, 0.062], [0.32, 0.048], [0.44, 0.04], [0.5, 0.018], [R, 0.012], [R + 0.012, 0], [R + 0.008, -0.055], [R - 0.004, -0.055]].map(([r, y]) => new THREE.Vector2(Math.max(1e-4, r), y)), 48).rotateZ(Math.PI / 2));
+  const g = new THREE.Group(), K = new Kit(), gal = SD('#c3cbd0', { roughness: 0.5, metalness: 0.15, side: THREE.DoubleSide }), dk = SD('#8f999e', { roughness: 0.5, metalness: 0.2 }), R = FR * 1.10; K.add(gal, new THREE.LatheGeometry([[0, 0.085], [0.12, 0.083], [0.16, 0.07], [0.28, 0.062], [0.32, 0.048], [0.44, 0.04], [0.5, 0.018], [R, 0.012], [R + 0.012, 0], [R + 0.008, -0.055], [R - 0.004, -0.055]].map(([r, y]) => new THREE.Vector2(Math.max(1e-4, r), y)), 48).rotateZ(Math.PI / 2));
   K.add(dk, new THREE.TorusGeometry(R + 0.006, 0.012, 8, 48).rotateY(Math.PI / 2).translate(0.05, 0, 0), new THREE.TorusGeometry(0.09, 0.014, 8, 16, Math.PI).rotateX(0).rotateY(Math.PI / 2).rotateX(0).rotateZ(Math.PI / 2).translate(-0.08, 0, 0)); for (const s of [-1, 1]) K.add(dk, cyl(0.018, 0.018, 0.02, 0, 0, 0, 8).rotateZ(Math.PI / 2).translate(-0.085, 0, s * 0.09)); g.add(K.build()); return g;
 }
 const faceTex = (kind) => paintedTexture(`fc-face-${kind}`, 512, 400, (c, w, h) => { c.fillStyle = '#fdfdff'; c.fillRect(0, 0, w, h); const I = '#51454c', cx = w / 2; c.lineCap = 'round';

@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 3,
- "passed": false,
- "time": "2026-12-30 02:02 UTC",
+ "round": 4,
+ "passed": true,
+ "time": "2026-12-30 04:19 UTC",
  "subject": "storyboard.md",
- "subject_sha": "107c1d0a9ffb1755c52b466038fb217c872235ed6a72b6718a62b36b8d8b3970",
- "sources": "3db3ac3ad826550886b4ac1bc6016ac4cb0765fc16c3ea343dfffe43e64994a7",
+ "subject_sha": "26552cff30d9c9b07b518c6bdcef5578df3a4025dcb5e68e43ec790ddec08ba9",
+ "sources": "28d35a5016c59f17caec2356f153990b08afae5326568ce7f6ed6e778fea0d2d",
  "items": {
   "T1": [
    "pass",
@@ -32,8 +32,8 @@
    "Followed every arrow in the storyboard and map.js ROUTE: one curve, all travel over connected ground, no cut or fade; the longest ride is 40.3-40.9 along the straight"
   ],
   "B2": [
-   "fail",
-   "New from this repair: the trash can, moved to (-8.62,-10.0), stands between lens and fan from about 0.6 to 2.1 s; the opening's subject and A's hand on the ring are covered"
+   "pass",
+   "Fault gone. Own ray test with the full 1.1 m lid (route_check only tests 0.68 m): can and lid hide 0% of the giant fan at all 25 moments tested, 0-3.5 s and 10.7-13.4 s; A and B hide 0% too. The can stays at the left edge (-23 to 14% of the width) in the opening, fan centre 46-52%, A 15-22%, B 73-84%. At 11.0-13.1 s it is at -1 to 16%, practically whole, fan 41%, boss 86-88%. The comparison still inspection/plan_round3_can.jpg shows the same. First four seconds: swing, thud 2.12, wrench, fan starts 3.22, lens moves throughout."
   ],
   "B3": [
    "pass",
@@ -102,21 +102,15 @@
  },
  "faults": [
   {
-   "id": "B2",
-   "at": 1.2,
-   "weight": "serious",
-   "what": "The moved trash can covers the giant fan in the opening. From 0.6 to 2.1 s the lens is at about (-9.0,-7.15) and the can at (-8.62,-10.0) is right between it and the fan. The plan gives no can size, but its lid has to fit a fan 1 m across: with a can 0.9 m wide and 0.95 m high my ray test hides 57% of the fan disc at 0.8 s, 79% at 1.2, 45% at 1.8 and 20% at the thud (2.12). Even a can only 0.6 x 0.8 m hides 34-38% at 1.0-1.2 s. A's body and his hand on the ring are behind it too. The old place hid 26% at most with the bigger can. route_check does not test this. Put the can beside or behind the ring, e.g. about (-9.4,-12.4): there it hides 0% of the fan in 0-3.5 s and 11.0-13.2 s and is whole or nearly whole in the picture at 11.0-13.1 (check A's body does not cover it, and the chief at (-9.7,-13.2) and the lens's distance). Write its size in the plan and add a line-of-sight test of fan and hands for 0-3.5 s."
+   "at": 11.0,
+   "weight": "small",
+   "what": "The can's new place (-9.5,-11.35) is tight. With the hoist over the tail (z about -11.65, feet at x -9.75) its near leg passes 0.25-0.27 m from the can's centre at rim height, so it touches the can and goes through the 0.55 m lid; the lid's other side reaches about 0.1 m into mechanic A (0.66 m away). The plan gives no hoist position, so this follows from the model in things.js. Fix while placing: shift the hoist or can a little, then rerun route_check with lid radius 0.55 instead of 0.34."
   },
   {
-   "at": 61.9,
+   "at": 67.6,
    "weight": "small",
-   "what": "The official 'lifts the green flag on win counts (61.9)', but he leaves the picture at about 61.6 and is at 132% of the width at 61.9. Raise it at 61.2-61.5 or drop it; the gold cup carries the words."
-  },
-  {
-   "at": 68.1,
-   "weight": "small",
-   "what": "The chief 'looks after it from the roadside, one hand half raised' on 'rolls', but she is out of the picture from 68.0 s (103%, then 153% at 68.4). Nobody sees the gesture. Do it at 67.5-67.9 or move her."
+   "what": "The chief's hand slides off the lid at 67.6-67.9: she is in the picture (87-95%, lid 31%), so the old fault is gone. But she stands at (15.35,-4.75), about 1.5 m from the lid's centre (14.4,-3.5) and over 1 m from its rim: too far for an arm. Let her step to within about 0.6 m for 66.5-67.9."
   }
  ],
- "summary": "The dial fault and all small faults of round 2 are repaired, checked with my own projection. The new place of the trash can hides much of the giant fan in the first two seconds, so the plan goes back once more. The voice was judged only by levels and speech recognition data, not heard."
+ "summary": "Repair check of round 3: the trash can no longer hides the fan, and the green flag and the chief's gesture are repaired; route_check and pace pass when I run them. Two small placing points remain for the build. Judged by numbers and one still; no sound was judged."
 }
