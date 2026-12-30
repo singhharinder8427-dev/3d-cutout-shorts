@@ -517,14 +517,14 @@
    "t": 6.84,
    "kind": "splash",
    "dur": 1.2,
-   "gain_db": -4.1,
-   "duck": 0.72
+   "gain_db": -6.1,
+   "duck": 0.45
   },
   {
    "t": 6.86,
    "kind": "boom",
-   "gain_db": -13.1,
-   "duck": 0.72
+   "gain_db": -12.1,
+   "duck": 0.45
   },
   {
    "t": 6.96,
@@ -1342,21 +1342,21 @@
   {
    "t": 41.92,
    "kind": "rock_crack",
-   "gain_db": -3.1,
+   "gain_db": -0.6,
    "duck": 0.45
   },
   {
    "t": 41.94,
    "kind": "slam",
-   "gain_db": -9.1,
-   "duck": 0.72
+   "gain_db": -8.1,
+   "duck": 0.45
   },
   {
    "t": 41.95,
    "kind": "timber",
-   "dur": 1.2,
-   "gain_db": -8.1,
-   "duck": 0.72
+   "dur": 0.9,
+   "gain_db": -9.1,
+   "duck": 0.45
   },
   {
    "t": 42.04,
@@ -1980,16 +1980,16 @@
    "duck": 0.72
   },
   {
-   "t": 62.0,
+   "t": 62.38,
    "kind": "ice_ping",
-   "gain_db": -18.9,
+   "gain_db": -21.9,
    "duck": 0.72
   },
   {
-   "t": 62.2,
+   "t": 62.46,
    "kind": "tinkle",
    "dur": 0.8,
-   "gain_db": -20.9,
+   "gain_db": -23.9,
    "duck": 0.72
   },
   {
@@ -2033,7 +2033,7 @@
    "kind": "whoosh",
    "dur": 0.22,
    "pan": 0.3,
-   "gain_db": -18.9,
+   "gain_db": -25.9,
    "duck": 0.72
   },
   {
@@ -2041,7 +2041,7 @@
    "kind": "whoosh",
    "dur": 0.22,
    "pan": -0.3,
-   "gain_db": -18.9,
+   "gain_db": -25.9,
    "duck": 0.72
   },
   {
@@ -2049,7 +2049,7 @@
    "kind": "whoosh",
    "dur": 0.22,
    "pan": 0.3,
-   "gain_db": -18.9,
+   "gain_db": -25.9,
    "duck": 0.72
   },
   {
@@ -2057,14 +2057,14 @@
    "kind": "whoosh",
    "dur": 0.22,
    "pan": -0.3,
-   "gain_db": -18.9,
+   "gain_db": -25.9,
    "duck": 0.72
   },
   {
    "t": 63.8,
    "kind": "creak",
-   "dur": 0.9,
-   "gain_db": -20.9,
+   "dur": 0.6,
+   "gain_db": -23.9,
    "duck": 0.72
   },
   {
@@ -2072,14 +2072,14 @@
    "kind": "clicks",
    "n": 1,
    "pan": -0.5,
-   "gain_db": -12.1,
+   "gain_db": -20.9,
    "duck": 0.72
   },
   {
    "t": 64.7,
    "kind": "chime",
    "pan": -0.5,
-   "gain_db": -20.9,
+   "gain_db": -28.9,
    "duck": 0.72
   },
   {
@@ -2087,14 +2087,14 @@
    "kind": "clicks",
    "n": 1,
    "pan": -0.3,
-   "gain_db": -12.1,
+   "gain_db": -20.9,
    "duck": 0.72
   },
   {
    "t": 64.77,
    "kind": "chime",
    "pan": -0.3,
-   "gain_db": -20.9,
+   "gain_db": -28.9,
    "duck": 0.72
   },
   {
@@ -2102,14 +2102,14 @@
    "kind": "clicks",
    "n": 1,
    "pan": -0.09999999999999998,
-   "gain_db": -12.1,
+   "gain_db": -20.9,
    "duck": 0.72
   },
   {
    "t": 64.84,
    "kind": "chime",
    "pan": -0.09999999999999998,
-   "gain_db": -20.9,
+   "gain_db": -28.9,
    "duck": 0.72
   },
   {
@@ -2117,14 +2117,14 @@
    "kind": "clicks",
    "n": 1,
    "pan": 0.10000000000000009,
-   "gain_db": -12.1,
+   "gain_db": -20.9,
    "duck": 0.72
   },
   {
    "t": 64.91,
    "kind": "chime",
    "pan": 0.10000000000000009,
-   "gain_db": -20.9,
+   "gain_db": -28.9,
    "duck": 0.72
   },
   {
@@ -2132,14 +2132,14 @@
    "kind": "clicks",
    "n": 1,
    "pan": 0.30000000000000004,
-   "gain_db": -12.1,
+   "gain_db": -20.9,
    "duck": 0.72
   },
   {
    "t": 64.98,
    "kind": "chime",
    "pan": 0.30000000000000004,
-   "gain_db": -20.9,
+   "gain_db": -28.9,
    "duck": 0.72
   },
   {
@@ -2147,14 +2147,14 @@
    "kind": "clicks",
    "n": 1,
    "pan": 0.5,
-   "gain_db": -12.1,
+   "gain_db": -20.9,
    "duck": 0.72
   },
   {
    "t": 65.05,
    "kind": "chime",
    "pan": 0.5,
-   "gain_db": -20.9,
+   "gain_db": -28.9,
    "duck": 0.72
   },
   {
@@ -2219,8 +2219,8 @@
   {
    "t": 68.02,
    "kind": "splash",
-   "dur": 1.0,
-   "gain_db": -4.1,
+   "dur": 0.5,
+   "gain_db": -3.1,
    "duck": 0.72
   },
   {
@@ -2233,7 +2233,7 @@
    "t": 68.1,
    "kind": "water_rush",
    "dur": 1.0,
-   "gain_db": -17.9,
+   "gain_db": -21.9,
    "duck": 0.72
   },
   {
@@ -2242,14 +2242,14 @@
    "pitch": 210,
    "n": 5,
    "pan": -0.3,
-   "gain_db": -20.9,
+   "gain_db": -25.9,
    "duck": 0.72
   },
   {
    "t": 68.3,
    "kind": "cheer",
    "dur": 1.0,
-   "gain_db": -20.9,
+   "gain_db": -25.9,
    "duck": 0.72
   },
   {

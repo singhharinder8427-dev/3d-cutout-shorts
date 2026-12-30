@@ -89,8 +89,8 @@ const S = {
   mate3: ['mate3', 1, [[38.4, 45.4, leap(-1.7, 1.6, EV.leap + 0.16, -14.3, 1.1), [[0, 'clutch', 'worried'], [EV.close1 + 0.15, 'clutch', 'scream'], [EV.leap + 0.16, 'fly', 'scream'], [EV.leap + 0.74, 'hold', 'ouch', { legs: 'knees' }], [EV.leap + 1.1, 'peek', 'worried']]], [54.6, 61, () => [6.3, 0.5, -7.0, 0], [[0, 'hug', 'shiver', B2]]]]],
   woman: ['woman', 1, [[EV.swap, 80, (T) => (T < W(231) ? quay(5.25, -12.75) : quay(lerp(5.25, 6.9, sm(W(231), W(233), T)), lerp(-12.75, -10.9, sm(W(231), W(233), T))))(T), [[0, 'ropeStand', 'happy', B2], [EV.plank1 + 0.06, 'cheer', 'laugh'], [W(235), 'peek', 'surprised'], [W(239), 'clutch', 'laugh', B2]]]]],
   baker: ['baker', 1, [[EV.swap, 80, (T) => quay(6.05, lerp(-12.45, -11.0, sm(W(231), W(233), T)) )(T).map((v, i) => (i === 0 ? lerp(6.05, 7.7, sm(W(231), W(233), T)) : v)), [[0, 'ropeStand', 'happy', B2], [EV.plank1 + 0.06, 'wave', 'laugh'], [W(235), 'shrug', 'surprised'], [W(240), 'shrug', 'laugh']]]]],
-  girl: ['girl', 0.72, [[7.4, 14.8, quay(6.7, -6.6), [[0, 'wave', 'happy'], [EV.wave, 'clutch', 'surprised'], [W(36), 'peek', 'laugh']]], [EV.swap, 80, quay(8.3, -8.6), [[0, 'cheer', 'laugh'], [W(235), 'point', 'laugh']]]]],
-  oldman: ['oldman', 1, [[7.4, 14.8, quay(6.0, -5.3), [[0, 'wave', 'happy'], [EV.wave, 'clutch', 'scream'], [W(37), 'hips', 'laugh']]], [EV.swap, 80, quay(9.1, -7.4), [[0, 'wave', 'happy'], [W(234), 'shrug', 'surprised'], [W(239), 'hips', 'laugh']]]]],
+  girl: ['girl', 0.72, [[8.25, 14.8, quay(6.7, -6.6), [[0, 'wave', 'happy'], [EV.wave, 'clutch', 'surprised'], [W(36), 'peek', 'laugh']]], [EV.swap, 80, quay(8.3, -8.6), [[0, 'cheer', 'laugh'], [W(235), 'point', 'laugh']]]]],
+  oldman: ['oldman', 1, [[8.25, 14.8, quay(7.0, -5.6), [[0, 'wave', 'happy'], [EV.wave, 'clutch', 'scream'], [W(37), 'hips', 'laugh']]], [EV.swap, 80, quay(9.1, -7.4), [[0, 'wave', 'happy'], [W(234), 'shrug', 'surprised'], [W(239), 'hips', 'laugh']]]]],
 };
 void down; void plankY;
 

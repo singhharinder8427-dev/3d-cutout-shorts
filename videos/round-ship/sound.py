@@ -18,7 +18,7 @@ for a, b, g in ((29.6, 40.6, -18), (44.0, 50.2, -20), (56.0, 58.7, -21), (58.6, 
 c(0.0, 'shout', -14, .4, pitch=300, dur=.3); c(HIT, 'knock', -3, .4, n=1, pitch=240); c(HIT + .01, 'impact', -6, .45); c(HIT + .1, 'clicks', -9, n=4); c(HIT + .12, 'creak', -9, .5, dur=1.0, pitch=.8); c(.6, 'wood_scrape', -13, .5, dur=.6); c(.7, 'rumble', -12, .55, dur=5.6); c(1.0, 'timber', -14, .5, dur=1.1); c(1.35, 'whoosh', -15, dur=.8); c(2.7, 'creak', -14, .5, dur=1.0); c(W(10), 'knock', -13, n=1, pitch=640)
 c(W(13), 'chuckle', -20, pitch=200); c(W(15, .1), 'whoosh', -20, dur=.35); c(W(17, -.05), 'tinkle', -13, dur=.5); c(STUCK, 'ice_ping', -10); c(STUCK + .01, 'clank', -12); c(STUCK + .12, 'squeak', -13); c(STUCK + .3, 'wobble', -17)
 # ---- 2: THE SPLASH, the wave on the rival, socks
-c(6.1, 'whoosh', -13, dur=.8); c(BOW - .02, 'splash', 0, .5, dur=1.2); c(BOW, 'boom', -9, .5); c(BOW + .1, 'water_rush', -10, .55, dur=2.2); c(BOW + .35, 'splash', -5, .5, dur=1.2, pan=-.4); c(BOW + .5, 'splash', -6, .5, dur=1.2, pan=.4); c(BOW + .8, 'creak', -13, .5, dur=.9); c(BOW + .7, 'cheer', -15, .5, dur=1.0)
+c(6.1, 'whoosh', -13, dur=.8); c(BOW - .02, 'splash', -2, .45, dur=1.2); c(BOW, 'boom', -8, .45); c(BOW + .1, 'water_rush', -10, .55, dur=2.2); c(BOW + .35, 'splash', -5, .5, dur=1.2, pan=-.4); c(BOW + .5, 'splash', -6, .5, dur=1.2, pan=.4); c(BOW + .8, 'creak', -13, .5, dur=.9); c(BOW + .7, 'cheer', -15, .5, dur=1.0)
 c(WAVE - 1.0, 'wave', -9, .55, rise=1.0, dur=2.4); c(WAVE - .35, 'gasp', -17, pitch=170); c(WAVE, 'splash', -2, .5, dur=1.0); c(WAVE + .15, 'glug', -12, n=4); c(W(33), 'water_rush', -9, .5, dur=1.1); c(W(35, -.27), 'flop', -13); c(W(35, -.24), 'splash', -11, dur=.4, pan=.4); c(W(35, -.08), 'splash', -12, dur=.4, pan=.5); c(E(35, .02), 'squeak', -14); c(E(35, .15), 'squelch', -12, dur=.25)
 # ---- 3: he yells; they laugh
 for t in (W(37, .1), W(40), W(42, .2)): c(t, 'drip', -13)
@@ -45,7 +45,7 @@ c(SLIDE, 'wood_scrape', -11, .5, dur=.6); c(SLIDE + .1, 'tinkle', -9, .5, dur=.6
 c(CLOSE0 - .2, 'whoosh', -13, dur=1.0); c(CLOSE0, 'grind', -9, .55, dur=1.8, pan=-.5); c(CLOSE0 + .1, 'grind', -9, .55, dur=1.8, pan=.5); c(W(130), 'ice_groan', -11, .5, dur=1.3); c(CLOSE1 - .15, 'impact', -9, .5); c(CLOSE1, 'rocks', -13, .5, dur=.9); c(CLOSE1 + .05, 'gasp', -18, pitch=230)
 for i in range(12): c(39.42 + .075 * i, 'footsteps', -13, .6, n=1, pan=-.3 + .05 * i)                                       # everyone runs from the table to the rail
 # ---- 11: THE CRACK
-c(W(134), 'timber', -10, .5, dur=.7); c(W(134, .1), 'creak', -9, .5, dur=.6, pitch=.7); c(CRACK, 'rock_crack', 1, .45); c(CRACK + .02, 'slam', -5, .5); c(CRACK + .03, 'timber', -4, .5, dur=1.2); c(CRACK + .12, 'crash', -10, .5); c(CRACK + .4, 'twang', -8, .5); c(CRACK + .55, 'twang', -9, .5, pitch=260, pan=.4); c(CRACK + .7, 'creak', -11, .5, dur=1.0, pitch=.7); c(CRACK + .75, 'timber', -10, .5, dur=1.0)
+c(W(134), 'timber', -10, .5, dur=.7); c(W(134, .1), 'creak', -9, .5, dur=.6, pitch=.7); c(CRACK, 'rock_crack', 3.5, .45); c(CRACK + .02, 'slam', -4, .45); c(CRACK + .03, 'timber', -5, .45, dur=.9); c(CRACK + .12, 'crash', -10, .5); c(CRACK + .4, 'twang', -8, .5); c(CRACK + .55, 'twang', -9, .5, pitch=260, pan=.4); c(CRACK + .7, 'creak', -11, .5, dur=1.0, pitch=.7); c(CRACK + .75, 'timber', -10, .5, dur=1.0)
 c(LEAP, 'yell', -15, .5, pitch=200, pan=-.3); c(LEAP + .12, 'howl', -14, .5, pitch=280, pan=.3); c(LEAP + .3, 'yell', -15, .5, pitch=160)
 for i in range(4): c(LEAP + .55 + .13 * i, 'snow_steps', -10, .5, dur=.2, pan=-.4 + .25 * i); c(LEAP + .55 + .13 * i, 'flop', -13 - i % 2, .5, pan=-.4 + .25 * i)
 # ---- 12: the ice climbs
@@ -65,13 +65,13 @@ for i in range(5): c(W(186) + .26 * i, 'creak', -13, .55, dur=.24, pitch=1.2 + .
 c(W(191, .1), 'knock', -12, n=1, pitch=480); c(W(192), 'thud', -13); c(E(193, -.05), 'pop', -7, .5)
 # ---- 16: night. The board, her name, the happy man, the mill, the lamps
 c(W(194), 'whoosh', -13, dur=1.0); c(59.4, 'knock', -3, .45, n=1, pitch=330); c(59.7, 'knock', -3, .45, n=1, pitch=330); c(E(197, .02), 'bell', -13, .5, pitch=880); c(E(197, .1), 'ice_groan', -12, .5, dur=1.2)
-c(W(199), 'chime', -14); c(W(199, .1), 'earclap', -16); c(W(201), 'ice_ping', -12); c(W(201, .2), 'tinkle', -14, dur=.8); c(W(203), 'slurp', -13); c(W(204), 'bigyawn', -17)
-for i in range(7): c(W(206) + .24 * i, 'whoosh', -12, .55, dur=.22, pan=(-.3, .3)[i % 2])
-c(W(207), 'creak', -14, .5, dur=.9)
-for i in range(6): c(W(211) - .1 + .07 * i, 'clicks', -8, n=1, pan=-.5 + .2 * i); c(W(211) - .08 + .07 * i, 'chime', -14, pan=-.5 + .2 * i)
+c(W(199), 'chime', -14); c(W(199, .1), 'earclap', -16); c(E(201, .02), 'ice_ping', -15); c(W(202, .1), 'tinkle', -17, dur=.8); c(W(203), 'slurp', -13); c(W(204), 'bigyawn', -17)
+for i in range(7): c(W(206) + .24 * i, 'whoosh', -12 if i < 3 else -19, .55, dur=.22, pan=(-.3, .3)[i % 2])
+c(W(207), 'creak', -17, .5, dur=.6)
+for i in range(6): c(W(211) - .1 + .07 * i, 'clicks', -14, n=1, pan=-.5 + .2 * i); c(W(211) - .08 + .07 * i, 'chime', -22, pan=-.5 + .2 * i)
 # ---- 17: the ice lets go, THE DROP, home
 c(65.5, 'whoosh', -15, dur=.9); c(W(215), 'drip', -10); c(W(216), 'drip', -9); c(W(217), 'drip', -10); c(W(216, .2), 'birds', -17, dur=1.2); c(OPEN, 'rock_crack', -8, .5); c(OPEN + .15, 'ice_groan', -11, .5, dur=1.0); c(OPEN + .5, 'grind', -9, .5, dur=.6)
-c(DROP - .1, 'wood_scrape', -11, .5, dur=.4); c(DROP + .12, 'splash', 0, .5, dur=1.0); c(DROP + .13, 'boom', -6, .5); c(DROP + .2, 'water_rush', -11, .55, dur=1.0); c(DROP + .3, 'laugh', -14, pitch=210, n=5, pan=-.3); c(DROP + .4, 'cheer', -14, .5, dur=1.0)
+c(DROP - .1, 'wood_scrape', -11, .5, dur=.4); c(DROP + .12, 'splash', 1, .5, dur=.5); c(DROP + .13, 'boom', -6, .5); c(DROP + .2, 'water_rush', -15, .55, dur=1.0); c(DROP + .3, 'laugh', -19, pitch=210, n=5, pan=-.3); c(DROP + .4, 'cheer', -19, .5, dur=1.0)
 c(W(224), 'earclap', -8, .5); c(W(224, .14), 'earclap', -10, .5); c(W(224, .1), 'whoosh', -10, dur=.7); c(W(225), 'gulls', -15, n=4); c(W(225, .3), 'cheer', -13, .5, dur=1.8, pan=.3); c(W(227), 'water_rush', -14, .5, dur=1.0); c(DOCK, 'thud', -11); c(DOCK + .05, 'creak', -13, .5, dur=.5); c(PLANK1, 'slam', -11, .5); c(PLANK1 + .01, 'knock', -9, .5, n=1, pitch=300)
 # ---- 18: as round as the ship
 for i in range(8): c(W(231) + .36 * i, 'thud', -11, .5, pitch=70); c(W(231) + .36 * i + .03, 'creak', -15, .55, dur=.3, pitch=.9 + .1 * (i % 2))
