@@ -19,4 +19,4 @@ Voice: AI generated. Animation: three.js, code-built world. Music and sound effe
 
 **Pinned comment:** Five years of food and no way out: ride the ice, or stay home? 🧊
 
-**Thumbnail:** the frame at 51.5 s (pick that second as the cover): the whole round belly coming out of the ice.
+**Thumbnail:** `thumbnail.png`: four frightened faces at the rail and the ice piled up under their noses, drawn without a caption. In the app pick 46.9 s as the cover.
