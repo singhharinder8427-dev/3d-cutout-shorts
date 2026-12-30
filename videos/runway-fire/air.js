@@ -16,7 +16,7 @@ float aDens(vec3 p){ float w = 1.3 * sin(p.x * 0.16 + aT * 0.12 + 1.7 * sin(p.z 
   return aD * d * (1.0 - aOpen * ch * 0.975); }
 vec4 aMarch(vec3 q){ vec3 o = cameraPosition, r = q - o; float L = length(r); r /= max(L, 1e-4); L = min(L, 190.0); if (r.y > 0.001 && o.y < 19.0) L = min(L, (19.0 - o.y) / r.y); if (o.y > 19.0) { if (r.y > -0.001) return vec4(0.0, 0.0, 0.0, 1.0); }
   float s0 = o.y > 17.0 ? min(L, (17.0 - o.y) / min(r.y, -0.001)) : 0.0; if (o.y <= 17.0) s0 = 0.0; float D = L - s0; if (D <= 0.0) return vec4(0.0, 0.0, 0.0, 1.0);
-  float tr = 1.0, a = 0.0; vec3 c = vec3(0.0); for (int i = 1; i <= 9; i++) { float u = float(i) / 9.0, b = D * u * u, m = 0.5 * (a + b); vec3 p = o + r * (s0 + m); float t = exp(-aDens(p) * (b - a)); vec3 e = aCol + aFire * aFires(p, 7.0) * 1.15 + aLamps(p); c += tr * (1.0 - t) * e; tr *= t; a = b; }
+  float tr = 1.0, a = 0.0; vec3 c = vec3(0.0); for (int i = 1; i <= 9; i++) { float u = float(i) / 9.0, b = D * u * u, m = 0.5 * (a + b); vec3 p = o + r * (s0 + m); float t = exp(-aDens(p) * smoothstep(1.5, 9.0, s0 + m) * (b - a)); vec3 e = aCol + aFire * aFires(p, 7.0) * vec3(0.72, 0.80, 0.95) + aLamps(p); c += tr * (1.0 - t) * e; tr *= t; a = b; }
   return vec4(c, tr); }
 vec3 aLit(vec3 p, vec3 n){ vec3 c = vec3(0.0); for (int k = 0; k < 2; k++) { float x = k == 0 ? -${PX.toFixed(1)} : ${PX.toFixed(1)}; vec2 g = k == 0 ? aL : aR; if (g.x < 0.002) continue; vec3 d = vec3(x - p.x, 1.0 - p.y, clamp(p.z, g.y, 0.0) - p.z); c += aFire * g.x * 13.0 / (13.0 + dot(d, d)) * (0.42 + 0.58 * max(0.0, dot(normalize(d), n))); }
   for (int i = 0; i < ${NP}; i++) { vec3 d = aP[i].xyz - p; float r2 = aP[i].w * aP[i].w; c += aPC[i] * r2 / (r2 + dot(d, d)) * (0.35 + 0.65 * max(0.0, dot(normalize(d), n))); } return c; }`;
