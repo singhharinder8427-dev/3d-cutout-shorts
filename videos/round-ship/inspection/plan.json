@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 1,
+ "round": 2,
  "passed": false,
- "time": "2026-12-30 01:51 UTC",
+ "time": "2026-12-30 02:00 UTC",
  "subject": "storyboard.md",
- "subject_sha": "08d6350c76d98eb7b5fcfb4006cc7a32f4ea47c958d7e6bb59211691aa629f40",
- "sources": "a290675543d05b84807984a03c858b44795030cd4d175cb945d139649d9d4cba",
+ "subject_sha": "23726a8506be0755894b2f9a6eb86aeb589e1a523921530fe46c6d329476ff7b",
+ "sources": "032129f6067c4bca88bc3fc5266b1ebd3fb7b46ada93f44006328e90e81a52d6",
  "items": {
   "T1": [
    "pass",
@@ -41,11 +41,11 @@
   ],
   "B3": [
    "fail",
-   "68.18-70.09 'sails home': the ship spins half a turn in 1.3 s, its bow sweeps through the quay, and the fjord is switched on instead of approaching. See fault."
+   "Previz with real hulls: 12.4 the round hull stands beside the rival (gone); 38.2-39.2 the cook is whole at the table's end (gone); 68.2 no more spin, she lies bow south and her line clears quay and slip (gone). Still failing: the arrival. From fjord(T): 71 m/s at 69.4, 46 m/s at 69.8 with the haze already down to 0.16, 13 m/s at 70.30, then 0 at 70.33. See fault."
   ],
   "B4": [
-   "fail",
-   "26.2-29.3: of the three frightened men the cook stands exactly behind the big sailor and the boy is cut by the left edge, so only one of the three feelings is seen."
+   "pass",
+   "26.4-26.8 and 29.1-29.6: cook, sailor and boy side by side, three whole heads, none behind another; at 28.9 the boy's head touches the right edge, clear by 29.1."
   ],
   "B5": [
    "pass",
@@ -68,16 +68,16 @@
    "Height turns 2.5 per 10 s (limit 3); held level through 3, 5, 6, 9, 14. At the upper end of what the rule allows."
   ],
   "B10": [
-   "fail",
-   "route_check.mjs runs clean, but it tests only 'inside the frame': not whether someone stands in front, not whether the ship fits in the picture, not the cook of beat 9, not the turning ship against the quay. The faults at 12.4, 26.2, 38.4, 68.2 and 72.1 all passed it."
+   "pass",
+   "route_check.mjs run again: no problems, 66 of 66 things in the picture; tests for hidden heads, cook, sails, ship against slip are there, and previz.mjs draws the real hulls. Two gaps, small, see fault."
   ],
   "B12": [
    "fail",
-   "Table is thorough, but the chair row is wrong ('not in the picture after 63.5': it is at x 20-36%, y 78-83% at 65.0-65.4) and there is no row for the doctor's skates, the sailor's boom hook or the villagers' hats. Small."
+   "Chair, skis and hat rows are right now. The new gangway row is not: it says the plank is up 'when the lens arrives', but the lens is on that spot from 69.8 without a break and the quay still moves until 70.33. See fault."
   ],
   "B11": [
-   "fail",
-   "72.1-73.0 'as round as the ship': the rival is small at the left edge (head 6%) and only the end of the hull shows at the right edge; the two round shapes are not side by side."
+   "pass",
+   "72.1-73.0: rival at x 12-15%, head 8% high, beside the hull seen from its end, x 36% to the right edge, fully round underneath; same framing as 12.4. The two shapes can be compared if his belly is drawn wide."
   ],
   "EN-B1": [
    "pass",
@@ -88,8 +88,8 @@
    "Table names season, light and own colours for every beat; brown oak, grey stone, green slopes; blue only in the ice and polar night, which the story has."
   ],
   "EN-B5": [
-   "fail",
-   "51.3 s: planned as 'the whole round belly of the ship', but the lens at (13,3,-9) sees a flat plank side running out of both edges, and crew heads 4-5% high. Not one readable round subject."
+   "pass",
+   "51.3-51.7: the round end of the hull fills x 9-14% to the right edge, high out of the ice, one big subject. Crew are specks, as the text now says."
   ],
   "EN-B2": [
    "pass",
@@ -103,72 +103,42 @@
  "faults": [
   {
    "id": "B3",
-   "at": 68.2,
+   "at": 69.8,
    "weight": "serious",
-   "what": "The way home does not work in map.js. ship() yaw goes 0 to 180 deg between 68.2 and 69.5 (about 280 deg/s at its fastest): an 18 m ship whirls like a top with people at the rail. At 68.6-68.7 she lies across, reaching x = 9, while the quay (x from 5, north end at z -8 to -12) is already there: her end goes through the stone. fjordSeen switches the whole fjord on at 68.18 with its quay about 25 m from the lens, then it rushes in at about 45 m/s; the plan promises it 'comes out of the haze'."
-  },
-  {
-   "id": "B11",
-   "at": 72.1,
-   "weight": "serious",
-   "what": "The last joke's picture is missing. On 'as round as the ship' the rival stands at x 17-20% with a head 6% high, and the hull is a cut-off end at x 88-100% (its widest point is at x 121-124%, outside). The viewer cannot compare belly and ship. He needs to be large, with her whole round bow or stern beside him."
-  },
-  {
-   "id": "B3",
-   "at": 12.4,
-   "weight": "serious",
-   "what": "'That's a porridge bowl!' has no bowl in it. From (9.9, 2.9, -3.2) the ship behind the rival is a flat wall of planks from edge to edge, cut by the quay below; no bow, stern or round shape is visible from 8.0 to 13.7. The mockery, and the spoon gag built on it, needs the round shape in view on 'porridge bowl'."
-  },
-  {
-   "id": "B3",
-   "at": 38.4,
-   "weight": "serious",
-   "what": "The dinner lands on a cook who is outside the picture. At his place (-1.75, 0.9) his head is at x -10% at 38.4, -2% at 38.7, 1-3% at 39.0-39.2; route_check only tested the pot (x 4-8%). The pot in his arms, bowl on his hat and porridge on his moustache are the result of the line and would be lost or cut in half."
-  },
-  {
-   "id": "B4",
-   "at": 26.2,
-   "weight": "serious",
-   "what": "Beat 7: the cook (x 45-57%) is straight behind the big sailor (x 43-56%) at 26.2-29.3, and the boy's head (x 1-15%, about 25% wide) is cut by the left edge. By 29.6, when the boy is in, the cook is out at x 101%. 'Three slow gulps, the cook clutches his hat, the boy's knees shake' would show one man."
-  },
-  {
-   "id": "EN-B5",
-   "at": 51.3,
-   "weight": "serious",
-   "what": "The lift and the thumbnail show a straight plank side cut by both edges instead of the round belly, with heads 4-5% high. The film's biggest moment and its thumbnail need the round end of the hull, whole, with the gap under it and the crew readable."
-  },
-  {
-   "id": "B10",
-   "at": 0,
-   "weight": "small",
-   "what": "Add to route_check: one person hiding another, whole-shape checks for the ship where the story needs her round, the cook in beat 9, and ship against quay while she turns."
+   "what": "The fjord still rushes in and then stops dead. Storyboard: it 'comes slowly out of the spring haze'. map.js fjord(): 71 m/s at 69.4 (haze 0.52), 59 at 69.6, 46 at 69.8 (haze 0.16), 34 at 70.0 (haze 0.04), 13 at 70.30, then 0 from 70.33 in one frame, with the quay edge about 2 m beside the lens (x 3.4 against 5). The whole harbour whips past in clear air and halts with a jerk while the ship does not react. The curve must end at zero speed (no '10 * b' term) and the last 30 m must be slow, or stay in haze until she is nearly there; let the ship nod as she stops."
   },
   {
    "id": "B12",
-   "at": 65.2,
-   "weight": "small",
-   "what": "Deck chair and explorer are in the picture at 65.0-65.4, low in the caption band (y 78-83%); the table says they are not. Decide whether he is there, and add rows for the skates and the hats."
+   "at": 70.4,
+   "weight": "serious",
+   "what": "The gangway has no moment to be put up. Ship's end and quay are both in the picture without a break from 69.8 to 70.7; the quay slides against the ship until 70.33 and the villagers have 'just let go' of the plank at 70.4, with the rival stepping on it at 70.5. A plank of about 6 m would appear in one frame in the middle of the picture, right before its word. Show it: dock earlier and let two villagers lower it from the quay (or the crew push it out from the rail) with hands on it, or take that spot out of the picture while it is laid."
   },
   {
-   "at": 7.4,
+   "id": "B10",
+   "at": 70.3,
    "weight": "small",
-   "what": "Hero splash: the bow is at x 80% at 7.1 and out of the picture by 7.5, so the first contact is seen only at the right edge."
+   "what": "route_check has no test for the world's own speed or its stop (fjord), and the 'round hull' test measures points at her middle, hidden behind the near end: the real outline runs to x 103-108% at 12.4, 51.1-51.7 and 72.1, so the right side is cut by a few percent although the plan says 'both sides inside'. She still reads round. Aim a little to the right."
   },
   {
-   "at": 59.6,
-   "weight": "small",
-   "what": "Board '1893. PLEASE DO NOT RESCUE' has 0.6 s at rest, in the dark, while the boy hammers on it; the ship's name gets 0.3 s at 61.3."
+   "at": 59.0,
+   "what": "First hammer blow at 59.0 falls outside the picture (board at x 217%), and at 59.3 the boy is half in at the right edge. Put the blows at about 59.4 and 59.7. The boy's head also touches the board's right edge from 59.3 to 60.3: move him a little to the right or behind the post, so all of PLEASE DO NOT RESCUE can be read.",
+   "weight": "small"
   },
   {
-   "at": 29.9,
-   "weight": "small",
-   "what": "Lens leaves the deck through the space of the foremast's and mainmast's sails and ropes (also at 39.6 past the mizzen); route_check knows only bare masts. Keep sails and shrouds clear of the path."
+   "at": 69.4,
+   "what": "The quay slides through the ice field: at 69.4 the field still reaches z 41 on the quay's side while the quay's end is at z 12; a white patch lies under the quay in the previz. Clear the ice on that side earlier.",
+   "weight": "small"
   },
   {
-   "at": 75.0,
-   "weight": "small",
-   "what": "sharp() puts the wrecked ship back at (-9.7, 0) from 70.4 (seen: T > W(229)), not at the quay where frame 0 has it. Not in view on this route, but wrong."
+   "at": 70.5,
+   "what": "Sails are full at 70.53 and furled at 70.6 in the previz, in the picture, and the storyboard has nobody taking them in. Say who furls them and when, or leave them set until they are out of the picture.",
+   "weight": "small"
+  },
+  {
+   "at": 51.5,
+   "what": "Beat 13 still lists the boy's scream, the lift by the sailor and the kissed ladle, but from 50.8 to 51.9 the crew are specks behind the rail. Start their joy at 50.4, while heads are still readable, or let the cook's relief carry it at 52.",
+   "weight": "small"
   }
  ],
- "summary": "Strong story plan with clear light, props and voice timing, but the pictures traced from map.js miss what five key lines need: no round shape on 'porridge bowl', at the lift or on 'as round as the ship', the cook out of frame at dinner, two of three men lost in beat 7, and a ship that spins through the quay on the way home. Judged with block drawings from the plan's own camera numbers; voice judged by levels and speech recognition, not by ear."
+ "summary": "Five of the six serious points of round one are repaired: the round hull is there on 'porridge bowl', at the lift and on 'as round as the ship', the three men and the cook are seen, and the spin is gone. The new way home still fails: the harbour races past in clear air and stops in one frame at 70.33, and the gangway has no way of getting there while we look at the spot. Judged from map.js numbers and previz pictures with stand-ins; nothing judged by ear."
 }
