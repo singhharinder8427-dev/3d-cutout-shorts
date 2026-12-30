@@ -29,3 +29,10 @@
 - Hazy corner in the tank: the light shafts now fade out within 0.95-1.7 m of the lens.
 - Thrown cod: flies level at the height of her belt, not across her eyes. Forestays of the three jetty boats taken away (a rope ran over the girl's face).
 - Left as it is: for about 0.1 s (64.8-64.9) the faces on the jetty pass behind the caption line while the lens lifts. The caption's place is the channel's own, and the faces are clear before and after.
+
+# For the final inspection
+
+- Changed after the picture gate, one line in `fish.js`: the cod's skin was painted upside down (found by round 3); back dark and spotted, belly white. Nothing else in the scene moved. So P2, P3, P4, P9, P10, P13 and P16 are to be answered on the film.
+- Thumbnail: 33.0 s instead of 53.0 s (the tank is +9 warm because of the red walls; the cut boat is -2.3 and shows the idea).
+- `film_check.py` LOOK list opened frame by frame: 14.97 rudder post passing the lens; 19.47-19.97 the turn from the market to the yard; 51.47 through the hole; 53.93 and 54.33 the lens rising past the sail to the town; 25.83, 40.63, 43.50 the lens turning; 30.03, 34.77, 40.27 the cut; 48.63 the plunge; 53.37 out of the water. Soft: the same fast moves.
+- Speech recognition on the finished mix: 244 of 244 words; "harbor" for harbour, once "hole" for "hold".

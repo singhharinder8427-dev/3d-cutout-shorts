@@ -17,4 +17,4 @@ Voice: AI generated. Animation: three.js, code-built world. Music and all sound 
 
 **Pinned comment:** Two corks, free to a good nose. Who needs them most? 👃
 
-**Thumbnail:** thumbnail.png, the film at SECOND s (inside the tank: a living cod, light through the round holes).
+**Thumbnail:** thumbnail.png, the film at 33.0 s (the boat cut open: the sea stands in her middle, the boy and the fisherman stay dry).
