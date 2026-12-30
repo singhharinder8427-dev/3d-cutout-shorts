@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 1,
+ "round": 2,
  "passed": false,
- "time": "2026-12-30 04:55 UTC",
+ "time": "2026-12-30 05:23 UTC",
  "subject": "scene.js",
- "subject_sha": "569feeaf14f71d92a2a487001bf27d1497fc85020c52e80992874840bf4d9921",
- "sources": "20974e09c6425d86cb463cfb5990bdd63d490243c5d4db8ea5a626e17d63f132",
+ "subject_sha": "d933c8bd4bb0bdaaf52dd0a38ca647bd1c963d5a0c1021bd2384585aaab31fdb",
+ "sources": "f12bc82bdb79205226612250d7cdbc255c62b5e7368f79e2e925f5a6929253e3",
  "items": {
   "P1": [
    "pass",
@@ -21,15 +21,15 @@
   ],
   "P4": [
    "fail",
-   "74.90 to 74.93 s: the drill is gone from the rival's arms in one frame, mid-picture. 53.43 to 53.47 s: sky flips from flat green to blue. 18.30 to 18.37 s: the dropped cod vanishes on the pavement."
+   "Sent-back pops are gone: drill in the rival's arms at 74.90, 74.93, 74.95 and 75.03 until he leaves; sky 53.30-53.40 comes in behind a real waterline; the cod drops into the barrel and stays, 18.5-18.8. New: 64.567 to 64.600 s the fleet's reflection appears in one frame."
   ],
   "P5": [
    "pass",
    "Light glides at every join sheet pair (6.17/6.20 to 69.93/69.96) and through the calm at 40-46 s; no shadow patch jumps. The 53.45 s sky flip is under P4."
   ],
   "P6": [
-   "fail",
-   "25.75-25.9 and 27.7-27.95 s: the fisherman's boots stand on the black opening of his hatch, on nothing. The boy's steps at 29.0-29.4 s are real steps."
+   "pass",
+   "25.77-25.80 and 27.77-27.80 s: both boots on the planks beside the hatch. Boy's steps 29.0-29.4 s have a planted foot; fisherman goes down his own hatch at 29.6-29.7 s."
   ],
   "P7": [
    "pass",
@@ -37,27 +37,27 @@
   ],
   "P8": [
    "fail",
-   "51.6-53.2 s, closest at 52.75 and 53.0: every cod shows two bulging eyes on the same cheek, one a blind green ball, and a black stick floating below the jaw. Gull at 47.0-48.1 s is fine."
+   "One eye a side now and barbel on the chin (52.2, 52.75, 68.3 s). But the snout is an open pipe: 52.37-53.20 s the nearest cod has a round hole through its nose with the red wall, another fish or the water seen through it."
   ],
   "P9": [
-   "fail",
-   "0.00 s: his front arm ends in a cut stub at the hull with no hand on the drill. 67.1 s: a hand shows as a grey patch through the basket wall."
+   "pass",
+   "0.00 s: hand on the drill's knob and front hand at the crank, on it at 0.10 s. 67.07-67.10 s: the hand lies over the basket rim, no grey patch in the wicker."
   ],
   "P10": [
-   "fail",
-   "18.07-18.33 s: the cod sinks upright beside the buyer with her hands already on her hips. Corks, bucket and thrown cod at 21, 25 and 36 s do have hands."
+   "pass",
+   "18.0-18.5 s: she holds the cod by the tail, swings it across herself at 18.1-18.3 and it lands head first in the waste barrel by 18.57 s."
   ],
   "P11": [
    "na",
    "Nobody sits in this film: the fisherman stands by his chest at 33.5 s."
   ],
   "P12": [
-   "fail",
-   "53.27-53.63 s: the fisherman from below is squashed to a flat pancake. 62.2-65.1 s: the three on the jetty, from above, are flat dolls lying tilted outwards. 29.50 s: he turns edge-on to a sliver."
+   "pass",
+   "53.33-53.80 s: nobody in the hatch view. 62.4-65.1 s: the three stand upright facing the lens. 29.47-29.70 s: no edge-on sliver, he is only cut by the frame edge."
   ],
   "P13": [
    "fail",
-   "43.5-44.1 s: a rope runs down the boy's face, his bored close-up. Otherwise feelings are clear: panic 7.0, glee 11.0, disgust 17.8, sick 46.2, bliss 58.0 s."
+   "43.6-44.0 s: the boy's face is clear of the rope. New next to a repair: 64.8-64.9 s the caption 'from three' lies on the shipwright's and girl's faces, and the forestay runs over her face 63.3-64.5 s."
   ],
   "P14": [
    "pass",
@@ -68,8 +68,8 @@
    "Launch splash 24.4, 24.6, 24.9 s; tank splash 39.6, 39.8, 40.1 s; slap 68.25, 68.4, 68.9 s all show contact, spread and fall."
   ],
   "P16": [
-   "fail",
-   "14.95-15.07 s: the dark stern and rudder post fill nearly the whole frame, blurred. The hole passage at 51.4-51.55 s is clean."
+   "pass",
+   "14.85-15.02 s: the stern now passes at a distance, planks, rudder, shingle and sea all readable; no dark frame."
   ],
   "P17": [
    "pass",
@@ -84,8 +84,8 @@
    "Fastest turn 330 deg/s at 19.6 s by the report; in the stills 19.38-19.88 s passes the stall in half a second and reads."
   ],
   "P20": [
-   "fail",
-   "63.2-64.7 s: upside-down reflections of the big fleet's sails hang at the top of the picture before 'to 96' at 65.0 s."
+   "pass",
+   "63.3-64.57 s: no sails or reflections at the top. The fleet comes in with the lens's lift from 64.6 s, leading into 'to 96'; the way it comes in is under P4."
   ],
   "P21": [
    "pass",
@@ -100,8 +100,8 @@
    "The rival's mouth opens and closes through both quotes, 9.4-11.4 and 22.0-23.2 s; nobody else in the frame mouths words there."
   ],
   "P24": [
-   "fail",
-   "Missing and not listed: the cod thrown into the waste barrel (18.1), the men beside the slip (23.5), the gull spitting water (48.8), the fisherman asleep (43.6). The boy's plugging fingers are hidden behind his hair at 7.6-8.9 s."
+   "pass",
+   "7.9-8.6 s: both his hands lie in front of the curls over the two holes. The cod goes into the waste barrel. The other changes (slip, gull, sleepy fisherman) are now listed in answers.md and are not worse."
   ],
   "P26": [
    "pass",
@@ -124,8 +124,8 @@
    "pace.py run by me passes: travel 3.2, turning 22.2, 28.5 clear moves a minute (limit 28), no slow stretch over 1.5 s."
   ],
   "EN-P5": [
-   "fail",
-   "cool.py run by me FAILS twice: +9.8 on the maker's stills, +10.4 on 605 even stills (limit +6), TOO ORANGE. By eye at 2.5, 17.3, 42.5 and 61 s it is spring with natural grass and sea, no veil; the excess is in the deck, roofs, red hull and tank walls."
+   "pass",
+   "cool.py run by me on the maker's 148 repair stills: PASS, +3.9 (limit 6). These are not evenly spread; the maker reports +4.8 on 151 even ones. By eye at 2, 17, 25.8 and 61.5 s: spring, own colours, no veil."
   ],
   "EN-P3": [
    "pass",
@@ -135,145 +135,37 @@
  "faults": [
   {
    "id": "P8",
-   "at": 52.75,
-   "what": "Hero close-up of the cod (51.6-53.2 s; 53.0 is the planned thumbnail): each cod has two eyes on the same cheek, the second a pupil-less green ball near the mouth, and its chin barbel is a black stick floating free of the jaw. One eye a side, barbel joined to the chin; also check the tub (4.5) and the slap (68.0).",
+   "at": 52.45,
+   "what": "The cod's nose is an open tube you can see through. In the hero close-up, 52.37-53.20 s, the nearest fish turns its face to the lens at 52.45 with a round hole where its mouth should be and the red wall behind it; from 52.65 to 53.17 it looks as if a bite was taken out of its snout (white water through it at 53.07), including the planned thumbnail at 53.0. Smaller fish show the same notch. Close the front end of the body with a rounded snout and a real mouth; check nose-on at 52.45, and the tail end too.",
    "weight": "serious"
   },
   {
    "id": "P4",
-   "at": 74.93,
-   "what": "The last joke is that the rival has the drill: it is in his arms at 74.90 and gone at 74.93 while he stands mid-picture, empty hands still clutching. Keep it until he has left the frame (after about 75.1).",
-   "weight": "serious"
-  },
-  {
-   "id": "P12",
-   "at": 53.4,
-   "what": "Coming up out of the hatch the fisherman, seen from below, is squashed to a pancake for about 0.35 s, alone in the middle of the picture. Turn his card to the lens or keep him out of this view.",
-   "weight": "serious"
-  },
-  {
-   "id": "P4",
-   "at": 53.45,
-   "what": "Above the hatch the sky is one flat green (53.27-53.43), then blue in the next frame: under-water colour stays on after the lens has left the water.",
-   "weight": "serious"
-  },
-  {
-   "id": "P12",
-   "at": 63.5,
-   "what": "For three seconds (62.2-65.1) the man, girl and shipwright are seen steeply from above as flat dolls lying on the jetty, the outer two tilted about 20 degrees outwards. Tilt the cards to the lens and stand them upright, or lower the lens.",
-   "weight": "serious"
-  },
-  {
-   "id": "EN-P5",
-   "at": 25.8,
-   "what": "cool.py fails: +9.8 / +10.4 against +6, too orange. No veil to the eye, but deck, roofs (61-62, 66.4) and tank walls are very saturated orange. Take the orange out of those materials, not a blue filter; the final gate runs the same test.",
-   "weight": "serious"
-  },
-  {
-   "id": "P10",
-   "at": 18.2,
-   "what": "The buyer lets go and the cod sinks upright by itself beside her, not into the waste barrel.",
-   "weight": "small"
-  },
-  {
-   "id": "P4",
-   "at": 18.35,
-   "what": "The same cod vanishes in one frame on the pavement.",
-   "weight": "small"
-  },
-  {
-   "id": "P6",
-   "at": 25.8,
-   "what": "The fisherman stands on the black open hatch, boots on nothing (again 27.7-27.95). Stand him beside it or close it.",
-   "weight": "small"
-  },
-  {
-   "id": "P9",
-   "at": 0.0,
-   "what": "Frame 0: his front arm ends in a cut stub, no hand on the turning drill; his face is also cut by the left edge.",
-   "weight": "small"
-  },
-  {
-   "id": "P9",
-   "at": 67.1,
-   "what": "Hand shows as a grey patch through the front of the basket as he sets it down.",
-   "weight": "small"
-  },
-  {
-   "id": "P12",
-   "at": 29.5,
-   "what": "The fisherman turns edge-on to a thin sliver at the right edge for a few frames.",
+   "at": 64.6,
+   "what": "Reflections of the fleet's sails appear in one frame across the top quarter (none at 64.567, full at 64.600). Switch the fleet on while it and its reflection are out of view, or fade the reflection in with the lift.",
    "weight": "small"
   },
   {
    "id": "P13",
-   "at": 43.8,
-   "what": "A rope runs down across the boy's face while he draws the third stroke.",
+   "at": 64.85,
+   "what": "Caption 'from three' covers the faces of the shipwright and the girl, 64.8-64.9 s; the middle boat's forestay runs down the girl's face, 63.3-64.5 s.",
    "weight": "small"
   },
   {
-   "id": "P16",
-   "at": 15.0,
-   "what": "Dark blurred stern and rudder post fill nearly the whole frame for about 0.12 s.",
-   "weight": "small"
-  },
-  {
-   "id": "P20",
-   "at": 64.0,
-   "what": "Reflected sails of the hidden fleet show at the top before '96' is said.",
-   "weight": "small"
-  },
-  {
-   "id": "P24",
-   "at": 8.4,
-   "what": "'Plugs two with his fingers': both hands are half hidden behind his curls and the one clear hole, above his head, stays open. Other unlisted changes: no waste barrel throw, nobody at the slip, gull does not spit, fisherman not asleep.",
-   "weight": "small"
-  },
-  {
-   "at": 4.2,
-   "what": "In the hook the cod's tail sticks out through the wall of the tub: seen at 1.5-1.75, 3.75-4.45 at the left side, and at 4.50 hanging down the front, in clear view as the lens pushes in on 'bring his fish'.",
-   "weight": "serious"
-  },
-  {
-   "at": 67.5,
-   "what": "As the cod leaps its tail hangs below the table top, through basket and table; at 69.1-70.0 a tail pokes through the basket's left side.",
+   "at": 38.07,
+   "what": "Not repaired: a black dash floats in the cut water at 38.07, and tiny dashes lie along the bottom edge at 34.0-34.4 s.",
    "weight": "small"
   },
   {
    "at": 52.4,
-   "what": "Glassy see-through box corners stand in the tank, lower left, 52.1-52.9 s.",
+   "what": "Not fully repaired: a grey, hazy see-through corner still stands in the tank at the lower left, 52.2-52.9 s; fainter than before.",
    "weight": "small"
   },
   {
-   "at": 51.0,
-   "what": "Pale jagged lumps stick out of the planks under every hole and under the keel, 50.2-51.4 s, right where the lens pushes in.",
-   "weight": "small"
-  },
-  {
-   "at": 73.6,
-   "what": "Handing over the drill: its body is hidden behind the rival's hair and only the bit shows, 73.25-73.8 s.",
-   "weight": "small"
-  },
-  {
-   "at": 30.0,
-   "what": "A strip of grey seabed gravel hangs under the cut hull while the cut opens or closes (29.8, 30.0, 34.7, 35.6, 40.1 s).",
-   "weight": "small"
-  },
-  {
-   "at": 38.1,
-   "what": "Small black dashes in the cut water at 38.0-38.2 s, and along the bottom edge at 33.1-34.5 s.",
-   "weight": "small"
-  },
-  {
-   "at": 34.2,
-   "what": "The jib rises as a loose square rag in the air, joined to nothing, 34.0-34.5 s.",
-   "weight": "small"
-  },
-  {
-   "at": 5.75,
-   "what": "Water drops lie in a ruler-straight row across his beard.",
+   "at": 18.45,
+   "what": "The thrown cod's tail sweeps over the buyer's eyes for about 0.1 s, 18.40-18.50 s.",
    "weight": "small"
   }
  ],
- "summary": "Bright, clear and lively, with the cut-open boat and the cork joke reading well, but sent back for seven visible faults: cod with two eyes on one cheek, a cod tail through the tub in the hook, the drill vanishing in the last joke, a squashed fisherman under a green sky that flips to blue, flat dolls on the jetty, and a failed orange test. Judged on the sheets, 605 half-size stills (8 a second) and about 75 larger ones; no film exists yet and I cannot hear, so motion blur and sound are not judged."
+ "summary": "Repair check: every earlier serious fault is gone except the cod: its two eyes are right now, but its snout is an open pipe you can see through, in the hero close-up and the thumbnail frame, so it goes back once more for that. Judged on the ten repaired sheets plus 82 half-size stills of my own; no film exists, so sound and motion blur are not judged."
 }

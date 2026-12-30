@@ -20,3 +20,12 @@
 - Declared changes against the storyboard: the dead cod is now thrown into the waste barrel (as planned); nobody stands at the slip on launch day (the crowd is on the quay); the gull faints without spitting; the fisherman is sleepy, not asleep, in the calm.
 - 29.5 "sliver": he was cut by the frame's edge while he goes down his hatch; he now walks to it from beside it.
 - One-go after the repair: **74.93 drill "appears"**: the same drill in the same place in the rival's arms, drawn by a second copy from the frame in which the first one is already in the plank for the loop; compare 74.90 with 74.95. **23.17-27.80 drill and corks "by themselves":** they hang at the fisherman's belt and ear while the boat slides and rocks under him.
+
+# Answers to picture round 2
+
+- Cod's snout: closed with a dome (and the root of the tail with one more ring); the painted mouth runs round it. Looked at nose-on at 52.45.
+- Fleet: no more switch at 64.6. The fleet lies 14 m further out until the lens lifts and sails up to its place by 66 s, so its reflections come into the picture from the top with the lens.
+- Dashes in the cut water: a 4 mm strip of seabed in front of the cut face; the face now lies in front of it.
+- Hazy corner in the tank: the light shafts now fade out within 0.95-1.7 m of the lens.
+- Thrown cod: flies level at the height of her belt, not across her eyes. Forestays of the three jetty boats taken away (a rope ran over the girl's face).
+- Left as it is: for about 0.1 s (64.8-64.9) the faces on the jetty pass behind the caption line while the lens lifts. The caption's place is the channel's own, and the faces are clear before and after.

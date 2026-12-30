@@ -1,0 +1,171 @@
+{
+ "gate": "picture",
+ "round": 2,
+ "passed": false,
+ "time": "2026-12-30 05:23 UTC",
+ "subject": "scene.js",
+ "subject_sha": "d933c8bd4bb0bdaaf52dd0a38ca647bd1c963d5a0c1021bd2384585aaab31fdb",
+ "sources": "f12bc82bdb79205226612250d7cdbc255c62b5e7368f79e2e925f5a6929253e3",
+ "items": {
+  "P1": [
+   "pass",
+   "One-go report: all 17 beats and all camera numbers pass, calm.json limits used (not re-run by me). The picture faults below pass those numbers."
+  ],
+  "P2": [
+   "pass",
+   "Looked at 605 stills, 8 a second: moves glide, no bob on the faces at 9.6-12.6 s or 20-23 s; report trembling 0.67 deg, 3.8 stops per 10 s."
+  ],
+  "P3": [
+   "pass",
+   "Faces sharp at 8.4, 18.7, 26.6, 58.0, 72.6 s; blur only on the hull and rudder passed at 14.9-15.05 s. Stills carry no motion blur, so smear must be judged on the film."
+  ],
+  "P4": [
+   "fail",
+   "Sent-back pops are gone: drill in the rival's arms at 74.90, 74.93, 74.95 and 75.03 until he leaves; sky 53.30-53.40 comes in behind a real waterline; the cod drops into the barrel and stays, 18.5-18.8. New: 64.567 to 64.600 s the fleet's reflection appears in one frame."
+  ],
+  "P5": [
+   "pass",
+   "Light glides at every join sheet pair (6.17/6.20 to 69.93/69.96) and through the calm at 40-46 s; no shadow patch jumps. The 53.45 s sky flip is under P4."
+  ],
+  "P6": [
+   "pass",
+   "25.77-25.80 and 27.77-27.80 s: both boots on the planks beside the hatch. Boy's steps 29.0-29.4 s have a planted foot; fisherman goes down his own hatch at 29.6-29.7 s."
+  ],
+  "P7": [
+   "pass",
+   "The only walk in view, the boy at 29.0-29.4 s, goes sideways with the bucket; nobody walks away or backwards in the 605 stills."
+  ],
+  "P8": [
+   "fail",
+   "One eye a side now and barbel on the chin (52.2, 52.75, 68.3 s). But the snout is an open pipe: 52.37-53.20 s the nearest cod has a round hole through its nose with the red wall, another fish or the water seen through it."
+  ],
+  "P9": [
+   "pass",
+   "0.00 s: hand on the drill's knob and front hand at the crank, on it at 0.10 s. 67.07-67.10 s: the hand lies over the basket rim, no grey patch in the wicker."
+  ],
+  "P10": [
+   "pass",
+   "18.0-18.5 s: she holds the cod by the tail, swings it across herself at 18.1-18.3 and it lands head first in the waste barrel by 18.57 s."
+  ],
+  "P11": [
+   "na",
+   "Nobody sits in this film: the fisherman stands by his chest at 33.5 s."
+  ],
+  "P12": [
+   "pass",
+   "53.33-53.80 s: nobody in the hatch view. 62.4-65.1 s: the three stand upright facing the lens. 29.47-29.70 s: no edge-on sliver, he is only cut by the frame edge."
+  ],
+  "P13": [
+   "fail",
+   "43.6-44.0 s: the boy's face is clear of the rope. New next to a repair: 64.8-64.9 s the caption 'from three' lies on the shipwright's and girl's faces, and the forestay runs over her face 63.3-64.5 s."
+  ],
+  "P14": [
+   "pass",
+   "Shadows start at the boots and fall one way at 10.7, 18.5, 22.4 and 70.5 s; shade is soft, never black."
+  ],
+  "P15": [
+   "pass",
+   "Launch splash 24.4, 24.6, 24.9 s; tank splash 39.6, 39.8, 40.1 s; slap 68.25, 68.4, 68.9 s all show contact, spread and fall."
+  ],
+  "P16": [
+   "pass",
+   "14.85-15.02 s: the stern now passes at a distance, planks, rudder, shingle and sea all readable; no dark frame."
+  ],
+  "P17": [
+   "pass",
+   "HARWICH 1712 is whole and at rest 59.1-60.0 s; GOOD CATCH and SEA KING spelled right and inside their edges at 21.0 and 42.9 s."
+  ],
+  "P18": [
+   "pass",
+   "Backgrounds at 10, 18, 26 and 70 s hold only houses, nets and barrels; no empty coat or bag to be taken for a person."
+  ],
+  "P19": [
+   "pass",
+   "Fastest turn 330 deg/s at 19.6 s by the report; in the stills 19.38-19.88 s passes the stall in half a second and reads."
+  ],
+  "P20": [
+   "pass",
+   "63.3-64.57 s: no sails or reflections at the top. The fleet comes in with the lens's lift from 64.6 s, leading into 'to 96'; the way it comes in is under P4."
+  ],
+  "P21": [
+   "pass",
+   "Sky-only stretch at 53.7-53.8 s lasts about 0.15 s and has sail and clouds; roof fills 66.38 s for about 0.1 s. Nothing longer."
+  ],
+  "P22": [
+   "pass",
+   "Planks, stitched sails, tiled roofs, shingle, flowers, wicker and shop fronts at 2.5, 17.3, 61.0 and 67.2 s are at the level of the channel."
+  ],
+  "P23": [
+   "pass",
+   "The rival's mouth opens and closes through both quotes, 9.4-11.4 and 22.0-23.2 s; nobody else in the frame mouths words there."
+  ],
+  "P24": [
+   "pass",
+   "7.9-8.6 s: both his hands lie in front of the curls over the two holes. The cod goes into the waste barrel. The other changes (slip, gull, sleepy fisherman) are now listed in answers.md and are not worse."
+  ],
+  "P26": [
+   "pass",
+   "No red cross, logo or badge: crown on the rival's hanky at 10.7 s and star patch on the boy at 8.4 s are plain invented shapes."
+  ],
+  "P25": [
+   "pass",
+   "Last word ends 74.46 s, both faces held to about 74.85 s; 75.67 s meets 0.00 s with the same pose and place."
+  ],
+  "EN-P1": [
+   "pass",
+   "lock.mjs run by me says LOCKED (0.041 average). White skin, stroke legs, boots, different hair and three or more items on all main people at 20.5, 26.6 and 67.2 s."
+  ],
+  "EN-P2": [
+   "pass",
+   "No red eyes: the angriest face, the buyer at 18.2 s, has black pupils behind glasses."
+  ],
+  "EN-P4": [
+   "pass",
+   "pace.py run by me passes: travel 3.2, turning 22.2, 28.5 clear moves a minute (limit 28), no slow stretch over 1.5 s."
+  ],
+  "EN-P5": [
+   "pass",
+   "cool.py run by me on the maker's 148 repair stills: PASS, +3.9 (limit 6). These are not evenly spread; the maker reports +4.8 on 151 even ones. By eye at 2, 17, 25.8 and 61.5 s: spring, own colours, no veil."
+  ],
+  "EN-P3": [
+   "pass",
+   "Report: every number inside the video's calm.json (hardest jolt 128 of 420, turn 330 of 375); I did not compare that file with calm/english.json line by line."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P8",
+   "at": 52.45,
+   "what": "The cod's nose is an open tube you can see through. In the hero close-up, 52.37-53.20 s, the nearest fish turns its face to the lens at 52.45 with a round hole where its mouth should be and the red wall behind it; from 52.65 to 53.17 it looks as if a bite was taken out of its snout (white water through it at 53.07), including the planned thumbnail at 53.0. Smaller fish show the same notch. Close the front end of the body with a rounded snout and a real mouth; check nose-on at 52.45, and the tail end too.",
+   "weight": "serious"
+  },
+  {
+   "id": "P4",
+   "at": 64.6,
+   "what": "Reflections of the fleet's sails appear in one frame across the top quarter (none at 64.567, full at 64.600). Switch the fleet on while it and its reflection are out of view, or fade the reflection in with the lift.",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 64.85,
+   "what": "Caption 'from three' covers the faces of the shipwright and the girl, 64.8-64.9 s; the middle boat's forestay runs down the girl's face, 63.3-64.5 s.",
+   "weight": "small"
+  },
+  {
+   "at": 38.07,
+   "what": "Not repaired: a black dash floats in the cut water at 38.07, and tiny dashes lie along the bottom edge at 34.0-34.4 s.",
+   "weight": "small"
+  },
+  {
+   "at": 52.4,
+   "what": "Not fully repaired: a grey, hazy see-through corner still stands in the tank at the lower left, 52.2-52.9 s; fainter than before.",
+   "weight": "small"
+  },
+  {
+   "at": 18.45,
+   "what": "The thrown cod's tail sweeps over the buyer's eyes for about 0.1 s, 18.40-18.50 s.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check: every earlier serious fault is gone except the cod: its two eyes are right now, but its snout is an open pipe you can see through, in the hero close-up and the thumbnail frame, so it goes back once more for that. Judged on the ten repaired sheets plus 82 half-size stills of my own; no film exists, so sound and motion blur are not judged."
+}
