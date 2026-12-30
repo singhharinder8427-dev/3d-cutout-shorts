@@ -4,9 +4,14 @@
    "2026-12-30 01:04 UTC",
    "script",
    "script written, facts corrected"
+  ],
+  [
+   "2026-12-30 01:07 UTC",
+   "waiting_voice",
+   "script ready"
   ]
  ],
- "stage": "script",
- "note": "script written, facts corrected",
- "time": "2026-12-30 01:04 UTC"
+ "stage": "waiting_voice",
+ "note": "script ready",
+ "time": "2026-12-30 01:07 UTC"
 }

@@ -1,6 +1,6 @@
 # Sources: Why Britain Wanted a Warship Made of Ice
 
-Pages opened and read on 30 Dec 2026 (S1 and S4: the full paper). **Invented staging:** the inventor at the lake, the admiral, his hat, chair, glass and straw, the shooting test on the shore, and every quoted line. No real person is named or quoted.
+Pages opened and read on 30 Dec 2026 (S1 and S4: the full paper). **Invented staging:** the inventor at the lake, his extra block of ice, the admiral, his hat, chair, glass and straw, the shooting test on the shore, and every quoted line. No real person is named or quoted.
 
 - S1: Susan Langley, "Operation Habbakuk: A World War II Vessel Prototype", Scientia Canadensis 10(2), 1986, from National Research Council files and dives to the wreck: https://doi.org/10.7202/800233ar (the site blocks robots; read in the copy at web.archive.org)
 - S2: Wikipedia, Project Habakkuk: https://en.wikipedia.org/wiki/Project_Habakkuk (quotes Perutz, Brooke's diary, Brown's life of Bernal)
