@@ -18,12 +18,12 @@ def picks(a, b, g):
         t = 0.16 + 0.52 * n if a < 40 else LEN - 0.36 - 0.52 * n
         n += 1
         if (a < 40 and t > b) or (a > 40 and t < a): break
-        if a <= t <= b: k = g(t) + (2.5 if t < 0.8 else -4); c(t, 'ice_ping', k, 0.6); c(t, 'rock_crack', k - 5, 0.6); c(t + 0.05, 'tinkle', k - 7, 0.6)
+        if a <= t <= b: k = g(t) + (2.5 if t < 0.8 else -5); c(t, 'ice_ping', k, 0.6); c(t, 'rock_crack', k - 5, 0.6); c(t + 0.05, 'tinkle', k - 7, 0.6)
 picks(0, 5.7, lambda t: -8 if t < 2.6 else -15)
 c(0, 'whoosh', -13, dur=0.9); c(0.7, 'splash', -19); c(W(6), 'whoosh', -15, dur=1.0); c(W(9), 'wind', -21, 0.5, dur=2.4); c(W(12), 'chime', -21); c(W(16), 'whoosh', -17, dur=0.6); c(W(18, 0.25), 'drip', -6, 0.3); c(W(18, 0.27), 'ice_ping', -13, 0.4); c(W(18, 0.4), 'chuckle', -21, pitch=230)
-c(6.9, 'propplane', -6, 0.92, dur=3.4, vol=[[0, 0.02], [0.9, 0.12], [1.5, 0.42], [2.0, 1], [2.35, 0.95], [2.8, 0.4], [3.4, 0.05]], rpm=[[0, 1.05], [2.0, 1.05], [2.3, 0.9], [3.4, 0.82]], air=0.6); c(7.0, 'propplane', -5, 0.95, dur=3.4, vol=[[0, 0.02], [1.0, 0.12], [1.7, 0.4], [2.15, 1], [2.5, 0.9], [3.0, 0.35], [3.4, 0.05]], rpm=[[0, 0.96], [2.2, 0.96], [2.5, 0.84], [3.4, 0.78]], air=0.4); c(8.7, 'whoosh', -10, 0.6, dur=1.0)
+c(7.3, 'propplane', -1, 0.5, dur=2.4, vol=[[0, 0.05], [0.4, 0.34], [0.9, 0.58], [1.3, 1], [1.5, 0.9], [1.8, 0.35], [2.4, 0.03]], rpm=[[0, 1.08], [1.3, 1.05], [1.6, 0.86], [2.4, 0.8]], air=0.6); c(7.4, 'propplane', -5, 0.6, dur=2.4, vol=[[0, 0.05], [0.4, 0.2], [0.9, 0.45], [1.35, 1], [1.6, 0.6], [2.4, 0.03]], rpm=[[0, 0.98], [1.35, 0.95], [1.7, 0.8], [2.4, 0.76]], air=0.4); c(8.35, 'whoosh', -10, 0.6, dur=0.8)
 # ---- 2 and 3: he laughs, the cap goes
-c(E(28), 'laugh', -12, pitch=165, n=4); c(E(31), 'laugh', -15, pitch=165, n=3); c(W(29, 0.1), 'flop', -17); c(W(34, -0.12), 'slidewhistle', -20, 0.6, dur=0.55); c(splash, 'splash', -5, 0.6); c(splash + 0.02, 'flop', -10); c(splash + 0.25, 'glug', -17, n=2); c(E(37, 0.02), 'gasp', -14, pitch=165); c(E(43, 0.02), 'laugh', -12, pitch=165, n=4); c(E(43, 0.1), 'slurp', -19)
+c(E(28), 'laugh', -14, pitch=165, n=4); c(E(31), 'laugh', -17, pitch=165, n=3); c(W(29, 0.1), 'flop', -17); c(W(34, -0.12), 'slidewhistle', -20, 0.6, dur=0.55); c(splash, 'splash', -5 - 2, 0.6); c(splash + 0.02, 'flop', -10); c(splash + 0.25, 'glug', -17, n=2); c(E(37, 0.02), 'gasp', -14, pitch=165); c(E(43, 0.02), 'laugh', -12, pitch=165, n=4); c(E(43, 0.1), 'slurp', -19)
 # ---- 4: the toy war
 c(E(43, 0.12), 'whoosh', -14, dur=0.6); c(W(46, -0.05), 'glug', -15, n=3); c(W(46, 0.35), 'beep', -20, n=2, gap=0.35)
 for t in (sink, sink + 1.42): c(t, 'pop', -8); c(t + 0.02, 'splash', -14); c(t + 0.35, 'glug', -14, n=4)
@@ -37,16 +37,16 @@ c(rain, 'propplane', -16, 0.7, dur=1.8, vol=[[0, 0.3], [0.7, 1], [1.8, 0.1]], rp
 for i in range(8): c(28.74 + 0.165 * i, 'footsteps', -15, n=1, dur=0.2)
 c(28.9, 'wood_scrape', -13, dur=1.2); c(30.16, 'thud', -13); c(30.56, 'thud', -8, pitch=120); c(30.6, 'creak', -13, dur=0.5); c(W(89), 'chime', -17); c(W(92, 0.1), 'clicks', -9, n=1); c(W(92, 0.12), 'ice_ping', -17); c(E(97, 0.03), 'chuckle', -13, pitch=165); c(E(97, 0.1), 'whoosh', -14, dur=0.7)
 # ---- 7: HERO the shot and the bursting ice
-c(W(104, 0.05), 'ratchet', -15, dur=0.2); c(W(105, 0.02), 'clicks', -6, n=1); c(W(106), 'gasp', -21, pitch=290); c(shot1, 'backfire', 1.8, 0.2); c(shot1, 'boom', -18, 0.5); c(shot1 + 0.02, 'glass', -4, 0.5); c(shot1 + 0.03, 'rock_crack', -8, 0.65); c(shot1 + 0.25, 'tinkle', -8, 0.5); c(shot1 + 0.55, 'tinkle', -13, 0.5); c(shot1 + 0.5, 'gasp', -15, pitch=290)
+c(W(104, 0.05), 'ratchet', -15, dur=0.2); c(W(105, 0.02), 'clicks', -6, n=1); c(W(106), 'gasp', -21, pitch=290); c(shot1, 'backfire', 1.8, 0.2); c(shot1, 'boom', -22, 0.5); c(shot1 + 0.02, 'glass', -4, 0.5); c(shot1 + 0.03, 'rock_crack', -11, 0.65); c(shot1 + 0.25, 'tinkle', -11, 0.5); c(shot1 + 0.55, 'tinkle', -13, 0.5); c(shot1 + 0.5, 'gasp', -15, pitch=290)
 # ---- 8: water, pulp, paper; frost; the pin
 for i in range(5): c(37.52 + 0.155 * i, 'footsteps', -14, n=1, dur=0.2)
 c(W(114), 'pop', -14); c(W(114, 0.03), 'bell', -19); c(W(118, 0.0), 'ice_groan', -17); c(water, 'glug', -10, n=4); c(water, 'water_rush', -14, dur=0.5); c(pulp, 'squelch', -8, dur=0.5); c(pulp + 0.2, 'squelch', -10, dur=0.4); c(W(123), 'paper', -11); c(paper, 'paper', -12); c(W(126), 'squelch', -14, dur=0.3); c(W(124), 'sizzle', -20, dur=1.0); c(opn, 'pop', -9); c(opn + 0.24, 'clank', -12); c(opn + 0.25, 'thud', -7)
 # ---- 9: HERO bang and bee
-c(shot2, 'backfire', 4.5, 0.1); c(shot2, 'boom', -19, 0.4); c(shot2 + 0.04, 'thud', -16, 0.6); c(shot2 + 0.1, 'earth', -14, dur=0.5); c(shot2 + 0.1, 'bees', -17, 0.5, dur=0.75, vol=[[0, 0.5], [0.75, 1]], angry=0.9); c(bounce, 'boing', -9); c(bounce + 0.02, 'whoosh', -10, dur=0.7)
+c(shot2, 'backfire', 2.5, 0.2); c(shot2, 'boom', -24, 0.4); c(shot2 + 0.04, 'thud', -16, 0.6); c(shot2 + 0.1, 'earth', -14, dur=0.5); c(shot2 + 0.1, 'bees', -17, 0.5, dur=0.75, vol=[[0, 0.5], [0.75, 1]], angry=0.9); c(bounce, 'boing', -9); c(bounce + 0.02, 'whoosh', -10, dur=0.7)
 c(bounce, 'bees', -4.5, 0.52, dur=3.25, vol=[[0, 0.35], [0.5, 0.6], [1.0, 1], [1.5, 0.75], [1.9, 1], [2.4, 0.8], [2.9, 1], [3.2, 0.3], [3.25, 0]], angry=1.0); c(bounce + 0.1, 'propplane', -17, 0.6, dur=3.0, vol=[[0, 0.3], [0.8, 1], [2.6, 1], [3.0, 0]], rpm=[[0, 2.1], [0.7, 2.6], [1.3, 2.2], [1.9, 2.8], [2.5, 2.3], [3.0, 1.6]])
 c(buzz + 0.1, 'scream', -16, pitch=190); c(W(138, 0.3), 'yell', -17, pitch=190)
 for i in range(8): c(buzz + 0.16 + 0.242 * i, 'thud', -15, pitch=130)
-c(clink + 0.05, 'ice_ping', -7, 0.7); c(clink + 0.08, 'clank', -13, 0.7); c(clink + 0.2, 'ice_ping', -13, 0.4)
+c(clink + 0.05, 'ice_ping', -8, 0.75); c(clink + 0.08, 'clank', -13, 0.7); c(clink + 0.2, 'ice_ping', -13, 0.4)
 # ---- 10: July, August, the lobster
 c(E(143, 0.05), 'whoosh', -16, dur=0.6); c(W(145, -0.02), 'riser', -14, dur=0.5); c(W(145, 0.05), 'sizzle', -15, dur=0.7); c(W(146), 'rip', -7, dur=0.25); c(W(146, 0.1), 'paper', -13); c(W(147, -0.15), 'ratchet', -17, dur=0.2); c(W(147, 0.05), 'pop', -5); c(W(147, 0.08), 'spit', -12); c(W(151), 'riser', -17, dur=0.5); c(W(153), 'sizzle', -9, dur=1.3); c(W(155), 'squeak', -17); c(E(155, 0.02), 'howl', -21, pitch=170)
 # ---- 11: skates in August
@@ -62,7 +62,7 @@ c(E(184, 0.1), 'whoosh', -14, dur=0.9); c(W(191, -0.05), 'whoosh', -15, dur=0.25
 # ---- 14: too much steel; the silver plane
 c(W(207), 'sting_dark', -20)
 for i, t in enumerate((W(210), W(213, -0.14), W(214))): c(t, 'clank', -9 + i); c(t + 0.02, 'clang', -15)
-c(under, 'ice_groan', -14); c(under + 0.15, 'splash', -10); c(under + 0.3, 'glug', -13, n=6); c(under + 0.2, 'sizzle', -16, dur=0.9); c(under + 0.1, 'gasp', -17, pitch=230)
+c(under, 'ice_groan', -14); c(under + 0.15, 'splash', -12); c(under + 0.3, 'glug', -13, n=6); c(under + 0.2, 'sizzle', -16, dur=0.9); c(under + 0.1, 'gasp', -17, pitch=230)
 c(W(216, -0.1), 'propplane', -10, 0.6, dur=2.7, vol=[[0, 0.1], [0.5, 0.5], [0.78, 0.7], [1.0, 1], [1.5, 0.8], [2.0, 0.4], [2.7, 0]], rpm=[[0, 0.6], [0.6, 1.5], [1.2, 2.0], [2.7, 1.7]]); c(snap, 'twang', -6); c(W(218), 'cheer', -17)
 # ---- 15, 16: he waits
 c(shake - 0.02, 'cowbell', -24, 0.4)
@@ -70,7 +70,7 @@ for i in range(7): c(shake + 0.03 + 0.09 * i, 'ice_ping', -11 - (i % 2) * 2, 0.7
 c(W(234, 0.02), 'slurp', -8, 0.5); c(E(236, 0.02), 'slurp', -11, 0.5); c(E(238, 0.06), 'chirp' if False else 'squeak', -13, pitch=1.5); c(E(238, 0.2), 'squeak', -15); c(E(238, 0.1), 'howl', -20, pitch=165)
 c(75.45, 'whoosh', -9, dur=0.9); picks(75.0, LEN - 0.1, lambda t: -13)
 # ---- the band: light and cheeky, a hush for the shots, major at the end
-music = {'style': 'score', 'loop': LEN, 'seed': 51, 'gain_db': -18, 'chords': ['D', 'G', 'A', 'D', 'G', 'D', 'Em', 'A', 'Bm', 'G', 'D', 'A', 'G', 'D', 'Em', 'A', 'Bm', 'A', 'G', 'A', 'D', 'G', 'D', 'A', 'G', 'D', 'Em', 'Bm', 'G', 'A', 'D', 'A'], 'hits': [round(splash, 2), round(slab, 2), round(shot1, 2), round(shot2, 2), round(under, 2)], 'lead': [21, 24],
+music = {'style': 'score', 'loop': LEN, 'seed': 51, 'gain_db': -20.3, 'chords': ['D', 'G', 'A', 'D', 'G', 'D', 'Em', 'A', 'Bm', 'G', 'D', 'A', 'G', 'D', 'Em', 'A', 'Bm', 'A', 'G', 'A', 'D', 'G', 'D', 'A', 'G', 'D', 'Em', 'Bm', 'G', 'A', 'D', 'A'], 'hits': [round(splash, 2), round(slab, 2), round(shot1, 2), round(shot2, 2), round(under, 2)], 'lead': [21, 24],
          'breaks': [[W(38), E(43), 0.3], [W(105), shot1 + 1.0, 0.08], [W(127), shot2 + 0.7, 0.08], [clink - 0.05, clink + 0.6, 0.15], [W(206), W(209), 0.35], [W(230) - 0.1, END + 0.1, 0.2]]}
 tension = [[0, 0.75], [W(9), 0.7], [W(18), 0.45], [W(21), 0.6], [8.9, 0.9], [W(28), 0.45], [splash, 0.7], [W(38), 0.4], [W(46), 0.6], [sink, 0.75], [yank, 0.8], [W(60), 0.35], [W(63), 0.5], [slab, 0.7], [W(71), 0.85], [rain + 0.6, 0.95], [W(80), 0.45], [W(93), 0.4], [W(104), 0.65], [shot1, 1.0], [W(112), 0.35], [W(117), 0.55], [W(127), 0.75], [shot2, 1.0], [buzz, 0.95], [clink, 0.6], [W(145), 0.6], [W(152), 0.7], [W(158), 0.5], [W(166), 0.65], [W(175), 0.4], [W(184), 0.5], [W(189), 0.65], [W(198), 0.45], [W(203), 0.4], [W(210), 0.6], [under, 0.8], [W(216), 0.6], [snap, 0.9], [W(225), 0.45], [END, 0.35], [LEN, 0.75]]
 fxonly = len(sys.argv) > 1 and sys.argv[1] == 'fx'

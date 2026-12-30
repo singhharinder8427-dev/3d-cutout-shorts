@@ -8,7 +8,7 @@
   "style": "score",
   "loop": 76.38,
   "seed": 51,
-  "gain_db": -18,
+  "gain_db": -20.3,
   "chords": [
    "D",
    "G",
@@ -375,163 +375,163 @@
   {
    "t": 1.2,
    "kind": "ice_ping",
-   "gain_db": -12,
+   "gain_db": -13,
    "duck": 0.62
   },
   {
    "t": 1.2,
    "kind": "rock_crack",
-   "gain_db": -17,
+   "gain_db": -18,
    "duck": 0.62
   },
   {
    "t": 1.25,
    "kind": "tinkle",
-   "gain_db": -19,
+   "gain_db": -20,
    "duck": 0.62
   },
   {
    "t": 1.72,
    "kind": "ice_ping",
-   "gain_db": -12,
+   "gain_db": -13,
    "duck": 0.62
   },
   {
    "t": 1.72,
    "kind": "rock_crack",
-   "gain_db": -17,
+   "gain_db": -18,
    "duck": 0.62
   },
   {
    "t": 1.77,
    "kind": "tinkle",
-   "gain_db": -19,
+   "gain_db": -20,
    "duck": 0.62
   },
   {
    "t": 2.24,
    "kind": "ice_ping",
-   "gain_db": -12,
+   "gain_db": -13,
    "duck": 0.62
   },
   {
    "t": 2.24,
    "kind": "rock_crack",
-   "gain_db": -17,
+   "gain_db": -18,
    "duck": 0.62
   },
   {
    "t": 2.29,
    "kind": "tinkle",
-   "gain_db": -19,
+   "gain_db": -20,
    "duck": 0.62
   },
   {
    "t": 2.76,
    "kind": "ice_ping",
-   "gain_db": -19,
+   "gain_db": -20,
    "duck": 0.62
   },
   {
    "t": 2.76,
    "kind": "rock_crack",
-   "gain_db": -24,
+   "gain_db": -25,
    "duck": 0.62
   },
   {
    "t": 2.81,
    "kind": "tinkle",
-   "gain_db": -26,
+   "gain_db": -27,
    "duck": 0.62
   },
   {
    "t": 3.28,
    "kind": "ice_ping",
-   "gain_db": -19,
+   "gain_db": -20,
    "duck": 0.62
   },
   {
    "t": 3.28,
    "kind": "rock_crack",
-   "gain_db": -24,
+   "gain_db": -25,
    "duck": 0.62
   },
   {
    "t": 3.33,
    "kind": "tinkle",
-   "gain_db": -26,
+   "gain_db": -27,
    "duck": 0.62
   },
   {
    "t": 3.8,
    "kind": "ice_ping",
-   "gain_db": -19,
+   "gain_db": -20,
    "duck": 0.62
   },
   {
    "t": 3.8,
    "kind": "rock_crack",
-   "gain_db": -24,
+   "gain_db": -25,
    "duck": 0.62
   },
   {
    "t": 3.85,
    "kind": "tinkle",
-   "gain_db": -26,
+   "gain_db": -27,
    "duck": 0.62
   },
   {
    "t": 4.32,
    "kind": "ice_ping",
-   "gain_db": -19,
+   "gain_db": -20,
    "duck": 0.62
   },
   {
    "t": 4.32,
    "kind": "rock_crack",
-   "gain_db": -24,
+   "gain_db": -25,
    "duck": 0.62
   },
   {
    "t": 4.37,
    "kind": "tinkle",
-   "gain_db": -26,
+   "gain_db": -27,
    "duck": 0.62
   },
   {
    "t": 4.84,
    "kind": "ice_ping",
-   "gain_db": -19,
+   "gain_db": -20,
    "duck": 0.62
   },
   {
    "t": 4.84,
    "kind": "rock_crack",
-   "gain_db": -24,
+   "gain_db": -25,
    "duck": 0.62
   },
   {
    "t": 4.89,
    "kind": "tinkle",
-   "gain_db": -26,
+   "gain_db": -27,
    "duck": 0.62
   },
   {
    "t": 5.36,
    "kind": "ice_ping",
-   "gain_db": -19,
+   "gain_db": -20,
    "duck": 0.62
   },
   {
    "t": 5.36,
    "kind": "rock_crack",
-   "gain_db": -24,
+   "gain_db": -25,
    "duck": 0.62
   },
   {
    "t": 5.41,
    "kind": "tinkle",
-   "gain_db": -26,
+   "gain_db": -27,
    "duck": 0.62
   },
   {
@@ -594,121 +594,117 @@
    "duck": 0.78
   },
   {
-   "t": 6.9,
+   "t": 7.3,
    "kind": "propplane",
-   "dur": 3.4,
+   "dur": 2.4,
    "vol": [
     [
      0,
-     0.02
+     0.05
+    ],
+    [
+     0.4,
+     0.34
     ],
     [
      0.9,
-     0.12
+     0.58
+    ],
+    [
+     1.3,
+     1
     ],
     [
      1.5,
-     0.42
-    ],
-    [
-     2.0,
-     1
-    ],
-    [
-     2.35,
-     0.95
-    ],
-    [
-     2.8,
-     0.4
-    ],
-    [
-     3.4,
-     0.05
-    ]
-   ],
-   "rpm": [
-    [
-     0,
-     1.05
-    ],
-    [
-     2.0,
-     1.05
-    ],
-    [
-     2.3,
      0.9
     ],
     [
-     3.4,
-     0.82
-    ]
-   ],
-   "air": 0.6,
-   "gain_db": -6,
-   "duck": 0.92
-  },
-  {
-   "t": 7.0,
-   "kind": "propplane",
-   "dur": 3.4,
-   "vol": [
-    [
-     0,
-     0.02
-    ],
-    [
-     1.0,
-     0.12
-    ],
-    [
-     1.7,
-     0.4
-    ],
-    [
-     2.15,
-     1
-    ],
-    [
-     2.5,
-     0.9
-    ],
-    [
-     3.0,
+     1.8,
      0.35
     ],
     [
-     3.4,
-     0.05
+     2.4,
+     0.03
     ]
    ],
    "rpm": [
     [
      0,
-     0.96
+     1.08
     ],
     [
-     2.2,
-     0.96
+     1.3,
+     1.05
     ],
     [
-     2.5,
-     0.84
+     1.6,
+     0.86
     ],
     [
-     3.4,
-     0.78
+     2.4,
+     0.8
+    ]
+   ],
+   "air": 0.6,
+   "gain_db": -1,
+   "duck": 0.62
+  },
+  {
+   "t": 7.4,
+   "kind": "propplane",
+   "dur": 2.4,
+   "vol": [
+    [
+     0,
+     0.05
+    ],
+    [
+     0.4,
+     0.2
+    ],
+    [
+     0.9,
+     0.45
+    ],
+    [
+     1.35,
+     1
+    ],
+    [
+     1.6,
+     0.6
+    ],
+    [
+     2.4,
+     0.03
+    ]
+   ],
+   "rpm": [
+    [
+     0,
+     0.98
+    ],
+    [
+     1.35,
+     0.95
+    ],
+    [
+     1.7,
+     0.8
+    ],
+    [
+     2.4,
+     0.76
     ]
    ],
    "air": 0.4,
    "gain_db": -5,
-   "duck": 0.95
+   "duck": 0.62
   },
   {
-   "t": 8.7,
+   "t": 8.35,
    "kind": "whoosh",
-   "dur": 1.0,
+   "dur": 0.8,
    "gain_db": -10,
    "duck": 0.62
   },
@@ -717,7 +713,7 @@
    "kind": "laugh",
    "pitch": 165,
    "n": 4,
-   "gain_db": -12,
+   "gain_db": -14,
    "duck": 0.78
   },
   {
@@ -725,7 +721,7 @@
    "kind": "laugh",
    "pitch": 165,
    "n": 3,
-   "gain_db": -15,
+   "gain_db": -17,
    "duck": 0.78
   },
   {
@@ -744,7 +740,7 @@
   {
    "t": 12.5,
    "kind": "splash",
-   "gain_db": -5,
+   "gain_db": -7,
    "duck": 0.62
   },
   {
@@ -1357,7 +1353,7 @@
   {
    "t": 36.91,
    "kind": "boom",
-   "gain_db": -18,
+   "gain_db": -22,
    "duck": 0.5
   },
   {
@@ -1369,13 +1365,13 @@
   {
    "t": 36.94,
    "kind": "rock_crack",
-   "gain_db": -8,
+   "gain_db": -11,
    "duck": 0.65
   },
   {
    "t": 37.16,
    "kind": "tinkle",
-   "gain_db": -8,
+   "gain_db": -11,
    "duck": 0.62
   },
   {
@@ -1524,13 +1520,13 @@
   {
    "t": 43.38,
    "kind": "backfire",
-   "gain_db": 4.5,
-   "duck": 0.1
+   "gain_db": 2.5,
+   "duck": 0.2
   },
   {
    "t": 43.38,
    "kind": "boom",
-   "gain_db": -19,
+   "gain_db": -24,
    "duck": 0.4
   },
   {
@@ -1747,8 +1743,8 @@
   {
    "t": 47.45,
    "kind": "ice_ping",
-   "gain_db": -7,
-   "duck": 0.7
+   "gain_db": -8,
+   "duck": 0.75
   },
   {
    "t": 47.48,
@@ -2079,7 +2075,7 @@
   {
    "t": 68.41,
    "kind": "splash",
-   "gain_db": -10,
+   "gain_db": -12,
    "duck": 0.78
   },
   {
@@ -2260,37 +2256,37 @@
   {
    "t": 76.02,
    "kind": "ice_ping",
-   "gain_db": -17,
+   "gain_db": -18,
    "duck": 0.62
   },
   {
    "t": 76.02,
    "kind": "rock_crack",
-   "gain_db": -22,
+   "gain_db": -23,
    "duck": 0.62
   },
   {
    "t": 76.07,
    "kind": "tinkle",
-   "gain_db": -24,
+   "gain_db": -25,
    "duck": 0.62
   },
   {
    "t": 75.5,
    "kind": "ice_ping",
-   "gain_db": -17,
+   "gain_db": -18,
    "duck": 0.62
   },
   {
    "t": 75.5,
    "kind": "rock_crack",
-   "gain_db": -22,
+   "gain_db": -23,
    "duck": 0.62
   },
   {
    "t": 75.55,
    "kind": "tinkle",
-   "gain_db": -24,
+   "gain_db": -25,
    "duck": 0.62
   }
  ]

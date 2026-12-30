@@ -33,3 +33,9 @@ Hubcap: dark, dull metal. Broom: both fists on the handle while he knocks; the h
 - **P3 8.7 s:** the two fighters roar over the lens. **15.07 s:** the pan from the dock to the tank passes the calendar post.
 - **P5 13.53, 42.5, 50.77 s:** a face or pose changes on its word. **52.17, 55.1, 75.67 s:** fast moves of the lens past the post, the crew and the admiral.
 - **P7 32.5 s:** he laughs in his chair (his body shakes), the lens glides.
+
+# Repairs after final round 1
+- **Loose hand on his chin, 6.1 to 7.5 s (serious):** new arm: the hand with the lump is below his chin over the glass, and in the lemonade poses his sleeve goes down to the wrist, so both hands are seen to be his. The glass sits beside his fist.
+- **Planes nearly silent (serious) and late (small):** the engines now start at 7.4 s, rise with the planes and are loudest at 8.6 to 8.7 s, as they pass over the lens; they are gone by 9.7 s. The window in `hero.json` is 8.4 to 8.9 s, while the planes are in the picture.
+- Hands on cheeks (44.0, 63.3 to 64.2 s): other poses, forearms visible. Frost: fades over 0.6 s. June has 30 days. Newspaper: goes into the mould over 0.35 s in his hand.
+- Broom at 58.55 and 59.13 s: left as it is; he changes from leaning to knocking with a change of pose, like every pose in this style.
