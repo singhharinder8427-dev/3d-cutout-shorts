@@ -25,4 +25,4 @@
 - **54.70 s, found in the film check**: a spectator's head filled the lens for two frames as the camera left the child. The spectators within 1.5 m of the lens path (54.4 to 55.1 s) are gone (`world.js`); only the part 54 to 60 s was rendered again. They stand behind the camera or far off in every other part.
 - **Thumbnail**: 48.50 s in place of the planned 3.40 s, which measures +5.3 (too warm for a thumbnail).
 - **Left as they are**: the sleeve over the jacket at 29.7 s and the falling paper half at 64.4 s.
-- **The film check's LOOK moments** (26.13, 27.27, 29.03, 31.60, 37.00, 37.67, 45.70, 49.33, 50.90, 51.27, 51.47, 54.40, 73.73 s) are the fast camera or the fast car; the sheets were opened.
+- **The film check's LOOK moments** (27.27, 29.03, 31.60, 33.33, 34.17, 37.00, 37.67, 49.33, 50.90, 51.27, 51.47, 54.40, 56.93, 73.73 s) are the fast camera or the fast car; each was opened.
