@@ -27,7 +27,7 @@ c(W(84, -0.1), 'whoosh', -17, dur=0.6)
 for k, (p, g) in enumerate(((180, -17), (290, -18), (200, -18), (330, -19), (160, -18))): c(W(85) + 0.24 * k, 'yell', g, pitch=p, pan=-0.5 + 0.25 * k)
 c(W(85), 'paper', -14); c(W(86), 'paper', -15); c(W(87), 'paper', -14); c(W(86, 0.2), 'weep', -20, pitch=300, dur=1.0); c(EV['race'] - 0.05, 'whoosh', -13, dur=0.4); c(EV['race'] + 0.06, 'earclap', -12); c(EV['race'] + 0.4, 'earclap', -15)
 # ---- 7: the rug
-c(28.75, 'whoosh', -18, dur=0.6); c(EV['unroll'][0] - 0.2, 'wood_scrape', -20, dur=0.9); c(EV['unroll'][1] - 0.02, 'flop', -10); c(E(108, 0.03), 'laugh', -15, pitch=165, n=4)
+c(28.75, 'whoosh', -18, dur=0.6); c(29.42, 'wood_scrape', -20, dur=0.9); c(EV['unroll'][1] - 0.02, 'flop', -10); c(E(108, 0.03), 'laugh', -15, pitch=165, n=4)
 # ---- 8: the board, two cars, the slide, the pass
 c(W(110, 0.02), 'clicks', -14, n=2); c(33.95, 'whoosh', -15, dur=0.8); c(EV['slide'] - 0.02, 'screech', -9, dur=1.25); c(EV['slide'] + 0.5, 'rocks', -15, dur=1.0); c(EV['slide'] + 0.55, 'rustle', -15, dur=1.2); c(36.7, 'cheer', -20); c(37.05, 'whoosh', -13, dur=0.75)
 # ---- 9: flap, dust, cough
