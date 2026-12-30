@@ -8,6 +8,6 @@ export const beam = (x) => { const u = x / L; return 1.32 * (u < 0 ? Math.max(0,
 export const swell = (s) => Math.max(0, 1 - (1 - clamp01(s)) ** 2.7) ** 0.66;
 export const sideZ = (x, y) => { const k = keelY(x), s = (y - k) / (deckY(x) - k); return beam(x) * swell(s); };
 /** The holes on one side: [x, y]. The drill makes them in this order: five are there in frame 0, the sixth is being drilled. */
-export const HOLES = [[-0.62, -0.42], [-0.32, -0.64], [0.02, -0.42], [-0.32, -0.24], [0.02, -0.80], [0.34, -0.52], [0.66, -0.36], [0.66, -0.68], [0.34, -0.22], [-0.64, -0.76], [-0.78, -0.18], [0.80, -0.14]];
-export const HR = 0.047, DIVE = [-0.02, -0.50];      // the lens goes in where nothing stands in the way: a hole of its own, twice as wide on screen as the others
+export const HOLES = [[-0.88, -0.58], [-0.10, -0.62], [0.22, -0.36], [-0.44, -0.30], [-0.42, -0.84], [0.60, -0.50], [0.86, -0.30], [0.84, -0.66], [0.30, -0.74], [-0.80, -0.24], [0.08, -0.17], [0.52, -0.15]];
+export const HR = 0.047, DIVE = [0.06, -0.44];      // the lens goes in where nothing stands in the way: a hole of its own, twice as wide on screen as the others
 void sm;

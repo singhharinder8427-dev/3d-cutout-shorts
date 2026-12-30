@@ -6,7 +6,13 @@ import { hash, mix3, rgb, SD, sm } from './base.js';
 export const CUT = { value: 99 };
 export function sliced(m, key = 'cut', extra = null) {
   const old = m.onBeforeCompile; m.onBeforeCompile = (s, r) => { if (old) old.call(m, s, r); s.uniforms.uCut = CUT; if (extra) Object.assign(s.uniforms, extra.uniforms || {});
-    s.vertexShader = `varying vec3 vCW; varying vec3 vCL;\n${extra?.vpars || ''}\n` + s.vertexShader.replace('#include <begin_vertex>', `#include <begin_vertex>\n vCL = position; vCW = (modelMatrix * vec4(position, 1.0)).xyz;${extra?.vmain || ''}`);
+    s.vertexShader = `varying vec3 vCW; varying vec3 vCL;\n${extra?.vpars || ''}\n` + s.vertexShader.replace('#include <begin_vertex>', `#include <begin_vertex>\n vCL = position;
+#ifdef USE_INSTANCING
+ vCW = (modelMatrix * instanceMatrix * vec4(position, 1.0)).xyz;
+#else
+ vCW = (modelMatrix * vec4(position, 1.0)).xyz;
+#endif
+${extra?.vmain || ''}`);
     s.fragmentShader = `uniform float uCut; varying vec3 vCW; varying vec3 vCL;\n${extra?.fpars || ''}\n` + s.fragmentShader.replace('void main() {', `void main() { if (vCW.z > uCut) discard;\n${extra?.fcut || ''}`); if (extra?.fcol) s.fragmentShader = s.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>\n${extra.fcol}`); };
   m.customProgramCacheKey = () => `hb-${key}`; return m; }
 /** The same slice for the shadow it throws. */
