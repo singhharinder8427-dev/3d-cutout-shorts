@@ -24,5 +24,8 @@ while a < dur - 1e-6:
     if count(f) != want: sys.exit(f'PART {a} FAILED ({count(f)} of {want} frames)')
     print(f'part {a:g}-{b:g} ok', flush=True); files.append(f); a = b
 lst = os.path.join(parts, 'list.txt'); open(lst, 'w').write(''.join(f"file '{f}'\n" for f in files)); dst = os.path.join(out, mode + '.mp4')
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-i', os.path.join(here, 'vo.wav'), '-map', '0:v', '-map', '1:a', '-vf', 'setpts=N/30/TB,colorspace=iall=bt601-6-525:all=bt709:fast=1', '-r', '30', '-c:v', 'libx264', '-preset', 'slow', '-crf', os.environ.get('CRF', '21'), '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-af', f'apad=whole_dur={dur}', '-c:a', 'aac', '-b:a', '192k', '-t', str(dur), '-movflags', '+faststart', dst], check=True)
+# one encode from the parts (two passes, so the film stays under 95 MB: CRF 21 gave 145 MB), colours turned to bt709 once
+vid = ['-f', 'concat', '-safe', '0', '-i', lst]; enc = ['-vf', 'setpts=N/30/TB,colorspace=iall=bt601-6-525:all=bt709:fast=1', '-r', '30', '-c:v', 'libx264', '-preset', 'slow', '-b:v', os.environ.get('VB', '9300k'), '-maxrate', '16M', '-bufsize', '24M', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-passlogfile', os.path.join(parts, 'pass')]
+subprocess.run(['ffmpeg', '-v', 'error', '-y', *vid, '-map', '0:v', *enc, '-pass', '1', '-an', '-f', 'null', '/dev/null'], check=True)
+subprocess.run(['ffmpeg', '-v', 'error', '-y', *vid, '-i', os.path.join(here, 'vo.wav'), '-map', '0:v', '-map', '1:a', *enc, '-pass', '2', '-af', f'apad=whole_dur={dur}', '-c:a', 'aac', '-b:a', '192k', '-t', str(dur), '-movflags', '+faststart', dst], check=True)
 print('DONE', dst, subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration,size', '-of', 'csv=p=0', dst], capture_output=True, text=True).stdout.strip())

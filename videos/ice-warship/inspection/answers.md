@@ -28,3 +28,8 @@ Changed from the storyboard: the engineer lays her hook on the rim at about 18 s
 
 # After picture round 2 (passed): the small faults repaired before the render
 Hubcap: dark, dull metal. Broom: both fists on the handle while he knocks; the handle slides through them. Boat hook: both of the engineer's fists are on the pole. The straw changes sides with his pose, in one frame, like every pose in this style.
+
+# Final film: the LOOK rows of film_check
+- **P3 8.7 s:** the two fighters roar over the lens. **15.07 s:** the pan from the dock to the tank passes the calendar post.
+- **P5 13.53, 42.5, 50.77 s:** a face or pose changes on its word. **52.17, 55.1, 75.67 s:** fast moves of the lens past the post, the crew and the admiral.
+- **P7 32.5 s:** he laughs in his chair (his body shakes), the lens glides.
