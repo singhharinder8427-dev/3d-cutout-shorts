@@ -24,9 +24,14 @@
    "2026-12-31 04:10 UTC",
    "build",
    "plan passed (round 2); building"
+  ],
+  [
+   "2026-12-31 05:31 UTC",
+   "render",
+   "full size, in parts"
   ]
  ],
- "stage": "build",
- "note": "plan passed (round 2); building",
- "time": "2026-12-31 04:10 UTC"
+ "stage": "render",
+ "note": "full size, in parts",
+ "time": "2026-12-31 05:31 UTC"
 }
