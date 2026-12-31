@@ -112,3 +112,4 @@ Only for Hindi videos. Never apply these to an English one. Moved here from `DIR
 ## Channel results and the next batch (user, 31 Dec 2026)
 - Asked for a verdict on the five films of batch hindi-1, the user: "we have crossed 270 subscribers and almost 5.5 lakhs view, and channel is doing really good. I will share the statistics later". No film was singled out, praised or faulted: do not read more into it. Ask for the statistics later.
 - New batch `hindi-3`: five real cases, up to 75 s, each looped, with more expression, more scary sound and heartbeat (`inspector/batches/hindi-3/user_instructions.md`).
+- **Come Tomorrow** (batch hindi-3, 31 Dec 2026): told that the last word "फिर" is slightly buried under the heartbeat and offered a sound-only repair, the user: "Keep it as it is". Not a verdict on the whole film.
