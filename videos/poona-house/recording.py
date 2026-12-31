@@ -12,7 +12,7 @@ for ch in chs:
     for l in ls:
         m = re.search(r'"([^"]+)"', l); w = next((v for k, v in WHO.items() if m and m[1].startswith(k)), None)
         if not w: N.append(l); O.append(f'**NARRATOR:** {l}'); continue
-        a, b = l[:m.start()].strip(), l[m.end():].strip(); a2 = a + '...' if a and b else a
+        a, b = l[:m.start()].strip(), l[m.end():].strip(); a2 = a.rstrip(',') + '...' if a and b else a
         if a: N.append(a2); O.append(f'**NARRATOR:** {a2}')
         O.append(f'**{w[0]}** ({w[1]}; {w[2]}): **"{m[1]}"**'); chars.setdefault(w[0], [w[1], []])[1].append((n, m[1], w[2]))
         if b: N.append(b); O.append(f'**NARRATOR:** {b}')

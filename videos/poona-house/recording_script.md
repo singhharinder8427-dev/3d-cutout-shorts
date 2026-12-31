@@ -330,7 +330,7 @@ Where another person speaks, the narrator stops; that line is in Part B.
 
 और फिर अनदेखे हाथ पूरी मेज़ साफ़ कर देते हैं।
 
-मेजर उठता है,...
+मेजर उठता है...
 
 कहता है, और निकल जाता है।
 
@@ -671,7 +671,7 @@ Nothing to record here. It shows who speaks when.
 **NARRATOR:** फिर एक गिलास गिरता है।  
 **NARRATOR:** नमकदानी सबकी आँखों के सामने नाचने लगती है।  
 **NARRATOR:** और फिर अनदेखे हाथ पूरी मेज़ साफ़ कर देते हैं।  
-**NARRATOR:** मेजर उठता है,...  
+**NARRATOR:** मेजर उठता है...  
 **THE MAJOR** (male, about 60; heavy voice, short, in a hurry to leave): **"गुड नाइट"**  
 **NARRATOR:** कहता है, और निकल जाता है।  
 **NARRATOR:** पुलिस अफ़सर को भी अचानक एक ज़रूरी केस याद आ जाता है, ऐसा केस जो इसी दुनिया का हो।  
