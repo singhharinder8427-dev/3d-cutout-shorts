@@ -1,0 +1,152 @@
+{
+ "gate": "final",
+ "round": 1,
+ "passed": true,
+ "time": "2026-12-31 05:17 UTC",
+ "subject": "out/ghost-station.mp4",
+ "subject_sha": "999e2deb21758ac1358d9d34fbef007dbae53b42372b0d57d981bfa4f5bd609b",
+ "sources": "439fe7e11e53fd8e50a76c1e7bc343f6c34b25601a5bff13a48d3b86870693a2",
+ "items": {
+  "F1": [
+   "pass",
+   "Report belongs to this file, no FAIL. Opened every LOOK: 14.9 the lens rounds him; 23.8-27.8 wagon sides and gaps; 36.7 lamp breaks; 39.5 lens at rest while he shakes; 50.8 pan; 53.1-55.2 passing train; 33.9 breath kept on purpose."
+  ],
+  "F2": [
+   "pass",
+   "All motion sheets plus rows of consecutive frames: no flicker or shaking. Closest faces clean at full size at 35.5, 45.6, 60.6, 64.5 s; name board readable 44.0-46.3 s. Small cut-throughs are listed under P16 and also."
+  ],
+  "F3": [
+   "pass",
+   "Checked against speech recognition: 0.44 train, 16.0 kuchh, 36.8 gir, 45.0 Begunkodor, 63.7 station, 68.3 jhoothi, 70.9 akele: right word on screen at each, spelling as in script.txt."
+  ],
+  "F4": [
+   "pass",
+   "By numbers: goods rumble starts 17.0, whistle 19.8, engine in picture 21.1. Bed rises from -26 dB at 16 s to -17.7 dB at 20-21 s, its loudest before the scare. Wind is its own track from 15.4 s."
+  ],
+  "F5": [
+   "pass",
+   "large-v3-turbo on the film and on vo.wav, same cuts: every word of the script comes back in both, same few spellings off in both (deevi, vichari). In the film only: batri for patri 1.9 s, beet for beech 21.7 s, ki for ke 44.6 s."
+  ],
+  "F6": [
+   "pass",
+   "Measured in the effects track: clap 59.83 (hands meet 59.80), register 61.44 (shut 61.37-61.43), glass about 36.8 (breaks 36.80). Door slam peaks 38.98, door is shut at 38.87: about 0.1 s late, small."
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, h264, yuv420p, 71.7 s, 75 MB = about 8.4 Mbit/s."
+  ],
+  "F8": [
+   "pass",
+   "publish.md read: English title with two options, description, pinned comment, sound and font credits, four sources with links."
+  ],
+  "F9": [
+   "pass",
+   "approved.md read after my own look: real story, looped, 71.7 s (under 75), heartbeat, big expressions; voice only trimmed, all words there. Nothing breaks it."
+  ],
+  "HI-F1": [
+   "pass",
+   "sfx_sources.md lists every clip as CC0 with id and page pattern; sound_prep.py builds from those recordings. Score runs 0-71.7 s, heart to 33.68 and again from 36.3, gasps, hits. 161 cues, above 90-125, mostly footsteps. Pages not opened."
+  ],
+  "HI-F2": [
+   "pass",
+   "34.0-34.35 s lies at about -50 dB, then her question at 34.4; hit and scream from 35.95 lift the bed to -16 dB against -26 before."
+  ],
+  "HI-F3": [
+   "pass",
+   "Voice against bed while speaking: 10.7 dB by my measure (film minus take); the mixer's own figure is 9.5. Every word recognised, her question at 34.4-35.9 too."
+  ],
+  "HI-F5": [
+   "pass",
+   "Five-second blocks: bed 6.5 to 14.1 dB under the voice, never emptier. Single seconds over 15 dB: 8, 10, 51, 63, 64 s, never 3 s in a row. First scare 18-19 s has the bed at -24 to -21 dB. Door slam 38.98 in a bed of -19 to -20 dB."
+  ],
+  "HI-F4": [
+   "pass",
+   "One Hindi line, one English question, headphones line, hashtags; one extra English line says the story is based on a real station, right for this batch."
+  ],
+  "P2": [
+   "pass",
+   "Camera path and motion sheets: height constant 1.0 m, no bob or stop-and-go; measured tremble 0.27 px (max 1.3). 39.3-40.3 s, the worst second by number, is a smooth slow turn; he shakes, not the lens."
+  ],
+  "P3": [
+   "pass",
+   "Faces sharp at 9.0, 35.5, 45.6, 60.6, 64.5 s at full size; only the background is soft. No smear on people in the fast turns at 14.8 and 51.3 s."
+  ],
+  "P4": [
+   "fail",
+   "Joins clean, train 53.1-55.2 hides its changes, seller's shadow at 61.97 s repaired. Left: at 40.10 s his drained grey face turns brown and sweat and raised hair vanish in one frame; 58.43-58.6 s the sheet shrinks to a small mushroom in his hand."
+  ],
+  "P9": [
+   "pass",
+   "52.2 s hands on both trunk rings, 38.8 s two hands on the door, 63.8-64.5 s ticket from hand to hand, 59.8 s clap: black hands on line arms, joined. Folded lamp arm 8.6-12 s pokes its elbow past the hand, harmless."
+  ],
+  "P10": [
+   "pass",
+   "36.5 s lamp slips from his hand, 38.8 s door pushed by hands, 48.9 s flower under her hand, 64.1 s ticket held, 65.3 s shutter with his arm up, 66.5 s bicycle held. Bell 40.2 s moves alone: that is the scare."
+  ],
+  "P13": [
+   "fail",
+   "Feelings clear: proud 9.0, pity 10.5, relief 31, glance 35.5, shriek 36.2, sobbing 41; clerks scared 52.2, laughing 60; girl happy 64. But 38.2-38.33 s the open door cuts off the right edge of his face, cap and ear for about 0.2 s."
+  ],
+  "P16": [
+   "fail",
+   "The lens touches nothing: window 42.5-42.9 s and his shoulder 1.7 and 15.0 s are clear; wagons fill the picture about 0.4 s each as planned. But he runs through the edge of the open door at 38.2-38.33 s: cap and face are sliced, his hand comes out of the wood."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P16",
+   "at": 38.2,
+   "what": "38.17-38.33 s: running in, his card cuts through the edge of the open door; right side of cap and face sliced off, hand sticks out of the wood. About 0.2 s in a fast run. Door further open, or he runs 10 cm more to the left.",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 38.25,
+   "what": "Same moment: his right ear and the edge of his face are missing behind the door for about six frames.",
+   "weight": "small"
+  },
+  {
+   "id": "P4",
+   "at": 40.1,
+   "what": "His face goes from drained grey to healthy brown in one frame (40.07 to 40.10 s), sweat and raised hair gone, just as the bell starts, while he should be most afraid.",
+   "weight": "small"
+  },
+  {
+   "id": "P4",
+   "at": 58.5,
+   "what": "58.43-58.6 s: the pulled sheet shrinks to a small mushroom shape in his hand before it hangs as cloth; about 0.15 s inside the joke.",
+   "weight": "small"
+  },
+  {
+   "at": 0.0,
+   "what": "0-1.2 s and 70-71.7 s: passengers in the coach windows are a ball on a ball, and the lower ball lies over the window frame, the sill and the gold line on the outside wall. The crudest thing in the opening picture. Clip them to the window glass.",
+   "weight": "small"
+  },
+  {
+   "at": 0.0,
+   "what": "0-1.2 s and 70.3-71.7 s: a tiny bright green spark sits still under the coach roof while the train moves: the signal lamp shows through the gap between roof and wall.",
+   "weight": "small"
+  },
+  {
+   "at": 8.5,
+   "what": "8.4-8.7 and 11.0-11.35 s: a blue patch with a hard edge on his right trouser knee, beside the lamp; it comes and goes like a hole.",
+   "weight": "small"
+  },
+  {
+   "at": 64.5,
+   "what": "62.6-66.3 s: the rear wheel of the bicycle runs through the ticket seller's leg; the tyre ends at his trousers and comes out again in front.",
+   "weight": "small"
+  },
+  {
+   "at": 62.6,
+   "what": "62.4-62.85 s: laughing 1967 clerk and 2009 ticket seller share the picture for about half a second; may confuse. On purpose, says the maker.",
+   "weight": "small"
+  },
+  {
+   "at": 9.0,
+   "what": "8.7-12.4 and 32.3-36.4 s: the caption lies on the bright lantern; still readable thanks to its black edge.",
+   "weight": "small"
+  }
+ ],
+ "summary": "No serious fault: the key scare (she across the rails, nearer behind each wagon, gone, then at his back) reads without words, camera and captions are clean, and the loop closes. Only small faults remain, above all the door slicing his face for 0.2 s at 38.2 s and the ball-shaped passengers spilling over the window frames in the opening. Sound was judged by measurements and speech recognition only; nobody has listened to it."
+}

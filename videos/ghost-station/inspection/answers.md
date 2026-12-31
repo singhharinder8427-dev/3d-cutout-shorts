@@ -54,3 +54,8 @@ Small
 - 33.9 the kept breath of the take before her line (0.55 s): the scare needs it, the voice is the user's own.
 - 39.5 trembling: you shake against the door.
 - Speech recognition on the finished film gives every word of the script.
+# After final round 1 (passed): small faults repaired, only 0-6, 36-42 and 66-71.7 s rendered again
+- Passengers: cut at the window frames. Green spark under the roof: gone.
+- 38.2: the door swings wider, he runs past it whole.
+- 40.1: he stays pale and his hair on end until 41.9.
+- Left as they are: sheet 58.5, blue patch on the knee 8.5/11.0, bicycle wheel at the seller's leg, two times side by side 62.4-62.85, caption on the lantern.
