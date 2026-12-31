@@ -1,15 +1,15 @@
 {
  "gate": "final",
- "round": 2,
- "passed": false,
- "time": "2026-12-31 07:38 UTC",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-31 07:53 UTC",
  "subject": "out/footprints-in-snow.mp4",
- "subject_sha": "e139cdec34a166c3aef66c23f08a1ed2e57c987202a3a1b6d1de863df2941c19",
+ "subject_sha": "372af7516963b58ec5cae4df3d9ed9e82a8bd7f1969ae03820a747a4a8c78048",
  "sources": "62505139d9f666b73cf67530ef3dfe656712d32f723efbdea227f79704ab0cfb",
  "items": {
   "F1": [
    "pass",
-   "film_check on this exact file (sha 4fbfd6d9): 0 FAIL. Opened every sheet and all LOOKs: 8.9, 19.53 (card turning), 10.9, 21.33, 26.97, 42.07, 56.63, 61.6, 66.47 (fast lens past an edge), 36.77 (lamp goes out), soft frames 21.27, 56.0, 62.0 (turns). None is a pop."
+   "New report for this exact file (sha 372af751): 0 FAIL. The video stream is bit-identical to the round 2 film (same MD5), so its LOOKs, all opened then, stand; only 32.2-33.2 and 40.3-41.6 s were looked at again."
   ],
   "F2": [
    "pass",
@@ -25,7 +25,7 @@
   ],
   "F5": [
    "fail",
-   "Speech recognition, film against bare take. 'nahin' at 40.72 s: much better than round 1 (then lost every time), but still lost in 10 of 27 windows (bare take: 2 of 27, both cut too tight) and in 9 of 14 windows that hold the whole line, heard as 'zinda ne hai'. hear.py loses it too. Lines 13-15 are lost only in one long piece, as before."
+   "The sent-back word is repaired: 'nahin hai' at 40.72 s is recognised in 19 of 20 film windows (the 20th, 38.8-42.0 s, dropped the whole line, not this word). Still not every word: the unstressed 'hain' of 'andar jaate hain' at 39.6 s is missing in the 8 windows starting at 37.4 or 38.2 s, bare voice has it in all 8; the round 2 film lost it too. Lines 13-15 fail in one long piece (19/58), but come back when cut shorter, apart from word ends at the cuts."
   ],
   "F6": [
    "pass",
@@ -53,7 +53,7 @@
   ],
   "HI-F3": [
    "fail",
-   "'nahin' now lies 1.5 dB over the effects in the speech band (was 2.9 under), the 'hai' after it 4.7 dB under. 'loge' at 32.53 s is 3.7 dB over, but is heard as 'laga lo' in 12 of 12 windows (bare take right in 12 of 12); the meaning stays."
+   "'nahin' now lies 10.9 dB over the rest in the speech band (round 2 film, same method: 4.3), 'hai' 2.9 over (was 4.3 under). 'loge' at 32.53 s is 10.9 over (was 7.2), but 9 film windows give logi 3, lo 3, loga 2, log 1, never exactly 'loge'; bare voice 9 of 9 right."
   ],
   "HI-F5": [
    "pass",
@@ -95,14 +95,14 @@
  "faults": [
   {
    "id": "F5",
-   "at": 40.72,
-   "what": "'nahin' in 'ab koi zinda NAHIN hai' is still not safely heard: 9 of 14 whole-line windows give 'ne hai'. The word is very soft and short in the take itself (65 ms), so moving the hit was not enough. In my trial on the finished mix, either of these gave 14 of 14: voice up 4 dB from 40.70 to 41.06 s, or all effects and beds down 6 dB from 40.42 to 41.06 s. Sound only, no new pictures",
-   "weight": "serious"
+   "at": 39.6,
+   "what": "'hain' in 'andar jaate hain' is lost under the effects in speech recognition; the meaning stays and the caption shows it. Was there before this repair. May stay",
+   "weight": "small"
   },
   {
    "id": "HI-F3",
    "at": 32.53,
-   "what": "'loge' is heard as 'lo'. Neither 6 dB less effects nor 4 dB more voice brought it back reliably (0 to 1 of 6), the last syllable is soft in the take; the meaning stays and the caption shows it. May stay",
+   "what": "'loge' is better but still heard as logi / lo / loga; the meaning stays and the caption shows it. May stay",
    "weight": "small"
   },
   {
@@ -116,5 +116,5 @@
    "weight": "small"
   }
  ],
- "summary": "All picture repairs hold (hand on the cap, legs on the stairs 17.8-19.4 s, neighbours apart 38.3-39.3 s, shadow with head and shoulders 34.9-36.0 s) and nothing next to them broke. The key word 'nahin' at 40.72 s is better but still lost in most whole-line tests, so the sound goes back once more; judged by numbers and speech recognition, not by ear."
+ "summary": "The key word 'nahin' at 40.72 s is now recognised in 19 of 20 windows of the finished film, and the picture is bit-identical to the round 2 film; the voice changed only at 32.47-32.70 and 40.67-41.09 s. Two soft words stay unreliable for speech recognition without costing the meaning. Judged by numbers and speech recognition, not by ear: whether the 5 dB lift or the 0.5 s dip of the bed under it sounds natural was not judged."
 }
