@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 1,
- "passed": false,
- "time": "2026-12-31 04:03 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-31 04:09 UTC",
  "subject": "storyboard.md",
- "subject_sha": "01e44f99a4c012b677bd8906b746b0a6180a4f638468781c5945e1ef9ee294d4",
- "sources": "f937eacdc837ff4c0f599f124e8097af812201919c6c22e5d7fa0d0c1f8d505d",
+ "subject_sha": "b647b9659a58e9164cc33bfd163df62e22519d3f9fe4b50cc4ab8d5f84d97f12",
+ "sources": "55f69b762713eef9f122f7cd316ce510096ddef8591b731767bfb2d271a5b4fc",
  "items": {
   "T1": [
    "pass",
@@ -36,8 +36,8 @@
    "0.0 shoe taps, 0.8 dance breaks out, 1.75 whole woman whirls, you arrive, 3.4 pull back: something in every second."
   ],
   "B3": [
-   "fail",
-   "25.2-31 s: the husband alone with her torn shoe, the only picture that says where the first dancer went, is never in the frame: his place on the step is at x -0.47 to -0.09 (left of the picture) from 25.2 to 29.2. Twist at 54.6: see B11."
+   "pass",
+   "25.6-28.8: Frau Troffea is now in the lane, whole, front left (head x 0.16-0.39, feet in frame), crying and dancing, so she no longer vanishes. Twist 54.05-57: your face x 0.33-0.68 with the baker's wife's face and feet clear on the left. Her husband is half outside the frame: see also."
   ],
   "B4": [
    "pass",
@@ -56,8 +56,8 @@
    "Effects section carries splash, tears, dust, candle smoke, sticks and torches to their end."
   ],
   "B8": [
-   "fail",
-   "52.9-54.45 s: hero sound 'the silence' is not where the plan puts it. Voice level is -53 to -56 dB only at 52.9-53.4; सन्नाटा is spoken 53.4-54.45, although words.json says 54.02. The planned 1.4 s silence (52.6-54.0) is 0.5 s and has a word on top."
+   "pass",
+   "vo.wav measured: -52 to -56 dB from 52.9 to 54.0, voice rises at 54.0-54.1, words.json now 54.05. The silence is a real 1.1 s; gap for the hit at 55.1-55.4 is there (-44 to -53 dB). Judged by level and recognition, not by ear."
   ],
   "B9": [
    "pass",
@@ -65,23 +65,23 @@
   ],
   "B10": [
    "fail",
-   "route_check.mjs run now prints 2 problems (54.6 and 56.1: old man's head over the monk's, 0.70), the storyboard says 0. It also does not test people: at 51.3-53.3 the lens stands on the baker's wife's front-row place (0.03 m at 52.03, lens 1.13 m high = her face) and backs out over it at 53.3-53.6."
+   "Nobody stands in the lens now (nearest person at least 0.6 m, run today). But route_check.mjs prints 1 problem (41.7: baker's wife cut at x -0.07), the storyboard says 0; and it does not test the piper at the twist or the full lane, where faces cover each other."
   ],
   "B12": [
-   "fail",
-   "The table exists for every handled thing, but the sticks row contradicts itself: both sticks held 37.3-55.7 and dropped 'from both hands', while a palm lies flat on the skin 51.6-53.9."
+   "pass",
+   "Sticks row now agrees with the beat: one in each hand from 41.0, both pressed to the chest from 51.7, fall on एक भी नहीं at 56.5; the palm on the drum is gone and the torn shoe row is gone with the shoe."
   ],
   "B11": [
-   "fail",
-   "54.6-56.2, the twist: the crowd 'has turned its crying faces to you', and you are on the stage at the far end (z -13.3) with the front row at z -11.4 to -12.2 and the lens behind them at z -8.35. Facing you, they show the lens their backs. Also 67.4-68.0 गली ख़ाली है: the lens is still in the yard and passage; the lane opens at about 68.2."
+   "pass",
+   "54.05-57: lens, you, then the stage in one line; the dancers look at your back and so at the lens, no backs. 68.1 on गली (recognised 68.10-68.34) the lens is out of the passage and looks down the lane. रोक 58.28: both guards in frame."
   ],
   "HI-T1": [
    "pass",
    "About 5.3 syllables a second by the maker's count, 5.6 by a rough count of mine; within or just over the range, no slow stretch."
   ],
   "HI-T2": [
-   "fail",
-   "Only one long pause (52.9-53.4) and short breaths, but approved.md does not list the story pauses, and the storyboard gives the wrong length for the main one."
+   "pass",
+   "approved.md now lists the four kept pauses (1.15 s after रुकेंगे, 0.4, 0.45, 0.35 s); the long one measures 1.1 s in vo.wav at 52.9-54.0."
   ],
   "HI-B1": [
    "pass",
@@ -92,8 +92,8 @@
    "The tapping foot: harmless at 0.0, a clue at 23.0, yours at 70.3."
   ],
   "HI-B3": [
-   "fail",
-   "The hole 'where did the first woman go' is meant to be closed by the husband with her shoe at 25.2; he is outside the frame all that time (see B3)."
+   "pass",
+   "Where the first woman went: she dances on in the lane at 25.6-28.8 and stands still at the shrine, passing through the picture at about 65.6-66.2. approved.md marks the shrine reunion as staging."
   ],
   "HI-B4": [
    "pass",
@@ -110,79 +110,38 @@
  },
  "faults": [
   {
-   "id": "B11",
-   "at": 54.6,
-   "what": "Twist picture: the dancers face you on the stage while the lens is behind them, so their crying faces are turned away from the viewer. Decide where they look and where the lens stands so your face and theirs are both seen.",
-   "weight": "serious"
+   "id": "B10",
+   "at": 41.7,
+   "what": "route_check.mjs prints 1 problem (baker's wife on the stage cut by the left edge, x -0.07 to 0.17, 41.7-42.6); the storyboard again says 0 problems. Move her or the lens, and write the number the check prints.",
+   "weight": "small"
   },
   {
    "id": "B10",
-   "at": 52.0,
-   "what": "The lens stands inside the baker's wife's front-row place (0.03 m) from about 51.3 to 53.3 and backs out over it; she would be cut by the lens or have to pop in. Test people's clearance in route_check.mjs.",
-   "weight": "serious"
-  },
-  {
-   "id": "B8",
-   "at": 53.4,
-   "what": "सन्नाटा is spoken from 53.4 s, not 54.02 s: caption 0.6 s late, and the silence before the biggest scare is 0.5 s, not 1.4 s. Correct the word time and re-plan beats 13-14 and the sound stop.",
-   "weight": "serious"
-  },
-  {
-   "id": "B3",
-   "at": 25.2,
-   "what": "The husband with the torn shoe is out of frame left for the whole time he is planned (25.2-31), so Frau Troffea simply vanishes from the story.",
-   "weight": "serious"
+   "at": 55.0,
+   "what": "Twist: the piper (head x 0.74-1.06, y 0.42, half cut by the right edge) stands in front of the old man on the stage (head x 0.68-0.90, feet x about 0.79) and hides part of his dancing legs, so only the left shoulder has a clear dancer. The storyboard does not say what the piper does here. Take him out of the frame before 53 s and add him to the check.",
+   "weight": "small"
   },
   {
    "id": "B10",
-   "at": 54.6,
-   "what": "Old man's head covers the monk's (0.70) at 54.6 and 56.1; the storyboard says 0 problems, the check says 2.",
+   "at": 26.0,
+   "what": "Full lane: the monk (x 0.22-0.34) is wholly behind Frau Troffea's head (0.16-0.39), the smith (0.09-0.26) mostly behind her and her husband. At 28.4 the smith's thigh beating (0.01-0.22) is still hidden by her (0.08-0.37). The check tests only the first two of the seven. Spread the left column.",
    "weight": "small"
   },
   {
-   "id": "B11",
-   "at": 67.4,
-   "what": "On गली ख़ाली है the picture is the yard wall and the passage; the empty lane is seen only from about 68.2, on ढोल चुप.",
+   "at": 26.0,
+   "what": "The husband hanging on her arm is half outside the left edge the whole time (head x -0.06 to 0.16 at 25.6, -0.19 to 0.08 at 28.4). Bring him in beside her, or his grief is lost.",
    "weight": "small"
   },
   {
-   "id": "B12",
-   "at": 51.6,
-   "what": "Flat palm on the drum while both hands hold sticks. Say which hand holds both.",
+   "at": 65.9,
+   "what": "Frau Troffea and her husband at the shrine are at or outside the right edge until 65.5 and then cross the frame in about 0.6 s of fast turn; few will recognise her. Place her where the lens rests at 64.8-65.4.",
    "weight": "small"
   },
   {
-   "id": "HI-T2",
-   "at": 52.9,
-   "what": "The kept pauses are not listed in approved.md.",
-   "weight": "small"
-  },
-  {
-   "id": "HI-B3",
-   "at": 25.2,
-   "what": "Same cause as B3: the shoe that should explain her absence is not seen until 68.2.",
-   "weight": "serious"
-  },
-  {
-   "at": 28.0,
-   "what": "time.js puts the lady, the washerwoman and the piper in the lane's columns of dancers (col), in frame 25.6-29.5. At 42.9 the lady and washerwoman are healthy onlookers whose first step is the shock, and the piper is a hired musician. Use other people in the lane.",
-   "weight": "serious"
-  },
-  {
-   "at": 28.4,
-   "what": "The smith clinging to a post, the best gag of beat 7, sits at x 0.05 to 0.01, half out of the left edge.",
-   "weight": "small"
-  },
-  {
-   "at": 72.6,
-   "what": "The pulse is 0.4 s a step and the film is 72.6 s = 181.5 steps, so the tap and heart miss by half a step at the loop unless the last taps are timed apart. The plan promises the same spacing.",
-   "weight": "small"
-  },
-  {
-   "at": 0.0,
-   "what": "logic.md says line 1 is a July morning; the storyboard plays it at dusk. Make them agree.",
+   "at": 56.2,
+   "what": "Props table: sticks pressed to the chest end at 56.2, they fall at 56.5. Close the 0.3 s.",
    "weight": "small"
   }
  ],
- "summary": "The idea, the place, the cast and the tapping-foot loop are strong, and the one scary picture at 6.3 s works on paper. Sent back because the twist at 54.6 shows backs instead of crying faces, the lens stands inside a dancer at 52, सन्नाटा is timed 0.6 s late and the husband with the shoe is never in frame; sound judged by level and speech recognition only."
+ "summary": "Repair check: all four serious faults are gone: the twist shows your face and theirs together, no one stands in the lens, सन्नाटा is timed right after a real 1.1 s silence, and Frau Troffea stays in the story. What remains is small and is about people covering each other or cut by the edge, which the route check does not test; sound judged by level and speech recognition only."
 }
