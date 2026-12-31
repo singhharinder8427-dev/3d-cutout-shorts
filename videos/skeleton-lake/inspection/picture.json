@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 1,
- "passed": false,
- "time": "2026-12-31 04:25 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-31 04:36 UTC",
  "subject": "scene.js",
- "subject_sha": "11bfe4452b4b899f6093821ee9d8f1766e2e97868139474ae27479fc6cb594b1",
- "sources": "03f2076f00682c14458ab6660b5583ab702e54bd70508a7ab71606fcf734e32a",
+ "subject_sha": "d7b055018d70659e7a26e1cb8e57c2254582157d4226290809c8d792da7c7f38",
+ "sources": "7f17eff407e217fc0d368c5609d53b4c1417fa27fa329f17ce5fa030cdfa2e1f",
  "items": {
   "P1": [
    "pass",
@@ -21,7 +21,7 @@
   ],
   "P4": [
    "fail",
-   "Reflected board: brown wedges flash over it frame by frame (13.1-16.9, 22.3-28.0, 39.4-53.6 s). Joins otherwise match on both joins sheets."
+   "The flickering board is gone: drew every frame 13.1-16.9, 22.3-28.0, 39.4-42.0, 50.5-53.6 s, the mirrored sign stays green and whole, only the hail rings bend it. But the repair adds one small one-frame change at 50.93 s, see faults."
   ],
   "P5": [
    "pass",
@@ -40,8 +40,8 @@
    "No animals in the film."
   ],
   "P9": [
-   "fail",
-   "70.45-71.4 s: the hand under the ice ends in a short rounded sleeve stump, joined to nothing. The other hands are joined (63.3 s arm runs to the shoulder; 28.9, 59.2 s)."
+   "pass",
+   "70.47-71.2 s: dark hand, white-striped rust-red cuff like his sweater, sleeve fades into the depth with no end; blurred hand at 69.0-70.3 s sharpens on touch. 63.6 and 65.4 s: his reflection's raised hand is joined by its arm."
   ],
   "P10": [
    "pass",
@@ -100,8 +100,8 @@
    "Nobody is quoted; mouths only change with the feeling (57.45 opens to answer, 59.75 shriek)."
   ],
   "P24": [
-   "fail",
-   "46.4-49.0 s shows no small round lake from above, and at 65.4-65.6 s the ice covers his face first, not last. Not listed as changes in the storyboard."
+   "pass",
+   "47.0-48.6 s: a round dark lake from high above, near and far shore in the picture, one tiny man (only the outermost sides are cut). 65.6-66.3 s: ice closes from all sides, his face still open at 66.0 and among the last covered at 66.2."
   ],
   "P25": [
    "pass",
@@ -147,58 +147,20 @@
  "faults": [
   {
    "id": "P4",
-   "at": 14.27,
-   "weight": "serious",
-   "what": "The board's mirror image flickers: its brown wooden back breaks through the painted green face in changing wedges, one frame there, the next gone (z-fighting in the mirror pass). At 14.27 s most of the sign is brown; also 14.20, 14.73, 15.47, 15.87, 22.30, 24.30, 27.10, 27.50, 28.00, 51.40 s. It blinks right beside his reflection exactly while the viewer is asked to study the reflection. The face is only 1.5 mm in front of the wood in world.js."
-  },
-  {
-   "id": "P9",
-   "at": 70.9,
-   "weight": "serious",
-   "what": "The last scare, 70.45-71.4 s: the hand under the ice is a dark hand on a short pink sleeve that stops in a clean round end in the middle of white ice. It reads as a cut-off arm or a sticker lying on the ice, not as someone reaching up from the dark. The sleeve should fade away into depth with no visible end, and its rust red should be recognisable as his sweater."
-  },
-  {
-   "id": "P24",
-   "at": 47.2,
+   "at": 50.93,
    "weight": "small",
-   "what": "On 'इसी छोटी सी झील' the plan is a coin of dark water in a white bowl from high above. The picture is the same far shore from further off, water running out of the bottom and sides: the lake does not look small or round."
+   "what": "New, from the repair: between 50.90 and 50.93 s the soft grey blobs in the white water beside the crowd vanish in one frame and the skulls below turn paler and lose their shading. uFlat in scene.js switches 0 to 1 at T > 50.9; let it glide over about half a second."
   },
   {
-   "id": "P24",
-   "at": 65.4,
+   "at": 63.6,
    "weight": "small",
-   "what": "The ice comes from the far shore toward the lens, so his face is covered first (65.4-65.5 s) and the tiny back rows last; the plan has his face go last."
+   "what": "Still there: large bones show through the lowest rows of the crowd (63.4-65.0 s, strongest 63.6), although the answers say they no longer do. They are gone by about 65.4 s."
   },
   {
    "at": 65.6,
    "weight": "small",
-   "what": "Snow on the bag is a smooth dome that swells up out of the ground in front of it (65.1-66.1 s) while the bag top and red roll stick out above; snow does not gather from above. It ends as a big egg-like lump beside thin snow on the stones."
-  },
-  {
-   "at": 63.3,
-   "weight": "small",
-   "what": "From about 62.5 to 65 s large bones show through the lower rows of the crowd and grow stronger; the tiny people there become clutter."
-  },
-  {
-   "at": 54.9,
-   "weight": "small",
-   "what": "The same faces repeat: the black-moustached man stands at both the left and right edge of the front row and again in most rows behind."
-  },
-  {
-   "at": 21.0,
-   "weight": "small",
-   "what": "The king's procession faces us while moving sideways; stiff skirts, only shoe tips show, so the steps are hardly seen (20.8-21.4 s)."
-  },
-  {
-   "at": 68.5,
-   "weight": "small",
-   "what": "About two seconds of plain white ice (67.6-69.5 s) with only a few flakes before the hand appears."
-  },
-  {
-   "at": 54.9,
-   "weight": "small",
-   "what": "The breath puff greys out his open mouth just when the fear is biggest."
+   "what": "Better, not gone: snow now also lies on the bag, but the smooth dome still swells up from the ground in front of it (65.2-66.2 s) and ends as a big egg-shaped lump."
   }
  ],
- "summary": "The main picture works without words: alone on the shore, one of hundreds in the water, and his reflection stays when he runs. Two things must be repaired: the reflected board flickers brown from 13 to 54 s, and the hand in the last scare looks like a cut-off sleeve lying on the ice. Pictures only; sound was not judged."
+ "summary": "Repair check: both serious faults are gone. The mirrored board no longer flickers in the frames drawn one by one, and the hand under the ice now comes out of the depth in his own sweater. Three small things remain, one of them new (a one-frame change in the water at 50.93 s). Judged by stills only; sound and the finished motion were not judged."
 }

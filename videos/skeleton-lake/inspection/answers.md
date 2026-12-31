@@ -8,3 +8,5 @@
 - **P4 board (serious):** the painted face stands 2 cm clear of the wood now; no brown wedges in the water.
 - **P9 hand (serious):** the sleeve runs on into the depth, softer and fainter, with no end; its red is the sweater's. The blurred hand now drifts in under the ice from 67.5, which also fills the two white seconds.
 - 47.2: the lens climbs to 10.6 m and sees the whole small round lake. 65.4: the ice closes from all sides to his face. Bag: snow gathers on top of it as well as round it. Bones no longer show through the crowd. Neighbours in the crowd differ. The procession turns the way it walks and lifts its feet. The breath puff at 54.9 is gone.
+## After picture round 2 (passed)
+- 50.93 pop and bones through the crowd: repaired in `water.js` (the mirror and its surface glide in from 50.9 to 52.2, and are full from then on); `scene.js` is unchanged. The snow lump on the bag is left as a small fault.

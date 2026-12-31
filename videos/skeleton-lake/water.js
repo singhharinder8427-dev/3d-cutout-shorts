@@ -2,9 +2,10 @@
 import * as THREE from 'three';
 import { noRay } from './base.js';
 import { HOLE, LAKE } from './time.js';
-const VERT = `uniform mat4 tMat; varying vec4 vM; varying vec3 vP;
+const VERT = `uniform float uDepth, uT; uniform mat4 tMat; varying vec4 vM; varying vec3 vP;
 #include <fog_pars_vertex>
-void main(){ vec4 wp = modelMatrix * vec4(position, 1.0); vP = wp.xyz; vM = tMat * wp; vec4 mvPosition = viewMatrix * wp; gl_Position = projectionMatrix * mvPosition;
+void main(){ vec4 wp = modelMatrix * vec4(position, 1.0); if (uDepth > 0.5 && uT > 50.0 && uT < 64.0) wp.y -= 0.9 * (1.0 - smoothstep(51.2, 52.6, uT));      // the unseen skin of the water rises from the bed
+  vP = wp.xyz; vM = tMat * wp; vec4 mvPosition = viewMatrix * wp; gl_Position = projectionMatrix * mvPosition;
 #include <fog_vertex>
 }`;
 const FRAG = `uniform sampler2D tM; uniform float uDepth, uFlat, uPalm, uTouch, uKnock, mK, uT, uRefl, uRip, uHail, uIceMode, uMelt, uGrow, uSnow, uRing; uniform vec2 uRingAt; uniform vec3 uTint, uLight, uSky; uniform vec4 uLake; uniform vec2 uHole; varying vec4 vM; varying vec3 vP;
@@ -23,11 +24,12 @@ vec2 palm(vec2 p){ float h = length(p * vec2(1.0, 0.92)) - 0.066; for (int i = 0
 float ice(vec2 q){ return uIceMode < 0.5 ? length(q - uHole) + 0.55 * (fb(q * 1.7) - 0.5) - uMelt : length((q - vec2(0.07, -1.1)) * vec2(1.0, 0.85)) + 1.1 * (fb(q * 0.9) - 0.5) + 0.35 * (vn(q * 5.0) - 0.5) - uGrow; }
 void main(){
   vec2 g = vP.xz; float o = outsideL(g); if (o > 0.7) discard; vec3 V = normalize(cameraPosition - vP);
+  float fl = smoothstep(51.2, 52.6, uT) * (1.0 - step(67.5, uT));      // the great crowd: the water becomes a full mirror, gliding
   // ---- ripples: two crossing trains of small waves, and rings where hail strikes
   vec2 n = vec2(0.0); for (int i = 0; i < 4; i++) { float a = 0.7 + 1.9 * float(i), k = 3.0 + 2.3 * float(i); vec2 d = vec2(cos(a), sin(a)); n += d * cos(dot(g, d) * k + uT * (0.9 + 0.35 * float(i)) + 3.0 * vn(g * 0.8 + float(i))) / (1.0 + float(i)); } n *= uRip;
   if (uHail > 0.01) for (int L = 0; L < 2; L++) { float s = 0.55 + 0.35 * float(L); vec2 q = g / s + 7.3 * float(L), c = floor(q); for (int j = -1; j <= 1; j++) for (int i = -1; i <= 1; i++) { vec2 cc = c + vec2(float(i), float(j)); float ph = uT * 1.7 + h1(cc) * 3.0, u = fract(ph), id = floor(ph); vec2 at = cc + 0.2 + 0.6 * h2(cc + id * 1.7), r = q - at; float R = length(r), w = R - u * 0.95; n += normalize(r + 1e-4) * sin(w * 34.0) * exp(-w * w * 90.0) * (1.0 - u) * 0.024 * uHail; } }
   vec2 uv = vM.xy / vM.w + n * vec2(0.8, 1.0); vec3 refl = mK > 0.5 ? texture2D(tM, clamp(uv, 0.002, 0.998)).rgb : uSky;
-  float fr = 0.05 + 0.95 * pow(1.0 - max(V.y, 0.0), 2.0), r = clamp(fr * uRefl, 0.0, 0.97), a0 = 0.16; vec3 col = mix(uTint * uLight, refl, r / (r + a0 * (1.0 - r))); float al = r + a0 * (1.0 - r);
+  float fr = 0.05 + 0.95 * pow(1.0 - max(V.y, 0.0), 2.0), r = mix(clamp(fr * uRefl, 0.0, 0.97), 0.985, fl), a0 = 0.16; vec3 col = mix(uTint * uLight, refl, r / (r + a0 * (1.0 - r))); float al = r + a0 * (1.0 - r);
   float edge = smoothstep(0.05, -0.06, o); al *= mix(0.55, 1.0, edge); col += 0.10 * uLight * smoothstep(0.09, 0.0, abs(o + 0.02 + 0.03 * sin(uT * 1.3 + g.x * 3.0)));
   // ---- ice
   float k = 9.0; vec3 P = plate(g * 1.65); vec2 mid = P.xy / 1.65; k = ice(mix(mid, g, uIceMode < 0.5 ? 0.0 : 0.65)); float kk = clamp(k / 1.3, 0.0, 1.0), w = mix(0.6, -0.02, pow(kk, 0.38)); float in_ = P.z - w, here = smoothstep(0.0, 0.022, in_) * step(-0.0, k + 0.0001);
@@ -38,7 +40,7 @@ void main(){
     if (uPalm > 0.001) { vec2 p = (g - uRingAt) * vec2(1.0, -1.0), H = palm(p); float bl = mix(0.075, 0.007, uTouch), mh = smoothstep(bl, -bl, H.x), deep = smoothstep(-0.14, -0.66, p.y), b2 = bl + 0.10 * deep, mc = smoothstep(b2, -b2, H.y) * pow(1.0 - deep, 1.4), band = smoothstep(0.008, -0.004, abs(p.y + 0.165 + 0.1 * p.x) - 0.017); vec3 cu = mix(vec3(0.42, 0.085, 0.03), vec3(0.66, 0.60, 0.50), band * uTouch) * uLight; ic = mix(ic, cu, mc * (1.0 - mh) * uPalm * mix(0.42, 0.93, uTouch)); ic = mix(ic, vec3(0.018, 0.020, 0.032), mh * uPalm * mix(0.5, 0.94, uTouch)); float halo = smoothstep(0.05, 0.0, abs(H.x - 0.03)) * uTouch * uPalm; ic += 0.10 * halo * uLight;
       if (uKnock > 0.001) { float a = atan(p.y, p.x) * 11.0 / 6.2832 + 0.35 * vn(p * 9.0), d = length(p), l = abs(fract(a) - 0.5) * d * 0.57; float reach = uKnock * (0.26 + 0.3 * h1(vec2(floor(a), 3.0))); ic = mix(ic, vec3(0.10, 0.17, 0.23) * uLight, smoothstep(0.0045, 0.0015, l) * smoothstep(0.075, 0.1, d) * smoothstep(reach, reach * 0.7, d) * uPalm); } }
     float ia = clamp(0.80 + 0.2 * max(sn, rim) - 0.52 * ring, 0.0, 1.0); ic = mix(ic, refl, 0.16 * fr * (1.0 - sn)); col = mix(col, ic, here); al = mix(al, ia, here); }
-  if (uDepth > 0.5) { if (here < 0.5 && uFlat < 0.5) discard; }
+  if (uDepth > 0.5) { if (here < 0.5 && fl < 0.001) discard; }
   gl_FragColor = vec4(col, al);
 #include <fog_fragment>
 }`;

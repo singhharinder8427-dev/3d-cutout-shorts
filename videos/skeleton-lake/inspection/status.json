@@ -24,9 +24,14 @@
    "2026-12-31 04:04 UTC",
    "build",
    "plan gate open, first stills"
+  ],
+  [
+   "2026-12-31 04:37 UTC",
+   "render",
+   "picture gate open, full render running"
   ]
  ],
- "stage": "build",
- "note": "plan gate open, first stills",
- "time": "2026-12-31 04:04 UTC"
+ "stage": "render",
+ "note": "picture gate open, full render running",
+ "time": "2026-12-31 04:37 UTC"
 }
