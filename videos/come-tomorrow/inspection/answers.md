@@ -14,3 +14,13 @@
 - 57.43 "you jumps": the slate is yanked and your arms with it.
 - 32.43 and 42.90 light: the lantern shivers when the door is hit (knocks at 32.40 and 42.90). It does so on every knock.
 - What differs from the storyboard: `BUILD.md`.
+
+## Picture gate, round 1 (sent back): what was repaired
+1. Dots through her shadow: they were the curtain's own print. The cloth is now plain woven, no print.
+2. Sleeping mother's head: hair down to the forehead with a parting, neck, necklace, blouse shoulder; the quilt starts at the shoulder.
+3. Her arm: from the blouse shoulder on to the quilt; no line in front of the chin any more.
+4. Wet feet: the white water runs in while the lens is on the curtain (36.9-40.05) and is round both feet at 39.68.
+5. and small (67.3): the hug: her head comes down against his at 66.2-66.75, eyes shut, lips pressed; one arm to his arm below the faces, one behind his back.
+6. Quilt through the sleeping face: it lies at his chest; both hands rest and come up as he starts.
+Small: the slate goes up in front of him with a hand on it (50.4-51.7), then one hand holds it and the other grips his own arm; the turn at 46.8 is at least 0.6 wide; fingers matt dead grey, uneven, dark nails; slate and fingers 9 cm lower, so smile and lips are free; no breath smudge on his face, hers stands beside her cheek; both palms high on the door leaves.
+Left as they are: white water seen at 39.4 on the word "पैर"; bare wall and trunk for 0.25 s at 37.1 (the turn from the two of them to the window has to cross that wall); caption over the chalk for 0.25 s at 28.8; far end of the lane for 0.2 s at 25.8.

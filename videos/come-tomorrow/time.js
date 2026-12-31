@@ -21,7 +21,7 @@ export const day = (T) => sm(69.62, 69.92, T) * (1 - sm(70.05, 70.4, T));
 /** the door: how far it jumps on each knock */
 export const jolt = (T) => { let v = 0; for (const k of KNOCKS) { const d = T - k; if (d >= 0 && d < 0.5) v += Math.exp(-d * 13) * Math.cos(d * 62); } return v; };
 /** the milky water: how far its front has come from under the door, 0 none .. 1 at your toes and round them */
-export const flood = (T) => (T > 69.4 ? 0 : sm(33.5, 40.4, T) * 0.72 + sm(40.4, 46.5, T) * 0.28);
+export const flood = (T) => (T > 69.4 ? 0 : sm(36.9, 40.05, T) * 0.94 + sm(40.4, 46.5, T) * 0.06);
 /** where the lens is, as weights that always add up to 1: in (the lamp-lit room), out (the lane), day (the one day the clock runs through) */
 export function hour(T) { const o = sm(16.9, 17.9, T) * (1 - sm(29.2, 30.0, T)), d = day(T); return { in: (1 - o) * (1 - d), out: o * (1 - d), day: d }; }
 export const byHour = (o) => (T) => { const h = hour(T); let v = 0; for (const k in h) v += h[k] * o[k]; return v; };

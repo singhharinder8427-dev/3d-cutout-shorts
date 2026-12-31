@@ -12,4 +12,5 @@ Differences from the storyboard (v2), all small, none changes a picture the word
 - Her fingers are ash-grey with black knuckles and pale nails (storyboard: black): on the dark slate black could not be seen.
 - She does not appear out of the dark: she rises behind the slate from below the sill (59.05-60.25) and sinks the same way (65.3-66).
 - Mother stays in the last picture beside you, eyes shut, crying with relief; she does not see the slate.
+- At the bars one hand holds the slate (storyboard: both); the other grips his own arm, so that no arm ends behind his head.
 Checks: `node route_check.mjs`; `node inspector/onego.mjs videos/come-tomorrow`.
