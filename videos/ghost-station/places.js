@@ -5,7 +5,7 @@ const HY = 1.08 / 0.7 * 0.7;      // head height of a full card, metres (folk.js
 export const HEADH = {}; for (const k in S) HEADH[k] = S[k] * 1.349;
 /** walkers: [time, x, z] */
 export const PATH = {
-  you: [[0, ...YOU], [EV.run, ...YOU], [EV.inside, 0.92, 6.45], [38.98, 0.92, 6.45], [39.4, 0.62, 5.83], [44, 0.62, 5.83]],
+  you: [[0, ...YOU], [EV.run, ...YOU], [EV.inside, 0.7, 6.45], [38.98, 0.7, 6.45], [39.4, 0.62, 5.83], [44, 0.62, 5.83]],
   clerkA: [[51.0, 1.7, 2.6], [51.4, 1.7, 2.6], [54.3, -1.9, 2.5]],
   clerkB: [[51.0, 2.45, 2.5], [51.3, 2.45, 2.5], [54.3, -1.1, 2.35]],
   clerkB2: [[57, -1.5, 4.0], [58.0, -1.5, 4.0], [59.15, 0.2, 4.35]],

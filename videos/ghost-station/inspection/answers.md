@@ -59,3 +59,8 @@ Small
 - 38.2: the door swings wider, he runs past it whole.
 - 40.1: he stays pale and his hair on end until 41.9.
 - Left as they are: sheet 58.5, blue patch on the knee 8.5/11.0, bicycle wheel at the seller's leg, two times side by side 62.4-62.85, caption on the lantern.
+# After final round 2 (sent back): repaired, 0-6, 36-48 and 66-71.7 s rendered again
+- 42.0 the face: my mistake, the part 42-48 was still the old one. Now rendered from the same scene; pale and hair on end to the end of the shot.
+- 38.13-38.20 the door: he runs 22 cm further left, whole in the opening.
+- 1.27 the lamp: red from the first moment it is seen.
+- 66.23 the seller's legs: turn over a third of a second.
