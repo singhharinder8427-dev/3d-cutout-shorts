@@ -49,3 +49,8 @@ Small
 # After picture round 3 (passed): two of its small faults repaired before the render
 - 48.2 white line at the far platform: the dark beam under the bricks now reaches back under the field.
 - 61.97 shadows: the seller, the girl and the bicycle slide up to their places outside the picture (61.2-62.3), so their shadows come in smoothly.
+# Notes on the film check (final gate)
+- 14.9 you turn round. 23.8-27.8 wagons passing with her in the gaps, "soft" = plain wagon sides. 36.73 the lamp breaks. 50.83 the lens passes the shade. 53.13-55.2 the passenger train fills the picture.
+- 33.9 the kept breath of the take before her line (0.55 s): the scare needs it, the voice is the user's own.
+- 39.5 trembling: you shake against the door.
+- Speech recognition on the finished film gives every word of the script.
