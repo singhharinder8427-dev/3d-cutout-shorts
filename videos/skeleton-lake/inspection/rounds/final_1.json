@@ -1,0 +1,131 @@
+{
+ "gate": "final",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-31 05:18 UTC",
+ "subject": "final/the-lake-full-of-skeletons.mp4",
+ "subject_sha": "298e00d618b7bd7ed6c63bfd9507b6922729dfb70e254ab3f03d3013bc76e46b",
+ "sources": "a63610dea8ae4b895701d53186bbd4d4edd57458a8f5eca22ebd6cb56f0679de",
+ "items": {
+  "F1": [
+   "pass",
+   "Report belongs to this file (sha 298e00d6 matches), no FAIL. LOOK 57.07: his face changes from breathless to asking in one frame; 59.53: the shriek pose snaps on. Both are expression changes, nothing appears by mistake. LOOK 57.5-58.5: frame by frame his body sways and trembles, the hill behind him does not."
+  ],
+  "F2": [
+   "pass",
+   "All motion sheets plus runs at 50.75-52, 56.95-57.45, 58.2-59 s: no flicker, no colour jump; the water glide at 50.8-52.2 is smooth and the old one-frame change at 50.93 is gone. Closest face 58.4 and board 16.3 s clean at full size. Hands in the snow at 15.5-17.2 s are judged under P9."
+  ],
+  "F3": [
+   "pass",
+   "Checked against the word times: 0.0 बर्फ़, 16.3 देर से, 49.1 नहीं (between the sheet pictures, it is there), 56.4 नहीं, 66.0 जाती है, 70.9 छूता है, 71.8 गर्मी में: right word, right moment; voice offset 0 ms."
+  ],
+  "F4": [
+   "pass",
+   "By numbers only: the woman's breath starts at 26.7 with her fade-in, the riser climbs from 27.9 to the hit at 29.6; the shriek is the loudest effect of the film (0 dB against the voice). Wind and gusts are separate tracks from the first frame. No flying or passing hero object in this film."
+  ],
+  "F5": [
+   "fail",
+   "29.18-29.59 s: 'दिखती है', the reveal line, lies under the riser: by my split of the mix the voice is about 6 dB UNDER the effects on दिखती and 5 dB under on है (26.5-29.5 s averages only 6 dB over). Speech recognition loses it in the film in 5 of 7 cuts ('दिक दिये', 'दिंदी है', 'दिंग दिये'); on the bare take it is right in all 7. Lower or duck the riser and gasp there."
+  ],
+  "F6": [
+   "pass",
+   "Cue times against frames: shriek 59.5 on the mouth opening at 59.53, knock 70.92 on the cracks at 71.0, hit 29.6 just before the turn at 29.8, running steps on the foot plants 60.3-61.3. The riser over दिखती है is answered under F5."
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264 yuv420p, 65.6 MB, 7.2 Mbit/s in all: a little under the 8 to 10 guide, but full-size frames at 58.4 and 63.6 s show no blocks."
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title, description, pinned comment, credits (none needed, CC0), sources and a note on what is real and what is imagined."
+  ],
+  "F9": [
+   "pass",
+   "approved.md: real story, under 75 s (72.8), looped (72.77 and 0.00 are the same picture), more expressions, heartbeat and scary sounds: all there."
+  ],
+  "HI-F1": [
+   "pass",
+   "sfx_sources.md lists every clip with its freesound number and CC0, no code-made sound. Score and wind run from 0 to 72.8 s, heart1 from 14.3 and a faster heart2 from 32.7, gasps, breaths, hits at 29.6, 53.0, 59.5. 159 cues, over the 90 to 125 guide; the user asked for more scary sounds here."
+  ],
+  "HI-F2": [
+   "pass",
+   "Before the shriek the bed falls to about -47 dB at 59.3 s, then -14 dB at 59.7 s. Before the turn at 29.6 a riser is used instead of silence."
+  ],
+  "HI-F3": [
+   "pass",
+   "10.5 dB over the bed on all spoken words (my split of the mix), maker's report 9.9. Weak stretch 26.5-29.5 s at about 6 dB, see F5."
+  ],
+  "HI-F5": [
+   "pass",
+   "Every 3 s window: between 5.7 and 14.2 dB under the voice, widest at 5.5-8.5 s, never over 15. Seconds 3 to 17 lie 7 to 14 dB under."
+  ],
+  "HI-F4": [
+   "pass",
+   "One Hindi line, one English question, headphones line, hashtags; one extra English line says the place is real and the visit imagined."
+  ],
+  "P2": [
+   "pass",
+   "Report 0.16 px a frame while slow; sheets 13-17, 20-28, 36-44 and 61-66 s move in one direction, no bobbing."
+  ],
+  "P3": [
+   "pass",
+   "Full size 16.3, 18.4, 28.7, 54.6, 58.4, 59.7 s: face sharp each time; soft hills at 18 and 58 s are steady depth of field."
+  ],
+  "P4": [
+   "pass",
+   "All 16 joins equal before and after. 50.75-52.0 every second frame: skulls and grey patches fade slowly. Crowd 52.6-54.3, woman 26.6-27.0, ice 65.6-66.3 s come in gradually."
+  ],
+  "P9": [
+   "fail",
+   "15.5-17.2 s, the late-reflection beat: as he squats with his hands on the snow, both hands sink into the ground (only the red cuffs and a dark stub show, no fingers), and because the upper arms are hidden behind the sweater the black arm lines seem to grow out of his knees. About 1.7 s, near the middle of the picture, while the viewer is told to compare him with his reflection. At 15.4 s, on the way down, the fingers are still there: lift the hands a few cm and keep the arms in front of the sweater from the shoulder."
+  ],
+  "P10": [
+   "pass",
+   "Bag and board never move by themselves; cap held at 7.0 s; 63.0 s the raised hand in the water hangs on its arm; ice plates drift and close as ice."
+  ],
+  "P13": [
+   "pass",
+   "1.4 shocked, 3.2 uneasy, 16.7 alarmed, 18.4 dizzy, 28.7 dread, 37 thinking, 54.6 drained, 58.4 lost, 59.7 shriek; whole and above the captions, evenly lit. Smile at 25-28 s is noted under also."
+  ],
+  "P16": [
+   "pass",
+   "0.0-72.8 s in the motion sheets: the lens stays over the water; ice plates at 0.3, 5.7 and 72 s only cross the lower edge, nobody and nothing is passed through."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P9",
+   "at": 15.5,
+   "what": "15.5-17.2 s, the late-reflection beat: as he squats with his hands on the snow, both hands sink into the ground (only the red cuffs and a dark stub show, no fingers), and because the upper arms are hidden behind the sweater the black arm lines seem to grow out of his knees. About 1.7 s, near the middle of the picture, while the viewer is told to compare him with his reflection. At 15.4 s, on the way down, the fingers are still there: lift the hands a few cm and keep the arms in front of the sweater from the shoulder.",
+   "weight": "serious"
+  },
+  {
+   "id": "F5",
+   "at": 29.2,
+   "what": "29.18-29.59 s: 'दिखती है', the reveal line, lies under the riser: by my split of the mix the voice is about 6 dB UNDER the effects on दिखती and 5 dB under on है (26.5-29.5 s averages only 6 dB over). Speech recognition loses it in the film in 5 of 7 cuts ('दिक दिये', 'दिंदी है', 'दिंग दिये'); on the bare take it is right in all 7. Lower or duck the riser and gasp there.",
+   "weight": "serious"
+  },
+  {
+   "id": "F5",
+   "at": 10.54,
+   "what": "The tiny 'हैं' after 'कैंप में' is 7 dB under the bed (cloth, wind); recognition drops it in every cut of the film and hears it on the bare take. The sentence is still understood.",
+   "weight": "small"
+  },
+  {
+   "at": 5.6,
+   "what": "5.0-8.0 s, the big mountain view: a dead-straight vertical seam runs down the right peak, one side lighter than the other, like two pieces glued together.",
+   "weight": "small"
+  },
+  {
+   "at": 25.3,
+   "what": "25.3-28.2 s: right after 'सब मारे गए' he smiles contentedly at the water until the woman has stood beside him for over a second. Uneasy would fit better.",
+   "weight": "small"
+  },
+  {
+   "at": 65.6,
+   "what": "65.2-68.5 s: the snow over the bag swells up as a smooth egg-shaped dome (known from the picture gate).",
+   "weight": "small"
+  }
+ ],
+ "summary": "Two serious faults: his hands vanish into the snow and his arms seem to grow from his knees at 15.5-17.2 s, and the riser covers 'दिखती है' at 29.2 s. The rest holds up, the water repair included. I cannot hear: sound was judged by levels, cue times and speech recognition only."
+}

@@ -13,3 +13,9 @@
 - **The gate after that change:** `engine.py gate picture` says CLOSED, because `water.js` was edited after the verdict. The render was started anyway, on the route the tool names for small repairs: the final inspection also has to answer P2, P3, P4, P9, P10, P13 and P16. The commit "picture gate open, mirror glide, render script" was worded wrongly. Seconds to look at hardest: 50.8-52.6 (the glide) and 52.6-66.5 (full mirror).
 - **48 s, found by the maker on the film's sheets:** a row of ice plates lay on land at the near shore; gone (`iceAt` in `scene.js`), only the two parts from 41.6 to 52.0 s were rendered again.
 - **Final film check:** no FAIL. LOOK at 57.07 and 59.53 is his face changing (doubt, then the shriek); 57.5-58.5 is his own shaking with fear and the slow no, close to the lens; the lens does not shake.
+
+## Repairs after the final gate, round 1
+- P9 hands 15.5-17.2 s: the kit reset his lean after my code, so he stood upright and his hands sank into the snow. He leans now and both hands stay in sight. The same fault had hidden his "no" at 58.4-59.3 s; the head shake is there now.
+- F5 "दिखती है" 29.2-29.6 s: measured, it was the music and the heartbeat that covered it. Both step back there (`dips.py`), the riser is lower, one gasp is gone. In cuts of the mix, speech recognition hears it in 7 of 7.
+- "हैं" 10.5 s: the music steps back under it too, and the whistle moved away.
+- Seam on the right-hand peak, 5-8 s: gone. His smile at 25.3-28.2 s: now puzzled, then uneasy. Snow over the bag, 65-69 s: a low mound with a cap, no egg.
