@@ -22,7 +22,7 @@ export const PL = {
   // the lane full of dancers: two columns, a way through the middle. Frau Troffea is one of them, her husband holds on to her
   col: { baker: [0.42, 0.3], troffea: [-0.4, 0.0], old: [1.45, -2.9], husband: [-0.98, -0.55], smith: [0.36, -2.5], girl: [1.36, -1.4], monk: [-0.26, -3.0] },
   aside: { baker: [0.8, 0.35], troffea: [-0.78, 0.05], old: [1.5, -2.9], husband: [-1.36, -0.5], smith: [1.0, -2.3], girl: [1.4, -1.4], monk: [-0.95, -2.7] },
-  widowNiche: [-1.15, -5.45, -0.3], helperNiche: [-0.72, -5.85, -0.3], doc1: [0.34, -7.6, 0], doc2: [1.02, -7.8, 0],
+  widowNiche: [-1.15, -5.45, -0.3], helperNiche: [-0.72, -5.85, -0.3], doc1: [0.44, -7.6, 0], doc2: [1.12, -7.8, 0],
   // the market: you stand on the ground before the stage, the dancers are on it, behind you
   you: [0.62, -12.0, 0], council: [-0.12, -11.92, 0], carp: [2.4, -13.15, 0.5], piper: [1.26, -12.2, 0],
   stage: { baker: [-0.06, -13.3], old: [1.3, -13.35], monk: [-0.95, -14.1], girl: [2.15, -13.95], smith: [0.6, -14.6] },

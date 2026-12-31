@@ -9,9 +9,9 @@ import { lipKeys } from 'cutout';
 export const TAPF = [0.045, 0, 0.05], STANDF = [-0.12, 0, -0.03], SEATH = 0.24;
 const bounce = (u) => Math.cos(Math.PI * u) ** 2;
 /** steps on the pulse. ph: steps danced (a foot lands on every whole number); root(t): where they dance; amp 0..1; pin: { j: [x, y, z] } fixed plants */
-export function dance(ph, { seed = 1, root, amp = 1, pin = null, right = [1, 0] }) {
+export function dance(ph, { seed = 1, root, amp = 1, pin = null, right = [1, 0], skirt = false }) {
   const k = Math.floor(ph), s = ph - k, fw = [-right[1], right[0]], plant = (j) => { if (pin?.[j]) return pin[j]; const f = ((j % 2) + 2) % 2, sd = f ? 1 : -1, p = root(j), a = sd * (0.085 + 0.05 * amp * hash(j, seed)), b = 0.09 * amp * (hash(j, seed + 7) - 0.5); return [p[0] + right[0] * a + fw[0] * b, 0, p[1] + right[1] * a + fw[1] * b]; };
-  const A = plant(k - 1), B = plant(k), C = plant(k + 1), u = sm(0.02, 0.98, s), sn = Math.sin(Math.PI * s), kick = amp * (0.04 + 0.13 * hash(k, seed + 3)), big = hash(k, seed + 5) > 0.72 ? 1.6 : 1, mvf = (((k + 1) % 2) + 2) % 2, feet = [], pitch = [0, 0];
+  const A = plant(k - 1), B = plant(k), C = plant(k + 1), u = sm(0.02, 0.98, s), sn = Math.sin(Math.PI * s), kick = amp * (0.04 + 0.13 * hash(k, seed + 3)), big = skirt ? 0.62 : hash(k, seed + 5) > 0.72 ? 1.6 : 1, mvf = (((k + 1) % 2) + 2) % 2, feet = [], pitch = [0, 0];
   const sd = mvf ? 1 : -1; feet[mvf] = [lerp(A[0], C[0], u) + (fw[0] * kick + right[0] * sd * kick * 0.7) * sn, (0.05 + 0.1 * amp * big) * sn, lerp(A[2], C[2], u) + (fw[1] * kick + right[1] * sd * kick * 0.7) * sn]; feet[1 - mvf] = B; pitch[mvf] = s < 0.4 ? 0.6 * Math.sin(Math.PI * s / 0.4) * amp : -0.4 * Math.sin(Math.PI * (s - 0.4) / 0.6) * amp;
   const m0 = [(A[0] + B[0]) / 2, (A[2] + B[2]) / 2], m1 = [(B[0] + C[0]) / 2, (B[2] + C[2]) / 2]; return { x: lerp(m0[0], m1[0], u), z: lerp(m0[1], m1[1], u), y: -0.03 * amp * bounce(s), feet, pitch, lean: 0.075 * amp * Math.sin(Math.PI * ph + seed), k, s, seat: 0 };
 }
@@ -34,18 +34,18 @@ const ONLOOK = { old: [1.16, -1.55], baker: [1.36, -0.5], girl: [-1.2, -1.75], s
 const PIN = Object.fromEntries(Object.keys(ONLOOK).map((n, i) => { const k = Math.round(START[n] / TAU_ + OFF[n]), q = stand(PL[n] || Pc[n], i, [0, 1], 0.09).feet; return [n, { [k]: q[k % 2], [k - 1]: q[(k + 1) % 2] }]; }));
 export function bodyOf(n, T) {
   if (n in ONLOOK) {
-    const i = Object.keys(ONLOOK).indexOf(n), right = T > 21 && T < 24.7 ? [0, 1] : [1, 0]; if (T < 12.4) return { show: true, ...stand(ONLOOK[n], i), y: n === 'girl' ? 0 : 0 };
+    const i = Object.keys(ONLOOK).indexOf(n), right = T > 21 && T < 24.7 ? [0, 1] : [1, 0]; if (T < (n === 'girl' ? 18.2 : 12.4)) return { show: true, ...stand(ONLOOK[n], i), y: n === 'girl' ? 0 : 0 };
     if (T < START[n]) { const p = PL[n] || Pc[n], q = stand(p, i, [0, 1], 0.09); if (TAPS[n] && T > TAPS[n]) { const ph = T / TAU_, k = sm(TAPS[n], TAPS[n] + 0.5, T); q.pitch[1] = tap(ph, 0.55 + 0.45 * k); q.lean = 0.02 * Math.sin(T * 9) * k; } return { show: true, fwdX: [-1, 0], ...q }; }
     if (T >= 32 && T < 32.7) return { show: false, x: 0, z: 0 }; if (T >= 58.3 && T < 58.6) return { show: false, x: 0, z: 0 };
-    const yard = T >= 58.6, ph = yard ? (n === 'baker' ? beat(T, SLOWA, STOPB) : beat(T, ...[{ monk: 62.9, girl: 63.1, old: 62.6, smith: 63.0 }[n], yardStop[n]])) : phase(n, T), e = yard ? 1 - sm((n === 'baker' ? STOPB : yardStop[n]) - 1.1, n === 'baker' ? STOPB : yardStop[n], T) : 1, am = T < 26 ? 0.4 + 0.6 * sm(START[n], START[n] + 0.8, T) : yard ? 0.16 + 0.5 * e : T > 53 ? 1 : 0.95, d = dance(ph, { seed: i * 11 + 3, root: (j) => { const t = (j - OFF[n] * (1 - uni(T))) * TAU_; return RT[n](yard ? T : T < 32 ? Math.min(t, 31.9) : Math.min(58.2, Math.max(t, 32.7))); }, amp: am, pin: T < 26 ? PIN[n] : null }); return { show: true, floor: T > 32 && T < 58.3 ? 0.5 : 0, right, ...d, lean: d.lean * (yard ? e : 1) };
+    const yard = T >= 58.6, ph = yard ? (n === 'baker' ? beat(T, SLOWA, STOPB) : beat(T, ...[{ monk: 62.9, girl: 63.1, old: 62.6, smith: 63.0 }[n], yardStop[n]])) : phase(n, T), e = yard ? 1 - sm((n === 'baker' ? STOPB : yardStop[n]) - 1.1, n === 'baker' ? STOPB : yardStop[n], T) : 1, am = T < 26 ? 0.4 + 0.6 * sm(START[n], START[n] + 0.8, T) : yard ? 0.16 + 0.5 * e : T > 53 ? 1 : 0.95, d = dance(ph, { seed: i * 11 + 3, skirt: n !== 'old' && n !== 'smith', root: (j) => { const t = (j - OFF[n] * (1 - uni(T))) * TAU_; return RT[n](yard ? T : T < 32 ? Math.min(t, 31.9) : Math.min(58.2, Math.max(t, 32.7))); }, amp: am, pin: T < 26 ? PIN[n] : null }); return { show: true, floor: T > 32 && T < 58.3 ? 0.5 : 0, right, ...d, lean: d.lean * (yard ? e : 1) };
   }
   if (n === 'troffea') {
     if (T < 0.8) { const q = { x: -0.04, z: 0.01, y: 0, fwd: [0, 1], feet: [STANDF, TAPF], pitch: [0, tap(T / TAU_)], lean: 0.02 * Math.sin(T * 8), seat: 0, show: true, hem: lerp(0.46, 0.13, sm(0.5, 0.95, T)) }; return q; }
-    if (T < 16.8) { const ph = T / TAU_, am = sm(0.7, 1.4, T), d = dance(ph, { seed: 5, root: (j) => tro(j * TAU_), amp: am, pin: { 1: TAPF, 2: STANDF } }); return { show: true, ...d, fwd: [0, 1], hem: lerp(0.46, 0.13, sm(0.5, 0.95, T)) }; }
+    if (T < 16.8) { const ph = T / TAU_, am = sm(0.7, 1.4, T), d = dance(ph, { seed: 5, skirt: true, root: (j) => tro(j * TAU_), amp: am, pin: { 1: TAPF, 2: STANDF } }); return { show: true, ...d, fwd: [0, 1], hem: lerp(0.46, 0.13, sm(0.5, 0.95, T)) }; }
     if (T < 22.1) { const w = SINK(T), u = sm(18.0, 18.42, T), f = [[-1.2, 0, -0.66], [-1.2, 0, -0.5]], go = T > EV.twitch ? T / TAU_ : 0, both = sm(EV.wake - 0.35, EV.wake + 0.1, T), q = { show: true, x: lerp(w.x, -1.6, u), z: lerp(w.z, -0.74, u), y: lerp(w.bob, SEATY('troffea'), u), seat: u, feet: w.feet.map((p, i) => [lerp(p[0], f[i][0], sm(18.0 + 0.1 * i, 18.3 + 0.1 * i, T)), p[1], lerp(p[2], f[i][2], sm(18.0 + 0.1 * i, 18.3 + 0.1 * i, T))]), pitch: [0, 0], fwd: [lerp(0.2, 1, u), lerp(1, 0.22, u)], lean: lerp(0.09 * Math.sin(T * 5), -0.16, u) + 0.12 * sm(EV.wake, EV.wake + 0.18, T) };
       if (go) { const k = Math.floor(go), s = go - k, mv = (k + 1) % 2; q.pitch[1] = tap(go, sm(EV.twitch, EV.twitch + 0.5, T) * (1 - both)); if (both > 0) { q.feet[mv] = [q.feet[mv][0] + 0.03 * Math.sin(Math.PI * s), 0.12 * both * Math.sin(Math.PI * s), q.feet[mv][2] + (mv ? 1 : -1) * 0.04 * Math.sin(Math.PI * s)]; q.pitch[mv] = -0.5 * both * Math.sin(Math.PI * s); } } return q; }
     if (T < 22.3 || (T > 32 && T < 58.6)) return { show: false, x: 0, z: 0 }; if (T >= 58.6) return { show: true, ...stand(Py.troffea, 2), lean: -0.1, y: 0 };
-    return { show: true, ...dance(beat(T), { seed: 5, root: (j) => troL(j * TAU_), amp: 0.9 }) };
+    return { show: true, ...dance(beat(T), { seed: 5, skirt: true, root: (j) => troL(j * TAU_), amp: 0.9 }) };
   }
 }
 export const SEATY = (n) => SEATH - HIPY * SIZE[n];
@@ -72,7 +72,7 @@ export const PLACE = {
 };
 const carpHit = (T) => Math.max(...[36.8, 37.2, 37.6, 38.0].map((t) => Math.exp(-(((T - t) / 0.05) ** 2)))); export { carpHit };
 function kneel(n, p, fwd, k = 1) { const s = SIZE[n], y = -0.33 * s * k, d = Math.hypot(...fwd), f = [fwd[0] / d, fwd[1] / d], r = [-f[1], f[0]]; return { x: p[0], z: p[1], y, feet: [-1, 1].map((q) => [p[0] + r[0] * q * 0.08 - f[0] * 0.2 * k, 0, p[1] + r[1] * q * 0.08 - f[1] * 0.2 * k]), pitch: [0.9 * k, 0.9 * k], fwd: f, lean: 0, seat: 0 }; }
-function onlooker(n, T, t0) { const p = PL[n]; if (T < t0) return { show: T > 32.6, ...stand(p, 1), y: -0.012 * bounce(T / TAU_), lean: 0.03 * Math.sin(Math.PI * T / TAU_), pitch: [0, T > t0 - 1.2 ? tap(T / TAU_, 0.7) : 0] }; return { show: T < 59.4, ...dance(T / TAU_ + 0, { seed: n.length * 3, root: () => p, amp: 0.35 + 0.6 * sm(t0, t0 + 1.2, T), pin: (() => { const k = Math.round(t0 / TAU_), q = stand(p, 1).feet; return { [k]: q[k % 2], [k - 1]: q[(k + 1) % 2] }; })() }) }; }
+function onlooker(n, T, t0) { const p = PL[n]; if (T < t0) return { show: T > 32.6, ...stand(p, 1), y: -0.012 * bounce(T / TAU_), lean: 0.03 * Math.sin(Math.PI * T / TAU_), pitch: [0, T > t0 - 1.2 ? tap(T / TAU_, 0.7) : 0] }; return { show: T < 59.4, ...dance(T / TAU_ + 0, { seed: n.length * 3, skirt: true, root: () => p, amp: 0.35 + 0.6 * sm(t0, t0 + 1.2, T), pin: (() => { const k = Math.round(t0 / TAU_), q = stand(p, 1).feet; return { [k]: q[k % 2], [k - 1]: q[(k + 1) % 2] }; })() }) }; }
 
 // ================================================================ faces: [from, expression, marks]
 const F0 = {}, CR = 'CRY', f1 = { fear: 1 }, f2 = { fear: 2 }, tr = { tears: 2 };
@@ -141,5 +141,5 @@ export const REDON = 60.2; export function redAt(T, c) { const f = c.all.baker.s
 /** Frau Troffea whirls: an angle in turns */
 export const whirl = (T) => { let a = 0; for (const [t0, t1] of [[1.75, 2.5], [2.9, 3.6], [4.25, 4.95], [5.2, 5.8], [8.4, 9.1], [10.0, 10.7]]) a += sm(t0, t1, T); return a; };
 /** who the picture is about, for the framing audit: [from, to] */
-export const STAR = { troffea: [[1.5, 5.0], [6.1, 7.2], [14.1, 14.9], [19.6, 21.2]], you: [[38.8, 42.6], [51, 56.3], [69.3, 71]], husband: [[14.1, 14.9]], clerk: [[11.9, 12.7]], baker: [[22.4, 23.4], [26, 28.2], [54.4, 56.6], [64.7, 65.2]], old: [[24.1, 24.5]], council: [[39.6, 40.7]], doc1: [[34.4, 35.8]], doc2: [[34.4, 35.8]], lady: [[43.6, 44.8]], widow: [[49.4, 50.0]] };
+export const STAR = { troffea: [[1.5, 5.0], [6.1, 7.2], [14.1, 14.9], [19.6, 21.2]], you: [[38.8, 42.6], [51, 56.3], [69.3, 71]], husband: [[14.1, 14.9]], clerk: [[11.9, 12.7]], baker: [[22.4, 23.4], [26, 28.2], [54.9, 56.0], [64.7, 65.2]], old: [[24.1, 24.5]], council: [[39.6, 40.7]], doc1: [[34.4, 35.8]], doc2: [[34.4, 35.8]], lady: [[43.6, 44.8]], widow: [[49.4, 50.0]] };
 void END; void clamp01;

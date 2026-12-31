@@ -49,7 +49,7 @@ function build(shot) {
     for (const n in PLACE) if (P[n]) put(n, PLACE[n](T));
     // ---------------- what they hold
     for (const k in th) th[k].visible = false; const on = (n) => P[n] && P[n].st0?.show;
-    if (on('you')) { const c = P.you.ctx, y = P.you.card.group.rotation.y, d = th.drum; d.visible = true; if (T > 32 && T < 60) { const q = drumPose(T, c); d.position.copy(q.p); d.rotation.set(q.rx, y, 0, 'YXZ'); } else { d.position.copy(c.local(-0.19, 0.8, -0.17)); d.rotation.set(1.25, y, 0.5, 'YXZ'); }
+    if (on('you')) { const c = P.you.ctx, y = P.you.card.group.rotation.y, d = th.drum; d.visible = true; if (T > 32 && T < 60) { const q = drumPose(T, c); d.position.copy(q.p); d.rotation.set(q.rx, y, 0, 'YXZ'); } else { d.position.copy(c.local(-0.24, 0.63, 0.1)); d.rotation.set(1.25, y, 0.5, 'YXZ'); }
       for (const i of [0, 1]) { const o = th[`st${i}`]; if (T > 32 && T < 60) { const q = stickAt(T, P, i); aim(o, q.p, q.d); } else if (T < 12) { aim(o, c.local(-0.12 + i * 0.03, 0.62, 0.05), V(-0.4 - 0.15 * i, 0.9, 0)); } }
       if (T > 39.85 && T < 40.98) { const g = th.coins; g.visible = true; const hd = P.you.hands[1].userData.at, src = P.council ? P.council.hands[1].userData.at : hd; g.position.set(0, 0, 0); g.children.forEach((m, i) => { const t0 = 39.92 + i * 0.075, u = Math.min(1, Math.max(0, (T - t0) / 0.2)), a = src.clone().add(V(0.02, -0.03, 0.02)), b = hd.clone().add(V(0.012 * ((i % 3) - 1), 0.026 + 0.0055 * i, 0.01 * (i % 2))); m.position.copy(a).lerp(b, u * u); m.rotation.set(u < 1 ? T * 14 + i : 0.1 * i, 0, u < 1 ? T * 9 : 0); m.visible = T > t0 - 0.01 && T < 40.9; }); } }
     if (on('clerk')) { aim(th.quill, P.clerk.hands[1].userData.at.clone().add(V(-0.02, 0.0, 0)), V(0.35, 0.9, -0.25)); }

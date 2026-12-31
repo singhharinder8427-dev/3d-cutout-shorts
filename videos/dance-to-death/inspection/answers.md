@@ -10,3 +10,10 @@
 - Frau Troffea stays in the picture: front left in the lane with her husband on her arm, later at the shrine. The torn shoe in his hands is gone.
 - Lane: only people who dance later too (old man, smith, girl, monk). Lady, washerwoman and piper first appear in the square.
 - Small ones: no overlap of faces (0 problems), the lane opens at 68.1 with "गली" at 68.0, sticks pressed to the chest instead of a palm on the drum, kept pauses listed in approved.md, the smith has no post, 73.2 s = 183 steps, logic.md says evening.
+## Picture: every LOOK of the one-go check
+- Pop 60.20: the red shoe in the priest's hand becomes the shoe on her foot (same place, same colour, one frame): she is wearing it.
+- Jumps of shoes, legs and hands: dance steps on the 0.4 s pulse. A step takes 0.13 s, a clap 0.1 s; the pictures one frame apart show the way between.
+- People flipping front to back at 2.00, 3.13, 4.50, 5.40, 10.23: Frau Troffea whirls; the card is edge-on at the change and has a drawn back.
+- "you jumps" 71.33: the start of fright: the head goes back 4 cm within three frames on the hit.
+- Stick 56.97: it has just fallen from your hand (dropped at 56.4) and comes to rest on the stones.
+- Repaired after the first and second run: skirts keep a closed waist when a knee goes up; no plinth across the passage; the lens always drifts in beats 6 and 8; doctors in dark caps of the time (red cap with white beard looked like Father Christmas) and the lens passes beside them; the drum hangs at your hip.

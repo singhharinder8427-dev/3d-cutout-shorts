@@ -3,8 +3,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { beat, END, EV, stopAt, TAU_, W, WE } from './time.js';
 const HERE = path.dirname(new URL(import.meta.url).pathname), cues = [], len = (n) => (fs.statSync(`${HERE}/out/sfx/${n}.wav`).size - 44) / 96000;
+/** how much deeper the bed bows to the voice, by place (measured every 5 seconds by sound_check.py) */
+const deep = (t) => t > 70 ? 0.36 : t > 20 && t < 25 ? 0.32 : t > 40 || (t > 15 && t < 30) ? 0.17 : 0.03;
 /** one sound on the picture's moment; a sound still ringing at the last frame goes on over the first one, because the film loops */
-const F = (name, t, gain_db, o = {}) => { if (t < 0) t += END; const d = o.dur ?? len(name) - (o.from || 0), c = { file: `out/sfx/${name}.wav`, t: +t.toFixed(3), gain_db: +gain_db.toFixed(1), ...o }; cues.push(c); if (t + d > END + 0.05 && t > 65) { cues.push({ ...c, t: 0, from: +((o.from || 0) + END - t).toFixed(3), dur: +(t + d - END).toFixed(3), fade_in: 0.003 }); c.dur = +(END - t).toFixed(3); c.fade_out = 0.003; } };
+const F = (name, t, gain_db, o = {}) => { if (t < 0) t += END; const d = o.dur ?? len(name) - (o.from || 0), c = { file: `out/sfx/${name}.wav`, t: +t.toFixed(3), gain_db: +gain_db.toFixed(1), ...o, duck: +Math.min(0.82, (o.duck ?? 0.4) + deep(t)).toFixed(2) }; cues.push(c); if (t + d > END + 0.05 && t > 65) { cues.push({ ...c, t: 0, from: +((o.from || 0) + END - t).toFixed(3), dur: +(t + d - END).toFixed(3), fade_in: 0.003 }); c.dur = +(END - t).toFixed(3); c.fade_out = 0.003; } };
 /** a loop of sound laid from a to b, in step with the pulse */
 const L = (n, a, b, g, o = {}) => { const l = len(n); let t = a, k = 0; while (t < b - 0.01) { const d = Math.min(l, b - t); F(n, t, g, { dur: +d.toFixed(3), fade_in: k ? 0.01 : 0.5, fade_out: t + d >= b - 0.02 ? 0.5 : 0.01, duck: 0.45, ...(k ? { ...o, fade_in: 0.01 } : o), ...(t + d >= b - 0.02 ? {} : { fade_out: 0.01 }) }); t += l; k++; } };
 const STILL = [51.47, 54.45], step = (t, g, o = {}) => F(`foot${Math.abs(Math.round(t / TAU_)) * 5 % 12}`, t - 0.012, g, { duck: 0.3, pan: Math.round(t / TAU_) % 2 ? 0.12 : -0.12, ...o });
