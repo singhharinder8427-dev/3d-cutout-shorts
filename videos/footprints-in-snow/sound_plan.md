@@ -1,4 +1,5 @@
-# Sound plan (CC0 recordings only)
-- **Heart:** slow from line 2, faster on the attic steps and the search, stops dead before line 13, one single hit on "ऊपर से", slow again into the loop.
-- **Bed:** low strings and winter wind from first to last frame; the end meets the start at the same level.
-- **Hero sounds:** steps on the boards above (4), lantern and stair creaks (5), the key hook (7), wind and silence (9), door and a gasp (10), hay rustle (5, 11), a tile sliding (12), breath from above (13), door latch into snow steps (16 to 1).
+# Sound (built 31 Dec 2026, `sound_prep.py`, `cues.mjs`; CC0 recordings only)
+- **Heart:** racing into frame 0, 56 a minute at 5 s, 128 at the third step, 58 at the shoes, 146 at 52.4, then nothing; one single beat with the hit at 55.17; back at 56.2, 128 into the loop.
+- **Bed:** recorded cellos, violins and a didgeridoo under one tension curve, winter wind from first to last frame; both run through the loop. A four-note cello figure that only comes nearer (2.3, 21.9, 33.7, 57.0, 61.6).
+- **Hero sounds:** `hero.json`. Three boots on the boards overhead with falling grit; padlock; door; window going dark; rake; silence with one slow breath; the hit; latch and hinge.
+- Hits stand beside the key words, not on them.
