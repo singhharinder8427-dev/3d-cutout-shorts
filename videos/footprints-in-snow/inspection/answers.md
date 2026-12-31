@@ -34,3 +34,9 @@ Small: an arm that reaches behind the card now starts behind the jacket (no stub
 
 ## Picture gate, round 3 (passed; its small points repaired before the render)
 1. 17.367: the two walks are one, and the standing legs move back too: drawn at 17.30, 17.367 and 17.40, no leg in front. 2. His shadow moves back with the feet. 3. He reaches out of the bed and takes the dark lantern from the stool (16.1-16.35); it is lit only when he comes back into the picture with it.
+
+## Final: what I repaired myself before the gate
+- Loft floor: the wall tops lay exactly at the height of the boards and a pale strip flickered along the edge (47-57 s in the film). The walls now end under the floor; the parts 15-25 and 40-60 s are rendered again. The dark cupboard, lantern, shadow and one-frame leg points of picture round 3 are in the film.
+- Hero sounds: padlock, steps overhead, slam, rake, gasp and latch are 2 to 6 dB louder; the voice is still 10.9 dB over the bed. `hear.py` loses lines 13-15 in one go after the loud hit at 55.17 (a limit of the listening program): heard in pieces, 50.8-55.6, 55.6-61.2 and 61.2-66.2 are all understood.
+- S4 silence at 55.2 (0.55 s): the pause for the figure's turn, listed in `approved.md`.
+- P5/P8 looks: fast moves of the lens, people turning round, the window going dark.
