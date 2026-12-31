@@ -34,9 +34,14 @@
    "2026-12-31 04:39 UTC",
    "render",
    "picture passed round 2; water.js changed after it (small repair), so the picture gate reads CLOSED: the final inspection must also answer P2 P3 P4 P9 P10 P13 P16"
+  ],
+  [
+   "2026-12-31 05:10 UTC",
+   "sound",
+   "film joined with the mix, film check has no FAIL, final gate next"
   ]
  ],
- "stage": "render",
- "note": "picture passed round 2; water.js changed after it (small repair), so the picture gate reads CLOSED: the final inspection must also answer P2 P3 P4 P9 P10 P13 P16",
- "time": "2026-12-31 04:39 UTC"
+ "stage": "sound",
+ "note": "film joined with the mix, film check has no FAIL, final gate next",
+ "time": "2026-12-31 05:10 UTC"
 }
