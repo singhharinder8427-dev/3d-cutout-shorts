@@ -11,3 +11,4 @@
 - Pauses kept because the story needs them: after "सो रही है" 0.36 s, after "रुक जाती है" 0.85 s (the silence before the scare), after "पकड़ लेती हैं" 0.55 s, before "ठीक है बेटा" 0.45 s, inside "बच गए, पर" 0.3 s; 0.45 s at the loop (clock, heartbeat, creak).
 - Storyboard v1 sent back by the plan gate: mother looked like Mummy in The House Is Full, the shriek was outside the picture. v2 repairs both.
 - 31 Dec 2026: the finished film (71.1 s). Asked in the parent chat whether the last word should be made clearer or kept, the user said: "Keep it as it is". Received through the parent chat; nothing changed in the film.
+- 31 Dec 2026, the user after watching: "I watched the video. It was really good, although it could be better ... we will close this project as it is". CLOSED. The wishes for the next Hindi horror film are rule H7 in `channels/hindi/RULES.md` on `main`; the full words are in `NOTES.md` there.
