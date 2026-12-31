@@ -10,3 +10,5 @@
 - 31 Dec 2026: "Approve characters". This allows sleeves in this long film (Standing Order 15 otherwise). Storyboard v2 with cuts sent, waiting for the verdict; the 30-second test needs their yes.
 - 31 Dec 2026: "Approve, make the test": storyboard v2 approved, and a test render of about 30 s on the cloud (shots 7 to 13).
 - 31 Dec 2026: 30 s test rendered on the cloud and sent (`ch1/BUILD.md`). Waiting for the verdict.
+- 31 Dec 2026, on the 30 s test: "I don't need pendulum-like movements in any human. I need real movements, eyes expression, eyebrows expression, legs expression, hands expression." And: sound effects and the narration go into this same 30 s before anything more is rendered. The voice comes from Google's Gemini voices (their AI Studio account; key asked for, they add it as a network secret).
+- 31 Dec 2026: test 2 sent (acting and sound effects, `ch1/BUILD.md`). Voice still missing: waiting for the Gemini key under Network secrets.

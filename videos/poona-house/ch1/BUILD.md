@@ -10,3 +10,10 @@
 ## Measured on the cloud (4 cores, no motion blur)
 900 frames at 1920x1080 in 213 s: 7.1 s of rendering per second of film. At that rate 15 minutes take about 1.8 h. Half size: 83 s for the 30 s. Busier chapters (rain, crowds, the lane) will be slower. The film moved the whole time, so drawing the room only once was not needed.
 Checked: 900 frames, no black frames before the fade, no jumps except his eye dart at 14.1 s. Not checked: sound (there is none), 16:9 captions.
+
+## Test 2: acting and sound (31 Dec 2026)
+- **No pendulum:** nothing swings by itself. `act.js` holds every eye, brow, mouth, hand and foot as keys on film time; a key is a reason (he hears the bed, sees it, pulls his feet in). Jenkins is drawn afresh for every frame from those numbers, the boy's face too.
+- **Free expressions:** `drawHead` takes numbers (open, pupil, each brow, `gape` mouth: open, width, corners, teeth) as well as names. `arm2` finds the elbow: down when the hand is out, outwards when the arm hangs, through the front between them.
+- A key that belongs to the next shot goes at 0.02 s before the cut, or the last frame jumps.
+- **Sound:** `sound.py` (needs scipy), recordings in `sfx_sources.md`, all CC0; `out/cues.txt` lists every sound with its second. Hero: the bed, in the same nine tugs as the picture. Two dead stops: 11.3 s and 15.0 s.
+- **Voice slots:** `out/voice/l4 l5 l6a l6b l6c l6d.wav`, starts in `SAY`. Gemini speech needs the header `x-goog-api-key`; a Bearer key is refused (checked with a dummy key).
