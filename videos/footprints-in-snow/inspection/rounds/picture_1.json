@@ -1,0 +1,270 @@
+{
+ "gate": "picture",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-31 04:47 UTC",
+ "subject": "scene.js",
+ "subject_sha": "ca4795049c6628d26b0b3ed059a34fa518532d0cf67cf5b4137fd9149ca291ac",
+ "sources": "3c0576f76933adc684b79bf68a470b7e1358571641a33a8f50f6c6c887f0f9f2",
+ "items": {
+  "P1": [
+   "pass",
+   "Ran qa.mjs --all again: all 16 beats PASS; qa.mjs camera: 7 of 7 PASS (the FAIL for beat 13 in the older qa_report.md is from before the repair)."
+  ],
+  "P2": [
+   "pass",
+   "Camera measured: 0.7 height changes per 10 s, no wobble, hardest jolt 22 m/s2 at 20.2 s, tremble 0.64 deg. Frames every 0.4 s show steady travel. Judged from stills and numbers, no film exists yet."
+  ],
+  "P3": [
+   "pass",
+   "Faces sharp at 6.2, 9.1, 17.4, 31.0, 45.0, 64.2 s; only backgrounds are soft (house at 5.6, yard at 26.6). Motion blur itself cannot be seen in stills."
+  ],
+  "P4": [
+   "fail",
+   "Joins at 5.05 to 66.07 s match, but at 36.90 to 36.93 s the snow is on the shoes from one frame to the next."
+  ],
+  "P5": [
+   "pass",
+   "Light: loft lantern to cold daylight on the policeman 46.6 to 47.0 s glides over about 8 frames; dusk to moon at 36.70-36.80 s is the window lamp put out, planned."
+  ],
+  "P6": [
+   "pass",
+   "Steps alternate with planted feet at 0.7-1.0, 7.4-8.3, 33.1-33.3, 38.5-39.9, 68.6-69.1 s. The legs under the nightshirt are a separate fault, see P9."
+  ],
+  "P7": [
+   "pass",
+   "Farmer walks out seen from behind 0-1 s and 68.6 s, woman 33.05-33.27 s, two men go in 39.0-39.9 s, all backs. One step back to shut the door at 32.2 s is natural."
+  ],
+  "P8": [
+   "na",
+   "No living animal in the film, only a rocking horse in the loft at 42.6 s."
+  ],
+  "P9": [
+   "fail",
+   "Hands are round and black with line arms, but limbs come off or grow from the wrong place at 8.9-9.8, 17.0-19.4 and 68.1-68.3 s."
+  ],
+  "P10": [
+   "fail",
+   "Padlock 9.1 s, newspaper 22.9-23.3 s, cap 40.4 s and rake 42.7 s have hands on them; the house door at 67.9-68.07 s has not."
+  ],
+  "P11": [
+   "pass",
+   "Only the farmer sits: half upright in bed on a pillow, legs under the quilt, 12.2-15.8 s. Kneeling 2.2-7.0 s has one knee bent on the ground."
+  ],
+  "P12": [
+   "pass",
+   "Sleepers at 11.8-15.8 s lie as rounded heads and humps under quilts. The cards are edge-on for one or two frames while turning (2.77, 33.00, 40.20, 55.23 s), too short to read as flat."
+  ],
+  "P13": [
+   "fail",
+   "Faces read well at 6.6 (dread), 17.1 (scream), 29.8-31 (worry, stubborn), 41.0 (tears). Not at 58.8-61.0 and 63.2-65.4 s."
+  ],
+  "P14": [
+   "pass",
+   "Shadows start at the boots and fall one way at 0.6, 7.4, 31.0, 39.4 and 57.8 s; shade is blue-violet or brown, not black."
+  ],
+  "P15": [
+   "pass",
+   "Knock dust falls 15.0, spreads 15.4 and lies on the quilt 15.8 s; hay raked at 43.0, open 43.4, ridge 43.8 s; snow off the lintel falls 39.05 and lies on the step 39.6 s."
+  ],
+  "P16": [
+   "fail",
+   "Doors, hatch and stair hole are passed cleanly (10.9, 21.4, 41.8, 56.6 s), but at 62.6 s the lens brushes the farmer's head."
+  ],
+  "P17": [
+   "pass",
+   "VIEHMARKT MAERZ 1922 is whole and readable 21.6-22.2 and 57.0-58.4 s; MUENCHNER ZEITUNG readable 23.8-25.8 s, both spelled right with umlauts and inside their edges."
+  ],
+  "P18": [
+   "fail",
+   "Yard, forest and rooms behind people are clean; the key board and the empty bed are not."
+  ],
+  "P19": [
+   "pass",
+   "Fastest turn of the lens 228 deg/s at 21.2 s; pushes last 0.5 s or longer."
+  ],
+  "P20": [
+   "pass",
+   "The figure is not seen before 52.4 s, the empty sheet waits plainly on the wall, the roof hole is in the picture at 3.8 s without being pointed at."
+  ],
+  "P21": [
+   "pass",
+   "Emptiest moments: lens turning over the court at 26.6 and 61.4 s with barn, cart and forest, each under 0.5 s; the loft at 21.1 s shows hay, web and hole."
+  ],
+  "P22": [
+   "pass",
+   "Rich: icicles, patched snow roof, plaster stains, webs, tiled stove, checked quilts, cobbles, real prints with depth, a hundred different pencil heads."
+  ],
+  "P23": [
+   "pass",
+   "No quoted speech. Mouths open only as gasps or a word to the farmer (29.4, 40.2 s); neighbours close them again by 31.0 s."
+  ],
+  "P24": [
+   "fail",
+   "Beats, people and props are in the film in the promised order; two small acts are not visible."
+  ],
+  "P25": [
+   "pass",
+   "Checked 68.87, 69.33 and 0.00 s: same man, same place, step carries through, the word at 68.7 s is followed by about 0.4 s of picture."
+  ],
+  "P26": [
+   "pass",
+   "Police caps, belts and coats at 42.7-46.9 s carry no badge, postman 23.8 s none, no cross and no logo anywhere."
+  ],
+  "HI-P1": [
+   "pass",
+   "Read for Bavaria 1922: loden jacket, red waistcoat with buttons, feather hat, dotted headscarf and striped apron (31.0 s), top boots, clogs, postman with bag."
+  ],
+  "HI-P2": [
+   "pass",
+   "11.6-15.8 s blue moon and lit slits in the ceiling, face readable; 17.0 s one warm lantern; 37.0 s moon only."
+  ],
+  "HI-P3": [
+   "pass",
+   "Climbs from dread with side glance (6.6 s) to eyes on the ceiling (15.0 s) to one scream (17.0 s), and shock and tears at 40.4-41.0 s. The third knock could be stronger, noted in P24."
+  ],
+  "HI-P4": [
+   "pass",
+   "Captions are white from first to last frame, as the storyboard says; no red used."
+  ],
+  "HI-P5": [
+   "pass",
+   "Read for the place: snow-covered clogs in a row (37.4 s), rocking horse and cradle, tiled stove, bridal wardrobe, pendulum clock, cattle market notice."
+  ],
+  "HI-P6": [
+   "pass",
+   "All seven camera numbers inside calm/hindi.json, checked again by me; hardest value is the 228 deg/s turn at 21.2 s of 345 allowed."
+  ],
+  "HI-P7": [
+   "pass",
+   "53.3-55.17 s without words: a black man in a hat stands in the dark roof and looks down at the farmer who kneels at footprints. Clear at once; the two eyes at 55.3 s finish it."
+  ],
+  "HI-P8": [
+   "pass",
+   "Drew nine stills each from ten earlier Hindi films and read the cast lines of Manali and Two Knocks: nobody shares this farmer's side whiskers and feather hat, the dotted headscarf woman, postman or police. Clothes true to Bavaria 1922 in every scene."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P4",
+   "at": 36.93,
+   "what": "Snow appears on all six pairs of shoes, the bench and the suitcase in ONE frame (36.90 bare, 36.93 white rims) while the lens is nearly still on them. It should grow while the flakes fall",
+   "weight": "small"
+  },
+  {
+   "id": "P9",
+   "at": 17.4,
+   "what": "17.0 to 19.4 s: under the nightshirt his legs do not join the body. At 17.4 s two short brown stubs float below the hem with floor visible between; on the stairs (18.2, 18.5, 18.87 s) two cut-off pipes with open flat tops hang in the air a hand's width under the hem, in the middle of the picture. Legs must run up inside the shirt",
+   "weight": "serious"
+  },
+  {
+   "id": "P9",
+   "at": 9.1,
+   "what": "8.87 to 9.8 s, close shot: both arms come out of the same (right) side of his jacket, one to the padlock from the edge of the chest and one hanging from the shoulder; the other side has no arm, only a black stub at the shoulder. The far arm must go across the front of the body or the near arm must do it",
+   "weight": "serious"
+  },
+  {
+   "id": "P9",
+   "at": 68.2,
+   "what": "68.10 to 68.30 s: the arm on the door starts at the far shoulder and is drawn as a loose black line across his BACK; at 68.10 s it is a detached curved line under the head. Seen from behind it must be hidden by the body or start at the near shoulder",
+   "weight": "serious"
+  },
+  {
+   "id": "P10",
+   "at": 68.0,
+   "what": "67.90 to 68.07 s: the house door already swings inwards by itself, his hands are both down at his side; the hand reaches it only at 68.10 s. This is the last picture of the film and the word is exactly 'you open the door'. Hand on the latch first, then the door",
+   "weight": "serious"
+  },
+  {
+   "id": "P13",
+   "at": 60.2,
+   "what": "58.8 to 61.1 s: a hard vertical shadow edge cuts the farmer's face in two, left half grey-violet, right half bright, moustache, waistcoat and jacket too, for over 2 s while he tells the neighbours about the footprints. This is the half-grey face the user named",
+   "weight": "serious"
+  },
+  {
+   "id": "P13",
+   "at": 64.2,
+   "what": "63.2 to 65.4 s: the policeman looks straight at us with calm round eyes and a line that reads as a smile while the words are 'who the killer was'. He needs a searching, then beaten face before 65.8 s",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 40.55,
+   "what": "40.43 to 40.65 s: the cap in the young man's hand is a plain grey ball that covers his eye on 'nobody alive'; it does not look like the flat cap he wore",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 45.8,
+   "what": "45.8 s: the rake handle and teeth cross the big policeman's mouth and chest as he passes at the left edge",
+   "weight": "small"
+  },
+  {
+   "id": "P16",
+   "at": 62.6,
+   "what": "62.55 to 62.70 s: turning to the wall of suspects, the lens goes past the farmer standing at the door so closely that his hat, hair and neck fill the left half of the picture, cut off. He has no business there until 66.2 s and he is dead in the story by now. Keep him away until the lens has turned from that side",
+   "weight": "serious"
+  },
+  {
+   "id": "P16",
+   "at": 11.35,
+   "what": "11.2 to 11.5 s: a plain blue slab (wardrobe or door edge) without any texture stands close in front of the lens and takes up to 40 % of the picture",
+   "weight": "small"
+  },
+  {
+   "id": "P18",
+   "at": 28.2,
+   "what": "27.4 to 28.6 s (again 66.4 s): on the 'missing' nail hangs a complete pale grey key, bow, shaft and teeth, solid enough to look like a third key of another metal. The voice says 'one key is missing' and we count three keys. Make it a faint outline or dust shadow flat on the wood, or leave the nail bare",
+   "weight": "serious"
+  },
+  {
+   "id": "P18",
+   "at": 62.2,
+   "what": "62.1 to 62.5 s, after the deaths: the parents' bed still has the two body-shaped humps under the quilt, up to an empty pillow; it looks as if somebody without a head lies there. The same bed at 28.8 s. Empty beds must be flat",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 15.0,
+   "what": "13.1 to 16.0 s: the promised pull of the quilt to his chin and the open mouth at the third knock are not there; hands rest on his chest, the quilt never moves, and his face at 15.8 s is the same as at 15.0 s",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 4.2,
+   "what": "3.7 to 5.0 s: the spread hand over the print on 'not one went back' is not visible; both arms hang down",
+   "weight": "small"
+  },
+  {
+   "at": 19.5,
+   "what": "His hair changes with the side of the card: long spikes in front, a smooth round cap of hair behind (17.77 to 17.80 and 19.47 to 19.50 s)",
+   "weight": "small"
+  },
+  {
+   "at": 52.7,
+   "what": "The figure's hand on the tile is a smooth black stump without fingers, it does not curl round the edge as planned and could be a pipe at first",
+   "weight": "small"
+  },
+  {
+   "at": 55.8,
+   "what": "The figure's sleeve is brown while the rest of him is flat black, so the arm looks stuck on",
+   "weight": "small"
+  },
+  {
+   "at": 5.6,
+   "what": "In the last print dark scraps of cobbles stick through the snow at 5.4 to 6.4 s",
+   "weight": "small"
+  },
+  {
+   "at": 22.4,
+   "what": "21.8 to 22.9 s: he stands upright with one arm stretched like a stick to the paper for a whole second and never bends",
+   "weight": "small"
+  },
+  {
+   "at": 60.0,
+   "what": "The tall neighbour's hand on his hat brim is a black blob over his brow, it looks like a mark on the face",
+   "weight": "small"
+  }
+ ],
+ "summary": "Strong, readable film with a rich world and a key picture that works without words. Sent back for limbs that come loose (nightshirt legs, padlock arm, door arm), a door that opens by itself in the last shot, a half-grey face for 2 s, the farmer's head filling the lens at 62.6 s and a third key hanging on the empty nail. Judged from stills and numbers only; sound was not part of this gate."
+}

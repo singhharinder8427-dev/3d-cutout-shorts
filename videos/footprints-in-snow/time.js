@@ -18,14 +18,14 @@ export const EV = {
   beam: W(173), out: 49.9, down: 51.0,            // the shifted tiles; you walk out below; you crouch
   hand: W(191) + 0.1, head: W(194), eyes: WE(201) + 0.07,
   tell: W(212), point: W(217), board: W(226), blank: W(233), give: W(238),
-  latch: 67.6, swing: W(247) - 0.05,
+  latch: 67.38, swing: W(247) - 0.05,
 };
 /** morn (the morning of the tracks) | dim (inside by day) | night | past (days before) | dusk | april | loft (attic, police) as weights that add up to 1 */
 const KEYS = [[0, 'morn'], [9.9, 'morn'], [10.4, 'dim'], [10.8, 'dim'], [11.7, 'night'], [21.0, 'night'], [21.75, 'past'], [26.4, 'past'], [27.2, 'dusk'], [32.6, 'dusk'], [34.2, 'night'], [37.5, 'night'], [38.5, 'april'], [41.4, 'april'], [42.3, 'loft'], [47.2, 'loft'], [48.4, 'morn'], [61.65, 'morn'], [62.45, 'dim'], [67.65, 'dim'], [68.65, 'morn'], [END, 'morn']];
 export function hour(T) { const h = { morn: 0, dim: 0, night: 0, past: 0, dusk: 0, april: 0, loft: 0 }; let i = 0; while (i < KEYS.length - 2 && T >= KEYS[i + 1][0]) i++; const u = sm(KEYS[i][0], KEYS[i + 1][0], T); h[KEYS[i][1]] += 1 - u; h[KEYS[i + 1][1]] += u; return h; }
 export const byHour = (o) => (T) => { const h = hour(T); let v = 0; for (const k in h) v += h[k] * o[k]; return v; };
 /** the house door: 1 open (inwards), 0 shut */
-export const doorAt = (T) => (T < 10.5 ? 1 : T < 20 ? 0 : T < EV.enter - 0.4 ? 1 - sm(EV.shut - 0.35, EV.shut + 0.1, T) : T < 64 ? sm(EV.enter - 0.2, EV.enter + 0.35, T) : sm(EV.swing - 0.12, EV.swing + 0.42, T));
+export const doorAt = (T) => (T < 10.5 ? 1 : T < 20 ? 0 : T < EV.enter - 0.4 ? 1 - sm(EV.shut - 0.35, EV.shut + 0.1, T) : T < 64 ? sm(EV.enter - 0.2, EV.enter + 0.35, T) : sm(EV.swing - 0.28, EV.swing + 0.2, T));
 /** the machine room's right leaf */
 export const barnAt = (T) => (T > 15 ? 0 : 0.12 + 0.88 * sm(EV.push, EV.push + 0.45, T));
 /** are the stranger's tracks in the snow? They belong to one morning */
