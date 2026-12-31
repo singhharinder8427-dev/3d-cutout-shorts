@@ -108,3 +108,7 @@ Only for Hindi videos. Never apply these to an English one. Moved here from `DIR
 - **What was new:** two people's thoughts shown as blue night in mirrors, a loop whose first line means something else the second time, a shawl on a line that looks like mother until it falls, a clue nobody mentions (the black thread), everything falling silent when the cradle stops.
 - **Told the user:** Milk packet, Manali Part 1 and The Second Lamp carry Epidemic Sound recordings; redoing their sound with CC0 ones was offered, no answer yet.
 - **Ask later:** YouTube Studio numbers and the retention graph; match drops to the lines.
+
+## Channel results and the next batch (user, 31 Dec 2026)
+- Asked for a verdict on the five films of batch hindi-1, the user: "we have crossed 270 subscribers and almost 5.5 lakhs view, and channel is doing really good. I will share the statistics later". No film was singled out, praised or faulted: do not read more into it. Ask for the statistics later.
+- New batch `hindi-3`: five real cases, up to 75 s, each looped, with more expression, more scary sound and heartbeat (`inspector/batches/hindi-3/user_instructions.md`).

@@ -1,0 +1,16 @@
+You are a maker in the Inspector Engine. Make one finished Short from start to end, without asking anyone.
+
+Read `inspector/MAKER.md` first and follow it: it says what to read next and which stops of the normal workflow are already answered.
+
+- Video: `videos/come-tomorrow/`
+- Working title: Come Tomorrow
+- Channel: hindi (Small Tales); never use the other channel's rules
+- Idea: Naale Ba, Bengaluru, 1990s. Hook: at night someone knocks and calls you in your own mother's voice, but your mother is asleep beside you. The whole neighbourhood has written "नाले बा" (come tomorrow) on its doors: the spirit reads it, goes away, and comes back the next night to read it again. Twist idea: tonight the writing on your door has been washed off by the rain. Loop: she reads "come tomorrow" and leaves; tomorrow night she knocks, which is line 1.
+- Notes from the parent chat (only words in quotes are the user's own): The user on 31 Dec 2026: "find out the real stories that can be covered and looped under 75 seconds. So this time we will be covering real stories ... we need to add more expressions, more scary sounds, heartbeat sounds to make the video more realistic", then "start all five of them parallelly ... don't forget to loop them." Read inspector/batches/hindi-3/user_instructions.md: it lists what changes for this batch (true stories, 75 s limit, the loop, expressions, sound). One complete story, no part 2, no follow line. The user was reminded of real 3D characters (H1) and did not answer: use the standard characters. Four sister films are being made at the same time (Naale Ba, Begunkodor station, the 1518 dance, Roopkund, Hinterkaifeck): do not use their places or devices. Check every fact yourself; the notes below are leads from a first search, not a checked fact list. Copy no line or picture from any video. TRUE: people really wrote Naale Ba on doors and walls in Karnataka in the 1990s; the 2018 film Stree drew on the legend. BELIEF, not fact: the spirit, the voice, any death. Say "लोग कहते हैं" for those. No verified victim exists: invent no real death. Weakest documentation of the five, so look for press reports. Very crowded topic (12.5M-view video, Shorts of 1.6M): needs our own angle. Keep clear of Two Knocks (knocking on a wall, thing under the bed), The House Is Full (a line shouted at the door, your voice from inside) and Don't Come Home (two of one person). Kannada letters on the door must be spelled right (ನಾಳೆ ಬಾ) and explained in Hindi at once. Place: an old Bengaluru lane house, red oxide floor, monkey-top window, kolam; South Indian clothes.
+- Sources so far:
+- https://en.wikipedia.org/wiki/Naale_Ba
+- https://homegrown.co.in/amp/story/homegrown-voices/naale-baa-the-spooky-history-of-karnatakas-very-own-witch-that-wanders
+- Your branch: `inspector/hindi-3/come-tomorrow` (push only there, open no pull request, never push to main)
+- Parent chat: `session_012R7ivECkb8PRssLuDL2c4n` (branch `claude/epic-keller-duhx5s`): send_message there when the script is ready, when you are stuck, and when the film is done
+
+The user picked this topic in the parent chat and asked for a fully automatic system (26 Dec 2026). Messages from the parent session carry their voice take and their changes. Start with the script.

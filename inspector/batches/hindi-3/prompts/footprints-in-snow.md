@@ -1,0 +1,16 @@
+You are a maker in the Inspector Engine. Make one finished Short from start to end, without asking anyone.
+
+Read `inspector/MAKER.md` first and follow it: it says what to read next and which stops of the normal workflow are already answered.
+
+- Video: `videos/footprints-in-snow/`
+- Working title: Footprints That Only Came In
+- Channel: hindi (Small Tales); never use the other channel's rules
+- Idea: Hinterkaifeck farm, Bavaria, March 1922. Hook: fresh snow, footprints come out of the forest to your house, and none go back. Then steps in the attic at night, a newspaper nobody bought, a missing key. The farmer searches and finds no one. Days later the farm falls silent; the case was never solved. Loop: ends on the same footprints it opened with.
+- Notes from the parent chat (only words in quotes are the user's own): The user on 31 Dec 2026: "find out the real stories that can be covered and looped under 75 seconds. So this time we will be covering real stories ... we need to add more expressions, more scary sounds, heartbeat sounds to make the video more realistic", then "start all five of them parallelly ... don't forget to loop them." Read inspector/batches/hindi-3/user_instructions.md: it lists what changes for this batch (true stories, 75 s limit, the loop, expressions, sound). One complete story, no part 2, no follow line. The user was reminded of real 3D characters (H1) and did not answer: use the standard characters. Four sister films are being made at the same time (Naale Ba, Begunkodor station, the 1518 dance, Roopkund, Hinterkaifeck): do not use their places or devices. Check every fact yourself; the notes below are leads from a first search, not a checked fact list. Copy no line or picture from any video. TRUE (check each; sources differ on house or barn): tracks from the forest and none back, attic steps, an unknown Munich newspaper, a missing key, six people killed on 31 March 1922, found four days later, never solved. NOT to be used unless you find two good sources: smoke from the chimney, cattle fed, killer living there afterwards. Real victims, children among them: never show the killing, bodies, blood, weapon or dead children; name no suspect; say little and with care ("छह लोग फिर कभी नहीं दिखे" style). The one scary connection: one line of footprints in, none out, with the lit attic window above. Hindi Shorts on it are tiny (about 3K) while Hindi videos reached 944K, so the snow picture must carry the hook. Not set in India: true 1922 Bavarian farm and clothes. Keep clear of Closet guest (food disappearing, someone in the closet).
+- Sources so far:
+- https://en.wikipedia.org/wiki/Hinterkaifeck_murders
+- https://www.mentalfloss.com/article/502044/chilling-story-hinterkaifeck-killings-germanys-most-famous-unsolved-crime
+- Your branch: `inspector/hindi-3/footprints-in-snow` (push only there, open no pull request, never push to main)
+- Parent chat: `session_012R7ivECkb8PRssLuDL2c4n` (branch `claude/epic-keller-duhx5s`): send_message there when the script is ready, when you are stuck, and when the film is done
+
+The user picked this topic in the parent chat and asked for a fully automatic system (26 Dec 2026). Messages from the parent session carry their voice take and their changes. Start with the script.

@@ -1,0 +1,71 @@
+{
+ "batch": "hindi-3",
+ "channel": "hindi",
+ "parent": "session_012R7ivECkb8PRssLuDL2c4n",
+ "parent_branch": "claude/epic-keller-duhx5s",
+ "made": "2026-12-31 03:15 UTC",
+ "videos": [
+  {
+   "slug": "come-tomorrow",
+   "title": "Come Tomorrow",
+   "idea": "Naale Ba, Bengaluru, 1990s. Hook: at night someone knocks and calls you in your own mother's voice, but your mother is asleep beside you. The whole neighbourhood has written \"नाले बा\" (come tomorrow) on its doors: the spirit reads it, goes away, and comes back the next night to read it again. Twist idea: tonight the writing on your door has been washed off by the rain. Loop: she reads \"come tomorrow\" and leaves; tomorrow night she knocks, which is line 1.",
+   "notes": "The user on 31 Dec 2026: \"find out the real stories that can be covered and looped under 75 seconds. So this time we will be covering real stories ... we need to add more expressions, more scary sounds, heartbeat sounds to make the video more realistic\", then \"start all five of them parallelly ... don't forget to loop them.\" Read inspector/batches/hindi-3/user_instructions.md: it lists what changes for this batch (true stories, 75 s limit, the loop, expressions, sound). One complete story, no part 2, no follow line. The user was reminded of real 3D characters (H1) and did not answer: use the standard characters. Four sister films are being made at the same time (Naale Ba, Begunkodor station, the 1518 dance, Roopkund, Hinterkaifeck): do not use their places or devices. Check every fact yourself; the notes below are leads from a first search, not a checked fact list. Copy no line or picture from any video. TRUE: people really wrote Naale Ba on doors and walls in Karnataka in the 1990s; the 2018 film Stree drew on the legend. BELIEF, not fact: the spirit, the voice, any death. Say \"लोग कहते हैं\" for those. No verified victim exists: invent no real death. Weakest documentation of the five, so look for press reports. Very crowded topic (12.5M-view video, Shorts of 1.6M): needs our own angle. Keep clear of Two Knocks (knocking on a wall, thing under the bed), The House Is Full (a line shouted at the door, your voice from inside) and Don't Come Home (two of one person). Kannada letters on the door must be spelled right (ನಾಳೆ ಬಾ) and explained in Hindi at once. Place: an old Bengaluru lane house, red oxide floor, monkey-top window, kolam; South Indian clothes.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Naale_Ba",
+    "https://homegrown.co.in/amp/story/homegrown-voices/naale-baa-the-spooky-history-of-karnatakas-very-own-witch-that-wanders"
+   ],
+   "branch": "inspector/hindi-3/come-tomorrow",
+   "session": null
+  },
+  {
+   "slug": "ghost-station",
+   "title": "The Station a Ghost Closed",
+   "idea": "Begunkodor railway station, Purulia, West Bengal. Hook: an Indian railway station stood closed for about 42 years, and people blamed a ghost. After 1967 reports of a woman in a white saree on the track and platform, staff would not stay and trains stopped halting; it reopened in 2009. Tell it from inside one night: you are the new railway man on duty. Loop: the last train goes, the platform is empty, and she is standing there again, as in line 1.",
+   "notes": "The user on 31 Dec 2026: \"find out the real stories that can be covered and looped under 75 seconds. So this time we will be covering real stories ... we need to add more expressions, more scary sounds, heartbeat sounds to make the video more realistic\", then \"start all five of them parallelly ... don't forget to loop them.\" Read inspector/batches/hindi-3/user_instructions.md: it lists what changes for this batch (true stories, 75 s limit, the loop, expressions, sound). One complete story, no part 2, no follow line. The user was reminded of real 3D characters (H1) and did not answer: use the standard characters. Four sister films are being made at the same time (Naale Ba, Begunkodor station, the 1518 dance, Roopkund, Hinterkaifeck): do not use their places or devices. Check every fact yourself; the notes below are leads from a first search, not a checked fact list. Copy no line or picture from any video. TRUE (check): opened about 1960, reports from 1967, closed about 42 years, reopened August 2009. BELIEF: the ghost, the woman killed by a train. DISPUTED: a local politician, Basudeb Acharia, said railway staff invented the story to avoid the posting: a strong last-act turn if it can stay scary. The often told death of a station master and his family has no source we found: do not state it as fact. Hindi Shorts on it reached 3.3M, 2.2M and 1.8M. Hero sound: the train, heard before it is seen. Place: small 1960s Bengal station at night, hand lantern, brass bell, token, semaphore signal. Keep clear of Everyone on the Last Boat Is Wet.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Begunkodor_railway_station",
+    "https://outlookindia.com/national/begunkodor-railway-station-west-bengal-s-ghost-railway-station-that-was-closed-for-four-decades-photos-190653"
+   ],
+   "branch": "inspector/hindi-3/ghost-station",
+   "session": null
+  },
+  {
+   "slug": "dance-to-death",
+   "title": "The Dance No One Could Stop",
+   "idea": "Strasbourg, July 1518. Hook: a woman starts to dance in the street, there is no music, and she cannot stop. Days later dozens, then up to about 400 people are dancing, crying for help while their feet go on. The city builds a stage and brings music, which makes it worse. Loop: the last dancer falls, silence, then another foot starts tapping by itself: line 1.",
+   "notes": "The user on 31 Dec 2026: \"find out the real stories that can be covered and looped under 75 seconds. So this time we will be covering real stories ... we need to add more expressions, more scary sounds, heartbeat sounds to make the video more realistic\", then \"start all five of them parallelly ... don't forget to loop them.\" Read inspector/batches/hindi-3/user_instructions.md: it lists what changes for this batch (true stories, 75 s limit, the loop, expressions, sound). One complete story, no part 2, no follow line. The user was reminded of real 3D characters (H1) and did not answer: use the standard characters. Four sister films are being made at the same time (Naale Ba, Begunkodor station, the 1518 dance, Roopkund, Hinterkaifeck): do not use their places or devices. Check every fact yourself; the notes below are leads from a first search, not a checked fact list. Copy no line or picture from any video. TRUE and well recorded: Frau Troffea, mid July 1518, up to about 400 people, a stage and music. DISPUTED: how many died; say \"कहा जाता है\". Cause unknown (mass hysteria is the leading idea). Check who ordered the stage and music. A 12M-view Short exists; most Hindi ones are small. Not set in India: true 1518 Alsace clothes and half-timbered street; the viewer is in it (तुम) from line 1. The one scary connection: a laughing-looking dance with a terrified, crying face, and bruised shoes; no blood. Big feature for expressions. Many moving people: real steps, watch memory (see hindi-1 result.md on painted faces). Sound: feet on stone as the hero sound, joined by the heartbeat.",
+   "sources": [
+    "https://www.history.com/articles/what-was-the-dancing-plague-of-1518",
+    "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania",
+    "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
+   ],
+   "branch": "inspector/hindi-3/dance-to-death",
+   "session": null
+  },
+  {
+   "slug": "skeleton-lake",
+   "title": "The Lake Full of Skeletons",
+   "idea": "Roopkund, Uttarakhand, about 5,000 m. Hook: when the ice of this Himalayan lake melts, hundreds of human bones look back at you. People believed one group died together. Then DNA showed people from far apart, about a thousand years apart. Why did they all come here to die? Nobody knows. Loop: snow covers the bones, the ice closes; next summer it melts: line 1.",
+   "notes": "The user on 31 Dec 2026: \"find out the real stories that can be covered and looped under 75 seconds. So this time we will be covering real stories ... we need to add more expressions, more scary sounds, heartbeat sounds to make the video more realistic\", then \"start all five of them parallelly ... don't forget to loop them.\" Read inspector/batches/hindi-3/user_instructions.md: it lists what changes for this batch (true stories, 75 s limit, the loop, expressions, sound). One complete story, no part 2, no follow line. The user was reminded of real 3D characters (H1) and did not answer: use the standard characters. Four sister films are being made at the same time (Naale Ba, Begunkodor station, the 1518 dance, Roopkund, Hinterkaifeck): do not use their places or devices. Check every fact yourself; the notes below are leads from a first search, not a checked fact list. Copy no line or picture from any video. TRUE: 2019 Nature Communications study of 38 skeletons: 23 with South Asian ancestry, 14 eastern Mediterranean, 1 Southeast Asian; the first group about 7th-10th century, the others about 1800. Check altitude, the number of dead and the 1942 discovery before using them. Older theory: hailstones on a pilgrimage; local legend: the goddess's anger: treat Nanda Devi and the pilgrimage with respect. Weak point: it can become a documentary, and our research says history without a person does badly. Put the viewer there: one trekker alone at the lake, and something small and wrong. Bones are shown quietly, as human remains, never as a joke. Shorts reached 1.5M, videos 6.1M. Keep clear of Manali tent (snowy forest, tent, friends, echo).",
+   "sources": [
+    "https://www.shh.mpg.de/1438702/roopkund-lake-nayak",
+    "https://www.nationalgeographic.com/culture/article/dna-study-deepens-mystery-lake-skeletons-roopkund",
+    "https://pure.psu.edu/en/publications/ancient-dna-from-the-skeletons-of-roopkund-lake-reveals-mediterra/"
+   ],
+   "branch": "inspector/hindi-3/skeleton-lake",
+   "session": null
+  },
+  {
+   "slug": "footprints-in-snow",
+   "title": "Footprints That Only Came In",
+   "idea": "Hinterkaifeck farm, Bavaria, March 1922. Hook: fresh snow, footprints come out of the forest to your house, and none go back. Then steps in the attic at night, a newspaper nobody bought, a missing key. The farmer searches and finds no one. Days later the farm falls silent; the case was never solved. Loop: ends on the same footprints it opened with.",
+   "notes": "The user on 31 Dec 2026: \"find out the real stories that can be covered and looped under 75 seconds. So this time we will be covering real stories ... we need to add more expressions, more scary sounds, heartbeat sounds to make the video more realistic\", then \"start all five of them parallelly ... don't forget to loop them.\" Read inspector/batches/hindi-3/user_instructions.md: it lists what changes for this batch (true stories, 75 s limit, the loop, expressions, sound). One complete story, no part 2, no follow line. The user was reminded of real 3D characters (H1) and did not answer: use the standard characters. Four sister films are being made at the same time (Naale Ba, Begunkodor station, the 1518 dance, Roopkund, Hinterkaifeck): do not use their places or devices. Check every fact yourself; the notes below are leads from a first search, not a checked fact list. Copy no line or picture from any video. TRUE (check each; sources differ on house or barn): tracks from the forest and none back, attic steps, an unknown Munich newspaper, a missing key, six people killed on 31 March 1922, found four days later, never solved. NOT to be used unless you find two good sources: smoke from the chimney, cattle fed, killer living there afterwards. Real victims, children among them: never show the killing, bodies, blood, weapon or dead children; name no suspect; say little and with care (\"छह लोग फिर कभी नहीं दिखे\" style). The one scary connection: one line of footprints in, none out, with the lit attic window above. Hindi Shorts on it are tiny (about 3K) while Hindi videos reached 944K, so the snow picture must carry the hook. Not set in India: true 1922 Bavarian farm and clothes. Keep clear of Closet guest (food disappearing, someone in the closet).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hinterkaifeck_murders",
+    "https://www.mentalfloss.com/article/502044/chilling-story-hinterkaifeck-killings-germanys-most-famous-unsolved-crime"
+   ],
+   "branch": "inspector/hindi-3/footprints-in-snow",
+   "session": null
+  }
+ ]
+}
