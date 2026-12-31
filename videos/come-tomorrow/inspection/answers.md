@@ -31,3 +31,13 @@ Left as they are: white water seen at 39.4 on the word "पैर"; bare wall an
 - P8: 29.27-29.5 the lens passes the lintel on its way in, 0.2 s.
 - S4: 58.2 the pause before "वो धीरे-धीरे पढ़ती है", listed in `approved.md`.
 - Sound: 52.3-55 is the planned near silence (HI-F2); 315 cues of which 100 are heartbeats.
+
+## Final gate, round 1 (passed with small faults): repaired all the same
+- 28.9 s head cut open: the kit tips a card back under a high lens, so her head went through the door; hers stays upright now (`folk.js`).
+- 66.6-69 s: the water lies on a larger sheet, so no ruler-straight end; mother sits higher, her hem is above the water.
+- 45.4 s bangles beside the arm: mother lets go before he lifts his hand; nothing of hers is in that close-up any more.
+- 62.4 s: under "हँसती" she only begins, the laugh and its hit break out in the gap after "है" (62.93). Heard right in the mix now.
+- 46.0 s "कुंडी": the hit and the rattle wait for "ज़ोर".
+- 2-6 s and 29-32 s: a second layer of music and rain; the bed is 10 to 13 dB under the voice there.
+- Only 24-30 s and 36-71.1 s were rendered again; the rest is the same picture.
+Left: 51-65.6 s one slowly drifting framing (the waiting is the point of it); the slate's blank back (the words face her, outside).

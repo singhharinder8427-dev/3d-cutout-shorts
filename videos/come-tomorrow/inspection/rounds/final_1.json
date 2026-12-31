@@ -1,0 +1,116 @@
+{
+ "gate": "final",
+ "round": 1,
+ "passed": true,
+ "time": "2026-12-31 05:11 UTC",
+ "subject": "out/come-tomorrow.mp4",
+ "subject_sha": "3ad2dcfaa834b67e1f8c3c1ed76c24b437a8237a279a0623ac90857e357bb492",
+ "sources": "dcff234e5ed0c709ffbcb6f72e3d15140c496231c672c55446a938f29571658e",
+ "items": {
+  "F1": [
+   "pass",
+   "film_check report is for this exact file (sha 3ad2dcfa): no FAIL. All LOOKs opened: 13.43, 17.37, 37.03, 37.47, 39.1, 42.67, 69.37, 70.57 are lens turns; 44.9 and 57.43 his face pales; 46.9 mother turns; 69.97 the day passes; 44.0-44.27 frame by frame is steady; 29.3 passes the lintel."
+  ],
+  "F2": [
+   "fail",
+   "Steady lens, clean faces at 7.2, 11.6, 45.2, 62.9 s. But three things cut: 28.87-28.97 s her head is sliced open by the lens; 66.6-69 s the water ends in a ruler-straight edge at lower right; 45.35-45.65 s mother's bangles float beside her arm."
+  ],
+  "F3": [
+   "pass",
+   "Checked 5.5 (par), 27.5 (to), 35.5 (par), 45.4, 50.2, and in the last ten seconds 62.4 (hansti hai), 66.5 (par, sirf), 69.6 (aur agli), 70.6 (phir): right word, within a frame or two of words.json."
+  ],
+  "F4": [
+   "na",
+   "No machine or lens-passing hero sound here; the hero sounds (knock, latch, fingers, laugh) are -5.9 to -9.8 dB at their loudest against the voice in the report."
+  ],
+  "F5": [
+   "fail",
+   "Speech recognition on film and bare take in 10 windows: nearly all the same, but 'hansti' at 62.4 s comes out as 'khasti' / 'khas di' in both film windows and as 'hasti' in the take; 'kundi' at 46.0 becomes 'gundi'; the last 'phir' at 70.5 is heard as 'hai' (take: 'pher')."
+  ],
+  "F6": [
+   "fail",
+   "Contacts land: knock 0.74, grab 10.23-10.27, grip 57.32-57.38 with the slate jerk at 57.33-57.40, laugh 62.42-62.46 as the teeth open. But the laugh and its hit start on the key word 'hansti' (62.405-62.825), voice only about 1 dB over them in that second."
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264 yuv420p, 57 MB, 6.1 Mbit/s video: below the 8-10 guide but light, faces clean at full size."
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title and two options, description, pinned comment, what is real, CC0 credits, font licence, link to sources.md."
+  ],
+  "F9": [
+   "pass",
+   "71.1 s, under the 75 s of this batch; loop frame 71.07 matches 0.00; heartbeats, many faces of fear; pauses at 53.2 and 58.2 are those listed in approved.md."
+  ],
+  "HI-F1": [
+   "pass",
+   "sfx_sources.md lists every clip with id and CC0, and every raw file that sound_prep.py uses is in it (5 unused downloads are not). Score runs 0 to 71.1 s, heart 66 to 142 a minute, gasps and hits on the scares. 315 cues, about 100 of them heartbeats: more than 90-125, under the tool's limit."
+  ],
+  "HI-F2": [
+   "pass",
+   "Bed falls to about -40 dB at 53-55 s, then rises to -21.5 dB at the grip (57.3 s), against about -27 dB for the usual bed."
+  ],
+  "HI-F3": [
+   "pass",
+   "10.9 dB over the bed while speaking (own measure), 10.5 in the audio report. From 45 s on it is only 5 to 8 dB in 5 s blocks; words lost there are under F5. The voice behind the door is recognised in full at 3.1-5.4 and 63.3-65.6."
+  ],
+  "HI-F5": [
+   "fail",
+   "Seconds 2 to 6: bed 16, 18, 20, 18 dB under the voice, about 4 s, over the 15 dB / 3 s limit; seconds 29 to 32: 16, 19, 19 dB. Everywhere else inside, except the planned silence 53-55. The first knock (0.74) is heard, -9.7 dB."
+  ],
+  "HI-F4": [
+   "pass",
+   "One Hindi line, 'Would you open the door?', headphones line, hashtags, in that order in publish.md."
+  ]
+ },
+ "faults": [
+  {
+   "id": "F2",
+   "at": 28.9,
+   "what": "28.87-28.97 s: as the lens flies over her, her head is sliced open and the rain shows through it, 3 to 4 dark frames",
+   "weight": "small"
+  },
+  {
+   "id": "F2",
+   "at": 67.7,
+   "what": "66.6-69 s: the white water ends in a ruler-straight cut edge at the lower right (about x 850, y 1750 down), and mother's skirt is cut off in a straight line by it",
+   "weight": "small"
+  },
+  {
+   "id": "F2",
+   "at": 45.5,
+   "what": "45.35-45.65 s: as mother lifts her hand off his, the bangles float beside her arm, the arm does not go through them",
+   "weight": "small"
+  },
+  {
+   "id": "F5",
+   "at": 62.4,
+   "what": "'hansti' is masked by the laugh and its hit: recognised as 'khasti' in the film, right in the take; also 'kundi' at 46.0 and the final 'phir' at 70.5",
+   "weight": "small"
+  },
+  {
+   "id": "F6",
+   "at": 62.42,
+   "what": "laugh and hit start on the key word 'hansti'; dip them under the word or let them bloom in the free gap 62.95-63.35",
+   "weight": "small"
+  },
+  {
+   "id": "HI-F5",
+   "at": 4.0,
+   "what": "2-6 s: bed 16 to 20 dB under the voice for about 4 s in the opening, and again 16 to 19 dB at 29-32 s; lift score and rain 3 to 5 dB there",
+   "weight": "small"
+  },
+  {
+   "at": 58.0,
+   "what": "51-65.6 s: some 14 s in nearly the same framing at the climax, his head hides part of the fingers; the lens only drifts",
+   "weight": "small"
+  },
+  {
+   "at": 60.3,
+   "what": "she 'reads' a slate that looks empty from inside (the writing faces out); right, but a quick viewer may wonder until it is turned round at 67.7",
+   "weight": "small"
+  }
+ ],
+ "summary": "Story, faces, captions, format and loop hold; nothing found that would make the user stop the film, so it passes with small faults, the cheapest to repair being sound only (bed at 2-6 and 29-32 s, the laugh on 'hansti'). I cannot hear: sound was judged by level measurements and speech recognition only."
+}
