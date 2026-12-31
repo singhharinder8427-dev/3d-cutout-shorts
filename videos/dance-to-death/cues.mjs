@@ -14,16 +14,16 @@ const STILL = [51.47, 54.45], step = (t, g, o = {}) => F(`foot${Math.abs(Math.ro
 F('score', 0, -10.5, { duck: 0.38, fade_in: 0.001, fade_out: 0.001 });
 F('wind', 0, -25, { dur: STILL[0], fade_in: 0.001, fade_out: 0.05, duck: 0.5 }); F('wind', 55, -25, { from: 55, dur: END - 55, fade_in: 1, fade_out: 0.001, duck: 0.5 }); F('flags', 36.5, -29, { from: 36.5, dur: 14.9, fade_in: 1, fade_out: 0.05, duck: 0.5 }); F('bell_far', 9.2, -17, { dur: 6, fade_out: 2, duck: 0.45 }); F('crows', 57.6, -21, { fade_in: 0.3, fade_out: 0.8, duck: 0.45, pan: 0.4 }); F('bell_low', 58.9, -13, { duck: 0.45, pan: 0.2 }); F('bell_far', 61.3, -17, { dur: 6, fade_out: 2.5, duck: 0.45 });
 // ================================================================ the hero sound: feet on stone. Hers, one by one
-for (let k = 0; k < 2; k++) F(k ? 'tap2' : 'tap', k * TAU_ - 0.012, -3.5, { duck: 0.3 });
+for (let k = 0; k < 2; k++) F(k ? 'tap2' : 'tap', k * TAU_ - 0.012, k ? -1.5 : -3.5, { duck: 0.3 });
 const near = [[0.8, 3.5, -7], [3.5, 5.9, -11], [5.9, 7.6, -7], [7.6, 13.4, -14], [13.4, 15.4, -8.5], [15.4, 16.9, -4.5]]; let n = 0;
 for (let k = 2; k * TAU_ < 16.8; k++) { const t = k * TAU_, z = near.find(([a, b]) => t >= a && t < b); step(t, z[2] - (k % 2 ? 1.5 : 0)); n++; }
 for (const t of [16.98, 17.24, 17.5, 17.75, 18.0]) step(t, -10); F('fall', 18.28, -7, { duck: 0.4 }); F('cloth0', 18.2, -13, { duck: 0.4 });
-F('tap', 20.0 - 0.012, -3, { duck: 0.3 }); F('tap2', 20.4 - 0.012, -5, { duck: 0.3 }); for (const t of [20.8, 21.2, 21.6]) { step(t, -5); step(t + 0.2, -9); }
+F('tap', 20.0 - 0.012, 0.5, { duck: 0.3 }); F('tap2', 20.4 - 0.012, -2.5, { duck: 0.3 }); for (const t of [20.8, 21.2, 21.6]) { step(t, -5); step(t + 0.2, -9); }
 for (const t of [22.8, 23.2, 23.6, 24.0]) F(t > 23 && t < 23.4 ? 'tap' : 'tap2', t - 0.012, -4.5, { duck: 0.3, pan: 0.15 }); for (const t of [24.4, 24.8]) F('tap', t - 0.012, -6, { duck: 0.3, pan: 0.3 });
 // the street full of feet, the square full of feet
 L('few', 24.8, 27.6, -11, { fade_in: 0.8 }); L('many', 26.4, 34.4, -9, { fade_in: 1.2, fade_out: 1.5 }); L('many', 28.8, 31.4, -6.5, { fade_in: 0.3, fade_out: 0.8 }); L('few', 34.4, 41.2, -20); L('many_big', 41.2, STILL[0], -15, { fade_in: 1.5, fade_out: 0.02 }); L('many_big', 45.6, 49.2, -10, { fade_in: 0.8, fade_out: 0.8 });
 // the drum has stopped; the feet have not: all in one step
-L('unison', 54.4, 57.6, -4.5, { fade_in: 0.9, fade_out: 0.3, duck: 0.8 }); L('unison', 57.6, 59.2, -14, { fade_out: 1 });
+L('unison', 54.4, 55.5, -3, { fade_in: 0.7, fade_out: 0.12, duck: 0.8 }); L('unison', 55.2, 57.6, -7, { fade_in: 0.2, fade_out: 0.3, duck: 0.8 }); L('unison', 57.6, 59.2, -14, { fade_out: 1 });
 // red shoes: slower, slower, still
 const A = 62.7, B = stopAt(A, 64.05); { let last = Math.floor(beat(59.6, A, B)); for (let t = 59.6; t <= B + 0.02; t += 0.005) { const k = Math.floor(beat(t, A, B) + 1e-6); if (k > last) { last = k; step(t, t < 61 ? -8 : t < 62.4 ? -13 : -6); } } } L('few', 59.4, 64.4, -15, { fade_out: 2 });
 // you, walking home; then your foot
@@ -56,4 +56,4 @@ F('sigh', B + 0.18, -10, { duck: 0.42 }); F('sob_w2', 64.7, -16, { dur: 1.6, fad
 // ================================================================ the empty lane; your foot
 F('bell_low', 67.4, -17, { duck: 0.45, pan: -0.3 }); F('cloth2', 69.65, -16, { duck: 0.4 }); F('riser', W(249) - 1.2, -17, { from: len('riser') - 1.2, fade_in: 0.6, fade_out: 0.02, duck: 0.6 }); F('gasp3', 70.72, -13, { duck: 0.45 }); F('hit', 71.19, -8, { duck: 0.68, dur: 2.6, fade_out: 1.4 }); F('stab', 71.22, -13, { duck: 0.62 }); F('breath', 71.7, -17, { from: 3.4, dur: 1.5, fade_in: 0.3, fade_out: 0.2, duck: 0.5 });
 fs.writeFileSync(`${HERE}/audio.json`, JSON.stringify({ tail: +(END - 72.795).toFixed(3), lufs: -14, limit: 0.8, voice_margin: 9.5, max_density: 330, sfx: cues }).replace(/\{"file"/g, '\n{"file"'));
-fs.writeFileSync(`${HERE}/hero.json`, JSON.stringify([{ name: 'the first tap, alone', from: 0.36, to: 0.42 }, { name: 'her foot begins again', from: 19.95, to: 20.2 }, { name: 'four hundred feet in one step', from: 55.12, to: 55.42 }, { name: 'the drum before it stops', from: 50.1, to: 50.35 }, { name: 'your foot', from: 72.75, to: 73.1 }], null, 1)); console.log(cues.length, 'cues,', n, 'steps of hers,', d, 'drum beats; voice ends', WE(254));
+fs.writeFileSync(`${HERE}/hero.json`, JSON.stringify([{ name: 'the first tap, alone', from: 0, to: 0.12 }, { name: 'her foot begins again', from: 19.98, to: 20.12 }, { name: 'four hundred feet in one step', from: 55.14, to: 55.34 }, { name: 'the drum before it stops', from: 50.1, to: 50.35 }, { name: 'your foot', from: 72.76, to: 73.0 }], null, 1)); console.log(cues.length, 'cues,', n, 'steps of hers,', d, 'drum beats; voice ends', WE(254));

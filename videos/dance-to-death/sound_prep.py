@@ -36,7 +36,8 @@ def onsets(x, n, gap=.18, dur=.3):
 st = [cut(hp(raw(422756), 60), 0, .5, .002, .15), cut(hp(raw(422762), 60), 0, .45, .002, .15)] + onsets(hp(raw(431902), 70), 5, .4, .32) + onsets(hp(raw(138093), 90), 5, .4, .3) + onsets(hp(raw(62304), 60), 3, .5, .3); st = [norm(x) for x in st]
 heel = [norm(x) for x in onsets(raw(153282), 6, .22, .24)]; knock = norm(cut(raw(406270), 0, .5, .002, .2)); low = lp(norm(cut(raw(332661), 0, .4, .002, .15)), 300)
 for j in range(12): save(f'foot{j}', room(pad(st[j % len(st)], heel[j % len(heel)] * .55, low * .4), .35, .2, 5000))
-save('tap', room(pad(st[0], heel[1] * .8, low * .35), .7, .34, 4500)); save('tap2', room(pad(st[1], heel[3] * .8, low * .35), .7, .34, 4500))
+hard = lambda x, k=2.2: np.tanh(1.6 * norm(x * .5 + k * hp(x, 500), 0))          # the knock of a sole on stone, which a phone can play
+save('tap', room(pad(hard(pad(st[0], heel[1])), low * .3), .7, .34, 4500)); save('tap2', room(pad(hard(pad(st[1], heel[3])), low * .3), .7, .34, 4500))
 bd = [norm(x) for x in onsets(hp(raw(405112), 60), 5, .6, .4)]
 def rain(sec, n, spread, wood=0, seed=1, dry=.3):
     r = np.random.default_rng(seed); y = np.zeros(int((sec + 1) * SR))
@@ -45,7 +46,7 @@ def rain(sec, n, spread, wood=0, seed=1, dry=.3):
             t = b * .4 + (r.normal(0, spread) if spread < .1 else r.uniform(0, .4)); x = (bd[r.integers(len(bd))] if r.random() < wood else st[r.integers(len(st))]); x = speed(x, r.choice([.82, .9, 1, 1.1, 1.2])) * r.uniform(.25, 1) ; k = int(max(0, t % sec) * SR); y[k:k + len(x)] += x[:len(y) - k]
         if spread < .1: k = int(b * .4 * SR); y[k:k + len(low)] += low * 5
     e = int(sec * SR); y[:len(y) - e] += y[e:]; return room(y[:e], .8, dry, 4000)[:e]
-save('many', rain(8, 14, 1, 0, 2)); save('many_big', rain(8, 34, 1, .3, 3)); u = rain(8, 30, .016, .45, 4, .5); save('unison', u, -1); save('few', rain(8, 5, 1, 0, 5))
+save('many', rain(8, 14, 1, 0, 2)); save('many_big', rain(8, 34, 1, .3, 3)); u = rain(8, 30, .016, .45, 4, .5); save('unison', norm(u) + .9 * hp(norm(u), 500), -1); save('few', rain(8, 5, 1, 0, 5))
 # ---------------------------------------------------------------- drum, shawm, sticks
 dr = norm(cut(raw(375411), 0, .5, .001, .2)); tim = norm(cut(hp(raw(373935), 60), 0, .7, .002, .4))
 for j, k in enumerate((.62, .66, .6, .64)): save(f'drum{j}', room(pad(norm(speed(dr, k)), speed(tim, .95 + .03 * j) * .45), .45, .25))

@@ -29,9 +29,14 @@
    "2026-12-31 05:31 UTC",
    "render",
    "full size, in parts"
+  ],
+  [
+   "2026-12-31 05:45 UTC",
+   "sound",
+   "mix, join, film check"
   ]
  ],
- "stage": "render",
- "note": "full size, in parts",
- "time": "2026-12-31 05:31 UTC"
+ "stage": "sound",
+ "note": "mix, join, film check",
+ "time": "2026-12-31 05:45 UTC"
 }

@@ -26,3 +26,8 @@
 - 18.30: the husband turns towards the lens while he sits; his feet slide apart and the legs do not snap (the hips turn in 0.4 s).
 - 11.8: the quill lies at the page's edge, below the clerk's mouth. 24.5: the hand passes beside the mouth, not the eye. 36.05: the doctor's hand goes up higher. 65.07: the baker's wife keeps her smile until 65.6.
 - Left: the red shoe goes on close to the caption (60.15), one or two thin pictures in each whirl, 0.3 s of passage wall, two hands hidden for a moment (60.2, 24.4).
+## Finished file: the LOOKs of film_check, and what changed after the picture gate passed
+- P5: every one looked at in `04_look_here`: tapping foot (0.73, 71.7), hands thrown up at the fright (20.70, 70.87), the fast swing of the lens (21.37 to 22.07, 24.57, 43.0, 57.47, 61.13), sticks (50.9).
+- P7: the fast walk up to her crying face, not a tremble. P8: the 0.3 s of plain passage wall. S4: the planned silence (approved.md).
+- Changed after picture round 2, small repairs only: those listed under "Picture, round 2"; the lens turns back towards her at 2.85 instead of 3.4 s (the fourth second hardly moved); the empty shoes are hidden again after 61 s (they were seen as dots in the far square at the end and vanished on frame 0).
+- Sound: the taps got a harder knock, so a phone plays them; the feet bow deeper under line 14. Speech recognition hears every line in the mix; "सुबह" and "थिरक" are misheard in the clean take too.

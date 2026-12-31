@@ -1,18 +1,18 @@
 [
  {
   "name": "the first tap, alone",
-  "from": 0.36,
-  "to": 0.42
+  "from": 0,
+  "to": 0.12
  },
  {
   "name": "her foot begins again",
-  "from": 19.95,
-  "to": 20.2
+  "from": 19.98,
+  "to": 20.12
  },
  {
   "name": "four hundred feet in one step",
-  "from": 55.12,
-  "to": 55.42
+  "from": 55.14,
+  "to": 55.34
  },
  {
   "name": "the drum before it stops",
@@ -21,7 +21,7 @@
  },
  {
   "name": "your foot",
-  "from": 72.75,
-  "to": 73.1
+  "from": 72.76,
+  "to": 73
  }
 ]
