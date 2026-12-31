@@ -17,3 +17,8 @@
 - "you jumps" 71.33: the start of fright: the head goes back 4 cm within three frames on the hit.
 - Stick 56.97: it has just fallen from your hand (dropped at 56.4) and comes to rest on the stones.
 - Repaired after the first and second run: skirts keep a closed waist when a knee goes up; no plinth across the passage; the lens always drifts in beats 6 and 8; doctors in dark caps of the time (red cap with white beard looked like Father Christmas) and the lens passes beside them; the drum hangs at your hip.
+## Picture, round 1
+- Crossed legs (husband on the step, boy and husband in the yard): one cause, repaired for everyone. When the lens is on the other side of a standing person, their left foot was hung on their right hip; `folk.js` now puts each foot under its own hip. On the step the husband's and Frau Troffea's feet are set apart.
+- The young doctor: one pair of eyes (new face tellS), only the mouth moves.
+- Small ones repaired: the whirl is quick through its edge-on moments; the clerk's hand with the quill is in front, beside the page, and moves; the broom is a bundle of twigs; her feet and her body reach the step together; the swing at 21.4 is sharp; the old man's hand beside his head; the empty shoes come only while the lens looks away after 43.8; the doctor's raised hand is in the picture; kerchief dots stay on the cloth; the dancers cry on "चार सौ लोग"; the red-bearded guard's mouth turns down; the lens is nearer and lower for the red shoe, which is held above the caption.
+- Kept: 0.4 s of bare passage wall at 67.05-67.45. It is the dark join between the yard and the lane.
