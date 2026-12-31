@@ -1,15 +1,15 @@
 {
  "gate": "script",
- "round": 1,
- "passed": false,
- "time": "2026-12-31 03:21 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-31 03:22 UTC",
  "subject": "script.txt",
- "subject_sha": "f07b81a068a6da0becb27f32fc5b851c2b48521876702184b86c5c6106637c99",
+ "subject_sha": "64bffd256ebe32a3a8e67378b98ef8af8055344f58a4fcded23e4a7d2294d76c",
  "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
  "items": {
   "S1": [
-   "fail",
-   "Opened PDR, Wikipedia, PopSci, History, NatGeo, TheCollector, Mental Floss. Lines 1, 3, 4, 6, 8, 9, 12, 16 are covered (line 12 is told as कहा जाता है). Line 15 says something the sources do not: 'एक संत के आगे ले जाते हैं' is heard as a living holy man, but they were taken to the shrine and carved figure of St Vitus, dead for 1200 years. Line 11 'ढोल सुनकर' is also stronger than PDR, which gives fear of the saint as the reason onlookers joined"
+   "pass",
+   "Reopened PDR, Wikipedia, NatGeo, PopSci, Mental Floss for the changed lines. Line 5 (night collapse, up again next morning on swollen feet): PDR, NatGeo. Line 8 (people believed Vitus had cursed them, told as 'लोग कहते हैं'; doctors: overheated blood): PDR, PopSci. Line 11 no longer names the drum as the cause. Line 15 (ban; dancers sent to the shrine of Vitus): PDR, PopSci. One small order slip: PDR has the red shoes put on at the shrine, not before leaving"
   ],
   "S2": [
    "pass",
@@ -21,11 +21,11 @@
   ],
   "S4": [
    "pass",
-   "Read 1 to 17 in order: each line follows; husband, crowd, doctors, city and drum are each introduced before they act. Weakest join is 14 to 15, where the saint arrives with no reason given; see the line 15 fault"
+   "Read 1 to 17 again in order. Saint Vitus is brought in at line 8, so 'उसी संत के चर्च' in line 15 has a reason; the hope at the end of line 13 is answered by the silence in line 14"
   ],
   "S5": [
    "pass",
-   "Searched all videos/*/script.txt for नाच, संत, dance, dancing, tapping: only this script matches; the endings of the earlier Hindi scripts use other devices"
+   "Searched videos/*/script.txt for the new words श्राप, चर्च, लाल जूते: only this script has them"
   ],
   "S6": [
    "pass",
@@ -37,11 +37,11 @@
   ],
   "HI-S1": [
    "pass",
-   "All 17 lines Devanagari, everyday words; मदद is on the guide's good list. मंच (line 9) is understood, though people say स्टेज"
+   "New words in lines 4, 5, 8, 10, 11, 13, 15 are Devanagari and everyday: श्राप, संत, चर्च, सूजे हुए, थककर"
   ],
   "HI-S2": [
-   "fail",
-   "Line 15 aloud: 'शहर नाच पर रोक लगा देता है, और नाचने वालों को ... ले जाते हैं' starts with a singular subject and ends in a plural verb with nobody named as doing it. Line 4: 'पति हाथ जोड़ता है, पर उसके पैर' is first heard as the husband's feet"
+   "pass",
+   "Read the seven changed lines as speech. Line 15 now has one singular subject, शहर, for रोक लगाता है and भेज देता है. Line 4 says उसका पति and औरत के पैर, so the feet are clearly hers. Line 10 has its subject, सब. Line 13 is slightly loose but sayable"
   ],
   "HI-S3": [
    "pass",
@@ -53,7 +53,7 @@
   ],
   "HI-S5": [
    "pass",
-   "logic.md has a row for each of the 17 lines with time, place, people, belief and reason. Weakest belief is row 13 ('my drum does it'), since line 1 showed dancing without music; stopping in panic after line 11 is still sensible"
+   "logic.md rows 5, 8, 11 and 15 were changed with the lines and agree with them; the council turning to the saint after the doctors fail is sensible"
   ],
   "HI-S6": [
    "pass",
@@ -61,7 +61,7 @@
   ],
   "HI-S7": [
    "pass",
-   "Line 1 is present tense and already wrong; first scare in line 2 at about 4 s; twist line 14 runs from 73% to 77% by my syllable count, at the edge of the 75-85% aim. No label"
+   "First scare still line 2 at about 4 s; the twist, line 14, now starts at about 75% by the checker and by my syllable count"
   ],
   "HI-S8": [
    "pass",
@@ -69,7 +69,7 @@
   ],
   "HI-S9": [
    "pass",
-   "Checker says 66 s; my own rough count is about 380 syllables, about 70 s at 5.4 a second, so under 75 s and 385 but with little room to add words. Whole story, last line a full thought"
+   "Checker says about 70 s; my syllable count is about 381, against about 358 in the earlier version, so inside 385 and 75 s but with nothing left to add. Estimates, no voice exists yet"
   ],
   "HI-S10": [
    "na",
@@ -80,47 +80,25 @@
   {
    "id": "S1",
    "at": "line 15",
-   "what": "'एक संत के आगे ले जाते हैं' tells a Hindi listener the dancers were taken to a living holy man. The record is a shrine with a carved St Vitus, and people believed this saint's curse caused the dancing. Say shrine or church (or name Saint Vitus) and, if it fits, that people believed it was his curse; this also explains why they go there",
-   "weight": "serious"
-  },
-  {
-   "id": "HI-S2",
-   "at": "line 15",
-   "what": "The sentence breaks when spoken: 'शहर ... लगा देता है, और ... ले जाते हैं' changes from singular to plural and never says who takes them. It is also the longest line, with ban, shoes and saint in one breath. Rewrite or split it",
-   "weight": "serious"
-  },
-  {
-   "id": "HI-S2",
-   "at": "line 4",
-   "what": "'पति हाथ जोड़ता है, पर उसके पैर' first sounds like the husband's own feet. Say whose husband and whose feet",
+   "what": "'लाल जूते पहनाकर ... चर्च भेज देता है' puts the shoes on before the journey and makes the city do it. PDR has the priests put red shoes on them at the shrine. If the line is touched again, send them first and give the shoes there, without adding length",
    "weight": "small"
   },
   {
-   "id": "S1",
-   "at": "line 11",
-   "what": "'ढोल सुनकर देखने वाले भी नाचने लगते हैं' gives the drum as the cause. PDR says onlookers were drawn in by fear of the saint; sources only support that the music and stage made it worse. 'अब देखने वाले भी नाचने लगते हैं' would be safe",
+   "id": "HI-S9",
+   "at": "whole script",
+   "what": "The repairs added about 23 syllables: about 381 of 385. At 5.2 syllables a second that is about 73 s before the planned silence in line 14, so a slow take would pass 75 s. Record fast and add no words",
    "weight": "small"
   },
   {
-   "at": "line 2",
-   "what": "No source says this first woman was crying; begging and pain are recorded for the dancers in general. Acceptable as staging, but line 3 follows at once with 'सच में हुआ था'",
+   "at": "line 8",
+   "what": "Now the longest line (about 32 syllables): curse, saint's name, doctors and a quote in one breath. It is clear, but the picture must change at 'पर डॉक्टर'",
    "weight": "small"
   },
   {
-   "at": "line 5",
-   "what": "'पर नाच नहीं रुकता' for days: PDR says she collapsed at night and began again next morning on swollen feet. Slightly overstated, and the true version is creepier",
-   "weight": "small"
-  },
-  {
-   "at": "line 10",
-   "what": "'थक जाएँगे, तो रुक जाएँगे' has no subject; for a moment it is unclear who will tire",
-   "weight": "small"
-  },
-  {
-   "at": "lines 13-14",
-   "what": "The twist is softer than it could be: line 1 already showed dancing without music, so a sharp viewer expects that stopping the drum will not help. The picture and the silence must carry it",
+   "at": "line 13",
+   "what": "'कि अब तो रुकेंगे' hangs loosely after 'डर के मारे', and 'अब तो' was just used in line 11. 'सोचते हो, अब तो रुकेंगे' is closer to speech",
    "weight": "small"
   }
  ],
- "summary": "The story is clear, creepy, well sourced overall and loops well, but line 15 must be rewritten before the voice is recorded: it wrongly sends the dancers to a living holy man and its grammar breaks when spoken. The other faults are small wording points; judged from the text, with length estimated from syllables because no voice exists yet."
+ "summary": "Both serious faults in line 15 are gone: the saint is introduced as dead in line 8, the dancers go to his church, and the sentence holds together when spoken; the small wording points in lines 4, 5, 10 and 11 are repaired too. What is left is small, mainly that the script is now almost at the length limit; judged from text and syllable counts, since there is no voice yet."
 }

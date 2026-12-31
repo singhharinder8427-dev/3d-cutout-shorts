@@ -1,0 +1,104 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-31 03:22 UTC",
+ "subject": "script.txt",
+ "subject_sha": "64bffd256ebe32a3a8e67378b98ef8af8055344f58a4fcded23e4a7d2294d76c",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Reopened PDR, Wikipedia, NatGeo, PopSci, Mental Floss for the changed lines. Line 5 (night collapse, up again next morning on swollen feet): PDR, NatGeo. Line 8 (people believed Vitus had cursed them, told as 'लोग कहते हैं'; doctors: overheated blood): PDR, PopSci. Line 11 no longer names the drum as the cause. Line 15 (ban; dancers sent to the shrine of Vitus): PDR, PopSci. One small order slip: PDR has the red shoes put on at the shrine, not before leaving"
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check with --max 75: 11 pass, 3 warn (17 lines, four 'you' words, loop), 0 fail; about 66 s"
+  ],
+  "S3": [
+   "pass",
+   "Went through lines 1-17: each has a picture, e.g. crying face (2), swollen feet (5), one foot tapping (6), stage and coins (9), red shoes (15), empty lane (17). Line 10 is a thought but plays on the drummer's face"
+  ],
+  "S4": [
+   "pass",
+   "Read 1 to 17 again in order. Saint Vitus is brought in at line 8, so 'उसी संत के चर्च' in line 15 has a reason; the hope at the end of line 13 is answered by the silence in line 14"
+  ],
+  "S5": [
+   "pass",
+   "Searched videos/*/script.txt for the new words श्राप, चर्च, लाल जूते: only this script has them"
+  ],
+  "S6": [
+   "pass",
+   "No one is named (Frau Troffea is only 'ये औरत'); the doctors' quote in line 8 is unnamed and paraphrases the council's note on overheated blood; deaths are one reported clause in line 12"
+  ],
+  "S7": [
+   "pass",
+   "Line 17, drum silent and your foot moving by itself, is answered by line 1, no music yet this woman dances. No subscribe line. The checker's loop warning is only that line 17 is a full sentence"
+  ],
+  "HI-S1": [
+   "pass",
+   "New words in lines 4, 5, 8, 10, 11, 13, 15 are Devanagari and everyday: श्राप, संत, चर्च, सूजे हुए, थककर"
+  ],
+  "HI-S2": [
+   "pass",
+   "Read the seven changed lines as speech. Line 15 now has one singular subject, शहर, for रोक लगाता है and भेज देता है. Line 4 says उसका पति and औरत के पैर, so the feet are clearly hers. Line 10 has its subject, सब. Line 13 is slightly loose but sayable"
+  ],
+  "HI-S3": [
+   "pass",
+   "'The Dance No One Could Stop': English, 6 words, one picture. It does not say that stopping the drum fails. No units in the script"
+  ],
+  "HI-S4": [
+   "pass",
+   "Line 3 says it really happened, and the record supports the core; the disputed deaths are 'कहा जाता है' (12) and the cause is left open (16). The drummer 'you' is evident staging and logic.md says so"
+  ],
+  "HI-S5": [
+   "pass",
+   "logic.md rows 5, 8, 11 and 15 were changed with the lines and agree with them; the council turning to the saint after the doctors fail is sensible"
+  ],
+  "HI-S6": [
+   "pass",
+   "Line 6, at about 30%: one foot in the crowd taps by itself. It reads as spreading, does not reveal line 14 or 17, and gives nobody a reason to act sooner"
+  ],
+  "HI-S7": [
+   "pass",
+   "First scare still line 2 at about 4 s; the twist, line 14, now starts at about 75% by the checker and by my syllable count"
+  ],
+  "HI-S8": [
+   "pass",
+   "Deaths only in line 12, as a report, with no blood, body, suspect or cause dwelt on; swollen feet in line 5 is the strongest physical detail"
+  ],
+  "HI-S9": [
+   "pass",
+   "Checker says about 70 s; my syllable count is about 381, against about 358 in the earlier version, so inside 385 and 75 s but with nothing left to add. Estimates, no voice exists yet"
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series: one complete story, no part 2"
+  ]
+ },
+ "faults": [
+  {
+   "id": "S1",
+   "at": "line 15",
+   "what": "'लाल जूते पहनाकर ... चर्च भेज देता है' puts the shoes on before the journey and makes the city do it. PDR has the priests put red shoes on them at the shrine. If the line is touched again, send them first and give the shoes there, without adding length",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S9",
+   "at": "whole script",
+   "what": "The repairs added about 23 syllables: about 381 of 385. At 5.2 syllables a second that is about 73 s before the planned silence in line 14, so a slow take would pass 75 s. Record fast and add no words",
+   "weight": "small"
+  },
+  {
+   "at": "line 8",
+   "what": "Now the longest line (about 32 syllables): curse, saint's name, doctors and a quote in one breath. It is clear, but the picture must change at 'पर डॉक्टर'",
+   "weight": "small"
+  },
+  {
+   "at": "line 13",
+   "what": "'कि अब तो रुकेंगे' hangs loosely after 'डर के मारे', and 'अब तो' was just used in line 11. 'सोचते हो, अब तो रुकेंगे' is closer to speech",
+   "weight": "small"
+  }
+ ],
+ "summary": "Both serious faults in line 15 are gone: the saint is introduced as dead in line 8, the dancers go to his church, and the sentence holds together when spoken; the small wording points in lines 4, 5, 10 and 11 are repaired too. What is left is small, mainly that the script is now almost at the length limit; judged from text and syllable counts, since there is no voice yet."
+}
