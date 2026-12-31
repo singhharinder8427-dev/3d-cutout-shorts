@@ -1,0 +1,16 @@
+[Script Info]
+PlayResX: 1920
+PlayResY: 1080
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: A,Baloo 2 ExtraBold,74,&H00FFFFFF,&H00000000,&H90000000,0,1,5,2,2,60,60,58,1
+[Events]
+Format: Layer,Start,End,Style,Text
+Dialogue: 0,0:00:00.22,0:00:01.72,A,{\fad(90,120)}चादर नीचे गिर जाती है।
+Dialogue: 0,0:00:05.72,0:00:06.95,A,{\fad(90,120)}फिर पलंग सरकता है
+Dialogue: 0,0:00:08.27,0:00:09.55,A,{\fad(90,120)}कमरे के बीच तक।
+Dialogue: 0,0:00:13.04,0:00:14.75,A,{\fad(90,120)}और फिर आठ साल का वो लड़का
+Dialogue: 0,0:00:15.34,0:00:16.80,A,{\fad(90,120)}बिस्तर से ऊपर उठता है
+Dialogue: 0,0:00:18.87,0:00:19.85,A,{\fad(90,120)}हवा में
+Dialogue: 0,0:00:25.42,0:00:26.35,A,{\fad(90,120)}और धीरे से
+Dialogue: 0,0:00:26.27,0:00:27.75,A,{\fad(90,120)}ज़मीन पर रख दिया जाता है।

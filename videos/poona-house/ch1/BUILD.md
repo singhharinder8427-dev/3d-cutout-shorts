@@ -17,3 +17,8 @@ Checked: 900 frames, no black frames before the fade, no jumps except his eye da
 - A key that belongs to the next shot goes at 0.02 s before the cut, or the last frame jumps.
 - **Sound:** `sound.py` (needs scipy), recordings in `sfx_sources.md`, all CC0; `out/cues.txt` lists every sound with its second. Hero: the bed, in the same nine tugs as the picture. Two dead stops: 11.3 s and 15.0 s.
 - **Voice slots:** `out/voice/l4 l5 l6a l6b l6c l6d.wav`, starts in `SAY`. Gemini speech needs the header `x-goog-api-key`; a Bearer key is refused (checked with a dummy key).
+
+## Test 3: the voice (1 Jan 2027)
+- `take_original.wav`: the user's take of all 12 lines of chapter 1, 47 s, every word matches the script (faster-whisper large-v3-turbo). Pieces and places: `TAKE` and `SAY` in `sound.py`; the rest of the take is ready for the whole chapter.
+- `captions.ass`: phrases, Baloo 2, white with ink edge, low in the frame; burnt in with ffmpeg (`ass=captions.ass:fontsdir=...`, the font converted from woff2 with fonttools). So 16:9 captions need nothing from `kit/caption.js`.
+- Checked: every word of the test is recognised in the finished mix. Not heard by ear.

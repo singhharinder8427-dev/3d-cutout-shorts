@@ -64,7 +64,7 @@ for k, t in enumerate(hp_): put('heart', beat(), t, -11 + min(5, k * .55))
 put('mattress lets go', room(speed(creak, .55)), 15.75, -15, -.4); put('cloth, lifted', cut(speed(flap, .6), 1.0, 2.3, .15, .5), 16.0, -19, -.4)
 hit(16.93, -6.5); put('boy cries out', room(speed(child[3], .92), .7, .3), 16.95, -8, -.45); put('man gasps', room(gasp_m2, .5, .2), 17.03, -10, .55); put('boy whimpers', room(speed(wh, 1.02)[int(.25 * SR):], .6, .25), 17.95, -13, -.45)
 put('step back', room(step[1], .5, .3), 17.74, -11, .55); put('step back', room(step[3], .5, .3), 18.28, -10, .6); put('chair, pushed', room(cut(scr, 4.4, 4.75, .01, .1)), 18.36, -15, .7)
-put('something breathes', room(lp(shape(speed(exh, .45), [(0, .2), (1.2, 1), (4, .2)]), 1600), 1.4, .5), 19.35, -8.5, -.35); put('whispers', room(lp(cut(speed(whisp, .8), 5.6, 8.6, .8, 1), 2600), 1.2, .5), 19.9, -17, -.6); put('boy reaches out', room(speed(cut(wh, .35, .95), .94), .6, .25), 21.05, -11, -.45); put('man, one breath', cut(scared2, .95, 1.6, .02, .2), 21.6, -17, .55)
+put('something breathes', room(lp(shape(speed(exh, .45), [(0, .2), (1.2, 1), (4, .2)]), 1600), 1.4, .5), 19.75, -8.5, -.35); put('whispers', room(lp(cut(speed(whisp, .8), 5.6, 8.6, .8, 1), 2600), 1.2, .5), 19.9, -17, -.6); put('boy reaches out', room(speed(cut(wh, .35, .95), .94), .6, .25), 21.05, -11, -.45); put('man, one breath', cut(scared2, .95, 1.6, .02, .2), 21.6, -17, .55)
 # ---------------------------------------------------------------- 23-25 his face; the watch slips
 for k, t in enumerate((23.08, 23.56, 24.03, 24.5)): put('heart', beat(), t, -7)
 put('man, trembling breath', speed(cut(scared, 1.2, 3.1, .03, .1), .92), 23.1, -13, .1); put('chain slips', cut(hp(chain2, 700), 0, .4, .003, .15), 24.44, -14, -.1); put('watch hits the floor', room(add(norm(chain), norm(lp(hitw, 2500)) * .8), .7, .35), 24.9, -5.5, -.1); put('watch, last ticks', room(tick[1], .7, .4), 25.35, -20, .3)
@@ -73,13 +73,15 @@ for k, t in enumerate((25.3, 26.0, 26.75, 27.6, 28.55)): put('heart', beat(), t,
 put('air under him', shape(lp(cut(speed(wind, .6), .3, 4.0, .4, .8), 1300), [(0, .3), (1.6, 1), (3.6, 0)]), 25.0, -17, -.2); put('heels touch', room(step[4], .4, .2), 27.42, -17, .1); put('kurta on the floor', cut(rustle, 4.5, 5.2, .03, .3), 27.6, -17, -.1); put('head comes to rest', room(lp(thud, 500), .4, .2), 28.62, -12, -.3); put('board', room(cut(floorb, .75, 1.3)), 28.6, -17, .5); put('boy breathes out', room(speed(cut(exh, .25, 1.6, .04, .4), 1.12), .5, .2), 28.05, -12, -.3)
 S = np.stack([L, Rr]); S = np.stack([hp(c, 32) for c in S]); f = int(.9 * SR); S[:, -f:] *= np.linspace(1, 0, f)
 def write(p, x): w = wave.open(p, 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x.T, -1, 1) * 32767).astype('<i2').tobytes()); w.close()
-def soft(x, lim=.89): m = np.abs(x).max(0); g = np.minimum(1, lim / np.maximum(m, 1e-9)); k = int(.004 * SR); from_min = np.minimum.reduceat(g, np.arange(0, N, k)); g2 = np.interp(np.arange(N), np.arange(len(from_min)) * k + k / 2, np.convolve(np.pad(np.minimum(np.minimum(from_min, np.roll(from_min, 1)), np.roll(from_min, -1)), 4, 'edge'), np.ones(9) / 9, 'valid')); return np.clip(x * g2, -lim, lim)
+def soft(x, lim=.76): m = np.abs(x).max(0); g = np.minimum(1, lim / np.maximum(m, 1e-9)); k = int(.004 * SR); from_min = np.minimum.reduceat(g, np.arange(0, N, k)); g2 = np.interp(np.arange(N), np.arange(len(from_min)) * k + k / 2, np.convolve(np.pad(np.minimum(np.minimum(from_min, np.roll(from_min, 1)), np.roll(from_min, -1)), 4, 'edge'), np.ones(9) / 9, 'valid')); return np.clip(x * g2, -lim, lim)
 write(f'{V}/out/sound.wav', soft(S * 1.7))
 # ---------------------------------------------------------------- the voice, when it is there
-SAY = {'l4': .75, 'l5': 5.75, 'l6a': 12.95, 'l6b': 16.0, 'l6c': 19.0, 'l6d': 25.6}
-got = {k: f'{V}/out/voice/{k}.wav' for k in SAY if os.path.exists(f'{V}/out/voice/{k}.wav')}
+# the user's take of the whole chapter (1 Jan 2027): where each piece is in it, and the film second it starts
+TAKE = {'l4': (11.16, 12.50), 'l5a': (13.32, 14.35), 'l5b': (15.03, 16.07), 'l6a': (16.93, 18.42), 'l6b': (19.15, 20.39), 'l6c': (20.94, 21.66), 'l6d': (22.36, 24.49)}
+SAY = {'l4': .3, 'l5a': 5.8, 'l5b': 8.35, 'l6a': 13.12, 'l6b': 15.42, 'l6c': 18.95, 'l6d': 25.5}
+T = f'{V}/take_original.wav'; got = SAY if os.path.exists(T) else {}; take = load(T) if got else None
 if got:
     vo = np.zeros(N)
-    for k, p in got.items(): x = hp(load(p), 70); i = int(SAY[k] * SR); x = x[:N - i]; vo[i:i + len(x)] += x
-    r = np.sqrt(np.convolve(vo ** 2, np.ones(4800) / 4800, 'same')); act = r > r.max() * .08; vo *= 10 ** (-17 / 20) / np.sqrt((vo[act] ** 2).mean()); g = np.convolve(act.astype(float), np.hanning(12000) / np.hanning(12000).sum(), 'same'); write(f'{V}/out/mix.wav', soft(S * 1.25 * (1 - .52 * np.clip(g, 0, 1)) + vo)); np.save(f'{V}/out/vo.npy', vo)
+    for k in got: a, b = TAKE[k]; x = hp(cut(take, a - .06, b + .14, .02, .1), 70); i = int((SAY[k] - .06) * SR); x = x[:N - i]; vo[i:i + len(x)] += x
+    r = np.sqrt(np.convolve(vo ** 2, np.ones(4800) / 4800, 'same')); act = r > r.max() * .08; vo *= 10 ** (-15.5 / 20) / np.sqrt((vo[act] ** 2).mean()); g = np.convolve(act.astype(float), np.hanning(12000) / np.hanning(12000).sum(), 'same'); write(f'{V}/out/mix.wav', soft(S * 1.45 * (1 - .66 * np.clip(g, 0, 1)) + vo * 1.0)); np.save(f'{V}/out/vo.npy', vo)
 open(f'{V}/out/cues.txt', 'w').write('\n'.join(f'{t:6.2f}  {db:6.1f}  {n}' for t, n, db in sorted(LOG))); print(len(LOG), 'sounds')
