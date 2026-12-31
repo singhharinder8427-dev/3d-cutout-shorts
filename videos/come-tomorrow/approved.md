@@ -7,3 +7,6 @@
 - 19 lines instead of 10 to 14: many are very short.
 - Twist (the washed chalk) at about two thirds, on purpose: the last line turns the meaning of the words once more.
 - Script v2 passed the script gate in round 2 (31 Dec 2026). Small points kept for later: mother is seen asleep beside you from frame 0; line 9 is cut to one breathless call in the take; the knocking goes on under lines 5-7; "अगली सुबह" (line 5) stands for the sources' "within 24 hours", told as belief.
+- 31 Dec 2026: the user's voice take received through the parent chat (86.8 s); every script word is there. That approves script v2. Pauses shortened to 70.95 s (`tighten.py`), speech untouched.
+- Pauses kept because the story needs them: after "सो रही है" 0.36 s, after "रुक जाती है" 0.85 s (the silence before the scare), after "पकड़ लेती हैं" 0.55 s, before "ठीक है बेटा" 0.45 s, inside "बच गए, पर" 0.3 s; 0.45 s at the loop (clock, heartbeat, creak).
+- Storyboard v1 sent back by the plan gate: mother looked like Mummy in The House Is Full, the shriek was outside the picture. v2 repairs both.

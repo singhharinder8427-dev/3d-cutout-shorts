@@ -1,0 +1,138 @@
+{
+ "gate": "plan",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-31 04:03 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "4337b15c1491d3ad2434e78e90f952a4728ca379bb9f0ddbf94f3bbd834bb36e",
+ "sources": "69cda6e6cad6821f0b25d9fff3422f21ef3dfc79721b4b28c4614a1ad39b973d",
+ "items": {
+  "T1": [
+   "pass",
+   "Read the speech-recognition result of the take (out/heard_*.json) against script.txt: all 19 lines are there, the last one included ('और अगली रात फिर', 69.5-70.65). No stray lines."
+  ],
+  "T2": [
+   "pass",
+   "Take and script carry the same words; tighten.py stops if captions and script differ. Beat 6 in the storyboard only leaves out the 'और' that is spoken at 18.92; words.json has it."
+  ],
+  "T3": [
+   "pass",
+   "tighten.py only cuts silence and adds gain; no tempo filter. 86.8 s became 70.95 s through cuts alone."
+  ],
+  "T4": [
+   "pass",
+   "Read tighten_cuts.json and tighten.py: cuts under 0.1 s are skipped, except one 0.055 s cut inside a named story pause. Longest silence left in vo.wav is 0.51 s at 58.2. Checked by numbers, not by ear."
+  ],
+  "T5": [
+   "pass",
+   "65.7-70.65: 'तुम बच गए ... अगली रात फिर' keeps gaps of 0.27 and 0.30 s, and recognition caught every word, so the voice is not hurried at the end."
+  ],
+  "B1": [
+   "pass",
+   "Followed every arrow with route.js: latch, niche, out over the door (z -1.9 to -2.3 at 17.5), lane, Ajji, turn left to our door, in over it at 29.5, down, water, window, clock, mats. All real paths, no cut. The day is light moving on the wall while the lens is on the clock."
+  ],
+  "B2": [
+   "pass",
+   "Frame 0: he jerks upright, quilt flying. Knocks and door jumps 0.74 and 1.02, dust and flame after, knock 2.92, the shadow's mouth 3.1, his smile 3.4."
+  ],
+  "B3": [
+   "pass",
+   "Repaired rows followed in numbers: feet and wet light under the door are in the picture 13.5-14.6 (y 0.62-0.95), latch 14.6-15.3, shriek 62.6 beside her face. The shadow note in beat 4 is still wrong about the place (see faults), but no story step depends on it."
+  ],
+  "B4": [
+   "pass",
+   "62.6-64.2 s: his head is x 0.02-0.52, y 0.36-0.65, her face x 0.44-0.87, y 0.13-0.37: the shriek is whole beside her laugh. Mother's hidden face at 67.3 is in the picture (x 0.05-0.58). Teeth-clenched look at 45.4 is not (small fault)."
+  ],
+  "B5": [
+   "pass",
+   "Cast table and cast.js: peacock-blue sari with mustard border, brick blouse, plait with orange flowers, line on the forehead; boy mint-green collarless shirt with leaves. Compared with the storyboard cast lists of the other Hindi films: no main character shares the set."
+  ],
+  "B6": [
+   "pass",
+   "Room: coir mats, striped quilts, lantern, pots, grinding stone, trunk, TV, calendar, father's cot and uniform peg. Lane: street lamp, cycle, scooter under a sack, drain, tulasi, wet slabs. Nothing bare."
+  ],
+  "B7": [
+   "pass",
+   "Section 'Every effect finished': flame bends, dies, wick glows, smoke; water thread to sheet to white rim; chalk dust at the stroke, the bars and the grip, then smears; white mark stays on the lungi."
+  ],
+  "B8": [
+   "pass",
+   "Five hero sounds named. The laugh at 62.4 has the gap 62.95-63.35, the last knock 52.22 is followed by the 53.2-53.6 silence, the knocks sit mostly between words."
+  ],
+  "B9": [
+   "pass",
+   "Computed: 12 height turns and 15 tilt turns in 71 s, 1.7 and 2.1 per 10 s, near Two Knocks and Plate and far from Second Lamp. The long climb 13-17.5 and the descents are real."
+  ],
+  "B10": [
+   "pass",
+   "Ran route_check.mjs: 27.0 m, 5.5 m/s at 70.4, 252 deg/s at 37.2, walls clear, 2 edge notes of 0.01. It now tests 'you' to 65.2, through the whole shriek. Own sums with seen() agree."
+  ],
+  "B12": [
+   "pass",
+   "Hand row now runs 10.25 to 42.7 in one line, her left arm separate at 30.4-32.4, release off screen while the lens is on the water. Two leftovers from v1 are listed as small."
+  ],
+  "B11": [
+   "pass",
+   "Compared words.json with the camera keys: Ajji's words at 21.6-22.4 on 'नाले बा', hands at 36.3 on 'गरम', curtain by 37.6, feet 39.7, slate 67.9 on 'कल', clock 69.75 on 'अगली'. The last ten seconds match."
+  ],
+  "HI-T1": [
+   "pass",
+   "My count gives about 409 syllables with every inner vowel counted, about 5.5 a second as spoken, over 70.65 s: inside the 5.2 to 5.5 band or just above."
+  ],
+  "HI-T2": [
+   "pass",
+   "approved.md lists every kept pause with its reason, and the 0.45 s at the loop is filled with clock, heartbeat and creak. Read from the file and word times, not heard."
+  ],
+  "HI-B1": [
+   "pass",
+   "Shadow 0 s, two feet under the door 14, her back 23.4-29, shadow close 37.6, finger tips 55.3, fingers, face 59.2-65. Viewer sees the chalk run at 26-28 before he sees the water. Close face once."
+  ],
+  "HI-B2": [
+   "pass",
+   "The gesture is the writing itself: 'come tomorrow' protects every door at 22 s and is the invitation on his knees at 67.9. The knock turns as well, from mother to threat."
+  ],
+  "HI-B3": [
+   "pass",
+   "Ajji's doors have eaves and ours has a broken gutter (26-28 s), so only his words wash off. Father's uniform peg explains his absence; bars explain why she cannot come in by the window."
+  ],
+  "HI-B4": [
+   "pass",
+   "Red oxide floor, monkey-top window, brass and steel pots, trunk with quilts, wooden-shutter TV, calendar, clothes line; outside rangoli, tulasi, cycle. South Indian and lived in."
+  ],
+  "HI-B6": [
+   "pass",
+   "Named in one sentence and held 0-7.6. Projected: shadow head x 0.71-0.90, y 0.20-0.30, mother's sleeping head x 0.54-0.82, y 0.46-0.61, he on the left, all uncovered. Before and after at 37.6 and 59.2. It depends on bun and jasmine being readable at that size."
+  ],
+  "HI-B7": [
+   "pass",
+   "The table now names Mummy of The House Is Full and differs in sari, blouse, hair, flowers and forehead mark; cast.js colours match (sari #1f7d96, border #dc9c26, body #7a3a22, boy #74c4a2). Ilkal sari and crossandra fit Karnataka."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B4",
+   "at": 45.4,
+   "weight": "small",
+   "what": "The clenched-teeth look at the door was moved from 46.2 to 45.4, but he is already leaving there: head x -0.53..0.20 at 45.4 (half cut from about 45.2, gone by 45.8). 'Blood leaves your face on धो' (45.48) is lost too. His dread is visible 43.5-45.0, so the story holds. Hold the lens on him to about 45.6, or play both before 45.0; the route check stops testing him at 44.8."
+  },
+  {
+   "id": "B3",
+   "at": 12,
+   "weight": "small",
+   "what": "Beat 4 says a slice of the shadow shows between the two heads. There is no gap there (his head ends at x 0.49, hers starts at 0.46). The shadow's head is at x 0.77-0.95, y 0.19-0.29, above and partly behind mother's head."
+  },
+  {
+   "id": "B12",
+   "at": 46.3,
+   "weight": "small",
+   "what": "Leftovers from v1: beat 3 still says a hand with green bangles (the cast has brown and gold), and the white-water row still has him wiping his fingers 'as you fall back 46.3', a move that is now a scramble and out of the picture. The grabbing hand at 10.25 must wear the new bangles."
+  },
+  {
+   "id": "B4",
+   "at": 47.0,
+   "weight": "small",
+   "what": "Beat 14 says he scrambles away 'below the picture', but on his path from the water to the bag his head crosses the lower half (x 0 to 0.7, y 0.55-0.99 at 46.9-47.2) under mother at the door. Animate it as a seen move."
+  }
+ ],
+ "summary": "Both serious faults are gone: mother and the boy no longer repeat The House Is Full, and the shriek at 62.6 is whole in the picture beside her face, now covered by the route check. Four small points of placing and wording remain for the build; judged from numbers and text, nothing was heard."
+}

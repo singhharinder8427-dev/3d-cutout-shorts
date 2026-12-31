@@ -12,7 +12,7 @@ export const EV = {
   reads: W(86), leaves: W(90), stands: 27.75, back: 29.45,                                       // she reads, she goes; she stands at yours; the lens comes back in
   rise: W(124), step: W(125), warm: W(138), still: W(140),
   wet: W(151), white: W(159), touch: 43.02, chalk: W(165), latch: W(175),
-  slate: 47.75, w0: 48.4, w1: 50.05, curtain: 51.12, up: W(194) + 0.1, hush2: 52.24,            // the slate out of the bag, written, the curtain aside, up on the bars; the last knock
+  slate: 48.08, w0: 48.66, w1: 50.12, curtain: 51.12, up: W(194) + 0.1, hush2: 52.24,            // the slate out of the bag, written, the curtain aside, up on the bars; the last knock
   fing: W(206), tips: W(207) + 0.1, grip: W(212), eyes: 59.2, laugh: W(224), says: W(226), gone: 65.2,
   hug: 66.2, only: W(236), look: W(238), clock: W(245), night: W(246),
 };
@@ -22,3 +22,12 @@ export const day = (T) => sm(69.62, 69.92, T) * (1 - sm(70.05, 70.4, T));
 export const jolt = (T) => { let v = 0; for (const k of KNOCKS) { const d = T - k; if (d >= 0 && d < 0.5) v += Math.exp(-d * 13) * Math.cos(d * 62); } return v; };
 /** the milky water: how far its front has come from under the door, 0 none .. 1 at your toes and round them */
 export const flood = (T) => (T > 69.4 ? 0 : sm(33.5, 40.4, T) * 0.72 + sm(40.4, 46.5, T) * 0.28);
+/** where the lens is, as weights that always add up to 1: in (the lamp-lit room), out (the lane), day (the one day the clock runs through) */
+export function hour(T) { const o = sm(16.9, 17.9, T) * (1 - sm(29.2, 30.0, T)), d = day(T); return { in: (1 - o) * (1 - d), out: o * (1 - d), day: d }; }
+export const byHour = (o) => (T) => { const h = hour(T); let v = 0; for (const k in h) v += h[k] * o[k]; return v; };
+/** the niche lamp: 1 burning, bending in the draught, 0 out from "नहीं" on; lit again for the next night */
+export const niche = (T) => (T < EV.snuff ? 1 - 0.55 * sm(15.7, EV.snuff - 0.05, T) : T > 69.9 ? 1 : 0);
+/** the curtain: 0 drawn, 1 torn aside; drawn again during the day */
+export const curtainAt = (T) => (T > 69.8 ? 0 : sm(EV.curtain, EV.curtain + 0.3, T));
+/** her shadow on the curtain: 0 none .. 1 there */
+export const shadowOn = (T) => (T < 13.9 || T > 70.0 || (T > 30 && T < 45.8) ? 1 : 0);
