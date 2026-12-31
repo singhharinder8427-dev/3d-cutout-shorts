@@ -22,7 +22,7 @@ const FOCUS = track([[0, 1.9], [1.6, 2.6], [2.4, 3.9], [4.3, 4.6], [6.5, 9.5], [
 const SUN = V(-0.62, 0.62, 0.52).normalize(), white = new THREE.Color('#ffffff'), C = (h) => new THREE.Color(h), mixC = (a, b, u) => C(a).lerp(C(b), u);
 /** the ice: opens from HOLE at the start, grows in from the shore in winter, opens again at the same place */
 const melt = track([[-1.92, -5], [-1.45, -1.1], [-0.9, -0.35], [0, 0.42], [1.2, 1.0], [3, 1.75], [6.5, 3.6], [9.5, 6.0], [12.4, 11.5], [13, 14]]);
-const iceAt = (T) => (T > EV.let - 0.35 ? { mode: 0, melt: melt(T - END), grow: -9 } : T > 40 ? { mode: 1, melt: 14, grow: track([[EV.freeze - 0.6, 9], [EV.freeze - 0.25, 2.7], [65.4, 1.4], [65.95, 0.35], [66.45, -1], [66.95, -9]])(T) } : { mode: 0, melt: melt(T), grow: -9 });
+const iceAt = (T) => (T > EV.let - 0.35 ? { mode: 0, melt: melt(T - END), grow: -9 } : T > 40 ? { mode: 1, melt: 14, grow: T < 60 ? 40 : track([[EV.freeze - 0.6, 9], [EV.freeze - 0.25, 2.7], [65.4, 1.4], [65.95, 0.35], [66.45, -1], [66.95, -9]])(T) } : { mode: 0, melt: melt(T), grow: -9 });
 
 function build(shot) {
   const from = shot.from, to = shot.to, w = new World({ grade: 'exterior' }), s = w.scene, uSnow = { value: 0.34 };

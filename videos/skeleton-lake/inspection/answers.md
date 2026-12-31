@@ -11,3 +11,4 @@
 ## After picture round 2 (passed)
 - 50.93 pop and bones through the crowd: repaired in `water.js` (the mirror and its surface glide in from 50.9 to 52.2, and are full from then on); `scene.js` is unchanged. The snow lump on the bag is left as a small fault.
 - **The gate after that change:** `engine.py gate picture` says CLOSED, because `water.js` was edited after the verdict. The render was started anyway, on the route the tool names for small repairs: the final inspection also has to answer P2, P3, P4, P9, P10, P13 and P16. The commit "picture gate open, mirror glide, render script" was worded wrongly. Seconds to look at hardest: 50.8-52.6 (the glide) and 52.6-66.5 (full mirror).
+- **48 s, found by the maker on the film's sheets:** a row of ice plates lay on land at the near shore; gone (`iceAt` in `scene.js`), only the two parts from 41.6 to 52.0 s were rendered again.
