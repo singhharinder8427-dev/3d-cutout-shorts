@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """take_original.wav + tighten_cuts.json -> vo.wav, keeping a longer breath at the scare pause (KEEP: time in the take -> seconds left there)."""
 import json, os, wave, subprocess, numpy as np
-V = os.path.dirname(os.path.abspath(__file__)); KEEP = {38.1: 0.42, 59.6: 0.4, 72.25: 0.36}
+V = os.path.dirname(os.path.abspath(__file__)); KEEP = {38.1: 0.42, 59.6: 0.4, 72.25: 0.36, 85.45: 0.42}
 w = wave.open(f'{V}/take_original.wav'); sr = w.getframerate(); x = np.frombuffer(w.readframes(w.getnframes()), '<i2').astype(np.float32); w.close()
 d = json.load(open(f'{V}/tighten_cuts.json')); cuts = d['cuts'] if isinstance(d, dict) else d
 out, t0, xf = np.zeros(0, np.float32), 0.0, int(.01 * sr)
