@@ -1,0 +1,114 @@
+{
+ "gate": "final",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-31 05:53 UTC",
+ "subject": "final/the-lake-full-of-skeletons.mp4",
+ "subject_sha": "7af8b0329099d4c0ecd5e7e12ebd96457aeecf8e45a2fb92c711d9df5ccdc342",
+ "sources": "b11e6a769971a5609a94c94562b92a8e00df7ba8954ecf421bba6cdd5407cddd",
+ "items": {
+  "F1": [
+   "pass",
+   "Report is for this file (sha 7af8b032), no FAIL. LOOK 57.07 and 59.53: his expression changes (gasp to asking, then shriek), nothing appears by mistake. LOOK 57.5-58.5: his own trembling and head shake close to the lens; the hill moves smoothly."
+  ],
+  "F2": [
+   "pass",
+   "The posing code changed for everybody, so all 13 motion sheets were opened again: no flicker, no colour jump, nothing cut through. Full size at 58.6 and 58.9 s the face is clean; the hips there are noted as a small fault."
+  ],
+  "F3": [
+   "pass",
+   "Checked against the word times: 0.0 बर्फ़, 16.3 देर से, 49.1 नहीं (between the sheet pictures, it is there), 56.4 नहीं, 66.0 जाती है, 70.9 छूता है, 71.8 गर्मी में: right word, right moment; voice offset 0 ms."
+  ],
+  "F4": [
+   "pass",
+   "By numbers only: the woman's breath starts at 26.7 with her fade-in, the riser climbs from 27.9 to the hit at 29.6; the shriek is the loudest effect of the film (0 dB against the voice). Wind and gusts are separate tracks from the first frame. No flying or passing hero object in this film."
+  ],
+  "F5": [
+   "pass",
+   "29.18-29.59 s: दिखती is now 5.6 dB and है 6.4 dB over the effects (was about 6 and 5 under). Speech recognition on the film hears 'एक औरत दिखती है' in 7 of 7 cuts, as on the bare take. 10.54 s हैं: level with the bed (+0.4 dB, was -7), heard in 2 of 3 cuts; small."
+  ],
+  "F6": [
+   "pass",
+   "Cue times against frames: shriek 59.5 on the mouth opening at 59.53, knock 70.92 on the cracks at 71.0, hit 29.6 just before the turn at 29.8, running steps on the foot plants 60.3-61.3. The riser over दिखती है is answered under F5."
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264 yuv420p, 65.6 MB, 7.2 Mbit/s in all: a little under the 8 to 10 guide, but full-size frames at 58.4 and 63.6 s show no blocks."
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title, description, pinned comment, credits (none needed, CC0), sources and a note on what is real and what is imagined."
+  ],
+  "F9": [
+   "pass",
+   "approved.md: real story, under 75 s (72.8), looped (72.77 and 0.00 are the same picture), more expressions, heartbeat and scary sounds: all there."
+  ],
+  "HI-F1": [
+   "pass",
+   "sfx_sources.md lists every clip with its freesound number and CC0, no code-made sound. Score and wind run from 0 to 72.8 s, heart1 from 14.3 and a faster heart2 from 32.7, gasps, breaths, hits at 29.6, 53.0, 59.5. 159 cues, over the 90 to 125 guide; the user asked for more scary sounds here."
+  ],
+  "HI-F2": [
+   "pass",
+   "Before the shriek the bed falls to about -47 dB at 59.3 s, then -14 dB at 59.7 s. Before the turn at 29.6 a riser is used instead of silence."
+  ],
+  "HI-F3": [
+   "pass",
+   "10.5 dB over the bed on all spoken words by my split of the mix; 28-31 s about 7 dB, next to the turn hit."
+  ],
+  "HI-F5": [
+   "pass",
+   "Every 3 s window lies 6.5 to 13.5 dB under the voice, never over 15. The dip made for दिखती है is about half a second, just before the hit at 29.6 s."
+  ],
+  "HI-F4": [
+   "pass",
+   "One Hindi line, one English question, headphones line, hashtags; one extra English line says the place is real and the visit imagined."
+  ],
+  "P2": [
+   "pass",
+   "Report 0.16 px a frame while slow; motion sheets 13-17, 20-29, 36-44, 61-66 s glide one way, no bobbing."
+  ],
+  "P3": [
+   "pass",
+   "Faces sharp in full-size crops at 15.5, 16.6, 27.3, 58.6 s; soft hills behind at 18 and 58 s are steady depth of field."
+  ],
+  "P4": [
+   "pass",
+   "All 16 joins equal before and after. The woman fades in 26.5-27.0 s, ice closes 65.6-66.3 s, the new snow mound grows slowly 65-66.5 s."
+  ],
+  "P9": [
+   "pass",
+   "15.3-17.2 s, eight full-size crops: both hands stay above the snow beside his knees with cuffs and fingers in sight, arms run from the shoulders. Other bends at 13.6, 20.8, 25.6, 32.8 s are whole too; the raised hand in the water at 62.6-63.5 s hangs on its arm."
+  ],
+  "P10": [
+   "pass",
+   "Bag and board stay still, cap held at 6.7 s, ice plates drift as ice, no loose thing without a hand in the sheets."
+  ],
+  "P13": [
+   "pass",
+   "15.5 puzzled, 16.3 alarmed, 25.3 puzzled and 27.3 frightened (the old smile is gone), 29.3 dread, 58.6 lost, 59.7 shriek; whole, evenly lit and above the captions."
+  ],
+  "P16": [
+   "pass",
+   "0-72.8 s in the sheets: the lens stays over the water, ice plates only cross the lower edge, nothing is passed through."
+  ]
+ },
+ "faults": [
+  {
+   "id": "F5",
+   "at": 10.54,
+   "what": "The tiny 'हैं' after 'कैंप में' is only level with the bed; recognition drops it in 1 of 3 cuts. The sentence is understood.",
+   "weight": "small"
+  },
+  {
+   "at": 58.5,
+   "what": "58.5-59.2 s, closest shot, new with the repaired head shake: the sweater turns and narrows but the trousers do not turn with it, so at each end of the swing (58.55, 58.9, 59.2) a round hip sticks out beside the sweater for about a quarter second. The eye is on the face; turning the hips along would cure it.",
+   "weight": "small"
+  },
+  {
+   "at": 66.5,
+   "what": "66.3-68.6 s: the snow over the bag is no egg any more, but two smooth stacked lumps, a bit like a snowman without a face.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Both serious faults are gone: his hands stay in sight at 15.5-17.2 s and 'दिखती है' is recognised in 7 of 7 cuts of the film; the mountain seam and the wrong smile are gone too. The repair brought one small new flaw, hips showing beside the sweater in the head shake at 58.5-59.2 s. I cannot hear: sound was judged by levels and speech recognition only."
+}
