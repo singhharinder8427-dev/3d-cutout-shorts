@@ -1,0 +1,126 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-31 03:21 UTC",
+ "subject": "script.txt",
+ "subject_sha": "f07b81a068a6da0becb27f32fc5b851c2b48521876702184b86c5c6106637c99",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "fail",
+   "Opened PDR, Wikipedia, PopSci, History, NatGeo, TheCollector, Mental Floss. Lines 1, 3, 4, 6, 8, 9, 12, 16 are covered (line 12 is told as कहा जाता है). Line 15 says something the sources do not: 'एक संत के आगे ले जाते हैं' is heard as a living holy man, but they were taken to the shrine and carved figure of St Vitus, dead for 1200 years. Line 11 'ढोल सुनकर' is also stronger than PDR, which gives fear of the saint as the reason onlookers joined"
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check with --max 75: 11 pass, 3 warn (17 lines, four 'you' words, loop), 0 fail; about 66 s"
+  ],
+  "S3": [
+   "pass",
+   "Went through lines 1-17: each has a picture, e.g. crying face (2), swollen feet (5), one foot tapping (6), stage and coins (9), red shoes (15), empty lane (17). Line 10 is a thought but plays on the drummer's face"
+  ],
+  "S4": [
+   "pass",
+   "Read 1 to 17 in order: each line follows; husband, crowd, doctors, city and drum are each introduced before they act. Weakest join is 14 to 15, where the saint arrives with no reason given; see the line 15 fault"
+  ],
+  "S5": [
+   "pass",
+   "Searched all videos/*/script.txt for नाच, संत, dance, dancing, tapping: only this script matches; the endings of the earlier Hindi scripts use other devices"
+  ],
+  "S6": [
+   "pass",
+   "No one is named (Frau Troffea is only 'ये औरत'); the doctors' quote in line 8 is unnamed and paraphrases the council's note on overheated blood; deaths are one reported clause in line 12"
+  ],
+  "S7": [
+   "pass",
+   "Line 17, drum silent and your foot moving by itself, is answered by line 1, no music yet this woman dances. No subscribe line. The checker's loop warning is only that line 17 is a full sentence"
+  ],
+  "HI-S1": [
+   "pass",
+   "All 17 lines Devanagari, everyday words; मदद is on the guide's good list. मंच (line 9) is understood, though people say स्टेज"
+  ],
+  "HI-S2": [
+   "fail",
+   "Line 15 aloud: 'शहर नाच पर रोक लगा देता है, और नाचने वालों को ... ले जाते हैं' starts with a singular subject and ends in a plural verb with nobody named as doing it. Line 4: 'पति हाथ जोड़ता है, पर उसके पैर' is first heard as the husband's feet"
+  ],
+  "HI-S3": [
+   "pass",
+   "'The Dance No One Could Stop': English, 6 words, one picture. It does not say that stopping the drum fails. No units in the script"
+  ],
+  "HI-S4": [
+   "pass",
+   "Line 3 says it really happened, and the record supports the core; the disputed deaths are 'कहा जाता है' (12) and the cause is left open (16). The drummer 'you' is evident staging and logic.md says so"
+  ],
+  "HI-S5": [
+   "pass",
+   "logic.md has a row for each of the 17 lines with time, place, people, belief and reason. Weakest belief is row 13 ('my drum does it'), since line 1 showed dancing without music; stopping in panic after line 11 is still sensible"
+  ],
+  "HI-S6": [
+   "pass",
+   "Line 6, at about 30%: one foot in the crowd taps by itself. It reads as spreading, does not reveal line 14 or 17, and gives nobody a reason to act sooner"
+  ],
+  "HI-S7": [
+   "pass",
+   "Line 1 is present tense and already wrong; first scare in line 2 at about 4 s; twist line 14 runs from 73% to 77% by my syllable count, at the edge of the 75-85% aim. No label"
+  ],
+  "HI-S8": [
+   "pass",
+   "Deaths only in line 12, as a report, with no blood, body, suspect or cause dwelt on; swollen feet in line 5 is the strongest physical detail"
+  ],
+  "HI-S9": [
+   "pass",
+   "Checker says 66 s; my own rough count is about 380 syllables, about 70 s at 5.4 a second, so under 75 s and 385 but with little room to add words. Whole story, last line a full thought"
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series: one complete story, no part 2"
+  ]
+ },
+ "faults": [
+  {
+   "id": "S1",
+   "at": "line 15",
+   "what": "'एक संत के आगे ले जाते हैं' tells a Hindi listener the dancers were taken to a living holy man. The record is a shrine with a carved St Vitus, and people believed this saint's curse caused the dancing. Say shrine or church (or name Saint Vitus) and, if it fits, that people believed it was his curse; this also explains why they go there",
+   "weight": "serious"
+  },
+  {
+   "id": "HI-S2",
+   "at": "line 15",
+   "what": "The sentence breaks when spoken: 'शहर ... लगा देता है, और ... ले जाते हैं' changes from singular to plural and never says who takes them. It is also the longest line, with ban, shoes and saint in one breath. Rewrite or split it",
+   "weight": "serious"
+  },
+  {
+   "id": "HI-S2",
+   "at": "line 4",
+   "what": "'पति हाथ जोड़ता है, पर उसके पैर' first sounds like the husband's own feet. Say whose husband and whose feet",
+   "weight": "small"
+  },
+  {
+   "id": "S1",
+   "at": "line 11",
+   "what": "'ढोल सुनकर देखने वाले भी नाचने लगते हैं' gives the drum as the cause. PDR says onlookers were drawn in by fear of the saint; sources only support that the music and stage made it worse. 'अब देखने वाले भी नाचने लगते हैं' would be safe",
+   "weight": "small"
+  },
+  {
+   "at": "line 2",
+   "what": "No source says this first woman was crying; begging and pain are recorded for the dancers in general. Acceptable as staging, but line 3 follows at once with 'सच में हुआ था'",
+   "weight": "small"
+  },
+  {
+   "at": "line 5",
+   "what": "'पर नाच नहीं रुकता' for days: PDR says she collapsed at night and began again next morning on swollen feet. Slightly overstated, and the true version is creepier",
+   "weight": "small"
+  },
+  {
+   "at": "line 10",
+   "what": "'थक जाएँगे, तो रुक जाएँगे' has no subject; for a moment it is unclear who will tire",
+   "weight": "small"
+  },
+  {
+   "at": "lines 13-14",
+   "what": "The twist is softer than it could be: line 1 already showed dancing without music, so a sharp viewer expects that stopping the drum will not help. The picture and the silence must carry it",
+   "weight": "small"
+  }
+ ],
+ "summary": "The story is clear, creepy, well sourced overall and loops well, but line 15 must be rewritten before the voice is recorded: it wrongly sends the dancers to a living holy man and its grammar breaks when spoken. The other faults are small wording points; judged from the text, with length estimated from syllables because no voice exists yet."
+}
