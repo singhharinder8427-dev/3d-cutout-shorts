@@ -7,3 +7,18 @@ Line 1 (small): the storyboard opens with the one-way tracks in the first second
 2. B2: the lens now follows you out; you stop, throw out your arms and kneel in front of it (row "you, stopping", "you, kneeling", 1.0-7.2 s, no gap).
 3. B10: 0 problems. The brim of his hat may touch the right edge, his head is whole.
 4. HI-T2: listed in `approved.md`. 5. Policeman 1: walk written, 45.3-46.5. 6. The prints stand in the left third at 59.2-61 (tested at 7 m; from 5 m to the forest they are in the picture). 7. The maid: suitcase beside the sixth pair.
+
+## Build: what differs from the storyboard, and why (P24)
+- The six small points of the plan gate, round 2: board moved to (-2.25, 1.75) and enlarged, clear of the woman; you and the neighbours stand further right so the prints stay free on the left; policeman 1 has a place at the gap (1.12, -3.6), a test row and two steps away to the side (47.4-48.3); the glove holds the lower edge of the hole, at x 0.34; the maid's shoes and suitcase are not there before the evening (28.5, put down while the lens is indoors); the figure leaves the picture on the left as the lens turns past him.
+- The house door is hinged on the other side, so that the open leaf does not hide the key wall.
+- You take one step back into the house to close the door on the neighbours (31.9-32.3); that is the only step backwards in the film.
+- After the night the stair hole is closed by its trapdoor (the policemen stand on it).
+- The figure wears no face at any time; two points of light, 55.2-56.05.
+- The old sheets of hay: the hollows lie side by side, as in the reports.
+
+## Looks from the machine that stay, and why
+- 2.80, 17.80, 19.50, 33.00, 38.90, 39.17, 40.20 "flips front to back": a card turning round, animated over several frames.
+- 7.30, 8.87, 17.97, 33.23, 39.23, 68.30 "jumps": first or last step of a quick walk close to the lens; strips of six frames were looked at.
+- 40.43 cap: his hand is on it; the drawn cap becomes the cap in his hand in the same place.
+- 18.40, 18.87 lantern: swings in his hand on each stair. 63.60 pencil: he strikes a sheet out.
+- 55.90-55.97 "you": out of sight behind the figure, who fills that part of the picture; from there you are at the fence.
