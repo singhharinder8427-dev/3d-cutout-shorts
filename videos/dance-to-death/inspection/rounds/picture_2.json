@@ -1,0 +1,201 @@
+{
+ "gate": "picture",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-31 05:26 UTC",
+ "subject": "scene.js",
+ "subject_sha": "84738481e903df17434d8eafa85b042dce0be4f7e805399282d353596b37c7f2",
+ "sources": "46d35daf1ba2b079bc87f131434930e7aed345a4359301921ce0141849fc6c64",
+ "items": {
+  "P1": [
+   "pass",
+   "Report of 04:36 matches the present scene: 17 beats and all 7 camera lines pass. The faults below are ones the numbers do not catch."
+  ],
+  "P2": [
+   "pass",
+   "Judged from numbers and picture rows, not motion: tremble 0.47 deg (max 1.25), 2.3 stop-and-go per 10 s, hardest jolt 59.4 s far under the limit; rows 1.9-2.3, 21.3-21.9, 59.0-59.6, 66.8-68.2 glide one way."
+  ],
+  "P3": [
+   "pass",
+   "21.40, 21.5, 21.6, 21.7, 21.8, 21.9: the swing is sharp now; praying monk, smith and the women have clear faces."
+  ],
+  "P4": [
+   "pass",
+   "Both join sheets, 16 joins from 3.44 to 67.86: no person, prop or light differs between the two frames. The shoe at 60.20 goes from the priest's hand to her foot in the same place."
+  ],
+  "P5": [
+   "pass",
+   "Dusk to night 17-18.4, grey 19.6, sunset 44.2-46.3, dawn 57.2-58.2, gold 63-64.4, dusk 66.8: colour glides in every row I drew."
+  ],
+  "P6": [
+   "pass",
+   "Husband 13.5-13.9 and you 68.1-69.8: one foot planted, the other lifted, size and place change evenly. Dancers' feet leave and meet the stones at 22.2-27.2."
+  ],
+  "P7": [
+   "pass",
+   "Nobody walks away from the lens. Husband comes in 13.5, you come towards us 68.1-69.8. Her back is drawn when she whirls (2.10, 5.55)."
+  ],
+  "P8": [
+   "na",
+   "no animals in this film's pictures"
+  ],
+  "P9": [
+   "pass",
+   "Black line arms and hands joined at the shoulder: 6.95, 23.6 (hands on her knee), 40.13 (coins), 49.4, 56.6, 58.3 (both guards on the shafts)."
+  ],
+  "P10": [
+   "pass",
+   "Coins 40.13-40.4 go from his hand to your palm; sticks fall from your hands 56.43-56.97; shoes set down by the widow's hand 49.4; halberds held 57.8-58.4."
+  ],
+  "P11": [
+   "pass",
+   "18.33-21.1: husband sits on the step, knees bent, feet apart, each under its own knee; no X. She sits with both feet clear. How he gets there (18.0-18.33) is a new small fault."
+  ],
+  "P12": [
+   "fail",
+   "2.00, 3.13, 4.50, 5.40, 10.23: still a thin strip at the edge of the whirl, now about 2 frames (1.99-2.00, wide again at 2.04) and once more at 2.27. Reads as a spin with a drawn back."
+  ],
+  "P13": [
+   "fail",
+   "24.50-24.52: the old man's hand still crosses his left eye, beside the head from 24.55. 45.9-48.0 is repaired: baker's wife, smith, old man and girl all cry or scream."
+  ],
+  "P14": [
+   "pass",
+   "Soft shade under the feet at 14.6, 36.7, 51.7, 58.3; none black, sides agree within each shot."
+  ],
+  "P15": [
+   "pass",
+   "Tap 0.30 up, 0.48 drops, 0.88 last drops; sticks 56.43 leave, 56.58 falling, 56.97 at rest; dust at feet 26.3-29.7 thins."
+  ],
+  "P16": [
+   "pass",
+   "Closest: doctor 36.42-36.7 passes at the right edge, gate post 59.07-59.27 takes a fifth of the picture, passage wall 67.13-67.38. None is entered."
+  ],
+  "P17": [
+   "pass",
+   "1518 whole and at rest 8.0-9.0. The clerk's page is inside its edges 11.8-12.9. No other writing."
+  ],
+  "P18": [
+   "pass",
+   "Crowd, stage and houses behind the talkers support the story at 34-41; no empty coat or bag like a body. The early row of shoes is under P20."
+  ],
+  "P19": [
+   "pass",
+   "Fastest turn 240 deg/s at 59.0 (max 345); no push under 0.3 s in the rows 21.3-21.9 and 59.0-59.6."
+  ],
+  "P20": [
+   "pass",
+   "34.0, 37.3, 37.7 and 43.7-48.0: no empty shoes anywhere; they are first seen at 48.5 on 'aur kai', just before the deaths at 49.5."
+  ],
+  "P21": [
+   "fail",
+   "67.15-67.40: still only bare grey wall and stones; first lit window at 67.45. Nobody on screen 66.8-68.05. The maker kept it on purpose as the dark join."
+  ],
+  "P22": [
+   "pass",
+   "Carved lintel, bull's-eye glass, jettied beams, washing, shop signs, straw between the stones, spire: 8.6, 9.8, 22.2, 37.7. The passage 67.1-67.5 is the one bare place."
+  ],
+  "P23": [
+   "pass",
+   "34.75-36.25 every 0.1 s: the younger doctor keeps one pair of open eyes, only his mouth opens and closes; the old doctor's mouth stays still."
+  ],
+  "P24": [
+   "fail",
+   "Better, not complete. Red shoe in the priest's hand is seen at 59.9-60.05, but goes on her foot behind the caption at 60.15-60.3. Clerk holds the quill, but it points up across his mouth, not at the page. The doctor's hand rises only to his ear at 35.98-36.07 and is out of the picture by 36.1."
+  ],
+  "P25": [
+   "pass",
+   "Last word ends 72.6; the shoe goes on tapping 0.6 s; 73.17 and 0.00 match in shoe, stocking, stones and windows."
+  ],
+  "P26": [
+   "pass",
+   "Gold crosses on a red stole at 60.07, no red cross on white, no logo; guards' plates are plain at 58.0."
+  ],
+  "HI-P1": [
+   "pass",
+   "Read as Strasbourg 1518: linen cap, wimple, hood, halved doublet, hose, black gowns, iron hats: 6.9, 33.1, 34.6, 58.0. Nothing modern."
+  ],
+  "HI-P2": [
+   "pass",
+   "18.4-19.1 and 50.8-57.0: dark blue, lit windows, torches, faces readable. 18.4 is the darkest and both faces still read."
+  ],
+  "HI-P3": [
+   "pass",
+   "20.6 dread, 21.2 shriek with drained face and hair on end; 55.3 clenched teeth, 55.7 dread, 56.6 shriek; 71.0-71.5 horror."
+  ],
+  "HI-P4": [
+   "pass",
+   "White captions throughout as the storyboard says; no colour plan was approved. Red is on caps and shoes, there is no ghost."
+  ],
+  "HI-P5": [
+   "pass",
+   "Read as details of 1518: strips round her burst shoe 19.6, rosary 33.1, urine glass 34.6, saint in his cauldron 32.7, basket of red shoes 59.6."
+  ],
+  "HI-P6": [
+   "pass",
+   "All seven measured lines are inside the limits in the report of 04:36; tightest is turn speed, 240 of 345 at 59.0."
+  ],
+  "HI-P7": [
+   "pass",
+   "6.0-7.1 without words: a woman dances with arms high while she weeps loudly. 55.3-56.6: you have stopped drumming and they still dance and cry behind you. Both read at once."
+  ],
+  "HI-P8": [
+   "pass",
+   "Compared with the cast files of nine earlier Hindi films, all Indian people in kurta, dhoti, saree: no shared face, hair or clothes. No boards were saved, so this is by cast list. Period clothes in every scene."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P12",
+   "at": 2.0,
+   "what": "Frau Troffea is still a thin strip for about 2 frames at each edge of a whirl (2.0, 2.27, 3.13, 4.5, 5.4, 10.23). Shorter than before.",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 24.5,
+   "what": "Old man's hand still passes over his left eye for about 2 frames on its way to the side of his head.",
+   "weight": "small"
+  },
+  {
+   "id": "P21",
+   "at": 67.15,
+   "what": "About 0.3 s of bare grey passage wall, unchanged.",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 60.15,
+   "what": "The moment the red shoe goes on is behind the caption.",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 11.7,
+   "what": "The clerk's quill lies across his mouth and cheek until 12.9 and never touches the page; it looks like a stick in front of his face, not like writing.",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 36.05,
+   "what": "The doctor's arm on 'nachao' is a small lift to the ear, cut off by the edge at 36.1.",
+   "weight": "small"
+  },
+  {
+   "at": 18.3,
+   "what": "New from the repair: as the husband sits down (18.22-18.30) both shins fold sideways to one side with the shoes together, then between 18.30 and 18.33 the legs snap in ONE frame to the seated pose with feet apart. Before that, 18.05-18.17, his shins cross as he arrives. About 0.3 s at the front left while the eye is on her falling. Let the feet part before he goes down.",
+   "weight": "small"
+  },
+  {
+   "at": 59.97,
+   "what": "Priest's other arm is a line across his stole with no hand to be seen until 60.4 (hand is inside the body). Same for one arm of the old man at 24.33-24.47.",
+   "weight": "small"
+  },
+  {
+   "at": 65.07,
+   "what": "Baker's wife's happy tears are gone between 65.03 and 65.07 and her smile becomes a plain worried face, close and in the middle.",
+   "weight": "small"
+  }
+ ],
+ "summary": "All three serious faults are gone: the husband on the step, the boy and husband in the yard (61.6-66.0) stand and sit with uncrossed legs, and the doctor's eyes no longer flicker. Also gone: kerchief dots, the guard's grin, the cone-shaped broom, feet without legs at 18.2, early shoes, blur at 21.4. What is left is small; the one worth repairing before the render is the husband's leg snap at 18.30. Judged from the new check sheets and about 160 stills, not a moving film; sound was not judged at this gate."
+}

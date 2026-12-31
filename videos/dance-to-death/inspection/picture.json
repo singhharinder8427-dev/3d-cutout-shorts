@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 1,
- "passed": false,
- "time": "2026-12-31 04:46 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-31 05:26 UTC",
  "subject": "scene.js",
- "subject_sha": "985928949e816832b8408d47f136c283f32deb77745b70b9ec88fd6ad5d689e6",
- "sources": "bc83661b929c9a13d0f027749961449e62478e901f7fb36acdf6d16abdea7758",
+ "subject_sha": "84738481e903df17434d8eafa85b042dce0be4f7e805399282d353596b37c7f2",
+ "sources": "46d35daf1ba2b079bc87f131434930e7aed345a4359301921ce0141849fc6c64",
  "items": {
   "P1": [
    "pass",
@@ -16,8 +16,8 @@
    "Judged from numbers and picture rows, not motion: tremble 0.47 deg (max 1.25), 2.3 stop-and-go per 10 s, hardest jolt 59.4 s far under the limit; rows 1.9-2.3, 21.3-21.9, 59.0-59.6, 66.8-68.2 glide one way."
   ],
   "P3": [
-   "fail",
-   "21.40-21.87: the whole picture is out of focus during the swing from the doorstep; the smith fills the middle at 21.6-21.8 with a blurred face. Sharp again at 21.94. Main faces elsewhere are sharp (6.2-7.1, 22.2-23.6, 55.3)."
+   "pass",
+   "21.40, 21.5, 21.6, 21.7, 21.8, 21.9: the swing is sharp now; praying monk, smith and the women have clear faces."
   ],
   "P4": [
    "pass",
@@ -48,16 +48,16 @@
    "Coins 40.13-40.4 go from his hand to your palm; sticks fall from your hands 56.43-56.97; shoes set down by the widow's hand 49.4; halberds held 57.8-58.4."
   ],
   "P11": [
-   "fail",
-   "18.37-21.2: they do sit on the step with bent knees, but the husband's shins cross in an X right at the front of the picture, both feet on the wrong side."
+   "pass",
+   "18.33-21.1: husband sits on the step, knees bent, feet apart, each under its own knee; no X. She sits with both feet clear. How he gets there (18.0-18.33) is a new small fault."
   ],
   "P12": [
    "fail",
-   "2.00, 3.13, 4.50, 5.40, 10.23: in each whirl she is a paper-thin strip for about 3 frames, twice per turn (1.94-2.04 and 2.20-2.30), face squeezed to a quarter. The fall at 18.2-18.4 itself is fine."
+   "2.00, 3.13, 4.50, 5.40, 10.23: still a thin strip at the edge of the whirl, now about 2 frames (1.99-2.00, wide again at 2.04) and once more at 2.27. Reads as a spin with a drawn back."
   ],
   "P13": [
    "fail",
-   "24.45-24.55: the old man's own hand lies across his eyes as his laugh turns to fear. 45.9-47.7: baker's wife, old man and girl at the front of the stage look bored, not terrified, on 'four hundred'. Key faces 7.1, 21.2, 55.3, 71.3 are whole and clear."
+   "24.50-24.52: the old man's hand still crosses his left eye, beside the head from 24.55. 45.9-48.0 is repaired: baker's wife, smith, old man and girl all cry or scream."
   ],
   "P14": [
    "pass",
@@ -84,24 +84,24 @@
    "Fastest turn 240 deg/s at 59.0 (max 345); no push under 0.3 s in the rows 21.3-21.9 and 59.0-59.6."
   ],
   "P20": [
-   "fail",
-   "34.0 (left edge) and 37.3-37.9 (bottom left): the row of dead people's empty shoes already lies in the square, about 11 s before the deaths are told; at 37.7 one shoe looks like a stray pot."
+   "pass",
+   "34.0, 37.3, 37.7 and 43.7-48.0: no empty shoes anywhere; they are first seen at 48.5 on 'aur kai', just before the deaths at 49.5."
   ],
   "P21": [
    "fail",
-   "67.05-67.45: only bare grey wall and stones fill the picture, no person or thing; from 66.8 to 68.05 nobody is on screen."
+   "67.15-67.40: still only bare grey wall and stones; first lit window at 67.45. Nobody on screen 66.8-68.05. The maker kept it on purpose as the dark join."
   ],
   "P22": [
    "pass",
    "Carved lintel, bull's-eye glass, jettied beams, washing, shop signs, straw between the stones, spire: 8.6, 9.8, 22.2, 37.7. The passage 67.1-67.5 is the one bare place."
   ],
   "P23": [
-   "fail",
-   "34.75-36.15: with each syllable the younger doctor's whole face changes, not only his mouth: half-shut eyes, wide eyes, half-shut (35.25 wide, 35.35 half, 35.45 wide, 35.55 half, 35.65 wide). His eyes flicker about six times in 1.3 s."
+   "pass",
+   "34.75-36.25 every 0.1 s: the younger doctor keeps one pair of open eyes, only his mouth opens and closes; the old doctor's mouth stays still."
   ],
   "P24": [
    "fail",
-   "Mostly there. Missing or lost: the clerk does not write (11.8-12.9, no hand on the quill); the doctor's arm thrown out on 'nachao' is out of the picture by 36.25; the red shoe being put on (59.75-60.15) is tiny and behind the caption."
+   "Better, not complete. Red shoe in the priest's hand is seen at 59.9-60.05, but goes on her foot behind the caption at 60.15-60.3. Clerk holds the quill, but it points up across his mouth, not at the page. The doctor's hand rises only to his ear at 35.98-36.07 and is out of the picture by 36.1."
   ],
   "P25": [
    "pass",
@@ -146,96 +146,56 @@
  },
  "faults": [
   {
-   "id": "P11",
-   "at": 18.37,
-   "what": "Husband sits with his shins crossed in an X at the front of the picture until 21.2; feet are on the wrong sides. The user has named crossed legs before.",
-   "weight": "serious"
-  },
-  {
-   "id": "P23",
-   "at": 34.75,
-   "what": "Younger doctor's eyes jump between half-shut and wide with every syllable until 36.15, so his face flickers while everyone looks at him. Keep one pair of eyes and change only the mouth.",
-   "weight": "serious"
-  },
-  {
-   "id": "P3",
-   "at": 21.4,
-   "what": "Whole picture out of focus for about 0.45 s in the swing to the crowd; smith's blurred face in the middle.",
-   "weight": "small"
-  },
-  {
    "id": "P12",
-   "at": 1.97,
-   "what": "She turns paper-thin for about 3 frames twice in every whirl (2.0, 3.1, 4.5, 5.4, 10.2). Quick and with a drawn back, so it reads as a spin; the one at 2.0 is the most exposed.",
+   "at": 2.0,
+   "what": "Frau Troffea is still a thin strip for about 2 frames at each edge of a whirl (2.0, 2.27, 3.13, 4.5, 5.4, 10.23). Shorter than before.",
    "weight": "small"
   },
   {
    "id": "P13",
    "at": 24.5,
-   "what": "Old man's hand covers his eyes for a moment just as his laugh dies.",
-   "weight": "small"
-  },
-  {
-   "id": "P13",
-   "at": 45.9,
-   "what": "Three named dancers at the front of the stage look bored or cross until 47.7 while the line says four hundred were dancing; the crowd behind them is terrified.",
-   "weight": "small"
-  },
-  {
-   "id": "P20",
-   "at": 37.3,
-   "what": "The empty shoes of the dead are already in the square (34.0 left edge, 37.3-37.9 bottom left); show them only from the sunset on.",
+   "what": "Old man's hand still passes over his left eye for about 2 frames on its way to the side of his head.",
    "weight": "small"
   },
   {
    "id": "P21",
-   "at": 67.05,
-   "what": "0.4 s of bare grey passage wall with nothing on it. A lantern, a niche or a sign would do.",
+   "at": 67.15,
+   "what": "About 0.3 s of bare grey passage wall, unchanged.",
    "weight": "small"
   },
   {
    "id": "P24",
-   "at": 59.75,
-   "what": "The red shoe going on her foot is small, low and behind the caption; the storyboard has the lens go down to it.",
+   "at": 60.15,
+   "what": "The moment the red shoe goes on is behind the caption.",
    "weight": "small"
   },
   {
    "id": "P24",
-   "at": 11.8,
-   "what": "The clerk only stares; no hand holds the quill and he does not write on 'sach'.",
+   "at": 11.7,
+   "what": "The clerk's quill lies across his mouth and cheek until 12.9 and never touches the page; it looks like a stick in front of his face, not like writing.",
    "weight": "small"
   },
   {
    "id": "P24",
    "at": 36.05,
-   "what": "The doctor's arm thrown out on 'nachao' cannot be seen: he is leaving the picture.",
+   "what": "The doctor's arm on 'nachao' is a small lift to the ear, cut off by the edge at 36.1.",
    "weight": "small"
   },
   {
-   "at": 59.6,
-   "what": "The boy stands with his bare legs crossed in an X until 65.6, about 6 s, near the front and alone in the foreground at 61.6-62.6. Husband behind him has the same crossed shins 61.6-66.2. Likely one cause with 18.37: left and right foot swapped against the hips.",
-   "weight": "serious"
-  },
-  {
-   "at": 43.8,
-   "what": "White dots of the washerwoman's kerchief float outside its edge, like sparks over her head, until 45.2; the same on kerchiefs in the crowd at 47.3.",
+   "at": 18.3,
+   "what": "New from the repair: as the husband sits down (18.22-18.30) both shins fold sideways to one side with the shoes together, then between 18.30 and 18.33 the legs snap in ONE frame to the seated pose with feet apart. Before that, 18.05-18.17, his shins cross as he arrives. About 0.3 s at the front left while the eye is on her falling. Let the feet part before he goes down.",
    "weight": "small"
   },
   {
-   "at": 57.8,
-   "what": "The red-bearded guard's upturned moustache reads as a cheerful grin while people scream round him, until 58.4.",
+   "at": 59.97,
+   "what": "Priest's other arm is a line across his stole with no hand to be seen until 60.4 (hand is inside the body). Same for one arm of the old man at 24.33-24.47.",
    "weight": "small"
   },
   {
-   "at": 18.13,
-   "what": "As she sinks, her feet lie apart from the skirt with no legs between, about 0.2 s, partly behind the caption.",
-   "weight": "small"
-  },
-  {
-   "at": 17.4,
-   "what": "A plain yellow cone (the broom) beside the doorstep looks like a traffic cone, clearest at 19.6-21.4.",
+   "at": 65.07,
+   "what": "Baker's wife's happy tears are gone between 65.03 and 65.07 and her smile becomes a plain worried face, close and in the middle.",
    "weight": "small"
   }
  ],
- "summary": "The story's key pictures work without words, but legs cross in an X on the husband and the boy for several seconds, and the speaking doctor's eyes flicker on every syllable; those go back, the rest is small. Judged from the check sheets and about 300 stills, not a moving film; sound was not judged at this gate."
+ "summary": "All three serious faults are gone: the husband on the step, the boy and husband in the yard (61.6-66.0) stand and sit with uncrossed legs, and the doctor's eyes no longer flicker. Also gone: kerchief dots, the guard's grin, the cone-shaped broom, feet without legs at 18.2, early shoes, blur at 21.4. What is left is small; the one worth repairing before the render is the husband's leg snap at 18.30. Judged from the new check sheets and about 160 stills, not a moving film; sound was not judged at this gate."
 }

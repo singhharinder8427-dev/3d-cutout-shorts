@@ -22,3 +22,7 @@
 - The young doctor: one pair of eyes (new face tellS), only the mouth moves.
 - Small ones repaired: the whirl is quick through its edge-on moments; the clerk's hand with the quill is in front, beside the page, and moves; the broom is a bundle of twigs; her feet and her body reach the step together; the swing at 21.4 is sharp; the old man's hand beside his head; the empty shoes come only while the lens looks away after 43.8; the doctor's raised hand is in the picture; kerchief dots stay on the cloth; the dancers cry on "चार सौ लोग"; the red-bearded guard's mouth turns down; the lens is nearer and lower for the red shoe, which is held above the caption.
 - Kept: 0.4 s of bare passage wall at 67.05-67.45. It is the dark join between the yard and the lane.
+## Picture, round 2 (passed), small ones repaired before the render
+- 18.30: the husband turns towards the lens while he sits; his feet slide apart and the legs do not snap (the hips turn in 0.4 s).
+- 11.8: the quill lies at the page's edge, below the clerk's mouth. 24.5: the hand passes beside the mouth, not the eye. 36.05: the doctor's hand goes up higher. 65.07: the baker's wife keeps her smile until 65.6.
+- Left: the red shoe goes on close to the caption (60.15), one or two thin pictures in each whirl, 0.3 s of passage wall, two hands hidden for a moment (60.2, 24.4).
