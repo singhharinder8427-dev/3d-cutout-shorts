@@ -77,7 +77,7 @@ function build(shot) {
     on(nws, T > 20.8 && T < 26.72); if (nws.visible) { const u = sm(EV.pick + 0.02, EV.pick + 0.42, T); nws.position.copy(all.you.ctx && T > EV.pick ? paperAt(T, { ...all.you.ctx, local: all.you.ctx.local }) : V(...PAPER0)); nws.userData.set(sm(EV.open - 0.02, EV.open + 0.3, T)); const c = w.camera.position, ry = Math.atan2(c.x - nws.position.x, c.z - nws.position.z); nws.rotation.set(lerp(-1.25, -0.16, u), ry, lerp(0.5, 0, u), 'YXZ'); }
     on(rk, all.pol2.card.group.visible); if (rk.visible) { const a = rakeAt(T, all.pol2.ctx), u = sm(EV.rake, EV.rake + 0.75, T), tip = V(lerp(-0.45, 1.16, u), LOFT + 0.62 - 0.05 * Math.sin(Math.PI * u) + 0.12 * sm(44.0, 44.3, T), -4.5); rk.position.copy(a); rk.quaternion.setFromUnitVectors(V(0, -1, 0), tip.clone().sub(a).normalize()); rk.scale.set(1, tip.distanceTo(a) / 1.15, 1); rk.children.forEach((o) => { o.userData.flies = 'in both his hands'; }); }
     on(pcl, all.pol1.card.group.visible && !inL); if (pcl.visible) { pcl.position.copy(at('pol1', 1)); pcl.rotation.set(0, 0, 0.9 - 1.6 * sm(EV.give + 0.1, EV.give + 0.5, T)); }
-    on(cp, all.young.card.group.visible && T >= 40.42); if (cp.visible) { cp.position.copy(at('young', 1)).add(V(-0.02, lerp(-0.07, -0.03, sm(40.45, 40.9, T)), 0.05)); }
+    on(cp, all.young.card.group.visible && T >= 40.42); if (cp.visible) { cp.position.copy(at('young', 1)).add(V(lerp(-0.02, 0.02, sm(40.5, 40.68, T)), lerp(-0.07, 0.085, sm(40.5, 40.68, T)), lerp(0.05, -0.135, sm(40.5, 40.68, T)))); }
     for (const o of bits) o.userData.step(T, w);
   });
   rooms(w); checks(w, shot, all, { nws, lY, wd, cp }); return w;

@@ -12,9 +12,9 @@ const goYou = walker([[-1.2, -0.5, [0.3, -3.95], [-0.22, -2.2], 1], [-0.5, 0.22,
 export const climb = (T) => (T > 17 && T < 21.3 ? clamp01((T - 17.72) / 1.2) : 0);
 export const GO = {
   you: (T) => { const g = goYou(loopT(T)), u = climb(T); if (u <= 0) return g; const n = 8, k = Math.min(n - 1, Math.floor(u * n)), s = u * n - k, st = (i) => [1.7, 0.25 + 0.2555 * (i - 1) + 0.022, -5.2 - 0.2 * (i - 1)], a = Math.max(0, k), hi = (j) => (j <= 0 ? [1.7, 0, -4.98] : st(j)); const up = u >= 1 ? 1 : sm(0, 0.9, s), F0 = hi(a), F1 = hi(a + 1), b0 = hi(a - 1 < 0 ? 0 : a - 1), mv = [lerp(b0[0], F1[0], up), lerp(b0[1], F1[1], up) + 0.05 * Math.sin(Math.PI * up), lerp(b0[2], F1[2], up)], feet = [mv, F0].map((f, i) => [f[0] + ((k + i) % 2 ? 0.07 : -0.07), f[1], f[2]]); return { x: 1.7, z: lerp(F0[2], F1[2], up) + 0.05, feet: k % 2 ? [feet[0], feet[1]] : [feet[1], feet[0]], dir: [0, -1], run: false, bob: lerp(F0[1], F1[1], up), stairs: true }; },
-  tall: walker([[33.05, 34.95, P.tall, [-4.3, -0.7]], { at: 37.2, to: [-3.6, -0.5] }, [37.45, 39.0, [-3.6, -0.5], [-0.12, -1.95], 1], [39.4, 40.1, [-0.12, -1.95], [0.02, -3.5]], { at: 46, to: P.tallT }], P.tall),
+  tall: walker([[33.05, 34.95, P.tall, [-4.3, -0.7]], { at: 37.2, to: [-3.6, -0.5] }, [37.7, 39.15, [-3.6, -0.5], [-0.12, -1.95], 1], [39.4, 40.1, [-0.12, -1.95], [0.02, -3.5]], { at: 46, to: P.tallT }], P.tall),
   woman: walker([[33.0, 34.8, P.woman, [-2.6, -0.75]], { at: 37.2, to: [-4.6, 0.0] }, [37.6, 39.45, [-4.6, 0.0], [-0.74, -1.25], 1], { at: 46, to: P.womanT }], P.woman),
-  young: walker([{ at: 37.2, to: [-4.1, -0.9] }, [37.35, 39.15, [-4.1, -0.9], [0.52, -1.72], 1], [39.6, 40.1, [0.52, -1.72], [-0.06, -2.45]]], [-4.1, -0.9]),
+  young: walker([{ at: 37.2, to: [-4.1, -0.9] }, [37.3, 38.75, [-4.1, -0.9], [0.52, -1.72], 1], [39.6, 40.1, [0.52, -1.72], [-0.06, -2.45]]], [-4.1, -0.9]),
   pol1: walker([[45.3, 46.3, P.pol1, P.pol1G], [47.4, 48.3, P.pol1G, [2.2, -3.95]], { at: 55, to: P.board }], P.pol1),
 };
 export const kneel = (T) => { const t = loopT(T), a = sm(1.72, 2.3, t) * (1 - sm(6.95, 7.3, t)), b = sm(EV.down + 0.05, EV.down + 0.75, t) * (t < 55.94 ? 1 : 0); return T > 45 && T < 60 ? b : T < 15 ? a : 0; };

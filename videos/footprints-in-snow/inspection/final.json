@@ -1,0 +1,147 @@
+{
+ "gate": "final",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-31 06:52 UTC",
+ "subject": "out/footprints-in-snow.mp4",
+ "subject_sha": "4fbfd6d907ae6b3969685fcaa2c3be41827b861a200b205c0f93c3111364b96e",
+ "sources": "8af969d222be1baea24c94b9007835280fa0fcae93adf6d48f7bc2b63426c9ff",
+ "items": {
+  "F1": [
+   "pass",
+   "film_check on this exact file (sha 4fbfd6d9): 0 FAIL. Opened every sheet and all LOOKs: 8.9, 19.53 (card turning), 10.9, 21.33, 26.97, 42.07, 56.63, 61.6, 66.47 (fast lens past an edge), 36.77 (lamp goes out), soft frames 21.27, 56.0, 62.0 (turns). None is a pop."
+  ],
+  "F2": [
+   "pass",
+   "All 12 motion sheets plus frame strips at 16, 18, 21, 26, 32, 38, 40, 41, 45, 55, 61, 66 s: no flicker or colour jump found; tremble 0.19 px. Full-size faces at 5.9, 9.2, 28.0, 45.0, 55.5, 64.0 s and the signs at 24.6 and 57.3 s are clean. Legs through the stair treads are under 'also'."
+  ],
+  "F3": [
+   "pass",
+   "Compared caption with word start: 23.67 (aaspaas 23.64), 47.0 (khiski 46.84), 62.07 (sau 62.10), 65.33 (pata 65.33), 67.67 (darwaza 67.56), 68.67 (aur 68.69). Words are those of script.txt."
+  ],
+  "F4": [
+   "pass",
+   "By numbers only: three steps overhead -8.9, -9.5, -7.0 dB against the voice, dust falls with them at 15.0-15.9 s; the hit at 55.17 s is +1.2 dB over the voice; wind and heartbeat are separate recordings in cues.mjs. No passing machine in this film."
+  ],
+  "F5": [
+   "fail",
+   "Speech recognition, film against bare take, several windows: 'nahin' at 40.72 s is lost in the film every time (heard as 'ne', 'mein', 'de') and right in the bare take every time. 'loge' at 32.53 s becomes 'do' in the film. Lines 13 to 15 are understood when heard in pieces."
+  ],
+  "F6": [
+   "fail",
+   "40.72 s: hit, stab, gong and a heartbeat all start at 40.71-40.74 s, exactly on the word 'nahin' (40.72-40.78). 32.53 s: the slam starts on the first frame of 'loge'. Other hits checked sit in gaps: 55.17 s, 16.26 s."
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264, video 9.78 Mbit/s, 86.5 MB, 69.37 s."
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title, description, pinned comment, staged note, sources and sound credits (CC0)."
+  ],
+  "F9": [
+   "pass",
+   "Read approved.md: under 75 s (69.4), loops (69.33 to 0.00 matches), the breaths it lists are where it says; nothing in the film breaks a line."
+  ],
+  "HI-F1": [
+   "pass",
+   "All 67 used recordings are listed in sfx_sources.md with a page rule; three pages opened (333397, 104096, 336198) say CC0. Score runs 0 to end, heartbeat 56 to 146 a minute, gasps and breaths, a hit on each scare. 381 cues, about 220 of them heartbeats and footsteps, so far over 90-125."
+  ],
+  "HI-F2": [
+   "pass",
+   "Bed 52.5-55.1 s at -29.9 dB, then the hit 55.15-55.7 s at -9.3 dB in the gap of the voice: about 20 dB louder than the bed."
+  ],
+  "HI-F3": [
+   "fail",
+   "Voice 10.9 dB over the bed on the whole, inside the range, but not every word is recognised: 'nahin' at 40.72 s lies 2.9 dB under the effects in the speech band, 'loge' at 32.53 s 4.1 dB under."
+  ],
+  "HI-F5": [
+   "pass",
+   "Measured in every 5 s window: 8.5 to 14.9 dB under the voice, thinnest at 21-26 s (14.9). First scare window 10-15 s is 14.5 with the steps themselves at -9 dB. No window over 15."
+  ],
+  "HI-F4": [
+   "pass",
+   "One Hindi line, 'Would you have slept in that house?', the headphones line, hashtags; one extra English line names the real case."
+  ],
+  "P2": [
+   "pass",
+   "Motion sheets 0-69 s: steady travel, no bob; film tremble 0.19 px a frame, no trembling second."
+  ],
+  "P3": [
+   "pass",
+   "Soft frames only while the lens turns (21.27, 56.0, 62.0 s) with no face in them; faces at 6.3, 16.0, 31, 45, 59.9 s sharp; people not smeared at 33.2 s."
+  ],
+  "P4": [
+   "pass",
+   "All joins 4.97/5.00 to 64.97/65.00 s are the same picture. Lantern leaves the stool in his hand at 16.2-16.3 s; day turns to dusk at 26.6-27.0 s while the lens turns; cap change at 40.43 s happens under his hand."
+  ],
+  "P9": [
+   "fail",
+   "40.55-41.4 s: the young neighbour's hand is behind the cap, not in front of it; from about 40.85 s the arm is hidden too, so the cap hangs by his chest. Arms and hands elsewhere are whole: 1.9, 9.2, 24.6, 28.0, 59.9, 64.0 s."
+  ],
+  "P10": [
+   "pass",
+   "Padlock 8.9-9.7 s, lantern 16.2 s, newspaper 22.8-23.3 s, door edge 32.25-32.5 s, door pushed 39.1 s, tile 46.8 s, latch 67.6 s: a hand is on each as it moves."
+  ],
+  "P13": [
+   "pass",
+   "Farmer worried 6.3, scared 16.0, stern 30.6; woman shocked 40.5, tears 41; policemen shocked 45.0; policeman beaten 65.7. Even light, no half-grey side. At 21.4-21.7 and 41.2-41.4 s the caption crosses a face while the lens moves, see 'also'."
+  ],
+  "P16": [
+   "pass",
+   "Strips of 26.9-27.3, 28.9-29.3, 42.0-42.2, 61.7-62.2 s: through doors and hatch inside their frames, between the neighbours, nobody touched. At 62.0 s the door post is close and fills most of the picture for about 0.1 s."
+  ]
+ },
+ "faults": [
+  {
+   "id": "F5",
+   "at": 40.72,
+   "what": "The word 'nahin' in 'ab koi zinda NAHIN hai' is drowned; it turns the meaning of the most important sentence round. Recogniser loses it in the film in every window tried and hears it in the bare take every time. Move hit, stab, gong and that heartbeat to after 'hai' (41.06 s) or well before the word, or duck them hard until 41.06. Sound only, no new pictures",
+   "weight": "serious"
+  },
+  {
+   "id": "F6",
+   "at": 40.72,
+   "what": "Same cause: four effects start on the key word 'nahin' (EV.hat + 0.32 to 0.34 in cues.mjs)",
+   "weight": "serious"
+  },
+  {
+   "id": "HI-F3",
+   "at": 32.53,
+   "what": "The slam (32.53) and low hit (32.55) start on 'loge': the film is heard as 'laga do'. Let the slam land about 0.1 s later (word ends 32.65) or lower it; the door is shut in the picture at about 32.5, so a small delay or a softer start is enough. Repair in the same pass",
+   "weight": "small"
+  },
+  {
+   "id": "P9",
+   "at": 40.9,
+   "what": "The young neighbour's hand is hidden behind the cap he takes off, about 0.8 s; his fingers should lie on its front edge",
+   "weight": "small"
+  },
+  {
+   "at": 18.5,
+   "what": "18.0-19.0 s: as he climbs, his standing leg goes straight through a stair tread (cut by the board, continues under it) on nearly every step. Fast, seen from behind, face elsewhere, but it is the kind of thing rule H3 names. Repair if that part is rendered again",
+   "weight": "small"
+  },
+  {
+   "at": 21.6,
+   "what": "21.4-21.7 s and 41.2-41.4 s: the caption lies on the farmer's and then the woman's face while the lens passes",
+   "weight": "small"
+  },
+  {
+   "at": 38.7,
+   "what": "38.5-38.95 s: the young neighbour walks exactly in front of the tall one, two hats on one head for about 0.4 s",
+   "weight": "small"
+  },
+  {
+   "at": 35.4,
+   "what": "The shadow behind the curtain is a plain rounded slab without head or shoulders; it reads as a gravestone or a door more than a person",
+   "weight": "small"
+  },
+  {
+   "at": 10.0,
+   "what": "381 sound cues against the 90-125 of the check; about 220 are heartbeats and footsteps. I cannot hear whether it feels crowded",
+   "weight": "small"
+  }
+ ],
+ "summary": "The picture holds up: clear opening, the watcher above the kneeling man reads without words, joins and loop are clean, only small slips. Sent back for one sound fault: the hit at 40.72 s lies on 'nahin' in 'no one is alive', so the sentence loses its meaning; sound was judged by numbers and speech recognition only, not by ear."
+}

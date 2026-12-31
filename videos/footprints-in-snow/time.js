@@ -11,7 +11,7 @@ export const EV = {
   lamp: W(58) + 0.3,                              // you come into the picture with the lantern
   pick: W(82), open: W(84),                       // the newspaper is lifted, opened
   shrug: W(88), nail: W(101),                     // the postman: not mine; the empty nail
-  shut: W(122) + 0.1,                             // you shut the door on the neighbours
+  shut: W(122) + 0.2,                             // you shut the door on the neighbours
   dark: W(136) + 0.1,                             // the window goes dark
   four: 37.75, enter: W(145) + 0.15, hat: W(151), // four days later; the door gives; the cap comes off
   rake: W(160) - 0.05, gasp: W(166),              // the hay is drawn aside
