@@ -1,0 +1,140 @@
+{
+ "gate": "final",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-31 05:37 UTC",
+ "subject": "out/ghost-station.mp4",
+ "subject_sha": "62d0a3efbba7f59c328d639bc7693af41aa2f0f10a7704d3fd0a73aaa11cc3c1",
+ "sources": "373b92b9877c31810ddd9f73ca212a91040bb866bbd72cabc21bd7fbe3affe19",
+ "items": {
+  "F4": [
+   "pass",
+   "Carried from round 1, not judged again: the film's sound matches out/audio/mix.wav of 04:25, older than round 1 (correlation 0.9999). Round 1: By numbers: goods rumble starts 17.0, whistle 19.8, engine in picture 21.1. Bed rises from -26 dB at 16 s to -17.7 dB at 20-21 s, its loudest before the scare. Wind is its own track from 15.4 s."
+  ],
+  "F6": [
+   "pass",
+   "Carried from round 1, not judged again: the film's sound matches out/audio/mix.wav of 04:25, older than round 1 (correlation 0.9999). Round 1: Measured in the effects track: clap 59.83 (hands meet 59.80), register 61.44 (shut 61.37-61.43), glass about 36.8 (breaks 36.80). Door slam peaks 38.98, door is shut at 38.87: about 0.1 s late, small."
+  ],
+  "HI-F1": [
+   "pass",
+   "Carried from round 1, not judged again: the film's sound matches out/audio/mix.wav of 04:25, older than round 1 (correlation 0.9999). Round 1: sfx_sources.md lists every clip as CC0 with id and page pattern; sound_prep.py builds from those recordings. Score runs 0-71.7 s, heart to 33.68 and again from 36.3, gasps, hits. 161 cues, above 90-125, mostly footsteps. Pages not opened."
+  ],
+  "HI-F2": [
+   "pass",
+   "Carried from round 1, not judged again: the film's sound matches out/audio/mix.wav of 04:25, older than round 1 (correlation 0.9999). Round 1: 34.0-34.35 s lies at about -50 dB, then her question at 34.4; hit and scream from 35.95 lift the bed to -16 dB against -26 before."
+  ],
+  "HI-F3": [
+   "pass",
+   "Carried from round 1, not judged again: the film's sound matches out/audio/mix.wav of 04:25, older than round 1 (correlation 0.9999). Round 1: Voice against bed while speaking: 10.7 dB by my measure (film minus take); the mixer's own figure is 9.5. Every word recognised, her question at 34.4-35.9 too."
+  ],
+  "HI-F5": [
+   "pass",
+   "Carried from round 1, not judged again: the film's sound matches out/audio/mix.wav of 04:25, older than round 1 (correlation 0.9999). Round 1: Five-second blocks: bed 6.5 to 14.1 dB under the voice, never emptier. Single seconds over 15 dB: 8, 10, 51, 63, 64 s, never 3 s in a row. First scare 18-19 s has the bed at -24 to -21 dB. Door slam 38.98 in a bed of -19 to -20 dB."
+  ],
+  "F1": [
+   "pass",
+   "Film check run again on this file (sha 62d0a3ef): no FAIL. Of its LOOKs only 36.73, 38.73 and the 39.5 and 48.0 s tremble lie in re-rendered seconds: lamp falling, door swinging, him shaking at the door, still picture at 48 s. The others are in parts not rendered again and were judged earlier."
+  ],
+  "F2": [
+   "pass",
+   "42.0 s join opened frame by frame and at full size: no colour jump on the face. 39.9-40.13 s holds its colour too. No flicker seen in 0-6, 36-48 and 66-71.7 s."
+  ],
+  "F3": [
+   "pass",
+   "Read in the new parts against script.txt: 1.1 chuki hai, 38.2 kamre mein, 42.0 log kahte hain, 47.9 aurat dekhi thi, 66.2 andhere se pehle, 71.2 akele ho. Voice offset +0 ms by the film check."
+  ],
+  "F5": [
+   "pass",
+   "Carried from round 1, not judged again: the film's sound matches out/audio/mix.wav of 04:25, older than round 1 (correlation 0.9999). Round 1: large-v3-turbo on the film and on vo.wav, same cuts: every word of the script comes back in both, same few spellings off in both (deevi, vichari). In the film only: batri for patri 1.9 s, beet for beech 21.7 s, ki for ke 44.6 s. My own run with the small model was too weak to decide: it skipped lines in both files (in the film the breath line 30 s and the 2009 line 63 s)."
+  ],
+  "F7": [
+   "pass",
+   "ffprobe: 1080x1920, 30 fps, h264, 71.7 s, 75 MB."
+  ],
+  "F8": [
+   "pass",
+   "publish.md read: title with options, description, pinned comment, sound and font credits, four source links."
+  ],
+  "F9": [
+   "pass",
+   "approved.md read: length 71.7 s under 75, three kept breaths unchanged, no line cut. Nothing repaired touches them."
+  ],
+  "HI-F4": [
+   "pass",
+   "publish.md: one Hindi line, one English question, headphones line, hashtags, plus one line on the real station."
+  ],
+  "P2": [
+   "pass",
+   "0-6, 36-48 and 66-71.7 s looked at in rows: the camera moves evenly through 38-39 and across the 42.0 s join. Measured tremble 0.27 px."
+  ],
+  "P3": [
+   "pass",
+   "Face sharp at full size at 38.17, 38.75, 41.98 and 42.01 s, no smear."
+  ],
+  "P4": [
+   "fail",
+   "The serious jump is gone: 41.86-42.17 s frame by frame, same pale brown face, sweat and raised hair on both sides of the 42.0 join; joins at 6, 36, 48 and 66 s clean. Two small pops stay: signal lamp dark at 1.23 s and lit at 1.27 s in open view; sheet at 58.5 s unchanged."
+  ],
+  "P9": [
+   "pass",
+   "38.17 s both arms joined to the shoulders, 41.98 s hands at his ears. Small: 66.23-66.30 s the seller's far hand shows as a black dot on his shirt while its arm is behind him."
+  ],
+  "P10": [
+   "pass",
+   "38.57-38.67 s his hand is at the door as it starts to swing, then behind his head. 66.1-66.4 s the bicycle stands still until his hands reach the handlebar at about 66.5 s."
+  ],
+  "P13": [
+   "pass",
+   "38.10-38.27 s: cap, both ears and right side of the face whole, horror. 40 s breathless, 41-42 s sobbing, both clear of the caption."
+  ],
+  "P16": [
+   "pass",
+   "38.0-38.3 s frame by frame, 38.17 s at full size: he runs through the opening whole, right arm drawn over the frame, not cut. Door leaf swings behind him 38.67-38.9 s without cutting him. Lens touches nothing there."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P4",
+   "at": 1.27,
+   "weight": "small",
+   "what": "The signal lamp is still switched on in open view: pole and lamp place are clear of the coach at 1.23 s and dark, red at 1.27 s. The green frame is gone. answers.md says red from the first moment it is seen: it is one frame late (visible from T > 1.25 in station.js; 1.15 would do)."
+  },
+  {
+   "id": "P4",
+   "at": 58.5,
+   "weight": "small",
+   "what": "58.43-58.6 s: the sheet shrinks to a small mushroom in his hand; left as it was, not rendered again."
+  },
+  {
+   "at": 66.13,
+   "weight": "small",
+   "what": "The seller's legs now turn over about five frames instead of one, but cross for about three frames (66.10-66.17 s) and show a blue patch at the trouser hem."
+  },
+  {
+   "at": 66.27,
+   "weight": "small",
+   "what": "66.23-66.30 s: the seller's far hand is a black dot on his shirt, apart from its arm, for about three frames."
+  },
+  {
+   "at": 8.5,
+   "weight": "small",
+   "what": "Left from round 1: blue patch on the trouser knee at 8.67 and 11.0-11.3 s."
+  },
+  {
+   "at": 64.5,
+   "weight": "small",
+   "what": "Left from round 1: bicycle wheel runs through the ticket seller's leg, 62.6-66.3 s."
+  },
+  {
+   "at": 62.6,
+   "weight": "small",
+   "what": "Left from round 1: 1967 clerk and 2009 seller side by side for half a second, on purpose."
+  },
+  {
+   "at": 9.0,
+   "weight": "small",
+   "what": "Left from round 1: caption lies on the bright lantern."
+  }
+ ],
+ "summary": "Repair check of round 2: the face no longer jumps at 42.0 s and he runs through the door whole; what is left is small, including the signal lamp, which still pops on one frame late. Only the re-rendered parts (0-6, 36-48, 66-71.7 s) were looked at; sound answers are carried from round 1 because the film's sound still matches the same mix (correlation 0.9998), and nobody has listened to it."
+}

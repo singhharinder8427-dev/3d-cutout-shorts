@@ -34,9 +34,14 @@
    "2026-12-31 05:11 UTC",
    "sound",
    "film joined, checking it"
+  ],
+  [
+   "2026-12-31 05:37 UTC",
+   "done",
+   "71.7 s, 75 MB, final gate passed in round 3, 8 small points listed"
   ]
  ],
- "stage": "sound",
- "note": "film joined, checking it",
- "time": "2026-12-31 05:11 UTC"
+ "stage": "done",
+ "note": "71.7 s, 75 MB, final gate passed in round 3, 8 small points listed",
+ "time": "2026-12-31 05:37 UTC"
 }

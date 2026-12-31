@@ -1,11 +1,11 @@
 {
  "gate": "final",
- "round": 2,
- "passed": false,
- "time": "2026-12-31 05:27 UTC",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-31 05:37 UTC",
  "subject": "out/ghost-station.mp4",
- "subject_sha": "78e45da7df24e7d7fe352eef035b656bd16f3bbd7e7ba74bb30907fde4a0b583",
- "sources": "0d66206247f1dec9d039d463484c1ab87dac8a6394a073fa62df6295223ec230",
+ "subject_sha": "62d0a3efbba7f59c328d639bc7693af41aa2f0f10a7704d3fd0a73aaa11cc3c1",
+ "sources": "373b92b9877c31810ddd9f73ca212a91040bb866bbd72cabc21bd7fbe3affe19",
  "items": {
   "F4": [
    "pass",
@@ -33,15 +33,15 @@
   ],
   "F1": [
    "pass",
-   "Report belongs to this file (sha 78e45da7), no FAIL. LOOKs opened: wagons 23.8-28.1, train 53.1-55.2; 38.17 is the door edge, see P16. The check did not flag the colour jump at 42.0 s."
+   "Film check run again on this file (sha 62d0a3ef): no FAIL. Of its LOOKs only 36.73, 38.73 and the 39.5 and 48.0 s tremble lie in re-rendered seconds: lamp falling, door swinging, him shaking at the door, still picture at 48 s. The others are in parts not rendered again and were judged earlier."
   ],
   "F2": [
-   "fail",
-   "Colours that jump: 41.97 to 42.00 s his face goes from grey to orange-brown in one frame, see P4. No shaking or flicker in the rows at 0-1.5, 37.9-38.5, 39.7-40.3 and 69.8-71.7 s."
+   "pass",
+   "42.0 s join opened frame by frame and at full size: no colour jump on the face. 39.9-40.13 s holds its colour too. No flicker seen in 0-6, 36-48 and 66-71.7 s."
   ],
   "F3": [
    "pass",
-   "Repaired parts 0-6, 36-42, 66-71.7 s judged; other parts are the files round 1 saw. Captions there read right against script.txt: 0.4 train, 38.2 kamre mein, 40.1 ghanti, 66.2 andhere se pehle, 70.9 akele ho. Timing carried from round 1, voice offset +0 ms."
+   "Read in the new parts against script.txt: 1.1 chuki hai, 38.2 kamre mein, 42.0 log kahte hain, 47.9 aurat dekhi thi, 66.2 andhere se pehle, 71.2 akele ho. Voice offset +0 ms by the film check."
   ],
   "F5": [
    "pass",
@@ -49,7 +49,7 @@
   ],
   "F7": [
    "pass",
-   "ffprobe: 1080x1920, 30 fps, h264, 71.7 s, 8.2 Mbit/s video, 75 MB."
+   "ffprobe: 1080x1920, 30 fps, h264, 71.7 s, 75 MB."
   ],
   "F8": [
    "pass",
@@ -65,73 +65,55 @@
   ],
   "P2": [
    "pass",
-   "Repaired parts 0-6, 36-42, 66-71.7 s judged; other parts are the files round 1 saw. Camera moves evenly through 38-39, 41.5-42.7 and 69.8-71.7 s; measured tremble 0.27 px."
+   "0-6, 36-48 and 66-71.7 s looked at in rows: the camera moves evenly through 38-39 and across the 42.0 s join. Measured tremble 0.27 px."
   ],
   "P3": [
    "pass",
-   "Repaired parts 0-6, 36-42, 66-71.7 s judged; other parts are the files round 1 saw. Face sharp at 38.1-38.4 and 41.95-42.05 s at full size, no smear."
+   "Face sharp at full size at 38.17, 38.75, 41.98 and 42.01 s, no smear."
   ],
   "P4": [
    "fail",
-   "40.10 s is repaired, but the jump moved to the join at 42.00 s: grey face turns orange-brown, sweat and raised hair vanish in one frame, expression unchanged. Part 042.mp4 is from 05:06, before the repair. Sheet 58.43-58.6 s unchanged. Signal lamp pops on at 1.27 s."
+   "The serious jump is gone: 41.86-42.17 s frame by frame, same pale brown face, sweat and raised hair on both sides of the 42.0 join; joins at 6, 36, 48 and 66 s clean. Two small pops stay: signal lamp dark at 1.23 s and lit at 1.27 s in open view; sheet at 58.5 s unchanged."
   ],
   "P9": [
    "pass",
-   "Repaired parts 0-6, 36-42, 66-71.7 s judged; other parts are the files round 1 saw. 38.8-39.0 s both hands on the door, 41.9 s hands at his ears, joined. At 38.17 s the arm is cut by the door frame for one frame, see P16."
+   "38.17 s both arms joined to the shoulders, 41.98 s hands at his ears. Small: 66.23-66.30 s the seller's far hand shows as a black dot on his shirt while its arm is behind him."
   ],
   "P10": [
    "pass",
-   "Repaired parts 0-6, 36-42, 66-71.7 s judged; other parts are the files round 1 saw. Door 38.62-38.95 s closes with his hands behind his head and then seen on it; 66.7 s bicycle held; lamp falls from his hand 36.5 s."
+   "38.57-38.67 s his hand is at the door as it starts to swing, then behind his head. 66.1-66.4 s the bicycle stands still until his hands reach the handlebar at about 66.5 s."
   ],
   "P13": [
-   "fail",
-   "38.13-38.20 s: cap, right side of face and ear still cut by the door frame, about three frames, less than before. Otherwise faces clear: horror 38.0, breathless 39.7, sobbing 41-42 s."
+   "pass",
+   "38.10-38.27 s: cap, both ears and right side of the face whole, horror. 40 s breathless, 41-42 s sobbing, both clear of the caption."
   ],
   "P16": [
-   "fail",
-   "Better, not gone: 38.13-38.20 s his card still cuts through the door frame and leaf, at 38.17 s up to the eye, arm in two pieces. From 38.23 s he is whole. The lens itself touches nothing."
+   "pass",
+   "38.0-38.3 s frame by frame, 38.17 s at full size: he runs through the opening whole, right arm drawn over the frame, not cut. Door leaf swings behind him 38.67-38.9 s without cutting him. Lens touches nothing there."
   ]
  },
  "faults": [
   {
    "id": "P4",
-   "at": 42.0,
-   "weight": "serious",
-   "what": "New, made by the repair: 41.97 to 42.00 s his whole face jumps from drained grey to orange-brown, sweat and raised hair vanish in one frame while he sobs with the same expression, so nothing hides it; he stays in view about 0.3 s more. Only 36-42 s was rendered again; the 42-48 s part is still the old one. Render 42-48 s again and join; no scene change needed."
-  },
-  {
-   "id": "F2",
-   "at": 42.0,
-   "weight": "serious",
-   "what": "The same colour jump on the main face at the 42.0 s join."
-  },
-  {
-   "id": "P16",
-   "at": 38.17,
+   "at": 1.27,
    "weight": "small",
-   "what": "38.13-38.20 s: he still cuts through the door frame and leaf for about three frames; at 38.17 s the cut reaches his eye and the arm is in two pieces. answers.md says he runs past it whole: he does not. The frame, not the door, is in the way: let him run about 10 cm further left."
-  },
-  {
-   "id": "P13",
-   "at": 38.17,
-   "weight": "small",
-   "what": "Same moment: right side of face, ear and cap missing for about three frames."
+   "what": "The signal lamp is still switched on in open view: pole and lamp place are clear of the coach at 1.23 s and dark, red at 1.27 s. The green frame is gone. answers.md says red from the first moment it is seen: it is one frame late (visible from T > 1.25 in station.js; 1.15 would do)."
   },
   {
    "id": "P4",
    "at": 58.5,
    "weight": "small",
-   "what": "58.43-58.6 s: the sheet shrinks to a small mushroom in his hand; left as it was by the maker."
+   "what": "58.43-58.6 s: the sheet shrinks to a small mushroom in his hand; left as it was, not rendered again."
   },
   {
-   "at": 1.27,
+   "at": 66.13,
    "weight": "small",
-   "what": "New: the signal lamp is dark until 1.23 s, pops on green for one frame at 1.27 s and is red at 1.30 s, in open view. Start it red, or switch it on while the coach still hides it."
+   "what": "The seller's legs now turn over about five frames instead of one, but cross for about three frames (66.10-66.17 s) and show a blue patch at the trouser hem."
   },
   {
-   "at": 66.23,
+   "at": 66.27,
    "weight": "small",
-   "what": "66.20 to 66.23 s: the seller's feet and legs flip from seen-from-behind to side view in one frame as he starts to walk."
+   "what": "66.23-66.30 s: the seller's far hand is a black dot on his shirt, apart from its arm, for about three frames."
   },
   {
    "at": 8.5,
@@ -154,5 +136,5 @@
    "what": "Left from round 1: caption lies on the bright lantern."
   }
  ],
- "summary": "Repair check of round 1's small faults: passengers and green spark are gone and the 40.1 s face holds, but the pale face now jumps to brown at the 42.0 s join because 42-48 s was not rendered again, and the door frame still slices him for about three frames. Entered without --repair because the tool refuses it after a passed round; sound answers are carried from round 1 on an unchanged mix, nobody has listened to it."
+ "summary": "Repair check of round 2: the face no longer jumps at 42.0 s and he runs through the door whole; what is left is small, including the signal lamp, which still pops on one frame late. Only the re-rendered parts (0-6, 36-48, 66-71.7 s) were looked at; sound answers are carried from round 1 because the film's sound still matches the same mix (correlation 0.9998), and nobody has listened to it."
 }
