@@ -1,11 +1,11 @@
 {
  "gate": "final",
- "round": 1,
+ "round": 2,
  "passed": false,
- "time": "2026-12-31 06:52 UTC",
+ "time": "2026-12-31 07:38 UTC",
  "subject": "out/footprints-in-snow.mp4",
- "subject_sha": "4fbfd6d907ae6b3969685fcaa2c3be41827b861a200b205c0f93c3111364b96e",
- "sources": "8af969d222be1baea24c94b9007835280fa0fcae93adf6d48f7bc2b63426c9ff",
+ "subject_sha": "e139cdec34a166c3aef66c23f08a1ed2e57c987202a3a1b6d1de863df2941c19",
+ "sources": "62505139d9f666b73cf67530ef3dfe656712d32f723efbdea227f79704ab0cfb",
  "items": {
   "F1": [
    "pass",
@@ -25,11 +25,11 @@
   ],
   "F5": [
    "fail",
-   "Speech recognition, film against bare take, several windows: 'nahin' at 40.72 s is lost in the film every time (heard as 'ne', 'mein', 'de') and right in the bare take every time. 'loge' at 32.53 s becomes 'do' in the film. Lines 13 to 15 are understood when heard in pieces."
+   "Speech recognition, film against bare take. 'nahin' at 40.72 s: much better than round 1 (then lost every time), but still lost in 10 of 27 windows (bare take: 2 of 27, both cut too tight) and in 9 of 14 windows that hold the whole line, heard as 'zinda ne hai'. hear.py loses it too. Lines 13-15 are lost only in one long piece, as before."
   ],
   "F6": [
-   "fail",
-   "40.72 s: hit, stab, gong and a heartbeat all start at 40.71-40.74 s, exactly on the word 'nahin' (40.72-40.78). 32.53 s: the slam starts on the first frame of 'loge'. Other hits checked sit in gaps: 55.17 s, 16.26 s."
+   "pass",
+   "40.4-41.3 s: hit, stab and gong now start at 41.07 s or later, after 'hai' (ends 41.06), no heartbeat between 40.62 and 41.06. Slam starts at 32.73 s, after 'loge' (ends 32.65); door is seen shut at about 32.7 s. The next word 'pulis' at 41.26 s is still recognised."
   ],
   "F7": [
    "pass",
@@ -53,7 +53,7 @@
   ],
   "HI-F3": [
    "fail",
-   "Voice 10.9 dB over the bed on the whole, inside the range, but not every word is recognised: 'nahin' at 40.72 s lies 2.9 dB under the effects in the speech band, 'loge' at 32.53 s 4.1 dB under."
+   "'nahin' now lies 1.5 dB over the effects in the speech band (was 2.9 under), the 'hai' after it 4.7 dB under. 'loge' at 32.53 s is 3.7 dB over, but is heard as 'laga lo' in 12 of 12 windows (bare take right in 12 of 12); the meaning stays."
   ],
   "HI-F5": [
    "pass",
@@ -76,8 +76,8 @@
    "All joins 4.97/5.00 to 64.97/65.00 s are the same picture. Lantern leaves the stool in his hand at 16.2-16.3 s; day turns to dusk at 26.6-27.0 s while the lens turns; cap change at 40.43 s happens under his hand."
   ],
   "P9": [
-   "fail",
-   "40.55-41.4 s: the young neighbour's hand is behind the cap, not in front of it; from about 40.85 s the arm is hidden too, so the cap hangs by his chest. Arms and hands elsewhere are whole: 1.9, 9.2, 24.6, 28.0, 59.9, 64.0 s."
+   "pass",
+   "Every frame 40.4-41.0 s and strip to 41.4 s: from 40.7 s the black hand lies on the front of the cap, the arm runs to the shoulder; 40.47-40.63 s it is behind the cap for five frames while he lifts it, not noticeable."
   ],
   "P10": [
    "pass",
@@ -96,52 +96,25 @@
   {
    "id": "F5",
    "at": 40.72,
-   "what": "The word 'nahin' in 'ab koi zinda NAHIN hai' is drowned; it turns the meaning of the most important sentence round. Recogniser loses it in the film in every window tried and hears it in the bare take every time. Move hit, stab, gong and that heartbeat to after 'hai' (41.06 s) or well before the word, or duck them hard until 41.06. Sound only, no new pictures",
-   "weight": "serious"
-  },
-  {
-   "id": "F6",
-   "at": 40.72,
-   "what": "Same cause: four effects start on the key word 'nahin' (EV.hat + 0.32 to 0.34 in cues.mjs)",
+   "what": "'nahin' in 'ab koi zinda NAHIN hai' is still not safely heard: 9 of 14 whole-line windows give 'ne hai'. The word is very soft and short in the take itself (65 ms), so moving the hit was not enough. In my trial on the finished mix, either of these gave 14 of 14: voice up 4 dB from 40.70 to 41.06 s, or all effects and beds down 6 dB from 40.42 to 41.06 s. Sound only, no new pictures",
    "weight": "serious"
   },
   {
    "id": "HI-F3",
    "at": 32.53,
-   "what": "The slam (32.53) and low hit (32.55) start on 'loge': the film is heard as 'laga do'. Let the slam land about 0.1 s later (word ends 32.65) or lower it; the door is shut in the picture at about 32.5, so a small delay or a softer start is enough. Repair in the same pass",
-   "weight": "small"
-  },
-  {
-   "id": "P9",
-   "at": 40.9,
-   "what": "The young neighbour's hand is hidden behind the cap he takes off, about 0.8 s; his fingers should lie on its front edge",
-   "weight": "small"
-  },
-  {
-   "at": 18.5,
-   "what": "18.0-19.0 s: as he climbs, his standing leg goes straight through a stair tread (cut by the board, continues under it) on nearly every step. Fast, seen from behind, face elsewhere, but it is the kind of thing rule H3 names. Repair if that part is rendered again",
+   "what": "'loge' is heard as 'lo'. Neither 6 dB less effects nor 4 dB more voice brought it back reliably (0 to 1 of 6), the last syllable is soft in the take; the meaning stays and the caption shows it. May stay",
    "weight": "small"
   },
   {
    "at": 21.6,
-   "what": "21.4-21.7 s and 41.2-41.4 s: the caption lies on the farmer's and then the woman's face while the lens passes",
-   "weight": "small"
-  },
-  {
-   "at": 38.7,
-   "what": "38.5-38.95 s: the young neighbour walks exactly in front of the tall one, two hats on one head for about 0.4 s",
-   "weight": "small"
-  },
-  {
-   "at": 35.4,
-   "what": "The shadow behind the curtain is a plain rounded slab without head or shoulders; it reads as a gravestone or a door more than a person",
+   "what": "Left as it was: 21.4-21.7 s and 41.2-41.4 s the caption crosses a face while the lens passes",
    "weight": "small"
   },
   {
    "at": 10.0,
-   "what": "381 sound cues against the 90-125 of the check; about 220 are heartbeats and footsteps. I cannot hear whether it feels crowded",
+   "what": "Left as it was: far more sound cues than 90-125, mostly heartbeats and footsteps; I cannot hear whether it is crowded",
    "weight": "small"
   }
  ],
- "summary": "The picture holds up: clear opening, the watcher above the kneeling man reads without words, joins and loop are clean, only small slips. Sent back for one sound fault: the hit at 40.72 s lies on 'nahin' in 'no one is alive', so the sentence loses its meaning; sound was judged by numbers and speech recognition only, not by ear."
+ "summary": "All picture repairs hold (hand on the cap, legs on the stairs 17.8-19.4 s, neighbours apart 38.3-39.3 s, shadow with head and shoulders 34.9-36.0 s) and nothing next to them broke. The key word 'nahin' at 40.72 s is better but still lost in most whole-line tests, so the sound goes back once more; judged by numbers and speech recognition, not by ear."
 }

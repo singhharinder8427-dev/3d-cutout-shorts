@@ -17,6 +17,9 @@ for a, b in cuts:
     for m, k in ADD.items():
         if a - .3 < m < b + .3: out = np.concatenate([out, np.zeros(int(k * sr), np.float32)])
 add(x[int(t0 * sr):].copy())
+# two words the take speaks softly and the story needs (final gate): lifted a little, with 30 ms ramps; no timing changes
+for a, b, db in [(40.70, 41.06, 5.0), (32.50, 32.68, 4.0)]:
+    n = np.arange(len(out)) / sr; r = np.clip(np.minimum((n - a) / .03 + 1, (b - n) / .03 + 1), 0, 1); out = out * 10 ** (db * r / 20)
 p = f'{V}/vo_raw.wav'; w = wave.open(p, 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(np.clip(out, -32768, 32767).astype('<i2').tobytes()); w.close()
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', p, '-af', 'volume=3dB,aresample=192000,alimiter=limit=0.86:attack=2:release=60:level=disabled', '-ar', '48000', f'{V}/vo.wav'], check=True); os.remove(p); print(len(out) / sr, 's')
 # word times: the clean timings of the untouched take (words_take.json), carried through the same cuts

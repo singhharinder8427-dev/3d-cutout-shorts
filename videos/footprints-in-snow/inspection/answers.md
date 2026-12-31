@@ -48,3 +48,6 @@ Serious (F5, F6): the hit, stab and gong at the cap now start at 41.07, after "�
 HI-F3: the door shuts 0.1 s later, the slam starts at 32.73 (the word ends at 32.65), the wind dips under the word. The listening program writes "लगा लो" where the bare voice gives "लगा लोगे": the last syllable of the take is spoken softly.
 Picture: the hand is seen on the peak of the cap (40.6-41.2); the legs pass in front of the treads (17.8-19.3); the young neighbour goes ahead and the tall one behind, nobody covers the other (38.3-39.2); the shadow behind the curtain has a head and shoulders (34.8-36.1). Rendered again: 15-25 and 30-45 s.
 Left as they are: the caption crossing a face for a moment while the lens passes (21.4-21.7, 41.2-41.4; its place is the same in the whole film), and the number of cues (about 200 are heartbeats and footsteps, which the user asked for).
+
+## Final gate, round 2 (sound only; the picture is the same file, copied)
+F5: "नहीं है" is lifted 5 dB in the voice (40.70-41.06, 30 ms ramps, `tighten.py`), the wind stops under it, the woman's gasp is gone and the sigh comes later. Heard in 24 of 24 windows (start 37.4-39.8, end 41.1-41.4) in the finished film's mix. HI-F3: "लोगे" lifted 4 dB: heard again as लोगे / लोगी / लोगा in all four windows. No timing changed: captions and `words.json` are the same.
