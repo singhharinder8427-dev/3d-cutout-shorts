@@ -113,3 +113,9 @@ Only for Hindi videos. Never apply these to an English one. Moved here from `DIR
 - Asked for a verdict on the five films of batch hindi-1, the user: "we have crossed 270 subscribers and almost 5.5 lakhs view, and channel is doing really good. I will share the statistics later". No film was singled out, praised or faulted: do not read more into it. Ask for the statistics later.
 - New batch `hindi-3`: five real cases, up to 75 s, each looped, with more expression, more scary sound and heartbeat (`inspector/batches/hindi-3/user_instructions.md`).
 - **Come Tomorrow** (batch hindi-3, 31 Dec 2026): told that the last word "फिर" is slightly buried under the heartbeat and offered a sound-only repair, the user: "Keep it as it is". Not a verdict on the whole film.
+
+## The Lake Full of Skeletons finished (user, 31 Dec 2026, in the film's own chat; full words in `videos/skeleton-lake/approved.md`)
+- **Verdict:** "this video is just dope ... Every concept is outstanding. I felt like the main hero ... all the sound effects were also really good. The beat, I just loved it." Already uploaded: change nothing.
+- **Liked by name:** scene setting, clouds, mountain, eyes, the water with skeletons, the reflection, the small temple, the path with two people going down, being the hero, the sound effects, the beat.
+- **For the next film:** when he turns and runs, "his torso is disconnected with his legs". Now check HI-P9 in `inspector/hindi.md`.
+- **Ask later:** YouTube Studio numbers and the retention graph.
