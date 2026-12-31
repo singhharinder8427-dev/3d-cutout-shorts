@@ -8,7 +8,7 @@ Each belongs to the chat that is making it. Do not open its folder, use its note
 
 ## The last Short
 **"Come Tomorrow"** (`videos/come-tomorrow/` on branch `inspector/hindi-3/come-tomorrow`, 31 Dec 2026, Hindi horror, Small Tales, 71.1 s, 19 beats, looped; batch hindi-3): the Naale Ba legend in 1990s Bengaluru, a boy, his mother asleep beside him, and her voice at the door.
-**Verdict: "It was really good, although it could be better".** FINISHED, closed as it is: change nothing. What to do better in the next Hindi horror film is **rule H7** (`RULES.md`): more dramatic sound, a lightning scene at the window, an Indian chudail with red lipstick.
+**Verdict: "It was really good, although it could be better".** FINISHED, closed as it is: change nothing. What to do better in the next Hindi horror film is **rule H7** (`RULES.md`): more dramatic sound, a lightning scene at the window, an Indian chudail with red lipstick; and **rule H8**: a person under a blanket must look natural, never stuck in it.
 Sound: 65 recordings, all CC0. The place, the people, the knocking voice of mother and the writing on the door are not to be used again (Standing Order 25). The other films of batch hindi-3 have their own chats.
 
 ## Before it: batch hindi-1, five horror films made side by side by the Inspector Engine

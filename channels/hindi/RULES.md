@@ -81,3 +81,15 @@ Our own working advice, not the user's words:
 - Chudail: red lips, long loose black hair, big kohl eyes, a large bindi or smeared sindoor, red or white saree, bangles, long nails; feet turned backwards are part of the folklore. Red belongs to her alone in the picture (HI-P4).
 - H6 still holds: a new ghost and new people each time, so vary her face, saree and age. In Come Tomorrow she was pale grey with a wide smile and no lipstick, and seen only after 59 s.
 - Plan these three in the storyboard, and name in it the second where each one happens.
+
+### H8. A person under a blanket looks natural, never stuck in it (user, 31 Dec 2026, Come Tomorrow)
+"I saw in the very first frame when the fake mother called the son his name to let me in. So then I see when he lifted the blanket, the children inside, it was like he's stuck inside that blanket. And I have noticed the similar things in past video as well, but I didn't told you. So now I told you that it shouldn't look like this. It shouldn't look this unnatural. Okay. And moreover his legs was also not missing, but I see you cover it, they were not standing, they were just sitting on the ground, right? But we need to take care of this from the next video on."
+**From the next film on:** when somebody sits or lies under a blanket, quilt or sheet and lifts it, the cloth lies ON the body and moves with it, and we can tell where the legs are. The user has seen the same fault in earlier films too. It widens H3 (nobody is stuck inside things) to cloth.
+
+What went wrong in Come Tomorrow (0-8 s and the last half second): the boy is a flat card standing behind a separate heap of cloth. His hands came up THROUGH the quilt, no leg shape showed under it, and he had no legs of his own while he sat. The Inspector named the hands as a small fault and it was left; from now on this is a serious one.
+How to do it (our working advice, not the user's words):
+- Give a sitting person real legs (hips, knees, feet) before the cloth goes on; the cloth is draped over those legs, with two knees and the feet readable as shapes, or a foot showing at the end.
+- The cloth ends at the waist or chest in a clear edge with a fold, in front of the body and round its sides; nothing of the body crosses it.
+- Hands stay outside, on top of the cloth. To lift it, the fingers hold its EDGE, and the edge goes where the hand goes; when it is thrown off, the legs are seen under it.
+- Simplest way out: he sits on the mat with crossed legs in full view and the blanket round his shoulders or beside him.
+- Test: look at every half second of cloth and person together, large, from the film's own camera, first and last second included.
