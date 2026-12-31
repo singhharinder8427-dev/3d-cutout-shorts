@@ -2,7 +2,7 @@
 import { END } from './time.js';
 /** [time, lens place, the thing it is about, where that thing sits in the picture (0 top .. 1 bottom), vertical lens angle] */
 export const PIC = [[0.2, 0.92, 1.5], [0, 0.0, -3.1], 0.385, 62];      // THE picture: you on the shore, everything else under you in the water
-export const HOLEVIEW = [[0.12, 0.95, -0.25], [0.05, -0.12, -1.62], 0.46, 56];
+export const HOLEVIEW = [[0.1, 1.08, -0.62], [0.05, -0.12, -1.6], 0.47, 54];
 export const R = [
   [0.0, ...HOLEVIEW], [1.0, [0.2, 1.02, 0.3], [0.03, -0.05, -2.05], 0.5, 58], [2.0, [0.1, 1.06, 0.9], [0.0, 0.0, -3.1], 0.43, 62], [3.1, [-0.35, 1.05, 0.5], [0.0, 0.0, -3.1], 0.42, 63], [4.2, [0.1, 1.15, 1.35], [0.0, 0.0, -3.1], 0.44, 62],
   [6.3, [1.5, 2.3, 7.2], [0, 1.0, -3.3], 0.55, 62], [7.5, [2.3, 2.35, 6.3], [0, 1.0, -3.3], 0.55, 61],

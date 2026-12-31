@@ -19,9 +19,14 @@
    "2026-12-31 03:53 UTC",
    "storyboard",
    "voice 72.1 s, storyboard and camera route written, gate next"
+  ],
+  [
+   "2026-12-31 04:04 UTC",
+   "build",
+   "plan gate open, first stills"
   ]
  ],
- "stage": "storyboard",
- "note": "voice 72.1 s, storyboard and camera route written, gate next",
- "time": "2026-12-31 03:53 UTC"
+ "stage": "build",
+ "note": "plan gate open, first stills",
+ "time": "2026-12-31 04:04 UTC"
 }

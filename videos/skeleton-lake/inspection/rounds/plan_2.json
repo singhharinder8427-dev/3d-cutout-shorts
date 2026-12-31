@@ -1,0 +1,134 @@
+{
+ "gate": "plan",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-31 04:03 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "dfecee2c89cec2b54ee3fbe8adaea5c99ed2d49ac08ce291fd25868e792bb76a",
+ "sources": "fe1c3b74cf76ab5a12bd2ff33c312dbf794582de250c9920a904ff429f1fe537",
+ "items": {
+  "T1": [
+   "pass",
+   "Heard the trimmed vo.wav again with asr_words.py (in a copy): all 236 words, last line 'और अगली गर्मी में' at 70.97-72.0 s. Only two spelling-level differences (आए/आई, कोई/वोई)."
+  ],
+  "T2": [
+   "pass",
+   "words.json and script.txt agree word for word; the recogniser heard nothing said that the captions lack."
+  ],
+  "T3": [
+   "pass",
+   "tighten.py only cuts pauses, adds 3 dB and a limiter; no tempo change anywhere."
+  ],
+  "T4": [
+   "pass",
+   "Shortest cut in tighten_cuts.json is 0.11 s, none under 0.1 s; every word is still recognised after the cuts. By numbers and recognition only, I cannot hear."
+  ],
+  "T5": [
+   "pass",
+   "Last ten seconds run at 4.8-4.9 syllables a second against 5.2 for the film, so not rushed; all words of lines 15-17 recognised."
+  ],
+  "B1": [
+   "pass",
+   "Followed every arrow in route.js: one closed curve over one lake, no cut or fade. Note: the lens reverses between forward and back 18 times in 72 s (see also)."
+  ],
+  "B2": [
+   "pass",
+   "0.0 s ice plates split over a skull; 1-2 s the lens rises along the opening water; 2-4 s you lean in, eyes grow, breath smokes. 0.56-0.69 m of travel in each of the first four seconds."
+  ],
+  "B3": [
+   "pass",
+   "Ran route.js myself. Head shake 55.45-56.6: your reflection's head is at y 0.57-0.60 the whole time, above the captions, with all nine rows in frame through 'पता नहीं' (56.19-56.63); his own shake follows at 58.35-59.3 with his face in close. Camp 9.8-11.8 s at x 0.23-0.30, 58 m from him, nothing in front of it. Shrine 31-31.8 s whole at x 0.23, y 0.24-0.45. Run: he leaves at the left at about 61.3 and the text now says so."
+  ],
+  "B4": [
+   "pass",
+   "Read all 17 beats: you, the friends, the procession, the woman, both groups each have a feeling with a cause and an action (friends laugh at the fire, the king's people look up in awe, the two groups are puzzled by each other)."
+  ],
+  "B5": [
+   "pass",
+   "High bowl lake at dawn, Garhwali cap, zigzag sweater, jaw beard: not in the used list nor in the storyboards I searched. The red wrist thread was already the mirror clue in Don't Come Home (see also)."
+  ],
+  "B6": [
+   "pass",
+   "Shore has cairn, bell, chunri, tridents, board, flowers, moss, melt-water threads, bag; camp has tents and fire."
+  ],
+  "B7": [
+   "pass",
+   "Effects section: hail to rings dying by 25.5, breath torn away, snow settling then melting, palm to clear ring to first hole. Each has contact and aftermath."
+  ],
+  "B8": [
+   "pass",
+   "The gap for the knock is real now: 'है' ends 70.83, 'और' starts 71.27, measured silence 70.87-71.14; the knock is planned at 70.92. The re-cut take was recognised again: all 236 words, last line included. By numbers and recognition only, I cannot hear."
+  ],
+  "B9": [
+   "pass",
+   "Lens height sampled each second: 0.9-1.1 m base, long climbs to 2.3 (7 s), 5.1 (47 s), 1.5 (67 s), smaller rises to 1.7 (10 s) and 1.3 (31 s). No bobbing. The board's 'three slow climbs' leaves out the two small ones, and 44.4-47.0 s is not slow (4.1 m up in 2.6 s)."
+  ],
+  "B10": [
+   "pass",
+   "route_check.mjs run again: no problems, output equal to the storyboard. It now counts the crowd at 53, 55.2, 56.4 and 63.5 s and tests the reflection during the shake (55.5, 56, 56.5), the shrine and the camp at +-2 m, and prints the run. My own calculation gives the same places. It does not test his face during the freeze (see also)."
+  ],
+  "B12": [
+   "pass",
+   "Parasol, drum, basket and staff now have every second (20.2-24.9, 39.4-50, 52.5-66) and an end under the ice; the second group's bundle is gone from the cast table too ('sashes, no loose things')."
+  ],
+  "B11": [
+   "pass",
+   "Checked events in time.js against words.json line by line, last ten seconds included: king 20.25, hail 23.07, turn 29.77, run 59.86, snow 63.4, hand 69.74. The palm presses at 69.92 on बर्फ़, half a second before छूता (70.44), not 'on छूता' as the board says; still inside the phrase."
+  ],
+  "HI-T1": [
+   "pass",
+   "I count about 377 syllables in 72.0 s = 5.2 a second, same as Manali and Two Knocks."
+  ],
+  "HI-T2": [
+   "pass",
+   "Gaps over 0.3 s: 31.57 (0.56), 49.59 (0.45), 59.34 (0.52); all three are listed with a reason in approved.md. Next longest 0.29."
+  ],
+  "HI-B1": [
+   "pass",
+   "Late bend 15.05-15.9, small procession 20-25, one woman 26.75 (viewer sees her 2 s before you do), ten people, hundreds, the reflection alone, the hand. Close face only yours."
+  ],
+  "HI-B2": [
+   "pass",
+   "Open palm: wave to friends in beat 3, the reflection's wave 62.7, palm under the ice 69.9."
+  ],
+  "HI-B3": [
+   "pass",
+   "Why no help: camp and path shown in beat 3; why a woman could be explained away: bones and thin air, beats 5 and 9. The 'too far to hear' picture is weak, see fault at 10.1."
+  ],
+  "HI-B4": [
+   "pass",
+   "Shrine with chunri, marigolds, tridents and brass bell, Hindi board, Garhwali cap, pitthu bag, kalava: Uttarakhand at a glance."
+  ],
+  "HI-B6": [
+   "pass",
+   "Recomputed with bank() and ROWS: the nine rows hang at y 0.58, 0.66, 0.72, 0.77, 0.81, 0.84, 0.87, 0.90, 0.92 at 55.2 s, 4 to 14 heads in each, about 75 in all, head size 168 px in front to 36 px at the back. Every line of sight meets open water. One man above, a crowd below, held 52.2-56.45, with before (13-17) and after (60.7-63.9)."
+  ],
+  "HI-B7": [
+   "pass",
+   "Cast table read against the used list and the 'You' rows of Break the Cup, Don't Come Home, No One Cries, Musical Chairs: face, cap, sweater, boots are new; the dead wear hill wool and silver, or Ottoman-time coats, true to the case."
+  ]
+ },
+ "faults": [
+  {
+   "at": 65.6,
+   "what": "Beat 16 says his face closes last and 'hangs above the caption band'. It does not: the lens moves on, and his head is at y 0.61-0.68 at 65.0 and about 0.63-0.72 from 65.6 to 66.2, so the captions (0.665-0.77) cover much of the last face. Close the ice over him by about 64.8, or keep the lens lower until he is gone.",
+   "weight": "small"
+  },
+  {
+   "at": 53.5,
+   "what": "Rows 2 and 3 (y 0.66-0.72) lie behind the captions and rows 5 to 9 (y 0.81-0.92, over 50 of the 75 faces, 36-78 px) in the lowest fifth, where the phone app puts the title. Keep the far rows light enough to read as faces, or the picture shrinks to the front row.",
+   "weight": "small"
+  },
+  {
+   "at": 52.5,
+   "what": "The shrine, moved to his left, now stands half cut at the left edge of THE picture (x 0.00-0.03, y 0.04-0.21, until about 54 s), while the plan says one man and bare snow above. Its red cloth could read as a second figure.",
+   "weight": "small"
+  },
+  {
+   "at": 24.9,
+   "what": "The oil lamps go out on 'सब' but the table does not say whether the procession still holds them, unlit, when it returns at 39.4 and 52.5.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check: both serious faults and the smaller ones sent back are gone; the crowd now fills the water row behind row and the head shake is seen in full before the lens leaves. Four small framing and prop notes remain; the voice was judged by numbers and speech recognition only, I cannot hear it."
+}
