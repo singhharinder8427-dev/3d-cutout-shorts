@@ -1,0 +1,100 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-31 03:26 UTC",
+ "subject": "script.txt",
+ "subject_sha": "3aab47e41c8dbcf238f3ebe4047481961f982b6797e9393edfe4ee40e2f22c41",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Line 14 now claims only the tracks, told to neighbours: W-en ('told neighbours he had discovered tracks') and HK (30 March, Schlittenbauer and Stegmair) both say it. New line 11: hollows in the attic hay are in W-de ('zwei Mulden') and HK ('als hätten dort 2 Menschen gelegen'). Line 5 hay store: HK scene page. sources.md now notes the hearsay on the sounds."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check --max 75 again: 0 fail, about 71 s; warnings on line 1 length and 'you' words are the known ones."
+  ],
+  "S3": [
+   "pass",
+   "Read lines 1-16: each has a picture (tracks, broken lock, lantern search, newspaper, key hook, neighbours, hay, moved tiles, view down to the yard). Line 15 is the most abstract but can be policemen and papers."
+  ],
+  "S4": [
+   "pass",
+   "Line 4 brings in 'पूरा परिवार', line 9 says 'तुम्हारे घर के छह के छह लोग', so the six are known and 'you' are in the household. Line 13 goes back to the morning openly with 'जब तुम... देख रहे थे'."
+  ],
+  "S5": [
+   "pass",
+   "Searched all videos/*/script.txt. Nearest: House Is Full (four footprints in dust), Manali tent (steps in snow), Closet guest (hidden person, parked). One-way tracks and the gap in the tiles are new."
+  ],
+  "S6": [
+   "pass",
+   "No names and no invented quotes. The deaths are only 'दोबारा नहीं दिखते' and 'बहुत देर हो चुकी है' (lines 9-10); nobody is shown dying."
+  ],
+  "S7": [
+   "pass",
+   "Line 16 'कल सुबह तुम दरवाज़ा खोलते हो, और' runs into line 1 'बर्फ़ में पैरों के निशान...'. No subscribe."
+  ],
+  "HI-S1": [
+   "pass",
+   "All 16 lines are Devanagari with everyday words; मशीन, लालटेन, टाइलें, पुलिस are words people use."
+  ],
+  "HI-S2": [
+   "pass",
+   "Read lines 3, 4, 5, 6, 8, 9, 10, 11, 14, 15 aloud in my head. Line 14 has 'के बारे में', 'अनजान अखबार' is gone, line 9 is plain speech. Lines 8 and 9 keep one small rough spot each, under faults."
+  ],
+  "HI-S3": [
+   "pass",
+   "'Footprints That Only Came In': English, 5 words, one picture, does not give away the watcher above. No units in the script."
+  ],
+  "HI-S4": [
+   "pass",
+   "hindi-3 exception. Line 14 names the real case, lines 11 and 13 mark the guesses with 'शायद'. The bed in line 4 is only staging."
+  ],
+  "HI-S5": [
+   "pass",
+   "Line 5: he looks upstairs and sees only heaps of hay; line 11 returns to 'उसी घास' and finds hollows. The claim that hay hid the steps is gone. logic.md rows 4, 5, 9, 11 and the checks below say the same. Line 8 now gives his reason (WEB2: 'selbst auf den Grund gehen')."
+  ],
+  "HI-S6": [
+   "pass",
+   "The one-way tracks are in line 1 and explained by line 13. Line 4 already puts someone above, but not that he was watching at that moment."
+  ],
+  "HI-S7": [
+   "pass",
+   "'तुम्हारे घर' and the wrong thing are in line 1, first scare in line 2 at about 5 s, twist in line 13 at 74%, one point under the aim. No label planned."
+  ],
+  "HI-S8": [
+   "pass",
+   "hindi-3 exception: real deaths, not shown, no blood, no suspect named (lines 9, 10, 15)."
+  ],
+  "HI-S9": [
+   "pass",
+   "The repair made it longer: 386 syllables counted with kit/lang.js, about 71 s at 5.4 a second. Under 75 s, but right at the 385 ceiling. Whole story, whole last thought."
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series part."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S9",
+   "at": 57,
+   "what": "386 syllables (was about 356), at the ceiling of about 385: at 5.2 a second it is 74 s before any story pause. Line 14 alone is 37 syllables, about 7 s, straight after the twist. Add nothing more; trim a few words if the take runs long.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S2",
+   "at": 30,
+   "what": "Line 8: with 'मना कर देते हो' gone, 'पड़ोसी मदद करना चाहते हैं, पर तुम पुलिस को भी नहीं बताते' skips a step: the refusal is only implied.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S2",
+   "at": 36,
+   "what": "Line 9: 'लोग दिखना बंद हो जाते हैं' is colloquial but slightly loose; 'किसी को नहीं दिखते' would be cleaner.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check: all three serious faults and the small ones sent back are gone, and the new wording matches the sources reopened (W-en, W-de, WEB2, HK). Three small notes remain, chiefly that the script is now at the length ceiling. Judged from text only; nothing was heard."
+}

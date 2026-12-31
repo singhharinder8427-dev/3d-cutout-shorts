@@ -4,9 +4,14 @@
    "2026-12-31 03:19 UTC",
    "script",
    "checking the facts"
+  ],
+  [
+   "2026-12-31 03:26 UTC",
+   "waiting_voice",
+   "script passed (round 2), about 71 s; needs a fast read"
   ]
  ],
- "stage": "script",
- "note": "checking the facts",
- "time": "2026-12-31 03:19 UTC"
+ "stage": "waiting_voice",
+ "note": "script passed (round 2), about 71 s; needs a fast read",
+ "time": "2026-12-31 03:26 UTC"
 }

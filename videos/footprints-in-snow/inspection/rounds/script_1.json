@@ -1,0 +1,133 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-31 03:24 UTC",
+ "subject": "script.txt",
+ "subject_sha": "4c0177b8a803e7f876b59b1b9cc582746f95711586940eec15b8880cc37aee81",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Opened W-en, W-de, web.de (WEB2) and the hinterkaifeck.net chronology. Lines 1, 3-8, 10-12 and 15 match: tracks in only, broken lock, attic steps, stray Munich paper, missing key, help refused, about 100 suspects. Hay and watching are 'शायद'. One small note on line 14 under faults."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check --max 75: 12 pass, 2 warn, 0 fail, about 66 s. Without --max 75 the 'you' and line-count reasons are in approved.md."
+  ],
+  "S3": [
+   "pass",
+   "Read lines 1-16: each has a picture (tracks, broken lock, lantern search, newspaper, key hook, neighbours, hay, moved tiles, view down to the yard). Line 15 is the most abstract but can be policemen and papers."
+  ],
+  "S4": [
+   "fail",
+   "Line 9: 'घर के छह लोग' arrive from nowhere. Lines 1-8 show only 'तुम', no family. A stranger cannot tell whether 'you' are one of the six, and line 13 then speaks to 'तुम' again."
+  ],
+  "S5": [
+   "pass",
+   "Searched all videos/*/script.txt. Nearest: House Is Full (four footprints in dust), Manali tent (steps in snow), Closet guest (hidden person, parked). One-way tracks and the gap in the tiles are new."
+  ],
+  "S6": [
+   "pass",
+   "No names and no invented quotes. The deaths are only 'दोबारा नहीं दिखते' and 'बहुत देर हो चुकी है' (lines 9-10); nobody is shown dying."
+  ],
+  "S7": [
+   "pass",
+   "Line 16 'कल सुबह तुम दरवाज़ा खोलते हो, और' runs into line 1 'बर्फ़ में पैरों के निशान...'. No subscribe."
+  ],
+  "HI-S1": [
+   "pass",
+   "All 16 lines are Devanagari with everyday words; मशीन, लालटेन, टाइलें, पुलिस are words people use."
+  ],
+  "HI-S2": [
+   "fail",
+   "Said aloud, three places are not how a person talks: line 9 'एक रात के बाद, घर के छह लोग किसी को दोबारा नहीं दिखते'; line 14 'ये निशान और ये आवाज़ें... लोगों को बताई थीं' (you tell people ABOUT marks: के बारे में); line 6 'अनजान अखबार'."
+  ],
+  "HI-S3": [
+   "pass",
+   "'Footprints That Only Came In': English, 5 words, one picture, does not give away the watcher above. No units in the script."
+  ],
+  "HI-S4": [
+   "pass",
+   "hindi-3 exception. Line 14 names the real case, lines 11 and 13 mark the guesses with 'शायद'. The bed in line 4 is only staging."
+  ],
+  "HI-S5": [
+   "fail",
+   "logic.md has 16 rows, but the attic does not hold together. Line 4: he hears steps right under the roof. Line 5: he searches the whole house, finds nothing. Lines 11-12: hay and moved tiles are up there. Why did he not see them? The table answers only that the picture shows 'dark hay'. Line 11 also says the hay hid the steps we just heard loudly. The reason for refusing help is in the table (line 8) but not in the film."
+  ],
+  "HI-S6": [
+   "pass",
+   "The one-way tracks are in line 1 and explained by line 13. Line 4 already puts someone above, but not that he was watching at that moment."
+  ],
+  "HI-S7": [
+   "pass",
+   "'तुम्हारे घर' and the wrong thing are in line 1, first scare in line 2 at about 5 s, twist in line 13 at 74%, one point under the aim. No label planned."
+  ],
+  "HI-S8": [
+   "pass",
+   "hindi-3 exception: real deaths, not shown, no blood, no suspect named (lines 9, 10, 15)."
+  ],
+  "HI-S9": [
+   "pass",
+   "About 66 s by the tool at 5.4 syllables a second, so about 356 syllables, under 75 s and 385. Complete story, whole last thought."
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series part."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S5",
+   "at": 25,
+   "what": "Lines 4, 5, 11, 12: steps heard under the roof, the search finds nothing, yet hay and moved tiles are found there later, and hay 'so steps are not heard' follows steps that were heard. Say in line 5 that he looked up there and what he could or could not see, or word line 11 so the order is clear, without inventing a fact. Put the answer in logic.md.",
+   "weight": "serious"
+  },
+  {
+   "id": "S4",
+   "at": 37,
+   "what": "Line 9: six people appear with no introduction and it is unclear if 'you' are one of them. Bring the family in early (for example in line 4, asleep) and make line 9 clear about 'you'.",
+   "weight": "serious"
+  },
+  {
+   "id": "HI-S2",
+   "at": 37,
+   "what": "Lines 9 and 14 are stiff at the two moments that carry the story. Rewrite the whole sentences, line 14 with 'के बारे में'.",
+   "weight": "serious"
+  },
+  {
+   "id": "HI-S2",
+   "at": 21,
+   "what": "Line 6: 'अनजान अखबार' sounds wrong; people say this of a person or place.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S5",
+   "at": 32,
+   "what": "Line 8: no reason for refusing help and police, so he looks foolish. A sourced reason exists (WEB2: he wanted to get to the bottom of it himself); a few words would do.",
+   "weight": "small"
+  },
+  {
+   "id": "S1",
+   "at": 57,
+   "what": "Line 14 says 'सच में' for the sounds too. hinterkaifeck.net calls the reports of him telling people about the attic noises hearsay from 1930; it is firm only on the tracks. sources.md lists HK as plain support. Note the difference there.",
+   "weight": "small"
+  },
+  {
+   "at": 0,
+   "what": "Line 1 is about 5 s and the frightening half ('वापस एक भी नहीं गया') comes at its end; the picture must show the one-way tracks in the first second.",
+   "weight": "small"
+  },
+  {
+   "at": 10,
+   "what": "Line 3: 'मशीन वाले कमरे' in 'your house' puzzles a listener, because the farm is not mentioned until line 14.",
+   "weight": "small"
+  },
+  {
+   "at": 60,
+   "what": "Line 15 'सौ लोगों पर शक हुआ': the film never says that anyone was killed, so 'suspected of what?' is left to guess. One careful word would settle it.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The facts hold in the four sources opened, and the hook, the watcher in the roof and the loop work on paper. It goes back for three things: the attic search does not fit what is found there, the six people come from nowhere, and lines 9 and 14 are not spoken Hindi. Judged from text only; nothing was heard."
+}
