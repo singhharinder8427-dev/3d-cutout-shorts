@@ -5,4 +5,5 @@
 - Length checked with `--max 75` (this batch's limit).
 - "you" words in more than 3 lines: the brief asks to put the viewer at the lake, and the twist is about you.
 - The imagined visit opens with "सोचो", so nothing invented is told as a recorded event.
+- 17 short lines instead of 10-14: the total length is what is limited.
 - Reflections: The Cradle used mirrors for thoughts. Here the lake's own water shows people who are not on the shore.

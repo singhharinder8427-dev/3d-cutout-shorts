@@ -10,8 +10,8 @@
 | 2 | Roopkund, Uttarakhand, about 5,000 m | [P] 5029 m; [O] 5,029 m; [M] over 5,000 m. (Wikipedia's box also has 4,536 m: not used) |
 | 5 | the air is thin so high up | general knowledge, at 5,000 m about half the oxygen of sea level |
 | 6 | legend: a king's pilgrimage, the goddess angry, hail; told as "लोग कहते हैं" | [P] king and queen "struck down by the wrath of Nanda Devi"; [N] "iron balls" from the sky; [W] large hailstones |
-| 9 | many believed one single disaster | [P] "refute previous suggestions that the skeletons ... were deposited in a single catastrophic event"; [M] "was thought to be the site of an ancient catastrophic event" |
-| 10 | some are about 1,200 years old | [P] South Asian group ~800 CE (23 of 38 tested); [M] 7th to 10th century |
+| 6, 10 | the king's people died here in one storm (told as belief); the tests showed they did not all die together | [P] "refute previous suggestions that the skeletons ... were deposited in a single catastrophic event"; [M] "was thought to be the site of an ancient catastrophic event" |
+| 11 | some are about 1,200 years old | [P] South Asian group ~800 CE (23 of 38 tested); [M] 7th to 10th century |
 | 11 | others about 1,000 years later, ancestry like people of Greece | [P] ~1800 CE, 14 of 38, eastern Mediterranean; [M] "especially present-day Crete and Greece" |
 | 12 | small lake; nobody knows for sure (पक्का) why they came; the study calls a pilgrimage plausible for some of the older group and the second group "more puzzling" | [P] about 40 m across; [N] "Researchers don't know and aren't speculating"; [M] "still not clear what brought these individuals to Roopkund Lake or how they died" |
 

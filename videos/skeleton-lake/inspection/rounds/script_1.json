@@ -1,0 +1,105 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-31 03:21 UTC",
+ "subject": "script.txt",
+ "subject_sha": "b49329257645759f5382194b47a3cf83224b160585a74071ba76bb6a20f1b237",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Opened the Nature Communications paper, the Max Planck release, Wikipedia and National Geographic. Lines 1, 2, 6, 9, 10, 11 and 12 say no more than they do: several hundred people, over 5,000 m, king and angry goddess and hail as legend, one group about 800 CE, the other about 1800 with ancestry closest to Crete and Greece, reason unknown. Ages and ancestry rest on one study, which sources.md admits."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check with --max 75: 13 pass, 1 warn, 0 fail. The warning is 'you' in six lines, explained in approved.md."
+  ],
+  "S3": [
+   "pass",
+   "Every line has something to draw; the talk lines 9 to 12 get bones on the shore and two groups in the water in logic.md."
+  ],
+  "S4": [
+   "fail",
+   "Line 8 to 9 breaks: you spin round, nobody is there, and the next line is 'many people believed all died together in that same storm'. No storm and no deaths were mentioned: line 6 only has hail falling on a king, three lines earlier."
+  ],
+  "S5": [
+   "fail",
+   "Compared with all Hindi scripts. The late reflection is new, but Last Boat already has the lone visitor who ends as one of the dead, with 'कुछ याद नहीं रहता' beside the end; here line 14 has 'कुछ याद नहीं आता'."
+  ],
+  "S6": [
+   "pass",
+   "No named person and no quoted words; line 9 says 'died' plainly and nobody is shown dying."
+  ],
+  "S7": [
+   "pass",
+   "Line 16 'और अगली गर्मी में,' reads straight into line 1 'बर्फ़ पिघलते ही'. No subscribe."
+  ],
+  "HI-S1": [
+   "pass",
+   "Read all 16 lines: Devanagari only, everyday words (झाँकने, झटके से, पक्का), कैंप written in Devanagari."
+  ],
+  "HI-S2": [
+   "pass",
+   "Said all 16 lines in my head; they are sayable. Line 13 is the least smooth, listed under also."
+  ],
+  "HI-S3": [
+   "pass",
+   "'The Lake Full of Skeletons': English, five words, one picture, does not give away the reflection. Height is in metres."
+  ],
+  "HI-S4": [
+   "pass",
+   "Line 3 'सोचो' opens the imagined visit, line 6 has 'लोग कहते हैं', line 9 'मानते थे'; nothing invented is told as recorded."
+  ],
+  "HI-S5": [
+   "pass",
+   "logic.md has all 16 rows with place, people, belief and reason to stay; thin air at 5,000 m is a sensible excuse in lines 5 and 8. Rows 9 to 12 are the weakest, see S4."
+  ],
+  "HI-S6": [
+   "pass",
+   "Line 4, the reflection bends late: early, the only odd thing before the woman, easy to doubt, and paid off in line 15."
+  ],
+  "HI-S7": [
+   "fail",
+   "Bones in line 1 are wrong at once and the first scare is at about 10 s, but the viewer is not in the story until line 3, and script-check puts the twist, line 15, at 87%, just past 85%."
+  ],
+  "HI-S8": [
+   "pass",
+   "No family death, no gore, no suspect; the real dead are old bones and quiet figures, allowed for this batch."
+  ],
+  "HI-S9": [
+   "pass",
+   "About 63 s at 5.4 syllables a second, so about 340 syllables, under 75 s and 385. Whole story, last line runs into line 1."
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series part, one complete story."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S4",
+   "at": 31,
+   "what": "Lines 8 to 9: the scare is dropped without a reaction and the narrator starts on 'सब उसी तूफ़ान में एक साथ मरे थे'. A stranger asks which storm and who 'सब' are: line 6 has only hail on a king, never a storm or a death, and the woman stands in between. Then lines 9 to 12 are four lines of report with no 'you' in them, just after the first big scare. Needed: the legend must say the people died in that storm, and line 9 must be tied to the bones and to what you just saw.",
+   "weight": "serious"
+  },
+  {
+   "id": "S5",
+   "at": 52,
+   "what": "The end is close to Last Boat: a lone visitor turns out to belong with the dead, and memory is gone. The picture (reflection stays behind) is different enough; the memory line 14 is what makes them sound alike.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S7",
+   "at": 0,
+   "what": "The viewer enters only in line 3, so lines 1 and 2 sound like a documentary; the twist line is at 87%, slightly late.",
+   "weight": "small"
+  },
+  {
+   "at": 48,
+   "what": "Line 13: 'फिर पानी में देखते हो, किनारे पर तुम अकेले हो, पर परछाइयाँ सैकड़ों हैं' looks into the water, jumps to the shore and back. This is the main picture of the film and should be understood at first hearing.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The facts hold, the loop works and the late reflection is a good clue, but the middle loses the listener: line 9 refers to a storm and deaths nobody has mentioned, straight after the scare. Judged from the text only (seconds are estimates); there is no voice yet."
+}
