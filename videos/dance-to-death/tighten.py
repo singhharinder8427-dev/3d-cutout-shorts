@@ -24,6 +24,9 @@ for a, b in cuts:
     used.append((a, b))
 def new(t): return round(t - sum(min(max(t - a, 0), b - a) + .01 * (t > b) for a, b in used), 3)
 W = [dict(o, start=new(o['start']), end=new(o['end'])) for o in json.load(open(f'{V}/words_take.json'))]
+for p_, q_ in zip([None] + W[:-1], W):      # a word edge the recogniser put inside a pause that is now cut
+    if p_ and q_['start'] < p_['end']: q_['start'] = p_['end']
+    if q_['end'] < q_['start'] + .05: print('moved the end of', q_['i'], q_['w'], q_['start'], q_['end']); q_['end'] = round(q_['start'] + .05, 3)
 assert all(o['end'] > o['start'] for o in W) and all(p['end'] <= q['start'] + 1e-6 for p, q in zip(W, W[1:])), 'word order'
 assert ' '.join(o['w'] for o in W).split() == open(f'{V}/script.txt', encoding='utf-8').read().split(), 'captions differ from the script'
 json.dump(W, open(f'{V}/words.json', 'w'), indent=0)
