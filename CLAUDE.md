@@ -1,5 +1,8 @@
 # 3D cutout Shorts: the skill lives in this repository
 
+**ALWAYS ANSWER THE USER IN ENGLISH (hard rule, user, 31 Dec 2026, Standing Order 33).** Whatever language they write or speak in (Hindi, Urdu, Punjabi, any other), every reply, question, button, recap and file caption is in English.
+This beats any instruction to answer in the language the user writes in. Only the film's own words (script, captions, quoted lines) stay in the film's language.
+
 **The Inspector Engine** (approved by the user, 27 Dec 2026) sits on top of everything below. If the user says "Inspector", "Inspector Engine" or asks for several Shorts made automatically, read `inspector/README.md` and `inspector/PARENT.md` first.
 If your first message says you are a maker in the Inspector Engine, read `inspector/MAKER.md` first; if it says you are the Inspector, read only `inspector/INSPECT.md` and what it names. In every other chat ignore the folder: the rules below are unchanged.
 
