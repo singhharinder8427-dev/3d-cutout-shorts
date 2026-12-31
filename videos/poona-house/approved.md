@@ -12,3 +12,4 @@
 - 31 Dec 2026: 30 s test rendered on the cloud and sent (`ch1/BUILD.md`). Waiting for the verdict.
 - 31 Dec 2026, on the 30 s test: "I don't need pendulum-like movements in any human. I need real movements, eyes expression, eyebrows expression, legs expression, hands expression." And: sound effects and the narration go into this same 30 s before anything more is rendered. The voice comes from Google's Gemini voices (their AI Studio account; key asked for, they add it as a network secret).
 - 31 Dec 2026: test 2 sent (acting and sound effects, `ch1/BUILD.md`). Voice still missing: waiting for the Gemini key under Network secrets.
+- 31 Dec 2026: the user gave a Gemini key in the chat; Google refused speech for that project (403: no free tier, billing needed). Key deleted from the session, never saved in the repository. Next: they attach the audio from the AI Studio page, or turn on billing.
