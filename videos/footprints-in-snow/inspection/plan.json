@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 1,
- "passed": false,
- "time": "2026-12-31 03:57 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-31 04:04 UTC",
  "subject": "storyboard.md",
- "subject_sha": "f0f7e886f4cd03cf041e9e323daf10ff1f0742b0a35f7d2778d2422b633e5440",
- "sources": "ab938690bf88683b589d81f9383f5f415f296d82e6f27e46c0c6b70607bf285b",
+ "subject_sha": "9c75b4138736f9b9909c7d292446b696fb5acb91bbf3d033a3dbdc9607505b49",
+ "sources": "973307eae4e1b9cf5c95e5305723781075ed4afb13daac397974cf5e286429a9",
  "items": {
   "T1": [
    "pass",
@@ -32,8 +32,8 @@
    "Followed every arrow in the route line: door, court, machine door, inner door, stair hole, hay hatch, front door, all are openings; route_check reports no wall, ceiling or hatch crossing. Hours change while the lens is in an opening or a dark stretch, no cuts."
   ],
   "B2": [
-   "fail",
-   "Seconds 0.6 to 3.1 have nobody in the picture. The lens overtakes you: by my numbers from route.js your head leaves the left edge at about 0.6 s, is behind the lens at 1.6-2.2 and comes back only at about 3.2 s. The stop with arms out (1.3), the kneel (1.75-2.3) and the look to the forest all happen off screen."
+   "pass",
+   "Walked you from the door (z -1.3) to the last print in 1.25 s and looked every 0.2 s: head at x 0.47 at 0 s, 0.27 from 1.0 to 2.2, 0.30-0.51 from 2.4 to 3.2, 0.70 at 3.8; never behind the lens. Stop at 1.25 and kneel at 1.7-2.3 are in front of us with prints at x 0.60-0.70. That walk is about 3 m/s: it must be built as a hurried run, not a stride, or the feet will slide."
   ],
   "B3": [
    "pass",
@@ -64,8 +64,8 @@
    "Ran the route: 3 changes of height in 69 s (two climbs, two descents), 1.10 m on the ground, about 3.5 m in the loft; fits the height plan."
   ],
   "B10": [
-   "fail",
-   "The test exists and speed (4.6 m/s) and turn (225 deg/s, limit 345) are fine, but it does not end clean: it prints 2 problems, one of them the watcher's head over the right edge from 53.8 to 54.2, while the storyboard says every named face is whole. It has no row for you from 0 to 3.4 s and does not test whether the roof hides you in beat 13."
+   "pass",
+   "Ran route_check.mjs myself: 0 problems, 4.6 m/s, 225 deg/s, 3 height turns. New rows cover you from 1.0 to 7.2 s (0-1.0 and 1.7-2.2 I checked by hand, in frame) and the roof is tested for head, knee and three prints. It does not test people standing in front of things, see the small faults at 57.3 and 59.7."
   ],
   "B12": [
    "pass",
@@ -80,8 +80,8 @@
    "About 386-391 syllables in 68.7 s, 5.6 to 5.7 a second, the knock pauses included: fast, a little over the 5.2-5.5 band. No stretch was used."
   ],
   "HI-T2": [
-   "fail",
-   "silencedetect: pauses 0.25-0.33 s round the knocks, 0.19 s at 37.8, 0.41 s at 50.0 before 'यानी', 0.21 s at 55.4. All are wanted by the story and named in the storyboard, but approved.md does not list them, as the rule asks."
+   "pass",
+   "silencedetect on the new vo.wav: 0.25-0.33 s round the knocks, 0.19 at 37.8, 0.41 at 50.0, 0.56 at 55.2-55.7. All are listed with their reasons in approved.md."
   ],
   "HI-B1": [
    "pass",
@@ -100,8 +100,8 @@
    "Read as Bavaria 1922: tiled stove, painted bridal wardrobe, loden coats, clogs, chaff cutter, lime-washed foot and dark timber; no electric light."
   ],
   "HI-B6": [
-   "fail",
-   "The connection is named in one plain sentence with a before and an after, but the held picture does not work on this route. Sight line from the lens at 53.75-55.2 (y 3.64-3.68, z -4.66 to -4.84) to your head by the last print meets the roof at y 2.34-2.39, z about -2.45, and to the last print at y 1.7-1.8. The gap is centred at y 3.3, about 0.35-0.4 m each way, so its lower edge is near y 3.0. You and the last prints are hidden behind roof and wall; only far snow and forest show. The watcher's head sits at x 0.77-0.88 of the picture, right of the gap's edge at about 0.63-0.70, so mostly black on the black loft, not 'black against the snow'. The head is whole only from about 54.3 and turns at 55.0: held 0.7 s, not 2.7 s."
+   "pass",
+   "53.3-55.2 s, own sight-line numbers from route.js: you at x 0.31 y 0.60 and your knee at y 0.66, the last print at 0.43/0.65, the line on to the forest at 0.39 and 0.34, all through the hole; the hat brim begins at about 0.47, head centre 0.80-0.87. Head still from 53.3 to the turn at 55.17: 1.9 s, then 0.5 s with the points of light. The caption centre is y 0.70, so prints and knee are just clear of it. Judged by numbers: the plan has no picture yet, so look at 54.3 without words once built; coat shoulders wider than the hat would reach the last print."
   ],
   "HI-B7": [
    "pass",
@@ -110,44 +110,35 @@
  },
  "faults": [
   {
-   "id": "HI-B6",
-   "at": 53.6,
-   "what": "The key picture cannot be seen as planned: after the lens draws back 1.2 m, the roof below the gap hides you and the last prints, and the watcher's head lies beside the gap against the dark loft instead of against the snow. All three together are never in view. Kneeling man, one-way line and black head must all lie inside the opening, tested by a sight line through the gap, and be held clearly longer than the present 0.7 s.",
-   "weight": "serious"
-  },
-  {
-   "id": "B2",
-   "at": 0.6,
-   "what": "The opening action happens behind the lens. You leave the picture at about 0.6 s and return at about 3.2 s; stop, arms out and kneel (1.3-2.3) are never seen. For two and a half seconds of the hook there are only prints and a moving camera.",
-   "weight": "serious"
-  },
-  {
-   "id": "B10",
-   "at": 53.8,
-   "what": "route_check.mjs prints 2 problems (watcher's head off the right edge 53.8-54.2; machine at 10.6) although the storyboard reports a clean result. It lacks rows for you in 0-3.4 s and any test of what the roof hides.",
+   "at": 57.3,
+   "what": "The notice board (-1.15, 1.3) stands right behind the woman (-0.86, 1.1): from 57.5 to 58.4 her head covers about x 0.22-0.62 while the board is at 0.38-0.72, so much of VIEHMARKT MÄRZ 1922 is hidden just when it should be read; at 0.4 m wide it is also only about 185 px across. Move it clear of her and make it larger.",
    "weight": "small"
   },
   {
-   "id": "HI-T2",
-   "at": 50.0,
-   "what": "The kept pauses (knocks, 37.8, 50.0, 55.4) are not listed in approved.md.",
+   "at": 59.7,
+   "what": "The prints for 'इन्हीं' are now in the picture, but as a thin line at x 0.19-0.28 while you stand at x 0.30 in front of it: your coat hides the far part and only two or three prints show at your edge. Move you right or the line left. The check tests one point, not what stands before it.",
    "weight": "small"
   },
   {
-   "at": 46.3,
-   "what": "Policeman 1 is at the hollow (1.55, -5.12) until 45 s and has his hand on the tile at the gap about 2 m away at 46.7. No walk is written, so he may pop or slide there.",
+   "at": 46.8,
+   "what": "Policeman 1 now has a walk, but no end place. Near the left edge of the hole his face is at x 0.10 or outside the picture (z -3.5, x 1.1), so the squint may be cut; and he is 'behind the lens when it turns' at 48.6 although the lens only moves forward past him. Give his place, a row in route_check, and his exit to the side.",
    "weight": "small"
   },
   {
-   "at": 59.4,
-   "what": "Your arm points to 'these very prints', but the nearest prints are outside the left edge; only the line from about 3 m out shows, small, at the left. The word 'इन्हीं' needs them clearer.",
+   "at": 52.4,
+   "what": "The glove's tile edge is not named. The hole's right edge is outside the picture until about 53.1 (x 1.6 at 52.4), so a hand there would be missed. Only the lower edge, at about x 0.3-0.4 m, is in view then (picture 0.80-0.95, 0.75).",
    "weight": "small"
   },
   {
-   "at": 12.0,
-   "what": "Five people are shown asleep, then six pairs of shoes stand in the row. The sixth, the maid, is only in logic.md; a careful viewer may count.",
+   "at": 3.8,
+   "what": "Six pairs of shoes stand on the board all film, but the maid came only on the afternoon of 31 March. Her pair must be missing on the morning of the tracks and two weeks before, and appear with the suitcase at 32.6. The suitcase at x 2.05 would be cut by the right edge (picture 0.91); bring it nearer.",
+   "weight": "small"
+  },
+  {
+   "at": 55.9,
+   "what": "The text says the figure is left behind on the right as the lens turns left. By the route the lens moves the other way: he sweeps close across the picture and leaves at the left by about 56.1. Build for that, with the points of light not smeared across the frame.",
    "weight": "small"
   }
  ],
- "summary": "A rich, careful plan whose voice, props and facts hold up, but the two most important pictures fail on the camera route: the opening action is behind the lens from 0.6 to 3.2 s, and in the held picture the roof hides the kneeling man while the watcher is black on black. Judged from the storyboard, route numbers and speech recognition; nothing was heard."
+ "summary": "All four sent-back checks are repaired: the kneeling man, the one-way prints and the black head now lie together in the hole for 1.9 s, and the opening is in front of the lens. Judged by route numbers, word times and silence measurements only (I cannot hear); six small placement points remain to settle in the build."
 }

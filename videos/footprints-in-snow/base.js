@@ -2,6 +2,7 @@
 import * as THREE from 'three';
 import { blendKeepAlpha, fbm, merge, paintedTexture, roundedBox, softSprite } from 'cutout';
 
+export const at0 = (g, x, y, z) => g.translate(x, y, z);
 export const TAU = Math.PI * 2;
 export const V = (x, y, z) => new THREE.Vector3(x, y, z);
 export const clamp01 = (u) => Math.min(1, Math.max(0, u));

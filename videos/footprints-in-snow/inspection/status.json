@@ -19,9 +19,14 @@
    "2026-12-31 03:55 UTC",
    "storyboard",
    "69.0 s; route tested on paper"
+  ],
+  [
+   "2026-12-31 04:19 UTC",
+   "build",
+   "world, people, props, camera in; one-go check running"
   ]
  ],
- "stage": "storyboard",
- "note": "69.0 s; route tested on paper",
- "time": "2026-12-31 03:55 UTC"
+ "stage": "build",
+ "note": "world, people, props, camera in; one-go check running",
+ "time": "2026-12-31 04:19 UTC"
 }

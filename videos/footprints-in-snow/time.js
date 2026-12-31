@@ -25,7 +25,7 @@ const KEYS = [[0, 'morn'], [9.9, 'morn'], [10.4, 'dim'], [10.8, 'dim'], [11.7, '
 export function hour(T) { const h = { morn: 0, dim: 0, night: 0, past: 0, dusk: 0, april: 0, loft: 0 }; let i = 0; while (i < KEYS.length - 2 && T >= KEYS[i + 1][0]) i++; const u = sm(KEYS[i][0], KEYS[i + 1][0], T); h[KEYS[i][1]] += 1 - u; h[KEYS[i + 1][1]] += u; return h; }
 export const byHour = (o) => (T) => { const h = hour(T); let v = 0; for (const k in h) v += h[k] * o[k]; return v; };
 /** the house door: 1 open (inwards), 0 shut */
-export const doorAt = (T) => (T < 15 ? 1 : T < EV.enter - 0.4 ? 1 - sm(EV.shut - 0.35, EV.shut + 0.1, T) : T < 64 ? sm(EV.enter - 0.2, EV.enter + 0.35, T) : sm(EV.swing - 0.12, EV.swing + 0.42, T));
+export const doorAt = (T) => (T < 10.5 ? 1 : T < 20 ? 0 : T < EV.enter - 0.4 ? 1 - sm(EV.shut - 0.35, EV.shut + 0.1, T) : T < 64 ? sm(EV.enter - 0.2, EV.enter + 0.35, T) : sm(EV.swing - 0.12, EV.swing + 0.42, T));
 /** the machine room's right leaf */
 export const barnAt = (T) => (T > 15 ? 0 : 0.12 + 0.88 * sm(EV.push, EV.push + 0.45, T));
 /** are the stranger's tracks in the snow? They belong to one morning */
