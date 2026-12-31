@@ -1,0 +1,216 @@
+{
+ "gate": "picture",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-31 04:39 UTC",
+ "subject": "scene.js",
+ "subject_sha": "6901507a0dd7cff010af06e833eb5bd4d255e0ed42471be086ed97e3d837620d",
+ "sources": "c05d5e8c0697730d772467909fe4f0a170d6dfe749953dc2195322fc8db73e2d",
+ "items": {
+  "P1": [
+   "pass",
+   "Ran both myself: all 16 beats PASS at 0.1 s, camera PASS on all 7 rules (jolt 12, tremble 0.29, turn 153). The faults below are ones the numbers do not see."
+  ],
+  "P2": [
+   "pass",
+   "Camera path: height turns 0.4 and tilt 1.3 per 10 s, tremble 0.29 deg, no wobble. Stills every 0.3-0.5 s move one way without a bob (30.2-36.2 s slow push; 42.4-43.4 s through the window)."
+  ],
+  "P3": [
+   "pass",
+   "Faces sharp at 9.0, 35.6, 45.8, 49.4, 64.1 s full size; only the background is soft. Judged on stills without motion blur."
+  ],
+  "P4": [
+   "fail",
+   "58.47-58.50 s: the last of the sheet at clerk A's feet is gone in one frame. 43.0-43.03 s: clay lamp and flowers appear on the far side in one frame while in the picture. 4.7-7.1 s: a black hairline flickers on and off across the hem of her sari. Joins at 4.1, 7.8, 11.8, 15.8, 19.6, 24.2, 27.5, 30.3, 36.2, 41.9, 48.5, 50.8, 62.6, 67.8 are clean."
+  ],
+  "P5": [
+   "pass",
+   "42.4-43.5 s night slides to dawn, 62.3-62.9 s wall turns yellow, 68.5-70.1 s sunset to night: all glide. 36.80 s the light drops for about 0.15 s as the lamp breaks and the oil then flares: has a cause."
+  ],
+  "P6": [
+   "pass",
+   "36.9-38.5 s his run, 51.4-53.0 s the clerks, 64.7-65.4 s the girl, 66.1-67.4 s the seller: feet alternate and stand on the ground. No gliding seen."
+  ],
+  "P7": [
+   "pass",
+   "Seller goes home seen from behind, 66.1-68.9 s. The clerks cross sideways. At 39.0-39.4 s you back against the door on purpose, two steps."
+  ],
+  "P8": [
+   "na",
+   "No animals in the film."
+  ],
+  "P9": [
+   "fail",
+   "55.3-56.9 s: clerk A's arm under the sheet is stretched into a thin black line from his shoulder across the picture and out at the right edge, then whips back by 57.0 s. 51.4-53.0 s: the hands on the trunk are sunk in its lid while the free arms stick out empty."
+  ],
+  "P10": [
+   "fail",
+   "51.4-53.0 s: the tin trunk seems to hang between the clerks: their near hands are buried in the lid, no grip on a handle can be seen (scene test says they are there). Door 38.80-38.95, lantern 36.4, ticket 64.4, bicycle 66.5: hand on them. The bell rope alone is the scare."
+  ],
+  "P11": [
+   "pass",
+   "Clerk B sits on the trunk with bent knees, 59.2-62.8 s; the village woman sits on the ground, 47.8-50.7 s; you slide down against the door, 41.0-41.9 s."
+  ],
+  "P12": [
+   "fail",
+   "18.37-18.55 s: in the middle of her turn, the first scare, she is a plank as thin as the kilometre stone, both hands on one spot. Your own turn at 30.53-30.60 s is narrow too but shorter."
+  ],
+  "P13": [
+   "pass",
+   "You: proud 9.0, pity 10.5, kind 13.0, relief 31.0, doubt 34.1, glance 35.6, shriek 36.2, sobbing 41.4. Pointsman scared, old man dread, boy laughing 45.8. Woman sorrow 49.4. Clerks scared 52.2, laughing 59.6. Seller friendly, girl happy 64.4. Small slip: the ticket lies over his mouth at 64.1."
+  ],
+  "P14": [
+   "pass",
+   "Shadows start at the feet and fall one way in each hour (2.5, 49.4, 59.6, 65.5 s); soft."
+  ],
+  "P15": [
+   "pass",
+   "Lantern: falls 36.57, glass 36.80, fire 36.95, small flame still at 38.45 s. Sheet: slides 58.16-58.44, over the arm 58.5 s. Weeds: grow 54.6-56.4, gone 58.1 s."
+  ],
+  "P16": [
+   "pass",
+   "Measured clearance never under 0.23 m. 42.5-43.1 s the lens goes through the open window and under the bell without touching. Wagons fill the picture for about 0.4 s each, planned."
+  ],
+  "P17": [
+   "pass",
+   "Name board in three scripts whole and still 44.2-46.2 s; station master, tickets, wagon marks, 1967 calendar and stone 42 are right and inside their edges."
+  ],
+  "P18": [
+   "pass",
+   "Nothing headless. The face in the window at 60.4-62.4 s has clear space round it."
+  ],
+  "P19": [
+   "pass",
+   "Fastest turn 153 deg/s at 51.2 s; pushes last longer than 0.3 s."
+  ],
+  "P20": [
+   "pass",
+   "She is not seen before 32.4 s behind you; the sheet falls on \"ही नहीं\" 58.2 s; the window face comes after the joke. 8.5 s: the name board is readable early, harmless."
+  ],
+  "P21": [
+   "pass",
+   "Longest wagon-only stretch about 0.5 s (24.0-24.4, 26.6-27.0 s). The passing train fills 53.3-55.1 s but its windows and doors run by, and it is the line."
+  ],
+  "P22": [
+   "pass",
+   "Rust and rivets on wagons, ballast, bell, buckets, water tank, bicycle, creepers, damp walls: level of the best films. Exceptions listed under also (leaves, pale shape on the floor)."
+  ],
+  "P23": [
+   "pass",
+   "You: open mouth on \"दीदी\" 13.70 s. She: open at 34.7 and 35.6 s on her question. The pointsman tells while the narrator tells. Judged on stills, not in motion."
+  ],
+  "P24": [
+   "pass",
+   "All 16 beats are there. Sound was not judged at this gate."
+  ],
+  "P26": [
+   "pass",
+   "Plain brass button on the cap, no railway emblem, no cross."
+  ],
+  "P25": [
+   "pass",
+   "71.20-71.67 s hold the same picture as 0.00: same train, moon, lamp."
+  ],
+  "HI-P1": [
+   "pass",
+   "Checked sari, palash flower and chin dots, dhoti and waistcoat, gamchha, tuft on a shaved head, salwar kameez: Indian at a glance."
+  ],
+  "HI-P2": [
+   "pass",
+   "0-42 s dark blue night, one warm lantern, faces readable at 13.0 and 31.0 s."
+  ],
+  "HI-P3": [
+   "pass",
+   "35.0 wide eyes, 35.6 glance with teeth, 36.2 shriek with drained face, 39.4 hair on end, 41.4 sobbing."
+  ],
+  "HI-P4": [
+   "pass",
+   "White captions all through; no colour plan was approved."
+  ],
+  "HI-P5": [
+   "pass",
+   "Clay pot on a stand, fire buckets, marigolds with clay lamp, 1967 calendar, gamchha, bicycle on the wall."
+  ],
+  "HI-P6": [
+   "pass",
+   "All seven numbers inside calm/hindi.json, measured again by me."
+  ],
+  "HI-P7": [
+   "pass",
+   "Pictures only, 15.8, 19.4, 26.2, 30.2, 34.4 s: the woman across the rails came nearer behind the train, her place is empty, and now she is right behind him. Clear without words."
+  ],
+  "HI-P8": [
+   "pass",
+   "Compared with boards I drew of ten Hindi films (Milk Packet's board did not render, compared by its description only): no face, clothes or build repeats. Indian dress or things in every scene."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P9",
+   "at": 55.3,
+   "what": "55.3-56.9 s, the still picture on 'बयालीस साल बंद रहा': clerk A's right arm is a black line stretched from under the sheet across the picture and out at the right, then whips back at 56.9-57.0 s. In acts.js his hand still follows TRUNK.carry until 57.0 although he has stood at the door since 54.55.",
+   "weight": "serious"
+  },
+  {
+   "id": "P10",
+   "at": 51.4,
+   "what": "51.4-53.0 s: the trunk hangs between the clerks with no visible grip; near hands are inside the lid, free arms stick out.",
+   "weight": "small"
+  },
+  {
+   "id": "P12",
+   "at": 18.4,
+   "what": "18.37-18.55 s: she is a thin plank in the middle of her turn, on the first scare.",
+   "weight": "small"
+  },
+  {
+   "id": "P4",
+   "at": 58.5,
+   "what": "the heap of sheet at clerk A's feet vanishes in one frame.",
+   "weight": "small"
+  },
+  {
+   "id": "P4",
+   "at": 43.03,
+   "what": "clay lamp and flowers appear across the rails in one frame, in the open picture.",
+   "weight": "small"
+  },
+  {
+   "id": "P4",
+   "at": 5.5,
+   "what": "4.7-7.1 s: a black hairline with dots flickers across the hem of her white sari and the ground beside it (5.5, 6.0, 6.9, 7.1 s; again 19.4 s).",
+   "weight": "small"
+  },
+  {
+   "at": 2.5,
+   "what": "1.0-7.8 s and 15.8-18.3 s: from behind she does not read as a woman with open hair. The hair is one smooth bulb, widest at the top, narrowing to a zigzag edge over a short white block: a hot-air balloon or a shuttlecock. It is the first picture of the ghost and stands large in the middle for five seconds under 'सफ़ेद साड़ी, खुले बाल'. It needs a head, shoulders and hair falling straight or wider downwards, as in her front view at 19.4 s, which works.",
+   "weight": "serious"
+  },
+  {
+   "at": 56.0,
+   "what": "55.3-57.5 s: the tree over the roof has clumps of leaves hanging in the bare grey sky with no twig to them.",
+   "weight": "small"
+  },
+  {
+   "at": 40.0,
+   "what": "38.7-41.9 s: a pale see-through shape like a chair or bench lies on the red floor at lower right with nothing there to cause it.",
+   "weight": "small"
+  },
+  {
+   "at": 61.0,
+   "what": "60.65-61.4 s: the open register stands blank in front of clerk B's chest right under his chin, his fists two black dots on it: looks like a box with eyes.",
+   "weight": "small"
+  },
+  {
+   "at": 64.1,
+   "what": "the seller holds the ticket over his own mouth, as if eating it.",
+   "weight": "small"
+  },
+  {
+   "at": 62.65,
+   "what": "62.55-62.9 s: the 1967 clerks and the 2009 seller stand side by side at the same wall; for half a second they look like one group.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The scare works without words and the camera, faces and place are good, but two things must be repaired before the render: her back view looks like a balloon in the first seconds, and clerk A's arm is stretched across the picture at 55.3-56.9 s. Judged from stills, strips and measurements only; nothing was heard and sound was not judged."
+}
