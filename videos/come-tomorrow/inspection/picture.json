@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 1,
- "passed": false,
- "time": "2026-12-31 04:36 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-31 04:45 UTC",
  "subject": "scene.js",
- "subject_sha": "633b9227bbac92642482c92e30123f4b05766a145687201aa4ba432a75de2d46",
- "sources": "8ea3b7410893920f5516aa51e5940392c9d6226bb21eb553cf453fb088905438",
+ "subject_sha": "de5307384ececaedae33734f74651332dc1ab266a9991dee0361c262403af7d0",
+ "sources": "dcff234e5ed0c709ffbcb6f72e3d15140c496231c672c55446a938f29571658e",
  "items": {
   "P1": [
    "pass",
@@ -41,7 +41,7 @@
   ],
   "P9": [
    "fail",
-   "0-7.8 s: sleeping mother's arm lies in front of her chin and ends in the air, no shoulder. 51.1-51.3 s: both the boy's arms are cut stubs while the slate stands with no hand on it; a stub of the left arm stays on his shirt to 65.8 s"
+   "Sleeping mother's arm is repaired: 0-7 s it starts at the blouse and lies on the quilt, nothing crosses her chin. 51.07-51.27 s a hand now holds the slate, but the other arm is still a cut stub on his shirt for 0.2 s, and at 52.5 s a loose black stub sits beside the pocket"
   ],
   "P10": [
    "pass",
@@ -52,20 +52,20 @@
    "11-13 and 30-32 s both sit on mat and floor on folded lungi and sari; nobody in a seat"
   ],
   "P12": [
-   "fail",
-   "3-7.8 s: sleeping mother's head is a bare brown ball, hair out of sight, with loose strokes for a face and no neck. 46.80-46.87 s: she turns paper-thin as she flips"
+   "pass",
+   "3.0, 5.0, 7.0 s full size: sleeping mother has hair with a parting, flowers, plait, neck, necklace and blouse shoulder and reads as a sleeping woman. 46.80-46.87 s: about half width as she turns, no longer paper-thin"
   ],
   "P13": [
-   "fail",
-   "66.1-69.3 s, close: mother's own arm runs as a black line across her cheek and open mouth to his hair. Other faces read: joy 5.0, dread 7.25, shriek 63.6 s"
+   "pass",
+   "66.1, 66.5, 67.3, 68.6, 69.0 s: no arm crosses her face, it runs below the faces to his arm. Relief 66.5, sadness 67.3, dread 69.0 s all read; the slate's top edge covers his mouth from 68 s but the eyes carry it"
   ],
   "P14": [
    "pass",
    "Soft disc under the boy's feet at 34 and 52-65 s, mother's shadow falls right on the door at 47 s away from the lantern; none black"
   ],
   "P15": [
-   "fail",
-   "40.15-40.45 s: splash drops fly but the feet stand on dry red floor, the water stops beside them. Other effects finish: knock dust, lamp out 16.3 then smoke 16.75 s"
+   "pass",
+   "39.55-40.75 s: both feet stand in the white water and the drops fly from it at 40.15 and 40.45 s"
   ],
   "P16": [
    "pass",
@@ -85,23 +85,23 @@
   ],
   "P20": [
    "fail",
-   "39.2-39.4 s: the white sheet at the door fills the lower picture before 'पैर गीले', and 1.7 s before 'सफ़ेद पानी' is said"
+   "39.2-39.3 s: the white water at the door is still in frame on 'तभी' and 'पैर', before the feet and before 'सफ़ेद पानी'"
   ],
   "P21": [
    "fail",
-   "37.1-37.35 s: on 'बाहर वाली' only bare wall and the trunk are in frame"
+   "37.1-37.25 s: still only wall, trunk and quilts while 'बाहर वाली' is spoken; the shadow is there by 37.5 s"
   ],
   "P22": [
-   "fail",
-   "37.5-39 s and every wide of the curtain: the shadow's head and body are covered in a grid of red and black dots. The rest is rich: lime wash, latch, wet slabs, tiled roofs"
+   "pass",
+   "37.5, 38.0, 38.6 s large and 0-12.5, 70.5-71 s small: the shadow is one even dark shape with lips, nose and plait, no dots; the cloth keeps a plain weave"
   ],
   "P23": [
    "pass",
    "3.2-5 s the shadow's mouth opens on her words, 11.25-12.75 s mother's mouth opens and shuts with the whisper, 63.6-65.3 s hers behind the bars; at 66-69 s mother wails, not speech"
   ],
   "P24": [
-   "fail",
-   "Mother should hide her face against his back at 67.3 s so that he is alone with the slate; she stands beside him facing the lens, mouth wide open. The water does not go round his toes"
+   "pass",
+   "67.3-69 s: her head leans on his with eyes shut and lips pressed, not hidden behind him but no longer pulling the eye; water is round his feet at 39.7 s"
   ],
   "P25": [
    "pass",
@@ -146,100 +146,33 @@
  },
  "faults": [
   {
-   "id": "P22",
-   "at": 37.5,
-   "what": "37.5-39.0 s large, and 0-13 s, 70.5-71.1 s small: a regular grid of red and black dots shows through her shadow, on head, neck and body. On the film's key picture it looks like a spotted dress or holes, not a shadow. The curtain's print must not show in the dark part.",
-   "weight": "serious"
-  },
-  {
-   "id": "P12",
-   "at": 3.0,
-   "what": "3-7.8 s, in the foreground: sleeping mother does not read as a sleeping woman. From this side her head is a bald brown ball with scattered strokes, no hair, no neck. She is half of the scary connection.",
-   "weight": "serious"
-  },
-  {
-   "id": "P9",
-   "at": 0.0,
-   "what": "0-7.8 s: sleeping mother's arm is a black stick in front of her chin; its upper end stops in the air over the quilt, not at a shoulder. In the picture from the first frame.",
-   "weight": "serious"
-  },
-  {
-   "id": "P15",
-   "at": 39.7,
-   "what": "39.7-40.75 s close-up on 'पैर गीले हो जाते हैं': his feet are on dry red floor. The white water stops beside them and never touches; drops splash from nothing.",
-   "weight": "serious"
-  },
-  {
-   "id": "P13",
-   "at": 66.1,
-   "what": "66.1-69.3 s close-up: mother's arm crosses her own face, a black line over cheek and open mouth, to a hand on top of his hair. It lasts 3 s and does not look like a hug.",
-   "weight": "serious"
-  },
-  {
-   "id": "P24",
-   "at": 67.3,
-   "what": "67.3-69.3 s: mother wails at the lens with her mouth wide open while he reads the slate; the storyboard had her face hidden against him. It pulls the eye from his dread. Same repair as P13.",
-   "weight": "small"
-  },
-  {
    "id": "P9",
    "at": 51.1,
-   "what": "51.1-51.3 s: both his arms are short stubs and the slate stands in the air without a hand; from 51.3 to 65.8 s a black stub sits on his left shoulder where the arm goes into the shirt.",
-   "weight": "small"
-  },
-  {
-   "id": "P12",
-   "at": 46.8,
-   "what": "46.80-46.87 s: mother is a paper-thin strip as she turns at the door.",
+   "what": "51.07-51.27 s: his left arm is a short stub on the shirt before it reaches the curtain; at 52.5 s a loose black stub beside the pocket where the arm dips into the shirt.",
    "weight": "small"
   },
   {
    "id": "P20",
    "at": 39.2,
-   "what": "39.2-39.4 s: the lens passes the white sheet at the door before the wet feet and before 'सफ़ेद पानी'.",
+   "what": "39.2-39.35 s: the lens passes the white water at the door before the wet feet and before 'सफ़ेद पानी'. Unchanged.",
    "weight": "small"
   },
   {
    "id": "P21",
    "at": 37.1,
-   "what": "37.1-37.35 s: only bare wall and trunk while 'बाहर वाली' is spoken.",
+   "what": "37.1-37.3 s: only wall and trunk on 'बाहर वाली'. Unchanged, a quarter second.",
    "weight": "small"
   },
   {
-   "at": 70.5,
-   "what": "70.5-70.85 s: the boy sleeps with the quilt cutting straight through his face, one eye on each side of the cloth, and a hand sticks up through the quilt. The user has named 'stuck inside something' before (H3), and it is the last picture before the loop.",
-   "weight": "serious"
-  },
-  {
-   "at": 55.8,
-   "what": "55.7-65 s: her fingers look like jointed metal rods with shiny gold tips, evenly spaced, with no hand behind; more machine than dead flesh.",
-   "weight": "small"
-  },
-  {
-   "at": 61.0,
-   "what": "60.2-65.2 s: the finger row covers her mouth, so the too-wide smile and the words of 'ठीक है बेटा' are half hidden.",
-   "weight": "small"
-  },
-  {
-   "at": 35.25,
-   "what": "33.75, 35.25, 36.9, 57.0 s: the breath is a white smudge lying on the mouth or teeth, off centre; it reads as a stain, not as breath leaving.",
+   "at": 70.99,
+   "what": "70.93-71.1 s and 0.0 s: his hands and forearms come up through the quilt instead of over its edge; no longer through his face.",
    "weight": "small"
   },
   {
    "at": 47.0,
-   "what": "47.0-47.5 s: mother stands in front of the door with one arm out to the side; she does not press on it.",
-   "weight": "small"
-  },
-  {
-   "at": 28.9,
-   "what": "28.75-29.0 s: the caption lies on top of the chalk words on our door.",
-   "weight": "small"
-  },
-  {
-   "at": 25.75,
-   "what": "25.7-25.9 s: the far end of the lane is an empty dark blue field, no houses.",
+   "what": "47.0-47.4 s: one palm is now high towards the door, the other arm is not seen; it reads as a wave more than as pressing the door shut.",
    "weight": "small"
   }
  ],
- "summary": "World, faces, light, camera and loop are strong, but six visible faults remain: dots all over her shadow, sleeping mother's ball head and her loose arm, dry feet on 'wet feet', mother's arm across her face, and the quilt through the boy's face before the loop. Judged from the sheets, 134 stills at half-second steps, 105 close-run stills and 16 full-size stills; there is no film yet and no sound was judged."
+ "summary": "All six serious faults of round 1 are gone: clean shadow, a sleeping mother with hair and neck, her arm on the quilt, feet in the water, no arm across her face, quilt below the sleeping boy's face. Only quarter-second slips remain. Judged from the one-go sheets and 82 fresh stills, 20 of them full size; the repair was checked with the full one-go run, so there are no repaired_ sheets; no film and no sound was judged."
 }

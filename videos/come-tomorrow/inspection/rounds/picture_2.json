@@ -1,0 +1,178 @@
+{
+ "gate": "picture",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-31 04:45 UTC",
+ "subject": "scene.js",
+ "subject_sha": "de5307384ececaedae33734f74651332dc1ab266a9991dee0361c262403af7d0",
+ "sources": "dcff234e5ed0c709ffbcb6f72e3d15140c496231c672c55446a938f29571658e",
+ "items": {
+  "P1": [
+   "pass",
+   "Re-ran both: 'all measured beats PASS' (19 beats), all 7 camera lines PASS with calm.json"
+  ],
+  "P2": [
+   "pass",
+   "Numbers: 1.7 height changes and 3.1 tilt changes per 10 s, no wobble, tremble 0.51 deg, hardest jolt 28 at 70.2 s; the half-second frames 52-65 s show an even creep"
+  ],
+  "P3": [
+   "pass",
+   "Faces and subjects sharp at full size at 5.0, 47.2, 57.0, 61.0, 68.5 s; only the near door beam blurs at 17.0-17.4 and 29.2-29.5 s"
+  ],
+  "P4": [
+   "pass",
+   "Opened all 18 joins and the runs at 59.2-60.1 and 65.3-65.8 s: her face rises and sinks in steps, nothing vanishes in one frame"
+  ],
+  "P5": [
+   "pass",
+   "32.43 and 42.90 s: only a lantern flicker with a knock, same shadow places before and after; 69.75-70.3 s the day glides"
+  ],
+  "P6": [
+   "pass",
+   "50.4-50.9, 65.8-66.1 s real leg steps; the boy's feet stay planted 52-65 s; her small steps at 23.7-25.1 s have moving feet"
+  ],
+  "P7": [
+   "pass",
+   "She is seen from behind at 23.7-25.1 and 27.3-28.8 s, mother from behind running to the door 46.6-46.8 s; nobody walks backwards"
+  ],
+  "P8": [
+   "na",
+   "No animal in any frame"
+  ],
+  "P9": [
+   "fail",
+   "Sleeping mother's arm is repaired: 0-7 s it starts at the blouse and lies on the quilt, nothing crosses her chin. 51.07-51.27 s a hand now holds the slate, but the other arm is still a cut stub on his shirt for 0.2 s, and at 52.5 s a loose black stub sits beside the pocket"
+  ],
+  "P10": [
+   "pass",
+   "50.4-51.0 s his hand is on the slate, 51.3-51.4 s a hand on the curtain, 57.0 s fingers on the slate; the gap at 51.1-51.3 s is under P9"
+  ],
+  "P11": [
+   "pass",
+   "11-13 and 30-32 s both sit on mat and floor on folded lungi and sari; nobody in a seat"
+  ],
+  "P12": [
+   "pass",
+   "3.0, 5.0, 7.0 s full size: sleeping mother has hair with a parting, flowers, plait, neck, necklace and blouse shoulder and reads as a sleeping woman. 46.80-46.87 s: about half width as she turns, no longer paper-thin"
+  ],
+  "P13": [
+   "pass",
+   "66.1, 66.5, 67.3, 68.6, 69.0 s: no arm crosses her face, it runs below the faces to his arm. Relief 66.5, sadness 67.3, dread 69.0 s all read; the slate's top edge covers his mouth from 68 s but the eyes carry it"
+  ],
+  "P14": [
+   "pass",
+   "Soft disc under the boy's feet at 34 and 52-65 s, mother's shadow falls right on the door at 47 s away from the lantern; none black"
+  ],
+  "P15": [
+   "pass",
+   "39.55-40.75 s: both feet stand in the white water and the drops fly from it at 40.15 and 40.45 s"
+  ],
+  "P16": [
+   "pass",
+   "17.0-17.5 and 29.0-29.6 s the lens goes through the opening above the door with beam below and sky or ceiling above, not through wood"
+  ],
+  "P17": [
+   "pass",
+   "The Kannada words are whole on door B 18.7-20.4, Ajji's door 22.2-23.3, our door 26.7, slate 50.2 and 68-68.8 s, inside their edges and held over 0.5 s"
+  ],
+  "P18": [
+   "pass",
+   "Back wall at 29.7-34 s: uniform on a peg, calendar, TV; the clothes read as clothes, nothing looks like a headless person"
+  ],
+  "P19": [
+   "pass",
+   "Fastest turn 253 deg/s at 37.2 s; the push on the laugh runs 62.1-62.75 s, the push to the boy 7.7-9 s"
+  ],
+  "P20": [
+   "fail",
+   "39.2-39.3 s: the white water at the door is still in frame on 'तभी' and 'पैर', before the feet and before 'सफ़ेद पानी'"
+  ],
+  "P21": [
+   "fail",
+   "37.1-37.25 s: still only wall, trunk and quilts while 'बाहर वाली' is spoken; the shadow is there by 37.5 s"
+  ],
+  "P22": [
+   "pass",
+   "37.5, 38.0, 38.6 s large and 0-12.5, 70.5-71 s small: the shadow is one even dark shape with lips, nose and plait, no dots; the cloth keeps a plain weave"
+  ],
+  "P23": [
+   "pass",
+   "3.2-5 s the shadow's mouth opens on her words, 11.25-12.75 s mother's mouth opens and shuts with the whisper, 63.6-65.3 s hers behind the bars; at 66-69 s mother wails, not speech"
+  ],
+  "P24": [
+   "pass",
+   "67.3-69 s: her head leans on his with eyes shut and lips pressed, not hidden behind him but no longer pulling the eye; water is round his feet at 39.7 s"
+  ],
+  "P25": [
+   "pass",
+   "Last word ends 70.65, film ends 71.1 s; 71.07 and 0.00 s are the same picture, place and light"
+  ],
+  "P26": [
+   "pass",
+   "Calendar at 32 s shows a plain temple drawing, TV and scooter carry no mark; no cross or logo seen"
+  ],
+  "HI-P1": [
+   "pass",
+   "Ilkal-type sari, plait with orange flowers, vermilion line, bangles at 12 s; madras lungi on the boy; Ajji's check sari and bun at 22 s"
+  ],
+  "HI-P2": [
+   "pass",
+   "Dark blue rain outside at 17-28 s, one warm lantern inside at 29.7 s, faces readable"
+  ],
+  "HI-P3": [
+   "pass",
+   "Dread 7.25, drained with hair on end 45.25, breathless 57.75, shriek 62.75-63.75 s"
+  ],
+  "HI-P4": [
+   "pass",
+   "Captions white in every frame seen; no colour plan was approved"
+  ],
+  "HI-P5": [
+   "pass",
+   "Niche lamp 15.75, iron latch, brass pots 40.75, coir mats and striped quilts, calendar, tulsi pot and cycle 26.25 s"
+  ],
+  "HI-P6": [
+   "pass",
+   "All seven numbers inside the limits: jolt 28/105, tremble 0.51/1.25, stops 2.3/4.2, turn 253/345"
+  ],
+  "HI-P7": [
+   "pass",
+   "5.25-7.25 s without words: a woman with a plait stands outside the window while the woman with the plait lies beside him. Clear, though the faults under P12 and P22 weaken it"
+  ],
+  "HI-P8": [
+   "pass",
+   "Compared with the cast files of eleven earlier Hindi films and pictures described in the cast table: no same hair, clothes and colours together. Sari, lungi, or the lane's South Indian doors in every scene"
+  ]
+ },
+ "faults": [
+  {
+   "id": "P9",
+   "at": 51.1,
+   "what": "51.07-51.27 s: his left arm is a short stub on the shirt before it reaches the curtain; at 52.5 s a loose black stub beside the pocket where the arm dips into the shirt.",
+   "weight": "small"
+  },
+  {
+   "id": "P20",
+   "at": 39.2,
+   "what": "39.2-39.35 s: the lens passes the white water at the door before the wet feet and before 'सफ़ेद पानी'. Unchanged.",
+   "weight": "small"
+  },
+  {
+   "id": "P21",
+   "at": 37.1,
+   "what": "37.1-37.3 s: only wall and trunk on 'बाहर वाली'. Unchanged, a quarter second.",
+   "weight": "small"
+  },
+  {
+   "at": 70.99,
+   "what": "70.93-71.1 s and 0.0 s: his hands and forearms come up through the quilt instead of over its edge; no longer through his face.",
+   "weight": "small"
+  },
+  {
+   "at": 47.0,
+   "what": "47.0-47.4 s: one palm is now high towards the door, the other arm is not seen; it reads as a wave more than as pressing the door shut.",
+   "weight": "small"
+  }
+ ],
+ "summary": "All six serious faults of round 1 are gone: clean shadow, a sleeping mother with hair and neck, her arm on the quilt, feet in the water, no arm across her face, quilt below the sleeping boy's face. Only quarter-second slips remain. Judged from the one-go sheets and 82 fresh stills, 20 of them full size; the repair was checked with the full one-go run, so there are no repaired_ sheets; no film and no sound was judged."
+}
