@@ -11,7 +11,7 @@ export function skullGeo(seg = 72) {
     const x = p.getX(i), y = p.getY(i), z = p.getZ(i), az = Math.atan2(x, z), f = z > 0 ? 1 : 0; let r = 1, d = 0;
     const eye = Math.max(g2(Math.abs(x) - 0.36, (y + 0.12) * 1.1, 0.135), 0) * f, core = sm(0.35, 0.85, eye), nose = f * Math.exp(-((x / 0.075) ** 2)) * sm(-0.62, -0.5, y) * (1 - sm(-0.36, -0.22, y)), brow = f * Math.exp(-(((y - 0.1) / 0.07) ** 2)) * Math.exp(-(((Math.abs(x) - 0.34) / 0.26) ** 2)), cheek = f * g2(Math.abs(x) - 0.6, y + 0.4, 0.13), temple = g2(Math.abs(x) - 0.88, y - 0.02, 0.2) * (z > -0.2 ? 1 : 0), jaw = f * Math.exp(-((x / 0.36) ** 2)) * sm(-0.98, -0.72, y) * (1 - sm(-0.5, -0.36, y));
     r += -0.42 * core - 0.3 * nose + 0.06 * brow + 0.1 * cheek - 0.1 * temple + 0.2 * jaw; r += 0.012 * Math.sin(az * 5 + y * 7) + 0.03 * Math.max(0, -z) * (1 - y * y); d = Math.max(core, nose * 1.1);
-    let Y = y * r * 0.088, X = x * r * 0.071, Z = z * r * 0.092 + (y > 0 ? -0.008 * y : 0); if (Y < -0.071) Y = lerp(Y, -0.071, 0.75); p.setXYZ(i, X, Y + 0.074, Z);
+    let Y = y * r * 0.082, X = x * r * 0.077, Z = z * r * 0.092 + (y > 0 ? -0.008 * y : 0); if (Y < -0.071) Y = lerp(Y, -0.071, 0.75); p.setXYZ(i, X, Y + 0.074, Z);
     const sut = Math.exp(-(((x + 0.03 * Math.sin(z * 40)) / 0.018) ** 2)) * (y > 0.3 && z < 0.5 ? 0.5 : 0) + Math.exp(-(((z - 0.12 + 0.03 * Math.sin(x * 44)) / 0.02) ** 2)) * (y > 0.35 ? 0.5 : 0); a.copy(bone).lerp(stain, 0.35 + 0.4 * hash(Math.round(x * 6), Math.round(y * 7) + Math.round(z * 5)) * (1 - y)).multiplyScalar(1 - 0.5 * sut).lerp(dark, Math.min(1, d * 1.15)); c.set([a.r, a.g, a.b], i * 3);
   }
   g.setAttribute('color', new THREE.BufferAttribute(c, 3)); g.computeVertexNormals(); const parts = [g.toNonIndexed()];

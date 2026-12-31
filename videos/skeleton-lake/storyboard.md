@@ -15,7 +15,7 @@ A true mirror of the scene is drawn for the water. The dead stand on a layer tha
 
 ```
         snow peaks, first sun on them (Trishul side)
-   notch: way down to the camp   shrine (-2.15, -5.4): cairn, bell, cloth    slope of stones and old snow (empty)
+   notch: way down to the camp   shrine (-2.75, -5.4): cairn, bell, cloth    slope of stones and old snow (empty)
  tents, fire, 60 m off, 5 m down  <--- path      YOU (0, -3.35), your bag at your right, the board behind
  - - - - - - - - - - - - - - - - - - far shore - - - - - - - - - - - - - - - - - -
         bones in 20-50 cm of clear water, z -1 to -3; first hole in the ice at (0.05, -1.5)
@@ -49,7 +49,7 @@ Before: Milk packet (turbaned milkman, side-parted man), Manali (four hikers in 
 | 5 | 17.07 | **हवा** कम, **सिर** घूम रहा | you straighten up, a hand on your head on **सिर**, blink, sway one small step and catch yourself; quick white breaths; a crooked smile: of course, the thin air (relief that does not reach the eyes) | up to your face | thin breath, heart |
 | 6 | 19.57 | एक **राजा**, देवी **नाराज़**, **ओले**, सब मारे गए | the shore above stays empty and you look into the water, wondering. **In the water** a small procession crosses the far slope behind you, right to left, real steps: porter, drummer, king under a parasol, queen, with little oil lamps. On **नाराज़** the sky in the water goes dark; they stop and look up (awe, fear). On **ओले** white hail streaks through the water picture and the lake jumps with rings. On **सब** the lamps go out one by one and they fade into the dark water. Nobody is hit, nobody falls. On the shore not one stone of ice has fallen: you look up at the clear sky, palm out | back and down to the water | drum, small bells, thunder far, hail |
 | 7 | 25.05 | **तभी**, ठीक **पीछे**, **औरत** | the rings calm. Behind your reflection's shoulder, where nobody stands above, a woman comes clear, grey and still. We see her at 26.75; you only on **औरत** (28.8): the mouth falls open, shoulders up (dread) | slow push | breath behind you, music thins |
-| 8 | 29.77 | **झटके** से **पलटते**, पीछे **कोई नहीं** | you whip round, arms up to guard yourself, seen from behind: bare slope, old snow; to his left the shrine stands whole in the picture (x 0.23) and its bell, swinging in the wind, is the only thing that moves. Your shoulders heave. Held 0.5 s with almost no sound | past your shoulder | whoosh, bell, silence |
+| 8 | 29.77 | **झटके** से **पलटते**, पीछे **कोई नहीं** | you whip round, arms up to guard yourself, seen from behind: bare slope, old snow; to his left the shrine stands whole in the picture (x 0.25) and its bell, swinging in the wind, is the only thing that moves. Your shoulders heave. Held 0.5 s with almost no sound | past your shoulder | whoosh, bell, silence |
 | 9 | 32.13 | **बस हड्डियाँ**, **राजा** के लोगों की | you turn back by steps, lean over: she is gone from the water, only bones. You breathe out, hand on the heart, a weak laugh (relief), then a small bow of the head to the dead (respect) | back down to the bones | heart slows |
 | 10 | 35.45 | **जाँच**, एक साथ मरे ही **नहीं** थे | the lens slides over the bones: small white numbered paper tags of the scientists hang on thin pegs along the water's edge, a few skulls brown and mossy, others pale. You follow them with a pointing finger, counting; on **नहीं** the finger stops (thinking, brows down) | sideways over the bones | tags ticking in the wind |
 | 11 | 39.30 | **बारह सौ** साल, **हज़ार** साल बाद, **ग्रीस** | in the water, left of your reflection, five people of the first group come clear one after another, wool and silver. On **हज़ार** four on the right: long coats, red cap, headscarf. Both groups look at each other across you, strangers, puzzled. You above scratch your head and see none of it (we do) | back, then a push to the right group | low choir, two chords |
@@ -72,7 +72,7 @@ Before: Milk packet (turbaned milkman, side-parted man), Manali (four hikers in 
 | Bell of the shrine | on its frame | wind only, swings on its pin (`flies: wind`) | - | - | still, with snow |
 | Bone tags | on pegs in the shallow edge | wind only | - | snow and ice cover them | same pegs |
 | King's parasol, drum, basket, staff | drawn as one with their bearers, in the water picture only | their own hands or backs all the time | whenever the bearer is seen: 20.2-24.9, 39.4-50, 52.5-66 | fade in and out with the bearer, are covered by the ice with him | under the ice |
-| Procession's oil lamps | in their left hands | own hands | 20.2-24.9 | go out one by one on सब मारे गए, before the bearers fade; not lit again | - |
+| Procession's oil lamps | in their left hands | own hands | 20.2-24.9 | go out one by one on सब मारे गए, before the bearers fade; put away: nobody carries one at 39.4 or later | - |
 | Friends' mugs | in their hands | their own hands | all of beat 3 | out of the picture | - |
 
 ## Effects, to their end (B7)
