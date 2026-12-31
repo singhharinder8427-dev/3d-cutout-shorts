@@ -10,7 +10,7 @@
 **Told as belief ("लोग कहते हैं", "कहते हैं"), never as fact**
 - Your mother's voice: The Quint ("in a loved one's voice, most often their mother's"); DNA, 26 Jul 2018 ("the voice of their mothers") https://dnaindia.com/bollywood/report-is-rajukmmar-rao-shraddha-kapoor-s-stree-is-tale-of-urband-legend-of-naale-ba-witch-2642109/amp
 - Whoever opens is dead within a day: The Quint ("die in the next 24 hours"); Homegrown ("death would follow within 24 hours"); Vice https://www.vice.com/en/article/nale-ba-is-the-consensual-witch-of-south-india/
-- She reads it, goes, and comes again: Wikipedia https://en.wikipedia.org/wiki/Naale_Ba ; The Quint ("upon reading the inscription, the lady would leave, and come again the next day").
+- She reads it, goes (line 7), and comes again the next day (line 19): Wikipedia https://en.wikipedia.org/wiki/Naale_Ba ; The Quint ("upon reading the inscription, the lady would leave, and come again the next day").
 
 **Not found, so not said:** any 1990s newspaper or police report, any verified victim. Dates before the 1990s are disputed (Asian Age has a claim of the 1920s), so the script does not say it began then.
 **Not opened:** Bangalore Mirror (3 Aug 2018, 27 Oct 2019) and Hindustan Times (1 Sept 2018): refused by the fetch tool.

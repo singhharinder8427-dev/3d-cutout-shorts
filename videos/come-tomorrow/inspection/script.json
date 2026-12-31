@@ -1,0 +1,109 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-31 03:23 UTC",
+ "subject": "script.txt",
+ "subject_sha": "a1b03868838e6a8baf9ee592cc43e3ba3311a9f40042d9feb9ff31d83d1f01cc",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Line 6 is the only fact and is unchanged. Opened Asian Age today (90s, wrote it on our door, wiped off the chalk) and IBTimes (1990s Bengaluru, nale ba on the house doors): both carry it. The Quint and Homegrown were behind a bot check this time."
+  ],
+  "S2": [
+   "pass",
+   "Ran it with --max 75: 11 pass, 3 warn, 0 fail, about 70 s. Warnings: 19 lines, line 1 about 5.2 s, twist at 67%."
+  ],
+  "S3": [
+   "fail",
+   "Line 11 still says 'साँस ही नहीं लेती', which cannot be drawn. Line 9 is longer now, but at about 5 s with three commas a living person could say it in one breath, so it proves little. The warm hand in the same line can be drawn, as can the other 18 lines."
+  ],
+  "S4": [
+   "pass",
+   "Read 1 to 19 again: line 10 now has the step to the door, so the wet feet in 12 follow. The hand taken in line 3 returns as the warm hand in 11. Nobody speaks before being brought in."
+  ],
+  "S5": [
+   "pass",
+   "Searched all scripts for the hand grab, breath, chalk and slate. Chalk and slate are new; the covered mouth shared with No One Cries is gone. A grabbed hand is in No One Cries line 9, but there it guards a cup, a different moment."
+  ],
+  "S6": [
+   "pass",
+   "No real person is named or quoted in lines 1 to 19; line 5 is told as belief and nobody dies."
+  ],
+  "S7": [
+   "pass",
+   "Line 19 'और अगली रात फिर' plus line 1 'दरवाज़े पर दस्तक होती है' is still one sentence with the longer line 1. No subscribe."
+  ],
+  "HI-S1": [
+   "pass",
+   "All 19 lines Devanagari and everyday; the new words in 1, 3, 7, 9, 10 (भीग, चुपचाप, ठंड, कदम) are plain."
+  ],
+  "HI-S2": [
+   "pass",
+   "Said the changed lines 1, 3, 5, 7, 9, 10, 14, 17 aloud: they sound like talk, and line 9 'माँ को बाहर ही छोड़ देगा क्या?' is how a mother would say it."
+  ],
+  "HI-S3": [
+   "pass",
+   "'Come Tomorrow': English, two words, the writing on the door, twist not told. No units in the script."
+  ],
+  "HI-S4": [
+   "pass",
+   "Custom stated in line 6 with sources; spirit under 'लोग कहते हैं' (5) and 'कहते हैं' (7). The night is staged as 'तुम' and not called a recorded event."
+  ],
+  "HI-S5": [
+   "pass",
+   "logic.md v2 has rows 1 to 19 and rows 3, 7, 9 match the new lines. Staying in is sensible: opening is the danger and the window is barred."
+  ],
+  "HI-S6": [
+   "pass",
+   "Repaired: 'भीग रही हूँ' is in the first call, line 1, and sounds like a normal plea. Line 9 no longer names the rain beside the chalk of line 8, so line 13 is fair but not handed over."
+  ],
+  "HI-S7": [
+   "fail",
+   "Danger in line 1 and the scare at 0 s are right, no label. But the washed chalk (line 13) is still at about 67%, not 75-85%: lines 14 to 19 were barely cut."
+  ],
+  "HI-S8": [
+   "pass",
+   "No death in the family: mother and child are alive at line 19. Line 5 only hints at death, no blood or injury."
+  ],
+  "HI-S9": [
+   "pass",
+   "About 70 s by the tool, some 378 syllables at 5.4 a second, under this batch's 75 s and 385. Close to the limit and 2 s longer than v1. Whole story, no part 2."
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series part, one complete film."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S7",
+   "at": 46.9,
+   "what": "Line 13: the twist is still at about 67%, against 75-85%. approved.md says this is on purpose, but that is the maker's reason, not the user's word. The last line does turn the words once more at about 92%, so it does not sink the film.",
+   "weight": "small"
+  },
+  {
+   "id": "S3",
+   "at": 38,
+   "what": "Line 11: 'does not breathe' still has no picture, and the 5 s call in line 9 does not prove it. The sound must carry it: line 9 read with no breath or pause at the commas, or replace the clue with something seen.",
+   "weight": "small"
+  },
+  {
+   "at": 0,
+   "what": "New from the repair: line 1 is now about 5.2 s, so the voice says mother is beside you only after 5 s. The picture must show her asleep beside you from frame 0.",
+   "weight": "small"
+  },
+  {
+   "at": 13,
+   "what": "Lines 5 to 7 are still about 14 s of explaining in a row. Keep the knocking going under them.",
+   "weight": "small"
+  },
+  {
+   "at": 13,
+   "what": "New from the repair: line 5 now says 'अगली सुबह नहीं देखता'. The maker's sources say within 24 hours, so death before morning is a little more than they say. It is told as belief; 'अगला दिन' would be nearer.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Full round 2 on script v2, because the tool takes --repair only after a sent-back round and round 1 had passed. The late clue is repaired, as are the missing step, the repeated 'अगली रात', the unnamed bars and the covered mouth; the twist position and the unseen breath remain, both small. Judged by reading and script-check only; no voice exists, so nothing was heard."
+}

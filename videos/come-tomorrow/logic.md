@@ -1,5 +1,5 @@
-# Logic: Come Tomorrow (script v1)
-Clue: line 9
+# Logic: Come Tomorrow (script v2)
+Clue: line 1
 First scare: line 1
 Twist: line 13
 Invented or real: a real legend and a real custom of the 1990s (`sources.md`); the night itself is staging
@@ -14,13 +14,13 @@ Invented or real: a real legend and a real custom of the 1990s (`sources.md`); t
 |---|---|---|---|---|
 | 1 | midnight, the front room | you, on your mat; a voice outside | mother is locked out | you have just woken |
 | 2 | same moment | mother asleep on the next mat, there all night | it cannot be her outside | too shocked to move |
-| 3 | same moment | mother, woken by the knock | you were about to answer, she stops you | she knows what it is |
+| 3 | same moment | mother, woken by the knock | you were about to get up, she holds your hand | she knows what it is |
 | 4 | same moment | the two of you | she uses anyone's voice | silence is the one safe thing |
 | 5 | same moment | the two of you | what the whole city says about opening | so the door stays shut; there is no other way out |
 | 6 | same nights, the lane outside | the neighbours' closed doors, each with the words | the custom protects everyone | everybody stays in at night |
-| 7 | any night, the lane | her shape, passing from door to door (belief) | she reads and leaves | you only have to wait |
+| 7 | any night, the lane | her shape, passing from door to door (belief) | she reads and leaves (that she returns is kept for the last line) | you only have to wait |
 | 8 | back in the room | you and mother; you wrote on your door yourself some evenings ago | the words are there, she should be gone by now | you still trust the words |
-| 9 | same moment | the voice outside; the rain has been falling since evening | it sounds truly cold and wet | mother's hand holds you |
+| 9 | same moment | the voice outside; the rain has been falling since evening | it sounds truly cold; a long call without one breath | mother's hand holds you |
 | 10 | same moment | you, looking from mother to the door | only the voice is copied, so which one is real? | one step towards the door, no more |
 | 11 | same moment | mother's warm hand in yours | she is the real one | the voice runs on without one breath |
 | 12 | same moment, near the door | you have stepped forward, barefoot | why is rain water white? | you look down to see |

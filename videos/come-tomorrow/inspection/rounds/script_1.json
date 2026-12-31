@@ -1,0 +1,125 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": true,
+ "time": "2026-12-31 03:21 UTC",
+ "subject": "script.txt",
+ "subject_sha": "3a3bcfc3a6486157e410a74a30b54deb5e9718bdde37f361437580712669d930",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Line 6 is the only fact. Opened The Quint, Asian Age and Homegrown: all three have the words on Bengaluru doors in the 90s; Homegrown and Asian Age have the chalk. Lines 5 and 7 are told as belief and match The Quint (24 hours, comes again next day)."
+  ],
+  "S2": [
+   "pass",
+   "Run with --max 75: 12 pass, 2 warn, 0 fail, about 68 s. The 75 s limit and the 19 lines are listed in approved.md."
+  ],
+  "S3": [
+   "fail",
+   "Line 11: 'साँस ही नहीं लेती' cannot be drawn, and line 9, the only speech before it, is one 3 second sentence in which nobody would need a breath. The other 18 lines each give a picture."
+  ],
+  "S4": [
+   "pass",
+   "Read 1 to 19 as a stranger: mother is brought in at line 1-2 before she acts in 3, the caller is explained in 4-7 before 'वो' in 8. One soft jump at line 12, listed under also."
+  ],
+  "S5": [
+   "pass",
+   "Compared with the other Hindi scripts and searched all scripts for the chalk, the words and the breath: washed-off writing and the slate are new. A mother pressing a mouth shut is also in No One Cries line 3, listed under also."
+  ],
+  "S6": [
+   "pass",
+   "No real person is named or quoted; line 5 is belief, and nobody dies in any line."
+  ],
+  "S7": [
+   "pass",
+   "Line 19 'और अगली रात फिर' runs into line 1 'दरवाज़े पर दस्तक होती है' as one sentence. No subscribe line."
+  ],
+  "HI-S1": [
+   "pass",
+   "All 19 lines are Devanagari and everyday words; स्लेट and चॉक are what people say, 'नाले बा' is explained in the same line."
+  ],
+  "HI-S2": [
+   "pass",
+   "Said all 19 lines aloud: they sound like talk. Weakest are line 17 'सलाखों से' without the window, and 'अगली रात' three times (5, 7, 19), listed under also."
+  ],
+  "HI-S3": [
+   "pass",
+   "'Come Tomorrow': English, two words, the writing on the door; it does not tell that the rain washes it off. No units in the script."
+  ],
+  "HI-S4": [
+   "pass",
+   "Real custom stated in line 6 with sources; the spirit is under 'लोग कहते हैं' (5) and 'कहते हैं' (7). The night is staged as 'तुम' and nowhere called a recorded event."
+  ],
+  "HI-S5": [
+   "pass",
+   "logic.md has rows 1 to 19 with place, people, belief and reason to stay. Opening is the danger, rewriting on the door means opening it, the window has bars. Beliefs are sensible."
+  ],
+  "HI-S6": [
+   "fail",
+   "The rain is first heard of in line 9, about 33 s in, directly after 'चॉक से' in line 8. Chalk then rain back to back lets a viewer guess line 13, and it is not planted early."
+  ],
+  "HI-S7": [
+   "fail",
+   "Wrong thing in lines 1-2 and scare at 0 s are right, no label. But the washed-off chalk (line 13) comes at 66%, not 75-85%; lines 14-19 are a third of the film after it."
+  ],
+  "HI-S8": [
+   "pass",
+   "No death in the family: mother and child are both alive at line 19. Line 5 only hints at death, no blood or injury anywhere."
+  ],
+  "HI-S9": [
+   "pass",
+   "About 68 s by the tool at 5.4 syllables a second, under this batch's 75 s. Whole story, no part 2, line 19 closes into line 1. My own rougher syllable count is higher (about 397), so time the take."
+  ],
+  "HI-S10": [
+   "na",
+   "Not a series part, one complete film."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S6",
+   "at": 33.5,
+   "what": "Line 9: rain, half of the clue, arrives late and right after the chalk of line 8, so the twist can be guessed. Put the rain in the voice's first call (line 1) or let it be heard from the start.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S7",
+   "at": 48.5,
+   "what": "Line 13: the twist falls at 66% of the film, early against 75-85%. Shortening lines 5-7 will not help this; trimming lines 14-18 would.",
+   "weight": "small"
+  },
+  {
+   "id": "S3",
+   "at": 39.6,
+   "what": "Line 11: 'does not breathe while speaking' cannot be seen, and her one short sentence in line 9 does not prove it. Needs a sign one can see or hear, or a longer breathless call in line 9.",
+   "weight": "small"
+  },
+  {
+   "at": 13.9,
+   "what": "Lines 5 to 7 are about 16 seconds of explaining in a row while nothing happens at the door; line 6 is the longest line. A scroller may leave here. Keep the knocking going or cut words.",
+   "weight": "small"
+  },
+  {
+   "at": 43.9,
+   "what": "Line 12: feet get wet at the door, but the words never say you left the mat. The picture must show the step during line 10.",
+   "weight": "small"
+  },
+  {
+   "at": 68.7,
+   "what": "'अगली रात' is used in lines 5, 7 and 19, and line 7 already says she returns the next night, which softens the last thought that you invited her.",
+   "weight": "small"
+  },
+  {
+   "at": 59.8,
+   "what": "Line 17: 'सलाखों से' does not say which bars; 'खिड़की की सलाखों से' is clearer to the ear.",
+   "weight": "small"
+  },
+  {
+   "at": 7.2,
+   "what": "Line 3: mother pressing a mouth shut is also in No One Cries line 3. Stage it differently.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The script holds: the fact is sourced, the belief is told as belief, the story is clear and the loop reads as one sentence. No serious fault; the clue comes late beside the chalk, the twist is early, and line 11 has no picture. Judged by reading only, no voice exists yet."
+}
