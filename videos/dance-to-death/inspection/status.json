@@ -9,9 +9,14 @@
    "2026-12-31 03:22 UTC",
    "waiting_voice",
    "script v3 passed (round 2), about 70 s, waiting for the user's take"
+  ],
+  [
+   "2026-12-31 03:46 UTC",
+   "voice",
+   "take received, timing"
   ]
  ],
- "stage": "waiting_voice",
- "note": "script v3 passed (round 2), about 70 s, waiting for the user's take",
- "time": "2026-12-31 03:22 UTC"
+ "stage": "voice",
+ "note": "take received, timing",
+ "time": "2026-12-31 03:46 UTC"
 }
