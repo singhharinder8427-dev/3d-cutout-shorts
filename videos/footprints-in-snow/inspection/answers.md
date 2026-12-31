@@ -40,3 +40,5 @@ Small: an arm that reaches behind the card now starts behind the jacket (no stub
 - Hero sounds: padlock, steps overhead, slam, rake, gasp and latch are 2 to 6 dB louder; the voice is still 10.9 dB over the bed. `hear.py` loses lines 13-15 in one go after the loud hit at 55.17 (a limit of the listening program): heard in pieces, 50.8-55.6, 55.6-61.2 and 61.2-66.2 are all understood.
 - S4 silence at 55.2 (0.55 s): the pause for the figure's turn, listed in `approved.md`.
 - P5/P8 looks: fast moves of the lens, people turning round, the window going dark.
+- The scene changed after the picture gate (small repairs only), so `engine.py` asks this final inspection to answer P2, P3, P4, P9, P10, P13 and P16 as well.
+- P3 look at 42.07: the lens flies in through the hatch, the edge of the wall passes close below it.
