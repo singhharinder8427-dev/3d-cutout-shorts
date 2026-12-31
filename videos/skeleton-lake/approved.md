@@ -14,3 +14,12 @@
 - The user's take (86.9 s as recorded) approves the script; every word is in it.
 - Trimmed to 72.4 s by shortening pauses only, no speed-up, cuts under 0.1 s put back, no line cut. Three breaths are kept because the story needs them: after "पीछे कोई नहीं" (0.5 s, the empty slope), before "और अब" (0.4 s, the lens comes down to the big picture), before "डरकर" (0.5 s, the heart stops, then the shriek), and before "और अगली गर्मी में" (0.4 s, the knock from under the ice).
 - 5.2 syllables a second.
+
+## The user's verdict (31 Dec 2026): FINISHED, already uploaded. Change nothing
+"this video is just dope, a danger. I really love this video. All this ... scene setting, the clouds, the mountain, the eyes, the water, the skeleton inside it, the reflection, a small temple you made, a way where two persons are going downward. Everything, every concept is outstanding. I felt like the main hero ... all the sound effects were also really good. The beat, I just loved it."
+- **Liked by name:** scene setting, clouds, mountain, eyes, water with the skeletons in it, the reflection, the small temple, the path with two people going down, the feeling of being the hero, all sound effects, the beat.
+
+**For the next film (the user):** "when he turn around and try to run. It seems like his torso is disconnected with his legs ... It could have been a little better, but we don't want to change it ... Just for the next time, keep this thing in mind."
+- **Where:** 60.1-61.3 s, and the same fault, smaller, at 58.5-59.2 s (the Inspector's open point).
+- **Why:** the legs are solid and turn to the running direction; the sweater is a flat card that stays square to the lens and upright. The hips slide out from under its hem.
+- **Next time (our advice):** hips, sweater and legs turn and lean from one shared hip point; the hem always covers the top of the trousers; the chest leans into the run. Look at every turn and run frame by frame at full size, at the waist, before the full render.
