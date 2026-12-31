@@ -24,3 +24,10 @@
 6. Quilt through the sleeping face: it lies at his chest; both hands rest and come up as he starts.
 Small: the slate goes up in front of him with a hand on it (50.4-51.7), then one hand holds it and the other grips his own arm; the turn at 46.8 is at least 0.6 wide; fingers matt dead grey, uneven, dark nails; slate and fingers 9 cm lower, so smile and lips are free; no breath smudge on his face, hers stands beside her cheek; both palms high on the door leaves.
 Left as they are: white water seen at 39.4 on the word "पैर"; bare wall and trunk for 0.25 s at 37.1 (the turn from the two of them to the window has to cross that wall); caption over the chalk for 0.25 s at 28.8; far end of the lane for 0.2 s at 25.8.
+
+## Final film: looks from the machine, and why they stay
+- P5 (one-frame jumps): 13.43, 17.37, 37.03, 37.47, 39.1, 42.67, 69.37, 70.57 are the lens turning fast (faces and furniture cross the picture edge); 44.9 and 57.43 his face goes pale on purpose; 46.9 mother has turned round; 69.97 the day goes by.
+- P7: 44-44.5 and 32.5 are knocks on the door (the lantern and he shiver), the lens itself is calm (P6 0.59).
+- P8: 29.27-29.5 the lens passes the lintel on its way in, 0.2 s.
+- S4: 58.2 the pause before "वो धीरे-धीरे पढ़ती है", listed in `approved.md`.
+- Sound: 52.3-55 is the planned near silence (HI-F2); 315 cues of which 100 are heartbeats.

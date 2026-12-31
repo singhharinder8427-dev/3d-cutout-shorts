@@ -27,7 +27,7 @@ def loop(x, sec, xf=.6):
     k = int(min(xf, len(x) / SR / 3) * SR); y = x[:len(x) - k].copy(); r = np.linspace(0, 1, k); y[:k] = y[:k] * np.sqrt(r) + x[len(x) - k:] * np.sqrt(1 - r); return np.tile(y, int(sec * SR / len(y)) + 2)[:int(round(sec * SR))]
 def ring(x, sec, xf=1.5):
     k = int(xf * SR); y = loop(x, sec + xf); r = np.linspace(0, 1, k); n = int(round(sec * SR)); z = y[:n].copy(); z[:k] = z[:k] * np.sqrt(r) + y[n:n + k] * np.sqrt(1 - r); return z
-THICK = {'clockrun': 9, 'joints': 6, 'joint': 5, 'chalk': 2.5, 'bang': 1.8}      # clicks with little body: rounded off, so a phone speaker plays them
+THICK = {'clockrun': 14, 'joints': 6, 'joint': 5, 'chalk': 2.5, 'bang': 1.8}      # clicks with little body: rounded off, so a phone speaker plays them
 def save(name, x, db=-3):
     k = THICK.get(name) or THICK.get(name.rstrip('0123456789'))
     if k: x = np.tanh(x / (np.abs(x).max() + 1e-9) * k)

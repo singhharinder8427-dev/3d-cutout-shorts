@@ -205,7 +205,7 @@
 {"file":"out/sfx/glassbow.wav","t":67.9,"gain_db":-17,"dur":2.2,"fade_in":0.3,"fade_out":0.8,"duck":0.6},
 {"file":"out/sfx/gasp1.wav","t":68.45,"gain_db":-17,"dur":0.7,"duck":0.5},
 {"file":"out/sfx/stab2.wav","t":68.9,"gain_db":-16,"dur":1,"fade_out":0.6,"duck":0.7},
-{"file":"out/sfx/clockrun.wav","t":69.575,"gain_db":-1,"dur":0.95,"fade_in":0.1,"fade_out":0.12,"duck":0.5,"pan":-0.3},
+{"file":"out/sfx/clockrun.wav","t":69.575,"gain_db":-1.6,"dur":0.95,"fade_in":0.1,"fade_out":0.12,"duck":0.5,"pan":-0.3},
 {"file":"out/sfx/clock.wav","t":70.35,"gain_db":-17,"dur":0.75,"fade_in":0.05,"fade_out":0.05,"duck":0.5},
 {"file":"out/sfx/creak.wav","t":70.62,"gain_db":-16,"duck":0.45,"dur":0.48,"fade_out":0.002},
 {"file":"out/sfx/creak.wav","t":0,"gain_db":-16,"duck":0.45,"from":0.48,"dur":1.92,"fade_in":0.002},
