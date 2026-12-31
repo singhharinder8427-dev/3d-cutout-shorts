@@ -1,0 +1,115 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-31 03:23 UTC",
+ "subject": "script.txt",
+ "subject_sha": "6ee82138c2c282c673522a303d4fc796c5a3953cbcb2295da2bb5814c74d59c3",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Repair check. Read OrissaPOST and Outlook 2009 again: suicide rumour now named in the line 12 row and under 'Left out'; the ticket seller's fear is stated as not claimed. Outlook has him leaving after the last train at 6 pm 'before darkness descends', which is all line 15 says."
+  ],
+  "HI-S2": [
+   "pass",
+   "Line 10 now 'लालटेन गिर जाती है, भागकर कमरे में बंद हो जाते हो': it is clear you are inside, and it is less crowded. Line 7 without 'और' still reads naturally. Line 15 'स्टेशन खुला, तब भी' is speakable; see the small fault."
+  ],
+  "HI-S9": [
+   "pass",
+   "script-check with --max 75: about 70 s at 5.4 syllables a second (was 71), so about 378 syllables against 385. Still one whole story and line 16 still runs into line 1."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check with --max 75, this batch's limit: 14 pass, 0 warn, 0 fail."
+  ],
+  "S3": [
+   "pass",
+   "All 16 lines read: each can be drawn, e.g. line 7 her in the wagon gaps, line 10 lantern on the ground, shut door and bell, line 15 the seller going home in daylight."
+  ],
+  "S4": [
+   "pass",
+   "Read in order: her in line 1, you in 3, your call in 4 thrown back in 9, room and bell in 10, then lines 11 to 15 explain the station and 16 returns to you. Nobody acts before being introduced."
+  ],
+  "S5": [
+   "pass",
+   "Read every other Hindi script and searched the rest for station, train, lantern and ghost: no other train-gap scare or station ghost. Echoes of The Last Boat and The Cradle are under also."
+  ],
+  "S6": [
+   "pass",
+   "No named person speaks or is named. Line 12 tells the death as hearsay in one line without the manner; the station master and wife's deaths (Wikipedia) are left out."
+  ],
+  "S7": [
+   "pass",
+   "Line 16 'रात हो गई है, तुम वहाँ अकेले हो,' runs into line 1 'आख़िरी ट्रेन जा चुकी है'. No subscribe."
+  ],
+  "HI-S1": [
+   "pass",
+   "All 16 lines in Devanagari with everyday words; ड्यूटी, टिकट, स्टेशन are said that way."
+  ],
+  "HI-S3": [
+   "pass",
+   "'The Station a Ghost Closed': English, 5 words, one picture, staff story not revealed. No units in the script."
+  ],
+  "HI-S4": [
+   "pass",
+   "Lines 11, 12 and 14 carry 'लोग कहते हैं / कहते हैं'; the night in 1 to 10 is turned into an imagined one by 'तो सोचो' in line 16. Wikipedia and Outlook back lines 11 to 15."
+  ],
+  "HI-S5": [
+   "pass",
+   "logic.md has all 16 rows filled. Row 10 matches the new wording: you inside, door shut, next house far off."
+  ],
+  "HI-S6": [
+   "pass",
+   "Line 2, no luggage: explained away in line 3 as a missed train, so it neither reveals line 9 nor makes you run."
+  ],
+  "HI-S7": [
+   "pass",
+   "Line 1 is already wrong and present tense; line 5 begins at about 15 s and line 14 sits at 77% by script-check. No label in the words."
+  ],
+  "HI-S8": [
+   "pass",
+   "One old death by train as hearsay in line 12, allowed for this batch; no blood, body or suspect."
+  ],
+  "HI-S10": [
+   "na",
+   "A single complete film, not a series part."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-S2",
+   "at": 60,
+   "what": "New in the repair, line 15: 'दोबारा' is gone, so 'दो हज़ार नौ में स्टेशन खुला' can be heard for a moment as a first opening. Line 13 (closed 42 years) puts it right.",
+   "weight": "small"
+  },
+  {
+   "id": "S1",
+   "at": 61,
+   "what": "Line 15 stays by the maker's choice and 'पर ... तब भी' leans a little more on the hint of fear. The words are true; the picture must not show him frightened, and publish.md must name the watchman and the 2017 night as promised.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S9",
+   "at": 70,
+   "what": "Only slightly shorter: at 5.2 syllables a second it is about 73 s before any held pause, so the voice must be fast.",
+   "weight": "small"
+  },
+  {
+   "at": 40,
+   "what": "Carried over, for the plan gate: about 27 s of history after the bell (lines 11 to 15). answers.md promises she stays in the picture, nearer each time; not visible in a script.",
+   "weight": "small"
+  },
+  {
+   "at": 23,
+   "what": "Carried over, for the plan gate: she must start well back from the track in line 1, and line 9 must be staged differently from The Cradle. answers.md promises both.",
+   "weight": "small"
+  },
+  {
+   "at": 0,
+   "what": "Missed in round 1: The Last Boat also opens on 'आख़िरी नाव', says the next one comes in the morning, and uses a lantern. The story is different, but the opening picture should not resemble it.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check after small faults only: line 10 and the source note are fixed, length is slightly better, nothing serious broke. All 17 checks were answered because the tool accepts --repair only after a sent-back round. Judged by reading and numbers; no voice exists yet."
+}

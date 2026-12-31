@@ -1,0 +1,121 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": true,
+ "time": "2026-12-31 03:21 UTC",
+ "subject": "script.txt",
+ "subject_sha": "bcf5de01b8c1391bbcbd959ce73dfa574f4d4658a9952affb3cf7bb96a5d0c47",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Opened Wikipedia, Outlook 2009, Outlook 2022, OrissaPOST and Homegrown. 1967 sighting, staff refusing, trains not halting, 42 years, the made-up-by-staff claim and the 2009 reopening are all there; ghost and death are told with 'लोग कहते हैं / कहते हैं'. Two small points under faults (lines 12 and 15)."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check with --max 75 (this batch's limit): 14 pass, 0 warn, 0 fail. With the default 55 s limit only the length row fails, and approved.md lists that."
+  ],
+  "S3": [
+   "pass",
+   "Read all 16 lines: each has something to draw, e.g. line 7 her in the wagon gaps, line 13 staff leaving and a train not halting, line 14 two railway men whispering, line 15 the ticket seller locking up."
+  ],
+  "S4": [
+   "pass",
+   "Line by line as a stranger: woman in line 1, you in line 3, the call in 4 is answered in 9, the goods train in 6 is a different train from the last passenger one in 1, line 15 'पर' answers line 14. Nobody acts before being brought in."
+  ],
+  "S5": [
+   "pass",
+   "Compared with the other Hindi scripts and searched all scripts for station, train, lantern and bell: no other station ghost, no woman nearing between wagons. The voice from behind is close to The Cradle line 11, noted under also."
+  ],
+  "S6": [
+   "pass",
+   "No named person in the script; the politician behind the staff claim is not named. Line 12 tells the death in one short reported line, no method, nothing shown; the station master's death is left out."
+  ],
+  "S7": [
+   "pass",
+   "Line 16 'रात हो गई है, तुम वहाँ अकेले हो,' runs into line 1 'आख़िरी ट्रेन जा चुकी है, फिर भी...' as one sentence. No subscribe."
+  ],
+  "HI-S1": [
+   "pass",
+   "All 16 lines in Devanagari, everyday words; स्टेशन, ड्यूटी, टिकट, ट्रेन are the English words people use. No bookish word found."
+  ],
+  "HI-S2": [
+   "pass",
+   "Said every line in my head: they sound like telling a friend. Only line 10 'भागकर कमरा बंद कर लेते हो' is slightly clipped, listed as small."
+  ],
+  "HI-S3": [
+   "pass",
+   "'The Station a Ghost Closed': English, 5 words, one picture, does not mention the staff story. No units in the script."
+  ],
+  "HI-S4": [
+   "pass",
+   "Lines 11, 12 and 14 are marked as what people say. The night in lines 1-10 is never called recorded, and line 16 'तो सोचो' makes it imagined."
+  ],
+  "HI-S5": [
+   "pass",
+   "logic.md has rows 1 to 16 with all columns filled. New man on duty calls to a stranded passenger, the train blocks the way, then he locks himself in with the next house far off: each belief is sensible."
+  ],
+  "HI-S6": [
+   "pass",
+   "Line 2, no luggage: read at once in line 3 as a poor woman who missed her train, so it gives no reason to run and does not reveal lines 9 or 14."
+  ],
+  "HI-S7": [
+   "pass",
+   "Line 1 already has the wrong thing and it is present tense to you. Line 5, she starts to turn, begins at about 15 s by script-check, right on the limit. Line 14 is at 77%. No YOU label in the words."
+  ],
+  "HI-S8": [
+   "pass",
+   "No family death. One old death by train in line 12 as hearsay, allowed for this batch; no blood, no body, no suspect."
+  ],
+  "HI-S9": [
+   "pass",
+   "script-check estimates 71 s at 5.4 syllables a second, about 383 syllables against the 385 allowed. Whole story, no part 2, last line is a whole thought into line 1. No room left, see faults."
+  ],
+  "HI-S10": [
+   "na",
+   "A single complete film, not a series part."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S1",
+   "at": 61,
+   "what": "Line 15 uses the ticket seller leaving before dark as the answer to 'there was no ghost'. Outlook 2009 says he leaves at 6 pm after the last train, and that a night watchman had slept there alone for three months and saw no ghost. The words are true, but the hint of fear is ours; sources.md admits the watchman.",
+   "weight": "small"
+  },
+  {
+   "id": "S1",
+   "at": 46,
+   "what": "sources.md, line 12 row: OrissaPOST does not just say a train killed her, it says 'the story goes that the woman committed suicide by jumping in front of a train'. The spoken line is fine and careful; the source note hides this and it is missing from 'Left out on purpose', so storyboard or description could go wrong.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S2",
+   "at": 35,
+   "what": "Line 10 'भागकर कमरा बंद कर लेते हो' skips going into the room, so it is not clear at once which side of the door you are on. It is also the most crowded line: lantern falls, run, door, bell.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-S9",
+   "at": 71,
+   "what": "About 383 of 385 syllables. At 5.2 a second (Manali, Two Knocks) the film is about 74 s before any held pause for a scare; a slower take breaks 75 s.",
+   "weight": "small"
+  },
+  {
+   "at": 40,
+   "what": "After the bell in line 10 the viewer is out of the story for about 27 s (lines 11 to 15): five lines of reported history with no new scare until line 16. This is where someone scrolling would leave; the pictures and sound have to carry it.",
+   "weight": "small"
+  },
+  {
+   "at": 29,
+   "what": "A voice answering from right behind you was also the turn in The Cradle ('जवाब तुम्हारे पीछे से आता है'). The echoed question makes it different, but the picture should not repeat that staging.",
+   "weight": "small"
+  },
+  {
+   "at": 23,
+   "what": "Line 7 has her nearer in every gap, but line 1 puts her just across one track, only a few metres away. The plan needs her to start well back or the approach will not be seen.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The script holds: the facts match the sources I opened, belief is marked as belief, the train-gap scare is clear and the last line runs cleanly into the first. Only small faults: a slanted ticket-seller line, an incomplete source note, one clipped line, no spare length, and a long stretch of history after the main scare. Judged by reading only; no voice exists yet."
+}
