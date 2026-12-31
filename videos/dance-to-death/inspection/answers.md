@@ -37,3 +37,6 @@
 - 67.63: the orange dots were the edge of the plinth's texture at the ground; the plinth now goes below it.
 - Left as they are: the small hammer strikes at 37.2, one man in the crowd with a hand beside his eye, 0.3 s of passage wall.
 - The whole film was rendered again, so every part has the same walls.
+## Final, round 2 (passed): small faults left
+- Correction to round 1: only the left guard keeps both hands on the shaft; the right guard's lower hand comes off it at 58.2-58.7, and their upright shaft stands across one eye at 57.75-58.08.
+- Also left: 0.3 s of passage wall (67.2), a man in the crowd with a hand beside his eye (49.0), no clear hammer strike (37.2).

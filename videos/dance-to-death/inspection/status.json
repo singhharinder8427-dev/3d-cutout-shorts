@@ -34,9 +34,14 @@
    "2026-12-31 05:45 UTC",
    "sound",
    "mix, join, film check"
+  ],
+  [
+   "2026-12-31 06:26 UTC",
+   "done",
+   "73.2 s, 77 MB, final gate passed in round 2"
   ]
  ],
- "stage": "sound",
- "note": "mix, join, film check",
- "time": "2026-12-31 05:45 UTC"
+ "stage": "done",
+ "note": "73.2 s, 77 MB, final gate passed in round 2",
+ "time": "2026-12-31 06:26 UTC"
 }
