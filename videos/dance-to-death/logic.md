@@ -13,7 +13,7 @@ Invented or real: real case. "You", the hired drummer, is staging: the city did 
 
 | Line | When and where | Who is there, and how they got there | What the person believes now | Why they do not leave or act yet |
 |---|---|---|---|---|
-| 1 | a July morning 1518, a cobbled lane | Frau Troffea, outside her own house; you, on your way home with your drum; a few neighbours | odd: she dances and there is no music | only odd |
+| 1 | a July evening, 1518, a cobbled lane | Frau Troffea, outside her own house; you, on your way home with your drum; a few neighbours | odd: she dances and there is no music | only odd |
 | 2 | same moment, you walk nearer | the same | from afar she seems happy; close up she is crying | you want to see what is wrong |
 | 3 | same lane, wider | more neighbours come out of their doors | something is wrong with her | nobody knows what to do |
 | 4 | same day | her husband comes out of their house | he can talk her out of it | he begs her to stop; it does not help |
@@ -22,9 +22,9 @@ Invented or real: real case. "You", the hired drummer, is staging: the city did 
 | 7 | same | more than thirty dancers, neighbours who hold them | they do not want this | their friends try to hold them |
 | 8 | same week, the edge of the crowd | the city's doctors, sent for by the council | the people blame the dead saint Vitus, the doctors their hot blood: let them dance it off | the council believes the doctors |
 | 9 | some days later, the market square | carpenters, a councillor with coins, you with your drum | the city knows best, and it pays | you are poor and it is your trade |
-| 10 | the first day on the stage | you on the stage with a piper, the dancers in front | they will tire and stop | sensible |
+| 10 | the first day at the stage | you and a piper before the stage, the dancers on it, behind you | they will tire and stop | sensible |
 | 11 | the same afternoon | healthy people who came to watch | perhaps the drum is pulling them in (your belief, not a fact) | you were paid to play, you are not sure yet |
-| 12 | a month after the start | a square full of dancers; hats lie on the ground where people were | people are dying of this | this is the moment you do act |
+| 12 | a month after the start | a square full of dancers; empty shoes stand in a row on the ground | people are dying of this | this is the moment you do act |
 | 13 | same moment | you | it is my drum that does it | you stop it |
 | 14 | same moment, silence | the dancers | it was never the drum | nothing you can do |
 | 15 | late August, the road out to the shrine | priests, helpers and the dancers, sent by the council | the doctors were wrong, so the city turns to the saint of line 8: he can take it back | there is nothing else left |

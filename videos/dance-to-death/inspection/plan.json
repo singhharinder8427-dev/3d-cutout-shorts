@@ -1,0 +1,188 @@
+{
+ "gate": "plan",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-31 04:03 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "01e44f99a4c012b677bd8906b746b0a6180a4f638468781c5945e1ef9ee294d4",
+ "sources": "f937eacdc837ff4c0f599f124e8097af812201919c6c22e5d7fa0d0c1f8d505d",
+ "items": {
+  "T1": [
+   "pass",
+   "words.json holds all 255 script words in order; two recognitions of vo.wav heard the first line and the last line (तुम्हारा पैर ... रहा है, 69.9-72.0). No stray line."
+  ],
+  "T2": [
+   "pass",
+   "Script, word list and what the recognition hears agree line by line; no difference reported as a fault."
+  ],
+  "T3": [
+   "pass",
+   "tighten.py only removes pieces of silence and crossfades 10 ms; no tempo filter. 88.1 s to 72.1 s."
+  ],
+  "T4": [
+   "pass",
+   "45 cuts listed in tighten_cuts.json, all in pauses, shortest 0.1 s; the words either side of the joins are still recognised. Judged by numbers, not by ear."
+  ],
+  "T5": [
+   "pass",
+   "Last lines 60-72 s run at about the same syllable rate as the middle of the film, with breaths kept before the last line (66.87-67.28) and before नीचे देखो."
+  ],
+  "B1": [
+   "pass",
+   "Route followed key by key: lane, doctors, square, gate, yard, passage, lane; one curve, no cut, every arrow a real opening, 0 walls touched. People in the way are answered under B10."
+  ],
+  "B2": [
+   "pass",
+   "0.0 shoe taps, 0.8 dance breaks out, 1.75 whole woman whirls, you arrive, 3.4 pull back: something in every second."
+  ],
+  "B3": [
+   "fail",
+   "25.2-31 s: the husband alone with her torn shoe, the only picture that says where the first dancer went, is never in the frame: his place on the step is at x -0.47 to -0.09 (left of the picture) from 25.2 to 29.2. Twist at 54.6: see B11."
+  ],
+  "B4": [
+   "pass",
+   "Cast and beats give each named person a feeling, a cause and an act (husband begs, baker's wife holds her knee, priest shrugs). The lady and washerwoman are answered under also."
+  ],
+  "B5": [
+   "pass",
+   "1518 Strasbourg lane, square and shrine; compared with the used lists for the Hindi films: no shared place or people."
+  ],
+  "B6": [
+   "pass",
+   "Lane, square and yard furnished in the text: washing, barrels, well, coop, market tables, wax feet at the shrine. No bare ground."
+  ],
+  "B7": [
+   "pass",
+   "Effects section carries splash, tears, dust, candle smoke, sticks and torches to their end."
+  ],
+  "B8": [
+   "fail",
+   "52.9-54.45 s: hero sound 'the silence' is not where the plan puts it. Voice level is -53 to -56 dB only at 52.9-53.4; सन्नाटा is spoken 53.4-54.45, although words.json says 54.02. The planned 1.4 s silence (52.6-54.0) is 0.5 s and has a word on top."
+  ],
+  "B9": [
+   "pass",
+   "Height plan: one rise, low for feet, one climb to 3.3 at 46.75, one drop at the end; 11 direction changes in 72.6 s, 1.5 per 10 s on average (busiest: four between 60.2 and 69.0, the red shoe and the slowing feet)."
+  ],
+  "B10": [
+   "fail",
+   "route_check.mjs run now prints 2 problems (54.6 and 56.1: old man's head over the monk's, 0.70), the storyboard says 0. It also does not test people: at 51.3-53.3 the lens stands on the baker's wife's front-row place (0.03 m at 52.03, lens 1.13 m high = her face) and backs out over it at 53.3-53.6."
+  ],
+  "B12": [
+   "fail",
+   "The table exists for every handled thing, but the sticks row contradicts itself: both sticks held 37.3-55.7 and dropped 'from both hands', while a palm lies flat on the skin 51.6-53.9."
+  ],
+  "B11": [
+   "fail",
+   "54.6-56.2, the twist: the crowd 'has turned its crying faces to you', and you are on the stage at the far end (z -13.3) with the front row at z -11.4 to -12.2 and the lens behind them at z -8.35. Facing you, they show the lens their backs. Also 67.4-68.0 गली ख़ाली है: the lens is still in the yard and passage; the lane opens at about 68.2."
+  ],
+  "HI-T1": [
+   "pass",
+   "About 5.3 syllables a second by the maker's count, 5.6 by a rough count of mine; within or just over the range, no slow stretch."
+  ],
+  "HI-T2": [
+   "fail",
+   "Only one long pause (52.9-53.4) and short breaths, but approved.md does not list the story pauses, and the storyboard gives the wrong length for the main one."
+  ],
+  "HI-B1": [
+   "pass",
+   "Far whirl 3.4, tears 6.3, one tapping foot 23, a street 25.5, the square 54.6; the big close face is kept for few moments."
+  ],
+  "HI-B2": [
+   "pass",
+   "The tapping foot: harmless at 0.0, a clue at 23.0, yours at 70.3."
+  ],
+  "HI-B3": [
+   "fail",
+   "The hole 'where did the first woman go' is meant to be closed by the husband with her shoe at 25.2; he is outside the frame all that time (see B3)."
+  ],
+  "HI-B4": [
+   "pass",
+   "True to 1518: half-timber, one spire, bull's-eye glass, no geraniums, herbs and onions; lived in."
+  ],
+  "HI-B6": [
+   "pass",
+   "Named in one sentence; 6.3-7.2 shows crying face and dancing feet in one frame (checked: head and feet inside at 6.4 and 7.2), before at 3.4, after at 54 and 70.5."
+  ],
+  "HI-B7": [
+   "pass",
+   "Cast table with face, hair, build, clothes and shoes for all; none matches the used list. Shared cow-mouth shoes are deliberate for the loop."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B11",
+   "at": 54.6,
+   "what": "Twist picture: the dancers face you on the stage while the lens is behind them, so their crying faces are turned away from the viewer. Decide where they look and where the lens stands so your face and theirs are both seen.",
+   "weight": "serious"
+  },
+  {
+   "id": "B10",
+   "at": 52.0,
+   "what": "The lens stands inside the baker's wife's front-row place (0.03 m) from about 51.3 to 53.3 and backs out over it; she would be cut by the lens or have to pop in. Test people's clearance in route_check.mjs.",
+   "weight": "serious"
+  },
+  {
+   "id": "B8",
+   "at": 53.4,
+   "what": "सन्नाटा is spoken from 53.4 s, not 54.02 s: caption 0.6 s late, and the silence before the biggest scare is 0.5 s, not 1.4 s. Correct the word time and re-plan beats 13-14 and the sound stop.",
+   "weight": "serious"
+  },
+  {
+   "id": "B3",
+   "at": 25.2,
+   "what": "The husband with the torn shoe is out of frame left for the whole time he is planned (25.2-31), so Frau Troffea simply vanishes from the story.",
+   "weight": "serious"
+  },
+  {
+   "id": "B10",
+   "at": 54.6,
+   "what": "Old man's head covers the monk's (0.70) at 54.6 and 56.1; the storyboard says 0 problems, the check says 2.",
+   "weight": "small"
+  },
+  {
+   "id": "B11",
+   "at": 67.4,
+   "what": "On गली ख़ाली है the picture is the yard wall and the passage; the empty lane is seen only from about 68.2, on ढोल चुप.",
+   "weight": "small"
+  },
+  {
+   "id": "B12",
+   "at": 51.6,
+   "what": "Flat palm on the drum while both hands hold sticks. Say which hand holds both.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-T2",
+   "at": 52.9,
+   "what": "The kept pauses are not listed in approved.md.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-B3",
+   "at": 25.2,
+   "what": "Same cause as B3: the shoe that should explain her absence is not seen until 68.2.",
+   "weight": "serious"
+  },
+  {
+   "at": 28.0,
+   "what": "time.js puts the lady, the washerwoman and the piper in the lane's columns of dancers (col), in frame 25.6-29.5. At 42.9 the lady and washerwoman are healthy onlookers whose first step is the shock, and the piper is a hired musician. Use other people in the lane.",
+   "weight": "serious"
+  },
+  {
+   "at": 28.4,
+   "what": "The smith clinging to a post, the best gag of beat 7, sits at x 0.05 to 0.01, half out of the left edge.",
+   "weight": "small"
+  },
+  {
+   "at": 72.6,
+   "what": "The pulse is 0.4 s a step and the film is 72.6 s = 181.5 steps, so the tap and heart miss by half a step at the loop unless the last taps are timed apart. The plan promises the same spacing.",
+   "weight": "small"
+  },
+  {
+   "at": 0.0,
+   "what": "logic.md says line 1 is a July morning; the storyboard plays it at dusk. Make them agree.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The idea, the place, the cast and the tapping-foot loop are strong, and the one scary picture at 6.3 s works on paper. Sent back because the twist at 54.6 shows backs instead of crying faces, the lens stands inside a dancer at 52, सन्नाटा is timed 0.6 s late and the husband with the shoe is never in frame; sound judged by level and speech recognition only."
+}
