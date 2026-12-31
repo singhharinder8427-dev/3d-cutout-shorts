@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 2,
- "passed": false,
- "time": "2026-12-31 05:13 UTC",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-31 05:23 UTC",
  "subject": "scene.js",
- "subject_sha": "c1e8a14920cf045f16b0e1d98a791293665479589ff48bc6094f85ab8603435b",
- "sources": "d5f0a89d0a658ca69340f46c3ee67b2b088e30eacc153aa8bdaa0a802f7ee8db",
+ "subject_sha": "274dbf48f90cb886649caa4c42919894bcf0786d0ece956d4c7e26d90ea2299d",
+ "sources": "da6b1b19133a9d31b976188baaf49884bf4c2d155f180e3cfdb11c03d6352eb2",
  "items": {
   "P1": [
    "pass",
@@ -20,16 +20,16 @@
    "Faces sharp at 6.2, 9.1, 17.4, 31.0, 45.0, 64.2 s; only backgrounds are soft (house at 5.6, yard at 26.6). Motion blur itself cannot be seen in stills."
   ],
   "P4": [
-   "pass",
-   "36.80 to 37.10 s shoes bare, first white at 37.30 s, more at 37.60 s: the snow now grows. The joins on both join sheets match."
+   "fail",
+   "17.333, 17.367, 17.400 s: legs jump from one bent leg behind the cloth to two standing legs in front and back. 16.18 to 16.21 s: the lantern on the stool is there, then gone, in plain view."
   ],
   "P5": [
    "pass",
    "Light: loft lantern to cold daylight on the policeman 46.6 to 47.0 s glides over about 8 frames; dusk to moon at 36.70-36.80 s is the window lamp put out, planned."
   ],
   "P6": [
-   "pass",
-   "Steps alternate with planted feet at 0.7-1.0, 7.4-8.3, 33.1-33.3, 38.5-39.9, 68.6-69.1 s. The legs under the nightshirt are a separate fault, see P9."
+   "fail",
+   "Steps on the stairs 17.9-18.87 s are planted. But 17.1 to 17.5 s only one foot shows and it stands at the far edge of his round shadow, so he looks lifted off the floor."
   ],
   "P7": [
    "pass",
@@ -41,11 +41,11 @@
   ],
   "P9": [
    "fail",
-   "18.1 to 19.0 s legs now run up under the hem, 68.07 to 68.6 s both arms start at their shoulders. But 17.03 to 17.47 s the cut-off thighs lie on top of the nightshirt, and the arms at 9.1 and 67.6 to 67.95 s have a gap at the shoulder."
+   "Drew every frame 16.90 to 18.87 s: thighs now stay behind the nightshirt, except one frame, 17.367 s, where both cut-off thighs lie on the cloth again. Arms at 8.87-9.8 and 67.55-67.95 s leave the jacket edge cleanly, no stub, no gap."
   ],
   "P10": [
-   "pass",
-   "67.5 to 67.87 s: his hand is on the latch before the door moves and stays on it while it swings; he lets go at about 67.95 s when it is wide open."
+   "fail",
+   "16.18 s the lantern on the stool lights with no hand on it, 16.21 s it is gone; he is already out of the picture at the left. Door at 67.7-67.87 s still has his hand on the latch."
   ],
   "P11": [
    "pass",
@@ -56,8 +56,8 @@
    "Sleepers at 11.8-15.8 s lie as rounded heads and humps under quilts. The cards are edge-on for one or two frames while turning (2.77, 33.00, 40.20, 55.23 s), too short to read as flat."
   ],
   "P13": [
-   "fail",
-   "58.8 to 61.2 s the farmer's face is evenly lit, the hard shadow edge is gone. 45.6 to 45.8 s the rake crosses the coat, not the mouth. Left over: the policeman's smile line 63 to 66 s and the cap at 40.55 s."
+   "pass",
+   "62.8 to 66.05 s the policeman's chin line bends down, he reads worried then beaten. 40.43 to 40.95 s the cap is ribbed with a peak and ink line; it brushes his brow at 40.43-40.55 s, then clears the face. 16.0 s horror face is whole."
   ],
   "P14": [
    "pass",
@@ -147,38 +147,28 @@
  "faults": [
   {
    "id": "P9",
-   "at": 17.17,
-   "what": "17.03 to 17.47 s, the scream shot, lens close: the thighs lie IN FRONT of the nightshirt and end in a cut-off flat pipe top in the middle of the white cloth (17.17, 17.27, 17.47 s one leg, 17.37 s both). It looks like loose pipes stuck on the shirt. The hem hides them only from 17.57 s. answers.md says they no longer come out in front: that is not true for the walk on the floor. Bent knees push the thigh through the card; keep the thigh behind the cloth for the whole walk (draw it behind the shirt, or hide what is above the hem), and check every frame 16.9 to 17.8 s",
-   "weight": "serious"
-  },
-  {
-   "id": "P9",
-   "at": 9.1,
-   "what": "8.87 to 9.8 s and again 67.6 to 67.95 s: the reaching arm is on the right side now, but it dips into the jacket just after the shoulder, so a short black stub sits on the coat with a gap before the arm goes on",
+   "at": 17.367,
+   "what": "One frame only, 17.367 s (any time between 17.35 and 17.38): both legs stand in front of the nightshirt with cut-off tops. The two walks in acts.js line 10 end at 17.35 and start at 17.38, so for that gap he has no feet from the walker and gets the standing legs, which the repair (legBack) does not reach. Join the walks (17.35 to 17.35) or push the standing legs back too. answers.md checked tenths of a second and missed it. Repair before the render",
    "weight": "small"
   },
   {
-   "id": "P13",
-   "at": 64.2,
-   "what": "62.8 to 66.1 s: the policeman's eyes are now worried, then beaten, but the chin line under his moustache still curves up and reads as a smile. Turn it down or take it out",
+   "id": "P4",
+   "at": 17.367,
+   "what": "The same single frame is a flicker: one bent leg, two straight legs, one bent leg. Goes away with the repair above",
    "weight": "small"
   },
   {
-   "id": "P13",
-   "at": 40.55,
-   "what": "40.43 to 40.95 s: the cap in the hand is still two smooth grey ovals, not the ribbed flat cap from his head; it is off the eye now but covers the end of his brow",
+   "id": "P6",
+   "at": 17.2,
+   "what": "17.1 to 17.5 s, side effect of the repair: the feet were pushed about 0.16 m back but the shadow was not, so his one visible foot is at the back edge of the shadow and he seems to hover. Move the shadow back with the feet",
    "weight": "small"
   },
   {
-   "at": 15.8,
-   "what": "13.5 to 16.0 s: the pulled-up part of the quilt is a flat upright rectangle with square corners and a smaller check than the bed, it looks like a board he holds",
-   "weight": "small"
-  },
-  {
-   "at": 16.1,
-   "what": "The strong new face at the third knock is only seen for about 0.1 s and half cut by the left edge, because the lens is already leaving (16.0 s old face, 16.1 s new face, 16.2 s gone). Start it about 0.2 s earlier",
+   "id": "P10",
+   "at": 16.18,
+   "what": "16.17 to 16.21 s: the lantern on the stool lights by itself for about 2 frames and then vanishes in one frame while the stool stays in view until after 16.3 s; it is in his hand at 17.0 s. Let it stay dark on the stool until the stool has left the picture, or have his hand take it. Not named in the earlier rounds",
    "weight": "small"
   }
  ],
- "summary": "Repair check: the self-opening door, the half-grey face, the head in the lens, the third key, the door arm and the stair legs are repaired, and most small points too. Sent back for one serious fault that is still there: at 17.03 to 17.47 s the cut-off thighs lie on top of the nightshirt in the scream shot. Judged from stills and numbers only; sound was not part of this gate."
+ "summary": "Repair check: the serious fault is gone for the walk as a whole and all five small ones are repaired (arms, chin line, cap, quilt, third-knock face, the last seen whole or nearly whole 15.97 to 16.05 s and then leaving the picture). Left over are small points only: one single frame at 17.367 s where the legs still flash in front of the nightshirt, a shadow that did not move with the feet, and a lantern that vanishes from the stool; repair the first before the render. Judged from stills and numbers only, no sound."
 }

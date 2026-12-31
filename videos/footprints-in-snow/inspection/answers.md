@@ -31,3 +31,6 @@ Looks since the repairs: 17.80 is now a turn over several frames; 40.77 cap and 
 ## Picture gate, round 2 (the serious one and all 5 small ones repaired)
 Serious: on the floor too, hips, thighs and feet now stay behind the nightshirt for the whole walk; looked at every tenth of a second from 16.6 to 17.9: no leg in front of the cloth.
 Small: an arm that reaches behind the card now starts behind the jacket (no stub, no gap: 8.87-9.8, 67.6-67.95); the policeman's chin line bends down; the cap in the hand has the dome, ribs, peak and ink line of the one he wore; the pulled-up quilt has the bed's own check, sloping corners and falls wide over the bed; the third-knock face starts with the knock and holds until he leaves the picture.
+
+## Picture gate, round 3 (passed; its small points repaired before the render)
+1. 17.367: the two walks are one, and the standing legs move back too: drawn at 17.30, 17.367 and 17.40, no leg in front. 2. His shadow moves back with the feet. 3. He reaches out of the bed and takes the dark lantern from the stool (16.1-16.35); it is lit only when he comes back into the picture with it.
