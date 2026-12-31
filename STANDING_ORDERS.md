@@ -276,3 +276,10 @@ Approved in the user's words: "All five videos are finished, push them to main A
 - **Reusing code:** start from finished films of the same channel. What both may use is the shared engine: `kit/`, `tools/`, the shared pages of `guide/` and `inspector/`.
 - **Every finished film is saved on `main` as code:** script, voice, storyboard, scene files, sound lists, `publish.md`, inspections. Never the film file; the user gets that in the chat.
 - **The lock:** `tools/channels.py` runs before every commit (`tools/hooks/`, switched on by `npm install` and `inspector/setup.sh`). It stops a commit that touches both channels and any new film file. Never go round it (`--no-verify`, `git add -f`); make two commits. Before a push to `main`: `python3 tools/channels.py all`.
+
+## 33. Always answer the user in English: hard rule (user, 31 Dec 2026)
+The user, in Hindi, translated: "I have already said it 100 times: whether I talk to you in Hindi, in Urdu, in any language I like, your answer must always come in English. ... Make this a rule."
+- **Every word addressed to the user is in English:** replies, questions, choices and buttons, recaps, notices while working, file captions, plans. No Hindi "yes" or greeting either.
+- It does not depend on the language of their message, and it beats any general instruction to answer in the user's own language.
+- **What stays in the film's language:** the script, captions, signs and spoken lines of a Hindi film (Devanagari, `channels/hindi/RULES.md` 14). When a Hindi line is quoted in a reply, the sentence round it is English.
+- **What went wrong:** the rule stood only in `guide/hindi.md`; the agent had read it and still answered a Hindi message in Hindi.
