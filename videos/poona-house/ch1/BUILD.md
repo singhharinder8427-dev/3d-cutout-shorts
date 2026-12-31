@@ -22,3 +22,8 @@ Checked: 900 frames, no black frames before the fade, no jumps except his eye da
 - `take_original.wav`: the user's take of all 12 lines of chapter 1, 47 s, every word matches the script (faster-whisper large-v3-turbo). Pieces and places: `TAKE` and `SAY` in `sound.py`; the rest of the take is ready for the whole chapter.
 - `captions.ass`: phrases, Baloo 2, white with ink edge, low in the frame; burnt in with ffmpeg (`ass=captions.ass:fontsdir=...`, the font converted from woff2 with fonttools). So 16:9 captions need nothing from `kit/caption.js`.
 - Checked: every word of the test is recognised in the finished mix. Not heard by ear.
+
+## The whole chapter (1 Jan 2027), waiting for the user's yes to render
+`scene.js` = 22 shots and the title, 90 s; `test_scene.js` = the approved 30 s as it was (now shots 7 to 13, 14 to 44 s). `sets.js` = study and passage. `plan.py` = where every piece of the voice sits (checks the words against the script and the cuts against scene.js).
+`qa.html` = measured check of every shot (faces cut, faces hidden, camera speed, floor). `qa_sheet.py` = the sheet (needs 23 stills and `out/qa.json`).
+Still to do after the yes: sound and captions for the 60 new seconds (`sound.py` cues + 14 s), fades and the watch dissolve in ffmpeg, full render (about 11 minutes).
