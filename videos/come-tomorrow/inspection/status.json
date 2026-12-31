@@ -9,9 +9,19 @@
    "2026-12-31 03:23 UTC",
    "waiting_voice",
    "script v2 ready"
+  ],
+  [
+   "2026-12-31 03:46 UTC",
+   "voice",
+   "take received"
+  ],
+  [
+   "2026-12-31 03:56 UTC",
+   "storyboard",
+   "v1, route tested"
   ]
  ],
- "stage": "waiting_voice",
- "note": "script v2 ready",
- "time": "2026-12-31 03:23 UTC"
+ "stage": "storyboard",
+ "note": "v1, route tested",
+ "time": "2026-12-31 03:56 UTC"
 }
