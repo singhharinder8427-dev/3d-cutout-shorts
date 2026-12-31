@@ -24,3 +24,18 @@ The lens passes you at 1.5 s on purpose: you slide out on the right, still wavin
 - 62.5-63: the two clerks and the seller are together in the picture for half a second as the wall is newly painted: 1967 slides out on the left, 2009 comes in on the right. On purpose, one move.
 - The seller, you and she are not counted by the framing audit while seen from behind; `route_check.mjs` tests that they are whole in the picture.
 - `stuck.mjs` (every 0.4 s): nobody is cut by anything.
+# Answers to picture round 1 (all twelve repaired at once)
+Serious
+1. Her back: drawn new. Loose hair falls straight from a round head past the shoulders to ragged ends at the waist, no ears, the white sari's shoulders show on both sides, arms hang beside her (2.6, 6.4, 16.1, 18.2).
+2. Clerk A's arm 55.3-57.0: his hands are under the sheet from 54.55, while the train still covers him.
+Small
+- Black hairline at her hem: it was the top edge of every grass card (its picture's bottom row came back there); cut away on grass and weeds, whole film.
+- Her turn 18.37-18.55: never narrower than two thirds, hands stay at her two sides.
+- Pale shape on the office floor 38.7-41.9: moonlight pattern; the floor is now in shade.
+- Clay lamp and flowers: they stand there from 39.1 (out of the picture), the flame grows 42.2-43.2.
+- Trunk 51.4-53.0: hands on the handles at its two ends, free arms hang down.
+- Leaf clumps in the sky 55.3-57.5: the tree is fuller, the sapling smaller.
+- Sheet 58.5: slides down, runs together into his hand and hangs from it (58.2-58.63).
+- Register 60.65-61.4: turned, maroon cover with its label.
+- 62.2-62.98: the lens moves on faster, so 1967 leaves sooner. For about half a second both are still in the picture, on purpose.
+- Ticket 64.1: held lower, the mouth is free.
