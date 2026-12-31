@@ -48,6 +48,11 @@ A `Figure` is a kit `Card`: **every kit pose and expression works** (`set`, `swa
 - `node kit/english/lock.mjs poses out.jpg` shows back views, sitting, running and a dozen kit poses.
 - `videos/character-lab/` is the test bench: it puts a person into a finished film's world for a still.
 
+## Made for one film, ready to borrow
+- An arm that really reaches a thing (shoulder, sleeve, line arm, hand on the object): `api.arm` in `videos/round-ship/folk.js`. Carrying a bucket, torch or hose, a forearm in front of the face: `videos/runway-fire/`.
+- Crouching legs: `crouch`, `crouch2`, `crouch3` in `videos/fan-car/scene.js`. Whether a place is in the picture, so that people change places unseen: `videos/round-ship/seen.mjs`.
+- Drawn arms reach about 0.65 m to either side, the card's edge. A dark forearm across a dark shirt cannot be seen: give that pose a longer sleeve (`sleeveTo`).
+
 ## Not built yet (build when a film needs it, tell the parent chat)
 - A person truly from the side, lying down or falling with real depth (Standing Order 20).
 - Sweat drops and dizzy marks that sit outside the head. Costume parts of the kit's own cards (`hat: 'police'` and so on) do not exist here: hats are drawings in `wear.js`.

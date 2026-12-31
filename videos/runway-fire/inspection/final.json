@@ -1,0 +1,110 @@
+{
+ "gate": "final",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-30 05:28 UTC",
+ "subject": "out/runway-fire.mp4",
+ "subject_sha": "41677bf9a2b1210bf9adf951f0d3393614c4fe67808178fda7da7c6518519a6e",
+ "sources": "110fbddadc6b0a8b24312f9369e556172a58f169de9d004283b0b63c09a97d08",
+ "items": {
+  "F1": [
+   "pass",
+   "film_check run again on this exact file (41677bf9a2b1): no FAIL. LOOKs opened: 1.4-2.2, 9.5, 11.23, 15.0, 25.87, 30.53, 35.97-36.5, 46.8, 59.13, 62.3, 65.5-65.8, 69.17, 75.37 are the lens moving fast or fog; the 0.62 s gap at 54.4 is the bomber passing."
+  ],
+  "F2": [
+   "pass",
+   "6.0-7.1 s opened at 10 frames a second and three at full size: the near flame stands on its burner with a narrow foot and curved tongues, no flat top or ruler edge. 42.4-43.40: a white hanky with blue dots at his mouth, eyes squeezed, sleeve joined to it; reads as coughing, no black ball. 57.2-57.5: the near flame has tongues and a foot."
+  ],
+  "F3": [
+   "pass",
+   "Captions against word times at 11.76 'Fire', 36.68 'a burning', 57.68 'in', 68.12 'she couldn't', 69.84 'engines', 72.24 'blocks', 74.02 'Hands', 74.68 'my dragon': right words, right moment. At 68.0 recognition wavers between 'she' and 'you' in long clips, but hears 'she' (0.85 to 0.99) in short clips, so the caption stands."
+  ],
+  "F4": [
+   "pass",
+   "By numbers only. Effects track rises from 4.3 s, the bomber enters the picture at about 5.0 and the level peaks at 5.5 as it has just crossed the lens; report gives -8.3 dB loudest against the voice. The landing swells 54.4 to 54.8. Whether its wind is a sound of its own cannot be told from numbers."
+  ],
+  "F5": [
+   "pass",
+   "small.en on the film and on vo.wav: same 243 words, only spelling differs (searchlight / search light, 100,000 / a hundred thousand)."
+  ],
+  "F6": [
+   "pass",
+   "Sharpest rise in the effects track: bucket set down 23.07 (picture 23.0-23.1), lamp on 27.65 (picture lit by 27.67), wheels 53.88, bucket lifted 43.70, arm grabbed 45.10 (picture 45.13). No word is lost to an effect. The splash at 11.28 could not be separated from the fire."
+  ],
+  "F7": [
+   "pass",
+   "ffprobe: 1080x1920, 30 fps, h264 yuv420p, 8.08 Mbit/s, 77 MB."
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title, description, pinned comment, sound credits, sources, thumbnail second."
+  ],
+  "F9": [
+   "pass",
+   "approved.md: new locked style, American hair colours, shirt items. Seen at 6.6 (bandana, pens, patches, belt), 23.6 (cross-belt, hanky, patch, belt), 58.4 (tie, waistcoat, apron), 72.8 (two firemen)."
+  ],
+  "EN-F1": [
+   "pass",
+   "By numbers: voice 14.1 dB over the bed, 153 cues (more than the usual 70-90). Bomber, fog and engines peak 8.2 to 9.9 dB under the voice; burners -2.9 and landing -1.9 are louder than 5 to 9, but both sit in voice gaps (50.0-50.4, 54.4-55.0)."
+  ],
+  "EN-F3": [
+   "pass",
+   "cool.py: thumbnail -1.3 (limit 0), film +3.4 (limit 6), both PASS. Thumbnail: one big bomber between two walls of fire under the moon, clean edges; it is the picture of 56.3 s without caption and publish.md names that second."
+  ],
+  "EN-F2": [
+   "pass",
+   "What is true, what is invented, sources, 'Voice: AI generated', 7 hashtags, one question ('Would you have dared to land between the flames?')."
+  ],
+  "P2": [
+   "pass",
+   "film_check: 0.75 px a frame while slow (max 1.3); one-go report: no jolts, no trembling, no stop and go. Strips 57.0-58.7, 42.3-43.8 and 72-76 glide in one direction."
+  ],
+  "P3": [
+   "pass",
+   "Faces sharp at full size at 6.4, 6.8, 42.6, 43.37, 60.9, 62.0. The soft seconds 36.2 and 65.7 are fog the lens flies through; 15.03 is the pass by the chief."
+  ],
+  "P4": [
+   "pass",
+   "Three frames before and after each join at 16, 40, 48, 56, 68 and 72 s: same fire, light, people and smoke, no step. The loop 76.17 to 0.00 matches."
+  ],
+  "P9": [
+   "pass",
+   "42.0-43.40: sleeve joined to the shoulder and to the hanky (the hand is behind the cloth). 43.43 both hands on the bucket handle. 61.6 mechanic's line fingers at her cheeks. 72-75 the chief's hand on the bucket."
+  ],
+  "P10": [
+   "pass",
+   "11.3-11.7 bucket in his hands through the throw; 43.43-43.8 both hands on it before it leaves the grass; torch in her hands 6.0-7.1; 44-46 bucket stays in the raised hand."
+  ],
+  "P13": [
+   "pass",
+   "6.4 engineer worried, mechanic startled; 42.6 chief coughing; 45.3 she shouts, he is startled; 58.4 one weeps, two laugh; 61 mechanic shocked; 67.9 engineer determined; 73.5 chief shouts, firemen startled and worried. Whole, above the caption while they act."
+  ],
+  "P16": [
+   "pass",
+   "15.0-15.03 the lens goes round the chief, not through him; 46.67-46.83 it passes beside the torch rack; 62.3-62.7 beside the mechanic and the tank; 69.2 over the hedge. The near flame at 6.3-6.9 does not fill the lens."
+  ]
+ },
+ "faults": [
+  {
+   "at": 6.6,
+   "what": "The near flame is a large, almost pure white shape with smooth sides, a little like liquid for about 0.3 s. It still reads as fire.",
+   "weight": "small"
+  },
+  {
+   "at": 43.43,
+   "what": "The hanky at his mouth is gone in one frame as he bends to the bucket, and a second hanky stays in his breast pocket all the time.",
+   "weight": "small"
+  },
+  {
+   "at": 15.0,
+   "what": "The quick pass by the chief's face is unchanged (on purpose, says the maker).",
+   "weight": "small"
+  },
+  {
+   "at": 36.45,
+   "what": "The caption still crosses her face for about 0.1 s while the lens drops.",
+   "weight": "small"
+  }
+ ],
+ "summary": "All three faults that were sent back are gone: the near flame looks like fire, the chief coughs into a hanky, and the thumbnail passes its colour limit; the joins are clean and only four small points remain. This was a repair check of the pictures; the sound was only measured by film_check (level, sync, hero sounds), I cannot hear it."
+}

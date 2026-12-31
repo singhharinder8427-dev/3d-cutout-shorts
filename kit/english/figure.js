@@ -240,7 +240,7 @@ export function draw(ctx, F) {
   ctx.fillStyle = ink; for (const m of [4, 8, 12]) { ctx.save(); ctx.translate(NX * m, NY * m); ctx.fill(head); ctx.restore(); }
   piece(head, F.skin, { box: HB, gloss: 0.8, w: Y.ink + 1, dark: 0.35, pat: () => { if (F.expr && !BACK) { const k = kitFace(); ctx.drawImage(k, 0, 0, CARD_W, CARD_H); drop(k); } }, over: () => { if (BACK) return; const g = ctx.createRadialGradient(CX - R * 0.2, CY - R * 0.25, R * 0.5, CX, CY, R * 1.05); g.addColorStop(0, 'rgba(120,70,110,0)'); g.addColorStop(1, `rgba(90,95,150,${0.16 * Y.shade})`); ctx.fillStyle = g; ctx.fillRect(...HB); } });
   if (BACK) { hairNape(); if (F.hat) F.hat(ctx, tools); off(); ctx.restore(); if (sit) ctx.restore(); return Y; }
-  face(); hairFront(); if (F.hat) F.hat(ctx, tools); if (KA?.over || KA?.overR || F.pose === 'peek') for (const k of ['L', 'R']) if (has(k) && (!KA.overR || k === 'R')) { const [, E, Q] = A[k]; const p = P(); p.moveTo(CX + (E[0] + Q[0]) / 2 + (k === 'R' ? 12 : -12), T0 + (E[1] + Q[1]) / 2 + 6); p.lineTo(CX + Q[0], T0 + Q[1]); line(p, 14, LIMB); }
+  face(); hairFront(); if (F.hat) F.hat(ctx, tools); if (KA?.over || KA?.overR || F.pose === 'peek') for (const k of ['L', 'R']) if (has(k) && (!KA.overR || k === 'R')) { const [, E, Q] = A[k], low = F.pose === 'peek', sd = k === 'R' ? 1 : -1; const p = P(); if (low) p.moveTo(CX + sd * 62, T0 + 34); else p.moveTo(CX + (E[0] + Q[0]) / 2 + 12 * sd, T0 + (E[1] + Q[1]) / 2 + 6); p.lineTo(CX + Q[0], T0 + Q[1]); line(p, 14, LIMB); }
   if (F.prop) F.prop(ctx, tools); if (has('L')) hand('L', kind('L')); if (has('R')) hand('R', kind('R')); off(); if (sit) ctx.restore(); ctx.restore();
   return Y;
 }
@@ -262,7 +262,7 @@ const BLACK = new THREE.DataTexture(new Uint8Array([0, 0, 0, 255]), 1, 1); BLACK
 const shelf = new Map(), worn = new Map(), SHELF = 26, r2 = (v, q) => Math.round(v / q) * q;
 const step = (g) => (g ? { ...g, bob: r2(g.bob || 0, 1), swing: r2(g.swing || 0, 0.04), lean: r2(g.lean || 0, 0.01), go: r2(g.go ?? 1, 0.05), feet: g.feet.map((f) => ({ ...f, x: r2(f.x, 1), y: r2(f.y, 1), rot: r2(f.rot, 0.02), d: r2(f.d, 0.05) })) } : g);
 function fromShelf(F) {
-  const key = JSON.stringify([F.id, F.res || 2, F.style || 0, F.pose || 0, F.arms, F.stance, F.handL, F.handR, F.expr, F.turn, F.lean || 0, F.marks || 0, F.gait || 0, F.look || 0, F.prop ? F.prop.name || 1 : 0]);
+  const key = JSON.stringify([F.id, F.res || 2, F.style || 0, F.pose || 0, F.arms, F.sleeveTo || 0, F.stance, F.handL, F.handR, F.expr, F.turn, F.lean || 0, F.marks || 0, F.gait || 0, F.look || 0, F.prop ? F.prop.name || 1 : 0]);
   if (shelf.has(key)) { const t = shelf.get(key); shelf.delete(key); shelf.set(key, t); return t; }
   const t = textures(F, true); t.size = ((F.res || 2) / 2) ** 2; shelf.set(key, t); let full = 0; for (const v of shelf.values()) full += v.size;
   for (const [k, v] of shelf) { if (full <= SHELF) break; if (v === t || worn.get(v)) continue; for (const m of ['map', 'normalMap', 'shadowMap']) { v[m].dispose(); drop(v[m].image); } shelf.delete(k); full -= v.size; } return t;

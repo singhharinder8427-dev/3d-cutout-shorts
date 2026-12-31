@@ -1,0 +1,170 @@
+{
+ "gate": "picture",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-30 07:06 UTC",
+ "subject": "scene.js",
+ "subject_sha": "d7989e6bde918e58efcc8ff84521bbc0d25eba2df38fad41e970fdd641b7955b",
+ "sources": "f503383eb29962a32f0b3e3f81b3cc57425cbf5f2fa9dbcc0eee859402124fef",
+ "items": {
+  "P1": [
+   "pass",
+   "Full one-go check run again on this scene: all 18 beats and every camera line PASS; what the numbers missed is listed under P4, P9 and others."
+  ],
+  "P2": [
+   "pass",
+   "Measured: no wobble, trembling 0.70 deg (max 1), hardest jolt 153 at 41.1 s; frame rows at 6.1-7.3, 39.2-41.9 and 68.3-69.5 s move smoothly."
+  ],
+  "P3": [
+   "pass",
+   "Faces sharp in full-size stills at 2.6, 11.3, 28.1, 47.9 and 74.4 s; no focus jump in the rows I drew. Stills have no motion blur, so smear is for the final gate."
+  ],
+  "P4": [
+   "pass",
+   "9.57, 9.60, 9.63, 9.67, 9.70, 9.73, 9.77, 9.80 s: the stones are already dark under the wave and the sheet of water thins out over several frames; no patch changes in one frame."
+  ],
+  "P5": [
+   "pass",
+   "Same frames, 9.57-9.87 s: the bright patch with the hard edge is gone; the wet quay keeps one tone to 10.6 s."
+  ],
+  "P6": [
+   "fail",
+   "Rival repaired: legs step up to the plank at 70.3-70.5 s. The explorer still rises evenly from behind the rail, 70.72-71.05 s, about half his height in 0.3 s with no step visible, one boot on the rail at 71.15 s."
+  ],
+  "P7": [
+   "pass",
+   "56.67-57.97 s: the rival climbs the ladder seen from behind; nobody walks backwards at 14.9-15.5, 39.6-40.2 or 70.8-72 s."
+  ],
+  "P8": [
+   "na",
+   "There are no animals in this film."
+  ],
+  "P9": [
+   "pass",
+   "52.5-55.8 s full size: two sleeves from the shoulders, each ending in a black fist on the soap; nobody waves, and the fists stay until it flies at 55.7 s. It reads as two hands; leftovers are listed under also."
+  ],
+  "P10": [
+   "pass",
+   "9.57-9.87 s: the boots travel with the sheet of water and are tossed over the edge as it drains; their last hop is about 0.1 s after the water, not noticeable."
+  ],
+  "P11": [
+   "pass",
+   "36.5 s: three at the table on the bench, lower bodies hidden by the table; 62.7 s: explorer in the deck chair, knees bent, boots on the snow."
+  ],
+  "P12": [
+   "pass",
+   "No one lies or faints; jump at 43.3-44.0 s shows limbs spread, high view at 40.1-41.1 s keeps the people whole and small."
+  ],
+  "P13": [
+   "fail",
+   "57.2-58.7 s: no line on the explorer's face any more. 65.5 s: 'her lamps.' still covers the doctor's whole upper face and touches the explorer's; left on purpose by the maker, about 0.2 s, small figures."
+  ],
+  "P14": [
+   "pass",
+   "Shadows start at the feet and fall one way at 26.7, 60.1 and 74.4 s; soft and never black."
+  ],
+  "P15": [
+   "pass",
+   "Wave: rises 8.5, falls 8.9, runs off 9.5 s, wet stones after; lift 50.7-52 s spray then drips; drop 68.3 s spray and rocking floes. The run-off fault is under P4."
+  ],
+  "P16": [
+   "pass",
+   "9.80-10.13 s: the boots go over the timber and drop on the water side, they no longer sink through it; both float at 12.3 s."
+  ],
+  "P17": [
+   "pass",
+   "27.9-28.3 s: ILLOGICAL SCHEME OF SELF-DESTRUCTION in one size, closing quote mark free, hands below the text."
+  ],
+  "P18": [
+   "pass",
+   "Backgrounds checked at 2.6, 12.6, 26.7, 62.7 and 72.3 s; the next hull on the slip has no name until 74.67 s; no empty coat or headless shape."
+  ],
+  "P19": [
+   "pass",
+   "Fastest turn measured 308 deg/s at 35.0 s; pushes at 13.6-14.4 and 73.1-73.8 s last longer than 0.3 s."
+  ],
+  "P20": [
+   "pass",
+   "No name on the hull at 0, 2.6, 4, 11.6, 30.3, 51 or 58.4 s; FRAM first seen about 61.1 s as the voice says Norway's Fram; the next hull at 75-76 s has none."
+  ],
+  "P21": [
+   "pass",
+   "Emptiest moments: 60.5-60.8 s snow under aurora and 68.8-69.0 s sky with sails and flag; both have a subject or movement and are short."
+  ],
+  "P22": [
+   "pass",
+   "Plank seams and nails on the hull, cobbles, window boxes, waterfall, rigging, reflections at 12.6 and 72.3 s; only the slope behind 26-29.8 s is plain."
+  ],
+  "P23": [
+   "pass",
+   "11.1-13.0 s the rival's mouth opens and shuts through the line (open 11.26, 11.61, 12.26, teeth 11.30); 34.49 s open on bowl; no one else mouths words."
+  ],
+  "P24": [
+   "pass",
+   "All 18 beats of the storyboard are there; changes in answers.md (nobody leaning over the chart, ladder let down at 50.8 s) are not worse."
+  ],
+  "P25": [
+   "pass",
+   "Last word ends 74.30 s, picture held to about 74.6 s, then back along the quay; 76.07 s meets frame 0 with the mallet up."
+  ],
+  "P26": [
+   "pass",
+   "Norwegian flag is the true one for this ship's country; anchor cap badge and N patch are invented; no red cross or logo seen."
+  ],
+  "EN-P1": [
+   "pass",
+   "lock.mjs says LOCKED; white faces, stroke legs, boots, hair from blonde to auburn to silver, three or more items on explorer, rival, cook, doctor at 2.6, 11.3, 26.7, 62.7 s."
+  ],
+  "EN-P2": [
+   "pass",
+   "Angry faces at 0.1, 11.3 and 53.9 s have black eyes; no red glow anywhere."
+  ],
+  "EN-P4": [
+   "pass",
+   "pace.py passes: 5.3 m/s, 24.1 deg/s, 28.4 moves a minute, just over the 28 limit. Slow at 18.2-20.8 s (chart is read) and 23.1-25.2 s (coconut crosses the pole)."
+  ],
+  "EN-P5": [
+   "pass",
+   "cool.py on 105 evenly spaced frames: +2.9 (limit 6); on the maker's own stills +5.6. By eye brown wood, green grass, white faces, no veil; sunny deck still warmest (+22 at 16.7 and 26.7 s) but natural."
+  ],
+  "EN-P3": [
+   "pass",
+   "All seven camera numbers are inside the limits; closest are height changes 2.9 of 3 and stop-and-go 5.1 of 5.5."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P6",
+   "at": 70.72,
+   "what": "The explorer rises from behind the rail like a lift, 70.72-71.05 s. He is behind the rival, who draws the eye.",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 65.5,
+   "what": "Caption 'her lamps.' over the doctor's face for about 0.2 s.",
+   "weight": "small"
+  },
+  {
+   "at": 73.5,
+   "what": "New tongue: a pink oval with a dark rim lying on the beard below a closed smile, joined to no mouth (73.3-74.7 s). Reads as licking at phone size, close up as a sticker on the spoon. Moving it up to the mouth line would do.",
+   "weight": "small"
+  },
+  {
+   "at": 54.3,
+   "what": "54.1-55.8 s: beside each fist the end of the drawn arm shows as a second dark lump, and at 52.4-52.8 s a small dark bit sits on top of the soap; the sleeves also spring from in front of him to his sides at 54.10-54.13 s.",
+   "weight": "small"
+  },
+  {
+   "at": 58.32,
+   "what": "58.3-58.55 s: the spoon he has just been given crosses the rival's eye and nose, with a bubble over his mouth.",
+   "weight": "small"
+  },
+  {
+   "at": 74.37,
+   "what": "One still of the maker's check (f045, sheet repaired_03) has a solid black block, 46x80 px at half size, at the right edge. Drawn again at 74.37 s and the frames around it: gone, and none in 229 other stills. A one-off slip of the software renderer, not the scene; search every frame of the finished film for black blocks and draw such frames again.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check: the three serious faults are gone (cook's four hands, wet patch popping at 9.83 s, orange balance now +2.9), and the repairs broke nothing serious. Two small faults remain, plus a loose-looking tongue and a one-off black block in one still that the film check must look for; judged from stills and numbers, no sound or motion blur."
+}

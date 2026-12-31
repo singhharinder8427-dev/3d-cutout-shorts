@@ -1,0 +1,80 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-30 01:07 UTC",
+ "subject": "script.txt",
+ "subject_sha": "cedcc4734c274b3902c7a138892ecaf70b69fbc17000fb5cccaf3ea465b7fb5a",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Line 4 no longer mentions the cooling machine: he stacks on one more block, which is staging and claims nothing. sources.md now sets out the clash and adds Langley's May advice. Reopened today: Wikipedia Habakkuk (60 by 30 ft, 1,000 tons, one-horsepower motor, builders not told, steel and range), Pykrete (plain lake ice, slightly more than a summer to melt), Patricia Lake (equipment removed before sinking). Lines 12, 14 and 15 say no more than these do. Langley's paper itself was not reopened this round."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 12 pass, 1 warn (length 247 words, about 71 s), 0 fail."
+  ],
+  "S3": [
+   "pass",
+   "Went through all 16 lines. Weakest are 13 (builders not told why) and 15 (steel, planes fly farther); both can be drawn: shrugging workers, a pile of steel pipes, a plane passing over."
+  ],
+  "S4": [
+   "pass",
+   "Read lines 11 to 16 in order. 'It's like the last snow pile' (13) now follows 'the little ice ship still floats' (12), so 'It' is the ship and the reason it lasts is given. Secrecy moved to 14. Line 16 gives its own reason: the little ship won't melt, so the glass is empty."
+  ],
+  "S5": [
+   "pass",
+   "Line 3 is now 'Who ordered the giant ice cube?'. Searched script.txt on every fetched branch: no other film has it, nor the parking lot snow pile. The old 'That's not a X, that's a Y' frame is gone."
+  ],
+  "S6": [
+   "pass",
+   "No real person is named. Inventor and admiral are roles; their quotes (lines 3 and 7) are listed as invented. The bee image in line 10 is Brooke's, told by the narrator. Nobody is hurt."
+  ],
+  "S7": [
+   "pass",
+   "Line 16 'still waiting for his drink' answers line 1 'not to chill his lemonade'. No subscribe."
+  ],
+  "EN-S1": [
+   "pass",
+   "True core. sources.md names the admiral, inventor at the lake, chair, glass, shore shooting and quotes as invented, and keeps lake ice apart from wood pulp, as do lines 9 and 13. These must reach the description."
+  ],
+  "EN-S2": [
+   "pass",
+   "The repair took it from 242 to 247 words, about 71 s: 7 over the band, below Sawdust snow's 248 and the accepted 76 s."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: odd act (ship of ice left in the summer sun), then 'not to chill his lemonade, but to win a war'."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery line 3, calm hero 4, 'You see' stakes 5, glass and straw gag 7 and 16, plain ice against pulp ice 8 to 10, 'You see' fact with 60-foot 13, 'It's like' 14, gag last. The link 13 to 14 is judged under S4."
+  ],
+  "EN-S5": [
+   "pass",
+   "'Why Britain Wanted a Warship Made of Ice': 8 plain words, 'Wanted' does not promise a finished ship."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S4",
+   "at": 0,
+   "what": "Lines 12 to 13: 'the little ice ship still floats' is followed at once by 'the bigger the heap, the longer it lasts'. Little and bigger pull against each other: the ship lasts because it is a big block. 'The 1,000-ton ship still floats' or similar would make the picture land; 'little' can stay in line 16.",
+   "weight": "small"
+  },
+  {
+   "id": "S5",
+   "at": 0,
+   "what": "Line 4 'The inventor just stacks on one more block' has the same shape and the same place as line 4 of Lightning mushrooms, 'The old man just stacks another log'. Not a joke, so not a repeat gag, but another calm act or verb would be fresher.",
+   "weight": "small"
+  },
+  {
+   "id": "EN-S2",
+   "at": 0,
+   "what": "247 words, 7 over the 225-240 band and 5 more than last round. Do not let it grow further.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Both serious faults are gone: the contested cooling machine is out of the script, and the snow pile now explains why the ship still floats. Three small points remain, all in the repaired lines. Judged on text and sources only; nothing was heard."
+}

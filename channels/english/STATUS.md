@@ -6,7 +6,7 @@ Only English videos. Update after every English Short. Moved here from `START_HE
 **Story Not Heard**, @storynotheard, "True stories you missed." (was "Blob the Brilliant"). Logo: a blue mystery book wearing headphones on coral.
 The channel has **no mascot: never put a character in the branding.** Files, colours and the about text are in `brand/README.md`. Use this name in publish notes and end cards.
 
-**New people since 30 Dec 2026 (rule E10):** every new film uses the locked style in `kit/english/`. No film has been made with it yet; views from behind, sitting, running and more arm poses are still to be built (list in its README).
+**New people since 30 Dec 2026 (rule E10):** every new film uses the locked style in `kit/english/`. First used in batch english-2 (five films, below). What it can and cannot do yet: its README.
 
 ## Being made in other chats: do not touch (Standing Order 30)
 Each belongs to the chat that is making it. Do not open its folder, use its notes or report on it, unless the user started this chat for that video. Its progress is in its own folder, not here.
@@ -20,7 +20,21 @@ Each belongs to the chat that is making it. Do not open its folder, use its note
 
 **"The Elevator That Fell 75 Floors"** (`videos/elevator-fall/`, 23 Dec 2026): 51.8 s, 13 beats, final video rendered on the cloud; music and effects added on request (`audio.json`). **Verdict not given yet: ask.** See its `approved.md`.
 
-## The last Shorts: batch english-1, five films made side by side by the Inspector Engine
+## The last Shorts: batch english-2, five films in the new character style (30 Dec 2026)
+Made side by side by the Inspector Engine; topics picked by the user from a list of ideas shaped like a 38M-view railroad Short (something looks wrong on purpose, people laugh, it saves everyone). Voices recorded by the user. Music and sound effects.
+**The user's verdict (31 Dec 2026): "All five finished". FINISHED: change nothing.** No changes asked for and nothing singled out, so do not read more into it.
+| Film | Folder | Length | Place |
+|---|---|---|---|
+| Why Fishermen Drilled Holes in Their Own Boats | `videos/holes-in-boat/` | 75.8 s | an English harbour in 1712, a boat cut open, the open sea |
+| Why Pilots Landed Between Walls of Fire | `videos/runway-fire/` | 76.2 s | a wartime airfield at night in fog |
+| The Ship That Wanted to Get Stuck | `videos/round-ship/` | 76.1 s | a green fjord, Arctic pack ice, polar night |
+| The Race Car That Hid a Giant Fan | `videos/fan-car/` | 74.1 s | a Swedish racetrack, June 1978 |
+| Why Britain Wanted a Warship Made of Ice | `videos/ice-warship/` | 76.4 s | a lake in the Canadian Rockies, summer 1943 |
+Film files are in each film's chat; title and description in each folder's `publish.md`; small points left open in `inspection/final.json`.
+- **Still to come from the user:** a word on the new characters by themselves, and YouTube numbers, to compare the new people with the old ones (Frozen fruit: 25.1K views in 16 hours).
+- **What is still soft:** the sound was checked with numbers and speech recognition, not by ear.
+
+## The Shorts before them: batch english-1, five films made side by side by the Inspector Engine
 All English, 27 Dec 2026, 1080x1920, music and sound effects, cold colours (rule E8), voices recorded by the user. **The user's verdict (27 Dec 2026): "All five videos are finished ... Everything is perfect." FINISHED: change nothing.** Nothing was singled out, so do not read more into it.
 **Later the same day:** too cold, "like they are all shooted in winter season"; keep the natural orange of soil, floors and the like. For the next films (E8, corrected); these five stay as they are.
 Film files are in each film's chat; title and description in each folder's `publish.md`, open small points in `inspection/final.json`. Numbers of the batch: `inspector/MEASURED-english.md`.

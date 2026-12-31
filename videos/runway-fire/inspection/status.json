@@ -1,0 +1,52 @@
+{
+ "history": [
+  [
+   "2026-12-30 01:06 UTC",
+   "script",
+   "script written, before the gate"
+  ],
+  [
+   "2026-12-30 01:09 UTC",
+   "waiting_voice",
+   "script passed, 241 words, waiting for the voice take"
+  ],
+  [
+   "2026-12-30 01:36 UTC",
+   "voice",
+   "take in"
+  ],
+  [
+   "2026-12-30 01:44 UTC",
+   "storyboard",
+   "storyboard v1"
+  ],
+  [
+   "2026-12-30 02:16 UTC",
+   "build",
+   "full check running"
+  ],
+  [
+   "2026-12-30 03:23 UTC",
+   "draft",
+   "one go passed, picture gate"
+  ],
+  [
+   "2026-12-30 04:03 UTC",
+   "render",
+   "picture gate passed"
+  ],
+  [
+   "2026-12-30 04:49 UTC",
+   "sound",
+   "film joined, final gate"
+  ],
+  [
+   "2026-12-30 05:29 UTC",
+   "done",
+   "76.2 s, 77 MB, final gate passed"
+  ]
+ ],
+ "stage": "done",
+ "note": "76.2 s, 77 MB, final gate passed",
+ "time": "2026-12-30 05:29 UTC"
+}

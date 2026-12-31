@@ -1,0 +1,134 @@
+{
+ "gate": "final",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-30 07:42 UTC",
+ "subject": "out/fan-car.mp4",
+ "subject_sha": "f6bfbc409c0a6555f71c82e2ef9c63517ee5455447e8fee9f260a80642299251",
+ "sources": "48b1d3c16021f78c3f63f82a35da3d723d7b4097b3a02436c4f0f896dc2c4899",
+ "items": {
+  "F1": [
+   "pass",
+   "report.json carries the sha256 of this exact file, 0 FAIL. All 14 LOOK seconds opened on the look-here sheets: fast lens or fast car each time (29.03 s the nose of car 7, 33.33 s the clock post, 37.67 s the fan ring), nothing pops there"
+  ],
+  "F2": [
+   "fail",
+   "57.17-57.8 s: the winner's tyre smoke is cut by the asphalt into hard horizontal steps, like a staircase, across half the picture. Otherwise clean: faces at 16.0, 47.0, 54.0 and 72.4 s, signs THE RULE, LAP 38 OF 70, 55%, +34, cow at 44.8 s"
+  ],
+  "F3": [
+   "pass",
+   "caption against recogniser times: fan 3.22, on 44.8, 34 56.04, races 66.56, vacuums 71.52, carpet 72.42 s; pictures at 3.5, 44.8, 56.3, 66.7, 71.7 and 72.4 s show those words. Wording follows the script"
+  ],
+  "F4": [
+   "pass",
+   "numbers only: engine stem climbs from -34 dB at 34 s to -6 at 37.25-37.5 s as the car fills the lens, then falls to -28 at 39 s; wind is its own stem from 36.5 s; the pass peaks 6.6 dB under the voice"
+  ],
+  "F5": [
+   "pass",
+   "small.en on the film and on the bare take gives the same 253 words; the only differences from the script (howl's, trashcan, one 'and') are in both"
+  ],
+  "F6": [
+   "pass",
+   "effect onsets measured: bolt 2.14, lid 13.18, NO 22.80, OK 25.06, box 54.12, second lid 66.70 s; the pictures make contact at 22.83-22.87 s (stamp), 54.2 s (box) and 66.67-66.7 s (lid). The stamps fall inside 'banned' and 'something' by design and both words are still recognised"
+  ],
+  "F7": [
+   "pass",
+   "ffprobe: 1080x1920, 30 fps, h264, 9.2 Mbit/s, 87 MB, 74.07 s"
+  ],
+  "F8": [
+   "pass",
+   "publish.md read: title, description, invented parts, open questions, sources, voice line, pinned comment, thumbnail second"
+  ],
+  "F9": [
+   "pass",
+   "approved.md: the boss sees the fan at 11.7 s before the lid; the blades stand still by 11.67 s, before the lid at 13.2 s; boss and rug are beside the track before the pass (37.7 s); 74 s, under 76"
+  ],
+  "EN-F1": [
+   "pass",
+   "audio report: voice 13.3 dB over the bed (min 13); hero peaks -7.7, -6.6, -7.8 dB; 156 cues, more than 70-90 but inside the range of the last accepted films (95 to 279)"
+  ],
+  "EN-F3": [
+   "pass",
+   "cool.py: film +4.8, thumbnail -4.2, both PASS. Summer at 5.7, 30.3, 44.8, 52.3 and 71.7 s: green grass, lupins, brown verge, grey asphalt, red-brown wood. Thumbnail is identical to the film at 48.50 s (difference 0) and the fan reads at 135 px"
+  ],
+  "EN-F2": [
+   "pass",
+   "true part, invented part, unsettled part, sources, 'Voice: AI generated', 7 hashtags, one question"
+  ],
+  "P2": [
+   "pass",
+   "film check: 0.60 px tremble (max 1.3), no trembling second; motion sheets 11-13 s and 58-61 s are steady, no bobbing"
+  ],
+  "P3": [
+   "pass",
+   "film check: no soft frame; full-size faces sharp at 3.5, 16.0, 47.0, 54.2, 67.0 and 72.4 s"
+  ],
+  "P4": [
+   "fail",
+   "all 19 joins on the sheets are clean, but inside the shot, 67.00 to 67.03 s, the chief's hand leaves the middle of the lid and is at its top edge in the next frame"
+  ],
+  "P9": [
+   "fail",
+   "66.53-67.0 s: her left hand lies on the outer face of the lid with no arm to it; the arm goes into the lid's right edge and does not cross the face that we see. Other hands joined: 13.1, 30.0, 65.0, 71.7 s"
+  ],
+  "P10": [
+   "pass",
+   "29.8 s: both hands at the roll for the shove, then it runs on (30.3 s); lid in both hands 11.3-13.4 and 66.2-66.6 s; the ramps drop at 67.8 s because the trailer drives off"
+  ],
+  "P13": [
+   "fail",
+   "child, 52.87-54.25 s, closest face of the film: the straw ends in the nose, not in the mouth. Other faces whole and readable: strain and fear 0-2 s, shock 3.5, smug boss 13.7, wink 20.2, five furious bosses 26.7, driver's grin 47.0, sad chief 68.0, beaten boss 72.4 s"
+  ],
+  "P16": [
+   "pass",
+   "frame by frame: beside the pit wall 33.07-33.33 and 73.2-73.7 s, over the pink car 44.9-45.1 s, over the fence 51.5 and 54.6 s, past the fan car 37.5-37.7 s: over or beside, never through; dust at 39.7-40.2 s is the joke and leaves boots and flags visible"
+  ]
+ },
+ "faults": [
+  {
+   "id": "P13",
+   "at": 52.87,
+   "what": "The straw goes into the child's nose, not the mouth, from the 'suck' to the crushed box (52.87 to 54.25 s): the mouth is a small closed line below and left of the straw's tip. It is the closest face in the film and the one picture that explains the fan. The tip has to end in the mouth in every one of the child's expressions.",
+   "weight": "serious"
+  },
+  {
+   "id": "P9",
+   "at": 66.53,
+   "what": "The chief's left hand sits alone on the outside of the lid, dark on light grey, for half a second (66.53 to 67.0 s); her arm disappears into the lid's edge. Putting the lid on is the point of this shot, and hands without an arm are a fault the user has named. Draw the arm across the face we see, or put that hand on the near edge.",
+   "weight": "serious"
+  },
+  {
+   "id": "P4",
+   "at": 67.03,
+   "what": "The same hand jumps in one frame from the middle of the lid to its top edge.",
+   "weight": "small"
+  },
+  {
+   "id": "F2",
+   "at": 57.17,
+   "what": "Tyre smoke of the winner is cut by the ground into hard horizontal steps from 57.17 to about 57.8 s. The lens is moving fast, but it is large and beside the caption: worth fixing in the same repair.",
+   "weight": "small"
+  },
+  {
+   "at": 57.23,
+   "what": "The trash can lid stands upright on its edge on the open track with nobody and nothing holding it (57.2 to 57.4 s).",
+   "weight": "small"
+  },
+  {
+   "at": 0.6,
+   "what": "The swinging ring covers part of Mechanic B's face, mouth included, at about 0.3 to 1.0 s.",
+   "weight": "small"
+  },
+  {
+   "at": 13.1,
+   "what": "Mechanic A's arm is stretched right across the lid, about twice its normal length, and at 12.8-12.9 s it is half sunk in the lid.",
+   "weight": "small"
+  },
+  {
+   "at": 64.67,
+   "what": "An empty stretch of track on 'the team' while the lens travels from the five bosses to the car.",
+   "weight": "small"
+  }
+ ],
+ "summary": "A lively, colourful film with a steady camera, readable signs and clean numbers, but sent back for two things in close view: the straw that goes into the child's nose for 1.4 s and the chief's hand that lies on the lid without an arm for half a second. Sound was judged only by levels and speech recognition; I cannot hear it."
+}

@@ -1,0 +1,52 @@
+{
+ "history": [
+  [
+   "2026-12-30 01:04 UTC",
+   "script",
+   "facts found, script written"
+  ],
+  [
+   "2026-12-30 01:07 UTC",
+   "waiting_voice",
+   "script gate open, 244 words"
+  ],
+  [
+   "2026-12-30 01:36 UTC",
+   "voice",
+   "take received"
+  ],
+  [
+   "2026-12-30 01:46 UTC",
+   "storyboard",
+   "route tested in numbers, storyboard v1"
+  ],
+  [
+   "2026-12-30 02:27 UTC",
+   "build",
+   "all 17 beats stand; measuring"
+  ],
+  [
+   "2026-12-30 04:45 UTC",
+   "build",
+   "one go: no FAIL, every LOOK answered; picture gate next"
+  ],
+  [
+   "2026-12-30 05:18 UTC",
+   "build",
+   "picture round 1 repaired, repair check next"
+  ],
+  [
+   "2026-12-30 05:35 UTC",
+   "render",
+   "picture gate open; cod's skin turned right way up; full-size render running"
+  ],
+  [
+   "2026-12-30 06:10 UTC",
+   "done",
+   "75.8 s, 72 MB; final gate passed, small points in final.json"
+  ]
+ ],
+ "stage": "done",
+ "note": "75.8 s, 72 MB; final gate passed, small points in final.json",
+ "time": "2026-12-30 06:10 UTC"
+}

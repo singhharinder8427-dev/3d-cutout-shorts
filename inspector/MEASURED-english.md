@@ -57,3 +57,18 @@ Voices in at 07:05 UTC, films done between 09:42 and 10:49. Learned:
 - The trace misses instanced crowds: a row of penguins vanished in one frame and was not listed; an inspector saw it. Not fixed in `kit/trace.js` yet.
 - Sawdust snow was sent back after its full render (a coach who popped in, trembling 1.34 px); a camera change meant rendering the whole film again. Its pushed stage said "render running" for over an hour while it was repairing: look inside a chat whose stage does not move.
 - **Colour, the user's verdict:** all five "like they are all shooted in winter season". So -11 to -28 is too cold as a look, +14 to +20 too orange. New band for a film: -6 to +6 (ours, not judged yet).
+
+## Batch english-2 (30 Dec 2026): the first films in the people of E10, colours by the corrected E8
+| Film | Length s | Colour balance (`cool.py`) | Thumbnail | Script rounds | Plan rounds | Picture rounds | Final rounds |
+|---|---|---|---|---|---|---|---|
+| holes-in-boat | 75.8 | +4.8 | -1.6 | 2 | 2 | 3 | 1 |
+| runway-fire | 76.2 | +3.4 | -1.3 | 2 | 3 | 2 | 2 |
+| round-ship | 76.1 | +3.0 | -0.6 | 2 | 4 (extra one allowed by the user) | 2 | 2 |
+| fan-car | 74.1 | +4.8 | -0.8 | 4 | 4 (extra one allowed by the user) | 2 | 2 |
+| ice-warship | 76.4 | +4.8 | -6.3 | 2 | 2 | 2 | 3 |
+
+Voices in at 01:36 UTC, films done between 05:29 and 08:26. All five sit inside the band -6 to +6; the user had nothing against the colours. Learned:
+- **The check hung three times:** the new people left drawing memory behind (up to 5 GB a page) and about 280 pictures were drawn in one go. Both repaired (`kit/english/figure.js`, `onego.mjs` in batches of 80, `sheets.py` pairs by time).
+- `film_check.py` measures a hero sound only inside its window in `hero.json`: planes that were loudest after they had left the picture still passed. An inspector heard it in the numbers. Not fixed yet.
+- `film_check.py` found a spectator in the lens for two frames that `onego.mjs` had not listed.
+- `engine.py gate <film> picture` says CLOSED after a small repair behind the picture gate, although the final inspection covers it: ask for `final`.

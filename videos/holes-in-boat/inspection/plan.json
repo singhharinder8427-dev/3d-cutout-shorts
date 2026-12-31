@@ -1,0 +1,135 @@
+{
+ "gate": "plan",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-30 01:57 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "1b778935f40d867757a37e3fb5f0db7c702fa8f7e06320c70b5a8b122a171f24",
+ "sources": "4a48877328b52680cd7e1265a212a23c25b59677ce0cd437b0a0de5b6e514a4f",
+ "items": {
+  "T1": [
+   "pass",
+   "own transcription of vo.wav and take_original.wav: all 17 lines heard, last word 'drill' ends 74.46 s, nothing stray after it"
+  ],
+  "T2": [
+   "pass",
+   "take and script agree word for word; one pass heard 'cod swims' in the trimmed file, the original take gives 'cod swim' as written"
+  ],
+  "T3": [
+   "pass",
+   "no speed-up: 81.91 s minus the 32 listed cuts gives 74.68 s, and word lengths match the original"
+  ],
+  "T4": [
+   "pass",
+   "tighten_cuts.json: every cut lies in a silence, shortest 0.055 s; words at the joins (3.2, 9.7, 38.5, 72.6 s of the take) are still recognised whole. Checked by numbers, not by ear"
+  ],
+  "T5": [
+   "pass",
+   "last line 70.0-74.5 s runs 3.85 words a second against 3.3-3.9 elsewhere; 'sold!' has 0.44 s of quiet after it"
+  ],
+  "B1": [
+   "pass",
+   "followed the route arrow by arrow in map.js: one curve, no cuts, each arrow has a path; the fastest is the river to the market at 36 m/s (66.4 s). The one break in the world is the hull at 73.18 s, see B12"
+  ],
+  "B2": [
+   "pass",
+   "0.0 s bit turning at 53% x, 46% y; break-through 0.94, face by 1 s, hull with holes 2.4, head shake 3.4, tub 4.4 s. The boat is cropped at 2.4-3.2 s, see also"
+  ],
+  "B3": [
+   "pass",
+   "projected again through the new curve: 24.7-25.5 s the boy with the bucket stands behind the hatch at 53-58% x, head 21-26% y; 28.0-28.9 s he and the flat water are in one picture (head 15-26%, water 67-71%). 35.0-35.35 s she is in the picture on 'sea', bow at 5-32%. Curls now fall towards us on the grass, glare and drilling-behind lines are gone; whole hull 2-99% at 2.4-2.9 s"
+  ],
+  "B4": [
+   "pass",
+   "all 17 beats and the cast table give each person a feeling, a cause and an act, the crowd on the quay and the inn guests too; whether they are in frame is judged under B3"
+  ],
+  "B5": [
+   "pass",
+   "Harwich 1712 with slip, quay, inn and river is new; cast, clothes and corks are not in the used list. Iceland's harbour town and Sea hand's quay were other places and times"
+  ],
+  "B6": [
+   "pass",
+   "yard with nets, spars, tar pot, sawhorses, flowers; quay with bollards and stall; stern room with chest and lamp; inn with geraniums and candles"
+  ],
+  "B7": [
+   "pass",
+   "'Every effect finished' follows curls, tail slap, launch wave, jets, gull, fug, slap and corks to what they leave behind"
+  ],
+  "B8": [
+   "pass",
+   "three hero sounds named. Launch splash 24.40 s sits in a real gap (0.23 s quiet before 24.42); plunge 48.18 s starts under 'sky' and has quiet from 48.5; slap 68.24 s is on its own word, quiet from 68.9"
+  ],
+  "B9": [
+   "pass",
+   "height plan is written and measured: 2.4 m through the yard, 0.7 m at the cut, 2.7 decks, -0.5 under water, up to 14.8 m, 2.5 m to the end; 1.7 changes per 10 s"
+  ],
+  "B10": [
+   "pass",
+   "ran route_check.mjs myself: no problems, turn 329 deg/s at 19.6, jolt 107. But it tests heads only where the maker listed them, which is how the B3 misses got through"
+  ],
+  "B11": [
+   "pass",
+   "read each beat against words.json: water flat on 'stops' 28.56, walls on 'walls' 31.44, hole on 'in' 51.46, board on '1712' 59.3, corks on 'one' and 'each' 71.94 and 72.6, drill on 'borrows' 73.56"
+  ],
+  "B12": [
+   "pass",
+   "boat: heroAt moves her at 67.5 s; hull and mast points projected every 0.2 s from 66.0 to 70.0 s are all outside the frame, so the pop is gone. Purse: one, on her belt from beat 5 (18.3 s), taken 68.95, on the table 69.2. Drill: on his belt 19.6-73.2, no trip to the stall. Glass hangs on a ribbon. Ladders give both men a way; their speed is a small fault below"
+  ],
+  "EN-T1": [
+   "pass",
+   "measured quiet: about 0.2-0.3 s between sentences, 0.10-0.13 s inside. Longest are 0.58 s after 'howls' and 0.44 s after 'sold!', kept on purpose for the crowd and the punch"
+  ],
+  "EN-B1": [
+   "pass",
+   "grass with pink thrift, white daisies, yellow buttercups; bottle-green water with glitter, mirror calm and shingle shore; light changes from morning to afternoon"
+  ],
+  "EN-B4": [
+   "pass",
+   "the light table covers beats 1 to 17 with light, ground and things in their own colours; spring named, no veil planned, green-blue only under water"
+  ],
+  "EN-B5": [
+   "pass",
+   "about 53.0 s: one big cod facing us in the tank with light through the holes, green and silver with natural oak; second choice named"
+  ],
+  "EN-B2": [
+   "pass",
+   "no mascot or branding character anywhere in the storyboard or cast"
+  ],
+  "EN-B3": [
+   "pass",
+   "the comparison is now a table, 16 rows, each Frozen fruit beat beside ours with its moves; route_check run myself: 32 clear moves a minute (limit 28, Frozen fruit 37), travel 3.18, no problems"
+  ]
+ },
+ "faults": [
+  {
+   "id": "B1",
+   "at": 35.15,
+   "weight": "small",
+   "what": "New in the repaired seconds: the cutting plane jumps in one frame. cutAt() goes from z -14.6 (35.133 s, about 1 m before the lens, whole sea visible) to z -19.9 (35.167 s, about 5.9 m before the lens), because the closing cut ends at 35.15 while the second one already began at 35.06 and is half hidden behind it. By numbers the sea in about the lowest quarter of the picture is sliced off at once, with the boat in full view. The storyboard promises a slide. Start the second cut from the lens after the first has ended, and look at 35.10-35.20 frame by frame; if it is visible in the picture check it will be serious."
+  },
+  {
+   "id": "B12",
+   "at": 34.8,
+   "weight": "small",
+   "what": "The crew climbs about 2 m of ladder in 0.3 s (34.7-35.0), and since the repair she is in the middle of the picture then: they would shoot up out of the deck like corks. Going down is hurried too: the boy is still seen at the hatch at 28.9 and must walk 1.6 m and climb down by 29.9, in view from 29.5. The mug (to 34.8, 'out of the picture with him') has no place to stay either. Simplest: he sets it on the chest, both stay below while the hull closes, and come up after about 35.5 when she has left the frame."
+  },
+  {
+   "id": "B3",
+   "at": 3.4,
+   "weight": "small",
+   "what": "The price of the whole boat in frame: at 'not to sink it' (3.26-3.6) the fisherman is 6 m away, his head 8-9% of the height (12% before), so the head shake is small. Let it run on to about 4.0, when the lens is near him."
+  },
+  {
+   "id": "B12",
+   "at": 14.3,
+   "weight": "small",
+   "what": "Leftover: the props row 'Oak curls' still ends with 'one on the rival's boot'; the beat no longer has it and the boot is not in the picture. Delete it so nobody builds it."
+  },
+  {
+   "at": 17.0,
+   "weight": "small",
+   "what": "'The harbour lies small across the open water' is still not what the curve gives: the buyer's stall is about 10 m away at 17.0 s. The storyboard now says openly that the flight stands for the days, which is enough; only do not expect a far harbour on the board."
+  }
+ ],
+ "summary": "Repair check of storyboard v2, by numbers through the new camera curve and by reading the tables: all three serious faults are gone (the boat changes place out of frame, the purse has an origin, the boy is in the picture when the water stops). The repair brought a one-frame jump of the cutting plane at 35.15 s and a too fast ladder climb at 34.8 s, both small in the plan, to be fixed before the picture check. Sound was not judged again."
+}

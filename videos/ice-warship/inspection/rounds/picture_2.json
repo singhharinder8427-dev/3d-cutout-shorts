@@ -1,0 +1,159 @@
+{
+ "gate": "picture",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-30 04:01 UTC",
+ "subject": "scene.js",
+ "subject_sha": "d2e789f0fdf90f12c362f2498cb2e250aba55859d298821a1bab5a849ea94a6f",
+ "sources": "0d5924d0d4eb66c5e8422f2a4d78537d98014fc7352d9da746056b52981ce81f",
+ "items": {
+  "P1": [
+   "pass",
+   "one-go report of 03:22: all 16 beats pass; qa.mjs camera run again by me: all seven camera numbers pass (hardest jolt 50 m/s2 at 15.4 s)"
+  ],
+  "P2": [
+   "pass",
+   "measured wobble none, tremble 0.43 deg; frame rows at 29.1-30.0, 37.6-38.2, 52.6-54.8 s move evenly in one direction"
+  ],
+  "P3": [
+   "pass",
+   "faces sharp at full size at 16.45, 23.75, 47.55, 68.3, 72.6, 75.6 s; stills only, so motion blur itself is not seen until the film"
+  ],
+  "P4": [
+   "pass",
+   "all 15 joins compared pair by pair: nothing appears or changes. 69.23/69.27 s: silver plane is there in both frames, its nose only behind his hair. Glass (31.30) and straw (31.67) arrive with a new pose in one frame, see also"
+  ],
+  "P5": [
+   "pass",
+   "report: light none; joins 47.91/47.94, 59.61/59.64, 70.35/70.38 have the same light and shadows"
+  ],
+  "P6": [
+   "pass",
+   "53.6-54.8 s: both skaters now have one bent, lifted leg, blade seen under her boot at 53.80 and his at 53.60; the twirl at 54.45 s follows through to his back"
+  ],
+  "P7": [
+   "pass",
+   "nobody walks away from the lens; admiral 28.87-30.1 s goes sideways, face to us, dragging the chair"
+  ],
+  "P8": [
+   "na",
+   "no walking animal; only two chicks in the nest and a trout in ice"
+  ],
+  "P9": [
+   "pass",
+   "73.97, 74.40, 74.60, 74.73 s at full size: fist on the side of the glass, black forearm folds back from the cuff, sleeve joined to the body; same grip at 47.55, 72.6, 73.93, 75.65 s"
+  ],
+  "P10": [
+   "pass",
+   "jug 39.47, pail 40.80, newspaper 42.50, pin 42.83, pipes 67-68.3 s all have the hand on them; bolt, toy planes and page are planned to go alone. The cap at 28.87 is on his head"
+  ],
+  "P11": [
+   "pass",
+   "30.68, 49.84, 72.6 s: he sits on the seat, shins and boots in front of it"
+  ],
+  "P12": [
+   "pass",
+   "nobody lies or falls; the twirl at 54.40 s is edge-on for a frame or two, far and small"
+  ],
+  "P13": [
+   "pass",
+   "inventor glad 6.89, engineer worried 16.45 then shocked 18.57, corporal scared 35.6, admiral furious 51.3, builders puzzled 63.6 s; all above the captions. Bullet crosses the nose for an instant at 47.20 s, part of the gag"
+  ],
+  "P14": [
+   "pass",
+   "deck 7.6, dock 10.5, bench 38.3, meadow 47.7 s: shadows start at the feet and fall to the right and back, soft"
+  ],
+  "P15": [
+   "pass",
+   "hat: splash 12.77, rings and bobbing 14.83; block: 36.93, 37.08, shards lying 37.85; slab sinks 68.5, bubbles 68.83, lying on the bottom 69.2 s"
+  ],
+  "P16": [
+   "pass",
+   "nearest passes looked at: runway 24.8-25.9, admiral 75.5-75.72 s (lens goes by his shoulder, chair edge only); planes pass above at 8.6-8.9 s"
+  ],
+  "P17": [
+   "pass",
+   "23.75, 25.75, 65.4, 67.9 s: 2,000 FT sits inside the black border with yellow all round"
+  ],
+  "P18": [
+   "pass",
+   "jacket on the chair back at 51.3 and 72.6 s reads as a folded jacket beside its owner; nothing undoes the story"
+  ],
+  "P19": [
+   "pass",
+   "fastest turn 174 deg/s at 26.0 s (report)"
+  ],
+  "P20": [
+   "pass",
+   "block whole until 36.90, bursts 36.93 on shatters; red face starts at 50.56 on turns; the beard is first seen at 70.48 s in the last line"
+  ],
+  "P21": [
+   "pass",
+   "emptiest frames 15.00, 54.90, 55.00 s still hold ship, hut, mountain and shore; under half a second"
+  ],
+  "P22": [
+   "fail",
+   "56.4-58.8 s: puddles now show sky and mud (58.6, 59.2), but the hubcap is still a pure white ring with a grey knob, like an eyeball in the snow, and from 58.57 to 58.70 s it flares up into a white glowing blob"
+  ],
+  "P23": [
+   "pass",
+   "admiral's mouth works at 13.58-14.37 and 32.78-33.13 s; the others only smile or gasp"
+  ],
+  "P24": [
+   "pass",
+   "36.5-37.13 and 43.37-43.60 s: corporal, pistol and block in one picture at both flashes (he is cut by the left edge at 43.3-43.4); straw reaches the moustache at 73.97-74.73 s; the missing marmot is now listed"
+  ],
+  "P26": [
+   "pass",
+   "cap: plain star; jacket: star, crown and red dot patches; planes unmarked at 8.45-8.8 s"
+  ],
+  "P25": [
+   "pass",
+   "words end about 75.0, same picture held at 75.20 and 75.40, 76.33 s matches 0.00"
+  ],
+  "EN-P1": [
+   "pass",
+   "lock.mjs says LOCKED; paper-white skin, stroke legs, eleven different hairstyles, three or more items on admiral, inventor, engineer, builders (63.63 s)"
+  ],
+  "EN-P2": [
+   "pass",
+   "red face at 51.3 and 72.6 s has black eyes, no glow"
+  ],
+  "EN-P4": [
+   "pass",
+   "pace.py: 3.1 m/s, 19.9 deg/s, 30.7 moves a minute, 2.8 % still, no slow stretch"
+  ],
+  "EN-P5": [
+   "pass",
+   "cool.py balance +5.3. By eye 10.0 dock brown, 28.6 path brown, 47.7 grass green, 57.3 lot brown, 72.6 meadow green with flowers: summer, no veil"
+  ],
+  "EN-P3": [
+   "pass",
+   "inside the limits: height 2.4, tilt 4.3, stop and go 3.5 per 10 s; nothing over"
+  ]
+ },
+ "faults": [
+  {
+   "id": "P22",
+   "at": 58.6,
+   "what": "hubcap in the big heap: white ring with a grey knob, looks like an eye; its highlight blooms to a glowing white blob within 0.2 s at 58.57-58.8 s. Darker, rougher metal would cure it",
+   "weight": "small"
+  },
+  {
+   "at": 58.65,
+   "what": "58.6-58.85 s: he knocks with the broom but both his hands are below and beside the handle, no fist round it",
+   "weight": "small"
+  },
+  {
+   "at": 16.5,
+   "what": "15.4-17.3 s: the upper end of the boat hook ends in front of her sleeve, her fists are beside it, not on it",
+   "weight": "small"
+  },
+  {
+   "at": 31.8,
+   "what": "straw goes from the hand at the left armrest to the glass on his other side in one frame (31.77 to 31.80 s), with the change of pose",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check of round 1: both serious faults are gone. The bullet stands inside the glass in every still from 47.5 to 75.65 s and his fist holds the glass at 74 s; of the small ones only the hubcap is still wrong. Judged from the repaired sheets and 64 extra stills; real motion, motion blur and sound were not judged."
+}

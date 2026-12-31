@@ -1,0 +1,208 @@
+{
+ "gate": "picture",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-30 03:40 UTC",
+ "subject": "scene.js",
+ "subject_sha": "ebb63926f17dc206eb1ba4d4945d4c62914331b9195da2e5411ac4b1725f74e4",
+ "sources": "998b3ed969534bf6dbca70240324815425e8d2ebf215d926839f81ef71f3cd2f",
+ "items": {
+  "P1": [
+   "pass",
+   "one-go report of 03:22: all 16 beats pass; qa.mjs camera run again by me: all seven camera numbers pass (hardest jolt 50 m/s2 at 15.4 s)"
+  ],
+  "P2": [
+   "pass",
+   "measured wobble none, tremble 0.43 deg; frame rows at 29.1-30.0, 37.6-38.2, 52.6-54.8 s move evenly in one direction"
+  ],
+  "P3": [
+   "pass",
+   "faces sharp at full size at 16.45, 23.75, 47.55, 68.3, 72.6, 75.6 s; stills only, so motion blur itself is not seen until the film"
+  ],
+  "P4": [
+   "pass",
+   "all 15 joins compared pair by pair: nothing appears or changes. 69.23/69.27 s: silver plane is there in both frames, its nose only behind his hair. Glass (31.30) and straw (31.67) arrive with a new pose in one frame, see also"
+  ],
+  "P5": [
+   "pass",
+   "report: light none; joins 47.91/47.94, 59.61/59.64, 70.35/70.38 have the same light and shadows"
+  ],
+  "P6": [
+   "fail",
+   "53.8-54.8 s: the blonde skater slides along the deck standing upright on two flat boots, no blades and no stride (the other one has a blade and a lifted leg). Admiral 28.9-30.0 and inventor 37.9-38.2 do take steps"
+  ],
+  "P7": [
+   "pass",
+   "nobody walks away from the lens; admiral 28.87-30.1 s goes sideways, face to us, dragging the chair"
+  ],
+  "P8": [
+   "na",
+   "no walking animal; only two chicks in the nest and a trout in ice"
+  ],
+  "P9": [
+   "fail",
+   "73.97-74.73 s: the admiral's sleeve ends to the right of the glass, his fist is a loose dark disc seen through the glass, and the glass hangs in front of his beard held by nothing"
+  ],
+  "P10": [
+   "pass",
+   "jug 39.47, pail 40.80, newspaper 42.50, pin 42.83, pipes 67-68.3 s all have the hand on them; bolt, toy planes and page are planned to go alone. The cap at 28.87 is on his head"
+  ],
+  "P11": [
+   "pass",
+   "30.68, 49.84, 72.6 s: he sits on the seat, shins and boots in front of it"
+  ],
+  "P12": [
+   "pass",
+   "nobody lies or falls; the twirl at 54.40 s is edge-on for a frame or two, far and small"
+  ],
+  "P13": [
+   "pass",
+   "inventor glad 6.89, engineer worried 16.45 then shocked 18.57, corporal scared 35.6, admiral furious 51.3, builders puzzled 63.6 s; all above the captions. Bullet crosses the nose for an instant at 47.20 s, part of the gag"
+  ],
+  "P14": [
+   "pass",
+   "deck 7.6, dock 10.5, bench 38.3, meadow 47.7 s: shadows start at the feet and fall to the right and back, soft"
+  ],
+  "P15": [
+   "pass",
+   "hat: splash 12.77, rings and bobbing 14.83; block: 36.93, 37.08, shards lying 37.85; slab sinks 68.5, bubbles 68.83, lying on the bottom 69.2 s"
+  ],
+  "P16": [
+   "pass",
+   "nearest passes looked at: runway 24.8-25.9, admiral 75.5-75.72 s (lens goes by his shoulder, chair edge only); planes pass above at 8.6-8.9 s"
+  ],
+  "P17": [
+   "fail",
+   "2,000 FT flag, 23.6-26.3 s and 65-68 s: spelled right and readable, but the 2 and the T run into the black border on both sides (full size 23.75, 25.75 s). STEEL, BRITAIN, JASPER, JULY, 60 FT are inside their edges"
+  ],
+  "P18": [
+   "pass",
+   "jacket on the chair back at 51.3 and 72.6 s reads as a folded jacket beside its owner; nothing undoes the story"
+  ],
+  "P19": [
+   "pass",
+   "fastest turn 174 deg/s at 26.0 s (report)"
+  ],
+  "P20": [
+   "pass",
+   "block whole until 36.90, bursts 36.93 on shatters; red face starts at 50.56 on turns; the beard is first seen at 70.48 s in the last line"
+  ],
+  "P21": [
+   "pass",
+   "emptiest frames 15.00, 54.90, 55.00 s still hold ship, hut, mountain and shore; under half a second"
+  ],
+  "P22": [
+   "fail",
+   "56-59.6 s, the parking lot: the melted heaps are flat even blue-grey discs without reflection or wet edge (58.3, 59.15), and the hubcap in the big heap is a dark knob on a pure white torn crescent, like a hole. The rest of the film is rich"
+  ],
+  "P23": [
+   "pass",
+   "admiral's mouth works at 13.58-14.37 and 32.78-33.13 s; the others only smile or gasp"
+  ],
+  "P24": [
+   "fail",
+   "storyboard beat 9 says the corporal and the block are both in the picture for the flash: at 43.37-43.70 and also 36.93 s only the gun's tip is at the left edge, the shooter is out of the picture. The marmot of beat 10 is missing. In beat 16 he does not suck at the straw. None of these is in the maker's list of changes"
+  ],
+  "P26": [
+   "pass",
+   "cap: plain star; jacket: star, crown and red dot patches; planes unmarked at 8.45-8.8 s"
+  ],
+  "P25": [
+   "pass",
+   "words end about 75.0, same picture held at 75.20 and 75.40, 76.33 s matches 0.00"
+  ],
+  "EN-P1": [
+   "pass",
+   "lock.mjs says LOCKED; paper-white skin, stroke legs, eleven different hairstyles, three or more items on admiral, inventor, engineer, builders (63.63 s)"
+  ],
+  "EN-P2": [
+   "pass",
+   "red face at 51.3 and 72.6 s has black eyes, no glow"
+  ],
+  "EN-P4": [
+   "pass",
+   "pace.py: 3.1 m/s, 19.9 deg/s, 30.7 moves a minute, 2.8 % still, no slow stretch"
+  ],
+  "EN-P5": [
+   "pass",
+   "cool.py balance +5.3. By eye 10.0 dock brown, 28.6 path brown, 47.7 grass green, 57.3 lot brown, 72.6 meadow green with flowers: summer, no veil"
+  ],
+  "EN-P3": [
+   "pass",
+   "inside the limits: height 2.4, tilt 4.3, stop and go 3.5 per 10 s; nothing over"
+  ]
+ },
+ "faults": [
+  {
+   "id": "P9",
+   "at": 74.0,
+   "what": "73.97-74.73 s, on 'still waiting for': the glass is not in his hand. Sleeve ends beside it, the fist is a loose disc behind the glass. Closest prop in the last joke, for 0.8 s",
+   "weight": "serious"
+  },
+  {
+   "id": "P6",
+   "at": 54.0,
+   "what": "53.8-54.8 s: blonde skater slides upright on two boots without blades or a stride",
+   "weight": "small"
+  },
+  {
+   "id": "P17",
+   "at": 25.7,
+   "what": "2,000 FT lettering touches the flag's black border left and right",
+   "weight": "small"
+  },
+  {
+   "id": "P22",
+   "at": 58.3,
+   "what": "56-59.6 s: puddles are flat blue-grey discs; hubcap in the big heap has a torn pure white crescent round it",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 43.4,
+   "what": "the shooter is out of the picture at both shots (36.93, 43.40 s), only the gun tip shows; marmot missing; no list entry",
+   "weight": "small"
+  },
+  {
+   "at": 47.5,
+   "what": "The bullet sticks out through the side wall of the glass. It is longer than the glass is wide and lies across it: 47.5-47.9, 49.8-51.9 and the whole last gag 70.8-75.65 s, where the lens passes right by it (75.60). 'Only the bullet in his empty glass' is the joke, and it reads as a glass pierced by a brass spike",
+   "weight": "serious"
+  },
+  {
+   "at": 74.4,
+   "what": "73.3-74.7 s: the straw points at his cheek and eye, beside a closed moustache; the dry slurp cannot be seen",
+   "weight": "small"
+  },
+  {
+   "at": 72.6,
+   "what": "the point of the beard comes out again below the seat, between his legs (72.5-75.5 s)",
+   "weight": "small"
+  },
+  {
+   "at": 31.7,
+   "what": "glass at 31.30 and straw at 31.67 s are there from one frame to the next, not drawn out of the jacket",
+   "weight": "small"
+  },
+  {
+   "at": 16.45,
+   "what": "16.3-16.7 s: the waves cut the submarine's hull so that it looks bent, its bow lies inside the freighter",
+   "weight": "small"
+  },
+  {
+   "at": 68.3,
+   "what": "captions sit on the lettering ICE TEST TANK (17.97, 18.5, 22.4, 67.9-69.3 s), both harder to read",
+   "weight": "small"
+  },
+  {
+   "at": 15.5,
+   "what": "15.4-15.8 s: the engineer smiles on 'submarines'; the storyboard has her biting her lip",
+   "weight": "small"
+  },
+  {
+   "at": 43.6,
+   "what": "43.4-44.2 s: the bullet spins in front of the block for 0.8 s before it bounces; the bounce comes late, though on its word",
+   "weight": "small"
+  }
+ ],
+ "summary": "Camera, joins, light, colours and signs hold up in every sheet and about 125 extra stills; sound and real motion were not judged. Two cheap repairs are needed in the closing gag: the bullet pokes through the glass wall, and the glass leaves his hand at 74 s."
+}

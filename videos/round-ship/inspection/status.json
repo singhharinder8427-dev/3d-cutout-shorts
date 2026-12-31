@@ -1,0 +1,62 @@
+{
+ "history": [
+  [
+   "2026-12-30 01:07 UTC",
+   "script",
+   "script and sources ready for the gate"
+  ],
+  [
+   "2026-12-30 01:09 UTC",
+   "waiting_voice",
+   "script gate open, 245 words, about 70 s"
+  ],
+  [
+   "2026-12-30 01:36 UTC",
+   "voice",
+   "take received (87.2 s), timing the words"
+  ],
+  [
+   "2026-12-30 01:38 UTC",
+   "storyboard",
+   "voice trimmed to 74.5 s; planning"
+  ],
+  [
+   "2026-12-30 01:47 UTC",
+   "storyboard",
+   "storyboard v1, at the plan gate"
+  ],
+  [
+   "2026-12-30 02:07 UTC",
+   "stuck",
+   "plan gate: 3 rounds used, last one 2 serious (way home 68-70 s). Repaired and tested, needs the user's or parent's leave for a 4th plan inspection"
+  ],
+  [
+   "2026-12-30 04:17 UTC",
+   "storyboard",
+   "4th plan inspection, allowed by the user"
+  ],
+  [
+   "2026-12-30 04:24 UTC",
+   "build",
+   "plan gate open (round 4), building the scene"
+  ],
+  [
+   "2026-12-30 07:11 UTC",
+   "render",
+   "picture gate open; one full render running"
+  ],
+  [
+   "2026-12-30 07:56 UTC",
+   "sound",
+   "film rendered; mix and film check"
+  ],
+  [
+   "2026-12-30 08:26 UTC",
+   "done",
+   "76.1 s, 78 MB, final gate passed round 2"
+  ]
+ ],
+ "stage": "done",
+ "note": "76.1 s, 78 MB, final gate passed round 2",
+ "time": "2026-12-30 08:26 UTC"
+}

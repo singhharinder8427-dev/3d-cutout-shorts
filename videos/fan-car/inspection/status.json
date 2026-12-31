@@ -1,0 +1,62 @@
+{
+ "history": [
+  [
+   "2026-12-30 01:05 UTC",
+   "script",
+   "script written, going to the script gate"
+  ],
+  [
+   "2026-12-30 01:12 UTC",
+   "waiting_voice",
+   "script passed its gate; waiting for the user's voice take"
+  ],
+  [
+   "2026-12-30 01:36 UTC",
+   "voice",
+   "take received, timing the words"
+  ],
+  [
+   "2026-12-30 01:46 UTC",
+   "storyboard",
+   "storyboard and measured camera route, going to the plan gate"
+  ],
+  [
+   "2026-12-30 02:00 UTC",
+   "storyboard",
+   "plan sent back twice, repaired; building the world meanwhile"
+  ],
+  [
+   "2026-12-30 02:05 UTC",
+   "stuck",
+   "plan sent back 3 times (last: the trash can hid the fan at 0.6-2.1 s); repaired and measured, needs leave for a 4th plan inspection"
+  ],
+  [
+   "2026-12-30 04:18 UTC",
+   "storyboard",
+   "4th plan inspection allowed by the user; running"
+  ],
+  [
+   "2026-12-30 04:22 UTC",
+   "build",
+   "plan passed in round 4; building the scene"
+  ],
+  [
+   "2026-12-30 06:47 UTC",
+   "render",
+   "pictures passed; one full render in 6 s parts"
+  ],
+  [
+   "2026-12-30 07:27 UTC",
+   "sound",
+   "film joined with the mix"
+  ],
+  [
+   "2026-12-30 08:05 UTC",
+   "done",
+   "film 74.1 s, 87 MB; final gate passed in round 2"
+  ]
+ ],
+ "stage": "done",
+ "note": "film 74.1 s, 87 MB; final gate passed in round 2",
+ "time": "2026-12-30 08:05 UTC"
+}

@@ -1,0 +1,76 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-30 01:08 UTC",
+ "subject": "script.txt",
+ "subject_sha": "d0d17a1a7cf98a2b2b3de1c10da64b03002616f89f949ab66c3a939cd6eac1ec",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Opened The Race, Top Gear, RacingNews365, Motor Sport July 1978 and Wikipedia's race page today (Wikipedia's car page gave 429). Lines 1-6, 8, 15-17 hold: squat on a blip of the throttle, dustbin lids over the fan, five protests turned down before the race, lead on lap 38 of 70 after the leader's error, 1:41:34.625 for second = 34 s, 55 percent cooling, withdrawn by its team. Oil, lines 10-12: Top Gear says it 'simply pounded through it as rivals were forced to slow down', beside Wikipedia's account from the winner's book. No page gives the lap of the oil; 'Later' follows Wikipedia's order only."
+  ],
+  "S2": [
+   "pass",
+   "Ran it: 12 pass, 1 warn (249 words, about 71 s), 0 fail."
+  ],
+  "S3": [
+   "pass",
+   "Went through all 18 lines: squat, lid, rug, pass, lost hat, oil, juice box, 34 seconds, carpet all draw. Lines 5 (the rule) and 16 (55 percent) are the talkiest and need a prop on the storyboard."
+  ],
+  "S4": [
+   "pass",
+   "Line 14 'It's like a juice box' now follows 'it sticks' in line 13, so 'It' is clear. Boss (3), chief mechanic (4), officials (6), leader (8) and driver (12) are introduced as they act. Line 6 'five teams protest' follows from the rule in line 5; line 16 'so the win counts' answers it."
+  ],
+  "S5": [
+   "pass",
+   "Searched the scripts here and the four sister scripts on their branches. Vacuum cleaner: one comparison line in Duck army, here the rivals' real insult with a rug. No hair dryer. One small echo: the laughing boss loses his hat in line 9, and in sister film ice-warship line 2 the admiral's hat falls in the lake."
+  ],
+  "S6": [
+   "pass",
+   "No real names; the quotes in lines 3, 4 and 7 belong to roles, and line 4 is the team's official answer. Nobody is hurt; line 9 costs only a hat."
+  ],
+  "S7": [
+   "pass",
+   "Line 18: the car goes home under its lid and the boss vacuums his own carpet. Answers lines 2, 3 and 7, and the hidden fan leads back to line 1. No 'subscribe'."
+  ],
+  "EN-S1": [
+   "pass",
+   "True story. sources.md lists boss, words, hat, rug, vacuum and the mechanic as invented, for the description. The description is not written yet, so that part is still to be checked at the final gate."
+  ],
+  "EN-S2": [
+   "pass",
+   "249 words, about 71 s: over the 225-240 aim, under the accepted 76 s; Stolen sun (252) and Sawdust snow (248) were accepted."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: bolts a giant fan onto its car, 'not just to cool the engine, but to suck it onto the road'. Right shape, and 'just' keeps it true."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery line 3, calm hero 4, 'You see' stakes 5, gag 7 and 18, both sides on the oil 11-13, 'It's like' 14, 'You see' with 55 percent 16, gag in the last line."
+  ],
+  "EN-S5": [
+   "pass",
+   "'The Race Car That Hid a Giant Fan': 8 plain words, right shape, does not say what the fan does or how it ends."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S5",
+   "what": "Line 9 'the rival boss loses his hat' echoes sister film ice-warship, line 2 (the laughing admiral's hat falls in the lake). The brief says not to share jokes. Dust in his face or on his sunglasses would do the same job.",
+   "weight": "small"
+  },
+  {
+   "id": "EN-S2",
+   "what": "249 words, 9 over the aim. A few could go if the voice take runs long.",
+   "weight": "small"
+  },
+  {
+   "what": "For the storyboard: line 7 holds the rug behind the fan, where the air blows out, not in. Let it blow the dirt back at him, or the picture contradicts the suction explained in lines 13-14.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The script passes: the facts hold on the pages I opened, including an independent source for the oil, and it reads clearly from joke to win to payback. Three small points only; judged by reading, there is no sound yet."
+}

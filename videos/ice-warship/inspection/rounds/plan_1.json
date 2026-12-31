@@ -1,0 +1,179 @@
+{
+ "gate": "plan",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-30 01:48 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "b376c54a44993d1f669b83bf4968594d5bbcb7325785c71c6cd985c41158505b",
+ "sources": "dd9a6baf4df40a9332888b966e1830bf4a412219895480d879da36744a9b6773",
+ "items": {
+  "T1": [
+   "pass",
+   "vo.wav heard three times (out/heard_*.json): all lines there, last words 'still waiting for his drink' end 74.98 s; 239 script words = 239 in words.js. One hearing had 'as hat' for 'his hat' at 11.5 s, the other two are clean."
+  ],
+  "T2": [
+   "pass",
+   "script.txt and words.js agree word for word; the line cut from the take is gone from both and named at the top of the storyboard."
+  ],
+  "T3": [
+   "pass",
+   "trim.py only cuts, no tempo change: 86.59 s minus 11.1 s of cuts, plus the short joins, gives 75.15 s."
+  ],
+  "T4": [
+   "pass",
+   "tighten_cuts.json: cuts lie in silence under -44 dB, words beside them are recognised. Three cuts are under 0.1 s (33.51, 41.995, 75.165 in the take), see also."
+  ],
+  "T5": [
+   "pass",
+   "72.24 to 74.98 s: 11 words in 2.7 s, 0.3 s before 'still', all recognised; loudness -15 to -20 LUFS until the last word."
+  ],
+  "B1": [
+   "pass",
+   "Followed the arrows in map.js ROUTE from 0 to 76.4 s: every arrow is a key in the one curve, loop gap 0.000, no cut or fade; the lens stays out of ship, tank and dock by the test."
+  ],
+  "B2": [
+   "pass",
+   "0 s chips flying, man at 47% x 37% y; 1.6 s blows close up; 2.6 s the pull back (7.3 m in second 2); 3.7 s the ship. Travel 2.4, 2.7, 7.3, 3.9 m in the first four seconds."
+  ],
+  "B3": [
+   "fail",
+   "67.0 to 69.9 s: the two actions that carry 'the cooling took too much steel' and 'new planes could fly farther' happen outside the frame. Projected with camAt: engineer at x -4% (66.9) to -45% (68.1), left string at x -46% (69.3) and -105% (69.65)."
+  ],
+  "B4": [
+   "fail",
+   "Feelings are written for everyone, but several are placed where the lens is not: engineer claps 69.6-70 (x -68 to -123%), inventor's small smile (x -15% at 69.6), admiral's horror at his bare head 12.1-12.8 (x 106-124%), corporal opens one eye 43.6-44.4 (x -15 to -129%), admiral toasts the burst 36.9 (x -190%)."
+  ],
+  "B5": [
+   "pass",
+   "Compared with the used list: new cast, gag (empty glass and straw) and ice ship. A mountain lake was in Fish plane, but this is the story's true place and the camp, dock, tank and lot are new."
+  ],
+  "B6": [
+   "pass",
+   "Map and table: tents, crates, firs, flowers, ice stack, bench, zinc tank, post, dock with boathook, lot with cars, truck and heaps."
+  ],
+  "B7": [
+   "pass",
+   "'Every effect finished' covers hat, chips, toys, slab, both shots, bullet, thermometer, heaps, sinking slab, each with contact and what stays."
+  ],
+  "B8": [
+   "pass",
+   "Four hero sounds with seconds; real silences measured in vo.wav at 9.0 (0.18 s), 37.65, 43.2, 43.75 and 47.8 s. The gaps are short, so planes and burst must ring past them."
+  ],
+  "B9": [
+   "pass",
+   "Height plan matches the curve: long climb to 7 m, 1.4 to 1.6 m through scenes, 3.5 m along the ship, 4.6 m, then low; test: 2.6 changes per 10 s, no wobble."
+  ],
+  "B10": [
+   "fail",
+   "I ran route_check.mjs: motion limits pass, but it ends with PROBLEMS: submarine (x -2% at 16.53-16.58), while the storyboard says every named prop is inside. It also does not test the engineer, the silver plane, the falling cap or the man on the ship at the loop, which is where the faults are."
+  ],
+  "B12": [
+   "fail",
+   "75.0 to 76.4 s: the chipping block on the ship is in frame all the time (58%,23% to 42%,41%), so the pick cannot jump from the block to his fist 'off screen' at 75.9, nor the inventor and glass get there. No rows for the jacket that comes off at 48-50 s or for the engineer's hook after 21 s; the 2,000 FT flag is planted by someone 2.3 m away."
+  ],
+  "B11": [
+   "fail",
+   "Pictures match the words in beats 1 to 13, 15 and 16 (72.7 glass shaken, 73.1 looks in, 74.1 straw). Beat 14 does not: at 'fly' (69.64) the frame holds the tank's empty right end."
+  ],
+  "EN-T1": [
+   "pass",
+   "silencedetect at -40 dB: longest pause 0.19 s, between sentences 0.13 to 0.19 s, the rest shorter."
+  ],
+  "EN-B1": [
+   "pass",
+   "Beats 1-16: turquoise lake with stone shore and firs, thick grass with red, yellow and violet flowers, June to July to August light."
+  ],
+  "EN-B4": [
+   "pass",
+   "Season table names season, light, ground and main colours for all 16 beats: brown paths, soil and wood, straw tips in August; blue only in ice and lake; no veil."
+  ],
+  "EN-B5": [
+   "fail",
+   "Second named is 3.6 s: there the bow is at x 106% and the man at 86%, so the ship is cut by the right edge. At 4.8 s bow is 81%, stern 27%, man 68%."
+  ],
+  "EN-B2": [
+   "pass",
+   "No mascot or branding figure anywhere in the storyboard; the thumbnail is a story frame."
+  ],
+  "EN-B3": [
+   "pass",
+   "Read both storyboards. Pace test: 3.1 m/s to 3.29, 20.7 to 12.1 deg/s, 29.9 to 37 clear moves a minute (limit 28), no slow stretch. Fewer moves than the reference, but one on nearly every line."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B3",
+   "at": 67.0,
+   "what": "The engineer who lays the three cooling pipes (67.0-68.3) is outside the left edge for the whole action (x -4 to -45%) and stands 1.8 m from the middle of the slab. The viewer sees pipes arrive with arms from nowhere; 'the cooling took too much steel' has no doer. Bring her into the frame beside the slab, or give the pipes to the inventor, who is in frame (33-54%).",
+   "weight": "serious"
+  },
+  {
+   "id": "B11",
+   "at": 69.2,
+   "what": "The silver plane starts its motor and snaps its string at 69.64 on the LEFT string, which left the frame at 68 s and is at x -105% then. The start, the snap on 'fly', her clapping and his smile are all unseen; the frame holds the tank's bare right end. Keep the plane, its string and a face in frame until it is free, then go with it.",
+   "weight": "serious"
+  },
+  {
+   "id": "B12",
+   "at": 75.9,
+   "what": "Loop: the chipping block and the place where he stands are in view without a break from 75.0 to 76.4 s (moving to the middle of the picture), yet the pick must change from stuck in the block to his fist and the man must be there hacking 'off screen'. Something will pop in front of the lens. His way from the tank (seen until 69.4) over open water to the ship is also not planned: no boat, no gangway. Have him visibly there with pick in hand before 72 s (the deck is out of frame 71.2-71.8) and plan how he crosses.",
+   "weight": "serious"
+  },
+  {
+   "id": "B4",
+   "at": 12.1,
+   "what": "The admiral's head slides to the right edge as the cap tips (x 97% at 11.96, so face and cap are half cut on 'falls') and is out from 12.1 to 12.8, so his hand on his bare head and the horror are never seen. Leave later or start wider, or play the horror after 12.95.",
+   "weight": "small"
+  },
+  {
+   "id": "B4",
+   "at": 43.6,
+   "what": "The corporal opening one eye after the second shot (x -15 to -129%) and the admiral toasting the burst block (x about -190% at 36.9) are planned out of frame. Drop them or move them.",
+   "weight": "small"
+  },
+  {
+   "id": "B10",
+   "at": 16.5,
+   "what": "The route test prints PROBLEMS: submarine leaves the left edge at 16.53, right after the torpedo pop; the storyboard claims all props are inside. Fix it and add the engineer, silver plane, cap and the loop's man and block to the test.",
+   "weight": "small"
+  },
+  {
+   "id": "B12",
+   "at": 49.7,
+   "what": "The admiral's jacket comes off between 48 and 50 s with no row: say where it lies (chair back?). The engineer's hook has no end after 21 s. The flag's far end (x -6.8) is 2.3 m from the engineer; the inventor stands next to it.",
+   "weight": "small"
+  },
+  {
+   "id": "EN-B5",
+   "at": 3.6,
+   "what": "Thumbnail second cuts the bow off at the right edge; about 4.8 s shows the whole ship and the man.",
+   "weight": "small"
+  },
+  {
+   "at": 58.7,
+   "what": "The lot keeper at his planned place is at x 97-103% when he knocks on the big heap on 'lasts'; put him on its left or front side. He also has to sweep two heaps and walk back in 1.3 s.",
+   "weight": "small"
+  },
+  {
+   "at": 65.0,
+   "what": "The inventor shrugs with the crew at 64.3 and stands at the tank, 4.9 m away, when it enters the frame at 65.35: only a run fits. Write the run, or he will seem to jump.",
+   "weight": "small"
+  },
+  {
+   "at": 36.0,
+   "what": "From 34.2 to 37.2 the inventor behind the bench is at x 92-106%, half a face sliced by the right edge for three seconds, and his duck at the bang is cut.",
+   "weight": "small"
+  },
+  {
+   "at": 61.3,
+   "what": "Two builders hold the tape on the ship while the five stand on the shore in the same picture: name who they are (the skaters?), or two people will be in two places.",
+   "weight": "small"
+  },
+  {
+   "at": 29.0,
+   "what": "Three cuts in the voice are 0.07 to 0.09 s, under the 0.1 s that should be left alone; no harm found by recognition.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The plan is rich, fast and on the words for thirteen beats, and the voice take is clean by speech recognition and level numbers (I cannot hear it). It goes back for beat 14, where the pipes and the escaping plane happen outside the frame, and for the loop, where the man and his pick would have to appear in full view."
+}

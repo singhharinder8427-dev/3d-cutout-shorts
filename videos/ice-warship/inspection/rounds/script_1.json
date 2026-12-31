@@ -1,0 +1,95 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-30 01:06 UTC",
+ "subject": "script.txt",
+ "subject_sha": "281ca4ffb870633551598f84f673cebb7769e6361d23e5f5135c197f7cfef642",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "fail",
+   "Line 4 (inventor carries out the cooling machine) rests on one source: Langley 1986, from a June 1943 diary note. Wikipedia's Patricia Lake page only repeats her, and Wikipedia Habakkuk, Cabinet and 99% Invisible say the opposite (kept frozen in summer by a one-horsepower motor). Langley also says the machines came out after the end of the project was recommended in May, which sources.md leaves out. Everything else holds against the pages I opened (Langley full text, Palucka, Giesbrecht, Wikipedia Habakkuk and Pykrete, Cabinet, 99pi, Defense Media): 60 by 30 by 19.5 ft, about 1,000 tons, 2,000 ft, 150 planes (Cabinet: 200 Spitfires), shattered plain ice, bee ricochet, lake ice, afloat through summer, steel and range as reasons."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 13 pass, 0 warn, 0 fail, 242 words, about 69 s."
+  ],
+  "S3": [
+   "pass",
+   "Went through all 16 lines. Weakest are 13 (builders not told why) and 15 (steel, planes fly farther); both can be drawn: shrugging workers, a pile of steel pipes, a plane passing over."
+  ],
+  "S4": [
+   "fail",
+   "Lines 13 to 14: line 13 ends on 'never told its builders why', then 'It's like the last snow pile'. 'It' has nothing to point to, so a stranger hears that secrecy is like a snow pile. The answer to the film's main question, why the ship has not melted, is never said. The rest follows; inventor and admiral both enter before they speak or act."
+  ],
+  "S5": [
+   "fail",
+   "Line 3 'That's not a warship, that's an ice cube!' has the same frame as line 3 of Sawdust snow ('That's not a ski hill, that's a hamster cage!'), Elephant fence and Jet tank, and as the sister film Holes in boat ('That's not a boat, that's a soup strainer!'). Line 14 also uses a snow pile, the subject of Sawdust snow. Lemonade, glass and straw, lobster and bee are new in videos/*/script.txt."
+  ],
+  "S6": [
+   "pass",
+   "No real person is named. Inventor and admiral are roles; their quotes (lines 3 and 7) are listed as invented. The bee image in line 10 is Brooke's, told by the narrator. Nobody is hurt."
+  ],
+  "S7": [
+   "pass",
+   "Line 16 'still waiting for his drink' answers line 1 'not to chill his lemonade'. No subscribe."
+  ],
+  "EN-S1": [
+   "pass",
+   "True core. sources.md names the admiral, inventor at the lake, chair, glass, shore shooting and quotes as invented, and keeps lake ice apart from wood pulp, as do lines 9 and 13. These must reach the description."
+  ],
+  "EN-S2": [
+   "pass",
+   "242 words by wc, 2 over the band, about 69 s; Duck army had 242 and Sawdust snow 248."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: odd act (ship of ice left in the summer sun), then 'not to chill his lemonade, but to win a war'."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery line 3, calm hero 4, 'You see' stakes 5, glass and straw gag 7 and 16, plain ice against pulp ice 8 to 10, 'You see' fact with 60-foot 13, 'It's like' 14, gag last. The link 13 to 14 is judged under S4."
+  ],
+  "EN-S5": [
+   "pass",
+   "'Why Britain Wanted a Warship Made of Ice': 8 plain words, 'Wanted' does not promise a finished ship."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S1",
+   "at": 0,
+   "what": "Line 4: removing the cooling machine has one independent source and three sources in the film's own list contradict it. Either find a second independent source, or give the inventor another calm act that does not claim it (for example he sets one more block on the ship). In sources.md add that Langley dates the removal after the May advice to end the project.",
+   "weight": "serious"
+  },
+  {
+   "id": "S4",
+   "at": 0,
+   "what": "Lines 13 to 14: the snow pile picture follows the secrecy remark, so it explains nothing and the reason the ship is still afloat is missing. Let the line before it be about the big block melting slowly, or move the secrecy remark.",
+   "weight": "serious"
+  },
+  {
+   "id": "S5",
+   "at": 0,
+   "what": "Line 3 repeats the 'That's not a X, that's a Y' insult of Sawdust snow, Elephant fence, Jet tank and the sister film Holes in boat, all in the same place. Keep the ice cube, change the sentence.",
+   "weight": "small"
+  },
+  {
+   "at": 0,
+   "what": "Line 9 to 12: after the pulp ice stops the bullet, 'the ice ship still floats' will make many viewers think the lake ship is pulp ice. Line 13 says lake ice, but late and in passing. The pictures must keep a small test block apart from the ship.",
+   "weight": "small"
+  },
+  {
+   "at": 0,
+   "what": "Line 16 'So the admiral shakes his empty glass' does not follow from line 15, where the giant is cancelled: the ship not melting is why his glass is empty, and that was three lines earlier.",
+   "weight": "small"
+  },
+  {
+   "at": 0,
+   "what": "Line 5 says submarines 'are sinking' ships in a story set in summer 1943; the idea dates from 1942 and the danger was fading by that summer. Fine as background, not as a dated claim in the description.",
+   "weight": "small"
+  }
+ ],
+ "summary": "A clear, funny script with a strong hook, sound facts and a last line that closes the loop. Two things to repair before the voice: the cooling machine line stands on one contested source, and the snow pile picture is attached to the wrong sentence, so the film never says why the ship did not melt. Judged on text and sources only; nothing was heard."
+}

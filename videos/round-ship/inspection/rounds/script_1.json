@@ -1,0 +1,87 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": true,
+ "time": "2026-12-30 01:08 UTC",
+ "subject": "script.txt",
+ "subject_sha": "61b4c593a99932d93dcb6aa6f7b2869d3b667d5d77b1ec5e8d466c95044c6a82",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Opened Nansen vol. 1 and 2, Fram Museum (ship and expedition pages), NatGeo, WikiExp. Half a cocoanut, five years' food, Jeannette relics after three years, Greely's words, rolling, windmill, nothing to grip, almost three years: all found. 'As high as the rail' (line 12) has only Nansen in sources.md, but the museum's expedition page supports it (ice 'thrust their way onto the deck', Jan 1895); add that to the table."
+  ],
+  "S2": [
+   "pass",
+   "Ran it: 12 pass, 1 warn (248 words, about 71 s), 0 fail."
+  ],
+  "S3": [
+   "pass",
+   "All 18 lines give a picture: splash and wet socks (2), food loading (4), wreck pieces at Greenland (5), route over the top (6), dinner sliding (9), hull cracking (11), ship lifting (13), wet soap (14), windmill and lamps (16). Line 7 is the most talk-like but can be the expert with his article."
+  ],
+  "S4": [
+   "pass",
+   "The rival enters in line 2 before he speaks in 3; the plan (6) comes before the expert's verdict on it (7). Three small snags only, listed under also: 'there' in line 8, the crew after line 11, whose spoon in line 18."
+  ],
+  "S5": [
+   "pass",
+   "Searched all videos/*/script.txt: no spoon, porridge, soap, round ship or ship in ice. Nearest are the soup bowl simile (Ice trucker, Turning office) and the tossed taunt object (Ice trucker's snail, Fish plane's parachute), different objects and payoffs."
+  ],
+  "S6": [
+   "pass",
+   "Nansen is only 'an explorer' and never speaks. Greely's words are real and told by the narrator. The invented wreck hurts nobody: the crew leap off."
+  ],
+  "S7": [
+   "pass",
+   "'As round as the ship' in line 18 answers 'a ship as round as half a coconut' in line 1. No subscribe."
+  ],
+  "EN-S1": [
+   "pass",
+   "The voyage is true and line 16 marks what really happened. sources.md lists the rival, his ship, wreck, race, spoon and porridge as invented, to be said in the description."
+  ],
+  "EN-S2": [
+   "pass",
+   "248 words, 8 over the 225-240 aim, estimated 71 s, under the accepted 76 s. Sawdust snow (248) and Stolen sun (252) were accepted at this length. No room to grow."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: orders a ship round as half a coconut, 'not to smash through Arctic ice, but to get stuck in it'. The proven shape."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery (3), calm hero loads food (4), You see stakes (5), running gag bowl/spoon (3, 8, 15, 18), both ships tested (11-13), You see fact with 1893 (16), It's like soap (14), gag last (18)."
+  ],
+  "EN-S5": [
+   "pass",
+   "'The Ship That Wanted to Get Stuck': The ___ That ___, 7 plain words, raises the question and does not say how it survives."
+  ]
+ },
+ "faults": [
+  {
+   "at": 8,
+   "what": "Script line 8: 'races him there' - 'there' has no clear place after the expert's line, and why a mocker joins in is not said. 'But the rival races him north in a sharp ship' would be clearer.",
+   "weight": "small"
+  },
+  {
+   "at": 11,
+   "what": "Script lines 11 and 15: the whole crew leap off, then only the rival climbs aboard. A stranger may ask what became of his men; the storyboard must show them taken in too.",
+   "weight": "small"
+  },
+  {
+   "at": 18,
+   "what": "Script line 18: 'his spoon', but he threw it to the explorer in line 8. The storyboard must show it handed back (line 15 is the place), or say 'the spoon'.",
+   "weight": "small"
+  },
+  {
+   "at": 10,
+   "what": "Script lines 10, 11 and 14: fist, nut and wet soap, three comparisons within five lines; the soap one, which explains the trick, loses some force. Dropping 'like a fist' would also trim the length.",
+   "weight": "small"
+  },
+  {
+   "at": 5,
+   "what": "Script line 5: 'pieces of it' - Nansen lists articles from the ship (a provisions list and the like), other sources say wreckage. Show relics on a floe, not big hull parts.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The facts hold against the sources I opened, the hook and gag chain are strong, and the last line closes the loop. Five small wording and staging points for the maker, none that should stop the script."
+}

@@ -1,0 +1,68 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-30 01:09 UTC",
+ "subject": "script.txt",
+ "subject_sha": "5b3dcbd1d60e8fc627c1c2246bbe4685a9a7eb54afb099a918184ca27d824426",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Opened again: Nansen vol. 1 (rolling, lifted several feet, five years' food, windmill, Jeannette relics, Greely), vol. 2 (hummock 'reaching as high as the rail'), Fram Museum expedition page ('thrust their way onto the deck'), WHOI ('wreckage' in Greenland 'three years' later). Line 12 now has its second source, and changed line 5 'bits of it' says no more than WHOI. The new table row misdates the museum quote: see faults."
+  ],
+  "S2": [
+   "pass",
+   "Ran it: 13 pass, 0 warn, 0 fail. The earlier length warning is gone."
+  ],
+  "S3": [
+   "pass",
+   "All 18 lines still draw. Changed line 5: small relics on a floe; line 8: sharp ship heading north, spoon thrown; line 10: ice edges closing on both hulls, clear without the fist."
+  ],
+  "S4": [
+   "pass",
+   "Line 8 'races him north' now has a direction and follows the expert's doubt. Line 10 to 11 runs straight from ice closing to hull cracking. Rival is seen in line 2 before he speaks in 3; crew first named in 11, on their own ship."
+  ],
+  "S5": [
+   "pass",
+   "Searched the English videos/*/script.txt for spoon, porridge, soap, coconut, nut, licking, as round as: none. Only near one is the soup bowl simile in Ice trucker and Turning office, another idea."
+  ],
+  "S6": [
+   "pass",
+   "Line 7 keeps Greely's real words with the narrator; Nansen is 'an explorer' and silent; line 11 the invented crew leap off unhurt."
+  ],
+  "S7": [
+   "pass",
+   "Line 18 'as round as the ship' answers line 1 'a ship as round as half a coconut'. No subscribe."
+  ],
+  "EN-S1": [
+   "pass",
+   "Line 16 'really' marks the true voyage; sources.md lists rival, sharp ship, wreck, race, spoon and porridge as invented, for the description."
+  ],
+  "EN-S2": [
+   "pass",
+   "245 words, about 70 s by the checker: 5 over the 225-240 aim, 3 shorter than round 1, well under the accepted 76 s."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1 unchanged: 'not to smash through Arctic ice, but to get stuck in it', after the odd order of a round ship."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery 3, calm hero 4, You see stakes 5, gag 3-8-15-18, both ships tested 11-13, soap picture 14 (now one of two comparisons near it, not three), You see fact with 1893 in 16, gag last in 18."
+  ],
+  "EN-S5": [
+   "pass",
+   "'The Ship That Wanted to Get Stuck': The ___ That ___, 7 plain words, does not say how she survives."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S1",
+   "at": 12,
+   "what": "sources.md, row for script line 12: the Fram Museum quote 'thrust their way onto the deck' is dated January 1895, but the page says it of the whole drift; only the preparations to abandon ship are January 1895 there. Take the date off the quote. The script line itself holds.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check of round 1's five small points: three fixed in the script, two (crew taken aboard, relics not hull) settled as storyboard notes in sources.md, still to be seen at the plan gate. The repairs broke nothing in the script; one new source row has a wrong date. Filed as a full inspection because --repair only accepts a film that was sent back, and round 1 had passed."
+}

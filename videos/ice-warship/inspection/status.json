@@ -1,0 +1,52 @@
+{
+ "history": [
+  [
+   "2026-12-30 01:04 UTC",
+   "script",
+   "script written, facts corrected"
+  ],
+  [
+   "2026-12-30 01:07 UTC",
+   "waiting_voice",
+   "script ready"
+  ],
+  [
+   "2026-12-30 01:36 UTC",
+   "voice",
+   "take in, timing"
+  ],
+  [
+   "2026-12-30 01:45 UTC",
+   "storyboard",
+   "storyboard v1, route tested"
+  ],
+  [
+   "2026-12-30 02:04 UTC",
+   "build",
+   "first pictures of the whole world"
+  ],
+  [
+   "2026-12-30 02:37 UTC",
+   "build",
+   "16 beats measured, all pass"
+  ],
+  [
+   "2026-12-30 04:03 UTC",
+   "render",
+   "picture gate passed; full render"
+  ],
+  [
+   "2026-12-30 04:45 UTC",
+   "sound",
+   "mixed, film_check passes; final gate"
+  ],
+  [
+   "2026-12-30 05:35 UTC",
+   "done",
+   "76.4 s, 91 MB, final gate passed"
+  ]
+ ],
+ "stage": "done",
+ "note": "76.4 s, 91 MB, final gate passed",
+ "time": "2026-12-30 05:35 UTC"
+}

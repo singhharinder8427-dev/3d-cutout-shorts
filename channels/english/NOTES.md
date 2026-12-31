@@ -146,3 +146,10 @@ Only for English videos. Never apply these to a Hindi one. Moved here from `DIRE
 - **28 Dec, on the tests:** paper-white skin; "Dont use black hairs use orange"; strokes "somewhere they are thick and somewhere thin", changing with the face direction, "from dark black to little light black"; "instead of real looking legs use black strokes ... with shoes".
 - **30 Dec, after a side-by-side with the old people:** "Use new style and lock this style merge to main ... use american hair colors and hairstyles use more items on shirts like tie belt a ha ky pocket patches".
 - **To watch (ours):** Frozen fruit's 25.1K views came with the old people. Compare the first film in the new style with it before drawing conclusions.
+
+## Batch english-2: five films by the Inspector Engine, first in the new character style (user, 31 Dec 2026). Finished
+- **The user:** "All five finished" (picked from two answers). No changes asked for and nothing singled out, so do not read more into it than that.
+- **On the way:** one extra plan inspection was allowed for the fan car ("Allow 4th inspection") and the round ship ("Allow one more round").
+- **How the ideas were found:** the most viewed Shorts of the reference channel were read from its own page: Why Perfect Railroads Don't Work 38M, The Ancient Jar That Warned an Empire 38M, The Job Nobody Wants in Japan 20M, Why Sailors Carried Storm Oil 18M, This Shape Saved Roller Coasters 17M. We take the shape, never the story.
+- **Ideas offered and not used:** wavy brick wall, cone-shaped train wheels, canary cage with an oxygen tank, bus stop where no bus comes, chicken gun, the night Sweden switched sides, whisky geese, the firefighter's escape fire, Fosbury flop, flying mountain goats.
+- **Thumbnails (ours):** two of the first ones were film frames with a caption word on them. A thumbnail is drawn without the caption, shows the odd act with a face reacting, and does not give the answer away.

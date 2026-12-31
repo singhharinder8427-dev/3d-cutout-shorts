@@ -1,0 +1,90 @@
+{
+ "gate": "script",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-30 01:09 UTC",
+ "subject": "script.txt",
+ "subject_sha": "65539eb05c223a455ed9c255b476dd2259dbae9b34c7171d11a067f7f263db7d",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Opened A (July 1978 report), C, F, I, J and D. Found: five protests turned down (A, C); lead taken lap 38 of 70 (A); leader's error (F, I); squat (F, J); dustbin lid (C, J); oil (D, I); 1:41:00.606 against 1:41:34.625 = 34.02 s (A); 55% of the fan's power for cooling (C, F); withdrawn by the team, win stood (I, J). E answered 403 and G could not be read here, but no line rests on them alone."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 12 pass, 1 warning (254 words, about 73 s), 0 FAIL."
+  ],
+  "S3": [
+   "pass",
+   "Went line by line: squat, lid, rug, pass, dust, oil, hard throttle, lid and vacuum cleaner at the end are all visible acts. The two abstract lines (5 the rule, 16 the 55 percent) can be shown as a rule board and a split of the fan's air; the storyboard must do that."
+  ],
+  "S4": [
+   "pass",
+   "Read as a stranger: boss, mechanic, leader and driver are each brought in before or as they act, and each line follows. Two small stumbles by ear, line 8 'His' and line 15 'It', are listed under faults."
+  ],
+  "S5": [
+   "pass",
+   "Searched videos/*/script.txt and the four sister scripts on their branches: rug, juice box, frog, cows on ice and trash can lid are unused. Vacuum cleaner is one comparison line in Duck army; here it is the rivals' real 1978 insult with a different joke (carpet)."
+  ],
+  "S6": [
+   "pass",
+   "No real person or team is named; quotes on lines 3, 4 and 7 belong to invented roles. Nobody is hurt or dies."
+  ],
+  "S7": [
+   "pass",
+   "Line 18 brings back the fan car, the lid from line 2 and the carpet from line 7, and leads into line 1. No subscribe line."
+  ],
+  "EN-S1": [
+   "pass",
+   "The story is true; sources.md lists the boss, his words, rug and vacuum cleaner and the mechanic as invented staging for the description, and marks the dust as disputed."
+  ],
+  "EN-S2": [
+   "pass",
+   "254 words, 14 over the 225-240 aim; about 73 s estimated, inside the accepted 74.5-76 s. Listed as small."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: the odd act (giant fan on a race car), then 'not just to cool the engine, but to suck it onto the road'."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery line 3, calm shrug line 4, You see stakes line 5, carpet gag lines 7, 9 and 18, both sides tested on the oil lines 10-13, juice box line 14, You see with 55 percent line 16, gag in the last line."
+  ],
+  "EN-S5": [
+   "pass",
+   "'The Race Car That Hid a Giant Fan': 8 plain words in The-That shape; it does not say why the fan is there or that it wins."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S4",
+   "what": "Line 9 'His dirty rug flaps': the last people named are the leader and the fan car, so by ear 'his' first points to the wrong man. 'The rival boss's dirty rug flaps, and he gets a face full of dust' is clear.",
+   "weight": "small"
+  },
+  {
+   "id": "S4",
+   "what": "Line 15 'It wins by 34 seconds!' comes straight after the juice box, so 'it' is the juice box by ear. 'The fan car wins by 34 seconds!' is clear.",
+   "weight": "small"
+  },
+  {
+   "id": "EN-S2",
+   "what": "254 words against the 225-240 aim, longer than Fish plane (240) and Frozen fruit (226). A slow take could pass 76 s.",
+   "weight": "small"
+  },
+  {
+   "id": "S1",
+   "what": "Line 4 says 'only for cooling'; the sources give the team's claim as the main or primary purpose, not the only one. Fine as an invented man's fib, but sources.md calls his sentence the team's official answer: the description must not.",
+   "weight": "small"
+  },
+  {
+   "what": "The rug is laid behind the fan in the pits (line 7), but in line 9 the fan car passes it at race speed. The storyboard must show the boss and rug beside the track before the pass.",
+   "weight": "small"
+  },
+  {
+   "what": "Line 2 has the engine revving while the lid goes on, and the boss jokes about the fan just after it is hidden. The picture must show him seeing the fan first, and the fan slowing before the lid.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The facts hold against the six source pages I could open, the story is clear and the carpet gag pays off in the last line. Only small points: two unclear pronouns, 14 words over the aim, one loose note about the official answer, and two places the storyboard must stage with care."
+}

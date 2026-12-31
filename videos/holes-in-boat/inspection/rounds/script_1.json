@@ -1,0 +1,80 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": true,
+ "time": "2026-12-30 01:06 UTC",
+ "subject": "script.txt",
+ "subject_sha": "1ced7bb60985ef284916e522a72472d68ae4073c2e76dd0a4a1254ff5ca6630c",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Opened Holdsworth 1874 (pp. 140-151, 231-232), the VCH Harwich PDF, VCH Barking, Mystic Seaport and Benham. Auger holes, two watertight walls with the well in the centre, c. 1712, three smacks, 96 in 1798, highest price for live cod: all there. The 96 may rest on one older list for both sources, as sources.md admits. No source found that cod die in the well in a calm; Holdsworth keeps them a fortnight in slatted chests in a still dock."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 12 pass, 1 warn (length, 247 words, about 71 s), 0 fail."
+  ],
+  "S3": [
+   "pass",
+   "Lines 1-17 each name a picture: drill in the hull, fingers in holes, corks, gushing water, two walls, dry hold against flooded well, green fish, falling gull, slap, corks in nostrils. Line 14 can show three boats becoming a fleet."
+  ],
+  "S4": [
+   "pass",
+   "Read line by line: boy, rival and buyer are each brought in before or as they act, and the water stopping (8) is explained in 9. One loose joint: line 15 'It's like' follows the fleet numbers of 14, not the water of 13 (see faults)."
+  ],
+  "S5": [
+   "pass",
+   "Searched all videos/*/script.txt for corks, strainer, nostrils, slap, gull, stink, window: no repeated gag or premise. 'Slaps' in Cow magnets is a magnet on a can; the toy boat in Dutch waterline is another joke."
+  ],
+  "S6": [
+   "pass",
+   "Nobody is named; the quotes in lines 3 and 7 belong to invented roles; no person dies. The real 1722 mocker is kept out of the film."
+  ],
+  "S7": [
+   "pass",
+   "Line 17 ends 'the rival borrows the drill' and line 1 opens on a man drilling his own boat: it loops. No subscribe line."
+  ],
+  "EN-S1": [
+   "pass",
+   "The real part is marked 'really' in line 14; sources.md lists fisherman, boy, rival, buyer, corks, quotes, race, calm and slap as invented, for the description. Script says Harwich 'began building', not invented; the Dutch origin is in the caveats."
+  ],
+  "EN-S2": [
+   "pass",
+   "247 words, about 71 s by the tool: 7 words over 240, but inside the accepted 76 s; Sawdust snow was finished with 248."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: drills holes in his own boat, 'not to sink it, but to bring his fish home alive'. The exact proven shape."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery 3, calm hero 4, 'You see' stakes 5, cork gag 7 and 17, both boats tested 10-13, 'You see' with 1712 and three to 96 in 14, 'It's like' 15, gag in 17."
+  ],
+  "EN-S5": [
+   "pass",
+   "'Why Fishermen Drilled Holes in Their Own Boats': 8 plain words, starts with Why, does not give the well away."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S4",
+   "what": "Line 15 'It's like opening a window' comes straight after 'its fleet grew from three to 96', so for a moment 'it' is the fleet. The picture belongs to line 13 (fresh seawater washing in and out). Moving 15 directly after 13 would mend it.",
+   "weight": "small"
+  },
+  {
+   "id": "EN-S2",
+   "what": "247 words, 7 over the 225-240 aim; keep the trimmed take under 76 s.",
+   "weight": "small"
+  },
+  {
+   "what": "The cabin boy panics in line 2 and is never heard of again; the storyboard should keep him in the pictures.",
+   "weight": "small"
+  },
+  {
+   "what": "'Grew from three to 96' gives no time span; it took 86 years (1712 to 1798). The description should say so.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The facts hold against the sources opened, the hook and loop work, and the jokes are new to the channel. Four small points only, the main one being that the window picture in line 15 sits one line too late."
+}
