@@ -6,7 +6,7 @@
 
 | Line | Said | Sources |
 |---|---|---|
-| 1 | remains of several hundred people, seen when the ice melts | [P] "several hundred ancient humans scattered around its shores"; [W] "visible in the clear water of the shallow lake during one month when the ice melts"; [N] frozen 11 months of the year |
+| 1, 9 | bones of several hundred people, seen when the ice melts | [P] "several hundred ancient humans scattered around its shores"; [W] "visible in the clear water of the shallow lake during one month when the ice melts"; [N] frozen 11 months of the year |
 | 2 | Roopkund, Uttarakhand, about 5,000 m | [P] 5029 m; [O] 5,029 m; [M] over 5,000 m. (Wikipedia's box also has 4,536 m: not used) |
 | 5 | the air is thin so high up | general knowledge, at 5,000 m about half the oxygen of sea level |
 | 6 | legend: a king's pilgrimage, the goddess angry, hail; told as "लोग कहते हैं" | [P] king and queen "struck down by the wrath of Nanda Devi"; [N] "iron balls" from the sky; [W] large hailstones |
