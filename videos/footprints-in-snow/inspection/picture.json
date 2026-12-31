@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 1,
+ "round": 2,
  "passed": false,
- "time": "2026-12-31 04:47 UTC",
+ "time": "2026-12-31 05:13 UTC",
  "subject": "scene.js",
- "subject_sha": "ca4795049c6628d26b0b3ed059a34fa518532d0cf67cf5b4137fd9149ca291ac",
- "sources": "3c0576f76933adc684b79bf68a470b7e1358571641a33a8f50f6c6c887f0f9f2",
+ "subject_sha": "c1e8a14920cf045f16b0e1d98a791293665479589ff48bc6094f85ab8603435b",
+ "sources": "d5f0a89d0a658ca69340f46c3ee67b2b088e30eacc153aa8bdaa0a802f7ee8db",
  "items": {
   "P1": [
    "pass",
@@ -20,8 +20,8 @@
    "Faces sharp at 6.2, 9.1, 17.4, 31.0, 45.0, 64.2 s; only backgrounds are soft (house at 5.6, yard at 26.6). Motion blur itself cannot be seen in stills."
   ],
   "P4": [
-   "fail",
-   "Joins at 5.05 to 66.07 s match, but at 36.90 to 36.93 s the snow is on the shoes from one frame to the next."
+   "pass",
+   "36.80 to 37.10 s shoes bare, first white at 37.30 s, more at 37.60 s: the snow now grows. The joins on both join sheets match."
   ],
   "P5": [
    "pass",
@@ -41,11 +41,11 @@
   ],
   "P9": [
    "fail",
-   "Hands are round and black with line arms, but limbs come off or grow from the wrong place at 8.9-9.8, 17.0-19.4 and 68.1-68.3 s."
+   "18.1 to 19.0 s legs now run up under the hem, 68.07 to 68.6 s both arms start at their shoulders. But 17.03 to 17.47 s the cut-off thighs lie on top of the nightshirt, and the arms at 9.1 and 67.6 to 67.95 s have a gap at the shoulder."
   ],
   "P10": [
-   "fail",
-   "Padlock 9.1 s, newspaper 22.9-23.3 s, cap 40.4 s and rake 42.7 s have hands on them; the house door at 67.9-68.07 s has not."
+   "pass",
+   "67.5 to 67.87 s: his hand is on the latch before the door moves and stays on it while it swings; he lets go at about 67.95 s when it is wide open."
   ],
   "P11": [
    "pass",
@@ -57,7 +57,7 @@
   ],
   "P13": [
    "fail",
-   "Faces read well at 6.6 (dread), 17.1 (scream), 29.8-31 (worry, stubborn), 41.0 (tears). Not at 58.8-61.0 and 63.2-65.4 s."
+   "58.8 to 61.2 s the farmer's face is evenly lit, the hard shadow edge is gone. 45.6 to 45.8 s the rake crosses the coat, not the mouth. Left over: the policeman's smile line 63 to 66 s and the cap at 40.55 s."
   ],
   "P14": [
    "pass",
@@ -68,16 +68,16 @@
    "Knock dust falls 15.0, spreads 15.4 and lies on the quilt 15.8 s; hay raked at 43.0, open 43.4, ridge 43.8 s; snow off the lintel falls 39.05 and lies on the step 39.6 s."
   ],
   "P16": [
-   "fail",
-   "Doors, hatch and stair hole are passed cleanly (10.9, 21.4, 41.8, 56.6 s), but at 62.6 s the lens brushes the farmer's head."
+   "pass",
+   "62.45 to 62.80 s the lens turns over beds, coats and the wall of heads, nobody in its way. 11.20 to 11.35 s a textured plaster wall edge passes at the right, gone by 11.43 s, no blue slab."
   ],
   "P17": [
    "pass",
    "VIEHMARKT MAERZ 1922 is whole and readable 21.6-22.2 and 57.0-58.4 s; MUENCHNER ZEITUNG readable 23.8-25.8 s, both spelled right with umlauts and inside their edges."
   ],
   "P18": [
-   "fail",
-   "Yard, forest and rooms behind people are clean; the key board and the empty bed are not."
+   "pass",
+   "27.4 to 28.8 and 66.4 s: two brass keys and a bare nail with a pale worn spot, no third key. Beds at 28.8 and 62.1 to 62.7 s are flat."
   ],
   "P19": [
    "pass",
@@ -100,8 +100,8 @@
    "No quoted speech. Mouths open only as gasps or a word to the farmer (29.4, 40.2 s); neighbours close them again by 31.0 s."
   ],
   "P24": [
-   "fail",
-   "Beats, people and props are in the film in the promised order; two small acts are not visible."
+   "pass",
+   "13.5 to 16.0 s both hands hold the quilt up at his chest, 16.1 s open mouth, sweat and hair on end at the third knock; 4.2 s the right hand is spread low beside his knee."
   ],
   "P25": [
    "pass",
@@ -146,125 +146,39 @@
  },
  "faults": [
   {
-   "id": "P4",
-   "at": 36.93,
-   "what": "Snow appears on all six pairs of shoes, the bench and the suitcase in ONE frame (36.90 bare, 36.93 white rims) while the lens is nearly still on them. It should grow while the flakes fall",
-   "weight": "small"
-  },
-  {
    "id": "P9",
-   "at": 17.4,
-   "what": "17.0 to 19.4 s: under the nightshirt his legs do not join the body. At 17.4 s two short brown stubs float below the hem with floor visible between; on the stairs (18.2, 18.5, 18.87 s) two cut-off pipes with open flat tops hang in the air a hand's width under the hem, in the middle of the picture. Legs must run up inside the shirt",
+   "at": 17.17,
+   "what": "17.03 to 17.47 s, the scream shot, lens close: the thighs lie IN FRONT of the nightshirt and end in a cut-off flat pipe top in the middle of the white cloth (17.17, 17.27, 17.47 s one leg, 17.37 s both). It looks like loose pipes stuck on the shirt. The hem hides them only from 17.57 s. answers.md says they no longer come out in front: that is not true for the walk on the floor. Bent knees push the thigh through the card; keep the thigh behind the cloth for the whole walk (draw it behind the shirt, or hide what is above the hem), and check every frame 16.9 to 17.8 s",
    "weight": "serious"
   },
   {
    "id": "P9",
    "at": 9.1,
-   "what": "8.87 to 9.8 s, close shot: both arms come out of the same (right) side of his jacket, one to the padlock from the edge of the chest and one hanging from the shoulder; the other side has no arm, only a black stub at the shoulder. The far arm must go across the front of the body or the near arm must do it",
-   "weight": "serious"
-  },
-  {
-   "id": "P9",
-   "at": 68.2,
-   "what": "68.10 to 68.30 s: the arm on the door starts at the far shoulder and is drawn as a loose black line across his BACK; at 68.10 s it is a detached curved line under the head. Seen from behind it must be hidden by the body or start at the near shoulder",
-   "weight": "serious"
-  },
-  {
-   "id": "P10",
-   "at": 68.0,
-   "what": "67.90 to 68.07 s: the house door already swings inwards by itself, his hands are both down at his side; the hand reaches it only at 68.10 s. This is the last picture of the film and the word is exactly 'you open the door'. Hand on the latch first, then the door",
-   "weight": "serious"
-  },
-  {
-   "id": "P13",
-   "at": 60.2,
-   "what": "58.8 to 61.1 s: a hard vertical shadow edge cuts the farmer's face in two, left half grey-violet, right half bright, moustache, waistcoat and jacket too, for over 2 s while he tells the neighbours about the footprints. This is the half-grey face the user named",
-   "weight": "serious"
+   "what": "8.87 to 9.8 s and again 67.6 to 67.95 s: the reaching arm is on the right side now, but it dips into the jacket just after the shoulder, so a short black stub sits on the coat with a gap before the arm goes on",
+   "weight": "small"
   },
   {
    "id": "P13",
    "at": 64.2,
-   "what": "63.2 to 65.4 s: the policeman looks straight at us with calm round eyes and a line that reads as a smile while the words are 'who the killer was'. He needs a searching, then beaten face before 65.8 s",
+   "what": "62.8 to 66.1 s: the policeman's eyes are now worried, then beaten, but the chin line under his moustache still curves up and reads as a smile. Turn it down or take it out",
    "weight": "small"
   },
   {
    "id": "P13",
    "at": 40.55,
-   "what": "40.43 to 40.65 s: the cap in the young man's hand is a plain grey ball that covers his eye on 'nobody alive'; it does not look like the flat cap he wore",
+   "what": "40.43 to 40.95 s: the cap in the hand is still two smooth grey ovals, not the ribbed flat cap from his head; it is off the eye now but covers the end of his brow",
    "weight": "small"
   },
   {
-   "id": "P13",
-   "at": 45.8,
-   "what": "45.8 s: the rake handle and teeth cross the big policeman's mouth and chest as he passes at the left edge",
+   "at": 15.8,
+   "what": "13.5 to 16.0 s: the pulled-up part of the quilt is a flat upright rectangle with square corners and a smaller check than the bed, it looks like a board he holds",
    "weight": "small"
   },
   {
-   "id": "P16",
-   "at": 62.6,
-   "what": "62.55 to 62.70 s: turning to the wall of suspects, the lens goes past the farmer standing at the door so closely that his hat, hair and neck fill the left half of the picture, cut off. He has no business there until 66.2 s and he is dead in the story by now. Keep him away until the lens has turned from that side",
-   "weight": "serious"
-  },
-  {
-   "id": "P16",
-   "at": 11.35,
-   "what": "11.2 to 11.5 s: a plain blue slab (wardrobe or door edge) without any texture stands close in front of the lens and takes up to 40 % of the picture",
-   "weight": "small"
-  },
-  {
-   "id": "P18",
-   "at": 28.2,
-   "what": "27.4 to 28.6 s (again 66.4 s): on the 'missing' nail hangs a complete pale grey key, bow, shaft and teeth, solid enough to look like a third key of another metal. The voice says 'one key is missing' and we count three keys. Make it a faint outline or dust shadow flat on the wood, or leave the nail bare",
-   "weight": "serious"
-  },
-  {
-   "id": "P18",
-   "at": 62.2,
-   "what": "62.1 to 62.5 s, after the deaths: the parents' bed still has the two body-shaped humps under the quilt, up to an empty pillow; it looks as if somebody without a head lies there. The same bed at 28.8 s. Empty beds must be flat",
-   "weight": "small"
-  },
-  {
-   "id": "P24",
-   "at": 15.0,
-   "what": "13.1 to 16.0 s: the promised pull of the quilt to his chin and the open mouth at the third knock are not there; hands rest on his chest, the quilt never moves, and his face at 15.8 s is the same as at 15.0 s",
-   "weight": "small"
-  },
-  {
-   "id": "P24",
-   "at": 4.2,
-   "what": "3.7 to 5.0 s: the spread hand over the print on 'not one went back' is not visible; both arms hang down",
-   "weight": "small"
-  },
-  {
-   "at": 19.5,
-   "what": "His hair changes with the side of the card: long spikes in front, a smooth round cap of hair behind (17.77 to 17.80 and 19.47 to 19.50 s)",
-   "weight": "small"
-  },
-  {
-   "at": 52.7,
-   "what": "The figure's hand on the tile is a smooth black stump without fingers, it does not curl round the edge as planned and could be a pipe at first",
-   "weight": "small"
-  },
-  {
-   "at": 55.8,
-   "what": "The figure's sleeve is brown while the rest of him is flat black, so the arm looks stuck on",
-   "weight": "small"
-  },
-  {
-   "at": 5.6,
-   "what": "In the last print dark scraps of cobbles stick through the snow at 5.4 to 6.4 s",
-   "weight": "small"
-  },
-  {
-   "at": 22.4,
-   "what": "21.8 to 22.9 s: he stands upright with one arm stretched like a stick to the paper for a whole second and never bends",
-   "weight": "small"
-  },
-  {
-   "at": 60.0,
-   "what": "The tall neighbour's hand on his hat brim is a black blob over his brow, it looks like a mark on the face",
+   "at": 16.1,
+   "what": "The strong new face at the third knock is only seen for about 0.1 s and half cut by the left edge, because the lens is already leaving (16.0 s old face, 16.1 s new face, 16.2 s gone). Start it about 0.2 s earlier",
    "weight": "small"
   }
  ],
- "summary": "Strong, readable film with a rich world and a key picture that works without words. Sent back for limbs that come loose (nightshirt legs, padlock arm, door arm), a door that opens by itself in the last shot, a half-grey face for 2 s, the farmer's head filling the lens at 62.6 s and a third key hanging on the empty nail. Judged from stills and numbers only; sound was not part of this gate."
+ "summary": "Repair check: the self-opening door, the half-grey face, the head in the lens, the third key, the door arm and the stair legs are repaired, and most small points too. Sent back for one serious fault that is still there: at 17.03 to 17.47 s the cut-off thighs lie on top of the nightshirt in the scream shot. Judged from stills and numbers only; sound was not part of this gate."
 }
