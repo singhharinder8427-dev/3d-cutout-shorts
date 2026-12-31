@@ -98,9 +98,3 @@ Night: moon from the right behind, blue; your lantern warm from the front-left; 
 ## Not repeated
 No boat, water, fog wall or fare (Last Boat); no knocking or call at a door (Two Knocks, House Is Full); no hand from below (Cradle), no photograph (Seven Children), no wiped tear (No One Cries). In The Cradle someone stood behind the boy unseen; here the picture has first shown her place empty and she comes into that same place, and what frightens is your own friendly sentence coming back.
 Sister films: no doors with writing, no dancing, no bones, no footprints.
-
-## Changed while building (31 Dec 2026), none of it in the story
-- The opening starts further left and moves right and in, so the first seconds move more; the lens waits at your face for the call (13.65-14.7) and is behind you from 15.6: THE picture "before" is held 15.6-16.4 and again 20.9-23.
-- The shrine with the flowers stands further right (x 3.6), so the lens crosses the rails left of it and turns right, past it, to the station.
-- The semaphore stands behind the far bank, out of the lens's way. The village woman kneels.
-- The platform lamp stands at the left end, so it does not cross the seller.
