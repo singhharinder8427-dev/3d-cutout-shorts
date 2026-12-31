@@ -27,7 +27,11 @@ def loop(x, sec, xf=.6):
     k = int(min(xf, len(x) / SR / 3) * SR); y = x[:len(x) - k].copy(); r = np.linspace(0, 1, k); y[:k] = y[:k] * np.sqrt(r) + x[len(x) - k:] * np.sqrt(1 - r); return np.tile(y, int(sec * SR / len(y)) + 2)[:int(round(sec * SR))]
 def ring(x, sec, xf=1.5):
     k = int(xf * SR); y = loop(x, sec + xf); r = np.linspace(0, 1, k); n = int(round(sec * SR)); z = y[:n].copy(); z[:k] = z[:k] * np.sqrt(r) + y[n:n + k] * np.sqrt(1 - r); return z
+THICK = {'clockrun': 9, 'joints': 6, 'joint': 5, 'chalk': 2.5, 'bang': 1.8}      # clicks with little body: rounded off, so a phone speaker plays them
 def save(name, x, db=-3):
+    k = THICK.get(name) or THICK.get(name.rstrip('0123456789'))
+    if k: x = np.tanh(x / (np.abs(x).max() + 1e-9) * k)
+
     x = norm(x, db) if db is not None else x; w = wave.open(f'{O}/{name}.wav', 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x, -1, 1) * 32767).astype('<i2').tobytes()); w.close()
 def onsets(x, n, gap=.18, dur=.3):
     e = np.convolve(np.abs(x), np.ones(480) / 480, 'same')[::480]; out = []; e2 = e.copy()
@@ -47,7 +51,7 @@ th = raw(434352); save('thunder_far', lp(cut(th, 4.4, 9.5, .15, 2.5), 900)); sav
 for i, x in enumerate(onsets(hp(raw(249911), 150), 6, .4, .4)): save(f'splash{i}', x)
 
 # ---------------------------------------------------------------- her: joints, laugh, hum, whisper
-kn, bo = raw(269117), raw(249811); J = onsets(kn, 6, .16, .3) + onsets(bo, 5, .3, .4); [save(f'joint{i}', room(speed(x, .82), .5, .3)) for i, x in enumerate(J)]; save('joints', room(speed(cut(bo, .55, 1.6, .01, .15), .8), .5, .3))
+kn, bo = raw(269117), raw(249811); J = onsets(kn, 6, .16, .3) + onsets(bo, 5, .3, .4); [save(f'joint{i}', hp(room(speed(x, .82), .5, .3), 260)) for i, x in enumerate(J)]; save('joints', hp(room(speed(cut(bo, .55, 1.6, .01, .15), .8), .5, .3), 260))
 lg = raw(385854); wl = raw(433921); save('laugh', room(pad(norm(cut(lg, 1.85, 4.6, .01, .4)), norm(speed(cut(wl, .28, 2.05, .01, .3), .8)) * .55), .9, .35)); save('laugh_low', room(speed(cut(lg, 1.85, 4.2, .01, .5), .62), 1.2, .5)); hm = raw(183565); save('hum', room(lp(speed(cut(hm, 5.0, 9.6, .3, .6), .8), 2400), 1.6, .7)); save('whisper', room(speed(raw(316797), .85), 1.2, .4)); wo = raw(271634); save('whisper2', room(speed(cut(wo, .6, 4.4, .05, .3), .9), 1.2, .4))
 
 # ---------------------------------------------------------------- the user's own voice as hers: behind the door, and at the window. A second layer under the clear one
