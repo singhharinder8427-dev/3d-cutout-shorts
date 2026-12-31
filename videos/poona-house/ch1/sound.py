@@ -83,5 +83,9 @@ T = f'{V}/take_original.wav'; got = SAY if os.path.exists(T) else {}; take = loa
 if got:
     vo = np.zeros(N)
     for k in got: a, b = TAKE[k]; x = hp(cut(take, a - .06, b + .14, .02, .1), 70); i = int((SAY[k] - .06) * SR); x = x[:N - i]; vo[i:i + len(x)] += x
+    if '--dry' not in sys.argv:      # warmer, closer, and in the same room as everything else: low body up, boxy middle down, evened out, a little room, longer on the hanging words
+        b = lambda x, lo, hi: sosfiltfilt(butter(2, (lo, hi), 'bp', fs=SR, output='sos'), x)
+        vo = vo + .55 * b(vo, 85, 190) - .28 * b(vo, 380, 750) + .22 * b(vo, 2600, 5200); e = np.sqrt(np.convolve(vo ** 2, np.ones(1440) / 1440, 'same')) + 1e-6; ref = np.percentile(e[e > e.max() * .1], 60); vo *= np.clip((ref / e) ** .38, .5, 1.7) * (e > e.max() * .004)
+        n = int(1.5 * SR); ir = lp(rng.standard_normal(n) * np.exp(-np.arange(n) / SR * 5.2), 3200); ir[:int(.018 * SR)] = 0; ir /= np.sqrt((ir ** 2).sum()); send = np.full(N, .10); [send.__setitem__(slice(int(a * SR), int(z * SR)), k) for a, z, k in ((15.3, 16.8, .16), (18.8, 19.9, .34), (26.3, 27.9, .16))]; vo = vo + fftconvolve(vo * send, ir)[:N]
     r = np.sqrt(np.convolve(vo ** 2, np.ones(4800) / 4800, 'same')); act = r > r.max() * .08; vo *= 10 ** (-15.5 / 20) / np.sqrt((vo[act] ** 2).mean()); g = np.convolve(act.astype(float), np.hanning(12000) / np.hanning(12000).sum(), 'same'); write(f'{V}/out/mix.wav', soft(S * 1.45 * (1 - .66 * np.clip(g, 0, 1)) + vo * 1.0)); np.save(f'{V}/out/vo.npy', vo)
 open(f'{V}/out/cues.txt', 'w').write('\n'.join(f'{t:6.2f}  {db:6.1f}  {n}' for t, n, db in sorted(LOG))); print(len(LOG), 'sounds')
