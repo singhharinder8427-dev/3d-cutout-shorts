@@ -9,9 +9,14 @@
    "2026-12-31 03:23 UTC",
    "waiting_voice",
    "script v2 passed the script gate, about 70 s"
+  ],
+  [
+   "2026-12-31 03:46 UTC",
+   "voice",
+   "take received, 86.9 s"
   ]
  ],
- "stage": "waiting_voice",
- "note": "script v2 passed the script gate, about 70 s",
- "time": "2026-12-31 03:23 UTC"
+ "stage": "voice",
+ "note": "take received, 86.9 s",
+ "time": "2026-12-31 03:46 UTC"
 }
