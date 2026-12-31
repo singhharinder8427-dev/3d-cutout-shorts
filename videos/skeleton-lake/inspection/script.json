@@ -1,15 +1,15 @@
 {
  "gate": "script",
- "round": 1,
- "passed": false,
- "time": "2026-12-31 03:21 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-31 03:22 UTC",
  "subject": "script.txt",
- "subject_sha": "b49329257645759f5382194b47a3cf83224b160585a74071ba76bb6a20f1b237",
+ "subject_sha": "2351120ebcc0a98e712e96c1ea6ed58db6aff63b89ea40803aa506b328278e7d",
  "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
  "items": {
   "S1": [
    "pass",
-   "Opened the Nature Communications paper, the Max Planck release, Wikipedia and National Geographic. Lines 1, 2, 6, 9, 10, 11 and 12 say no more than they do: several hundred people, over 5,000 m, king and angry goddess and hail as legend, one group about 800 CE, the other about 1800 with ancestry closest to Crete and Greece, reason unknown. Ages and ancestry rest on one study, which sources.md admits."
+   "Repaired lines 1, 6, 9, 10, 11 checked again against sources.md, with the Nature Communications paper reopened: it says the skeletons could not all have died in one event, groups of 7th-10th and 17th-20th century, the later one closest to Greek and Cretan people. Line 6 'सब मारे गए' stays under 'लोग कहते हैं', line 9 has 'शायद'."
   ],
   "S2": [
    "pass",
@@ -20,12 +20,12 @@
    "Every line has something to draw; the talk lines 9 to 12 get bones on the shore and two groups in the water in logic.md."
   ],
   "S4": [
-   "fail",
-   "Line 8 to 9 breaks: you spin round, nobody is there, and the next line is 'many people believed all died together in that same storm'. No storm and no deaths were mentioned: line 6 only has hail falling on a king, three lines earlier."
+   "pass",
+   "Line 6 now says the king came, hail fell and 'सब मारे गए'; line 9 goes from the empty shore back to the water and ties the bones to 'उसी राजा के लोगों'; line 10 'पर इनकी जाँच हुई' answers it. No unexplained storm or 'सब' is left."
   ],
   "S5": [
-   "fail",
-   "Compared with all Hindi scripts. The late reflection is new, but Last Boat already has the lone visitor who ends as one of the dead, with 'कुछ याद नहीं रहता' beside the end; here line 14 has 'कुछ याद नहीं आता'."
+   "pass",
+   "Read beside Last Boat: its 'कुछ याद नहीं रहता' and new narrator have no match here now. Line 14 asks for a reason, line 15 the visitor gets away and only the reflection stays. No other Hindi script has a reflection."
   ],
   "S6": [
    "pass",
@@ -60,8 +60,8 @@
    "Line 4, the reflection bends late: early, the only odd thing before the woman, easy to doubt, and paid off in line 15."
   ],
   "HI-S7": [
-   "fail",
-   "Bones in line 1 are wrong at once and the first scare is at about 10 s, but the viewer is not in the story until line 3, and script-check puts the twist, line 15, at 87%, just past 85%."
+   "pass",
+   "'तुम्हें' is in line 1 and 'तुम यहाँ अकेले खड़े हो' in line 2; bones at once, first scare in line 4 at about 12 s, twist line 15 at 84% by script-check."
   ],
   "HI-S8": [
    "pass",
@@ -69,7 +69,7 @@
   ],
   "HI-S9": [
    "pass",
-   "About 63 s at 5.4 syllables a second, so about 340 syllables, under 75 s and 385. Whole story, last line runs into line 1."
+   "The repair made it longer: script-check with --max 75 gives about 70 s, about 377 syllables, inside 75 s and 385. Whole story, line 17 still runs into line 1."
   ],
   "HI-S10": [
    "na",
@@ -78,28 +78,15 @@
  },
  "faults": [
   {
-   "id": "S4",
-   "at": 31,
-   "what": "Lines 8 to 9: the scare is dropped without a reaction and the narrator starts on 'सब उसी तूफ़ान में एक साथ मरे थे'. A stranger asks which storm and who 'सब' are: line 6 has only hail on a king, never a storm or a death, and the woman stands in between. Then lines 9 to 12 are four lines of report with no 'you' in them, just after the first big scare. Needed: the legend must say the people died in that storm, and line 9 must be tied to the bones and to what you just saw.",
-   "weight": "serious"
-  },
-  {
-   "id": "S5",
-   "at": 52,
-   "what": "The end is close to Last Boat: a lone visitor turns out to belong with the dead, and memory is gone. The picture (reflection stays behind) is different enough; the memory line 14 is what makes them sound alike.",
+   "at": 54,
+   "what": "Line 14: 'तुम यहाँ क्यों आए? जवाब तुम्हारे पास भी नहीं है' comes without a cause: a visitor came to see the lake, and logic.md row 2 says so. It works as an eerie question, but the picture or voice must carry the doubt.",
    "weight": "small"
   },
   {
-   "id": "HI-S7",
-   "at": 0,
-   "what": "The viewer enters only in line 3, so lines 1 and 2 sound like a documentary; the twist line is at 87%, slightly late.",
-   "weight": "small"
-  },
-  {
-   "at": 48,
-   "what": "Line 13: 'फिर पानी में देखते हो, किनारे पर तुम अकेले हो, पर परछाइयाँ सैकड़ों हैं' looks into the water, jumps to the shore and back. This is the main picture of the film and should be understood at first hearing.",
+   "at": 38,
+   "what": "Lines 10 to 12 are still three lines of findings without 'you'. They now follow from line 9, so it is no longer confusing, only the calmest stretch; the two groups rising in the water must hold the eye.",
    "weight": "small"
   }
  ],
- "summary": "The facts hold, the loop works and the late reflection is a good clue, but the middle loses the listener: line 9 refers to a storm and deaths nobody has mentioned, straight after the scare. Judged from the text only (seconds are estimates); there is no voice yet."
+ "summary": "All three sent-back checks are repaired: the legend now contains the deaths, line 9 links the scare to the bones, the memory line that echoed Last Boat is gone and the viewer is there from line 1. Judged from the text only; seconds are estimates, and at about 70 s there is little room left for pauses under 75 s."
 }

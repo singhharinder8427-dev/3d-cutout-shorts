@@ -7,3 +7,6 @@
 - The imagined visit opens with "सोचो", so nothing invented is told as a recorded event.
 - 17 short lines instead of 10-14: the total length is what is limited.
 - Reflections: The Cradle used mirrors for thoughts. Here the lake's own water shows people who are not on the shore.
+## Left open by the script gate (small; for the storyboard)
+- Line 14: the picture must carry the doubt (why did you come?).
+- Lines 10 to 12 have no "you": the two groups rising in the water must hold the eye.
