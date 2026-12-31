@@ -161,14 +161,14 @@ export function clearLens(world, len, { r = 2.5, step = 0.25 } = {}) {
  * sets `caption` (a function of chapter t, or false for none).
  * Returns the scene factory: async (canvas, { width, height, fps, blur, probe }) → { render(t), timing(), probeFrame() }.
  */
-export function film({ shots, words = [], caption, tech } = {}) {
+export function film({ shots, words = [], caption, tech, wide = false } = {}) {
   checkShots(shots);
   const capFn = typeof caption === 'function' ? caption : caption === false ? () => '' : captions(words);
   const duration = shots[shots.length - 1].to;
   return async function scene(canvas, opts = {}) {
     const { width = W, height = H, fps = FPS, blur = 'off', present = true } = opts;
     if (opts.look) setLook(opts.look);
-    if (width * H !== height * W) throw new Error(`expected a 9:16 canvas (got ${width}x${height})`);
+    if (wide ? width * 9 !== height * 16 : width * H !== height * W) throw new Error(`expected a 9:16 canvas (got ${width}x${height})`);
     if (fps !== FPS) throw new Error(`the kit renders at ${FPS} fps only (asked for ${fps})`);
     const gl = canvas.getContext('webgl2', { antialias: false, alpha: false, depth: true, stencil: false, powerPreference: 'high-performance', preserveDrawingBuffer: present });
     const debug = gl?.getExtension('WEBGL_debug_renderer_info');
@@ -177,7 +177,7 @@ export function film({ shots, words = [], caption, tech } = {}) {
     const built = new Map();               // shot index → World, oldest first
     const worldFor = (i) => {
       if (built.has(i)) { const w = built.get(i); built.delete(i); built.set(i, w); return w; }
-      const w = shots[i].build();
+      const w = shots[i].build(); if (wide && w?.camera) { w.camera.aspect = width / height; w.camera.updateProjectionMatrix(); }      // wide: true = a 16:9 film (frame.txt in its folder)
       if (!(w instanceof World)) throw new Error(`film(): shot ${i + 1} build() must return a World`);
       clearLens(w, shots[i].to - shots[i].from);
       built.set(i, w);

@@ -38,10 +38,10 @@ const HAIR = {
 export function drawHead(c, p, x, y, R, expr = 'calm', look = [0, 0]) {
   const e = { ...EXPR[expr] }, u = R / 100, h = p.hair && HAIR[p.hair](x, y, R), hc = p.hairCol || '#17110f';
   if (h?.back && !p.noBack) shape(c, h.back, hc, 7 * u);
-  for (const s of [-1, 1]) { shape(c, `M${x + s * R * .96} ${y - R * .1} q${s * R * .26} ${-R * .06} ${s * R * .2} ${R * .18} q${-s * R * .04} ${R * .2} ${-s * R * .22} ${R * .14}Z`, p.skin, 6 * u); if (p.earring) { c.beginPath(); c.arc(x + s * R * 1.08, y + R * .26, 6 * u, 0, TAU); c.fillStyle = p.earring; c.fill(); pen(c, 3 * u); } }
+  if (!p.noEars) for (const s of [-1, 1]) { shape(c, `M${x + s * R * .96} ${y - R * .1} q${s * R * .26} ${-R * .06} ${s * R * .2} ${R * .18} q${-s * R * .04} ${R * .2} ${-s * R * .22} ${R * .14}Z`, p.skin, 6 * u); if (p.earring) { c.beginPath(); c.arc(x + s * R * 1.08, y + R * .26, 6 * u, 0, TAU); c.fillStyle = p.earring; c.fill(); pen(c, 3 * u); } }
   const face = shape(c, `M${x} ${y - R * 1.02} C${x + R * .72} ${y - R * 1.04} ${x + R * 1.06} ${y - R * .5} ${x + R * 1.02} ${y + R * .06} C${x + R * .98} ${y + R * .6} ${x + R * .56} ${y + R * .98} ${x} ${y + R * .99} C${x - R * .56} ${y + R * .98} ${x - R * .98} ${y + R * .6} ${x - R * 1.02} ${y + R * .06} C${x - R * 1.06} ${y - R * .5} ${x - R * .72} ${y - R * 1.04} ${x} ${y - R * 1.02}Z`, p.skin, 7 * u);
-  inside(c, face, () => {
-    const g = c.createRadialGradient(x - R * .3, y - R * .3, R * .2, x - R * .1, y, R * 1.35); g.addColorStop(0, 'rgba(255,236,200,.22)'); g.addColorStop(.6, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(40,10,50,.42)'); c.fillStyle = g; c.fillRect(x - R * 1.2, y - R * 1.2, R * 2.4, R * 2.4);
+  if (!p.noShade || e.cold || e.cheek || p.blush || e.flush) inside(c, face, () => {
+    const g = c.createRadialGradient(x - R * .3, y - R * .3, R * .2, x - R * .1, y, R * 1.35); g.addColorStop(0, 'rgba(255,236,200,.22)'); g.addColorStop(.6, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(40,10,50,.42)'); c.fillStyle = g; if (!p.noShade) c.fillRect(x - R * 1.2, y - R * 1.2, R * 2.4, R * 2.4);
     if (e.cold) { const b = c.createLinearGradient(0, y - R, 0, y + R * .1); b.addColorStop(0, 'rgba(70,90,150,.6)'); b.addColorStop(1, 'rgba(70,90,150,0)'); c.fillStyle = b; c.fillRect(x - R * 1.1, y - R * 1.1, R * 2.2, R * 1.3); }
     for (const s of [-1, 1]) { if (e.cheek || p.blush || e.flush) { c.fillStyle = `rgba(214,60,50,${e.flush ? .42 : .24})`; c.beginPath(); c.ellipse(x + s * R * .56, y + R * .34, R * .22, R * .15, 0, 0, TAU); c.fill(); } }
     if (p.stubble) { c.fillStyle = 'rgba(30,20,30,.16)'; c.beginPath(); c.ellipse(x, y + R * .7, R * .72, R * .46, 0, 0, TAU); c.fill(); }
@@ -94,4 +94,11 @@ export function drawPerson(c, p, { expr = p.expr || 'calm', look = p.look || [0,
   for (const i of [0, 1]) if (A[i].back) sl(i);
   line(c, `M0 ${N + 14} V${hy + R * .8}`, 44 + 12); line(c, `M0 ${N + 14} V${hy + R * .8}`, 44, mix(p.skin, -.22)); FIT[p.fit](c, p, S, N, HY); if (p.after) p.after(c, S, N, HY, shape, line);
   drawHead(c, back ? { ...p, hair: 'long', noBack: 1 } : p, 0, hy, R, expr, look); for (const i of [0, 1]) if (!A[i].back) { if (A[i].prop) A[i].prop(c, A[i].p[2], shape, line); sl(i); } c.restore();
+}
+
+/** Someone sitting on a chair, seen from the front: feet at (0,0), the seat at y = -seat. tuck 0..1 pulls the feet back under the chair. */
+export function drawSeated(c, p, { seat = 285, tuck = 0, ...o } = {}) {
+  const HY = -p.H * (p.hip || .37);
+  for (const k of [-1, 1]) { const l = `M${k * 48} ${-seat - 22} L${k * 90} ${-seat + 26} L${k * (84 - 22 * tuck)} ${-34 - 40 * tuck}`; line(c, l, 84); line(c, l, 68, p.low); const x = k * (68 - 22 * tuck), y = -4 - 40 * tuck; shape(c, `M${x} ${y} q0 -30 ${k * 22} -30 q${k * 34} 4 ${k * 40} 24 q0 8 ${-k * 8} 8Z`, p.shoe || '#4a2a18', 6); }
+  c.save(); c.beginPath(); c.rect(-700, -1500, 1400, 1500 - seat - 34); c.clip(); c.translate(0, -seat - HY - 40); drawPerson(c, { ...p, flat: 1 }, o); c.restore();
 }

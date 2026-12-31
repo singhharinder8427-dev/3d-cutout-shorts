@@ -20,11 +20,13 @@ const KIT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const argv = process.argv.slice(2);
 const HALF = argv.includes('--half');      // --half draws at 540x960: about 3 times faster, for motion checks only
 const WIDE = argv.includes('--width') ? Math.round(parseInt(argv[argv.indexOf('--width') + 1]) / 18) * 18 : 0;      // --width 720 draws at 720x1280: a preview sharp enough to judge focus
-const W = WIDE || (HALF ? 540 : 1080), H = (W * 16) / 9, FPS = 30;
+let W = WIDE || (HALF ? 540 : 1080), H = (W * 16) / 9; const FPS = 30;
 const has = (k) => argv.includes(`--${k}`);
 const arg = (k, d) => { const i = argv.indexOf(`--${k}`); return i >= 0 && argv[i + 1] && !argv[i + 1].startsWith('--') ? argv[i + 1] : d; };
 const VIDEO = path.resolve(argv.find((a) => !a.startsWith('--') && fs.existsSync(path.join(path.resolve(a), 'scene.js'))) || '');
 if (!fs.existsSync(path.join(VIDEO, 'scene.js'))) { console.error('usage: node tools/render.mjs videos/<slug> --board | --stills 1,2 | --video | --serve   (the folder needs a scene.js)'); process.exit(1); }
+// long films (31 Dec 2026): a folder with frame.txt = 16:9 is drawn lying down, 1920x1080 (--half 960x540)
+const LAND = fs.existsSync(path.join(VIDEO, 'frame.txt')) && fs.readFileSync(path.join(VIDEO, 'frame.txt'), 'utf8').trim() === '16:9'; if (LAND) [W, H] = [H, W];
 const SLUG = path.basename(VIDEO), OUT = path.join(VIDEO, 'out');
 fs.mkdirSync(OUT, { recursive: true });
 
@@ -128,11 +130,11 @@ async function framesTo(times, dir, { blur, scale = 1, workers = 1 }) {
   return { files, ...r };
 }
 function sheet(files, out, cols = 6) {
-  const tile = 360, rows = Math.ceil(files.length / cols), ins = [], fc = [];
+  const tile = 360, AR = LAND ? 9 / 16 : 16 / 9, rows = Math.ceil(files.length / cols), ins = [], fc = [];
   files.forEach((f) => ins.push('-i', f));
-  files.forEach((_, i) => fc.push(`[${i}:v]scale=${tile}:${tile * 16 / 9}:flags=lanczos[s${i}]`));
+  files.forEach((_, i) => fc.push(`[${i}:v]scale=${tile}:${Math.round(tile * AR / 2) * 2}:flags=lanczos[s${i}]`));
   if (files.length === 1) { ff(['-i', files[0], '-vf', `scale=${tile}:-2:flags=lanczos`, '-frames:v', '1', '-q:v', '3', out]); return; }
-  const lay = files.map((_, i) => `${(i % cols) * tile}_${Math.floor(i / cols) * tile * 16 / 9}`).join('|');
+  const lay = files.map((_, i) => `${(i % cols) * tile}_${Math.floor(i / cols) * Math.round(tile * AR / 2) * 2}`).join('|');
   fc.push(`${files.map((_, i) => `[s${i}]`).join('')}xstack=inputs=${files.length}:layout=${lay}:fill=black[o]`);
   ff([...ins, '-filter_complex', fc.join(';'), '-map', '[o]', '-frames:v', '1', '-q:v', '3', out]);
 }

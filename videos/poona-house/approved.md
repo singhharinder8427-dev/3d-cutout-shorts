@@ -8,3 +8,5 @@
 - 31 Dec 2026, the user on long videos: "we don't need to aim like one camera following the whole story. We need cuts, fade effects, transitions, fade in, fade out ... We don't need to follow the same things that we follow in short channel." So in this film cuts, fades and transitions are allowed; Standing Order 4b holds for Shorts only. (Ask at the end whether this becomes a rule for every long film.)
 - Same message: characters first, then the video; and will a new style be unrelated to the Shorts? Answer proposed in `people/README.md`; sheet v1 sent, waiting for the verdict. The chapter 1 storyboard must be redone as cuts after that.
 - 31 Dec 2026: "Approve characters". This allows sleeves in this long film (Standing Order 15 otherwise). Storyboard v2 with cuts sent, waiting for the verdict; the 30-second test needs their yes.
+- 31 Dec 2026: "Approve, make the test": storyboard v2 approved, and a test render of about 30 s on the cloud (shots 7 to 13).
+- 31 Dec 2026: 30 s test rendered on the cloud and sent (`ch1/BUILD.md`). Waiting for the verdict.
