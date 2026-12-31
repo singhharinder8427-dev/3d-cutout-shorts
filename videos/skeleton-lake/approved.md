@@ -10,3 +10,7 @@
 ## Left open by the script gate (small; for the storyboard)
 - Line 14: the picture must carry the doubt (why did you come?).
 - Lines 10 to 12 have no "you": the two groups rising in the water must hold the eye.
+## Voice (31 Dec 2026)
+- The user's take (86.9 s as recorded) approves the script; every word is in it.
+- Trimmed to 72.1 s by shortening pauses only, no speed-up, cuts under 0.1 s put back, no line cut. Three breaths are kept because the story needs them: after "पीछे कोई नहीं" (0.5 s, the empty slope), before "और अब" (0.4 s, the lens comes down to the big picture), before "डरकर" (0.5 s, the heart stops, then the shriek).
+- 5.2 syllables a second.
