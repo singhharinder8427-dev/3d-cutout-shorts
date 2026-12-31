@@ -27,7 +27,7 @@ F('heart1', 14.3, -10.5, { fade_in: 0.8, fade_out: 0.02, duck: 0.62 });
 for (let t = 20.2; t < 22.5; t += 0.62) F('drum', t, -14, { duck: 0.45, pan: 0.2 }); for (let t = 20.35; t < 22.4; t += 0.93) F('bells', t, -19, { duck: 0.45, pan: -0.2 });
 F('thunder', EV.angry - 0.1, -7, { duck: 0.55 }); F('hail', EV.hail - 0.1, -12, { duck: 0.5 }); F('hit_low', W(76), -13, { dur: 2.6, fade_out: 1.4, duck: 0.6 }); F('exhale', 24.3, -15, { duck: 0.5 });
 // ================================================================ the woman behind you
-F('exhale', EV.woman - 0.75, -11, { duck: 0.45, pan: 0.35 }); F('stab', EV.woman + 0.05, -14, { duck: 0.6 }); F('riser', W(92) - 1.9, -14, { from: len('riser') - 1.9, fade_in: 0.8, fade_out: 0.02, duck: 0.62 }); F('gasp0', 28.83, -9, { duck: 0.45 }); F('hit', W(89) + 0.18, -11, { duck: 0.68 });
+F('exhale', EV.woman - 0.05, -12, { duck: 0.6, pan: 0.35 }); F('stab', EV.woman + 0.35, -17, { duck: 0.72 }); F('riser', W(92) - 1.9, -15, { from: len('riser') - 1.9, fade_in: 0.8, fade_out: 0.02, duck: 0.74 }); F('gasp0', 29.3, -14, { duck: 0.6 }); F('hit_low', 28.42, -14, { dur: 2, fade_out: 1, duck: 0.72 });
 F('hit', 29.72, -3, { duck: 0.66 }); F('snow0', 29.86, -8, { duck: 0.35 }); F('snow5', 30.08, -9, { duck: 0.35 }); F('cloth0', 29.8, -10, { duck: 0.35 }); F('gasp2', 30.55, -12, { duck: 0.5 }); F('flap', 30.4, -17, { dur: 1.1, duck: 0.45, pan: -0.4 }); for (const [t, g] of [[29.95, -14], [30.8, -12], [31.62, -8]]) F('bell', t, g, { duck: 0.4, pan: -0.4 });
 F('snow2', 31.98, -12, { duck: 0.4 }); F('snow3', 32.2, -13, { duck: 0.4 }); F('sigh', 32.85, -12, { duck: 0.5 });
 // ================================================================ the bones, the tests, two groups come clear

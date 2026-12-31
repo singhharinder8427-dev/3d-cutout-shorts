@@ -4,3 +4,7 @@
 - **Back of his head** (beats 3, 8, 15) is not measured as a face (`card.extra` only while his back is to the lens).
 - **The people in the water** are on a layer only the mirror sees. They are flagged so the trace does not count them as people on the shore; they fade in and out on purpose, never in one frame.
 - **The hand in the last beat** is painted into the ice (`water.js`, `palm`): a shadow that sharpens as it touches.
+## Repairs after picture round 1
+- **P4 board (serious):** the painted face stands 2 cm clear of the wood now; no brown wedges in the water.
+- **P9 hand (serious):** the sleeve runs on into the depth, softer and fainter, with no end; its red is the sweater's. The blurred hand now drifts in under the ice from 67.5, which also fills the two white seconds.
+- 47.2: the lens climbs to 10.6 m and sees the whole small round lake. 65.4: the ice closes from all sides to his face. Bag: snow gathers on top of it as well as round it. Bones no longer show through the crowd. Neighbours in the crowd differ. The procession turns the way it walks and lifts its feet. The breath puff at 54.9 is gone.
