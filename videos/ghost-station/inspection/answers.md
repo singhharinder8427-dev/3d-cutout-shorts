@@ -14,3 +14,13 @@
 2. The window face: clerk A, clerk B and the lens moved; at 60.3-62.3 her head is at x 0.16-0.19 (0.08-0.09 of the height), A at 0.50, B at 0.84, nothing overlaps, she is seen 2.4 s.
 Small: `route_check.mjs` now tests her at 60-62.3, the seller every 0.4 s from 65.6, and every one of her changes of place. The seller stays in the picture (lens waits until 65.9, he leaves 66.05). His bag has a row. Whiskers and faces of pointsman and clerk A changed. Her changes at 24.0, 25.4, 26.75, 28.1 all fall behind a closed wagon. Beat 13's text corrected. Clerk B walks in from outside the picture. Board: BEGUNKODOR as in the sources.
 The lens passes you at 1.5 s on purpose: you slide out on the right, still waving.
+# Notes on the one-go LOOKs (picture gate)
+- People who "flip": you turn round at 14.9 (the lens comes round behind you) and at 30.6 (you turn to us); she turns at 18.4 (that is the scare of line 5); the seller turns to his window at 65.1. Each is a turn of 0.2-1.6 s.
+- 32.10 she and her hands "appear": exactly behind your body, nothing to be seen (stills 32.07 / 32.10 / 32.23); she comes out from 32.4.
+- 36.60 / 36.80 the lantern's glow and glass "vanish": it hits the ground and breaks; oil burns on until 38.7.
+- 12.47, 30.43, 38.77 hands and lantern "jump": you lift the lamp, turn round, shut the door. 37.5-39.2, 51.8-52.1, 64.8-66.1 feet and cloth: running and walking steps.
+- 54.57 clerk A "jumps" and changes place while the passenger train covers the whole picture. 58.50 the sheet "vanishes": it has slid down and hangs over his arm.
+- 62.60 shutter: seen from 62.6 as the ticket window of 2009, open.
+- 62.5-63: the two clerks and the seller are together in the picture for half a second as the wall is newly painted: 1967 slides out on the left, 2009 comes in on the right. On purpose, one move.
+- The seller, you and she are not counted by the framing audit while seen from behind; `route_check.mjs` tests that they are whole in the picture.
+- `stuck.mjs` (every 0.4 s): nobody is cut by anything.
