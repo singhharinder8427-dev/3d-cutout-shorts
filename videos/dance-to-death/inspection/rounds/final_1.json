@@ -1,0 +1,141 @@
+{
+ "gate": "final",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-31 06:04 UTC",
+ "subject": "out/The_Dance_No_One_Could_Stop.mp4",
+ "subject_sha": "18365404a769e60849329f4f3123d730279d5efa67d759cac9e86ee783ee2c19",
+ "sources": "688355a3762bc48e5ecd74db8f80b099ca91be24ad54f946b48964b04b5e25df",
+ "items": {
+  "F1": [
+   "pass",
+   "film_check report is for this file: no FAIL. LOOKs opened: 0.73/71.7 tapping foot, 20.70/70.87 hands thrown up on the fright, 21.37-22.07, 24.57, 43.0, 57.47, 61.13 fast swings with sharp faces, 67.23 plain passage wall, 52.9 planned silence, 5.5-6.8 the walk up to her face, not a tremble."
+  ],
+  "F2": [
+   "pass",
+   "Rows of 10-30 frames a second at 0.6-3.0, 5.4-6.5, 17.2-19, 28.8-30.5, 56.4-57.1, 66.4-68.1, 70.6-72.9: no flicker, no colour jump, feet meet the stones. Full-size faces at 14.6, 20.95, 28.8, 35.0, 55.5, 63.4 are clean; 1518 is clean at 8-9 s. The halberds at 58.3 are under P10."
+  ],
+  "F3": [
+   "pass",
+   "Read against words.json: 6.33 'वो रो रही', 20.0 'पैर', 35.67 'और नचाओ', 49.67 'मर गए', 54.0 'सन्नाटा', 68.33 'ख़ाली है', 71.33 'अपने', 72.0 'थिरक रहा है': same words, on time, gone by 73.0."
+  ],
+  "F4": [
+   "pass",
+   "By numbers: the tap is on frame 0 (2.1 dB over the voice), feet in one step come up from 54.4, before the focus and the hit, and peak at -13 dB at 55.2-55.3 in the gap of the voice. Wind is its own recording and cue. The hero here is feet, nothing flies over the lens."
+  ],
+  "F5": [
+   "pass",
+   "Speech recognition line by line, film against bare take: all 17 lines come through. 'सुबह' and 'थिरक' are misheard in the take too. 54.0 'पैर नहीं' was misheard in one short cut of the mix, but right in the longer cuts and with a second model."
+  ],
+  "F6": [
+   "pass",
+   "Cues against frames: taps 0.4, 20.0, 71.2 with the sole down; coins 39.96 with the pour; pair of shoes 49.6; sticks on the stones 56.9; halberd clash 58.25 as the shafts cross. The clash and the drum stop sit on 'रोक' but both words are recognised. The hammer blows have no clear strike in the picture (small, see also)."
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, h264 yuv420p, 8.2 Mbit/s, 77 MB."
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title, options, description, pinned comment, what is true and what is added, sources, sound credits."
+  ],
+  "F9": [
+   "pass",
+   "73.2 s (under 75), Hindi, looped (73.17 against 0.00 match), heartbeat and recorded screams are in, big expressions 20.95, 55.5, 71.0. Deaths only as empty shoes."
+  ],
+  "HI-F1": [
+   "pass",
+   "sfx_sources.md lists every clip as CC0 with its id and page pattern. The score runs at -15 to -21 dB all through except the planned stop 52-54 s; heart every 0.8, 0.6, then 0.4 s; gasps and breaths; hits at 6.3, 20.6, 33, 55.1, 71.2. 338 cues, over the usual 90-125, because every footstep, heart and drum beat is a cue."
+  ],
+  "HI-F2": [
+   "pass",
+   "Bed falls to -45/-50 dB at 53.6-54.4, then -13 dB at 55.2-55.3; the normal bed is about -23."
+  ],
+  "HI-F3": [
+   "pass",
+   "Audio report: 10.1 dB while speaking; my own subtraction gives 9.7 over the whole film, pauses included. The doctor's line at 34.8 is recognised."
+  ],
+  "HI-F5": [
+   "pass",
+   "Measured each second: the bed is 2 to 14 dB under the voice, 15.7 for one second at 52 (the drum has just stopped, planned). First scare 20.6 has 8.6 dB."
+  ],
+  "HI-F4": [
+   "pass",
+   "One Hindi line, 'Why could nobody stop?', the headphones line, hashtags: the user's shape."
+  ],
+  "P2": [
+   "pass",
+   "film_check 0.59 px a frame (max 1.3). Rows 0.6-1.4 (the pull back), 5.4-6.5, 58.2-60, 66.4-68.1 go one way without a bob or jolt."
+  ],
+  "P3": [
+   "pass",
+   "Faces sharp at 21.7, 24.6, 43.0, 57.5 during the swings. The focus change at 54.0-54.3 is the planned one, from you to the dancers. The soft frame at 67.2 is wall only."
+  ],
+  "P4": [
+   "pass",
+   "All 16 joins opened, 3.43 to 67.87: nothing differs. Red shoe 60.2 goes from hand to foot in place. The repaired empty shoes are not in the last frames or in frame 0."
+  ],
+  "P9": [
+   "fail",
+   "58.13-58.75: both guards' round hands hang in the air beside the shafts they should hold, about a hand's width or more off. Elsewhere good: 14.6, 23.5, 40.2, 49.0, 56.5."
+  ],
+  "P10": [
+   "fail",
+   "58.13-58.75: on 'रोक' the two halberds tip across each other and stay crossed with no hand on them. Up to 58.1 the hands are on the shafts, then the shafts leave the hands. Everything else is held: coins 40.0, shoes 49.6, sticks 56.5, red shoe 60.0."
+  ],
+  "P13": [
+   "fail",
+   "58.2-58.75: the loose shafts run across both guards' faces (eye and mouth of the left one, cheek of the right one). Other close faces are whole and felt: 6.7 weeping, 14.6 begging, 20.95 terror, 40.2 joy, 55.5 dread, 65.0 relief."
+  ],
+  "P16": [
+   "pass",
+   "Closest: hand and skirt at the edge 29.3-29.5, doctor at the right edge 36.5-36.8, gate post 59.1-59.3, passage wall 67.0-67.3. None is entered."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P10",
+   "at": 58.3,
+   "what": "The halberds cross by themselves on 'रोक': from 58.13 until they leave the picture at about 58.75 no guard's hand touches a shaft; all four hands hang in the air between the two men. It is the action of the shot, in front, in the middle, on the key word.",
+   "weight": "serious"
+  },
+  {
+   "id": "P9",
+   "at": 58.3,
+   "what": "Same cause: the guards' hands do not hold what they carry. Put the hands on the tilted shafts (or tip the shafts about the hands, not about the foot of the pole).",
+   "weight": "serious"
+  },
+  {
+   "id": "P13",
+   "at": 58.4,
+   "what": "The tilted shafts lie across both guards' faces; tip them so that they cross in front of the chests or between the men.",
+   "weight": "small"
+  },
+  {
+   "at": 5.67,
+   "what": "Her laugh turns to crying in one frame when she already faces us (5.63 laughing, 5.70 weeping), after the whirl instead of behind her back. Reads as a sudden reveal, but the turn could hide it.",
+   "weight": "small"
+  },
+  {
+   "at": 37.2,
+   "what": "The carpenter's hammer blows are heard, but no clear strike is seen: hammer and arm are hidden behind him and the piper.",
+   "weight": "small"
+  },
+  {
+   "at": 49.0,
+   "what": "The man in the blue cap behind the widow has a round hand on or beside his eye from 48.6 to 50.3.",
+   "weight": "small"
+  },
+  {
+   "at": 67.2,
+   "what": "About 0.3 s of bare grey passage wall, known and kept by the maker.",
+   "weight": "small"
+  },
+  {
+   "at": 67.63,
+   "what": "A row of tiny orange dots along the foot of the house wall opposite the passage, light showing through the join.",
+   "weight": "small"
+  }
+ ],
+ "summary": "One serious fault: on 'रोक' (58.13-58.75) the guards' halberds cross with nobody's hand on them; the rest of the picture, the loop, captions and file hold up. Sound was judged only by levels, cue times and speech recognition, which all pass; I cannot hear it."
+}

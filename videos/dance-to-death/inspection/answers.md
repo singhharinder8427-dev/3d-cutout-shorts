@@ -31,3 +31,9 @@
 - P7: the fast walk up to her crying face, not a tremble. P8: the 0.3 s of plain passage wall. S4: the planned silence (approved.md).
 - Changed after picture round 2, small repairs only: those listed under "Picture, round 2"; the lens turns back towards her at 2.85 instead of 3.4 s (the fourth second hardly moved); the empty shoes are hidden again after 61 s (they were seen as dots in the far square at the end and vanished on frame 0).
 - Sound: the taps got a harder knock, so a phone plays them; the feet bow deeper under line 14. Speech recognition hears every line in the mix; "सुबह" and "थिरक" are misheard in the clean take too.
+## Final, round 1
+- Halberds: each shaft tipped about its foot, so it left the hands. It now tips about the guard's own lower hand: both hands stay on it, the two cross between the men above the hands, and no shaft lies across a face.
+- 5.67: her face changes to crying while her back is turned in the whirl; she comes round crying.
+- 67.63: the orange dots were the edge of the plinth's texture at the ground; the plinth now goes below it.
+- Left as they are: the small hammer strikes at 37.2, one man in the crowd with a hand beside his eye, 0.3 s of passage wall.
+- The whole film was rendered again, so every part has the same walls.

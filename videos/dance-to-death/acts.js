@@ -79,7 +79,7 @@ function onlooker(n, T, t0) { const p = PL[n]; if (T < t0) return { show: T > 32
 // ================================================================ faces: [from, expression, marks]
 const F0 = {}, CR = 'CRY', f1 = { fear: 1 }, f2 = { fear: 2 }, tr = { tears: 2 };
 export const FACE = {
-  troffea: [[0, 'joy', F0], [5.72, CR, F0], [7.6, 'sobbing', F0], [9.2, CR, F0], [13.6, 'begM', tr], [14.6, 'sobbing', F0], [15.5, CR, F0], [16.7, 'worn', tr], [18.35, 'asleep', F0], [EV.wake + 0.02, 'dread', f2], [21.05, 'shriek', f2], [22.3, 'sobbing', f1], [27.5, 'shriek', f1], [28.9, 'sobbing', f1], [58, 'relief', { tears: 1 }], [65.7, 'tearsmile', { tears: 2 }]],
+  troffea: [[0, 'joy', F0], [5.5, CR, F0], [7.6, 'sobbing', F0], [9.2, CR, F0], [13.6, 'begM', tr], [14.6, 'sobbing', F0], [15.5, CR, F0], [16.7, 'worn', tr], [18.35, 'asleep', F0], [EV.wake + 0.02, 'dread', f2], [21.05, 'shriek', f2], [22.3, 'sobbing', f1], [27.5, 'shriek', f1], [28.9, 'sobbing', f1], [58, 'relief', { tears: 1 }], [65.7, 'tearsmile', { tears: 2 }]],
   you: [[0, 'amused', F0], [3.6, 'merry', F0], [6.35, 'puzzled', F0], [7.0, 'breathless', f1], [32.6, 'uneasy', F0], [38.4, 'amused', F0], [40.0, 'joy', F0], [40.95, 'happy', F0], [42.7, 'uneasy', F0], [44, 'uneasy', F0], [50, 'dread', { sweat: 2 }], [51.35, 'breathless', { ...f1, sweat: 2 }], [51.95, 'relief', { sweat: 2 }], [52.45, 'hope', { sweat: 1 }], [54.75, 'glance', { fear: 1, sweat: 1 }], [55.55, 'dread', f2], [EV.one + 0.12, 'shriek', f2], [66, 'worn', F0], [69.55, 'puzzled', F0], [70.0, 'uneasy', F0], [70.45, 'dread', f1], [70.85, 'horror', f2]],
   husband: [[0, 'lost', F0], [14.35, 'BEG', { tears: 1 }], [15.4, 'sobbing', F0], [17.1, 'worn', tr], [18.7, 'asleep', { tears: 1 }], [20.95, 'horror', f2], [22.3, 'sobbing', F0], [58, 'tearsmile', { tears: 1 }]],
   clerk: [[0, 'puzzled', F0], [11.7, 'lost', F0], [12.2, 'surprised', F0]],
@@ -128,7 +128,7 @@ export const HANDS = {
   boy: pair2([[0, 0.1, (i) => ({ f: () => V(PL.bakerYard[0] - 0.17, 0.52 + 0.06 * i, PL.bakerYard[1] + (i ? 0.02 : 0.1)) }), 0.8]]),
 };
 /** the halberds: foot of the pole, upright, then tipped across each other on "rok" */
-export const poleAt = (T, i) => { const u = sm(EV.ban - 0.22, EV.ban + 0.02, T), g = i ? PL.guard2 : PL.guard1, o = i ? PL.guard1 : PL.guard2, d = [(o[0] - g[0]), (o[1] - g[1])], l = Math.hypot(...d), q = [d[0] / l, d[1] / l], a = 0.62 * u; const base = V(g[0] + q[0] * 0.22 + 0.06 * (i ? -1 : 1) - 0.12, 0, g[1] + q[1] * 0.22 + 0.2); return { base, dir: V(q[0] * Math.sin(a), Math.cos(a), q[1] * Math.sin(a)) }; };
+export const poleAt = (T, i) => { const u = sm(EV.ban - 0.22, EV.ban + 0.02, T), g = i ? PL.guard2 : PL.guard1, o = i ? PL.guard1 : PL.guard2, d = [(o[0] - g[0]), (o[1] - g[1])], l = Math.hypot(...d), q = [d[0] / l, d[1] / l], a = 0.42 * u; const foot = V(g[0] + q[0] * 0.22 + (i ? -0.27 : -0.06), 0, g[1] + q[1] * 0.22 + (i ? 0.24 : 0.2)), dir = V(q[0] * Math.sin(a), Math.cos(a), q[1] * Math.sin(a)); return { base: foot.add(V(0, 0.64, 0)).addScaledVector(dir, -0.64), dir }; };      // it tips about the lower hand, 0.64 m up the shaft, so both hands stay on it
 const polePt = (T, c, i, h) => { const p = poleAt(T, i); return p.base.clone().addScaledVector(p.dir, h + 0.12); };
 /** the drum's skin and the two sticks: left on even beats, right on odd ones */
 export const drumPose = (T, c) => ({ p: c.local(-0.02, 0.62, 0.21), rx: 0.42 });
