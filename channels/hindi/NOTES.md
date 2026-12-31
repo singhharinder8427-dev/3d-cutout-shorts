@@ -117,3 +117,12 @@ Only for Hindi videos. Never apply these to an English one. Moved here from `DIR
 - **Closed as it is:** change nothing in this film.
 - **Ask later:** YouTube Studio numbers and the retention graph.
 - **Added by the user after closing it, 31 Dec 2026:** "I saw in the very first frame when the fake mother called the son his name to let me in. So then I see when he lifted the blanket, the children inside, it was like he's stuck inside that blanket. And I have noticed the similar things in past video as well, but I didn't told you. So now I told you that it shouldn't look like this. It shouldn't look this unnatural. Okay. And moreover his legs was also not missing, but I see you cover it, they were not standing, they were just sitting on the ground, right? But we need to take care of this from the next video on." Now rule H8. The film itself stays as it is.
+
+## The Dance No One Could Stop finished (user, 31 Dec 2026)
+- **The user's words:** "Good. I like the video, overall concept of the video. The visuals, I like it, but I felt the video to be more like static rather than moving. The night and day, there is no gap between them. The people, they were standing at day, at night the same place the people are standing there. You know what I mean to say. And one more thing, the when they're dancing, they felt like 2D stickers. When they move a turn around, then it feels like the torso and the lower body is separate. So and we should have also make more scenes inside it to make the scene more alive. We should take more locations in, if you know what I mean. Just save this point. We will not re-render this video. This video is closed. Just fed the instructions somewhere, so next time we don't repeat the same mistake."
+- **Liked:** the video, its overall concept, the visuals.
+- **Not liked, and now rules:** static rather than moving (H9); no gap between day and night, the same people on the same spots (H10); dancers like 2D stickers, chest and lower body separate in a turn (H11); too few scenes and locations (H12).
+- **Not said:** nothing about the sound, the voice, the story's facts or the loop, so do not read approval or a fault into it.
+- **Closed as it is:** change nothing in this film, no new render.
+- **Learned:** all four gates passed. The checks measure the camera and single pictures; none asks whether people move through the scene, where they are after the hour changes, or whether a turning body holds together.
+- **Ask later:** YouTube Studio numbers and the retention graph.

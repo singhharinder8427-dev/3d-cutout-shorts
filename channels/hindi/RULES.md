@@ -93,3 +93,43 @@ How to do it (our working advice, not the user's words):
 - Hands stay outside, on top of the cloth. To lift it, the fingers hold its EDGE, and the edge goes where the hand goes; when it is thrown off, the legs are seen under it.
 - Simplest way out: he sits on the mat with crossed legs in full view and the blanket round his shoulders or beside him.
 - Test: look at every half second of cloth and person together, large, from the film's own camera, first and last second included.
+
+### H9. The film moves: people go somewhere, not only the camera (user, 31 Dec 2026, The Dance No One Could Stop)
+"I felt the video to be more like static rather than moving." and "make the scene more alive." (the whole message: `NOTES.md`, same date)
+**From the next film on:** in every scene people walk, arrive, leave, work or react, and the world round them lives. A camera that glides past people who stay on one spot still feels static.
+What went wrong: the camera moved all the time and passed every check, but almost everyone danced or stood on one spot, and the onlookers were rows of people looking on. The checks measure the camera, not the life in the picture.
+How to do it (our working advice, not the user's words):
+- Storyboard: for every scene write who changes PLACE in it and what changes between its first and last picture. "They dance", "they watch" is not enough.
+- At least one person crosses, enters or leaves in each scene; the background has its own small business (a cart, a shutter closing, a child running, smoke, an animal).
+- Test: look at a scene's first and last picture side by side. If only the lens has moved, it is static.
+
+### H10. Day and night have a gap, and people are somewhere else after it (user, 31 Dec 2026, The Dance No One Could Stop)
+"The night and day, there is no gap between them. The people, they were standing at day, at night the same place the people are standing there."
+**From the next film on:** when time passes, we feel that it passed, and nobody is found on the same spot in the same pose.
+What went wrong: evening, night and morning went by in about three seconds of one shot (17 to 20 s), the night itself lasting under two, and later the square went from noon to night while the same people stayed where they were.
+How to do it (our working advice):
+- Give the change its own short moment, on the words that tell it: an empty street at night, a lamp lit and burnt down, the sky, a bell, shadows running, shutters closing and opening.
+- After it the place is different: other people or fewer, new positions and poses, tired faces, changed clothes, things moved, litter, wet ground.
+- In the storyboard, write the hour beside each scene and, for each person who is in two different hours, where they stand in each.
+- Rule 4b still holds: the one camera can pass through a dark doorway, over a roof or across the sky while the hour changes.
+
+### H11. A body that turns or dances is one solid body, never a sticker (user, 31 Dec 2026, The Dance No One Could Stop)
+"when they're dancing, they felt like 2D stickers. When they move a turn around, then it feels like the torso and the lower body is separate."
+**From the next film on:** whoever turns, whirls or dances has real depth, and head, chest, hips and legs turn together as one body.
+What went wrong: the head and chest were a flat card, the skirt and legs were solid. In a whirl the card went thin and flipped to a drawn back, while the skirt stayed round and full. Making the thin moment shorter did not cure it. **This broke Standing Order 20, which already names spinning,** and the Inspector let it pass as a small fault. It is a serious one.
+How to do it (our working advice):
+- A film whose story IS movement (a dance, a fight, a fall) needs solid people for those shots: a rounded head and chest with the same face, hair and clothes (Standing Order 20; start from `people3d.js`).
+- Shoulders and hips are joined at the waist and lean and turn together; the skirt's top ring is fixed to the waist and follows it.
+- In a dance the chest bends, twists and leads, not only arms and feet.
+- If a person cannot be made solid, they do not turn: they are seen from the front, or the turn happens out of the picture.
+- Test before the plan is built: a two second moving clip of one full turn of one person, looked at frame by frame. No clip, no whirl in the storyboard.
+
+### H12. More scenes, more locations (user, 31 Dec 2026, The Dance No One Could Stop)
+"we should have also make more scenes inside it to make the scene more alive. We should take more locations in."
+**From the next film on:** the story goes to more places, and each place gives a scene of its own.
+What went wrong: 73 seconds had a lane, a square, a gate and a chapel yard, and about 65 of them were in the lane (42) and the square (23).
+How to do it (our working advice, the numbers are ours):
+- Plan about 7 to 10 different places or clearly different corners in 60 to 75 s, none for longer than about 10 s at a stretch. Go indoors as well as outdoors, near as well as far.
+- For the dance that would have been: her kitchen where it starts, a roof seen from above, the council room, the doctor's study, the bakery, a bridge, the road to the shrine.
+- A place we come back to looks different the second time (H10).
+- Rule 4b still holds: one camera travels through all of them. Places made for a few seconds need less detail than the main one.

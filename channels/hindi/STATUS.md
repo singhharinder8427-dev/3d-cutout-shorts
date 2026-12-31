@@ -6,10 +6,14 @@ Only Hindi videos. Update after every Hindi Short. Moved here from `START_HERE.m
 Each belongs to the chat that is making it. Do not open its folder, use its notes or report on it, unless the user started this chat for that video. Its progress is in its own folder, not here.
 - None right now.
 
-## The last Short
+## The last Shorts
 **"Come Tomorrow"** (`videos/come-tomorrow/` on branch `inspector/hindi-3/come-tomorrow`, 31 Dec 2026, Hindi horror, Small Tales, 71.1 s, 19 beats, looped; batch hindi-3): the Naale Ba legend in 1990s Bengaluru, a boy, his mother asleep beside him, and her voice at the door.
 **Verdict: "It was really good, although it could be better".** FINISHED, closed as it is: change nothing. What to do better in the next Hindi horror film is **rule H7** (`RULES.md`): more dramatic sound, a lightning scene at the window, an Indian chudail with red lipstick; and **rule H8**: a person under a blanket must look natural, never stuck in it.
 Sound: 65 recordings, all CC0. The place, the people, the knocking voice of mother and the writing on the door are not to be used again (Standing Order 25). The other films of batch hindi-3 have their own chats.
+
+**"The Dance No One Could Stop"** (`videos/dance-to-death/` on branch `inspector/hindi-3/dance-to-death`, 31 Dec 2026, Hindi, a real case, Small Tales, 73.2 s, 17 beats, looped; batch hindi-3): the dancing plague of Strasbourg, 1518; you are the hired drummer.
+**Verdict: "I like the video, overall concept of the video. The visuals, I like it".** FINISHED, closed: change nothing, no new render. What to do better from the next film on: **rules H9 to H12** (`RULES.md`): people who go somewhere, a real gap between day and night, solid bodies in every turn and dance, more scenes and locations.
+Sound: CC0 recordings only. The town and its people are not to be used again (Standing Order 25).
 
 ## Before it: batch hindi-1, five horror films made side by side by the Inspector Engine
 All Hindi, 27 Dec 2026, one whole story each, recorded CC0 sound, voices by the user. All four gates passed. Code saved on `main` at the user's request (27 Dec 2026). **No verdict from the user on the films yet: ask.** Film files are only in each film's chat, never on GitHub. Lessons: `inspector/batches/hindi-1/result.md`.
