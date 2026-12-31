@@ -1,0 +1,153 @@
+{
+ "gate": "plan",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-31 03:57 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "f0f7e886f4cd03cf041e9e323daf10ff1f0742b0a35f7d2778d2422b633e5440",
+ "sources": "ab938690bf88683b589d81f9383f5f415f296d82e6f27e46c0c6b70607bf285b",
+ "items": {
+  "T1": [
+   "pass",
+   "Compared the machine transcript of the take (out/heard_*.json) with script.txt word by word: 250 script words, only spelling differences (तूटा, गड़े, 1922, 100). The last line 'और' is there at 68.34-68.66 s."
+  ],
+  "T2": [
+   "pass",
+   "Captions equal the script and the take says the same words; no real wording difference found. The recogniser wrote one extra 'हैं' and one extra 'आज', which look like its own doubles."
+  ],
+  "T3": [
+   "pass",
+   "tighten.py only cuts pauses and adds level; there is no tempo change in it. 81.8 s to 68.7 s comes from cuts."
+  ],
+  "T4": [
+   "pass",
+   "tighten.py skips every cut under 0.1 s and keeps breaths at eight named places; the transcript still finds the words on both sides. Clipped consonants cannot be heard by me."
+  ],
+  "T5": [
+   "pass",
+   "58.7 to 68.7 s has about the same number of words per second as the film's average, and the last words 'खोलते हो, और' run 67.64-68.66, not squeezed."
+  ],
+  "B1": [
+   "pass",
+   "Followed every arrow in the route line: door, court, machine door, inner door, stair hole, hay hatch, front door, all are openings; route_check reports no wall, ceiling or hatch crossing. Hours change while the lens is in an opening or a dark stretch, no cuts."
+  ],
+  "B2": [
+   "fail",
+   "Seconds 0.6 to 3.1 have nobody in the picture. The lens overtakes you: by my numbers from route.js your head leaves the left edge at about 0.6 s, is behind the lens at 1.6-2.2 and comes back only at about 3.2 s. The stop with arms out (1.3), the kneel (1.75-2.3) and the look to the forest all happen off screen."
+  ],
+  "B3": [
+   "pass",
+   "Each of the 16 beats has an action, a result and a word with its time (padlock 8.93, knocks 14.87/15.45/15.98, nail 27.57, light out 36.8, hollow 42.87). The off-screen part of beat 1 is counted under B2, the blocked view of beat 13 under HI-B6."
+  ],
+  "B4": [
+   "pass",
+   "Beats table and 'Fear, step by step': postman puzzled then shrugging, neighbours worried, uneasy, grieving with cap and hands, policemen frown to horror to defeat. Sleepers breathe. No one only stands."
+  ],
+  "B5": [
+   "pass",
+   "Bavarian farm of 1922 and farm people; compared with the used list in hindi.md and the cast lists of House Is Full, The Cradle, Don't Come Home, Last Boat, No One Cries and Grandmother's Plate: no shared place, face or clothes."
+  ],
+  "B6": [
+   "pass",
+   "'One world' furnishes the court (hay cart, dung sledge, pump in straw, kennel, wood stacks), the rooms (painted wardrobe, tiled stove, corner table, clock), machine room and loft."
+  ],
+  "B7": [
+   "pass",
+   "'Every effect finished' ends each one: padlock knocks twice and hangs, dust lies on the quilt, snow lies on the shoes and is still there at 38 s, hay becomes a ridge, flakes melt on the boards."
+  ],
+  "B8": [
+   "pass",
+   "Hero sounds are named; knocks sit in voice gaps of 0.25-0.33 s, the hit in the gap 55.12-55.38 after 'था', confirmed by silencedetect on vo.wav."
+  ],
+  "B9": [
+   "pass",
+   "Ran the route: 3 changes of height in 69 s (two climbs, two descents), 1.10 m on the ground, about 3.5 m in the loft; fits the height plan."
+  ],
+  "B10": [
+   "fail",
+   "The test exists and speed (4.6 m/s) and turn (225 deg/s, limit 345) are fine, but it does not end clean: it prints 2 problems, one of them the watcher's head over the right edge from 53.8 to 54.2, while the storyboard says every named face is whole. It has no row for you from 0 to 3.4 s and does not test whether the roof hides you in beat 13."
+  ],
+  "B12": [
+   "pass",
+   "Props table has a hand and an exit for every thing touched, padlock to last door. The lantern is taken and lit out of the picture, but with a reason and a sound."
+  ],
+  "B11": [
+   "pass",
+   "Checked the word times: prints on 'निशान', forest on 'जंगल', padlock on 'ताला', paper on 'पड़ा', nail on 'चाबी', yard on 'आँगन', empty sheet on 'क़ातिल', door on 'खोलते'. The last ten seconds match too."
+  ],
+  "HI-T1": [
+   "pass",
+   "About 386-391 syllables in 68.7 s, 5.6 to 5.7 a second, the knock pauses included: fast, a little over the 5.2-5.5 band. No stretch was used."
+  ],
+  "HI-T2": [
+   "fail",
+   "silencedetect: pauses 0.25-0.33 s round the knocks, 0.19 s at 37.8, 0.41 s at 50.0 before 'यानी', 0.21 s at 55.4. All are wanted by the story and named in the storyboard, but approved.md does not list them, as the rule asks."
+  ],
+  "HI-B1": [
+   "pass",
+   "Ladder: slits going dark overhead (15), hollow in the hay (43), glove (52.9), back of the head (53.6), two points of light (55.14). The viewer sees him, the farmer never does."
+  ],
+  "HI-B2": [
+   "pass",
+   "The kneel at the last print: plain curiosity in beat 1, the same kneel is terrible in beat 13 when seen from above. It depends on both kneels being visible, see B2 and HI-B6."
+  ],
+  "HI-B3": [
+   "pass",
+   "Your own missing footprints are explained in the picture by the swept court; no mark at all on the earlier days; hay heaps shown in beat 5 explain why he found no one."
+  ],
+  "HI-B4": [
+   "pass",
+   "Read as Bavaria 1922: tiled stove, painted bridal wardrobe, loden coats, clogs, chaff cutter, lime-washed foot and dark timber; no electric light."
+  ],
+  "HI-B6": [
+   "fail",
+   "The connection is named in one plain sentence with a before and an after, but the held picture does not work on this route. Sight line from the lens at 53.75-55.2 (y 3.64-3.68, z -4.66 to -4.84) to your head by the last print meets the roof at y 2.34-2.39, z about -2.45, and to the last print at y 1.7-1.8. The gap is centred at y 3.3, about 0.35-0.4 m each way, so its lower edge is near y 3.0. You and the last prints are hidden behind roof and wall; only far snow and forest show. The watcher's head sits at x 0.77-0.88 of the picture, right of the gap's edge at about 0.63-0.70, so mostly black on the black loft, not 'black against the snow'. The head is whole only from about 54.3 and turns at 55.0: held 0.7 s, not 2.7 s."
+  ],
+  "HI-B7": [
+   "pass",
+   "Cast table gives face, hair, build, clothes and feet for everyone with a 'not like' column; the people differ from every earlier Hindi cast list I opened. Clothes true to a Bavarian farm of 1922."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-B6",
+   "at": 53.6,
+   "what": "The key picture cannot be seen as planned: after the lens draws back 1.2 m, the roof below the gap hides you and the last prints, and the watcher's head lies beside the gap against the dark loft instead of against the snow. All three together are never in view. Kneeling man, one-way line and black head must all lie inside the opening, tested by a sight line through the gap, and be held clearly longer than the present 0.7 s.",
+   "weight": "serious"
+  },
+  {
+   "id": "B2",
+   "at": 0.6,
+   "what": "The opening action happens behind the lens. You leave the picture at about 0.6 s and return at about 3.2 s; stop, arms out and kneel (1.3-2.3) are never seen. For two and a half seconds of the hook there are only prints and a moving camera.",
+   "weight": "serious"
+  },
+  {
+   "id": "B10",
+   "at": 53.8,
+   "what": "route_check.mjs prints 2 problems (watcher's head off the right edge 53.8-54.2; machine at 10.6) although the storyboard reports a clean result. It lacks rows for you in 0-3.4 s and any test of what the roof hides.",
+   "weight": "small"
+  },
+  {
+   "id": "HI-T2",
+   "at": 50.0,
+   "what": "The kept pauses (knocks, 37.8, 50.0, 55.4) are not listed in approved.md.",
+   "weight": "small"
+  },
+  {
+   "at": 46.3,
+   "what": "Policeman 1 is at the hollow (1.55, -5.12) until 45 s and has his hand on the tile at the gap about 2 m away at 46.7. No walk is written, so he may pop or slide there.",
+   "weight": "small"
+  },
+  {
+   "at": 59.4,
+   "what": "Your arm points to 'these very prints', but the nearest prints are outside the left edge; only the line from about 3 m out shows, small, at the left. The word 'इन्हीं' needs them clearer.",
+   "weight": "small"
+  },
+  {
+   "at": 12.0,
+   "what": "Five people are shown asleep, then six pairs of shoes stand in the row. The sixth, the maid, is only in logic.md; a careful viewer may count.",
+   "weight": "small"
+  }
+ ],
+ "summary": "A rich, careful plan whose voice, props and facts hold up, but the two most important pictures fail on the camera route: the opening action is behind the lens from 0.6 to 3.2 s, and in the held picture the roof hides the kneeling man while the watcher is black on black. Judged from the storyboard, route numbers and speech recognition; nothing was heard."
+}
