@@ -24,9 +24,14 @@
    "2026-12-31 04:12 UTC",
    "build",
    "all beats built, camera check passes, one-go check running"
+  ],
+  [
+   "2026-12-31 04:58 UTC",
+   "render",
+   "picture gate passed in round 3, two small faults repaired after it; full-size render running"
   ]
  ],
- "stage": "build",
- "note": "all beats built, camera check passes, one-go check running",
- "time": "2026-12-31 04:12 UTC"
+ "stage": "render",
+ "note": "picture gate passed in round 3, two small faults repaired after it; full-size render running",
+ "time": "2026-12-31 04:58 UTC"
 }

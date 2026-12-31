@@ -46,3 +46,6 @@ Small
 - The tree is built whole and then made small: no loose leaves. Sapling the same.
 - Window sill: deeper than the wall, no stripes (39.1, 42.6). Far platform edge: the field ends behind it, no dotted line.
 - 62.4-62.8 two times side by side: stays, short, on purpose.
+# After picture round 3 (passed): two of its small faults repaired before the render
+- 48.2 white line at the far platform: the dark beam under the bricks now reaches back under the field.
+- 61.97 shadows: the seller, the girl and the bicycle slide up to their places outside the picture (61.2-62.3), so their shadows come in smoothly.

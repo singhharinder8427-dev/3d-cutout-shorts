@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 2,
- "passed": false,
- "time": "2026-12-31 04:50 UTC",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-31 04:56 UTC",
  "subject": "scene.js",
- "subject_sha": "dab5ab7f368e6115671b21f90e5b889a9849d29ea7401582404bab978db7d7bf",
- "sources": "c23155b9cb4bb9c0671c7222e44df913505988c7d1fef521f565b8255220c1b7",
+ "subject_sha": "5360bd4e53e7888ee8ab52ffa5739282a58ee8146054e535b6cf8b9dd2b26b1d",
+ "sources": "1fbd33d5dff3b1997241513271976aa5b59c4f9ea0db1e2da544059fecf29168",
  "items": {
   "P1": [
    "pass",
@@ -21,7 +21,7 @@
   ],
   "P4": [
    "fail",
-   "62.50 -> 62.53 s: the ticket seller is not there, then stands whole at the right in the open picture, one frame later, shadow and all. Repaired: clay lamp stands there in 42.5-43.07 s; black hairline at her hem gone at 5.5, 6.0, 6.9, 7.1, 19.4 s. Sheet at 58.40-58.57 s no longer vanishes, but shrinks (small)."
+   "The serious pop is gone: 62.27-62.60 s frame by frame, the seller slides in at the right edge from 62.40 s as the lens turns, whole and with his shadow. Left, small: at 61.97 s his shadow and the bicycle's jump onto the wall at the right edge in one frame."
   ],
   "P5": [
    "pass",
@@ -44,8 +44,8 @@
    "55.3, 55.6, 56.0, 56.9, 57.0, 57.4 s: no arm across the picture any more, clerk A's hands stay under the sheet. Her arms hang at both sides from behind at 4.5-7.6 s."
   ],
   "P10": [
-   "fail",
-   "51.8-53.0 s, full size at 52.2: free arms hang down now, but the carrying hands still end behind the lid; no hand on a handle can be seen. Small."
+   "pass",
+   "52.2 s full size, also 51.87-53.0 s: a black hand closed on a ring at each end of the trunk, both in front and easy to see. 58.40-58.70 s: the sheet runs into his hand."
   ],
   "P11": [
    "pass",
@@ -147,42 +147,25 @@
  "faults": [
   {
    "id": "P4",
-   "at": 62.53,
-   "what": "NEW, made by the repair: the ticket seller pops into the open picture in one frame. At 62.50 s the wall in front of the ticket window is empty, at 62.53 s he stands there from head to feet with his shadow, about a quarter of the picture wide. The lens now moves on from 62.2 s, but scene.js still shows him only from T > 62.5 (girl2 has the same line). He must be there before the lens reaches his place, about 62.2 s.",
-   "weight": "serious"
-  },
-  {
-   "id": "P4",
-   "at": 58.47,
-   "what": "58.43-58.57 s: the pulled sheet shrinks to a tiny ghost doll in front of his chest while a second grey cloth already grows at his hand. Better than vanishing; about 0.15 s inside a joke.",
+   "at": 61.97,
+   "what": "NEW, made by the repair: seller, girl and bicycle are switched on at 61.95 s, outside the picture, but the shadow of a head falls on the lit wall right of clerk B and the red wall below goes dark in one frame (61.93 clear, 61.97 there). Right edge only. Switch them on earlier, before this wall is in view, or let their shadows fade in.",
    "weight": "small"
   },
   {
-   "id": "P10",
-   "at": 52.2,
-   "what": "51.8-53.0 s: the hands that carry the trunk are still hidden behind its lid, no grip to be seen.",
+   "at": 48.2,
+   "what": "NEW, made by the repair: seen at 48.2 and 48.4 s, a thin bright white line runs across the whole width between the bricks of the far platform and its earth. The field now ends 0.12 behind the edge (station.js) and the bricks do not cover the gap, so the sky shows through. At night (4.2 s) it is only a faint blue line. Let the earth reach under the bricks, a little below their top.",
    "weight": "small"
   },
   {
-   "at": 56.9,
-   "what": "56.0-57.4 s: the tree is fuller, but single leaf clumps at its left and lower edge still hang in the grey sky without a twig.",
+   "at": 58.55,
+   "what": "58.47-58.63 s: the sheet still shrinks to a small mushroom shape before the cloth hangs from his hand. No eyes and no second cloth beside it any more; about 0.15 s inside the joke.",
    "weight": "small"
   },
   {
    "at": 62.6,
-   "what": "62.53-62.77 s: a 1967 clerk and the 2009 seller still stand side by side for about a quarter of a second; shorter than before.",
-   "weight": "small"
-  },
-  {
-   "at": 42.6,
-   "what": "42.6 s: the lower edge of the window sill is torn into jagged stripes; the same edge shows as dotted lines beside the calendar at 39.0-39.3 s. Two surfaces lie in one place.",
-   "weight": "small"
-  },
-  {
-   "at": 6.0,
-   "what": "5.5-7.6 and 18.0-19.4 s: a thin dotted light line runs along the top edge of the far platform.",
+   "what": "62.43-62.83 s: 1967 clerk and 2009 seller stand side by side for about 0.4 s, a little longer than before; the maker keeps it on purpose.",
    "weight": "small"
   }
  ],
- "summary": "Both serious faults of round 1 are gone: from behind she now reads as a woman with long loose hair, and the stretched arm has left the picture; the turn, clay lamp, hairline at her hem, floor, register and ticket are repaired too. The faster camera move at 62.2 s made one new serious fault: the ticket seller pops into the picture at 62.53 s. Judged from stills and the one-go report only; nothing was heard."
+ "summary": "The serious fault is gone: the ticket seller no longer pops in, he comes into view with the turning lens. Trunk grip, tree and window sill are repaired; the repairs left two new small faults, a shadow that jumps in at 61.97 s and a thin bright line along the far platform at 48.2 s. Judged from stills and the one-go report of the repaired beats; nothing was heard."
 }

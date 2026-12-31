@@ -1,0 +1,171 @@
+{
+ "gate": "picture",
+ "round": 3,
+ "passed": true,
+ "time": "2026-12-31 04:56 UTC",
+ "subject": "scene.js",
+ "subject_sha": "5360bd4e53e7888ee8ab52ffa5739282a58ee8146054e535b6cf8b9dd2b26b1d",
+ "sources": "1fbd33d5dff3b1997241513271976aa5b59c4f9ea0db1e2da544059fecf29168",
+ "items": {
+  "P1": [
+   "pass",
+   "Ran both myself: all 16 beats PASS at 0.1 s, camera PASS on all 7 rules (jolt 12, tremble 0.29, turn 153). The faults below are ones the numbers do not see."
+  ],
+  "P2": [
+   "pass",
+   "Camera path: height turns 0.4 and tilt 1.3 per 10 s, tremble 0.29 deg, no wobble. Stills every 0.3-0.5 s move one way without a bob (30.2-36.2 s slow push; 42.4-43.4 s through the window)."
+  ],
+  "P3": [
+   "pass",
+   "Faces sharp at 9.0, 35.6, 45.8, 49.4, 64.1 s full size; only the background is soft. Judged on stills without motion blur."
+  ],
+  "P4": [
+   "fail",
+   "The serious pop is gone: 62.27-62.60 s frame by frame, the seller slides in at the right edge from 62.40 s as the lens turns, whole and with his shadow. Left, small: at 61.97 s his shadow and the bicycle's jump onto the wall at the right edge in one frame."
+  ],
+  "P5": [
+   "pass",
+   "42.4-43.5 s night slides to dawn, 62.3-62.9 s wall turns yellow, 68.5-70.1 s sunset to night: all glide. 36.80 s the light drops for about 0.15 s as the lamp breaks and the oil then flares: has a cause."
+  ],
+  "P6": [
+   "pass",
+   "36.9-38.5 s his run, 51.4-53.0 s the clerks, 64.7-65.4 s the girl, 66.1-67.4 s the seller: feet alternate and stand on the ground. No gliding seen."
+  ],
+  "P7": [
+   "pass",
+   "Seller goes home seen from behind, 66.1-68.9 s. The clerks cross sideways. At 39.0-39.4 s you back against the door on purpose, two steps."
+  ],
+  "P8": [
+   "na",
+   "No animals in the film."
+  ],
+  "P9": [
+   "pass",
+   "55.3, 55.6, 56.0, 56.9, 57.0, 57.4 s: no arm across the picture any more, clerk A's hands stay under the sheet. Her arms hang at both sides from behind at 4.5-7.6 s."
+  ],
+  "P10": [
+   "pass",
+   "52.2 s full size, also 51.87-53.0 s: a black hand closed on a ring at each end of the trunk, both in front and easy to see. 58.40-58.70 s: the sheet runs into his hand."
+  ],
+  "P11": [
+   "pass",
+   "Clerk B sits on the trunk with bent knees, 59.2-62.8 s; the village woman sits on the ground, 47.8-50.7 s; you slide down against the door, 41.0-41.9 s."
+  ],
+  "P12": [
+   "pass",
+   "18.30-18.63 s frame by frame: she stays about two thirds wide through the turn, a hand on each side, no plank. Back becomes front in one frame at 18.40 s, reads as a turn."
+  ],
+  "P13": [
+   "pass",
+   "You: proud 9.0, pity 10.5, kind 13.0, relief 31.0, doubt 34.1, glance 35.6, shriek 36.2, sobbing 41.4. Pointsman scared, old man dread, boy laughing 45.8. Woman sorrow 49.4. Clerks scared 52.2, laughing 59.6. Seller friendly, girl happy 64.4. Small slip: the ticket lies over his mouth at 64.1."
+  ],
+  "P14": [
+   "pass",
+   "Shadows start at the feet and fall one way in each hour (2.5, 49.4, 59.6, 65.5 s); soft."
+  ],
+  "P15": [
+   "pass",
+   "Lantern: falls 36.57, glass 36.80, fire 36.95, small flame still at 38.45 s. Sheet: slides 58.16-58.44, over the arm 58.5 s. Weeds: grow 54.6-56.4, gone 58.1 s."
+  ],
+  "P16": [
+   "pass",
+   "Measured clearance never under 0.23 m. 42.5-43.1 s the lens goes through the open window and under the bell without touching. Wagons fill the picture for about 0.4 s each, planned."
+  ],
+  "P17": [
+   "pass",
+   "Name board in three scripts whole and still 44.2-46.2 s; station master, tickets, wagon marks, 1967 calendar and stone 42 are right and inside their edges."
+  ],
+  "P18": [
+   "pass",
+   "Nothing headless. The face in the window at 60.4-62.4 s has clear space round it."
+  ],
+  "P19": [
+   "pass",
+   "Fastest turn 153 deg/s at 51.2 s; pushes last longer than 0.3 s."
+  ],
+  "P20": [
+   "pass",
+   "She is not seen before 32.4 s behind you; the sheet falls on \"ही नहीं\" 58.2 s; the window face comes after the joke. 8.5 s: the name board is readable early, harmless."
+  ],
+  "P21": [
+   "pass",
+   "Longest wagon-only stretch about 0.5 s (24.0-24.4, 26.6-27.0 s). The passing train fills 53.3-55.1 s but its windows and doors run by, and it is the line."
+  ],
+  "P22": [
+   "pass",
+   "Rust and rivets on wagons, ballast, bell, buckets, water tank, bicycle, creepers, damp walls: level of the best films. Exceptions listed under also (leaves, pale shape on the floor)."
+  ],
+  "P23": [
+   "pass",
+   "You: open mouth on \"दीदी\" 13.70 s. She: open at 34.7 and 35.6 s on her question. The pointsman tells while the narrator tells. Judged on stills, not in motion."
+  ],
+  "P24": [
+   "pass",
+   "All 16 beats are there. Sound was not judged at this gate."
+  ],
+  "P26": [
+   "pass",
+   "Plain brass button on the cap, no railway emblem, no cross."
+  ],
+  "P25": [
+   "pass",
+   "71.20-71.67 s hold the same picture as 0.00: same train, moon, lamp."
+  ],
+  "HI-P1": [
+   "pass",
+   "Checked sari, palash flower and chin dots, dhoti and waistcoat, gamchha, tuft on a shaved head, salwar kameez: Indian at a glance."
+  ],
+  "HI-P2": [
+   "pass",
+   "0-42 s dark blue night, one warm lantern, faces readable at 13.0 and 31.0 s."
+  ],
+  "HI-P3": [
+   "pass",
+   "35.0 wide eyes, 35.6 glance with teeth, 36.2 shriek with drained face, 39.4 hair on end, 41.4 sobbing."
+  ],
+  "HI-P4": [
+   "pass",
+   "White captions all through; no colour plan was approved."
+  ],
+  "HI-P5": [
+   "pass",
+   "Clay pot on a stand, fire buckets, marigolds with clay lamp, 1967 calendar, gamchha, bicycle on the wall."
+  ],
+  "HI-P6": [
+   "pass",
+   "All seven numbers inside calm/hindi.json, measured again by me."
+  ],
+  "HI-P7": [
+   "pass",
+   "Pictures only, 15.8, 19.4, 26.2, 30.2, 34.4 s: the woman across the rails came nearer behind the train, her place is empty, and now she is right behind him. Clear without words."
+  ],
+  "HI-P8": [
+   "pass",
+   "Compared with boards I drew of ten Hindi films (Milk Packet's board did not render, compared by its description only): no face, clothes or build repeats. Indian dress or things in every scene."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P4",
+   "at": 61.97,
+   "what": "NEW, made by the repair: seller, girl and bicycle are switched on at 61.95 s, outside the picture, but the shadow of a head falls on the lit wall right of clerk B and the red wall below goes dark in one frame (61.93 clear, 61.97 there). Right edge only. Switch them on earlier, before this wall is in view, or let their shadows fade in.",
+   "weight": "small"
+  },
+  {
+   "at": 48.2,
+   "what": "NEW, made by the repair: seen at 48.2 and 48.4 s, a thin bright white line runs across the whole width between the bricks of the far platform and its earth. The field now ends 0.12 behind the edge (station.js) and the bricks do not cover the gap, so the sky shows through. At night (4.2 s) it is only a faint blue line. Let the earth reach under the bricks, a little below their top.",
+   "weight": "small"
+  },
+  {
+   "at": 58.55,
+   "what": "58.47-58.63 s: the sheet still shrinks to a small mushroom shape before the cloth hangs from his hand. No eyes and no second cloth beside it any more; about 0.15 s inside the joke.",
+   "weight": "small"
+  },
+  {
+   "at": 62.6,
+   "what": "62.43-62.83 s: 1967 clerk and 2009 seller stand side by side for about 0.4 s, a little longer than before; the maker keeps it on purpose.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The serious fault is gone: the ticket seller no longer pops in, he comes into view with the turning lens. Trunk grip, tree and window sill are repaired; the repairs left two new small faults, a shadow that jumps in at 61.97 s and a thin bright line along the far platform at 48.2 s. Judged from stills and the one-go report of the repaired beats; nothing was heard."
+}
