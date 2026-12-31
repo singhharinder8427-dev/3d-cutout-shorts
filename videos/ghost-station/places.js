@@ -17,5 +17,5 @@ const when = (a, b, f) => (T) => (T >= a && T <= b ? f(T) : null), fix = (x, z) 
 export const STAND = {
   you: (T) => (T < 43 ? walk(PATH.you)(T) : T > 68.8 ? YOU : null), points: when(42.5, 50, fix(4.6, 2.92)), old: when(42.5, 50, fix(5.35, 3.42)), boy: when(42.5, 50, fix(4.75, 3.98)), flower: when(46, 52, fix(3.28, -1.87)),
   clerkA: (T) => (T > 50 && T < 54.4 ? walk(PATH.clerkA)(T) : T > 54.4 && T < 64.5 ? [0.85, 4.2] : null), clerkB: (T) => (T > 50 && T < 54.4 ? walk(PATH.clerkB)(T) : T > 57 && T < 64.5 ? walk(PATH.clerkB2)(T) : null),
-  seller: when(62.5, 69.8, walk(PATH.seller)), girl2: when(62.5, 68.5, walk(PATH.girl2)),
+  seller: when(61.9, 69.8, walk(PATH.seller)), girl2: when(61.9, 68.5, walk(PATH.girl2)),
 }; void DOOR; void END; void HY;

@@ -39,3 +39,10 @@ Small
 - Register 60.65-61.4: turned, maroon cover with its label.
 - 62.2-62.98: the lens moves on faster, so 1967 leaves sooner. For about half a second both are still in the picture, on purpose.
 - Ticket 64.1: held lower, the mouth is free.
+# Answers to picture round 2
+- 62.53 the seller: he, the girl, the bicycle, the lock and the open ticket window are there from 61.95, before the lens turns to them; he comes in at the right edge from 62.4.
+- 58.43-58.6 the sheet: its eyes are gone once it is pulled, it shrinks into the hand first, only then the cloth hangs down from it, in the same white.
+- Trunk: rings at its two ends, a black hand closed on each, in front of the lid.
+- The tree is built whole and then made small: no loose leaves. Sapling the same.
+- Window sill: deeper than the wall, no stripes (39.1, 42.6). Far platform edge: the field ends behind it, no dotted line.
+- 62.4-62.8 two times side by side: stays, short, on purpose.
