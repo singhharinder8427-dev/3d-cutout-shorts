@@ -26,7 +26,7 @@ export const flood = (T) => (T > 69.4 ? 0 : sm(33.5, 40.4, T) * 0.72 + sm(40.4, 
 export function hour(T) { const o = sm(16.9, 17.9, T) * (1 - sm(29.2, 30.0, T)), d = day(T); return { in: (1 - o) * (1 - d), out: o * (1 - d), day: d }; }
 export const byHour = (o) => (T) => { const h = hour(T); let v = 0; for (const k in h) v += h[k] * o[k]; return v; };
 /** the niche lamp: 1 burning, bending in the draught, 0 out from "नहीं" on; lit again for the next night */
-export const niche = (T) => (T < EV.snuff ? 1 - 0.55 * sm(15.7, EV.snuff - 0.05, T) : T > 69.9 ? 1 : 0);
+export const niche = (T) => (T > 69.9 ? 1 : (1 - 0.5 * sm(15.5, EV.snuff - 0.1, T)) * (1 - sm(EV.snuff - 0.1, EV.snuff + 0.22, T)));
 /** the curtain: 0 drawn, 1 torn aside; drawn again during the day */
 export const curtainAt = (T) => (T > 69.8 ? 0 : sm(EV.curtain, EV.curtain + 0.3, T));
 /** her shadow on the curtain: 0 none .. 1 there */
