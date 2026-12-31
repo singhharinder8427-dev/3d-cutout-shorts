@@ -5,9 +5,9 @@ const CLAW = {};
 const INKM = () => (CLAW.ink ||= SD('#17151c', { roughness: 0.75 }));
 /** Our people's own hand and arm, exactly as drawn on the cards: a thin black line from the shoulder, a round black hand, short black line fingers.
  *  The arm always reaches the shoulder it belongs to. r 1 = the size on a card. */
-export function hand({ left = false, r = 1 } = {}) {
-  const k = INKM(), g = new THREE.Group(), h = new THREE.Group(), L = 0.0056 * r, F = []; h.add(M(new THREE.SphereGeometry(0.0215 * r, 20, 16), k));
-  for (let i = 0; i < 5; i++) { const f = new THREE.Group(), len = (i === 1 ? 0.056 : i === 0 ? 0.034 : 0.046) * r; f.add(M(new THREE.CapsuleGeometry(L * 1.15, len, 5, 10).translate(0, len / 2, 0), k)); f.rotation.z = i === 0 ? -1.05 : -(2.5 - i) * 0.34; f.userData.len = len; h.add(f); F.push(f); } if (left) h.scale.x = -1;
+export function hand({ left = false, r = 1, color = null, long = 1 } = {}) {
+  const k = color ? SD(color, { roughness: 0.8 }) : INKM(), g = new THREE.Group(), h = new THREE.Group(), L = 0.0056 * r, F = []; h.add(M(new THREE.SphereGeometry(0.0215 * r, 20, 16), k));
+  for (let i = 0; i < 5; i++) { const f = new THREE.Group(), len = (i === 1 ? 0.056 : i === 0 ? 0.034 : 0.046) * r * long; f.add(M(new THREE.CapsuleGeometry(L * 1.15, len, 5, 10).translate(0, len / 2, 0), k)); f.rotation.z = i === 0 ? -1.05 : -(2.5 - i) * 0.34; f.userData.len = len; h.add(f); F.push(f); } if (left) h.scale.x = -1;
   const N = 16, arm = new THREE.InstancedMesh(new THREE.CapsuleGeometry(L, 1, 4, 10), k, N); arm.frustumCulled = false; arm.castShadow = true; g.add(h, arm);
   const each = (c, th = 0.3) => { F.forEach((f, i) => { f.scale.y = lerp(1, 0.12, clamp01(i === 0 ? th : c[i - 1])); }); };      // a closed finger folds into the round hand
   g.userData = { h, arm, N, F, r, ink: true, each, curl: (c, th = c) => each([c, c, c, c], th), tip: () => (0.056 + 0.006) * r }; g.userData.curl(0.9); return noRay(g);

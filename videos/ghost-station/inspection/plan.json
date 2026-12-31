@@ -1,0 +1,170 @@
+{
+ "gate": "plan",
+ "round": 1,
+ "passed": false,
+ "time": "2026-12-31 03:58 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "0761bbd447b0a6b44d4477294c2e262d929e0ac5a6e4c937ee566412efd468fe",
+ "sources": "c2dae8768043e5fdb4a833585f673acd3a153e7611b629ecdb22920864a8c97f",
+ "items": {
+  "T1": [
+   "pass",
+   "Read the recognised text of the take (out/heard_*.json) against script.txt: every line is there, last words 'तुम वहाँ अकेले हो' at 70.6-71.3 s. Differences are spellings only."
+  ],
+  "T2": [
+   "pass",
+   "Captions in words.json equal the script, and the take says the same words; 1967, 42 and 2009 are heard as numbers only."
+  ],
+  "T3": [
+   "pass",
+   "tighten.py only cuts and cross-fades; no tempo filter in it. 84.34 s to 71.59 s comes from the cut list."
+  ],
+  "T4": [
+   "pass",
+   "Cut list read: no cut under 0.1 s is listed, 0.01 s cross-fades; silencedetect finds only four gaps over 0.22 s. Judged by numbers, not by ear."
+  ],
+  "T5": [
+   "pass",
+   "Last line 67.92-71.6 s: 13 words in 3.6 s, with a 0.23 s breath before 'तो'; no faster than the lines before it."
+  ],
+  "B1": [
+   "pass",
+   "Followed the route arrow by arrow with CAM(): wall crossed at the door (about 37.5 s) and the open window (about 42.9 s) only, rails crossed with no train there. No cut or fade."
+  ],
+  "B2": [
+   "pass",
+   "0-0.9 s last coach passes and is waved off, 0.9-1.4 s it uncovers her, 1.5-3.1 s the lens passes you, 3-4 s closing in on her."
+  ],
+  "B3": [
+   "fail",
+   "The most important results are not visible as written: at 60.6-62.4 s clerk A stands in front of the face in the window, and at 32.4-33.7 s she comes up out of open platform floor instead of from behind you. See faults."
+  ],
+  "B4": [
+   "pass",
+   "Checked all eleven people in the beats table: each has a feeling with a cause (boy mocks, old man believes, clerks scared then laughing, seller calm because his day is over)."
+  ],
+  "B5": [
+   "pass",
+   "Country station with platform, goods train and signal is in none of the Hindi films listed as used; dress and shoes of the lead (uniform, cap, black shoes) are new."
+  ],
+  "B6": [
+   "pass",
+   "The place paragraph furnishes platform, land and room: barrow, scale, water pot, fire buckets, well, stubble; inside charpoy, block instrument, deity, unpacked bag."
+  ],
+  "B7": [
+   "pass",
+   "Effects section takes lantern, train wind, bell, weeds, sheet and lamp to an end; broken lantern dies with smoke at 38.6 s."
+  ],
+  "B8": [
+   "pass",
+   "Goods train, her question and the bell are named. Voice gap 23.75-24.33 s under the train, 33.9-34.48 s before her question. The engine itself crosses at 21.1 s under spoken words."
+  ],
+  "B9": [
+   "pass",
+   "Camera height stays 0.98-1.08 m through all route keys; no climb or bob."
+  ],
+  "B10": [
+   "fail",
+   "route_check.mjs ran: speed, turns and walls are fine, but its list skips three places that fail when measured: her at 60.6-62.4 s, the seller at 66.0-66.8 s, the train gap at 27.75 s."
+  ],
+  "B12": [
+   "fail",
+   "The seller's cloth bag (cast table) has no row and no hand at 66-70 s, when both his hands are on the bicycle. All other rows checked have a hand and an end."
+  ],
+  "B11": [
+   "fail",
+   "On 'अँधेरे से पहले' (65.87-66.9 s) the man locking up is outside the picture, so the words have no picture for about 0.8 s. The other beats fit, the last ten seconds otherwise included."
+  ],
+  "HI-T1": [
+   "pass",
+   "About 5.2 syllables a second over 71.6 s, inside the 5.2-5.5 range asked for."
+  ],
+  "HI-T2": [
+   "pass",
+   "silencedetect: 0.27 s at 19.4, 0.46 s at 23.9, 0.55 s at 33.9, 0.40 s at 35.9. The last three are listed in approved.md, the first is before the whistle."
+  ],
+  "HI-B1": [
+   "pass",
+   "Ladder: back (1-7 s), hair (17-19 s), nearer in four gaps (23.1-27.7 s), one eye, close face once (34.4-35.9 s). The viewer sees her at 33 s before you do."
+  ],
+  "HI-B2": [
+   "pass",
+   "Your kind call at 14.2-15.7 s, 'अगली गाड़ी सुबह आएगी', comes back from her at 34.5-35.9 s as the scare."
+  ],
+  "HI-B3": [
+   "pass",
+   "The unpacked bag behind you at 8.9-11 s shows you are new; window measured in the picture then (x 0.68-0.95)."
+  ],
+  "HI-B4": [
+   "pass",
+   "Purulia station with three-script board, gamchha, clay water pot, charpoy, deity with garland, palash trees; reads as Indian and lived in."
+  ],
+  "HI-B6": [
+   "fail",
+   "The sentence is simple and right, and both pictures match. But at 28.1-33.7 s the place where she waits and rises is open floor in full view, left of you, not hidden behind you; the key picture breaks there."
+  ],
+  "HI-B7": [
+   "fail",
+   "Cast table is full and clothes fit the region, but 'walrus moustache' is not new (Grandmother's Plate cast.js line 9, with a waistcoat) and the pencil moustache is in No One Cries."
+  ]
+ },
+ "faults": [
+  {
+   "id": "HI-B6",
+   "at": 32.4,
+   "weight": "serious",
+   "what": "The main scare: she is said to wait 'behind your body and below the picture's sight', lowered 1.1 m. Measured with seen(): from 28.6 to 33.7 s her spot (-0.04, 1.84) is at picture x 0.50 to 0.35, floor at y 0.70-0.79, and your body stands to the right of it (centre x 0.82 to 0.71). So nothing hides her: her hair top would stick out of the platform at y 0.64-0.71 during 'nobody there', and from 32.4 s she comes up through the floor like a lift. Needed: really hidden before the rise (behind your body on the lens's line, then leaning or stepping out from behind your shoulder, or below the platform edge at the rails), tested for every frame 27.8-33.7 s. Also: once up she covers the old place (x 0.36) and so the white stone, though the text promises stone, you and she together; put the stone where it stays in sight."
+  },
+  {
+   "id": "B3",
+   "at": 60.6,
+   "weight": "serious",
+   "what": "The turn back to fear in the joke scene is not visible. Her face 'in the dark window between them' is at x 0.11 (60.6 s), 0.16 (61.4), 0.17 (62.2); clerk A's head is at x 0.23, 0.24, 0.17, much nearer and larger, so he covers most or all of her. Between the two men (x 0.24-0.72) is the shut door, not the window. Move the men, the lens or her so that her face stands free between them for at least 1 s, and add her to the SEE list there."
+  },
+  {
+   "id": "B10",
+   "at": 60.6,
+   "weight": "small",
+   "what": "route_check.mjs does not test her at 58-62.4 s, the seller between 65.6 and 67.2 s, or her hiding place at 28-33.7 s, and it has no test that her changes of place are hidden, although the storyboard says 'tested against the camera for every change'. Add them."
+  },
+  {
+   "id": "B11",
+   "at": 66.0,
+   "weight": "small",
+   "what": "The lens turns left faster than the seller walks: his head is at x -0.01 at 66.0 s, -0.19 at 66.2, -0.10 at 66.6, 0.02 at 66.8. The key turning (65.85-66.1), taking the bicycle (66.3) and the look at the sun fall outside the picture on 'अँधेरे से पहले'. Hold him in frame, then turn with him."
+  },
+  {
+   "id": "B12",
+   "at": 66.3,
+   "weight": "small",
+   "what": "The seller's cloth bag has no row in the props table: say where it hangs (bicycle bar or shoulder) from 62.7 s to the end."
+  },
+  {
+   "id": "HI-B7",
+   "at": 43.0,
+   "weight": "small",
+   "what": "The table calls the pointsman new because of his walrus moustache; Grandmother's Plate has a man with a walrus moustache and waistcoat, No One Cries a pencil moustache. Change the moustaches or the reason."
+  },
+  {
+   "at": 27.75,
+   "weight": "small",
+   "what": "She leaves her last place at 27.75 s while still in the gap between flat wagon and closed wagon: the closed wagon's front is at x -0.74 and her body is seen across the rails at x -0.72 to -0.27. She vanishes in open view for one or two frames. From about 27.82 s she is covered."
+  },
+  {
+   "at": 55.3,
+   "weight": "small",
+   "what": "Beat 13 says 'after it, nobody', then a white figure stands there on 'बंद' (56.4 s). In places.js the figure stands from 54.4 s and is in the picture (x 0.37) as soon as the train clears at 55.3 s. Decide: there from the start, or say what hides its arrival."
+  },
+  {
+   "at": 56.8,
+   "weight": "small",
+   "what": "Clerk B starts at 56.8 s at a spot already in the picture (x 0.56) and the text does not say where he was. Have him crouched behind the trunk since the train hid the platform."
+  },
+  {
+   "at": 44.9,
+   "weight": "small",
+   "what": "The board is spelled BEGUNKODAR; every source in sources.md writes Begunkodor. Check a photo of the real board before painting it."
+  }
+ ],
+ "summary": "Story, route, voice trim and the one scary connection are clear and strong on paper, but two key pictures do not work when measured: she would rise out of open floor in full view, and the face in the window is covered by a clerk. The sound plan was judged from the text and the voice by numbers and speech recognition only; I cannot hear it."
+}

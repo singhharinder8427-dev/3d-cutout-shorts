@@ -6,9 +6,11 @@ export const clamp01 = (u) => Math.min(1, Math.max(0, u)), lerp = (a, b, u) => a
 export const track = (keys) => (t) => { if (t <= keys[0][0]) return keys[0][1]; for (let i = 1; i < keys.length; i++) if (t < keys[i][0]) return lerp(keys[i - 1][1], keys[i][1], sm(keys[i - 1][0], keys[i][0], t)); return keys[keys.length - 1][1]; };
 /** World: rails along x at z 0 in a cutting (z -1.4..1.4, bed y -0.35); platform z 1.4..5.4, y 0; one-room station z 5.4..8.6, x -1.7..2.8; her side is z < -1.4, y 0. People are about 1.3 m tall, everything is built to that. */
 export const YOU = [0.4, 2.3], BED = -0.35, EDGE = 1.4, WALL = 5.4, DOOR = [0.2, 1.0, 1.58], WIN = [1.5, 2.4, 0.72, 1.5], TICK = [-1.25, -0.55, 0.78, 1.36], BELL = [2.35, 1.34, 4.7], BOARD = [6.3, 3.4];
-export const EV = { raise: W(40), call: W(41), say: W(44), turn: W(55) - 0.2, turned: W(59), whistle: W(61), engine: 21.1, clear: 29.0, face: 30.45, rise: W(104) - 0.35, risen: 33.7, ask: W(109), drop: 36.35, land: W(114), run: 37.35, inside: 38.75, shut: W(120) + 0.1, bell: W(126), out: 42.6, point: W(148) - 0.25, flower: 49.3, pull: W(187), clap: W(193), sit: W(198), lock: 65.35, leave: 66.1, lamp: 69.0 };
+export const EV = { raise: W(40), call: W(41), say: W(44), turn: W(55) - 0.2, turned: W(59), whistle: W(61), engine: 21.1, clear: 29.0, face: 30.45, rise: W(104) - 0.35, risen: 33.7, ask: W(109), drop: 36.35, land: W(114), run: 37.35, inside: 38.75, shut: W(120) + 0.1, bell: W(126), out: 42.6, point: W(148) - 0.25, flower: 49.3, pull: W(187), clap: W(193), sit: W(198), lock: 65.35, leave: 66.05, lamp: 69.0 };
 // ---------------------------------------------------------------- her: where she stands [from, x, z]; she never walks. She changes place only when a train, a wall or the edge of the picture hides her
-export const HER = [[-9, -0.55, -3.9], [23.75, -0.53, -3.0], [25.1, -0.52, -2.2], [26.5, -0.5, -1.62], [27.75, -0.04, 1.84], [42.0, 2.75, -3.3], [48.9, 2.75, -3.3], [52.0, 1.95, 6.15], [66, -0.55, -3.9]];
+export const HER = [[-9, -0.55, -3.9], [24.0, -0.53, -3.0], [25.4, -0.52, -2.2], [26.75, -0.5, -1.62], [28.1, 0.2, 1.84], [42.0, 2.75, -3.3], [53.9, 1.95, 6.15], [66, -0.55, -3.9]];
+/** in 28.1-42 she is behind you: drawn only from HID on, exactly on the lens's line through your body, then she leans out over your shoulder */
+export const HID = 32.25;
 export const herAt = (T) => { let k = HER[0]; for (const h of HER) if (T >= h[0]) k = h; return k; };
 // ---------------------------------------------------------------- trains, all towards +x. The goods train of 1960s four-wheeled wagons: closed, then flat and empty
 export const VG = 7.4, FRONT = -0.45 - 0;      // the engine's front crosses the lens's line at EV.engine
@@ -25,3 +27,4 @@ const H = { night: track([[0, 1], [42.2, 1], [44.6, 0], [67.4, 0], [70.0, 1]]), 
 export const hour = (T) => ({ night: H.night(T), dawn: H.dawn(T), old: H.old(T), dusk: H.dusk(T), eve: H.eve(T) });
 /** weeds and creepers over the closed station: 42 years in two seconds; back again as the old story is told; new paint for 2009 */
 export const wild = track([[54.2, 0], [56.6, 1], [57.1, 1], [58.3, 0]]), paint = track([[62.3, 0], [63.7, 1], [68.5, 1], [69.2, 0]]);
+export const BENCH = 0.34;      // the lid of the tin trunk

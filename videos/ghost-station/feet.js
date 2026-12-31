@@ -14,7 +14,7 @@ function footGeo({ alta = false } = {}) {
 }
 const GEO = {};
 /** A pair of feet. set(i, place, yaw, pitch, wet 0..1); left foot is i 0. skin: colour; sandal, ring, anklet: extras. */
-export function feet({ skin = '#b9784d', alta = false, sandal = null, anklet = null, ring = null, size = 1 } = {}) {
+export function feet({ skin = '#b9784d', alta = false, sandal = null, shoe = null, anklet = null, ring = null, size = 1 } = {}) {
   const g = new THREE.Group(), geo = (GEO[alta] ||= footGeo({ alta })), dry = new THREE.Color(skin), wetC = new THREE.Color(skin).lerp(new THREE.Color('#5d7694'), 0.4).multiplyScalar(0.72), P = [];
   for (let i = 0; i < 2; i++) {
     const f = new THREE.Group(), in_ = new THREE.Group(), m = new THREE.MeshPhysicalMaterial({ color: skin, vertexColors: true, roughness: 0.85, clearcoat: 0, clearcoatRoughness: 0.12 }), sk = M(geo, m); in_.scale.x = i ? 1 : -1; m.side = THREE.DoubleSide; in_.add(sk); f.add(in_); sk.name = 'foot'; let lm = null;
@@ -26,10 +26,11 @@ export function feet({ skin = '#b9784d', alta = false, sandal = null, anklet = n
       // the shape's y is the foot's length: turned to +z
       in_.add(M(sole, lm)); const band = (z, h, w) => { const t = new THREE.TorusGeometry(1, 0.16, 8, 22, Math.PI).scale(w, h, w * 0.9); return M(t.translate(0, 0.014, z), lm); }; in_.add(band(0.035, 0.056, 0.05), band(-0.022, 0.082, 0.042), M(new THREE.TorusGeometry(0.018, 0.0045, 8, 18).rotateX(1.2).translate(-0.028, 0.03, 0.082), lm)); const tuft = new THREE.Group(); for (let k = 0; k < 12; k++) tuft.add(M(new THREE.SphereGeometry(0.0085, 7, 6).translate(0.014 * Math.cos(k * 2.4) * Math.sqrt(k / 12) * 1.3, 0.006 * hash(k, 3), 0.014 * Math.sin(k * 2.4) * Math.sqrt(k / 12) * 1.3), SD('#c3262e'))); tuft.position.set(0, 0.075, 0.036); in_.add(tuft); sk.position.y = 0.017; sk.scale.y = 0.95;
     }
+    if (shoe) { sk.visible = false; lm = new THREE.MeshPhysicalMaterial({ color: shoe, roughness: 0.38, clearcoat: 0.4, clearcoatRoughness: 0.3 }); const up = M(merge([ball(0.044, 0.04, 0.062, 0, 0.036, -0.05), ball(0.047, 0.034, 0.078, 0.004, 0.033, 0.045), ball(0.034, 0.05, 0.036, 0, 0.066, -0.052)]), lm), so = M(new THREE.BoxGeometry(0.092, 0.013, 0.225, 1, 1, 6).translate(0.002, 0.0065, 0.006), SD('#1a1514')); so.geometry.attributes.position.array.forEach((v, i, a) => { if (i % 3 === 0) a[i] = v * (1 - 0.35 * Math.max(0, (Math.abs(a[i + 2]) - 0.06) / 0.06)); }); in_.add(up, so); for (let k = 0; k < 3; k++) in_.add(M(new THREE.BoxGeometry(0.03, 0.004, 0.005).translate(0.002, 0.067 - k * 0.0035, 0.0 + k * 0.018), SD('#0c0a0c'))); }
     f.scale.setScalar(size); g.add(f); P.push({ f, m, lm });
   }
-  const leather = sandal ? new THREE.Color(sandal) : null;
-  g.userData.set = (i, at, yaw, pitch = 0, wet = 0) => { const { f, m, lm } = P[i]; f.position.copy(at); f.rotation.set(pitch, yaw, 0, 'YXZ'); m.color.copy(dry).lerp(wetC, wet); m.roughness = lerp(0.85, 0.3, wet); m.clearcoat = wet; if (lm) { lm.color.copy(leather).multiplyScalar(lerp(1, 0.34, wet)); lm.roughness = lerp(0.8, 0.62, wet); lm.clearcoat = wet * 0.12; } };
+  const leather = sandal || shoe ? new THREE.Color(sandal || shoe) : null;
+  g.userData.set = (i, at, yaw, pitch = 0, wet = 0) => { const { f, m, lm } = P[i]; f.position.copy(at); f.rotation.set(pitch, yaw, 0, 'YXZ'); m.color.copy(dry).lerp(wetC, wet); m.roughness = lerp(0.85, 0.3, wet); m.clearcoat = wet; if (lm) { lm.color.copy(leather).multiplyScalar(lerp(1, 0.34, wet)); if (!shoe) { lm.roughness = lerp(0.8, 0.62, wet); lm.clearcoat = wet * 0.12; } } };
   g.userData.size = size; return g;
 }
 

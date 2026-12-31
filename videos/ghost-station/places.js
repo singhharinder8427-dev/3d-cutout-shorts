@@ -8,13 +8,14 @@ export const PATH = {
   you: [[0, ...YOU], [EV.run, ...YOU], [38.5, 0.6, 5.72], [EV.inside, 0.62, 5.78], [44, 0.62, 5.78]],
   clerkA: [[51.0, 1.7, 2.6], [51.4, 1.7, 2.6], [54.3, -1.9, 2.5]],
   clerkB: [[51.0, 2.45, 2.5], [51.3, 2.45, 2.5], [54.3, -1.1, 2.35]],
-  seller: [[62, -0.72, 4.5], [EV.leave, -0.72, 4.5], [70, -7.4, 3.5]],
+  clerkB2: [[57, -1.5, 4.0], [58.0, -1.5, 4.0], [59.15, 0.2, 4.35]],
+  seller: [[62, -0.72, 4.5], [EV.leave, -0.72, 4.5], [66.65, -1.2, 4.42], [70, -6.1, 3.7]],
   girl2: [[62, -1.42, 4.35], [64.75, -1.42, 4.35], [66.6, -1.9, 1.85]],
 };
 const walk = (P) => (T) => { let i = 1; while (i < P.length - 1 && T > P[i][0]) i++; const a = P[i - 1], b = P[i], u = clamp01((T - a[0]) / (b[0] - a[0])); return [lerp(a[1], b[1], u), lerp(a[2], b[2], u)]; };
 const when = (a, b, f) => (T) => (T >= a && T <= b ? f(T) : null), fix = (x, z) => () => [x, z];
 export const STAND = {
   you: (T) => (T < 43 ? walk(PATH.you)(T) : T > 68.8 ? YOU : null), points: when(42.5, 50, fix(4.6, 2.92)), old: when(42.5, 50, fix(5.35, 3.42)), boy: when(42.5, 50, fix(4.75, 3.98)), flower: when(46, 52, fix(2.1, -1.85)),
-  clerkA: (T) => (T > 50 && T < 54.4 ? walk(PATH.clerkA)(T) : T > 54.4 && T < 64 ? [1.35, 4.25] : null), clerkB: (T) => (T > 50 && T < 54.4 ? walk(PATH.clerkB)(T) : T > 56.8 && T < 64 ? [0.62, 4.35] : null),
+  clerkA: (T) => (T > 50 && T < 54.4 ? walk(PATH.clerkA)(T) : T > 54.4 && T < 64.5 ? [0.85, 4.2] : null), clerkB: (T) => (T > 50 && T < 54.4 ? walk(PATH.clerkB)(T) : T > 57 && T < 64.5 ? walk(PATH.clerkB2)(T) : null),
   seller: when(62.5, 69.8, walk(PATH.seller)), girl2: when(62.5, 68.5, walk(PATH.girl2)),
 }; void DOOR; void END; void HY;
