@@ -67,3 +67,17 @@ Asked "Should free recordings be the standard for Hindi horror from now on?", th
 ### H6. The scary connection is felt at once; new Indian characters every time (user, 27 Dec 2026, batch hindi-1)
 "whenever we are performing something horror ... this connection should be felt simply. Even a normal person can feel what we want to amplify there, and we need to make new characters. Don't reuse the same old characters. Use Indian attires, Indian culture based around it. I need this."
 - Our reading: both halves of the one scary connection stand together in one large, held picture, with a before and an after, clear with the sound off. Full text and the five examples: `inspector/batches/hindi-1/user_instructions.md`; checks HI-B6, HI-B7, HI-P7, HI-P8.
+
+### H7. More dramatic horror: sound, lightning at the window, an Indian chudail (user, 31 Dec 2026, Come Tomorrow)
+"I watched the video. It was really good, although it could be better with some more dramatic sound effects and with some altered ... scene where the ghost is visible from behind the window and lightning is striking outside, something like that, and the child and his mother is sleeping, and you could have made the ghost more dramatic, like with red lipstick, like in Indian style, the chudel, the bhutniyas, right? But we will close this project as it is, but for the next time, just feed this instruction in the repo, save everything ... because from the next video on, in the Hindi horror, we will keep those things into mind."
+**For every Hindi horror film from the next one on:**
+1. **More dramatic sound effects.** Bigger than in Come Tomorrow.
+2. **A lightning picture:** the ghost is seen behind the window while lightning strikes outside, and the child and mother are asleep inside and do not know. The user said "something like that": an example of the kind of scene, so find the one that fits each story.
+3. **A more dramatic ghost in the Indian style:** a chudail / bhutni, with red lipstick.
+
+Our own working advice, not the user's words:
+- Sound: thunder that cracks on the flash, a sharp hit and a long tail on each scare, then real silence. Come Tomorrow had 322 cues and still felt too mild, so make the few big moments larger, do not add more small ones. Words stay clear (HI-F3).
+- Lightning: dark window, flash, she is there; dark; flash, she is nearer or gone. Hold it long enough to read with the sound off (H6). Keep it to one or two flashes, not a strobe.
+- Chudail: red lips, long loose black hair, big kohl eyes, a large bindi or smeared sindoor, red or white saree, bangles, long nails; feet turned backwards are part of the folklore. Red belongs to her alone in the picture (HI-P4).
+- H6 still holds: a new ghost and new people each time, so vary her face, saree and age. In Come Tomorrow she was pale grey with a wide smile and no lipstick, and seen only after 59 s.
+- Plan these three in the storyboard, and name in it the second where each one happens.

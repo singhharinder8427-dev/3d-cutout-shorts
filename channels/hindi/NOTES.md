@@ -108,3 +108,11 @@ Only for Hindi videos. Never apply these to an English one. Moved here from `DIR
 - **What was new:** two people's thoughts shown as blue night in mirrors, a loop whose first line means something else the second time, a shawl on a line that looks like mother until it falls, a clue nobody mentions (the black thread), everything falling silent when the cradle stops.
 - **Told the user:** Milk packet, Manali Part 1 and The Second Lamp carry Epidemic Sound recordings; redoing their sound with CC0 ones was offered, no answer yet.
 - **Ask later:** YouTube Studio numbers and the retention graph; match drops to the lines.
+
+## Come Tomorrow finished (user, 31 Dec 2026)
+- **The user's words:** "I watched the video. It was really good, although it could be better with some more dramatic sound effects and with some altered ... scene where the ghost is visible from behind the window and lightning is striking outside, something like that, and the child and his mother is sleeping, and you could have made the ghost more dramatic, like with red lipstick, like in Indian style, the chudel, the bhutniyas, right? But we will close this project as it is, but for the next time, just feed this instruction in the repo, save everything ... because from the next video on, in the Hindi horror, we will keep those things into mind."
+- Earlier the same day, asked whether the last word should be made clearer or kept (parent chat): "Keep it as it is".
+- **Liked:** the film as a whole, "really good". No single thing was named, so do not read more into it.
+- **Wanted next time:** more dramatic sound effects; the ghost behind the window with lightning outside while child and mother sleep; a more dramatic, Indian chudail with red lipstick. Now rule H7.
+- **Closed as it is:** change nothing in this film.
+- **Ask later:** YouTube Studio numbers and the retention graph.
