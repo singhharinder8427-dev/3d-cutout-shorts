@@ -38,8 +38,8 @@ F('slate', EV.slate + 0.02, -12, { duck: 0.45 }); F('rustle2', 47.95, -16, { duc
 F('step2', 50.6, -14, { duck: 0.45 }); F('step3', 50.85, -14, { duck: 0.45 }); F('curtain', EV.curtain - 0.12, -6.5, { duck: 0.5, pan: 0.3 }); F('gasp4', 51.35, -15, { dur: 0.7, duck: 0.5 }); F('slate', EV.up - 0.02, -7.5, { duck: 0.5, pan: 0.2 }); riser(EV.hush2 - 0.02, 1.9, -13);
 // ================================================================ nothing. Then her fingers
 F('breath2', 53.0, -22, { from: 0.2, dur: 1.4, fade_in: 0.2, fade_out: 0.3, duck: 0.55 }); F('cold_breath', 54.6, -18, { dur: 2.2, fade_in: 0.4, fade_out: 0.8, duck: 0.55, pan: 0.3 }); F('ice', 54.9, -22, { dur: 2.4, fade_in: 0.5, fade_out: 0.5, duck: 0.5 });
-for (const [n, t] of [[0, 56.6]]) F(`joint${n}`, t, -9, { duck: 0.3, pan: 0.3 });
-for (let i = 0; i < 9; i++) F(`joint${[0, 6, 2, 7, 3, 1, 8, 4, 5][i]}`, 55.25 + i * 0.2 + 0.04 * (i % 3), -11 + (i % 2), { duck: 0.55, pan: 0.15 + 0.03 * i }); F('joints', 55.9, -17, { duck: 0.45, pan: 0.3 });
+for (const [n, t] of [[0, 56.6]]) F(`joint${n}`, t, -6.5, { duck: 0.3, dur: 0.24, fade_out: 0.12, pan: 0.3 });
+for (let i = 0; i < 7; i++) F(`joint${[0, 6, 2, 7, 3, 1, 8, 4, 5][i]}`, 55.25 + i * 0.2 + 0.04 * (i % 3), -15 + (i % 2), { duck: 0.6, pan: 0.15 + 0.03 * i }); F('joints', 55.9, -17, { duck: 0.45, pan: 0.3 });
 F('hit', EV.grip - 0.015, -1, { dur: 1.5, fade_out: 1.0, duck: 0.66 }); F('stab', EV.grip, -11, { dur: 1.1, fade_out: 0.7, duck: 0.74 }); F('slate', EV.grip, -6, { duck: 0.6, pan: 0.2 }); F('gasp_big', EV.grip + 0.1, -12, { dur: 0.95, fade_out: 0.3, duck: 0.55 });
 F('whisper', 58.9, -15, { from: 3, dur: 3.0, fade_in: 0.4, fade_out: 0.3, duck: 0.6, pan: 0.2 }); F('cold_breath', 59.1, -16, { fade_out: 0.6, duck: 0.55, pan: 0.2 }); F('glassbow', 59.1, -17, { dur: 3.2, fade_in: 0.8, fade_out: 0.6, duck: 0.6 }); F('bellbow', 60.9, -17, { dur: 2, fade_out: 0.8, duck: 0.58 }); riser(EV.laugh + 0.02, 1.5, -12);
 // HERO: the laugh
