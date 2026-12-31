@@ -1,4 +1,4 @@
-# People for the long films (proposal v1, 31 Dec 2026, waiting for the user's verdict)
+# People for the long films (v1, APPROVED by the user, 31 Dec 2026)
 `draw.js` draws them (heads, clothes, arms, 10 feelings), `cast.js` is this film's cast, `sheet.html` makes `out/people.png`. Flat drawings only; not yet cards in the 3D house.
 - **Kept from the Shorts, so both read as one channel:** big round head, thick ink line, hook nose, huge veined eyes in fear, black hands and feet, Indian skin tones, warm light against blue night.
 - **New for long films:** taller bodies, real clothes with folds, sleeves with elbows, fingers that hold and point, eyes with whites so we see where they look, ears and full hair, each person's own outline.

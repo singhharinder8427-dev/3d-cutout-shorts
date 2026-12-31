@@ -88,7 +88,7 @@ const FIT = {
 };
 export function drawPerson(c, p, { expr = p.expr || 'calm', look = p.look || [0, 0], arms = p.arms } = {}) {
   const { H, R, S } = p, hy = -(H - R * 1.12), N = hy + R * .84, HY = -H * (p.hip || .37), A = arms(S, N, HY), back = p.hair === 'long';
-  c.save(); c.fillStyle = 'rgba(10,6,14,.28)'; c.beginPath(); c.ellipse(0, 2, S * 1.35, 15, 0, 0, TAU); c.fill();
+  c.save(); c.fillStyle = p.flat ? 'rgba(0,0,0,0)' : 'rgba(10,6,14,.28)'; c.beginPath(); c.ellipse(0, 2, S * 1.35, 15, 0, 0, TAU); c.fill();
   if (back) { shape(c, HAIR.long(0, hy, R).back, p.hairCol || '#0f0b12', 7); }
   const sl = (i) => arm(c, A[i].p, p.slw || 44, p.sleeve, A[i].h, p.hs || 1);
   for (const i of [0, 1]) if (A[i].back) sl(i);
