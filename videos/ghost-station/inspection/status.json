@@ -19,9 +19,14 @@
    "2026-12-31 03:55 UTC",
    "storyboard",
    "voice trimmed to 71.6 s, storyboard written, route tested on paper"
+  ],
+  [
+   "2026-12-31 04:12 UTC",
+   "build",
+   "all beats built, camera check passes, one-go check running"
   ]
  ],
- "stage": "storyboard",
- "note": "voice trimmed to 71.6 s, storyboard written, route tested on paper",
- "time": "2026-12-31 03:55 UTC"
+ "stage": "build",
+ "note": "all beats built, camera check passes, one-go check running",
+ "time": "2026-12-31 04:12 UTC"
 }

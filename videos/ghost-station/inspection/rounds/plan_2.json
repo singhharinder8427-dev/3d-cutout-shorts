@@ -1,0 +1,124 @@
+{
+ "gate": "plan",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-31 04:03 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "7cd8378f028819b55a217ae2f63cfb47fdfcf1f4167cab690b67671790cb461c",
+ "sources": "d32ff014ce439686083db6170127feb878e07fee7c4030089cf679b103237d7d",
+ "items": {
+  "T1": [
+   "pass",
+   "Read the recognised text of the take (out/heard_*.json) against script.txt: every line is there, last words 'तुम वहाँ अकेले हो' at 70.6-71.3 s. Differences are spellings only."
+  ],
+  "T2": [
+   "pass",
+   "Captions in words.json equal the script, and the take says the same words; 1967, 42 and 2009 are heard as numbers only."
+  ],
+  "T3": [
+   "pass",
+   "tighten.py only cuts and cross-fades; no tempo filter in it. 84.34 s to 71.59 s comes from the cut list."
+  ],
+  "T4": [
+   "pass",
+   "Cut list read: no cut under 0.1 s is listed, 0.01 s cross-fades; silencedetect finds only four gaps over 0.22 s. Judged by numbers, not by ear."
+  ],
+  "T5": [
+   "pass",
+   "Last line 67.92-71.6 s: 13 words in 3.6 s, with a 0.23 s breath before 'तो'; no faster than the lines before it."
+  ],
+  "B1": [
+   "pass",
+   "Followed the route arrow by arrow with CAM(): wall crossed at the door (about 37.5 s) and the open window (about 42.9 s) only, rails crossed with no train there. No cut or fade."
+  ],
+  "B2": [
+   "pass",
+   "0-0.9 s last coach passes and is waved off, 0.9-1.4 s it uncovers her, 1.5-3.1 s the lens passes you, 3-4 s closing in on her."
+  ],
+  "B3": [
+   "pass",
+   "60.3-62.3 s measured: her face at x 0.16-0.19, 8-9% of the picture's width, clerk A at 0.50, clerk B at 0.84, nothing overlaps. Her line of sight passes the wall at x 1.77, y 1.07, inside the open window (1.5-2.4, 0.72-1.5). Free for over 2 s."
+  ],
+  "B4": [
+   "pass",
+   "Checked all eleven people in the beats table: each has a feeling with a cause (boy mocks, old man believes, clerks scared then laughing, seller calm because his day is over)."
+  ],
+  "B5": [
+   "pass",
+   "Country station with platform, goods train and signal is in none of the Hindi films listed as used; dress and shoes of the lead (uniform, cap, black shoes) are new."
+  ],
+  "B6": [
+   "pass",
+   "The place paragraph furnishes platform, land and room: barrow, scale, water pot, fire buckets, well, stubble; inside charpoy, block instrument, deity, unpacked bag."
+  ],
+  "B7": [
+   "pass",
+   "Effects section takes lantern, train wind, bell, weeds, sheet and lamp to an end; broken lantern dies with smoke at 38.6 s."
+  ],
+  "B8": [
+   "pass",
+   "Goods train, her question and the bell are named. Voice gap 23.75-24.33 s under the train, 33.9-34.48 s before her question. The engine itself crosses at 21.1 s under spoken words."
+  ],
+  "B9": [
+   "pass",
+   "Camera height stays 0.98-1.08 m through all route keys; no climb or bob."
+  ],
+  "B10": [
+   "pass",
+   "route_check.mjs run: 48.5 m, one note only (you slide out at 1.5 s, on purpose). It now tests her at 60.3-62.3 s, the seller at seven times from 65.6 to 68.2 s, each change of her place, and her start behind you at 32.25 s."
+  ],
+  "B12": [
+   "pass",
+   "The cloth bag now has a row: on his left shoulder, strap across the chest, worn to the end, leaves with him."
+  ],
+  "B11": [
+   "pass",
+   "Seller's head measured every 0.2 s: x 0.33 at 65.6-66.0, 0.34 at 66.6, 0.41 at 66.8, 0.55 at 67.2, 0.73 at 68.0. He is whole in the picture on 'अँधेरे से पहले घर'."
+  ],
+  "HI-T1": [
+   "pass",
+   "About 5.2 syllables a second over 71.6 s, inside the 5.2-5.5 range asked for."
+  ],
+  "HI-T2": [
+   "pass",
+   "silencedetect: 0.27 s at 19.4, 0.46 s at 23.9, 0.55 s at 33.9, 0.40 s at 35.9. The last three are listed in approved.md, the first is before the whistle."
+  ],
+  "HI-B1": [
+   "pass",
+   "Ladder: back (1-7 s), hair (17-19 s), nearer in four gaps (23.1-27.7 s), one eye, close face once (34.4-35.9 s). The viewer sees her at 33 s before you do."
+  ],
+  "HI-B2": [
+   "pass",
+   "Your kind call at 14.2-15.7 s, 'अगली गाड़ी सुबह आएगी', comes back from her at 34.5-35.9 s as the scare."
+  ],
+  "HI-B3": [
+   "pass",
+   "The unpacked bag behind you at 8.9-11 s shows you are new; window measured in the picture then (x 0.68-0.95)."
+  ],
+  "HI-B4": [
+   "pass",
+   "Purulia station with three-script board, gamchha, clay water pot, charpoy, deity with garland, palash trees; reads as Indian and lived in."
+  ],
+  "HI-B6": [
+   "pass",
+   "Measured 28.1-36.1 s: she is not drawn until 32.25 s, then stands exactly on the lens's line through your body (both heads at x 0.71), and leans out to x 0.36, where the empty place is (x 0.34-0.36), beside you at x 0.71-0.73. The empty place is in view from 29.0 to 32.3 s. No rise out of the floor any more."
+  ],
+  "HI-B7": [
+   "pass",
+   "Pointsman now has grey side whiskers and a bald crown with a clean lip, clerk A is clean-shaven with middle-parted oiled hair. A search of the Hindi films' storyboards and cast files finds no man with side whiskers."
+  ]
+ },
+ "faults": [
+  {
+   "at": 66.3,
+   "what": "Props table: the seller's key goes to his pocket in the right fist at 66.4 s, but both his hands are on the bicycle from 66.3 s. He also starts walking at 66.05 s while the key turns until 66.1 s. Pocket the key first, then take the bars.",
+   "weight": "small"
+  },
+  {
+   "at": 32.25,
+   "what": "Two different places for her behind you: HER in time.js says x 0.2 (picture x 0.52, beside you), the lens's line needs x 0.46. Keep her feet on the hidden line when she is first drawn and lean from there, without sliding to 0.2 in view. The new test covers only the first 0.1 s and only her head: check hair, sari and feet to 33.7 s in the picture.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check of round 1: both serious faults are gone when measured, she starts hidden behind you and leans into the empty place, and her face in the window stands free beside the clerks. The small faults sent back are repaired too; two new small ones are for the build. Judged on paper by numbers, no picture exists yet, and I cannot hear the sound."
+}

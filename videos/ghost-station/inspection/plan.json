@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 1,
- "passed": false,
- "time": "2026-12-31 03:58 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2026-12-31 04:03 UTC",
  "subject": "storyboard.md",
- "subject_sha": "0761bbd447b0a6b44d4477294c2e262d929e0ac5a6e4c937ee566412efd468fe",
- "sources": "c2dae8768043e5fdb4a833585f673acd3a153e7611b629ecdb22920864a8c97f",
+ "subject_sha": "7cd8378f028819b55a217ae2f63cfb47fdfcf1f4167cab690b67671790cb461c",
+ "sources": "d32ff014ce439686083db6170127feb878e07fee7c4030089cf679b103237d7d",
  "items": {
   "T1": [
    "pass",
@@ -36,8 +36,8 @@
    "0-0.9 s last coach passes and is waved off, 0.9-1.4 s it uncovers her, 1.5-3.1 s the lens passes you, 3-4 s closing in on her."
   ],
   "B3": [
-   "fail",
-   "The most important results are not visible as written: at 60.6-62.4 s clerk A stands in front of the face in the window, and at 32.4-33.7 s she comes up out of open platform floor instead of from behind you. See faults."
+   "pass",
+   "60.3-62.3 s measured: her face at x 0.16-0.19, 8-9% of the picture's width, clerk A at 0.50, clerk B at 0.84, nothing overlaps. Her line of sight passes the wall at x 1.77, y 1.07, inside the open window (1.5-2.4, 0.72-1.5). Free for over 2 s."
   ],
   "B4": [
    "pass",
@@ -64,16 +64,16 @@
    "Camera height stays 0.98-1.08 m through all route keys; no climb or bob."
   ],
   "B10": [
-   "fail",
-   "route_check.mjs ran: speed, turns and walls are fine, but its list skips three places that fail when measured: her at 60.6-62.4 s, the seller at 66.0-66.8 s, the train gap at 27.75 s."
+   "pass",
+   "route_check.mjs run: 48.5 m, one note only (you slide out at 1.5 s, on purpose). It now tests her at 60.3-62.3 s, the seller at seven times from 65.6 to 68.2 s, each change of her place, and her start behind you at 32.25 s."
   ],
   "B12": [
-   "fail",
-   "The seller's cloth bag (cast table) has no row and no hand at 66-70 s, when both his hands are on the bicycle. All other rows checked have a hand and an end."
+   "pass",
+   "The cloth bag now has a row: on his left shoulder, strap across the chest, worn to the end, leaves with him."
   ],
   "B11": [
-   "fail",
-   "On 'अँधेरे से पहले' (65.87-66.9 s) the man locking up is outside the picture, so the words have no picture for about 0.8 s. The other beats fit, the last ten seconds otherwise included."
+   "pass",
+   "Seller's head measured every 0.2 s: x 0.33 at 65.6-66.0, 0.34 at 66.6, 0.41 at 66.8, 0.55 at 67.2, 0.73 at 68.0. He is whole in the picture on 'अँधेरे से पहले घर'."
   ],
   "HI-T1": [
    "pass",
@@ -100,71 +100,25 @@
    "Purulia station with three-script board, gamchha, clay water pot, charpoy, deity with garland, palash trees; reads as Indian and lived in."
   ],
   "HI-B6": [
-   "fail",
-   "The sentence is simple and right, and both pictures match. But at 28.1-33.7 s the place where she waits and rises is open floor in full view, left of you, not hidden behind you; the key picture breaks there."
+   "pass",
+   "Measured 28.1-36.1 s: she is not drawn until 32.25 s, then stands exactly on the lens's line through your body (both heads at x 0.71), and leans out to x 0.36, where the empty place is (x 0.34-0.36), beside you at x 0.71-0.73. The empty place is in view from 29.0 to 32.3 s. No rise out of the floor any more."
   ],
   "HI-B7": [
-   "fail",
-   "Cast table is full and clothes fit the region, but 'walrus moustache' is not new (Grandmother's Plate cast.js line 9, with a waistcoat) and the pencil moustache is in No One Cries."
+   "pass",
+   "Pointsman now has grey side whiskers and a bald crown with a clean lip, clerk A is clean-shaven with middle-parted oiled hair. A search of the Hindi films' storyboards and cast files finds no man with side whiskers."
   ]
  },
  "faults": [
   {
-   "id": "HI-B6",
-   "at": 32.4,
-   "weight": "serious",
-   "what": "The main scare: she is said to wait 'behind your body and below the picture's sight', lowered 1.1 m. Measured with seen(): from 28.6 to 33.7 s her spot (-0.04, 1.84) is at picture x 0.50 to 0.35, floor at y 0.70-0.79, and your body stands to the right of it (centre x 0.82 to 0.71). So nothing hides her: her hair top would stick out of the platform at y 0.64-0.71 during 'nobody there', and from 32.4 s she comes up through the floor like a lift. Needed: really hidden before the rise (behind your body on the lens's line, then leaning or stepping out from behind your shoulder, or below the platform edge at the rails), tested for every frame 27.8-33.7 s. Also: once up she covers the old place (x 0.36) and so the white stone, though the text promises stone, you and she together; put the stone where it stays in sight."
-  },
-  {
-   "id": "B3",
-   "at": 60.6,
-   "weight": "serious",
-   "what": "The turn back to fear in the joke scene is not visible. Her face 'in the dark window between them' is at x 0.11 (60.6 s), 0.16 (61.4), 0.17 (62.2); clerk A's head is at x 0.23, 0.24, 0.17, much nearer and larger, so he covers most or all of her. Between the two men (x 0.24-0.72) is the shut door, not the window. Move the men, the lens or her so that her face stands free between them for at least 1 s, and add her to the SEE list there."
-  },
-  {
-   "id": "B10",
-   "at": 60.6,
-   "weight": "small",
-   "what": "route_check.mjs does not test her at 58-62.4 s, the seller between 65.6 and 67.2 s, or her hiding place at 28-33.7 s, and it has no test that her changes of place are hidden, although the storyboard says 'tested against the camera for every change'. Add them."
-  },
-  {
-   "id": "B11",
-   "at": 66.0,
-   "weight": "small",
-   "what": "The lens turns left faster than the seller walks: his head is at x -0.01 at 66.0 s, -0.19 at 66.2, -0.10 at 66.6, 0.02 at 66.8. The key turning (65.85-66.1), taking the bicycle (66.3) and the look at the sun fall outside the picture on 'अँधेरे से पहले'. Hold him in frame, then turn with him."
-  },
-  {
-   "id": "B12",
    "at": 66.3,
-   "weight": "small",
-   "what": "The seller's cloth bag has no row in the props table: say where it hangs (bicycle bar or shoulder) from 62.7 s to the end."
+   "what": "Props table: the seller's key goes to his pocket in the right fist at 66.4 s, but both his hands are on the bicycle from 66.3 s. He also starts walking at 66.05 s while the key turns until 66.1 s. Pocket the key first, then take the bars.",
+   "weight": "small"
   },
   {
-   "id": "HI-B7",
-   "at": 43.0,
-   "weight": "small",
-   "what": "The table calls the pointsman new because of his walrus moustache; Grandmother's Plate has a man with a walrus moustache and waistcoat, No One Cries a pencil moustache. Change the moustaches or the reason."
-  },
-  {
-   "at": 27.75,
-   "weight": "small",
-   "what": "She leaves her last place at 27.75 s while still in the gap between flat wagon and closed wagon: the closed wagon's front is at x -0.74 and her body is seen across the rails at x -0.72 to -0.27. She vanishes in open view for one or two frames. From about 27.82 s she is covered."
-  },
-  {
-   "at": 55.3,
-   "weight": "small",
-   "what": "Beat 13 says 'after it, nobody', then a white figure stands there on 'बंद' (56.4 s). In places.js the figure stands from 54.4 s and is in the picture (x 0.37) as soon as the train clears at 55.3 s. Decide: there from the start, or say what hides its arrival."
-  },
-  {
-   "at": 56.8,
-   "weight": "small",
-   "what": "Clerk B starts at 56.8 s at a spot already in the picture (x 0.56) and the text does not say where he was. Have him crouched behind the trunk since the train hid the platform."
-  },
-  {
-   "at": 44.9,
-   "weight": "small",
-   "what": "The board is spelled BEGUNKODAR; every source in sources.md writes Begunkodor. Check a photo of the real board before painting it."
+   "at": 32.25,
+   "what": "Two different places for her behind you: HER in time.js says x 0.2 (picture x 0.52, beside you), the lens's line needs x 0.46. Keep her feet on the hidden line when she is first drawn and lean from there, without sliding to 0.2 in view. The new test covers only the first 0.1 s and only her head: check hair, sari and feet to 33.7 s in the picture.",
+   "weight": "small"
   }
  ],
- "summary": "Story, route, voice trim and the one scary connection are clear and strong on paper, but two key pictures do not work when measured: she would rise out of open floor in full view, and the face in the window is covered by a clerk. The sound plan was judged from the text and the voice by numbers and speech recognition only; I cannot hear it."
+ "summary": "Repair check of round 1: both serious faults are gone when measured, she starts hidden behind you and leans into the empty place, and her face in the window stands free beside the clerks. The small faults sent back are repaired too; two new small ones are for the build. Judged on paper by numbers, no picture exists yet, and I cannot hear the sound."
 }
