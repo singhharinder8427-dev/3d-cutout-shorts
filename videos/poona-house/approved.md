@@ -4,3 +4,4 @@
 - "we can make full stories around it ... a good scary haunted movie": written as a long film (about 12 to 13 minutes), not a Short. Horizontal or vertical: not asked yet.
 - Script v1: 31 Dec 2026, the user: "मुझे स्क्रिप्ट बहुत पसंद आई". They asked for a slow, progressing long film with pauses, not a Short without them. Plan: `long_plan.md`, waiting for their go-ahead. Nothing built or rendered.
 - `tools/script-check.mjs` is made for Shorts: its line count, loop and one-row-per-line logic rules do not fit this length.
+- 31 Dec 2026: the user said yes to horizontal and asked first for the chapter 1 storyboard, showing how every angle is covered. `ch1/storyboard.md` v1 sent, waiting for the verdict. No film frame rendered.
