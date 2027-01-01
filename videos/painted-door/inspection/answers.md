@@ -34,3 +34,9 @@
 - "Flips front to back": that person turns to walk away or into the door and is drawn from behind (rule: whoever walks away is seen from behind).
 - "Jumps" of people (25.07 sitting down on the bench, 34.77 turning with the crate, 69.17 stepping out of the door): a change of drawing at the start of a move.
 - Beat framing: the beat's people are listed only while the beat is about them; the camera leaves the girl at 50.5 and the hatter at 73.35 on purpose.
+
+## Picture gate, round 1: what was done
+- Loaves: her arm is drawn to the loaf every frame and hands it into the other hand; no loaf is ever in the air alone. Crate: he bends and lifts it in both hands. Apron: she takes it off the door, ties it on at the waist, takes the brush from the box.
+- Girl: small bare feet. Sleeper: eyes shut. He turns his back and tiptoes off before the growl, then turns round clutching his belly. A two-shot holds her eyes and his belt. Belt: he drags its end out from the buckle.
+- Drips on the finished coat; broom slides into his lap; alley start earlier; cat grey with bigger ears; dust as soft puffs; lamps and window less orange.
+- Left as they are: the back of his head is the kit's own back view. 69 s: the loaf goes home with him and the next shot is "next evening", said by the voice, with the light changing on the way.

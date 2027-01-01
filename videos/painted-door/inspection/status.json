@@ -29,9 +29,14 @@
    "2027-01-01 21:15 UTC",
    "build",
    "one-go check passes, picture gate"
+  ],
+  [
+   "2027-01-01 22:15 UTC",
+   "build",
+   "picture repairs done, repair check"
   ]
  ],
  "stage": "build",
- "note": "one-go check passes, picture gate",
- "time": "2027-01-01 21:15 UTC"
+ "note": "picture repairs done, repair check",
+ "time": "2027-01-01 22:15 UTC"
 }
