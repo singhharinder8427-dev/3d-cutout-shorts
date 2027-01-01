@@ -1,0 +1,150 @@
+{
+ "gate": "plan",
+ "round": 3,
+ "passed": false,
+ "time": "2027-01-01 20:21 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "33fb3bd780226d9865aeee720fe617f7cbcaf2cc9d9a87b6fa8a3486002a6f43",
+ "sources": "5603d0d9b51aaec7bbe0b686f4857fb7fe44c6fb8f2b2949386864b38c0ca32a",
+ "items": {
+  "T1": [
+   "pass",
+   "Own whisper run on vo.wav and out/heard_850460f4c60b: every script word found, last line ends 'tomorrow' 75.1 s. Only difference: 'pries' (34.7 s) is heard as 'prides', the same in the untrimmed take, so not a trim fault."
+  ],
+  "T2": [
+   "pass",
+   "Own whisper run on vo.wav: 'The next note is gone' is back at 45.66-46.44 s and captions follow it; longest silence is the 0.27 s tail. A different line (seat creaks, cough, chin shakes) is now cut instead."
+  ],
+  "T3": [
+   "pass",
+   "trim.py only removes pauses and that one line; no tempo change. 92.66 -> 75.51 s."
+  ],
+  "T4": [
+   "pass",
+   "RMS scan of vo.wav: no internal silence over 0.22 s. Low ASR scores on 'Never', 'Not', 'He' are the same in the untrimmed take, so no sign of a clipped consonant."
+  ],
+  "T5": [
+   "pass",
+   "63-75 s: words keep their take lengths, pauses like the rest, last line 71.66-75.1 s plus 0.95 s tail."
+  ],
+  "B1": [
+   "pass",
+   "map.js is one curve from frame 0 to LEN, route goes aisle, seats, doors (z 6.5, inside the opening), hall; camera start and end positions match. No cuts or fades planned."
+  ],
+  "B2": [
+   "pass",
+   "Camera samples: 7.2 m in second 0, 5.1 in second 1, 1.9, 2.6; leaves at 0 s, clap 2.1 s. At frame 0 the clapper is small (8.6 m, through the door, behind two rows)."
+  ],
+  "B3": [
+   "fail",
+   "Fixed: 53.9-55.5 man seen in the open doorway, clap and point at himself visible; 64.6-65.5 smile and gold note on screen; 70.8-71.4 'makes room' no longer blocked. Still: 11.4-12.3 no ticket hatch in view, the ticket is a speck, so 'buys another ticket' does not read."
+  ],
+  "B4": [
+   "fail",
+   "Background paragraph and scene.js moods unchanged: 15.0-15.7 townspeople smile or smirk at the handbag hit; no planned reaction to the throw, handbag, slam or memory lines."
+  ],
+  "B5": [
+   "pass",
+   "Concert hall and autumn yard are not among the places in channels/english/STATUS.md; new cast, plum tailcoat, violet dress, red scarf."
+  ],
+  "B6": [
+   "pass",
+   "Room map: stage, curtain, footlights, piano, six rows of chairs, galleries, chandelier, doors; yard has cobbles, leaf pile, ticket hatch, lamp post, trees."
+  ],
+  "B7": [
+   "pass",
+   "Effects section: clap ring and sparks, leaves settle and one stays in his hair, stars, slam dust and poster shake, notes fall and fade."
+  ],
+  "B8": [
+   "pass",
+   "Clap lands on 'claps' 60.06 s with a 0.38 s gap before 'Three' at 61.02 s; maker states the other hits sit on their words with the voice ducked."
+  ],
+  "B9": [
+   "pass",
+   "route_check.mjs run: height 2.9 turns per 10 s (max 3), no wobble; 1.65-2.2 m at people level, 3.5 once at 38-40 s. It still turns height 22 times."
+  ],
+  "B10": [
+   "pass",
+   "Ran route_check.mjs: all PASS, no problems found, turning 29.8 deg/s, 35.8 moves a minute. It has no pop-in or empty-screen test, which is how 24.5 s and 70 s got through."
+  ],
+  "B12": [
+   "pass",
+   "Props table now has the poster flat under the arm, tacks in it from the start, no usher, mittens to lap then seat; stills 20.8, 27.9, 29.1 s agree."
+  ],
+  "B11": [
+   "fail",
+   "Payoff at 64.6-65.5 now right, but at 70.1-70.65, on 'step, the man', the screen shows only leaf pile, cobbles and ticket booth with nobody in it."
+  ],
+  "EN-T1": [
+   "pass",
+   "Longest silence inside vo.wav 0.22 s; tail 0.27 s."
+  ],
+  "EN-B1": [
+   "pass",
+   "Yard: orange, red and yellow leaves, dusk sky with warm horizon, grey stone. Cobbled town yard, so no grass or water; nothing small and colourful is planned on the ground apart from leaves."
+  ],
+  "EN-B4": [
+   "pass",
+   "New section names season, light and ground for all twenty beats in groups; stills show brown boards, red runner, grey cobbles, orange leaves, no veil."
+  ],
+  "EN-B5": [
+   "pass",
+   "About 2.4 s: projection puts the clapper centred at 3.3 m from the front with the rows behind him. No target colour balance stated."
+  ],
+  "EN-B2": [
+   "pass",
+   "No mascot or branding character anywhere in the storyboard."
+  ],
+  "EN-B3": [
+   "fail",
+   "Storyboard still gives a totals line, not beat by beat, and says 37 moves a minute; route_check measures 35.8."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B11",
+   "at": 70.1,
+   "what": "Empty picture in the final gag: from about 70.0 to 70.7 s, while the voice says 'step, the man', no person is on screen (frames 70.1, 70.3, 70.5, 70.65); the lens swings over the leaf pile to the ticket booth. Keep the man on the step, or the manager in the leaves, in frame all the way round.",
+   "weight": "serious"
+  },
+  {
+   "at": 24.55,
+   "what": "The man still pops: 24.5 s walking in the aisle, 24.55-24.7 s gone, 24.75 s standing there again, right on 'the man bites'. scene.js ends the walk at IN (24.54), then puts him in the seat until BITE1-0.6 (24.74), then back at x -0.4.",
+   "weight": "serious"
+  },
+  {
+   "id": "B3",
+   "at": 11.5,
+   "what": "'buys another ticket': no ticket hatch in view and the ticket is barely visible.",
+   "weight": "small"
+  },
+  {
+   "id": "B4",
+   "at": 15.0,
+   "what": "Townspeople still smile or smirk through the throw, handbag and slam with no planned reaction.",
+   "weight": "small"
+  },
+  {
+   "id": "EN-B3",
+   "at": 0.0,
+   "what": "No beat-by-beat comparison with Frozen fruit; the move count (37) is stale.",
+   "weight": "small"
+  },
+  {
+   "at": 55.6,
+   "what": "On 'not her' the manager walks into the foreground and his head covers the man from the chest down, so the point to the stage is hardly seen.",
+   "weight": "small"
+  },
+  {
+   "at": 69.3,
+   "what": "The manager does not land in the leaf pile (LEAF x -0.7) but 1.45 m beside it (LAND2P x 0.75), on bare cobbles, and looks to be standing rather than sitting, unlike the storyboard.",
+   "weight": "small"
+  },
+  {
+   "at": 36.6,
+   "what": "Slam dust reads as rows of white balls on the door.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check from stills and the route check: the found note, the reveal in the doorway and 'makes room' are now visible. Sent back for two things: nobody on screen at 70.0-70.7 s and the man still vanishing and reappearing at 24.55-24.75 s; no sound was judged in this round (I cannot hear)."
+}

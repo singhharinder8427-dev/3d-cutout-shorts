@@ -12,3 +12,9 @@ Small: claps and slam sit on their own words on purpose (voice ducked); tacks ar
 3. "Makes room": the manager stays in the leaves, to one side, until the man has shifted.
 4. Pops: every change of place is walked in the picture (storyboard, "Nobody jumps").
 Small: the cut line is the Maker's to choose (MAKER.md table: longer than 76 s, cut whole lines the story does not need, note which); noted in approved.md. The times from beat 16 are corrected. The poster rides on the door. The woman is in frame from 66 while she shouts; her first word is heard over the pianist's smile.
+
+## Round 3 (plan): 2 serious, both repaired after the last allowed inspection. NOT re-inspected.
+1. 70.0-70.7 s empty screen: the end is now watched from just inside the doors, the man on the step throughout (route check tests 69.6-72.9).
+2. 24.55-24.75 s man blinks out: he stays standing in the aisle after walking there.
+Small: ticket hatch moved into the doorway view (still hardly seen at 11.5); townspeople react to throw, handbag, slam; Frozen fruit comparison and move count written; a second leaf pile where the manager lands; finer slam dust. Left: the manager's head may hide the point to the stage at 55.6.
+Picture: `plan3_fixes.jpg`.

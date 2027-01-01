@@ -11,10 +11,10 @@ Voice `vo.wav` (72.9 s, the user's take, pauses shortened, no speed-up; `trim.py
 ```
 **Route (one line):** from the doors down the aisle (frame 0, the man already clapping-ready) → close on him as he claps → back behind the rows as they turn → forward to the pianist → round to face the doors, the throw through them to the leaf pile and ticket hatch → the row, the handbag → the manager and his thought → mittens at the doors → the bite → the nailed picture → the door frame → the slam → up over the packed rows → round to the piano, the missing note → the manager by the wall → round to the man's face in the door glass → the empty seat, the manager claps → round to the rows turning → the piano → round: the woman, the handbag, out of the doors → the step.
 **No cuts, fades or flashes.** The lens keeps one heading through each passage and moves sideways and in and out; it turns right round only 6 times, each time because the story goes to the other end of the hall.
-**Measured before building** (`route_check.mjs`, framing included: every named subject at its moment): travel 3.4 m/s (Frozen fruit 3.29), turning 30 deg/s (12; was 50 in v1), 37 clear moves a minute (37), 3 % nearly still; fastest turn 177 deg/s (max 375); height changes 1.1 per 10 s (max 3).
+**Measured before building** (`route_check.mjs`, framing included: every named subject at its moment): travel 3.4 m/s (Frozen fruit 3.29), turning 30 deg/s (12; was 50 in v1), 36 clear moves a minute (37), 3 % nearly still; fastest turn 177 deg/s (max 375); height changes 1.1 per 10 s (max 3).
 **Height plan:** 2.1 almost throughout; 2.6 when the rows turn; 3.5 once, over the packed hall; 1.65-1.9 at the door glass and on the step.
 
-**Beside Frozen fruit (EN-B3):** travel 3.4 there 3.29; moves 37 and 37; action in frame 0 in both; each line has its own action and landing; light from bright dusk to lamp glow and back; gag in the last line in both.
+**Beside Frozen fruit (EN-B3):** travel 3.4 there 3.29; moves 36 and 37; action in frame 0 in both; each line has its own action and landing; light from bright dusk to lamp glow and back; gag in the last line in both.
 
 ## Light and colour (E8)
 Autumn evening. Clean neutral light; blue-violet dusk sky outside with a warm low horizon; inside, cream walls, honey-brown floor boards, deep red curtain and cushions, black piano; outside, grey stone, orange, red and yellow leaves, brown trunks. No orange veil, no blue veil.
@@ -68,6 +68,9 @@ Loop: the lens goes from the step back in through the open doors to frame 0 (the
 | Doors (two) | open at frame 0 | the evening wind swings them shut at 6.5-7.4 while the lens looks at the stage; they swing open again 9.8 as he is thrown | | slammed by the manager's right hand 36.3; burst by the manager's back 70.9 | open at the end and at frame 0 |
 | Man's chair, manager's thought cloud, rival and coin bag | cloud grows from the manager's head | | 16.8-19.9 and 50.1-54 | cloud shrinks back | gone |
 | Notes, clap rings, leaves, stars | come from keys, palms, the pile, his head | none | | fade or settle | leaves stay on the ground |
+
+## Beat by beat against Frozen fruit (EN-B3)
+Every line here has its own landing and action (36 moves a minute against 37), 3.4 m/s against 3.29. Hook in action 0-9 s (there: water streaks and farmer from frame 0); gags 9-31 (throw, handbag, theory, mittens, bite, poster: there: mockery, first test); turn at 41-47 (there: the failing test at 32); reason at 49-58 (there: the fact at 53); both sides at 60-69 and sting in the last line in both.
 
 ## Season, light and ground, beat by beat (E8)
 Autumn evening throughout. 1-2, 4-7: warm lamps and clean dusk daylight; honey-brown boards, red runner. 3, 8-10: doors: blue dusk sky, grey cobbles, orange, red and yellow leaves. 11-15: the same hall, lamps; black piano, red curtain. 16-19: as 8-10 and 1-2. 20: grey stone step, brown trunks, orange leaves, lit lamp posts.

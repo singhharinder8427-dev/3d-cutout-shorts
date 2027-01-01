@@ -24,9 +24,14 @@
    "2027-01-01 19:30 UTC",
    "storyboard",
    "storyboard written"
+  ],
+  [
+   "2027-01-01 20:24 UTC",
+   "stuck",
+   "plan gate: 3 rounds used; 2 serious faults of round 3 repaired but not re-inspected; need the user's OK for one more inspection"
   ]
  ],
- "stage": "storyboard",
- "note": "storyboard written",
- "time": "2027-01-01 19:30 UTC"
+ "stage": "stuck",
+ "note": "plan gate: 3 rounds used; 2 serious faults of round 3 repaired but not re-inspected; need the user's OK for one more inspection",
+ "time": "2027-01-01 20:24 UTC"
 }

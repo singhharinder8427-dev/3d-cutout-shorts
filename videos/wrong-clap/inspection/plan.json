@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 2,
+ "round": 3,
  "passed": false,
- "time": "2027-01-01 20:03 UTC",
+ "time": "2027-01-01 20:21 UTC",
  "subject": "storyboard.md",
- "subject_sha": "2068dfa06a1eff2c894887b225dcf23e9f4b37289d42540e3d73cbd9bc019190",
- "sources": "52ff2b875380d3f8f0c478175a45c6b34c5bcb7e99ecab2be630da51c698033b",
+ "subject_sha": "33fb3bd780226d9865aeee720fe617f7cbcaf2cc9d9a87b6fa8a3486002a6f43",
+ "sources": "5603d0d9b51aaec7bbe0b686f4857fb7fe44c6fb8f2b2949386864b38c0ca32a",
  "items": {
   "T1": [
    "pass",
@@ -37,11 +37,11 @@
   ],
   "B3": [
    "fail",
-   "Stills: 55.2 s the man's clap and pointing are hidden by the solid door below the glass, only his face shows; 64.6-65.0 s her smile at the found note is out of frame; 70.6-71.2 s the manager stands in front of the man, so 'makes room' is not seen; 58-59 s the stare at the empty seat is not shown; 11.4-12.3 s no ticket hatch in view. The throw and the leaf landing (9.3-11.1 s) now read."
+   "Fixed: 53.9-55.5 man seen in the open doorway, clap and point at himself visible; 64.6-65.5 smile and gold note on screen; 70.8-71.4 'makes room' no longer blocked. Still: 11.4-12.3 no ticket hatch in view, the ticket is a speck, so 'buys another ticket' does not read."
   ],
   "B4": [
    "fail",
-   "A background paragraph was added, but it gives nothing for the throw, handbag, slam or memory lines; stills at 12.8-18.4 s and 50-56 s show townspeople smirking with no cause."
+   "Background paragraph and scene.js moods unchanged: 15.0-15.7 townspeople smile or smirk at the handbag hit; no planned reaction to the throw, handbag, slam or memory lines."
   ],
   "B5": [
    "pass",
@@ -64,8 +64,8 @@
    "route_check.mjs run: height 2.9 turns per 10 s (max 3), no wobble; 1.65-2.2 m at people level, 3.5 once at 38-40 s. It still turns height 22 times."
   ],
   "B10": [
-   "fail",
-   "route_check.mjs now tests framing but prints PROBLEMS (pianist finds note); its window stops at 64.5 s while 'note' is spoken to 64.8 s, and it does not test who hides whom (70.8 s)."
+   "pass",
+   "Ran route_check.mjs: all PASS, no problems found, turning 29.8 deg/s, 35.8 moves a minute. It has no pop-in or empty-screen test, which is how 24.5 s and 70 s got through."
   ],
   "B12": [
    "pass",
@@ -73,7 +73,7 @@
   ],
   "B11": [
    "fail",
-   "At 'note' (64.6-65.0 s) the screen shows piano and bare stage floor; at 65.4 s the woman's line plays over laughing townspeople without her; storyboard times from beat 16 on are about 2 s late (claps given as 62.2, spoken 60.06; sends given as 70.3, spoken 68.1)."
+   "Payoff at 64.6-65.5 now right, but at 70.1-70.65, on 'step, the man', the screen shows only leaf pile, cobbles and ticket booth with nobody in it."
   ],
   "EN-T1": [
    "pass",
@@ -97,77 +97,54 @@
   ],
   "EN-B3": [
    "fail",
-   "Still a totals line, not beat by beat, and it says 37 moves a minute while route_check now measures 34.9 against Frozen fruit's 37."
+   "Storyboard still gives a totals line, not beat by beat, and says 37 moves a minute; route_check measures 35.8."
   ]
  },
  "faults": [
   {
    "id": "B11",
-   "at": 64.6,
-   "what": "The payoff is still off screen: the pianist starts leaving at 64.45 s and is gone by 64.8 s, while 'the note' is spoken; she still looks worried when she leaves, so the smile is never seen. answers.md calls this the last 0.05 s at the frame edge; that is only where the check window ends.",
+   "at": 70.1,
+   "what": "Empty picture in the final gag: from about 70.0 to 70.7 s, while the voice says 'step, the man', no person is on screen (frames 70.1, 70.3, 70.5, 70.65); the lens swings over the leaf pile to the ticket booth. Keep the man on the step, or the manager in the leaves, in frame all the way round.",
+   "weight": "serious"
+  },
+  {
+   "at": 24.55,
+   "what": "The man still pops: 24.5 s walking in the aisle, 24.55-24.7 s gone, 24.75 s standing there again, right on 'the man bites'. scene.js ends the walk at IN (24.54), then puts him in the seat until BITE1-0.6 (24.74), then back at x -0.4.",
    "weight": "serious"
   },
   {
    "id": "B3",
-   "at": 55.2,
-   "what": "The reveal 'he claps so they'll blame him, not her' cannot be seen: he is behind the closed door and only his face shows in the pane; the silent clap, point at himself and point at the stage are all hidden by wood. Open the door, or stage him in the doorway or raise the hands into the pane.",
-   "weight": "serious"
-  },
-  {
-   "id": "B3",
-   "at": 70.8,
-   "what": "Final gag: the manager walks in front of the man from 70.6 to 71.2 s, so 'the man makes room' is completely hidden (at 71.0 s only the manager is visible).",
-   "weight": "serious"
-  },
-  {
-   "at": 12.4,
-   "what": "People pop in and out in view (first-round note, not addressed): the man vanishes from the yard 12.3 to 12.4 s, appears at the doors 19.9 to 20.0 s, vanishes from them 23.1 to 23.25 s, appears in the doorway 29.5 to 29.65 s, appears in the door glass 51.2 to 51.35 s and vanishes from it 56.15 to 56.35 s. Switch people only while their place is out of frame.",
-   "weight": "serious"
-  },
-  {
-   "id": "B10",
-   "at": 64.6,
-   "what": "Route check still reports a problem, its note window ends before the word does, and it has no occlusion or pop-in test.",
-   "weight": "small"
-  },
-  {
-   "id": "B3",
-   "at": 58.5,
-   "what": "'stares at the empty seat': neither the seat nor a look at it is shown until the mittens appear at the edge at 60 s. 'buys another ticket': the TICKETS hatch is outside the door frame and the ticket just appears in his hand.",
+   "at": 11.5,
+   "what": "'buys another ticket': no ticket hatch in view and the ticket is barely visible.",
    "weight": "small"
   },
   {
    "id": "B4",
    "at": 15.0,
-   "what": "Background people have no planned reaction to the throw, handbag, slam or memory lines and mostly smirk.",
+   "what": "Townspeople still smile or smirk through the throw, handbag and slam with no planned reaction.",
    "weight": "small"
   },
   {
    "id": "EN-B3",
    "at": 0.0,
-   "what": "No beat-by-beat comparison with Frozen fruit; the move count in the storyboard (37) is stale (34.9 measured).",
+   "what": "No beat-by-beat comparison with Frozen fruit; the move count (37) is stale.",
    "weight": "small"
   },
   {
-   "at": 47.0,
-   "what": "'A seat creaks, someone coughs, and her chin begins to shake' was cut from the user's take to stay under 76 s, without the user's yes; say so in the last message.",
+   "at": 55.6,
+   "what": "On 'not her' the manager walks into the foreground and his head covers the man from the chest down, so the point to the stage is hardly seen.",
    "weight": "small"
   },
   {
-   "at": 65.5,
-   "what": "The woman's 'He hates music too!' is not on her: she is out of frame or tiny behind the manager until about 67 s.",
+   "at": 69.3,
+   "what": "The manager does not land in the leaf pile (LEAF x -0.7) but 1.45 m beside it (LAND2P x 0.75), on bare cobbles, and looks to be standing rather than sitting, unlike the storyboard.",
    "weight": "small"
   },
   {
-   "at": 68.4,
-   "what": "scene.js hides the NO CLAPPING poster whenever the right door opens, so it vanishes as the doors burst; the props table says it stays on the door.",
-   "weight": "small"
-  },
-  {
-   "at": 9.6,
-   "what": "The shove is not readable: the manager faces the lens in front of the flying man, and the closed doors open by themselves for him.",
+   "at": 36.6,
+   "what": "Slam dust reads as rows of white balls on the door.",
    "weight": "small"
   }
  ],
- "summary": "Repaired: the note line is back, the throw and leaf landings are in frame and turning is down to 30 deg/s. Still sent back: the found note is off screen, the reveal gestures are hidden by the door, the last 'makes room' is blocked by the manager, and people pop in and out in view; sound judged only by speech recognition and numbers."
+ "summary": "Repair check from stills and the route check: the found note, the reveal in the doorway and 'makes room' are now visible. Sent back for two things: nobody on screen at 70.0-70.7 s and the man still vanishing and reappearing at 24.55-24.75 s; no sound was judged in this round (I cannot hear)."
 }
