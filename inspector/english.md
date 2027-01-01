@@ -4,7 +4,7 @@
 Not read, because other chats were still making them: Avalanche cannon, Chicken glasses.
 
 ## Extra checks for this channel
-**EN-S1** True stories only. Nothing invented is presented as real; invented roles (the rival, the salesman) are named as invented in the description. (user, E1)
+**EN-S1** True or openly made-up stories (E11, 1 Jan 2027). A made-up one is called fiction in the description and has no "true story" or real-fact line. In a true one, nothing invented is presented as real; invented roles (the rival, the salesman) are named as invented in the description. (user, E1)
 **EN-S2** Length: 225-240 words, about 69 s once trimmed, "not shorter". Up to about 76 s has been accepted (Fish plane 76.1, Cherry 74.5). "You" stories: under 55 s, about 165 words. (user, E2, 26 Dec; "you" stories 23 Dec)
 **EN-S3** Hook in the shape that has worked: the odd act, then "not to ..., but to ...". (line 1 of 12 of the 20 films; Frozen fruit, 25.1K views in 16 hours)
 **EN-S4** The full house beats: quoted mockery, calm hero, "You see" stakes, running gag, both sides tested, "You see" fact with a number, "It's like" picture, gag in the last line. Switched off for love stories and "you" stories: no mocker, no invented quotes.
