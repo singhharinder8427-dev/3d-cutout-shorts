@@ -209,6 +209,7 @@ Where it stands: `videos/manali-tent-1/people3d.js` (lying down) and the faint i
 **Hindi channel only:** the full rule is in `channels/hindi/RULES.md` (same number). It does not apply to English videos.
 
 ## 24. At the start of a chat, offer what to make next (user, 25 Dec 2026)
+**The choices are now those of §34 (1 Jan 2027).**
 Offer the open part of a series, a new Hindi Short or a new English Short (`START_HERE.md` section 2a). After each part of a series, save a `CHECKPOINT.md` in the next part's folder: what viewers know, what is open, what to reuse.
 
 ## 25. New setting and new people for every Short (user, 25 Dec 2026)
@@ -283,3 +284,9 @@ The user, in Hindi, translated: "I have already said it 100 times: whether I tal
 - It does not depend on the language of their message, and it beats any general instruction to answer in the user's own language.
 - **What stays in the film's language:** the script, captions, signs and spoken lines of a Hindi film (Devanagari, `channels/hindi/RULES.md` 14). When a Hindi line is quoted in a reply, the sentence round it is English.
 - **What went wrong:** the rule stood only in `guide/hindi.md`; the agent had read it and still answered a Hindi message in Hindi.
+
+## 34. Ask which type of video, before anything else (user, 1 Jan 2027)
+The user, in Hindi, translated: "whenever I come to make a new video, ask me which type of video I want to make: horror, Hindi, vertical video as a Short, or in the long format, or an English video. Save the pipeline of this."
+- **The first question of every new video,** with buttons: Hindi horror Short (vertical) · Hindi horror long film (horizontal) · English video. Wording and where each one leads: `START_HERE.md`, section 2a.
+- Not asked again when the user has already named the type. It includes the questions of §14 and §24.
+- Each type has its own pipeline, and they do not mix: Shorts `SKILL.md`; the long film `channels/hindi/long/README.md` (Hindi only). A long English film does not exist yet: if it is asked for, say so and plan it with the user.

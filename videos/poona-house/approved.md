@@ -38,3 +38,4 @@
 - "Join the film" (1 Jan 2027): join chapters 1 to 9 into one film.
 - 1 Jan 2027: thumbnails for this film are made by the user in ChatGPT from three prompts, not in code; asked for an SEO description and tags (`publish.md`).
 - 1 Jan 2027, later: "Make the thumbnail in code. Don't use any third-party app." Zoomed in, bigger text. This replaces the ChatGPT plan.
+- 1 Jan 2027: **FINISHED.** "Absolutely perfect ... a number one video" (translated). New rules from it: H13, H14, H15 and Standing Order 34.

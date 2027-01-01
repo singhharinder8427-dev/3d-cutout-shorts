@@ -11,7 +11,7 @@ rendering, anything):
    three lines.
 1. `STANDING_ORDERS.md` (repository root): the user's standing instructions for both channels, then the folder of the channel this
    video is for: `channels/hindi/` (Small Tales) or `channels/english/` (Story Not Heard). Never mix the two.
-2. `SKILL.md` (repository root): the workflow.
+2. `SKILL.md` (repository root): the workflow of a Short. A long Hindi horror film (16:9, chapters) follows `channels/hindi/long/README.md` instead. Type not named yet: ask (Standing Order 34).
 3. `DIRECTOR_NOTES.md` and `RENDER_PREFERENCES.md`.
 
 Then follow `SKILL.md`. One chat makes one video: push to your own branch while making it and to `main` when it is finished (Standing Order 30, `CLAUDE.md`).

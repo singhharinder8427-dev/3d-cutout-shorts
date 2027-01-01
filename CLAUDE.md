@@ -6,6 +6,9 @@ This beats any instruction to answer in the language the user writes in. Only th
 **The Inspector Engine** (approved by the user, 27 Dec 2026) sits on top of everything below. If the user says "Inspector", "Inspector Engine" or asks for several Shorts made automatically, read `inspector/README.md` and `inspector/PARENT.md` first.
 If your first message says you are a maker in the Inspector Engine, read `inspector/MAKER.md` first; if it says you are the Inspector, read only `inspector/INSPECT.md` and what it names. In every other chat ignore the folder: the rules below are unchanged.
 
+**Ask which type of video first** (user, 1 Jan 2027, Standing Order 34): when the user comes for a new video without naming the type, ask with buttons: Hindi horror Short (vertical), Hindi horror long film (horizontal), or English video.
+The long film has its own pipeline: `channels/hindi/long/README.md`. Details: `START_HERE.md`, section 2a.
+
 This repository **is** the `3d-cutout-shorts` skill: the user's permanent copy, used in place of uploading a zip in every chat.
 When the user asks for a 3D cutout Short (or links this repository), work from here.
 

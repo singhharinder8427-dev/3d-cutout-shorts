@@ -41,14 +41,16 @@ Your first reply in a chat starts with three short lines before anything else:
 - **Won't repeat:** the items from the list below that matter for this task.
 If you cannot list them, you have not read the files: go back to step 1.
 
-## 2a. Ask what to make next (user, 25 Dec 2026)
-**Before offering any idea run `bash tools/made.sh`** (every video on every branch; user, 27 Dec 2026: ideas already made were offered again). When a chat starts without naming a video, ask one question with three choices, then wait:
-1. **Part 2 of the Manali tent story** (Hindi horror; start from `videos/manali-tent-2/CHECKPOINT.md`)
-2. **A new Hindi Short** (Small Tales); for horror, offer picks from `guide/story_bank_himachal.md`
-3. **A new English Short** (Story Not Heard)
-The choice also answers "Hindi or English?" (Standing Order 14).
+## 2a. Ask which type of video (user, 1 Jan 2027, Standing Order 34)
+**Whenever the user comes for a new video and has not said which type, ask this first, with buttons, in English, and wait:** "What type of video do you want to make?"
+1. **Hindi horror Short** (vertical, Small Tales): `SKILL.md` + `channels/hindi/`. Ideas: `guide/story_bank_himachal.md`, or Part 2 of the Manali tent story (`videos/manali-tent-2/CHECKPOINT.md`).
+2. **Hindi horror long film** (horizontal, about 15 min, Small Tales): **`channels/hindi/long/README.md`** + `channels/hindi/`.
+3. **English video** (vertical Short, Story Not Heard): `SKILL.md` + `channels/english/`.
+A Hindi Short that is not horror, or several Shorts at once (Inspector Engine), can be typed as another answer. The choice also answers "Hindi or English?" (Standing Order 14). If the user has already said it, do not ask again.
+**Before offering any idea run `bash tools/made.sh`** (every video on every branch; user, 27 Dec 2026: ideas already made were offered again).
 
 ## 4. The latest rules for both channels (newest first; full text in `STANDING_ORDERS.md`)
+- **34 (1 Jan 2027): ask which type of video first:** Hindi horror Short, Hindi horror long film, or English video (section 2a).
 - **33 (31 Dec 2026): always answer the user in English,** even when they write in Hindi, Urdu, Punjabi or anything else.
 - **32 (27 Dec 2026): Hindi and English never mix, and only code goes to GitHub.** Films and instructions stay on their own side; `tools/channels.py` stops a commit that breaks this.
 - **30 (26 Dec 2026): one chat, one video.** Running chats never read each other; progress and new instructions stay with the video until it is finished.

@@ -4,7 +4,12 @@ Only Hindi videos. Update after every Hindi Short. Moved here from `START_HERE.m
 
 ## Being made in other chats: do not touch (Standing Order 30)
 Each belongs to the chat that is making it. Do not open its folder, use its notes or report on it, unless the user started this chat for that video. Its progress is in its own folder, not here.
-- **The House With One Extra Hand** (`videos/poona-house/`, branch `claude/awesome-edison-ivce1u`, 31 Dec 2026): real case, Poona 1928, long Hindi horror film.
+- None at the moment.
+
+## The last long film
+**"The House With One Extra Hand"** (`videos/poona-house/`, finished 1 Jan 2027, Hindi, real case, Poona 1928, 16:26, 1920x1080, 9 chapters): the Ketkar house poltergeist, an orphan of eight, and a hand nobody sees.
+**Verdict: "Absolutely perfect ... a number one video".** FINISHED: change nothing. What to do better next time: **H13** (supporting people's expressions) and **H14** (things made properly, touching the ground). Title, description, tags: `publish.md`; thumbnails: `thumb/`.
+The next long film starts from **`long/README.md`** (H15). The house, its people and the case are not to be used again (Standing Order 25). Still open: 2 or 3 Shorts cut from the film, offered, not asked for yet. YouTube results: not known, ask.
 
 ## The last Shorts
 **"Come Tomorrow"** (`videos/come-tomorrow/` on branch `inspector/hindi-3/come-tomorrow`, 31 Dec 2026, Hindi horror, Small Tales, 71.1 s, 19 beats, looped; batch hindi-3): the Naale Ba legend in 1990s Bengaluru, a boy, his mother asleep beside him, and her voice at the door.

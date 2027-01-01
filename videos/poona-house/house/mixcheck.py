@@ -1,5 +1,5 @@
-import sys,wave,numpy as np,importlib.util as u,re,subprocess
-R='/home/user/3d-cutout-shorts/videos/poona-house/'
+import os,sys,wave,numpy as np,importlib.util as u,re,subprocess
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'
 def rd(p): w=wave.open(p); return np.frombuffer(w.readframes(w.getnframes()),'<i2').reshape(-1,2).astype(float)/32768
 for c in sys.argv[1]:
     m=rd(f'{R}ch{c}/out/mix.wav').mean(1)[::6]; vo=np.load(f'{R}ch{c}/out/vo.npy')[:len(m)] if True else 0; vo=vo.astype(float); n=min(len(m),len(vo)); sf=m[:n]-vo[:n]; sp=u.spec_from_file_location('p',f'{R}ch{c}/plan.py'); p=u.module_from_spec(sp); sp.loader.exec_module(p); rms=lambda x:20*np.log10(np.sqrt((x**2).mean())+1e-9); bad=[]

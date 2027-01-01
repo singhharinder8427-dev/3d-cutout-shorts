@@ -126,3 +126,10 @@ Only for Hindi videos. Never apply these to an English one. Moved here from `DIR
 - **Closed as it is:** change nothing in this film, no new render.
 - **Learned:** all four gates passed. The checks measure the camera and single pictures; none asks whether people move through the scene, where they are after the hour changes, or whether a turning body holds together.
 - **Ask later:** YouTube Studio numbers and the retention graph.
+
+## The House With One Extra Hand, the first long film (finished 1 Jan 2027)
+- **Verdict (in Hindi, translated):** "Absolutely perfect: the whole story you made, all the free sound effects you put in between, all the character detailing, everything is perfect ... overall you have made a number one video, there is no doubt about it."
+- **For next time:** better expressions for supporting roles (H13); things made properly, with full contact to the ground (H14).
+- **Said on the way:** test: "mind blowing" sound effects; chapters 1 to 3: "details are on point", yet the ant and the train were too simple, so "everything should have meaning, should look real" (`long/DETAIL.md`); a pen went through a hand in chapter 1, shot 18: "we can't repeat this mistake"; no pendulum-like movement; the narrator's recording is not to be changed; do not work one chapter at a time.
+- **Thumbnails:** first wanted from ChatGPT, then "Make the thumbnail in code. Don't use any third-party app", zoomed in, bigger text. Three delivered (`videos/poona-house/thumb/`).
+- **Description:** for the long film the user asked for an SEO description and tags; Shorts keep the short shape of 26 Dec 2026.

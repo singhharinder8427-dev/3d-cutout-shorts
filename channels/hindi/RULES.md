@@ -133,3 +133,22 @@ How to do it (our working advice, the numbers are ours):
 - For the dance that would have been: her kitchen where it starts, a roof seen from above, the council room, the doctor's study, the bakery, a bridge, the road to the shrine.
 - A place we come back to looks different the second time (H10).
 - Rule 4b still holds: one camera travels through all of them. Places made for a few seconds need less detail than the main one.
+
+### H13. Supporting people have better expressions (user, 1 Jan 2027, The House With One Extra Hand)
+The user, in Hindi, translated: "from now on I want the supporting roles to have better expressions."
+**From the next film on, Shorts and long films:** everyone who is not the hero still acts. It widens Standing Order 13 for this channel.
+How to do it (our working advice, not the user's words):
+- In the storyboard, write for each supporting person in each shot what they feel, why, and what changes in their face during the shot. "Looks on" is not enough.
+- No two people in one picture wear the same face. One is angry, one is afraid, one does not believe it; they react at different moments, the nearest first.
+- Eyes go to the thing that matters, brows and mouth move with it, hands do something of their own. Blinks are never in step.
+- Before stills are shown, look at every supporting face enlarged, one by one.
+
+### H14. What we make is made properly, and everything placed really touches the ground (user, 1 Jan 2027, The House With One Extra Hand)
+Translated: "if we are making a thing, it should be made properly, the detail should be proper, and there should be full contact with the ground if we are placing anything."
+**From the next film on:** every object is finished, and stands, lies or hangs on something real.
+How to do it (our working advice): the lowest point of a thing is on the surface, within a few millimetres, not floating and not sunk; it has a contact shadow; it is checked again after it falls, turns or is put down (a spoon in chapter 9 sank into the table after it turned over).
+Objects get the detail of `channels/hindi/long/DETAIL.md`. A thing that cannot be finished is left out.
+
+### H15. Long Hindi horror films have their own pipeline (user, 1 Jan 2027, The House With One Extra Hand)
+Translated: "attach this to the Hindi horror part ... save its pipeline and save these instructions too, so that next time, when we make a long video, they will be very useful to us."
+Everything is in `channels/hindi/long/README.md`, with the engine that starts a new film. In long films only, cuts, fades and transitions are allowed (user, 31 Dec 2026); Standing Order 4b holds for Shorts as before.
