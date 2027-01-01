@@ -18,3 +18,4 @@
 - 1 Jan 2027: asked for the full script of all parts with who speaks and whether male or female, to record everything in one go: `recording_script.md` (made by `recording.py`).
 - 1 Jan 2027: "Yes, build the chapter. But before rendering the full video, I want you to show me the stills, the QA sheets along the way so that we can decide at the end we need to render this video or not. I want a video where every viewer get engaged and see 100% video and this video go viral." So: build, stills and QA sheet, STOP. No full render before their yes.
 - 1 Jan 2027: "In the shot 18 i think the pen is passing through hand read repo rule we cant repeat this mitake" (fixed in 16, 17, 18 and the watch in 22; rule and gate in ch1/BUILD.md; at the end goes to `channels/hindi/RULES.md`).
+- 1 Jan 2027: "Render Chapter 1" (yes to the full render after the stills and the pen fix).

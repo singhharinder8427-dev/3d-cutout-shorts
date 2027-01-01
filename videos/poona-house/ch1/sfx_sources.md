@@ -1,4 +1,4 @@
-# Recorded sounds in the 30 s test: all public domain (CC0 1.0)
+# Recorded sounds in chapter 1: all public domain (CC0 1.0)
 
 From the research collection FSD50K (Hugging Face `Fhrozen/FSD50k`), whose own list gives each clip's licence (read 31 Dec 2026). Page of a clip: `https://freesound.org/s/<id>/`. No Epidemic Sound, no code-made sound: the heartbeat is a recorded thud, filtered.
 
@@ -36,3 +36,11 @@ From the research collection FSD50K (Hugging Face `Fhrozen/FSD50k`), whose own l
 | 422974 | dev | SFXWind.wav | dkiller2204 |
 | 434548 | dev | Scared Breathing 2.flac | TheCurlyOne |
 | 434549 | dev | Scared Breathing 1.flac | TheCurlyOne |
+| 333027 | dev | Pen_writing_on_paper_record20151219011226.mp3 | growlerr |
+| 349703 | eval | pen writing.wav | DrMaysta |
+| 129678 | dev | crickets | FreethinkerAnon |
+| 393342 | dev | timber-chuckling.aiff | jhx4mp |
+| 159729 | eval | Creaky door closing.wav | lolamadeus |
+| 131876 | dev | Door Slam.wav | sKydran |
+| 125343 | dev | wood stove latch.wav | adeluc4 |
+| 273466 | dev | Big door creak.wav | jemburyturner |
