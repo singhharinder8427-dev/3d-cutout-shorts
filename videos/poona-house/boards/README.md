@@ -26,4 +26,4 @@ Measured, full HD, 4 workers, the same 60 frames: street 0.19 -> 0.41 s a frame,
 - Acting, cameras, cuts, sound and voice are unchanged. The chair in ch2 shot 13 stands alone on purpose: nothing near it.
 - Checks: every shot, pen/watch/book/letter inside a hand = 0, no head newly cut or hidden.
 - Measured at full HD, 4 workers, 60 frames each: 0.29 (ch1), 0.21 (ch2), 0.30 (ch3) s/frame, plus set-up per shot.
-- `house/stills_times.txt` + `house/stills_sheet.py` make the chapter sheets and before/after. Not rendered yet: waiting for the user's yes.
+- `house/stills_times.txt` + `house/stills_sheet.py` make the chapter sheets and before/after. Rendered on the user's yes, 1 Jan 2027: 12 to 13 min per chapter; every-frame check matches the plain version (`out/plain-chapter-N.mp4`).
