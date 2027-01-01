@@ -6,7 +6,7 @@ V = os.path.dirname(os.path.abspath(__file__)); w = wave.open(f'{V}/take_origina
 x = np.frombuffer(w.readframes(w.getnframes()), '<i2').astype(np.float32).reshape(-1, ch).mean(1)
 W = json.load(open(f'{V}/words_take.json'))
 SENT = [(W[i]['end'] + W[i + 1]['start']) / 2 for i in range(len(W) - 1) if re.search(r'[.?!]["”]?$', W[i]['w'])]
-OUT = [(53.49, 55.40)]          # 'The next note is gone.' (line 13): the story does not need it; cut to stay under 76 s
+OUT = [(55.40, 60.27)]          # 'A seat creaks, someone coughs, and her chin begins to shake.': cut to stay under 76 s; the story does not need it
 fr = int(0.005 * sr); n = len(x) // fr; db = 20 * np.log10(np.sqrt(np.mean(x[:n * fr].reshape(n, fr) ** 2, 1)) / 32768 + 1e-9); db = np.convolve(db, np.ones(3) / 3, 'same'); quiet = db < -36
 cuts, i = [], 0
 while i < n:

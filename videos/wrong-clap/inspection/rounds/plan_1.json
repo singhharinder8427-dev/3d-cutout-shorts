@@ -1,0 +1,203 @@
+{
+ "gate": "plan",
+ "round": 1,
+ "passed": false,
+ "time": "2027-01-01 19:33 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "858fe109f0c6111f7858473799adf1e8bfdea92d350100025d3f7ed965cb9693",
+ "sources": "4aac76a17549408356eddcc62943c6ceca4ea1641b63f218e0ade5c5433a3792",
+ "items": {
+  "T1": [
+   "pass",
+   "Own whisper run on vo.wav and out/heard_850460f4c60b: every script word found, last line ends 'tomorrow' 75.1 s. Only difference: 'pries' (34.7 s) is heard as 'prides', the same in the untrimmed take, so not a trim fault."
+  ],
+  "T2": [
+   "fail",
+   "The take has 'The next note is gone.' after 'above the keys' (words_take.json); trim.py cuts it out and script.txt/words.json drop it. Without it nothing says she lost a note, so 'she finds the note' (66.2-67.0 s) has no setup."
+  ],
+  "T3": [
+   "pass",
+   "trim.py only removes pauses and that one line; no tempo change. 92.66 -> 75.51 s."
+  ],
+  "T4": [
+   "pass",
+   "RMS scan of vo.wav: no internal silence over 0.22 s. Low ASR scores on 'Never', 'Not', 'He' are the same in the untrimmed take, so no sign of a clipped consonant."
+  ],
+  "T5": [
+   "pass",
+   "63-75 s: words keep their take lengths, pauses like the rest, last line 71.66-75.1 s plus 0.95 s tail."
+  ],
+  "B1": [
+   "pass",
+   "map.js is one curve from frame 0 to LEN, route goes aisle, seats, doors (z 6.5, inside the opening), hall; camera start and end positions match. No cuts or fades planned."
+  ],
+  "B2": [
+   "pass",
+   "Camera samples: 7.2 m in second 0, 5.1 in second 1, 1.9, 2.6; leaves at 0 s, clap 2.1 s. At frame 0 the clapper is small (8.6 m, through the door, behind two rows)."
+  ],
+  "B3": [
+   "fail",
+   "Beat 3: manager must cross the hall, grab him, walk him about 5 m and shove between 8.9 and 10.0 s. Leaf pile leaves the frame at 10.8-11.2 s and 71.3-71.6 s (landing). Her chin (47.7-48.9 s) is barely framed. The note (66.8 s) is out of frame. 'buys' (11.4 s) is a ticket out of his own jacket, no purchase."
+  ],
+  "B4": [
+   "fail",
+   "Cast gives townspeople only a list (listening, startled, cross, laughing); beats 3, 4, 8, 10, 14-17 and 20 give no feeling, cause or action for anyone in the background."
+  ],
+  "B5": [
+   "pass",
+   "Concert hall and autumn yard are not among the places in channels/english/STATUS.md; new cast, plum tailcoat, violet dress, red scarf."
+  ],
+  "B6": [
+   "pass",
+   "Room map: stage, curtain, footlights, piano, six rows of chairs, galleries, chandelier, doors; yard has cobbles, leaf pile, ticket hatch, lamp post, trees."
+  ],
+  "B7": [
+   "pass",
+   "Effects section: clap ring and sparks, leaves settle and one stays in his hair, stars, slam dust and poster shake, notes fall and fade."
+  ],
+  "B8": [
+   "fail",
+   "Claps at 2.1, 25.8 and 62.2 s, slam 36.3 and handbag 15.7 sit on the very words ('claps' 62.20-62.78, 'slams' 36.30-36.78). No gap in the voice; the 'gap before 63.1' for the biggest clap is 0.3 s."
+  ],
+  "B9": [
+   "pass",
+   "route_check.mjs run: height 2.9 turns per 10 s (max 3), no wobble; 1.65-2.2 m at people level, 3.5 once at 38-40 s. It still turns height 22 times."
+  ],
+  "B10": [
+   "fail",
+   "route_check.mjs passes all its lines, but it never tests whether the subject or heads are in frame, or lens against people (its header says it does). My projection of camAt: leaf pile out at 10.8-11.2 and 71.3-71.6 s, pianist out at 48.9 and 66.8 s."
+  ],
+  "B12": [
+   "fail",
+   "Nails have no hand and show up in the poster corners; the poster is opened at 27.6 s by one hand while the other takes the hammer; the 'usher' who closes the doors at 5-8 s is not in the cast; mittens land on the seat he is sitting on at 25.3-25.6 s."
+  ],
+  "B11": [
+   "fail",
+   "At 10.8-11.2 s the voice says 'autumn leaves' while the lens has already passed the pile; at 48.9 s 'shake' her face is gone; at 66.8 s 'note' the camera has left the piano."
+  ],
+  "EN-T1": [
+   "pass",
+   "Longest silence inside vo.wav 0.22 s; tail 0.27 s."
+  ],
+  "EN-B1": [
+   "pass",
+   "Yard: orange, red and yellow leaves, dusk sky with warm horizon, grey stone. Cobbled town yard, so no grass or water; nothing small and colourful is planned on the ground apart from leaves."
+  ],
+  "EN-B4": [
+   "fail",
+   "Season, light and ground colours are given once for the whole film, not per beat; light 'changes with the story' is claimed (bright dusk to lamp glow to dusk) but no beat says when."
+  ],
+  "EN-B5": [
+   "pass",
+   "About 2.4 s: projection puts the clapper centred at 3.3 m from the front with the rows behind him. No target colour balance stated."
+  ],
+  "EN-B2": [
+   "pass",
+   "No mascot or branding character anywhere in the storyboard."
+  ],
+  "EN-B3": [
+   "fail",
+   "The comparison is a totals line, not beat by beat, and shows 28 moves a minute against Frozen fruit's 37; travel matches (3.3)."
+  ]
+ },
+ "faults": [
+  {
+   "id": "T2",
+   "at": 44.9,
+   "what": "'The next note is gone' cut from the take: the forgotten note is never set up, so the payoff at 66 s is hard to follow. Restore it, or get the user's yes.",
+   "weight": "serious"
+  },
+  {
+   "id": "B3",
+   "at": 9.0,
+   "what": "The throw is impossible in the time: walk to him, grab, march about 5 m to the doors and shove in about 1.1 s (planted steps would slide or teleport). The lens also goes through the same doorway at 10.4-10.8 s, where the manager is shoving.",
+   "weight": "serious"
+  },
+  {
+   "id": "B11",
+   "at": 10.8,
+   "what": "Landing in the leaves is off screen: pile framed only about 10.4-10.7 s, then the lens flies over it (pitch -30, turn to the hatch, 355 deg/s at 11.1 s).",
+   "weight": "serious"
+  },
+  {
+   "id": "B11",
+   "at": 71.3,
+   "what": "Final gag: manager lands at 71.4 s but the pile leaves frame at 71.3 s; the lens also passes through the doorway (70.9 s) as he bursts through it, having looked straight up his flight path at 70.3 s.",
+   "weight": "serious"
+  },
+  {
+   "id": "B3",
+   "at": 48.9,
+   "what": "'her chin begins to shake': pianist enters frame at 48.2 s, drifts to the top edge (48.6-48.8) and is gone by 48.9, with a 298 deg/s turn at 47.9 s. The emotional close-up is never really seen.",
+   "weight": "serious"
+  },
+  {
+   "id": "B11",
+   "at": 66.8,
+   "what": "'she finds the note': pianist out of frame from 66.8 s, so the gold note and her smile, the payoff, are not seen.",
+   "weight": "serious"
+  },
+  {
+   "id": "B10",
+   "at": 10.8,
+   "what": "Route check tests no framing; add per-beat subject-in-frame and lens-against-body checks and re-plan the landings above.",
+   "weight": "serious"
+  },
+  {
+   "id": "B4",
+   "at": 5.0,
+   "what": "Background people have no planned feeling, cause or action in most beats.",
+   "weight": "small"
+  },
+  {
+   "id": "B8",
+   "at": 62.2,
+   "what": "Hero sounds land on the words with no gap.",
+   "weight": "small"
+  },
+  {
+   "id": "B12",
+   "at": 27.6,
+   "what": "Props: nails appear, one-handed poster unroll, unlisted usher, mittens landing on an occupied seat.",
+   "weight": "small"
+  },
+  {
+   "id": "EN-B4",
+   "at": 0.0,
+   "what": "No per-beat season, light and ground.",
+   "weight": "small"
+  },
+  {
+   "id": "EN-B3",
+   "at": 0.0,
+   "what": "28 moves a minute against 37; no beat-by-beat comparison.",
+   "weight": "small"
+  },
+  {
+   "at": 0.0,
+   "what": "The camera turns 50 deg/s on average, four times Frozen fruit (12), with peaks of 355, 298 and 295, in a frame about 33 degrees wide. On a phone this is likely to read as spinning and make the story hard to follow.",
+   "weight": "serious"
+  },
+  {
+   "at": 12.6,
+   "what": "He holds the ticket at the hatch until 12.4 s and is sitting in his seat at 12.6 s; check he is never seen arriving by popping in.",
+   "weight": "small"
+  },
+  {
+   "at": 5.0,
+   "what": "'Three hundred heads': only 14 people are drawn; painted galleries cannot turn, so they will look dead beside the turning rows.",
+   "weight": "small"
+  },
+  {
+   "at": 4.3,
+   "what": "'in the middle': the pianist is not in frame at the second clap, so we do not see he clapped mid-piece.",
+   "weight": "small"
+  },
+  {
+   "at": 75.9,
+   "what": "Loop: the step is in view at frame 0; the two men sitting there at the end vanish at the loop.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The story line, cast and voice are sound, but the plan fails: a recorded line that sets up the note was cut, and measured against the route several key pictures (both leaf landings, the shaking chin, the found note) are out of frame, with an impossible throw and very heavy turning. Sound judged by numbers and speech recognition only; I cannot hear."
+}
