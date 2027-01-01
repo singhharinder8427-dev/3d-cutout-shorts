@@ -8,6 +8,9 @@ From the record: 23 April 9.45, the letter, body bent forward, arms hanging away
 
 Rules for the build: no swaying people; cuts and fades allowed; nothing passes through a hand (`w.hold`, see `ch1/BUILD.md`); Ramkrishna needs a solid body (he hangs in the air); stills and QA sheet before any render.
 
-## Built (1 Jan 2027), waiting for the user's yes to render
+## Built and rendered (1 Jan 2027), waiting for the user's verdict
 `house/tools.js` (acting and camera in short form, `Man` = solid Ramkrishna, `pushHand`), `house/places.js` (rooms, street, props), `house/film.js`, `house/sheet.py` (voice plan check and QA sheet). `ch2/scene.js` 17 shots, 90 s; `ch3/scene.js` 20 shots, 97 s; `plan.py` in each = where the voice sits. `c1`, `house`, `qa.html` inside ch2 and ch3 are links.
 After the yes: sound (ch1/sound.py is the model), captions, fade in of chapter 2, render (about 13 min each), full watch.
+
+Rendered: `ch2/out/pune-house-chapter-2.mp4` (90 s), `ch3/out/pune-house-chapter-3.mp4` (97 s). Render speed 0.18 to 0.19 s a frame. `house/finish.sh` joins picture, sound, captions; `house/snd.py` is the sound kit for the next chapters.
+Found only in the real frames, so always look for them: a pose held still for 2 s (the prank), a page sinking into a page, a limb that flips in under 0.2 s, one frame flashes (measure every frame for sudden changes outside the cuts).
