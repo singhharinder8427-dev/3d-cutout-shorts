@@ -27,3 +27,4 @@
 - 1 Jan 2027: "Detail 3 shots first" (street, bookshelf, Miss Kohn under the banyan; before/after stills and real render time; then they decide about the rest).
 - 1 Jan 2027: "Detail all 3 chapters" (after seeing the 3 detailed shots). Order: detail everything, stills, then STOP; render only after their yes. Acting, cameras, timing, sound unchanged.
 - 1 Jan 2027: "Render all 3 chapters" (chapters 1 to 3 with full detail).
+- 1 Jan 2027, after the detailed chapters 1 to 3: "Everything is perfect, just perfect... details are on point." **Chapters 1, 2 and 3 are LOCKED: "We won't fix anything else."** From chapter 4 on: more detailed still, "everything should have meaning, should look real". Named as not detailed enough: the ant on the sill under the floating feet (ch3), the train (ch3). The standard is in `DETAIL.md`.
