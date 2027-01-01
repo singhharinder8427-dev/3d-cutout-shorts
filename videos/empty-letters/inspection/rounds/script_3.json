@@ -1,0 +1,94 @@
+{
+ "gate": "script",
+ "round": 3,
+ "passed": false,
+ "time": "2027-01-01 19:14 UTC",
+ "subject": "script.txt",
+ "subject_sha": "8196178005eab8c5d0d796ff0361e1a09a02f29b07163f4c97c0007b18ff61c0",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "sources.md says original fiction with no facts claimed true; no line of the 20 states a real fact, and there are no sources to open"
+  ],
+  "S2": [
+   "pass",
+   "ran script-check: 239 words, 9 pass, 2 warn, 1 FAIL; the only FAIL is the missing 'You see' lines, listed as switched off in approved.md (E11)"
+  ],
+  "S3": [
+   "pass",
+   "every line has a picture: envelope (1-4), notice (5), postman on bike (6), candle and sleeve (8), barrel and fish (9-10), tulips (11), empty desk (12), flat bag (14), postbox queue (18-20); line 17 is the most talk-like but can be drawn as envelopes filling the bag"
+  ],
+  "S4": [
+   "fail",
+   "line 12 'the boss fires him': the clerk has not been named since line 4, lines 9-11 use 'he/him' for the boss, and the postman (line 6) is the other man in play, so the ear cannot tell who is sacked. Line 9 also brings in 'the other culprit' with nobody having suggested an accomplice"
+  ],
+  "S5": [
+   "pass",
+   "searched videos/*/script.txt for envelope, stamp, postbox, fish, barrel, florist, candle, fire, in line: premise and twist not used. Nearest is Iceland lava's hat catching fire (its line 2) against the sleeve here; different enough"
+  ],
+  "S6": [
+   "pass",
+   "no real or named people; nobody dies or is hurt beyond a tulip whack and a singed sleeve"
+  ],
+  "S7": [
+   "pass",
+   "last line, clerk holding out a stamp, leads back into line 1, the clerk mailing an envelope; no 'subscribe'"
+  ],
+  "EN-S1": [
+   "pass",
+   "sources.md and approved.md call it fiction; no 'true story' or real-fact line in the script. The description is not written yet and must say it is fiction"
+  ],
+  "EN-S2": [
+   "pass",
+   "239 words by script-check, about 68 s at 210 wpm; inside 225-240"
+  ],
+  "EN-S3": [
+   "pass",
+   "line 1 is the odd act then 'not with a letter, but with nothing inside'; the shape is there, though the wording is clumsy (see also)"
+  ],
+  "EN-S4": [
+   "pass",
+   "quoted jibe line 3, calm clerk line 4, stamp running gag lines 2, 3 and 20, boss tries his theory twice (lines 8, 9-11), gag in line 20; 'You see', 'It's like' and number listed as switched off in approved.md"
+  ],
+  "EN-S5": [
+   "pass",
+   "'The Clerk Who Mailed Himself Empty Letters': 'The ___ Who ___', 7 words, does not give away the postman reason"
+  ]
+ },
+ "faults": [
+  {
+   "id": "S4",
+   "at": 12,
+   "what": "Script line 12 (about 40 s): 'the boss fires him' - 'him' has no clear owner. The clerk was last named 8 lines earlier, and the lines just before use 'him' for the boss. This is the story's turn. Say 'the boss fires the clerk'.",
+   "weight": "serious"
+  },
+  {
+   "id": "S4",
+   "at": 9,
+   "what": "Script line 9: 'to catch the other culprit' - no second culprit has been brought in. Something like 'to catch whoever reads the code' would follow from line 7.",
+   "weight": "small"
+  },
+  {
+   "at": 1,
+   "what": "Line 1: 'mails an envelope ... not with a letter, but with nothing inside' says the same thing twice and reads oddly ('mails ... with nothing inside').",
+   "weight": "small"
+  },
+  {
+   "at": 4,
+   "what": "Line 4: 'addressing tomorrow's' comes right after 'stamp', so by ear it is 'tomorrow's stamp'. 'addressing tomorrow's envelope' is clear.",
+   "weight": "small"
+  },
+  {
+   "at": 15,
+   "what": "Lines 15-16: 'my last round' and 'this round closes' is British postal wording; a general or American listener may not get that 'round' means his route, and this is the reveal.",
+   "weight": "small"
+  },
+  {
+   "at": 3,
+   "what": "Line 3: 'Another stamp thrown to the wind!' is not a natural idiom and sounds like the stamp blew away.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The story is original, loops well and fits the length, but the turn at line 12 is unclear because 'him' does not say the clerk is the one fired. Fix that one serious line; the other wording points are small. Judged by reading only; nothing was heard."
+}

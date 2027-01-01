@@ -4,9 +4,14 @@
    "2027-01-01 19:10 UTC",
    "script",
    "script written, going to inspection"
+  ],
+  [
+   "2027-01-01 19:14 UTC",
+   "stuck",
+   "script gate: 3 rounds used; last serious fault repaired, needs one extra inspection"
   ]
  ],
- "stage": "script",
- "note": "script written, going to inspection",
- "time": "2027-01-01 19:10 UTC"
+ "stage": "stuck",
+ "note": "script gate: 3 rounds used; last serious fault repaired, needs one extra inspection",
+ "time": "2027-01-01 19:14 UTC"
 }
