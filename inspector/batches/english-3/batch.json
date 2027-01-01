@@ -1,0 +1,42 @@
+{
+ "batch": "english-3",
+ "channel": "english",
+ "parent": "session_012R7ivDv4zSs2XhKF3GcGTV",
+ "parent_branch": "claude/lucid-planck-d9mlbo",
+ "made": "2027-01-01 19:06 UTC",
+ "videos": [
+  {
+   "slug": "wrong-clap",
+   "title": "The Man Who Clapped at the Wrong Moment",
+   "idea": "At every town concert a man claps loudly in the middle of the music and gets thrown out. Late on we learn the young pianist sometimes freezes and forgets her notes: he claps so the crowd blames him, not her. The manager bans him; that night she freezes, the hall goes silent, and the manager slowly starts clapping.",
+   "notes": "User, 1 Jan 2027: \"Want you to run the three of these scripts parallelly ... start three separate chats and start making scripts and all.\" Earlier: \"I want that sort of stories ... so engaging that I can't get my eyes off from those videos\", and \"Allow made-up stories\". THIS IS A MADE-UP STORY (rule E11 in channels/english/RULES.md): never presented as true. No \"true story\", no \"You see\" fact line, no real named people or real places claimed, no research for facts; sources.md says it is original fiction; publish.md says it is a made-up story. If script-check FAILs only because there is no \"You see\" line or quoted mockery, write in approved.md that this style switches that off. Shape: one person does something that makes no sense; the viewer learns why only late (about three quarters in); an early guess that is wrong, a sudden turn, then a final sting that answers line 1. Each line has something to see. Original only: do not copy any other channel, comic or known tale. 225-240 words (E2). People: the locked style kit/english (E10). Frozen fruit is the reference for camera and energy (E7). Colours E8. THREE SISTER FILMS are made at the same time; do not use their places or jokes: (1) a town concert hall on an autumn evening, a man who claps; (2) a steep narrow street in high summer at dusk, a woman who paints her door; (3) a 1950s seaside post office and postbox on a windy spring day, a clerk who mails empty letters. The clap is the hero sound.",
+   "sources": [
+    "none: original made-up story"
+   ],
+   "branch": "inspector/english-3/wrong-clap",
+   "session": "session_012R7ivGjbnRYacYBdfDHFad"
+  },
+  {
+   "slug": "painted-door",
+   "title": "The Woman Who Painted Her Door Every Night",
+   "idea": "Every evening a woman paints her front door a new colour and the street thinks she has lost her mind. The colour is a secret signal: blue means free bread at her back window tonight, so hungry families never have to ask. The neighbour who complained loudest is caught creeping to the window, and gets the biggest loaf.",
+   "notes": "User, 1 Jan 2027: \"Want you to run the three of these scripts parallelly ... start three separate chats and start making scripts and all.\" Earlier: \"I want that sort of stories ... so engaging that I can't get my eyes off from those videos\", and \"Allow made-up stories\". THIS IS A MADE-UP STORY (rule E11 in channels/english/RULES.md): never presented as true. No \"true story\", no \"You see\" fact line, no real named people or real places claimed, no research for facts; sources.md says it is original fiction; publish.md says it is a made-up story. If script-check FAILs only because there is no \"You see\" line or quoted mockery, write in approved.md that this style switches that off. Shape: one person does something that makes no sense; the viewer learns why only late (about three quarters in); an early guess that is wrong, a sudden turn, then a final sting that answers line 1. Each line has something to see. Original only: do not copy any other channel, comic or known tale. 225-240 words (E2). People: the locked style kit/english (E10). Frozen fruit is the reference for camera and energy (E7). Colours E8. THREE SISTER FILMS are made at the same time; do not use their places or jokes: (1) a town concert hall on an autumn evening, a man who claps; (2) a steep narrow street in high summer at dusk, a woman who paints her door; (3) a 1950s seaside post office and postbox on a windy spring day, a clerk who mails empty letters. Who the neighbour is must be planted early. Make clear how families know the code without the viewer knowing too soon.",
+   "sources": [
+    "none: original made-up story"
+   ],
+   "branch": "inspector/english-3/painted-door",
+   "session": "session_012R7ivFTriVZm7oA6Jf7kvS"
+  },
+  {
+   "slug": "empty-letters",
+   "title": "The Clerk Who Mailed Himself Empty Letters",
+   "idea": "Every morning a clerk posts an empty envelope to his own desk and his boss is furious about the wasted stamps. Late on we learn the old postman will lose the job if the round gets too little mail. The boss fires the clerk, then is seen at the postbox, mailing himself an envelope.",
+   "notes": "User, 1 Jan 2027: \"Want you to run the three of these scripts parallelly ... start three separate chats and start making scripts and all.\" Earlier: \"I want that sort of stories ... so engaging that I can't get my eyes off from those videos\", and \"Allow made-up stories\". THIS IS A MADE-UP STORY (rule E11 in channels/english/RULES.md): never presented as true. No \"true story\", no \"You see\" fact line, no real named people or real places claimed, no research for facts; sources.md says it is original fiction; publish.md says it is a made-up story. If script-check FAILs only because there is no \"You see\" line or quoted mockery, write in approved.md that this style switches that off. Shape: one person does something that makes no sense; the viewer learns why only late (about three quarters in); an early guess that is wrong, a sudden turn, then a final sting that answers line 1. Each line has something to see. Original only: do not copy any other channel, comic or known tale. 225-240 words (E2). People: the locked style kit/english (E10). Frozen fruit is the reference for camera and energy (E7). Colours E8. THREE SISTER FILMS are made at the same time; do not use their places or jokes: (1) a town concert hall on an autumn evening, a man who claps; (2) a steep narrow street in high summer at dusk, a woman who paints her door; (3) a 1950s seaside post office and postbox on a windy spring day, a clerk who mails empty letters. Call the postman by role; the reason must be planted with something visible (a notice about closing the round).",
+   "sources": [
+    "none: original made-up story"
+   ],
+   "branch": "inspector/english-3/empty-letters",
+   "session": "session_012R7ivEQexLxwSVzdqGbyB9"
+  }
+ ]
+}

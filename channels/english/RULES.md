@@ -8,6 +8,8 @@ Look, name and about text: `brand/README.md`. Script: `SCRIPT_GENERATOR.md`.
 ## E1. True stories only (22 Dec 2026)
 The channel's line is "True stories you missed." Every fact stated as true has two independent sources. No mascot, never a character in the branding.
 
+**Changed by E11 (1 Jan 2027):** made-up stories are now allowed too. The two-source rule still covers everything stated as true.
+
 ## E2. Length: like Frozen Fruit, about 69 s (user, 26 Dec 2026)
 225-240 words, not shorter. Said after Frozen Fruit's first results: "double down" on that style. Longer when the user approves it (Avalanche cannon: 79.5 s).
 
@@ -61,3 +63,10 @@ Unused ideas for both are in `NOTES.md` in this folder.
 - **More items on shirts:** tie, belt, a hanky in the pocket, pockets, patches, suspenders, pens, badges. At least three on every main person, two on background people (our numbers, to be corrected by the user), fitting the job and the year.
 - **People must not look alike:** own hair, silhouette, clothing colour and boots. New people in every film (Standing Order 25).
 - **English only.** Never in a Hindi film. Finished English films are not changed.
+
+## E11. Made-up stories are allowed (user, 1 Jan 2027)
+"Allow made-up stories". Said after asking for Rick's Clips style stories ("stories that has never been heard ... so engaging").
+- An English film may tell an invented story. True stories stay allowed, and still need two sources per fact (E1).
+- **An invented story is never presented as true** (proposed to the user with the choice): no "true story", no "You see" fact line about invented events, no real named people, and the description says it is fiction.
+- Original only: no retelling of another channel's story, a webcomic or a known tale.
+- The channel line "True stories you missed." is unchanged for now; the user has not decided on a new one.

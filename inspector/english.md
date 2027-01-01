@@ -4,10 +4,10 @@
 Not read, because other chats were still making them: Avalanche cannon, Chicken glasses.
 
 ## Extra checks for this channel
-**EN-S1** True stories only. Nothing invented is presented as real; invented roles (the rival, the salesman) are named as invented in the description. (user, E1)
+**EN-S1** True or openly made-up stories (E11, 1 Jan 2027). A made-up one is called fiction in the description and has no "true story" or real-fact line. In a true one, nothing invented is presented as real; invented roles (the rival, the salesman) are named as invented in the description. (user, E1)
 **EN-S2** Length: 225-240 words, about 69 s once trimmed, "not shorter". Up to about 76 s has been accepted (Fish plane 76.1, Cherry 74.5). "You" stories: under 55 s, about 165 words. (user, E2, 26 Dec; "you" stories 23 Dec)
 **EN-S3** Hook in the shape that has worked: the odd act, then "not to ..., but to ...". (line 1 of 12 of the 20 films; Frozen fruit, 25.1K views in 16 hours)
-**EN-S4** The full house beats: quoted mockery, calm hero, "You see" stakes, running gag, both sides tested, "You see" fact with a number, "It's like" picture, gag in the last line. Switched off for love stories and "you" stories: no mocker, no invented quotes.
+**EN-S4** The full house beats: quoted mockery, calm hero, "You see" stakes, running gag, both sides tested, "You see" fact with a number, "It's like" picture, gag in the last line. Switched off for love stories and "you" stories: no mocker, no invented quotes. Also switched off for made-up mystery stories (E11): no "You see" lines; the reason is held back until late, and script-check FAILs for those lines are listed in `approved.md` as switched off.
 **EN-S5** Title: "Why ___", "How ___" or "The ___ That/Who ___", 4-8 plain words, not giving the answer away.
 **EN-T1** Pauses about 0.2 s between sentences and 0.1 s inside, "like the Frozen fruit Short". Longest silence in the finished takes: 0.15 to 0.42 s. (user, Elephant fence)
 **EN-B1** Outdoor scenes are colourful: thick grass with small flowers in two or three colours, light that changes with the story, water with reflections and a natural shore. (user, E6, Fish plane)
