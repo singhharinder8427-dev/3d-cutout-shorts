@@ -62,7 +62,7 @@ export function buildStreet(w) {
     { const r = roof(4.2, 4, 1.25, slate); r.position.set(-1.1, 3.5, -4); add(r); }
     add(M(box(0.5, 1.1, 0.5, -2.4, 4.55, -4.6), brick('#b5563c', [1, 2]))); add(M(box(0.6, 0.12, 0.6, -2.4, 5.14, -4.6), dark));
     // inside, seen through the back window and the open door
-    add(M(box(2.6, 2.4, 0.1, -1.2, 1.4, -4.9), SD('#f3cf8a', { emissive: '#b5702a', emissiveIntensity: 0.35 }), false)); add(M(box(1.4, 2.2, 0.1, -1.15, 1.1, -3.1), SD('#6a4a36', { emissive: '#3a2418', emissiveIntensity: 0.3 }), false));
+    add(M(box(2.6, 2.4, 0.1, -1.2, 1.4, -4.9), SD('#e6cda4', { emissive: '#8a6a40', emissiveIntensity: 0.25 }), false)); add(M(box(1.4, 2.2, 0.1, -1.15, 1.1, -3.1), SD('#6a4a36', { emissive: '#3a2418', emissiveIntensity: 0.3 }), false));
     const sh = wood('#8a5a30'); add(M(box(1.5, 0.06, 0.3, -1.2, 1.75, -5.05), sh)); add(M(merge([0, 1, 2, 3].map((i) => ball(0.13, -1.75 + i * 0.36, 1.86, -5.0, 1.2, 0.7, 0.9))), SD('#d99a4e')));
     add(M(box(1.5, 0.07, 0.2, -1.2, 0.93, -6.1), wood('#7a4a26')));
     // the shutter slides up out of the way
@@ -130,6 +130,6 @@ export function buildStreet(w) {
   for (const [z, y] of [[4.6, 3.7], [15.5, 2.3], [25, 1.2]]) { const pts = Array.from({ length: 25 }, (_, i) => V(-5.3 + (i / 24) * 10.6, y - 0.55 * Math.sin((i / 24) * Math.PI), z)); add(M(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 40, 0.012, 5), dark, false)); pts.slice(1, -1).forEach((p, i) => { const f = M(new THREE.ShapeGeometry(new THREE.Shape([new THREE.Vector2(-0.14, 0), new THREE.Vector2(0.14, 0), new THREE.Vector2(0, -0.3)])), SD(FLAG[i % 5], { side: THREE.DoubleSide }), false); f.position.copy(p); add(f); steps.push((T) => { f.rotation.x = 0.16 * Math.sin(T * 2.4 + i * 0.9 + z); }); }); }
   // smoke from her chimney, all film long
   { const puffs = Array.from({ length: 14 }, (_, i) => { const p = noRay(M(new THREE.SphereGeometry(0.16, 8, 6), SD('#e6e6ee', { transparent: true, opacity: 0.5 }), false, false)); p.userData.flies = 'chimney smoke'; p.userData.popOk = 'smoke'; add(p); return p; }); steps.push((T) => puffs.forEach((p, i) => { const u = ((T * 0.22 + i / 14) % 1 + 1) % 1; p.position.set(-2.4 + u * 0.9 + 0.12 * Math.sin(u * 9 + i), 5.25 + u * 2.4, -4.6); p.scale.setScalar(0.3 + 1.7 * u); p.material.opacity = 0.5 * (1 - u) * sm(0, 0.12, u); })); }
-  steps.push((T) => { const h = HOUR(T), on = clamp01(h - 1); for (const l of lamps) l.material.emissiveIntensity = 0.15 + 1.6 * on; lampL.intensity = 3 * on; winL.intensity = 5 * clamp01(h - 1.6); });
+  steps.push((T) => { const h = HOUR(T), on = clamp01(h - 1); for (const l of lamps) l.material.emissiveIntensity = 0.15 + 1.6 * on; lampL.intensity = 3 * on; winL.intensity = 3.5 * clamp01(h - 1.6); });
   return api;
 }

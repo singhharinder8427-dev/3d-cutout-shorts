@@ -27,20 +27,20 @@ const BEATS = [
   [0, { her: [[0.5, 9]] }, [10, 13], [['door', 'door', [13], 0.06], ['her', 'her', [10], 0.04]]],
   [17, { her: [[0, 99]] }, [17, 19, 25], [['door', 'door', [17, 20, 25], 0.05]]],
   [26, { hatter: [[W(26), 99]] }, [27, 29], [['hatter', 'hatter', [29], 0.06]]],
-  [30, { hatter: [[0, 99]] }, [32, 39], [['hatter', 'hatter', [32], 0.03]]],
-  [42, { hatter: [[0, 99]] }, [44, 52], [['hatter', 'hatter', [44, 52], 0.05]]],
-  [56, { hatter: [[W(62), 99]] }, [63, 66], [['hatter', 'hatter', [66], 0.03]]],
-  [68, { hatter: [[W(70), W(77)]], girl: [[W(79), E(83)]] }, [71, 78, 84], [['hatter', 'hatter', [71], 0.03], ['girl', 'girl', [81, 84], 0.015]]],
+  [30, { hatter: [[0, 14.4], [16.2, 99]] }, [32, 39], [['hatter', 'hatter', [32], 0.03]]],
+  [42, { hatter: [[0, 20.1]] }, [44, 52], [['hatter', 'hatter', [44, 52], 0.05]]],
+  [56, { hatter: [[23.7, 99]] }, [63, 66], [['hatter', 'hatter', [66], 0.03]]],
+  [68, { hatter: [[26.2, W(77)]], girl: [[W(79), E(83)]] }, [71, 78, 84], [['hatter', 'hatter', [71], 0.03], ['girl', 'girl', [81, 84], 0.015]]],
   [86, { hatter: [[W(91), W(95)]] }, [88, 92, 97], [['hatter', 'hatter', [92], 0.03]]],
   [98, { her: [[0, 99]] }, [104], [['her', 'her', [104], 0.08]]],
   [105, { her: [[0, 99]] }, [107, 112, 118], [['her', 'her', [107, 118], 0.05]]],
-  [119, { hatter: [[W(122), 99]] }, [120, 123], [['hatter', 'hatter', [126], 0.03]]],
+  [119, { hatter: [[44.2, 99]] }, [120, 123], [['hatter', 'hatter', [126], 0.03]]],
   [134, { her: [[W(139), 99]], girl: [[W(145), W(148)]] }, [137, 143, 146, 148], [['her', 'her', [140, 143], 0.03]]],
   [151, {}, [153, 158, 162], [['door', 'door', [153], 0.005]]],
   [165, { nosyA: [[W(173), 99]] }, [166, 169, 173], [['door', 'door', [169, 173], 0.03]]],
   [176, { hatter: [[W(182), 99]] }, [179, 184], [['hatter', 'hatter', [184], 0.05]]],
   [189, { hatter: [[W(196), 99]], her: [[W(189), W(193)]] }, [193, 195, 198], [['hatter', 'hatter', [199], 0.04]]],
   [202, { hatter: [[W(211), 99]], her: [[W(205), W(209)]] }, [205, 208, 212], [['door', 'door', [208], 0.04], ['hatter', 'hatter', [212, 215], 0.04]]],
-].map(([word, stars, keys, focus]) => ({ word, build: (s) => beat(s, stars, keys, focus) }));
+].map(([word, stars, keys, focus], n) => ({ word, size: [0, 3, 4, 6].includes(n) ? 'wide' : undefined, build: (s) => beat(s, stars, keys, focus) }));
 const SHOTS = onWords(WORDS, BEATS); SHOTS[SHOTS.length - 1].to = LEN; void END; void E;
-export default film({ words: WORDS, tech: { pcss: true, ao: true, sunSize: 0.018 }, shots: SHOTS.map((s) => ({ from: s.from, to: s.to, build: () => s.build(s) })) });
+export default film({ words: WORDS, tech: { pcss: true, ao: true, sunSize: 0.018 }, shots: SHOTS.map((s) => ({ from: s.from, to: s.to, size: s.size, build: () => s.build(s) })) });
