@@ -33,3 +33,4 @@ export function passage(w) { const s = w.scene; s.background = new THREE.Color('
   const bench = new THREE.Group(); bench.position.set(-2.7, 0, -.55); s.add(bench); bench.add(mesh(roundedBox(1.1, .06, .4, .015), mid, 0, .46, 0)); for (const x of [-.45, .45]) for (const z of [-.14, .14]) bench.add(mesh(roundedBox(.06, .44, .06, .01), dark, x, .22, z)); const pot = [[0, 0], [.09, 0], [.15, .07], [.155, .13], [.1, .2], [.06, .23], [.085, .26], [.07, .262], [0, .2]].map(([a, b]) => new THREE.Vector2(a, b)); const p = mesh(new THREE.LatheGeometry(pot, 32), brass, -2.95, .49, -.55); s.add(p); for (let i = 0; i < 3; i++) s.add(mesh(roundedBox(.26, .04, .19, .006), mat(['#7a2f2a', '#3d4a72', '#8c6a2f'][i]), -2.45, .51 + i * .042, -.52));
   sunlit(w, V(-.55, .72, .62), '#ffe0a8', 2.6, '#c4c0d8', '#7a4a30', 1.15, 4); return { dark, mid, iron, brass }; }
 export { INK, sm };
+export { wood, sunlit };

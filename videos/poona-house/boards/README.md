@@ -7,3 +7,7 @@ Chapter 3, shot 5: the cut sits in his own pause before "रामकृष्�
 From the record: 23 April 9.45, the letter, body bent forward, arms hanging away, feet off the floor, as if gripped round the waist, face bright and surprised, "just come from Karjat".
 
 Rules for the build: no swaying people; cuts and fades allowed; nothing passes through a hand (`w.hold`, see `ch1/BUILD.md`); Ramkrishna needs a solid body (he hangs in the air); stills and QA sheet before any render.
+
+## Built (1 Jan 2027), waiting for the user's yes to render
+`house/tools.js` (acting and camera in short form, `Man` = solid Ramkrishna, `pushHand`), `house/places.js` (rooms, street, props), `house/film.js`, `house/sheet.py` (voice plan check and QA sheet). `ch2/scene.js` 17 shots, 90 s; `ch3/scene.js` 20 shots, 97 s; `plan.py` in each = where the voice sits. `c1`, `house`, `qa.html` inside ch2 and ch3 are links.
+After the yes: sound (ch1/sound.py is the model), captions, fade in of chapter 2, render (about 13 min each), full watch.
