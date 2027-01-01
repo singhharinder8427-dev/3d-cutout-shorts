@@ -23,3 +23,4 @@
 - 1 Jan 2027: the user sent the voices for chapters 2 and 3 (narrator twice, Ramkrishna). Storyboards made, sent for approval.
 - 1 Jan 2027: "Approve, build both" (storyboards of chapters 2 and 3). Next STOP: stills and QA sheets before any render.
 - 1 Jan 2027: "Render both chapters" (yes to the full render of chapters 2 and 3).
+- 1 Jan 2027, chapters 2 and 3 watched (said in Hindi): very scary feeling, sound effects "number one", character building, story building, suspense, the boy in the air and all the cuts perfect; "this video will go viral". ONE thing missing: **the scenes are not as detailed as in our Shorts**. Examples given: names on the books, more behind Miss Kohn when she comes, trees and more in the scenes. Asked first: does this use more resources, yes or no? They decide after the answer. Nothing to be changed before that.
