@@ -1,5 +1,5 @@
 # Publish notes: The House With One Extra Hand (channel: Small Tales, long film, 16:26)
-Thumbnails: the user makes them in ChatGPT from these prompts (1 Jan 2027), not in code. Attach the named still with each.
+Thumbnails: painted in code, no outside app (user, 1 Jan 2027): `thumb/paint.js`, made with `node videos/poona-house/thumb/make.cjs`. Close on the face, very big words. The prompts below are kept only as the description of the three ideas; A now says WO HAATH KISKA?
 
 **Title:** The House With One Extra Hand | Real Horror Story in Hindi | Poona 1928
 

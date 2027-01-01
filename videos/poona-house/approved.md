@@ -37,3 +37,4 @@
 - "Render 5 to 9" (1 Jan 2027): yes to render, with sound and captions.
 - "Join the film" (1 Jan 2027): join chapters 1 to 9 into one film.
 - 1 Jan 2027: thumbnails for this film are made by the user in ChatGPT from three prompts, not in code; asked for an SEO description and tags (`publish.md`).
+- 1 Jan 2027, later: "Make the thumbnail in code. Don't use any third-party app." Zoomed in, bigger text. This replaces the ChatGPT plan.
