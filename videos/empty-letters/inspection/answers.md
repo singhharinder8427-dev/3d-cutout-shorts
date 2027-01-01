@@ -8,3 +8,10 @@
   postman walks off; boss stays where he was fired; collar and low hat hide the face until the reveal; cap held at the chest in both hands).
 - Small: torn halves and fish now come to rest; dropped envelope falls; mailbag has a strap and swells more; the boss walks clear of the desk; sea, quay and fisherman are in the 16.5 s shot; pale tint; ceiling filled; storyboard has the Frozen fruit table.
 - Not changed: the 0.7 s before "Outside" (a breath in the take; the lens is travelling to the door through it).
+
+# Plan gate, round 2: what was done
+- 52.9: the boss now crosses to the door on foot, in sight, behind the postman (50.6-53.4). 61.0: the disguised man creeps in from outside the picture on the left.
+- 44.4-45.3: he stands at the card's end of the desk, so the arm is no longer stretched. 25.5-26.6: he stays in the picture until the words are said.
+- Disguise: until the reveal he is drawn with no moustache and no auburn hair, under a bigger, lower hat and a higher collar; both move away on "It's the boss".
+- Tea: thrown with the hand nearest him, larger drops. Houses now sit on the hills. Cap shows its badge. Every beat passes the numbers; the one-go check has no FAIL in camera or pace.
+- Not changed: the 0.7 s before "Outside" (the take's own breath; the lens travels through it).
