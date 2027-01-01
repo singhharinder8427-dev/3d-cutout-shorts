@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 2,
+ "round": 3,
  "passed": false,
- "time": "2027-01-01 20:22 UTC",
+ "time": "2027-01-01 21:48 UTC",
  "subject": "storyboard.md",
- "subject_sha": "ec6783694ecbb31c8c245acb6dfd8aaf00e9743aa866c8de73463a2b329725f8",
- "sources": "3423f276d4e30407e5b1bb29b4e12bea09cdfdbfcb324c5abaa02de0bbea404a",
+ "subject_sha": "643378e81b764081f99ad1c2fcf937ffa174ca7916390048250144197c2fa0a2",
+ "sources": "5ab8d5146da2f3e176afdfd6514f70c63e63f6480adc385555bbe793cabb4152",
  "items": {
   "T1": [
    "pass",
@@ -29,15 +29,15 @@
   ],
   "B1": [
    "fail",
-   "Two people appear from nothing in one frame, mid-picture: the boss behind the postman at 52.9 s (not there at 52.85, there at 52.93) and the disguised man at 61.0 s, a third of the screen (not there at 60.97, there at 61.01). The desk jump at 45.6 s is gone."
+   "Both old pop-ins are gone (the boss walks in from the left at 52.8 s; the disguised man is found by the pan at 61.5 s). New: the florist and her tulips, a large figure at the right of the picture at 42.87 s, vanish in one frame at 42.90 s (folk.js, put(fl, T, T < 42.9, ...))."
   ],
   "B2": [
    "pass",
    "Frame 0 shows the envelope marked THE CLERK'S DESK going to the slot; 0-4 s something happens in every second; the barrel is no longer walked through (2.0-3.0 s)."
   ],
   "B3": [
-   "fail",
-   "61-65.2 s: the boss's auburn crown stands above the hat and his moustache shows over the collar, so 'It's the boss' is known four seconds early. Friend, wave and hand-over (22-25 s), the punchline at 5.6 s and the notice at 54.8 s now read."
+   "pass",
+   "61.5-65.17 s only eyes and mouth show between hat brim and collar, no hair crown or moustache; the collar drops and moustache shows on 'the boss' (65.27-65.45 s)."
   ],
   "B4": [
    "pass",
@@ -53,7 +53,7 @@
   ],
   "B7": [
    "fail",
-   "Fire now burns along the forearm (30.4-31.1 s) and the fish lands (42 s). But at 31.0-31.6 s no mug or throwing arm is seen: flames just stop and a chain of brown beads hangs by the boss."
+   "The clerk's hand and mug now show at 30.95-31.1 s and the flames die, but the tea reads as a string of tan beads or nuts that hangs in front of the boss to his feet at 31.25-31.55 s."
   ],
   "B8": [
    "pass",
@@ -64,20 +64,20 @@
    "camera.js: four climbs (3.1, 16.6, 45.8, 62 s), otherwise about 1.75 m."
   ],
   "B10": [
-   "fail",
-   "The storyboard still gives only speed and turn totals, no wall or head-in-frame test: boss out of frame 25.6-26.4 s and 54.4-55.4 s, hat cut at 66.4 s, boss cut at the left edge at 72.35 s, corner post across the clerk at 3.2 s."
+   "pass",
+   "My own run on a copy of the scene: camera and pace lines all PASS, no clipping, and framing counts (head-cut, body-hidden, small) are zero in all 20 beats; 72.2-72.37 s only the hat brim touches the left edge."
   ],
   "B12": [
-   "fail",
-   "44.4-45.3 s: to flip THE CLERK card the boss's arm stretches to more than twice its length across the picture. At 13.2 s a torn half hangs in front of the desk. Fish, envelope fall and satchel strap are now fine."
+   "pass",
+   "44.40-45.30 s: the boss's arm is a normal length at the desk card, and the clerk carries the pencil box out in both hands."
   ],
   "B11": [
-   "fail",
-   "25.5-26.6 s, 'decides it's a secret code': a blank door, a wall, the postbox and the barrel, with nobody on screen. 53.6-54.2 s 'the boss reads': he is hidden behind the postman. 47.6-48.2 s 'postman shuffles': no postman yet."
+   "pass",
+   "25.0-26.4 s the boss holds the envelope with a suspicious face through 'decides it's a secret'; the lens leaves only on 'code'. The boss walks in behind the postman for 'the boss reads' and is clear from 54.2 s; the postman is walking in by 47.9 s."
   ],
   "EN-T1": [
    "fail",
-   "The take is unchanged: the 0.7 s word gap before 'Outside' (15.6-16.26 s) remains, over the 0.15-0.42 s of finished takes."
+   "Unchanged: a 0.7 s word gap before 'Outside'; the longest quiet under -40 dB is 0.455 s at 15.67 s (0.2 s under -44 dB, so it is a faint breath), just over the 0.42 s of finished takes. Numbers only."
   ],
   "EN-B1": [
    "pass",
@@ -103,72 +103,32 @@
  "faults": [
   {
    "id": "B1",
-   "at": 52.9,
-   "what": "The boss pops into existence behind the postman in one frame (switched from the office to the door while in shot). Move him while the lens is off that spot, or walk him in.",
-   "weight": "serious"
-  },
-  {
-   "id": "B1",
-   "at": 61.0,
-   "what": "The disguised boss pops into the foreground in one frame, covering the postman and notice. Last round's pop at this second is still there; walk him in from outside the frame.",
-   "weight": "serious"
-  },
-  {
-   "id": "B12",
-   "at": 44.75,
-   "what": "Rubber arm: after the boss was moved for the firing, his arm stretches over twice its length to the desk card on 'no desk' (44.4-45.3 s).",
-   "weight": "serious"
-  },
-  {
-   "id": "B11",
-   "at": 25.8,
-   "what": "About 1.1 s with nobody on screen on 'decides it's a secret code' (blank door, wall, postbox, barrel). Hold on the boss and his suspicious face until 'code', or have him in the office as the lens arrives.",
-   "weight": "serious"
-  },
-  {
-   "id": "B3",
-   "at": 64.0,
-   "what": "The disguise still does not hide him: auburn hair crown above the hat (the hat looks stuck across his head) and the full walrus moustache. Cover or hide the hair and raise the collar over the moustache until 'boss'.",
+   "at": 42.9,
+   "what": "Florist and tulips disappear in one frame while large in the picture (right side, as the boss 'fires'). Keep her until the lens has left her, or walk her out of the frame.",
    "weight": "serious"
   },
   {
    "id": "B7",
-   "at": 31.0,
-   "what": "The tea fling is not seen: no mug or arm, flames just vanish, brown beads in a chain.",
-   "weight": "small"
-  },
-  {
-   "id": "B10",
-   "at": 72.35,
-   "what": "Heads still leave or are cut by the frame (66.4 s hat, 72.35 s boss) and no wall or head test is recorded.",
+   "at": 31.3,
+   "what": "The thrown tea looks like a chain of beads or a rope hanging by the boss for about half a second, not liquid.",
    "weight": "small"
   },
   {
    "id": "EN-T1",
-   "at": 15.6,
-   "what": "0.7 s hole before 'Outside' not trimmed.",
+   "at": 15.67,
+   "what": "About 0.45 s of near-silence before 'Outside' still not shortened.",
    "weight": "small"
   },
   {
-   "at": 3.2,
-   "what": "On 'desk' the clerk walks behind or into the office's white corner post; it slices his face with dark shards for about half a second.",
+   "at": 26.6,
+   "what": "About 0.4 s with nobody on screen (26.5-26.9 s) as the lens whips from the post office to the office.",
    "weight": "small"
   },
   {
-   "at": 45.2,
-   "what": "The clerk leaving with his pencil box is still half out of frame at the right edge and then behind the postbox.",
-   "weight": "small"
-  },
-  {
-   "at": 51.6,
-   "what": "The cap held at the chest is a big blue disc, closer to a pot lid than a cap; it passes only because it is seen being lifted off.",
-   "weight": "small"
-  },
-  {
-   "at": 1.2,
-   "what": "Several hill houses hang above the slope with nothing under them.",
+   "at": 68.9,
+   "what": "The maker's out/onego/report.md is older than the scene and still lists framing FAILs; run the full one-go check again before the picture gate.",
    "weight": "small"
   }
  ],
- "summary": "Most of round 1 is repaired (frame 0, barrel, fire on the sleeve, hand-over, notice reveal), but two one-frame pop-ins (52.9 and 61.0 s), a stretched arm at 44.7 s, an empty picture on the secret-code line and a disguise that still gives the boss away keep the plan shut. Judged from my own stills and the code; I cannot hear, sound only by the word times."
+ "summary": "The old faults are repaired apart from the tea's look and the short pause, but a new one-frame disappearance of the florist at 42.9 s keeps the gate shut. Judged from my own stills and numbers; I cannot hear, so the pause is judged by levels only."
 }

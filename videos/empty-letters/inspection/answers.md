@@ -15,3 +15,7 @@
 - Disguise: until the reveal he is drawn with no moustache and no auburn hair, under a bigger, lower hat and a higher collar; both move away on "It's the boss".
 - Tea: thrown with the hand nearest him, larger drops. Houses now sit on the hills. Cap shows its badge. Every beat passes the numbers; the one-go check has no FAIL in camera or pace.
 - Not changed: the 0.7 s before "Outside" (the take's own breath; the lens travels through it).
+
+# Plan gate, round 3 (sent back): repaired, not yet re-inspected
+- 42.9 s (serious): the florist no longer vanishes. She walks off to her stall (42.0-46.1) and stays there. The tulips were also following the boss's head after the whack; fixed.
+- Thrown tea: a denser stream. Not changed: the 0.7 s before "Outside"; about 0.4 s with nobody on screen while the lens whips to the office (26.5-26.9).

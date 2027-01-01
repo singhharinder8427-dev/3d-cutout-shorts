@@ -130,11 +130,11 @@ export function folk(w, api) {
   const fires = Array.from({ length: 11 }, (_, i) => thing(TH.flame(0.13 + 0.09 * hash(i, 3)), (T) => (within(T, W(93) - 0.15, 31.25) ? along(0.36 + 0.052 * i).add(V(0.025 * (hash(i, 4) - 0.5), -0.015 - 0.02 * hash(i, 5), 0.09 + 0.004 * i)) : null), (T) => 0.22 * Math.sin(T * 13 + i * 2.1), { popOk: 'the sleeve catches light and the tea puts it out' }));
   const fireLight = new THREE.PointLight('#ffa040', 0, 3.5, 1.8); add(fireLight);
   late((T) => { const g = sm(W(93) - 0.15, W(93) + 0.2, T) * (1 - sm(31.05, 31.25, T)); fires.forEach((f, i) => { if (f.visible) f.scale.set(g, g * (1 + 0.28 * Math.sin(T * 21 + i * 2.3) + 0.15 * Math.sin(T * 33 + i)), g); }); fireLight.intensity = 2.2 * g * (1 + 0.25 * Math.sin(T * 27)); if (g > 0) fireLight.position.copy(along(0.6)).add(V(0, 0.1, 0.35)); });
-  const splash = noRay(new THREE.InstancedMesh(new THREE.SphereGeometry(0.045, 10, 8), SD('#e0a868', { transparent: true, opacity: 0.9 }), 40)); splash.frustumCulled = false; splash.name = 'thrown tea'; splash.userData.flies = 'tea thrown from the mug'; add(splash);
+  const splash = noRay(new THREE.InstancedMesh(new THREE.SphereGeometry(0.05, 10, 8), SD('#c9853c', { transparent: true, opacity: 0.85 }), 90)); splash.frustumCulled = false; splash.name = 'thrown tea'; splash.userData.flies = 'tea thrown from the mug'; add(splash);
   const smoke = noRay(new THREE.InstancedMesh(new THREE.SphereGeometry(1, 10, 8), new THREE.MeshBasicMaterial({ color: '#8f8a94', transparent: true, opacity: 0.35, depthWrite: false }), 24)); smoke.frustumCulled = false; smoke.name = 'smoke'; smoke.userData.flies = 'smoke'; add(smoke);
   const mx = new THREE.Matrix4(), Q = new THREE.Quaternion();
   late((T) => {
-    const u = (T - 31.08) / 0.3; splash.visible = u > 0 && u < 1.8; if (splash.visible) { const a = mug.position, b = on(boss, 0.18, 1.02, 0.22); for (let i = 0; i < 40; i++) { const k = clamp01(u * 1.3 - i * 0.012), p = a.clone().lerp(b, k); p.y += 0.25 * Math.sin(Math.PI * k) + 0.08 * (hash(i, 1) - 0.5); p.x += 0.14 * (hash(i, 2) - 0.5); if (k >= 1) p.y -= (u - 0.75) * (0.4 + hash(i, 3)); const sc = k <= 0 ? 0.001 : 1; mx.compose(p, Q, V(sc, sc, sc)); splash.setMatrixAt(i, mx); } splash.instanceMatrix.needsUpdate = true; }
+    const u = (T - 31.08) / 0.3; splash.visible = u > 0 && u < 1.8; if (splash.visible) { const a = mug.position, b = on(boss, 0.18, 1.02, 0.22); for (let i = 0; i < 90; i++) { const k = clamp01(u * 1.5 - i * 0.006), p = a.clone().lerp(b, k); p.y += 0.25 * Math.sin(Math.PI * k) + (0.02 + 0.06 * k) * (hash(i, 1) - 0.5); p.x += (0.03 + 0.12 * k) * (hash(i, 2) - 0.5); if (k >= 1) p.y -= (u - 0.75) * (0.4 + hash(i, 3)); const sc = k <= 0 ? 0.001 : k < 1 ? 1.25 - 0.5 * k : 0.55; mx.compose(p, Q, V(sc, sc, sc)); splash.setMatrixAt(i, mx); } splash.instanceMatrix.needsUpdate = true; }
     smoke.visible = T > 31.2 && T < 33.5 && boss.group.visible; if (smoke.visible) { const b = e2.position.clone().lerp(on(boss, 0.115, 0.99, 0.08), 0.4); for (let i = 0; i < 24; i++) { const t = T - 31.2 - i * 0.045, sc = t > 0 && t < 1.3 ? 0.04 + 0.07 * t : 0.001; mx.compose(V(b.x + 0.08 * Math.sin(i * 2 + t * 3), b.y + 0.4 * Math.max(0, t), b.z), Q, V(sc, sc, sc)); smoke.setMatrixAt(i, mx); } smoke.instanceMatrix.needsUpdate = true; }
   });
   // the barrel lid on his head, and the fish
@@ -184,21 +184,23 @@ export function folk(w, api) {
   early((T) => { post.behind = T < 25.6; boss.behind = within(T, 32.15, 42.6); });
 
   // ================================================================ the florist
-  const fl = C.florist, flW = walker([{ t0: 35.7, from: 1.5, to: -1.35, steps: 7, tau: 0.25 }]), flNear = walker([{ t0: 40.35, from: -1.35, to: -2.05, steps: 2, tau: 0.125 }]);
+  const fl = C.florist, flW = walker([{ t0: 35.7, from: 1.5, to: -1.35, steps: 7, tau: 0.25 }]), flNear = walker([{ t0: 40.35, from: -1.35, to: -2.05, steps: 2, tau: 0.125 }]), flHome = walker([{ t0: 42.0, from: -2.05, to: 7.3, steps: 17, tau: 0.22 }]);
   early((T) => {
     if (T < 35.4) fl.group.visible = false;
     else if (T < 37.7) walkStep(fl, flW, T, -1.15, 'happy');
     else if (T < 40.35) put(fl, T, true, [-1.35, -1.15], 0, [[37.7, 'stand', 'surprised', TL], [W(124), 'stunned', 'stunned', TL], [W(125), 'linkL', 'neutral', TL], [W(128), 'linkL', 'smug', TL]]);
     else if (T < 40.75) walkStep(fl, flNear, T, -1.15, 'angry');
-    else put(fl, T, T < 42.9, [-2.05, -1.15], 0, [[40.75, 'linkL', 'angry', TL], [W(131), 'linkL', 'shout', { turn: -0.6, flush: 0.5 }], [W(134) + 0.35, 'hips', 'angry', TL]]);
+    else if (T < 42.0) put(fl, T, true, [-2.05, -1.15], 0, [[40.75, 'linkL', 'angry', TL], [W(131), 'linkL', 'shout', { turn: -0.6, flush: 0.5 }], [W(134) + 0.35, 'hips', 'angry', TL]]);
+    else if (T < 46.1) walkStep(fl, flHome, T, -1.15, 'smug');
+    else put(fl, T, true, [7.3, -1.15], 0, [[46.1, 'stand', 'happy', TL]]);
   });
   const fc = thing(TH.birthdayCard(), (T) => { if (!within(T, 35.4, W(129) + 0.35) || !fl.group.visible) return null; const held = on(fl, 0.34, 1.02, 0.14); return T < W(126) ? held : held.lerp(SLOT, sm(W(126), W(129) + 0.35, T)); }, () => -0.1, { flies: 'in her hand', popOk: 'goes into the slot' });
   late((T) => { fc.scale.set(1, 1 - 0.9 * sm(W(129) + 0.1, W(129) + 0.35, T), 1); });
   arm(fl, 'R', () => fc.position.clone().add(V(0.09, -0.06, -0.02)), (T) => within(T, 38.0, W(129) + 0.35));
   const HIT = () => on(boss, 0.12, 1.62, 0.22);
-  const tl = TH.tulips(); const grip = (T) => { const rest = on(fl, -0.42, 0.96, 0.14), high = on(fl, -0.36, 1.72, 0.16), hit = HIT().add(V(0.36, -0.22, 0)); const p = rest.lerp(high, sm(W(130), W(131) - 0.05, T)); return p.lerp(hit, sm(W(131) - 0.05, W(131) + 0.12, T)).lerp(rest.clone().lerp(high, 0.35), sm(W(133), W(134) + 0.3, T)); };
+  const tl = TH.tulips(); const grip = (T) => { const rest = on(fl, -0.42, 0.96, 0.14), high = on(fl, -0.36, 1.72, 0.16), hit = HIT().add(V(0.36, -0.22, 0)); const p = rest.clone().lerp(high, sm(W(130), W(131) - 0.05, T)); return p.lerp(hit, sm(W(131) - 0.05, W(131) + 0.12, T)).lerp(rest.clone().lerp(high, 0.35), sm(W(133), W(134) + 0.3, T)); };
   thing(tl, (T) => (fl.group.visible && T > 35.4 ? grip(T) : null), (T) => { const back = -0.5 * sm(W(130), W(131) - 0.05, T), hit = 1.4 * sm(W(131) - 0.05, W(131) + 0.12, T), rec = -0.9 * sm(W(133), W(134) + 0.3, T); return -0.15 + back + hit + rec; }, { flies: 'in her hand' });
-  arm(fl, 'L', () => tl.position, (T) => T > 35.4 && T < 54.8 && tl.visible, 0.12);
+  arm(fl, 'L', () => tl.position, (T) => T > 35.4 && tl.visible, 0.12);
   const petals = noRay(new THREE.InstancedMesh(new THREE.PlaneGeometry(0.06, 0.08), BS('#ff4f6f', { side: THREE.DoubleSide }), 34)); petals.frustumCulled = false; petals.name = 'tulip petals'; petals.userData.flies = 'petals knocked off by the blow'; add(petals);
   late((T) => { const t = T - (W(131) + 0.1); petals.visible = t > 0 && t < 2.2; if (!petals.visible) return; const o = HIT(); for (let i = 0; i < 34; i++) { const a = hash(i, 7) * 6.283, r = (0.4 + hash(i, 8)) * Math.min(t, 0.6), y = o.y + (1.2 + hash(i, 9)) * t - 2.6 * t * t; Q.setFromEuler(new THREE.Euler(t * 7 + i, i, t * 5)); mx.compose(V(o.x + Math.cos(a) * r, Math.max(0.03, y), o.z + 0.1 + Math.sin(a) * r * 0.4), Q, V(1, 1, 1)); petals.setMatrixAt(i, mx); } petals.instanceMatrix.needsUpdate = true; });
 

@@ -34,9 +34,14 @@
    "2027-01-01 20:14 UTC",
    "storyboard",
    "storyboard v2 after plan round 1"
+  ],
+  [
+   "2027-01-01 21:51 UTC",
+   "stuck",
+   "plan gate: 3 rounds used; the one serious fault (florist vanishing at 42.9 s) is repaired, needs one extra plan inspection"
   ]
  ],
- "stage": "storyboard",
- "note": "storyboard v2 after plan round 1",
- "time": "2027-01-01 20:14 UTC"
+ "stage": "stuck",
+ "note": "plan gate: 3 rounds used; the one serious fault (florist vanishing at 42.9 s) is repaired, needs one extra plan inspection",
+ "time": "2027-01-01 21:51 UTC"
 }
