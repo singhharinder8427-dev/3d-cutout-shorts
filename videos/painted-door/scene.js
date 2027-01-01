@@ -41,6 +41,6 @@ const BEATS = [
   [176, { hatter: [[W(182), 99]] }, [179, 184], [['hatter', 'hatter', [184], 0.05]]],
   [189, { hatter: [[W(196), 99]], her: [[W(189), W(193)]] }, [193, 195, 198], [['hatter', 'hatter', [199], 0.04]]],
   [202, { hatter: [[W(211), 73.35]], her: [[W(205), W(209)]] }, [205, 208, 212], [['door', 'door', [208], 0.04], ['hatter', 'hatter', [212, 215], 0.04]]],
-].map(([word, stars, keys, focus], n) => ({ word, size: [0, 3, 4, 6].includes(n) ? 'wide' : undefined, build: (s) => beat(s, stars, keys, focus) }));
+].map(([word, stars, keys, focus], n) => ({ word, size: [0, 3, 4, 6, 15].includes(n) ? 'wide' : undefined, build: (s) => beat(s, stars, keys, focus) }));
 const SHOTS = onWords(WORDS, BEATS); SHOTS[SHOTS.length - 1].to = LEN; void END; void E;
 export default film({ words: WORDS, tech: { pcss: true, ao: true, sunSize: 0.018 }, shots: SHOTS.map((s) => ({ from: s.from, to: s.to, size: s.size, build: () => s.build(s) })) });
