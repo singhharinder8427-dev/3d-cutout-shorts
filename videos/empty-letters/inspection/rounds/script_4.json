@@ -1,0 +1,77 @@
+{
+ "gate": "script",
+ "round": 4,
+ "passed": true,
+ "time": "2027-01-01 19:26 UTC",
+ "subject": "script.txt",
+ "subject_sha": "915fb033a11ce644994d70191e2278fd5945660e9b473a9ba90208b20ec3224f",
+ "sources": "81d8ebc7de689f1085d335f38ec9ba6aa81e9af3cdcbdf298e016f3b8c399805",
+ "items": {
+  "S1": [
+   "na",
+   "videos/empty-letters/sources.md says original fiction with no fact claimed true; none of the 20 lines states a real fact, so there are no sources to open"
+  ],
+  "S2": [
+   "pass",
+   "ran script-check: 238 words, 20 lines; the only FAIL is the missing 'You see' lines and the WARNs are 'It's like' and number, all listed as switched off in approved.md (E11)"
+  ],
+  "S3": [
+   "pass",
+   "each of the 20 lines has a thing to draw: envelope and desk (1-4), door notice (5), postman on bike (6), candle and sleeve (8), fish barrel (9-10), tulips (11), cleared desk (12), flat bag (14), notice (16), envelopes in bag (17), postbox at dusk (18-20)"
+  ],
+  "S4": [
+   "pass",
+   "read in order: clerk, boss, notice and postman are each introduced before they act; line 12 now says 'fires the clerk'. Only line 9 'the clerk's helper' is a guess nothing has set up (listed small)"
+  ],
+  "S5": [
+   "pass",
+   "searched videos/*/script.txt for envelope, stamp, mail, postman, barrel, florist, sleeve, candle, on fire: no other film uses the premise, the sacking twist or the fish-barrel ambush; nearest is Iceland lava's hat catching fire against line 8's sleeve"
+  ],
+  "S6": [
+   "pass",
+   "no real or named person; nobody dies, the worst is a singed sleeve (line 8) and a tulip whack (line 11)"
+  ],
+  "S7": [
+   "pass",
+   "line 20, the clerk holding out a stamp, runs into line 1's envelope being mailed; no 'subscribe'"
+  ],
+  "EN-S1": [
+   "pass",
+   "sources.md and approved.md call it made up; no 'true story' or real-fact line in script.txt. No description exists yet; it must say the story is fiction"
+  ],
+  "EN-S2": [
+   "pass",
+   "238 words by script-check, inside 225-240; approved.md gives the take as 72.0 s after trimming, within the accepted up to about 76 s"
+  ],
+  "EN-S3": [
+   "pass",
+   "line 1: the odd act (mails an envelope to his own desk), then 'not to send a letter, but to send nothing'"
+  ],
+  "EN-S4": [
+   "pass",
+   "quoted jibe line 3, calm clerk line 4, stamp gag lines 2, 3 and 20, boss tests his code theory twice (lines 8 and 9-11), gag in line 20; 'You see', 'It's like' and number are listed as switched off for this made-up mystery"
+  ],
+  "EN-S5": [
+   "pass",
+   "title.txt 'The Clerk Who Mailed Himself Empty Letters': The ___ Who ___, 7 words, does not give away the postman reason"
+  ]
+ },
+ "faults": [
+  {
+   "at": 9,
+   "what": "Line 9 'to catch the clerk's helper': nobody has suggested a helper; the boss's code theory only half implies one. The picture should show what he imagines (someone collecting the code).",
+   "weight": "small"
+  },
+  {
+   "at": 17,
+   "what": "Lines 14-17: that one envelope a day kept a postman in work is a stretch, and the clerk's motive is only implied. The picture at line 17 should show the envelopes piling into the postman's bag with the clerk behind them.",
+   "weight": "small"
+  },
+  {
+   "at": 16,
+   "what": "Line 16: the boss is in the office with the postman (lines 14-15) but reads the notice on the post office door; the storyboard has to get him to the door or put the door in view.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The script reads clearly from line to line, the turn at line 12 is now unambiguous, and the ending loops; no serious fault, three small notes. Judged by reading only: nothing was heard, and no facts are claimed so no sources were opened."
+}
