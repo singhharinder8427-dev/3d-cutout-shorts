@@ -9,9 +9,14 @@
    "2027-01-01 19:14 UTC",
    "stuck",
    "script gate: 3 rounds used; last serious fault repaired, needs one extra inspection"
+  ],
+  [
+   "2027-01-01 19:24 UTC",
+   "voice",
+   "take received, extra script inspection allowed via parent"
   ]
  ],
- "stage": "stuck",
- "note": "script gate: 3 rounds used; last serious fault repaired, needs one extra inspection",
- "time": "2027-01-01 19:14 UTC"
+ "stage": "voice",
+ "note": "take received, extra script inspection allowed via parent",
+ "time": "2027-01-01 19:24 UTC"
 }
