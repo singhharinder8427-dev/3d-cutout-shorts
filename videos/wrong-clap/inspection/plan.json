@@ -1,19 +1,19 @@
 {
  "gate": "plan",
- "round": 1,
+ "round": 2,
  "passed": false,
- "time": "2027-01-01 19:33 UTC",
+ "time": "2027-01-01 20:03 UTC",
  "subject": "storyboard.md",
- "subject_sha": "858fe109f0c6111f7858473799adf1e8bfdea92d350100025d3f7ed965cb9693",
- "sources": "4aac76a17549408356eddcc62943c6ceca4ea1641b63f218e0ade5c5433a3792",
+ "subject_sha": "2068dfa06a1eff2c894887b225dcf23e9f4b37289d42540e3d73cbd9bc019190",
+ "sources": "52ff2b875380d3f8f0c478175a45c6b34c5bcb7e99ecab2be630da51c698033b",
  "items": {
   "T1": [
    "pass",
    "Own whisper run on vo.wav and out/heard_850460f4c60b: every script word found, last line ends 'tomorrow' 75.1 s. Only difference: 'pries' (34.7 s) is heard as 'prides', the same in the untrimmed take, so not a trim fault."
   ],
   "T2": [
-   "fail",
-   "The take has 'The next note is gone.' after 'above the keys' (words_take.json); trim.py cuts it out and script.txt/words.json drop it. Without it nothing says she lost a note, so 'she finds the note' (66.2-67.0 s) has no setup."
+   "pass",
+   "Own whisper run on vo.wav: 'The next note is gone' is back at 45.66-46.44 s and captions follow it; longest silence is the 0.27 s tail. A different line (seat creaks, cough, chin shakes) is now cut instead."
   ],
   "T3": [
    "pass",
@@ -37,11 +37,11 @@
   ],
   "B3": [
    "fail",
-   "Beat 3: manager must cross the hall, grab him, walk him about 5 m and shove between 8.9 and 10.0 s. Leaf pile leaves the frame at 10.8-11.2 s and 71.3-71.6 s (landing). Her chin (47.7-48.9 s) is barely framed. The note (66.8 s) is out of frame. 'buys' (11.4 s) is a ticket out of his own jacket, no purchase."
+   "Stills: 55.2 s the man's clap and pointing are hidden by the solid door below the glass, only his face shows; 64.6-65.0 s her smile at the found note is out of frame; 70.6-71.2 s the manager stands in front of the man, so 'makes room' is not seen; 58-59 s the stare at the empty seat is not shown; 11.4-12.3 s no ticket hatch in view. The throw and the leaf landing (9.3-11.1 s) now read."
   ],
   "B4": [
    "fail",
-   "Cast gives townspeople only a list (listening, startled, cross, laughing); beats 3, 4, 8, 10, 14-17 and 20 give no feeling, cause or action for anyone in the background."
+   "A background paragraph was added, but it gives nothing for the throw, handbag, slam or memory lines; stills at 12.8-18.4 s and 50-56 s show townspeople smirking with no cause."
   ],
   "B5": [
    "pass",
@@ -56,8 +56,8 @@
    "Effects section: clap ring and sparks, leaves settle and one stays in his hair, stars, slam dust and poster shake, notes fall and fade."
   ],
   "B8": [
-   "fail",
-   "Claps at 2.1, 25.8 and 62.2 s, slam 36.3 and handbag 15.7 sit on the very words ('claps' 62.20-62.78, 'slams' 36.30-36.78). No gap in the voice; the 'gap before 63.1' for the biggest clap is 0.3 s."
+   "pass",
+   "Clap lands on 'claps' 60.06 s with a 0.38 s gap before 'Three' at 61.02 s; maker states the other hits sit on their words with the voice ducked."
   ],
   "B9": [
    "pass",
@@ -65,15 +65,15 @@
   ],
   "B10": [
    "fail",
-   "route_check.mjs passes all its lines, but it never tests whether the subject or heads are in frame, or lens against people (its header says it does). My projection of camAt: leaf pile out at 10.8-11.2 and 71.3-71.6 s, pianist out at 48.9 and 66.8 s."
+   "route_check.mjs now tests framing but prints PROBLEMS (pianist finds note); its window stops at 64.5 s while 'note' is spoken to 64.8 s, and it does not test who hides whom (70.8 s)."
   ],
   "B12": [
-   "fail",
-   "Nails have no hand and show up in the poster corners; the poster is opened at 27.6 s by one hand while the other takes the hammer; the 'usher' who closes the doors at 5-8 s is not in the cast; mittens land on the seat he is sitting on at 25.3-25.6 s."
+   "pass",
+   "Props table now has the poster flat under the arm, tacks in it from the start, no usher, mittens to lap then seat; stills 20.8, 27.9, 29.1 s agree."
   ],
   "B11": [
    "fail",
-   "At 10.8-11.2 s the voice says 'autumn leaves' while the lens has already passed the pile; at 48.9 s 'shake' her face is gone; at 66.8 s 'note' the camera has left the piano."
+   "At 'note' (64.6-65.0 s) the screen shows piano and bare stage floor; at 65.4 s the woman's line plays over laughing townspeople without her; storyboard times from beat 16 on are about 2 s late (claps given as 62.2, spoken 60.06; sends given as 70.3, spoken 68.1)."
   ],
   "EN-T1": [
    "pass",
@@ -84,8 +84,8 @@
    "Yard: orange, red and yellow leaves, dusk sky with warm horizon, grey stone. Cobbled town yard, so no grass or water; nothing small and colourful is planned on the ground apart from leaves."
   ],
   "EN-B4": [
-   "fail",
-   "Season, light and ground colours are given once for the whole film, not per beat; light 'changes with the story' is claimed (bright dusk to lamp glow to dusk) but no beat says when."
+   "pass",
+   "New section names season, light and ground for all twenty beats in groups; stills show brown boards, red runner, grey cobbles, orange leaves, no veil."
   ],
   "EN-B5": [
    "pass",
@@ -97,107 +97,77 @@
   ],
   "EN-B3": [
    "fail",
-   "The comparison is a totals line, not beat by beat, and shows 28 moves a minute against Frozen fruit's 37; travel matches (3.3)."
+   "Still a totals line, not beat by beat, and it says 37 moves a minute while route_check now measures 34.9 against Frozen fruit's 37."
   ]
  },
  "faults": [
   {
-   "id": "T2",
-   "at": 44.9,
-   "what": "'The next note is gone' cut from the take: the forgotten note is never set up, so the payoff at 66 s is hard to follow. Restore it, or get the user's yes.",
+   "id": "B11",
+   "at": 64.6,
+   "what": "The payoff is still off screen: the pianist starts leaving at 64.45 s and is gone by 64.8 s, while 'the note' is spoken; she still looks worried when she leaves, so the smile is never seen. answers.md calls this the last 0.05 s at the frame edge; that is only where the check window ends.",
    "weight": "serious"
   },
   {
    "id": "B3",
-   "at": 9.0,
-   "what": "The throw is impossible in the time: walk to him, grab, march about 5 m to the doors and shove in about 1.1 s (planted steps would slide or teleport). The lens also goes through the same doorway at 10.4-10.8 s, where the manager is shoving.",
-   "weight": "serious"
-  },
-  {
-   "id": "B11",
-   "at": 10.8,
-   "what": "Landing in the leaves is off screen: pile framed only about 10.4-10.7 s, then the lens flies over it (pitch -30, turn to the hatch, 355 deg/s at 11.1 s).",
-   "weight": "serious"
-  },
-  {
-   "id": "B11",
-   "at": 71.3,
-   "what": "Final gag: manager lands at 71.4 s but the pile leaves frame at 71.3 s; the lens also passes through the doorway (70.9 s) as he bursts through it, having looked straight up his flight path at 70.3 s.",
+   "at": 55.2,
+   "what": "The reveal 'he claps so they'll blame him, not her' cannot be seen: he is behind the closed door and only his face shows in the pane; the silent clap, point at himself and point at the stage are all hidden by wood. Open the door, or stage him in the doorway or raise the hands into the pane.",
    "weight": "serious"
   },
   {
    "id": "B3",
-   "at": 48.9,
-   "what": "'her chin begins to shake': pianist enters frame at 48.2 s, drifts to the top edge (48.6-48.8) and is gone by 48.9, with a 298 deg/s turn at 47.9 s. The emotional close-up is never really seen.",
+   "at": 70.8,
+   "what": "Final gag: the manager walks in front of the man from 70.6 to 71.2 s, so 'the man makes room' is completely hidden (at 71.0 s only the manager is visible).",
    "weight": "serious"
   },
   {
-   "id": "B11",
-   "at": 66.8,
-   "what": "'she finds the note': pianist out of frame from 66.8 s, so the gold note and her smile, the payoff, are not seen.",
+   "at": 12.4,
+   "what": "People pop in and out in view (first-round note, not addressed): the man vanishes from the yard 12.3 to 12.4 s, appears at the doors 19.9 to 20.0 s, vanishes from them 23.1 to 23.25 s, appears in the doorway 29.5 to 29.65 s, appears in the door glass 51.2 to 51.35 s and vanishes from it 56.15 to 56.35 s. Switch people only while their place is out of frame.",
    "weight": "serious"
   },
   {
    "id": "B10",
-   "at": 10.8,
-   "what": "Route check tests no framing; add per-beat subject-in-frame and lens-against-body checks and re-plan the landings above.",
-   "weight": "serious"
+   "at": 64.6,
+   "what": "Route check still reports a problem, its note window ends before the word does, and it has no occlusion or pop-in test.",
+   "weight": "small"
+  },
+  {
+   "id": "B3",
+   "at": 58.5,
+   "what": "'stares at the empty seat': neither the seat nor a look at it is shown until the mittens appear at the edge at 60 s. 'buys another ticket': the TICKETS hatch is outside the door frame and the ticket just appears in his hand.",
+   "weight": "small"
   },
   {
    "id": "B4",
-   "at": 5.0,
-   "what": "Background people have no planned feeling, cause or action in most beats.",
-   "weight": "small"
-  },
-  {
-   "id": "B8",
-   "at": 62.2,
-   "what": "Hero sounds land on the words with no gap.",
-   "weight": "small"
-  },
-  {
-   "id": "B12",
-   "at": 27.6,
-   "what": "Props: nails appear, one-handed poster unroll, unlisted usher, mittens landing on an occupied seat.",
-   "weight": "small"
-  },
-  {
-   "id": "EN-B4",
-   "at": 0.0,
-   "what": "No per-beat season, light and ground.",
+   "at": 15.0,
+   "what": "Background people have no planned reaction to the throw, handbag, slam or memory lines and mostly smirk.",
    "weight": "small"
   },
   {
    "id": "EN-B3",
    "at": 0.0,
-   "what": "28 moves a minute against 37; no beat-by-beat comparison.",
+   "what": "No beat-by-beat comparison with Frozen fruit; the move count in the storyboard (37) is stale (34.9 measured).",
    "weight": "small"
   },
   {
-   "at": 0.0,
-   "what": "The camera turns 50 deg/s on average, four times Frozen fruit (12), with peaks of 355, 298 and 295, in a frame about 33 degrees wide. On a phone this is likely to read as spinning and make the story hard to follow.",
-   "weight": "serious"
-  },
-  {
-   "at": 12.6,
-   "what": "He holds the ticket at the hatch until 12.4 s and is sitting in his seat at 12.6 s; check he is never seen arriving by popping in.",
+   "at": 47.0,
+   "what": "'A seat creaks, someone coughs, and her chin begins to shake' was cut from the user's take to stay under 76 s, without the user's yes; say so in the last message.",
    "weight": "small"
   },
   {
-   "at": 5.0,
-   "what": "'Three hundred heads': only 14 people are drawn; painted galleries cannot turn, so they will look dead beside the turning rows.",
+   "at": 65.5,
+   "what": "The woman's 'He hates music too!' is not on her: she is out of frame or tiny behind the manager until about 67 s.",
    "weight": "small"
   },
   {
-   "at": 4.3,
-   "what": "'in the middle': the pianist is not in frame at the second clap, so we do not see he clapped mid-piece.",
+   "at": 68.4,
+   "what": "scene.js hides the NO CLAPPING poster whenever the right door opens, so it vanishes as the doors burst; the props table says it stays on the door.",
    "weight": "small"
   },
   {
-   "at": 75.9,
-   "what": "Loop: the step is in view at frame 0; the two men sitting there at the end vanish at the loop.",
+   "at": 9.6,
+   "what": "The shove is not readable: the manager faces the lens in front of the flying man, and the closed doors open by themselves for him.",
    "weight": "small"
   }
  ],
- "summary": "The story line, cast and voice are sound, but the plan fails: a recorded line that sets up the note was cut, and measured against the route several key pictures (both leaf landings, the shaking chin, the found note) are out of frame, with an impossible throw and very heavy turning. Sound judged by numbers and speech recognition only; I cannot hear."
+ "summary": "Repaired: the note line is back, the throw and leaf landings are in frame and turning is down to 30 deg/s. Still sent back: the found note is off screen, the reveal gestures are hidden by the door, the last 'makes room' is blocked by the manager, and people pop in and out in view; sound judged only by speech recognition and numbers."
 }
