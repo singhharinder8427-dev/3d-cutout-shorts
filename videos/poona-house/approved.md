@@ -36,3 +36,4 @@
 - "Approve, build 5 to 9" (1 Jan 2027): chapters 5 to 9 are built, 128 shots, stills and QA sheets shown. NOT rendered: waits for their yes.
 - "Render 5 to 9" (1 Jan 2027): yes to render, with sound and captions.
 - "Join the film" (1 Jan 2027): join chapters 1 to 9 into one film.
+- 1 Jan 2027: thumbnails for this film are made by the user in ChatGPT from three prompts, not in code; asked for an SEO description and tags (`publish.md`).
