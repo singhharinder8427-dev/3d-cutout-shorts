@@ -30,7 +30,7 @@ function world() {
   return (SHARED = w);
 }
 // Whoever is still riding or walking into the picture, or has just been left behind by a moving lens, is not yet (or no longer) what the shot is about.
-const ENTERING = { post: [[20.5, 21.35], [23.1, 23.35], [24.25, 24.75]], florist: [[35.8, 36.85], [38.05, 38.45]], boss: [[44.3, 44.9], [58.8, 59.5]], clerk: [[44.5, 44.85]] };
+const ENTERING = { post: [[20.5, 21.35], [23.1, 23.35], [24.25, 24.75]], florist: [[35.8, 36.85], [38.05, 38.45]], boss: [[44.3, 44.9], [45.95, 46.2], [58.8, 59.5]], clerk: [[44.5, 44.85]] };
 /** One beat: a window on the shared world. stars: who the beat is about (everyone else is background for the framing audit). */
 function beat(s, stars, st = () => ({})) {
   const g = world(), w = new World(); w.scene = g.scene; w.cards = g.cards.slice(); w.sun = g.sun; w.grade = g.grade; w.api = g.api; w.len = s.to - s.from;
