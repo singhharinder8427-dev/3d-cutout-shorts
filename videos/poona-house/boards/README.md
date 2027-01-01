@@ -14,3 +14,8 @@ After the yes: sound (ch1/sound.py is the model), captions, fade in of chapter 2
 
 Rendered: `ch2/out/pune-house-chapter-2.mp4` (90 s), `ch3/out/pune-house-chapter-3.mp4` (97 s). Render speed 0.18 to 0.19 s a frame. `house/finish.sh` joins picture, sound, captions; `house/snd.py` is the sound kit for the next chapters.
 Found only in the real frames, so always look for them: a pose held still for 2 s (the prank), a page sinking into a page, a limb that flips in under 0.2 s, one frame flashes (measure every frame for sudden changes outside the cuts).
+
+## Detail like the Shorts (1 Jan 2027): three shots done, waiting for the user's decision on the rest
+`house/rich.js` (old plaster over brick, earth, real leaves, tiles, signs, pots, sacks, cow, well, bicycle, diya ...), `house/rich_ch2.js` (`richStreet`, `richShelf`, `richLane`, `spine`). Contact shadows and soft shadows are on for all of chapter 2 (`tech` in `ch2/scene.js`): the other 14 shots have NOT been looked at with them yet.
+Measured, full HD, 4 workers, the same 60 frames: street 0.19 -> 0.41 s a frame, shelf 0.14 -> 0.24, banyan 0.20 -> 0.36. Setting up a detailed shot takes about 20 s more.
+`qa.html?shots=1,3,6` checks only those shots.
