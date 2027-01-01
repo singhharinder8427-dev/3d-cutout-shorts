@@ -1,6 +1,6 @@
 # Storyboard: The Woman Who Painted Her Door Every Night (74.4 s, one camera, 19 beats)
 
-Made-up story (E11). Voice `vo.wav` (the user's take, pauses trimmed, no speed-up, two lines cut). Last word ends 74.36 s, film 75.4 s. Compared beat by beat with `videos/frozen-fruit/storyboard.md`: a move on every line, the same drive.
+Made-up story (E11). Voice `vo.wav` (the user's take, pauses trimmed to about 0.2 s, no speed-up, two lines cut). Last word ends 72.76 s, film 74.06 s. Compared beat by beat with `videos/frozen-fruit/storyboard.md`: a move on every line, the same drive.
 
 ## The place: one steep street, high summer, dusk
 A narrow cobbled street climbs 4 m to a small flat top. Across the top, facing down the street: **her house** (cream stone, the painted door, a flower box, a geranium pot, smoke from the chimney) and, next door on the right, **the hatter's shop** (striped awning, sign HATS, a window stacked with unsold hats, a wall clock, his own door). An **alley** on the left of her house leads to a **back yard** (her back window with a shutter that slides, bread oven glow inside, a water butt, sunflowers, washing line). Down both sides of the street: terraced houses with windows, shutters, window boxes, lamps; bunting and washing lines across; pots, a bench, a handcart, a cat; grass and small flowers in the cracks and verges; hills and a summer sky beyond.
@@ -9,62 +9,80 @@ A narrow cobbled street climbs 4 m to a small flat top. Across the top, facing d
 
 ## Cast (kit/english, new people; paper-white skin; no two share a hair colour)
 - **Her** (hero): auburn bun; cream striped blouse; **blue apron** (a bib pinafore); yellow neck scarf, belt, hanky, sewn patch; brown lace boots. Calm, then frightened, then sly.
-- **Hatter** (mocker, next door): salt-and-pepper side hair, handlebar mustache, his own unsold top hat; white shirt, red striped tie, mustard vest (short, so his **belt** shows), hanky, watch chain; black boots.
+- **Hatter** (mocker, next door): salt-and-pepper side hair, a salt-and-pepper goatee, his own unsold top hat; white shirt, red striped tie, mustard vest (short, so his **belt** shows), hanky, watch chain; black boots.
 - **Girl**: small, ginger braids, coral dress with stripes, heart patch, neck scarf; **barefoot** (white feet); empty basket.
 - **Mother** (dark brown bob, green plaid, scarf, belt, patch). **Old man** (silver hair and beard, flat cap, braces, bow tie). **Nosy neighbours** at upstairs windows: a platinum-curls woman with glasses, a chestnut man with a bow tie.
 
 ## Camera route (one line)
-close on the wet brush on her door (frame 0) → pulls back down the steep street, low over the cobbles → climbs back to her → swings round her door for four colours → whips right to the hatter coming out of his shop → slides along his hat window → dips to his belt and up to his face → across to her painting → follows him and the broom to her step → rises past the clock, comes down to the sleeper → follows the girl to the alley mouth → back with him to the paint crate → travels beside him to his shop → in to her face → out and in on the apron and nail → follows him up the alley from behind → round the corner to the back window → close on the loaves, hand to hand → up over her roof to the front door and the apron → down the street past the lit windows and back up → down the alley to the yard → in on his stomach → her eyes, his belt, the big loaf → up over the roof to the front → the door turning orange → his face → back to the door (frame 0).
-Every arrow is a real path through the same world. No cuts, fades, flashes or wipes. Time passes inside moves (the light changes while the lens is travelling).
+close on the wet brush on her door (frame 0) → pulls back down the steep street, low over the cobbles → climbs back to her → swings round her door for four colours → whips right to the hatter coming out of his shop → slides along his hat window → dips to his belt and up to his face → across to her painting → follows him and the broom to the bench by her door → past the shop clock, down to the sleeper → follows the girl to the alley mouth → back for the paint crate → travels beside him to his shop → in to her face → out and in on the apron and nail → past the clock, up the alley behind him → round the corner to the back window → close on the loaves, hand to hand → up over her roof to the front door and the apron → across to the door being painted yellow → down the street past two upstairs windows → back up and down the alley to the yard → in on his stomach → her eyes, his belt, the big loaf → up over the roof to the front → the door turning orange → his face → back to the brush (frame 0).
+Every arrow is a real path through one connected world. No cuts, fades, flashes or wipes. Time passes while the lens is travelling.
+
+## Camera in numbers (`node videos/painted-door/route_check.mjs`, path in `map.js`)
+travel 3.13 m a second (232 m) · turning 27 deg a second · 35 clear moves a minute · nearly still 6 % · fastest 14.6 m/s at 60.9 s · fastest turn 292 deg/s at 60.0 s · lens inside a house or wall: never.
+Frozen fruit: 3.29 m/s, 12 deg/s, 37 moves a minute.
+
+## Height plan (a few long climbs, one height through a scene)
+| seconds | lens height | why |
+|---|---|---|
+| 0-0.8 | 1.35-1.45 m | at her brush |
+| 0.8-5 | down to 0.55 on the low street and back to 1.4 | the one low sweep: shows the slope |
+| 5-31 | 0.95-1.9 m, street level | her, the hatter, the sleeper (low only at the belt and the bare feet) |
+| 31-52.4 | 1.05-2.0 m | crate, face, apron, alley, back window |
+| 52.4-55.9 | one climb to 6.3 m and one descent | over her roof, back window to front door |
+| 55.9-68.3 | 1.05-2.4 m | front, street, alley, yard (back down the alley, not over the roof) |
+| 68.3-70.2 | one climb to 6.2 m and one descent | over the roof to the last scene |
+| 70.2-end | 1.35-1.8 m | door, his face, brush |
 
 ## Beats
 | # | time | line | what happens; who feels what and why | camera |
 |---|---|---|---|---|
-| 1 | 0.0-6.0 | Every night at sunset, on a steep street, a woman paints her front door a new colour. | Frame 0: her brush is mid-sweep, purple over orange, a drop falling. She paints with big strokes (happy, absorbed). Down the street a neighbour at a window gapes. | from the brush back and down the slope (the street reads steep), then climbs back to her full figure on "paints her front door"; close on the new colour on "colour" |
-| 2 | 6.3-10.4 | Red, yellow, blue, green, before the last coat dries. | One full sweep per colour word; the wet edge runs and drips on "dries" (she: brisk, pleased). | arcs left, right, left, right with the strokes; pushes to the drip |
-| 3 | 10.66-12.8 | "She's gone completely mad!" | Hatter bursts out of his shop door, both arms up, shouting (outraged: she paints again). She does not turn. His lips move with the words. | whip to him, push to his face |
-| 4 | 12.86-17.0 | roars the hatter next door, who hasn't sold one hat all summer. | He slaps his window; behind it hats in stacks gather dust, a "NEW HATS" sign (cross, worried). A puff of dust; a hat tips. | pull back past the window, sweep along the hats, back to him |
-| 5 | 17.14-22.4 | The hatter tightens his belt a notch and decides she's signalling a secret sweetheart. | Close: both hands pull the belt tighter on "tightens"/"notch" (he winces: hungry). Then he points at the door, hand on heart, eyes narrowed (smug suspicion). She is now painting blue over green. | drops to belt, climbs to face, crosses to her brush |
-| 6 | 22.62-25.5 | So he waits up outside with a broom to catch the man. | He takes the broom leaning by his door on "broom", steps over to her door and grips it like a guard (fierce). She is gone inside; her door is blue. Evening falls. | tracks beside his steps |
-| 7 | 25.64-31.9 | By ten he's snoring under her blue door, while a barefoot girl with an empty basket tiptoes past. | Clock says ten. He has slumped onto her doorstep, broom across his knees, mouth open, head lolling (asleep). The girl tiptoes up from the street with her empty basket, looks at the door, hides a smile, passes him into the alley (hopeful, careful). | up to the clock, down to the sleeper, then follows the girl low to the alley mouth |
-| 8 | 32.16-36.2 | Next evening, stiff and cross, he marches off with all her paint. | New dusk. She is halfway through painting her door **red**. He comes up stiff (hand to back), grabs the crate of paint pots with both hands and marches into his shop with it (cross, triumphant). She reaches after him (alarmed). | down to the crate, travels beside him |
-| 9 | 36.42-38.4 | For the first time, she looks frightened. | Her face: eyes wide, mouth small, she looks at the empty step, then at the alley (fear: tonight is a bread night and the door is red). | quick push close to her face |
-| 10 | 38.6-42.9 | Then she whips off her blue apron, nails it to the door, and smiles. | On "whips" the apron leaves her body into her hand; she holds it to the door, takes the hammer from the flower box, two taps (nail heads appear under the hammer), puts the hammer back, smiles at the lens (relief, cunning). | pulls out to waist, swings to the door, pushes on her smile |
-| 11 | 43.02-47.5 | At midnight, the hatter creeps round the back to see who that smile is for. | Clock twelve, moon. He tiptoes, **seen from behind**, up the dark alley (suspicious, sneaky). A cat lifts its head. | past the clock, follows him up the alley |
-| 12 | 47.72-53.9 | Her back window slides open, and she passes warm bread into one pair of hands after another. | Shutter slides up on "slides"; warm light; she leans out. Loaf to the girl (joy), to the mother (tearful thanks), to the old man (beams). Each takes it into their arms and steps aside. The hatter gapes from the corner (stunned). | round the corner to the window, close on each pair of hands |
-| 13 | 54.32-58.5 | Blue means free loaves tonight, so no hungry family has to knock and ask. | The lens rises over her roof to the front: the blue apron on the door glows under the lamp. A mother and child in the street see it and hurry, smiling, to the alley; she does not knock, just goes round. | over the roof, down to the apron, sweeps with them to the alley |
-| 14 | 58.98-62.4 | Any other colour means none, and just keeps nosy people guessing. | Two neighbours at upstairs windows peer at the red door behind the apron, scratch their heads and shrug (puzzled). | glides past both windows down the street and turns back |
-| 15 | 62.76-66.8 | He turns to sneak away, but his stomach growls like a guard dog. | Back yard. He turns on tiptoe; on "growls" both hands clamp his belly, hat jumps (horror); the cat arches; the window scene freezes, she looks. | down to the yard, snap in on his belly, up to his face |
-| 16 | 66.98-70.1 | She looks at his belt, then hands him the biggest loaf she has. | She looks (kind, knowing), he follows her eyes down. On "hands" she lifts a huge round loaf out of the window into his arms on "biggest loaf"; his face goes from shame to wonder, eyes wet. | her eyes, down to his belt, up with the loaf |
-| 17 | 70.46-74.36 | Next evening, she paints her door orange, and nobody looks sadder than the hatter. | New dusk. He sets her crate of paints back by her step (sheepish), she dips and sweeps **orange** on "orange". He looks at orange, then his belly: lip wobbling, a tear (no bread tonight). She winks. | over the roof to the front, on the orange sweep, push to his face; ends back on the brush at the door |
+| 1 | 0.0-5.5 | Every night at sunset, on a steep street, a woman paints her front door a new colour. | Frame 0: her brush is mid-sweep, purple over orange, a drop falling. She paints in big strokes (happy, absorbed). A neighbour at an upstairs window gapes. | from the brush back and down the slope, climbs back to her whole figure, close on the teal sweep on "colour" |
+| 2 | 5.8-10.3 | Red, yellow, blue, green, before the last coat dries. | One full sweep per colour word, starting on the word; drips run on "dries" (she: brisk, pleased). | arcs left, right, left, right; pushes to the drip |
+| 3 | 10.46-12.2 | "She's gone completely mad!" | Hatter bursts out of his shop door, arms up, shouting, lips with the words (outraged: she paints again). She does not turn. | whip to him, push to his face |
+| 4 | 12.5-16.3 | roars the hatter next door, who hasn't sold one hat all summer. | He slaps his window frame; behind it dusty stacks of unsold hats and a sign "NEW HATS" (cross, worried). A dust puff; a hat tips. | pull back, sweep along the hats, back to him |
+| 5 | 16.5-21.6 | The hatter tightens his belt a notch and decides she's signalling a secret sweetheart. | Both hands pull the belt on "tightens" (wince: hungry). Then hand on heart, then points at her door (smug suspicion). She paints blue over green. | drops to belt, climbs to face, across to her brush |
+| 6 | 21.7-24.6 | So he waits up outside with a broom to catch the man. | She walks in through her door (it opens, she steps in, it shuts; the door is blue). He takes the broom leaning by his door on "broom" and marches to the bench beside her door (fierce). | tracks beside his steps |
+| 7 | 24.8-30.9 | By ten he's snoring under her blue door, while a barefoot girl with an empty basket tiptoes past. | The shop clock shows ten. He has slumped on the bench, broom across his knees, mouth open (asleep, Z's rise). The girl tiptoes up the street with her basket, looks at the blue door, smiles, passes him into the alley (hopeful, careful). | up past the clock, down to the sleeper, follows her feet to the alley mouth |
+| 8 | 31.3-35.3 | Next evening, stiff and cross, he marches off with all her paint. | New dusk. She comes out and paints **red** over the blue. He comes up stiff, hand in the small of his back, grabs the crate of paint pots with both hands and marches into his shop with it (cross, triumphant). She reaches after him (alarmed). | down to the crate, travels beside him |
+| 9 | 35.4-37.4 | For the first time, she looks frightened. | Her face: eyes wide, mouth small; she looks at the empty step, then at the alley (fear: a bread night, and the door is red). | push close to her face |
+| 10 | 37.7-41.6 | Then she whips off her blue apron, nails it to the door, and smiles. | She drops the brush into the flower box. On "whips" the apron leaves her into her hand; she holds it to the red door, takes the hammer and two nails from the flower box, two taps, hammer back, smiles (relief, cunning). Then she walks in (41.6). | out to her waist, swings to the door, pushes on her smile |
+| 11 | 42.0-46.5 | At midnight, the hatter creeps round the back to see who that smile is for. | Clock twelve, moon. He tiptoes up the dark alley, **seen from behind** (suspicious). A cat lifts its head. | past the clock, up the alley behind him |
+| 12 | 46.8-52.7 | Her back window slides open, and she passes warm bread into one pair of hands after another. | Shutter slides up; warm lamp; she leans at the sill. Loaf to the girl in her basket (joy), to the mother (tearful thanks), to the old man (beams). The hatter gapes from the corner (stunned). | round the corner to the window, close on each pair of hands |
+| 13 | 52.7-57.4 | Blue means free loaves tonight, so no hungry family has to knock and ask. | Up over her roof to the front: the blue apron glows under the lamp. A boy with a bag sees it, grins, and slips round into the alley without knocking (hopeful). Her door opens and she comes out. | over the roof, down to the apron, sweeps with the boy |
+| 14 | 57.7-60.9 | Any other colour means none, and just keeps nosy people guessing. | Another evening: she **takes the apron off the door** and ties it on, then sweeps the door **yellow** (no apron: no bread). Down the street two nosy neighbours at upstairs windows peer at the yellow door, scratch and shrug (baffled). She goes in. | on her and the yellow door, glides past both windows |
+| 15 | 61.2-65.1 | He turns to sneak away, but his stomach growls like a guard dog. | Back in the yard, that night. He turns on tiptoe; on "growls" both hands clamp his belly, his hat jumps (horror); the cat arches; she looks round from the window. | down the alley to the yard, in on his belly |
+| 16 | 65.4-68.5 | She looks at his belt, then hands him the biggest loaf she has. | Her eyes go to his belt (kind, knowing), his follow. She lifts a huge round loaf out and it goes into his arms on "biggest loaf"; shame turns to wonder. | her eyes, his belt, up with the loaf |
+| 17 | 68.8-74.1 | Next evening, she paints her door orange, and nobody looks sadder than the hatter. | New dusk. He carries her crate of paints back to her step (sheepish). She takes the brush from the flower box and sweeps **orange** on "orange". He looks at the door, then his belly: lip wobbling (no bread tonight). She winks. | over the roof, on the orange sweep, push to his face, back to the brush |
 
-The loop: the last 1 s returns to the exact frame-0 view of the orange door as the brush (purple) starts again.
+The loop: the last second returns to the exact frame-0 view while a purple sweep starts on the orange door.
+Moves against Frozen fruit: every beat has its own move (table above), 35 a minute against its 37.
 
 ## Props table
 | thing | where before | who takes it, on which word | held | how it leaves / ends |
 |---|---|---|---|---|
-| paint brush | in her right hand at frame 0 | hers from the start | 0-22.6 while painting; again 32-37; again 70.4-end | 22.6-31.9 she is indoors with it (she walks in with it through her door); 37.4 she sets it in the paint tin on her step before the apron; next dusk takes it back from the crate |
-| paint crate (5 pots) | on her doorstep | hatter, both hands, "marches" 34.4 | 34.4-36.4 | he carries it in through his shop door; 70.5 carries it out and sets it down by her step |
-| broom | leaning by his shop door | hatter, right hand, "broom" 24.1 | 24.1-31.9 (across his knees while asleep) | next dusk it leans by his door again (changed while the lens is away) |
-| blue apron | on her | she takes it off on "whips" 39.1 | 39.1-40.9 in her left hand | nailed to the door until dawn; next dusk she wears it again (the lens is away) |
-| hammer | in the flower box beside her door | her right hand, "nails" 40.6 | 40.6-41.8 | back into the flower box |
-| nails | in the apron's top corners as she drives them | appear under the hammer's two blows | - | stay in the apron |
-| empty basket | in the girl's hand | hers from her first frame (she walks up from down the street) | all her scenes | receives a loaf; she walks off with it |
-| loaves (3) | on the shelf inside the back window | her hands lift each at the sill; girl (basket) 50.4, mother 51.6, old man 52.8 | each to the end of the scene | carried away |
-| big loaf | on the shelf | her both hands 68.1, into his arms 68.8 | to 70.1 in his arms | he takes it home with him (off camera while the lens is over the roof) |
-| stool/step | her stone doorstep | - | - | part of the house |
+| paint brush | in her hand at frame 0 | hers from the start | while painting; she walks in with it (21.8) and out with it (31.3) | 38.0 into the flower box; 57.9 out for yellow, back 59.2; 69.6 out for orange, in her hand at the end |
+| paint crate (5 pots) | on the cobbles by her step | hatter, both hands, "marches" 33.6 | 33.6-35.3 | carried in through his shop door; 68.9 he carries it out and sets it down by her step, where it stays |
+| broom | leaning by his shop door | hatter, right hand, "broom" 23.3 | 23.3-31 (across his knees asleep) | next dusk it leans by his door again (moved while the lens is at the alley mouth) |
+| blue apron | on her | off on "whips" 38.3 | 38.3-39.8 in her hand | nailed to the door until 57.7, when she takes it down and ties it on; on her to the end |
+| hammer | in the flower box | her right hand, 39.6 | 39.6-41.1 | back into the flower box |
+| two nails | in the flower box beside the hammer | her left hand with the hammer | 39.6-40.9 | stay in the apron corners, come out with it |
+| girl's basket | in her hand | hers from her first step | all her scenes | receives a loaf; she keeps it |
+| boy's bag | in his hand | his | all his scene | goes with him |
+| loaves (3) | on the sill shelf inside the window | her hands lift each; girl 50.0, mother 51.0, old man 51.9 | in each one's arms | carried off to the side of the yard |
+| big loaf | on the shelf | her two hands 66.5, into his arms 67.5 | to the end of the yard scene | goes home with him (he is next seen at the front without it, with the crate) |
+| doorstep, bench | part of the street | - | - | - |
 
 ## Feelings of background people
-Neighbour at window (1): gapes at the paint. Girl: careful, hopeful, joy. Mother: worried to tearful thanks. Old man: delighted. Nosy pair: puzzled. Cat: lazy, then startled.
+Window neighbour (beat 1): gapes. Girl: careful, hopeful, joy. Mother: worried to tearful thanks. Old man: delighted. Boy: hopeful. Nosy pair: baffled. Cat: lazy, then startled.
 
 ## Effects, each finished (SO 12)
-Paint: sweep → wet shine → drips run down → dries. Drop at frame 0: falls → splats on the step → stays. Dust puff off hats → drifts → gone. Nail taps: hammer contact → nail head → apron hangs and swings → still. Stomach: shake, hat jump, cat arches, settles. Chimney smoke all along. Z letters from the sleeper rise and fade.
+Paint: sweep → wet shine → drips run → dries. Drop at frame 0: falls → splats on the step → stays. Dust off the hats → drifts → gone. Hammer: contact → nail head → apron swings → still. Stomach: shake, hat jump, cat arches, settles. Chimney smoke all along. Z's from the sleeper rise and fade.
 
 ## Feet, falls, lens
-All walking by `walker()` (planted feet). Nobody falls. He sits by `legs: seat` on the step (seat height). Whoever leaves is drawn from behind (`back`) or walks across frame. The lens never passes through a wall, roof or person (checked by `route_check.mjs`).
+All walking by `walker()` (planted feet). Nobody falls. He sits on the bench (`legs: seat`, seat height). Whoever walks away is drawn from behind or crosses the frame. The lens never passes through a wall, roof or person.
 
 ## Sound plan (B8)
-Hero sounds: the hatter's roar (10.9), the stomach growl (65.1, in the gap after "stomach"), the hammer taps (40.7, 41.0). Also brush swishes, drips, belt creak, snores, bare feet, shutter slide, bread crackle, cat, crickets at night, birds at dusk. Score-style music following tension.
+Hero sounds: the hatter's roar (on his shout, 10.46), the stomach growl (on "growls" 63.44, about 6 dB under the voice), the two hammer taps (39.9, 40.4, ducked). Also brush swishes, drips, belt creak, snores, bare feet, shutter slide, bread crackle, cat, crickets at night, birds at dusk. Score-style music following the tension.
 
 ## Thumbnail (EN-B5)
-Frame near 11.5 s or 39.3 s: her door in two wet colours with the hatter's shocked face big, no caption, balance a little cool.
+Second 11.6: the hatter's shouting face big, her door behind him in two wet colours; no caption; balance a little cool.

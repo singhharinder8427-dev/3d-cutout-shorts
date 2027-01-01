@@ -12,3 +12,10 @@
 ## Round 2 small faults
 - Line 5 "pulls his belt in a hole": changed to "tightens his belt a notch".
 - Line 8 paint pots: the picture shows the hatter bringing them back after the night at the window (storyboard), before line 18.
+
+## Plan gate, round 1
+- "Any other colour means none": she now takes the apron off the door and paints it yellow; no apron, no bread; the two nosy neighbours are shown baffled.
+- route_check.mjs now exists, with numbers and a height plan in storyboard.md. Brush, flower box, nails and her walking indoors are in the props table and beats.
+- Mother at the front replaced by a boy. Growl sits on "growls". Tear removed. Handlebar mustache replaced by a goatee. Thumbnail second 11.6.
+- Pauses: second trim (trim2.py), all real pauses 0.3 s or less; word times snapped to the sound ("Red" 5.83).
+- Night: warm lamp in the window, faces lit from the front; surfaces keep their colour.
