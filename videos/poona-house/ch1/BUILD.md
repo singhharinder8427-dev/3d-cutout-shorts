@@ -27,3 +27,8 @@ Checked: 900 frames, no black frames before the fade, no jumps except his eye da
 `scene.js` = 22 shots and the title, 90 s; `test_scene.js` = the approved 30 s as it was (now shots 7 to 13, 14 to 44 s). `sets.js` = study and passage. `plan.py` = where every piece of the voice sits (checks the words against the script and the cuts against scene.js).
 `qa.html` = measured check of every shot (faces cut, faces hidden, camera speed, floor). `qa_sheet.py` = the sheet (needs 23 stills and `out/qa.json`).
 Still to do after the yes: sound and captions for the 60 new seconds (`sound.py` cues + 14 s), fades and the watch dissolve in ffmpeg, full render (about 11 minutes).
+
+## RULE (user, 1 Jan 2027): nothing passes through a hand
+"In the shot 18 i think the pen is passing through hand read repo rule we cant repeat this mitake." This broke Standing Orders QA points 3 and 4 (a held prop sits in the hand; no prop cuts through a body).
+What went wrong: hand and pen were placed separately, at a guess, and the QA never measured the grip. Shot 22 (watch) had the same fault.
+From now on: every solid hand that holds something is built AROUND the thing, as one piece (`penHand`, `watchHand` in `persons.js`), and is listed in `w.hold`. `qa.html` counts points of the prop inside the hand and of the hand inside the prop: must be 0, and the finger ends within 1 mm. `qa_sheet.py` refuses to make the sheet otherwise. Look at each held thing enlarged before showing it. The same hand in every shot (right hand writes).
