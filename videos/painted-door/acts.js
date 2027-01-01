@@ -1,0 +1,240 @@
+// Who is where, and when: one table per person in film time, the arm poses made for this film, and every thing that is held.
+import { CARD_H, EXTRA, GEO, PX_M } from 'cutout';
+import * as THREE from 'three';
+import { Figure, SEAT_PX } from '/kit/english/figure.js';
+import { walker } from '/kit/english/walk.js';
+import { APRON, CAST } from './cast.js';
+import { clamp01, COATS, E, groundY, hash, LEN, lerp, sm, W, WORDS } from './base.js';
+import { canvasTex, cyl, box, M, noRay, SD, V } from './set.js';
+
+const { CX, CY, BODY_TOP: T0, BODY_BOT: B0 } = GEO, INK = '#51454c';
+const SH_L = [CX - 74, T0 + 78], SH_R = [CX + 74, T0 + 80], DOWN_L = [SH_L, [CX - 134, T0 + 160], [CX - 112, T0 + 250]], mir = (a) => a.map(([x, y]) => [2 * CX - x, y]), DOWN_R = mir(DOWN_L);
+// five heights of a brush stroke
+const STROKE = [[[CX - 190, T0 - 30], [CX - 255, CY - 110]], [[CX - 215, T0 + 20], [CX - 300, T0 - 60]], [[CX - 220, T0 + 90], [CX - 315, T0 + 40]], [[CX - 205, T0 + 160], [CX - 305, T0 + 140]], [[CX - 180, T0 + 200], [CX - 270, T0 + 240]]];
+const P = {};
+STROKE.forEach(([e, h], i) => { P[`paintL${i}`] = { L: [SH_L, e, h], R: DOWN_R }; P[`paintR${i}`] = { L: DOWN_L, R: mir([SH_L, e, h]) }; });
+Object.assign(P, {
+  down: { L: DOWN_L, R: DOWN_R },
+  belt: { L: [SH_L, [CX - 196, B0 - 100], [CX - 92, B0 - 36]], R: mir([SH_L, [CX - 196, B0 - 100], [CX - 92, B0 - 36]]) },
+  belt2: { L: [SH_L, [CX - 170, B0 - 100], [CX - 36, B0 - 36]], R: mir([SH_L, [CX - 170, B0 - 100], [CX - 36, B0 - 36]]) },
+  heart: { L: [SH_L, [CX - 160, T0 + 160], [CX - 20, T0 + 100]], R: mir([SH_L, [CX - 180, T0 + 20], [CX - 220, CY - 40]]) },
+  pointL: { L: [SH_L, [CX - 210, T0 + 90], [CX - 320, T0 + 50]], R: [SH_R, [CX + 176, T0 + 150], [CX + 100, T0 + 214]], open: false },
+  pointR: { L: DOWN_L, R: mir([SH_L, [CX - 210, T0 + 70], [CX - 320, T0 + 30]]) },
+  fists: { L: [SH_L, [CX - 210, T0 + 20], [CX - 230, CY - 60]], R: mir([SH_L, [CX - 210, T0 + 20], [CX - 230, CY - 60]]) },
+  carry2: { L: [SH_L, [CX - 140, T0 + 170], [CX - 70, T0 + 230]], R: mir([SH_L, [CX - 140, T0 + 170], [CX - 70, T0 + 230]]) },
+  chest: { L: [SH_L, [CX - 150, T0 + 160], [CX - 62, T0 + 140]], R: mir([SH_L, [CX - 150, T0 + 160], [CX - 62, T0 + 140]]) },
+  broom: { L: DOWN_L, R: [SH_R, [CX + 190, T0 + 150], [CX + 170, T0 + 60]] },
+  lap: { L: [SH_L, [CX - 150, T0 + 190], [CX - 88, T0 + 262]], R: mir([SH_L, [CX - 150, T0 + 190], [CX - 88, T0 + 262]]) },
+  back: { L: [SH_L, [CX - 180, T0 + 140], [CX - 60, T0 + 210]], R: DOWN_R },
+  belly: { L: [SH_L, [CX - 138, T0 + 190], [CX + 26, T0 + 165]], R: mir([SH_L, [CX - 138, T0 + 200], [CX + 30, T0 + 215]]) },
+  boxL: { L: [SH_L, [CX - 190, T0 + 150], [CX - 270, T0 + 190]], R: DOWN_R },
+  apron: { L: [SH_L, [CX - 40, T0 + 130], [CX + 110, T0 + 20]], R: [SH_R, [CX + 220, T0 + 70], [CX + 330, T0 - 10]] },
+  hamA: { L: [SH_L, [CX - 190, T0 + 10], [CX - 40, CY - 20]], R: [SH_R, [CX + 240, T0 + 50], [CX + 320, T0 - 10]] },
+  hamB: { L: [SH_L, [CX - 30, T0 + 110], [CX + 210, T0 - 5]], R: [SH_R, [CX + 240, T0 + 50], [CX + 320, T0 - 10]] },
+  reach: { L: [SH_L, [CX - 150, T0 + 80], [CX - 200, T0 + 40]], R: mir([SH_L, [CX - 150, T0 + 80], [CX - 200, T0 + 40]]) },
+  scratch: { L: DOWN_L, R: [SH_R, [CX + 230, T0 - 10], [CX + 120, CY - 110]] },
+  shrug: { L: [SH_L, [CX - 170, T0 + 150], [CX - 240, T0 + 90]], R: mir([SH_L, [CX - 170, T0 + 150], [CX - 240, T0 + 90]]), open: 'both' },
+});
+for (const [k, v] of Object.entries(P)) EXTRA.arms[`pd_${k}`] = v;
+
+const at = (keys, T) => { let v = keys[0][1]; for (const [t, q] of keys) { if (T < t) break; v = q; } return v; };
+/** Lip sync: open on each syllable, closed between. */
+function mouthAt(T, i0, i1, open, closed) { for (let i = i0; i <= i1; i++) { const w = WORDS[i], end = Math.min(w.end, WORDS[i + 1].start); if (T < w.start || T >= end) continue; const syl = Math.max(1, (w.w.toLowerCase().replace(/[^a-z]/g, '').replace(/e$/, '').match(/[aeiouy]+/g) || []).length), u = (T - w.start) / Math.max(0.05, end - w.start); return (u * syl) % 1 < 0.62 ? open : closed; } return null; }
+/** A walk along a list of places [x, z]: real planted steps. Returns at(T) = { x, z, gait, turn, moving } or null before it starts. */
+function path(t0, pts, tau = 0.26, stride = 0.5, hold = 0) {
+  const seg = pts.slice(1).map((p, i) => Math.hypot(p[0] - pts[i][0], p[1] - pts[i][1])), d = seg.reduce((a, b) => a + b, 0), steps = Math.max(2, Math.round(d / stride)), dir = Math.sign(pts.at(-1)[0] - pts[0][0]) || 1, w = walker([{ t0, from: 0, to: dir * d, steps, tau }]), t1 = t0 + (steps + 1) * tau;
+  return { t0, t1, at(T) { const q = w.at(T); let u = Math.abs(q.x), i = 0; while (i < seg.length - 1 && u > seg[i]) u -= seg[i++]; const k = clamp01(u / seg[i]); return { x: lerp(pts[i][0], pts[i + 1][0], k), z: lerp(pts[i][1], pts[i + 1][1], k), gait: q.gait, turn: q.turn, moving: T > t0 - 0.05 && T < t1 }; } };
+}
+const local = (px, py, seat) => [(px - CX) * PX_M, (CARD_H - py - (seat ? SEAT_PX : 0)) * PX_M];
+const handOf = (pose, side) => { const a = EXTRA.arms[pose] || EXTRA.arms.down; return (side === 'R' ? a.R || mir(a.L) : a.L)[2]; };
+
+// ---------------------------------------------------------------- the things
+const group = (name, ...m) => { const g = new THREE.Group(); g.add(...m); g.name = name; g.traverse((o) => { o.frustumCulled = false; }); return noRay(g); };
+const bread = (r) => { const g = new THREE.Group(); g.add(M(new THREE.SphereGeometry(r, 18, 12).scale(1.35, 0.85, 0.8), SD('#cf8a3c', { roughness: 0.7, emissive: '#5a2f0c', emissiveIntensity: 0.25 }))); for (const s of [-1, 0, 1]) { const c = M(box(r * 0.2, r * 0.85, r * 0.1), SD('#f6d9a0', { emissive: '#6a4a1c', emissiveIntensity: 0.3 }), false); c.position.set(s * r * 0.5, r * 0.18, r * 0.76); c.rotation.z = -0.5; c.rotation.x = -0.35; g.add(c); } return g; };
+function makeProps() {
+  const brush = (() => { const bristle = SD('#8a55b5', { emissive: '#000000' }); const g = group('brush', M(cyl(0.017, 0.022, 0.24, 0, 0.06, 0, 8), SD('#d8a25c')), M(box(0.085, 0.035, 0.03, 0, 0.19, 0), SD('#b9bec8', { metalness: 0.5 })), M(box(0.09, 0.09, 0.028, 0, 0.25, 0), bristle), M(box(0.115, 0.112, 0.012, 0, 0.253, -0.012), new THREE.MeshBasicMaterial({ color: INK }))); g.userData.paint = bristle; return g; })();
+  const crate = (() => { const m = [M(box(0.56, 0.04, 0.24, 0, 0.02, 0), SD('#8a5a30')), M(box(0.56, 0.12, 0.025, 0, 0.09, 0.12), SD('#a8763e')), M(box(0.56, 0.12, 0.025, 0, 0.09, -0.12), SD('#a8763e')), M(box(0.025, 0.12, 0.24, -0.28, 0.09, 0), SD('#a8763e')), M(box(0.025, 0.12, 0.24, 0.28, 0.09, 0), SD('#a8763e'))]; ['#d23a2e', '#f2c22c', '#2f6fd6', '#3f9a4a', '#ee8a2b'].forEach((c, i) => { const x = -0.2 + i * 0.1; m.push(M(cyl(0.045, 0.045, 0.13, x, 0.11, (i % 2) * 0.07 - 0.035, 12), SD('#c9ced8', { metalness: 0.4 })), M(cyl(0.04, 0.04, 0.012, x, 0.18, (i % 2) * 0.07 - 0.035, 12), SD(c))); }); return group('crate of paint', ...m); })();
+  const broom = (() => { const straw = [M(cyl(0.035, 0.14, 0.3, 0, -0.66, 0, 10), SD('#d8b04a')), M(cyl(0.045, 0.045, 0.04, 0, -0.5, 0, 10), SD('#7a3a2a'))]; return group('broom', M(cyl(0.018, 0.018, 1.25, 0, 0.1, 0, 8), SD('#8a5a30')), ...straw); })();
+  const apron = (() => { const s = new THREE.Shape([[-0.13, 0.34], [0.13, 0.34], [0.16, 0.08], [0.3, 0.02], [0.27, -0.52], [-0.27, -0.52], [-0.3, 0.02], [-0.16, 0.08]].map(([x, y]) => new THREE.Vector2(x, y))); const blue = SD('#2f6fd6', { side: THREE.DoubleSide, emissive: '#1a4aa8', emissiveIntensity: 0.4 }); const pk = M(box(0.24, 0.17, 0.008, 0, -0.16, 0.012), SD('#3f82e8', { emissive: '#1a4aa8', emissiveIntensity: 0.4 }), false); return group('blue apron', M(new THREE.ShapeGeometry(s), blue), pk, M(box(0.03, 0.22, 0.008, -0.11, 0.43, 0), blue), M(box(0.03, 0.22, 0.008, 0.11, 0.43, 0), blue)); })();
+  const nails = [-1, 1].map((s) => group(`nail ${s}`, M(new THREE.SphereGeometry(0.022, 8, 6), SD('#d9dde6', { metalness: 0.7, roughness: 0.3 }))));
+  const hammer = group('hammer', M(cyl(0.016, 0.02, 0.22, 0, 0.04, 0, 8), SD('#d8a25c')), M(box(0.13, 0.055, 0.055, 0, 0.17, 0), SD('#5a606c', { metalness: 0.6, roughness: 0.4 })));
+  const basket = (name) => { const t = new THREE.TorusGeometry(0.15, 0.012, 6, 20, Math.PI); return group(name, M(cyl(0.17, 0.12, 0.14, 0, -0.2, 0, 16), SD('#c9954c')), M(cyl(0.178, 0.178, 0.025, 0, -0.125, 0, 16), SD('#a8743a')), M(t.translate(0, -0.13, 0), SD('#a8743a'))); };
+  const bag = group('boy bag', M(new THREE.SphereGeometry(0.13, 12, 9).scale(1, 1.15, 0.7).translate(0, -0.2, 0), SD('#d9c9a0')), M(cyl(0.02, 0.05, 0.08, 0, -0.04, 0, 8), SD('#a8926a')));
+  const loaf = [0, 1, 2].map((i) => group(`loaf ${i + 1}`, bread(0.11))), big = group('big loaf', bread(0.22));
+  return { brush, crate, broom, apron, nails, hammer, basket: basket('basket'), bag, loaf, big };
+}
+
+export function people(w, api) {
+  const s = w.scene, steps = api.steps, cards = {}, T_ = makeProps();
+  const fistMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(INK) });
+  const fist = () => { const f = noRay(M(new THREE.SphereGeometry(0.043, 12, 10), fistMat, false, false)); f.name = 'fist'; f.userData.isHand = true; f.visible = false; return f; };
+  for (const [k, F] of Object.entries(CAST)) { const c = (cards[k] = w.addCard(new Figure({ expr: 'neutral', stance: 'relaxed', ...F, res: ['nosyA', 'nosyB', 'boy', 'mother', 'old'].includes(k) ? 1 : 2 }, { name: k }))); c.scale = { girl: 0.7, boy: 0.72 }[k] || 1; c.group.scale.setScalar(c.scale); c.fistL = fist(); c.fistR = fist(); c.pivot.add(c.fistL, c.fistR); }
+  /** Put a person on the ground at (x, z) with a drawing. */
+  function put(c, { x, z, y = null, pose = 'down', expr = 'neutral', marks = {}, turn, gait, over, vis = true, lean = 0 }) {
+    c.group.visible = vis; c.vis = vis; c.fistL.visible = c.fistR.visible = false; if (!vis) return; c.group.position.set(x, y ?? groundY(x, z), z); c.pose = `pd_${pose}`; c.seat = marks.legs === 'seat'; c.marks = marks; c.expr = expr; c.motion.lean = lean;
+    c.redraw({ pose: `pd_${pose}`, expr, marks, turn: turn ?? c.F.turn, gait, ...(over !== undefined ? { over } : {}) });
+  }
+  /** Hang a thing on a person's hand (side 'L' / 'R') or at a drawing point; the fist closes in front of it. */
+  function hold(obj, c, side, { dx = 0, dy = 0, z = 0.07, rot = 0, grip = true, at: pt, scale = 1 } = {}) {
+    if (obj.parent !== c.pivot) c.pivot.add(obj); const [px, py] = pt || handOf(c.pose, side), [x, y] = local(px, py, c.seat); obj.position.set(x + dx, y + dy, z); obj.rotation.set(0, 0, rot); obj.scale.setScalar(scale / (c.scale || 1)); obj.visible = c.vis;
+    if (grip && !pt) { const f = side === 'R' ? c.fistR : c.fistL; f.visible = c.vis; f.position.set(x, y, z + 0.06); }
+  }
+  const drop = (obj, x, y, z, rz = 0, vis = true, ry = 0) => { if (obj.parent !== s) s.add(obj); obj.position.set(x, y, z); obj.rotation.set(0, ry, rz); obj.scale.setScalar(1); obj.visible = vis; };
+  const handWorld = (c, side) => { const [px, py] = handOf(c.pose, side), [x, y] = local(px, py, c.seat); c.group.updateMatrixWorld(true); return c.pivot.localToWorld(V(x, y, 0.07)); };
+
+  // ============================================================ her
+  const her = cards.her, PS = [-0.52, -1.52], BOXSPOT = [-1.95, -1.56], LS = [-2.08, -1.5], WIN = [-1.2, -5.88], DOORIN = [-1.15, -2.75];
+  const H = { in1: path(21.85, [PS, [-1.15, -1.7], DOORIN], 0.2), out1: path(31.15, [DOORIN, [-1.15, -1.75], PS], 0.2), box: path(37.45, [PS, BOXSPOT], 0.17), in2: path(41.62, [BOXSPOT, [-1.15, -1.8], DOORIN], 0.17), out3: path(56.45, [DOORIN, [-1.15, -1.8], BOXSPOT], 0.17), aside: path(57.38, [BOXSPOT, LS], 0.12), in3: path(60.82, [LS, [-1.2, -1.75], DOORIN], 0.17), out4: path(69.2, [DOORIN, [-1.15, -1.75], PS], 0.2) };
+  const coat = (T) => COATS.find((k) => T >= k[0] && T < k[1] + 0.12);
+  const strokeAt = (T, side) => { const k = coat(T); if (!k) return null; return `paint${side}${Math.min(4, Math.floor(clamp01((T - k[0]) / (k[1] - k[0])) * 5))}`; };
+  const rest = (T) => `paintL${[2, 3, 2, 1][Math.floor(T / 0.42) % 4]}`;
+  const APRON_OFF = W(107) + 0.06, NAIL1 = W(112) + 0.05, NAIL2 = W(114) + 0.1, APRON_UP = 57.05, APRON_ON = 57.55;
+  function herAt(T) {
+    const apron = T < APRON_OFF || T >= APRON_ON ? APRON : {};
+    const walk = (p, o) => { const q = p.at(T); return { x: q.x, z: q.z, gait: q.moving ? q.gait : undefined, turn: q.moving ? q.turn : 0.3, over: apron, ...o }; };
+    const stand = (spot, pose, expr, o) => ({ x: spot[0], z: spot[1], pose, expr, over: apron, ...o });
+    if (T < 21.75 || T >= LEN - 0.35 || (T >= 70.25 && T < LEN)) { const p = strokeAt(T, 'L') || (T > 70 ? (T > 72.6 ? 'paintL3' : rest(T)) : rest(T)); const expr = T > 72.45 && T < 73.3 ? 'smug' : at([[0, 'happy'], [W(16), 'laugh'], [W(16) + 0.7, 'happy'], [W(25), 'surprised'], [W(25) + 0.6, 'happy'], [W(51), 'smug'], [21.2, 'happy'], [70, 'happy']], T); return stand(PS, p, expr, { brush: 'L', turn: -0.3 }); }
+    if (T < 23.1) return walk(H.in1, { pose: 'paintL4', expr: 'back', brush: 'L', vis: T < 23.05 });
+    if (T < 31.1) return { x: 0, z: 0, vis: false };
+    if (T < H.out1.t1) return walk(H.out1, { pose: 'paintL4', expr: 'happy', brush: 'L' });
+    if (T < W(92)) return stand(PS, strokeAt(T, 'L') || rest(T), 'happy', { brush: 'L', turn: -0.3 });
+    if (T < W(98)) return stand(PS, T < W(95) ? 'paintL2' : 'paintL4', T < W(95) ? 'surprised' : 'worried', { brush: 'L', turn: 0.5 });
+    if (T < 37.45) return stand(PS, 'paintL4', T < W(102) ? 'worried' : 'stunned', { brush: 'L', turn: T > W(103) && T < W(104) ? -0.6 : 0.15 });
+    if (T < H.box.t1) return walk(H.box, { pose: 'paintL4', expr: 'worried', brush: 'L' });
+    if (T < APRON_OFF) return stand(BOXSPOT, 'boxL', 'smug', { brush: T < 38.12 ? 'L' : 'box', turn: -0.3 });
+    if (T < 39.7) return stand(BOXSPOT, T < 39.35 ? 'apron' : 'hamB', 'angry', {});
+    if (T < NAIL1 - 0.16) return stand(BOXSPOT, 'hamA', 'angry', { hammer: 'L', turn: 0.4 });
+    if (T < 41.0) { const hit = (T > NAIL1 - 0.06 && T < NAIL1 + 0.12) || (T > NAIL2 - 0.06 && T < NAIL2 + 0.14); return stand(BOXSPOT, hit ? 'hamB' : 'hamA', 'angry', { hammer: 'L', turn: 0.4 }); }
+    if (T < 41.62) return stand(BOXSPOT, 'down', T < W(118) ? 'happy' : 'smug', { turn: 0.1 });
+    if (T < 42.6) return walk(H.in2, { pose: 'down', expr: 'back', vis: T < 42.5 });
+    if (T < 46) return { x: 0, z: 0, vis: false };
+    if (T < 55.2) { const give = (t) => T > t - 0.55 && T < t + 0.12; const p = give(50.15) || give(51.15) || give(52.1) ? 'chest' : 'down'; return stand(WIN, p, at([[46, 'smug'], [W(138), 'happy'], [50.2, 'laugh'], [50.8, 'happy'], [52.4, 'laugh'], [53.2, 'happy']], T), { y: 0, turn: at([[46, 0], [49.6, 0.35], [50.7, -0.35], [51.6, 0.35], [52.6, 0]], T) }); }
+    if (T < 56.4) return { x: 0, z: 0, vis: false };
+    if (T < H.out3.t1) return walk(H.out3, { pose: 'paintL4', expr: 'happy', brush: 'L' });
+    if (T < APRON_ON) return stand(BOXSPOT, T < 57.3 ? 'reach' : 'carry2', 'happy', { turn: 0.5 });
+    if (T < H.aside.t1) return walk(H.aside, { pose: 'paintR2', expr: 'happy', brush: 'R' });
+    if (T < 60.82) return stand(LS, strokeAt(T, 'R') || 'paintR3', T < 59.2 ? 'happy' : 'smug', { brush: 'R', turn: 0.5 });
+    if (T < 61.75) return walk(H.in3, { pose: 'paintL4', expr: 'back', brush: 'L', vis: T < 61.65 });
+    if (T < 69.15) { if (T < 61.9) return { x: 0, z: 0, vis: false }; const p = T < W(195) - 0.15 ? 'down' : T < 68.0 ? 'chest' : 'down'; return stand(WIN, p, at([[61.9, 'happy'], [W(184) + 0.1, 'surprised'], [W(189), 'neutral'], [W(193), 'smug'], [W(195), 'happy'], [68.2, 'laugh']], T), { y: 0, turn: at([[61.9, 0.1], [W(184), 0.4]], T) }); }
+    if (T < H.out4.t1) return walk(H.out4, { pose: 'paintL4', expr: 'happy', brush: 'L' });
+    return stand(PS, 'paintL3', 'happy', { brush: 'L', turn: -0.3 });
+  }
+
+  // ============================================================ the hatter
+  const him = cards.hatter, BENCH = [0.36, -1.66], SHOP = [2.28, -2.45], FRONT = [2.2, -1.45], CRATE0 = [0.28, -1.18], TAKE = [0.66, -1.16];
+  const J = { out: path(10.3, [SHOP, FRONT], 0.14), win: path(13.1, [FRONT, [2.9, -1.4]], 0.22), ret: path(16.15, [[2.9, -1.4], FRONT], 0.18), broom: path(21.9, [FRONT, [1.55, -1.5]], 0.2), bench: path(23.55, [[1.55, -1.5], [0.55, -1.4]], 0.2), crate: path(32.6, [[1.9, -1.25], TAKE], 0.22), away: path(34.35, [TAKE, [1.6, -1.2], [2.28, -1.7], SHOP], 0.17), alley: path(43.0, [[-4.1, -0.3], [-4.1, -5.4], [-3.7, -6.6], [-3.0, -6.85]], 0.25, 0.48), sneak: path(61.35, [[-2.72, -6.85], [-3.02, -6.85]], 0.34, 0.16), back: path(69.05, [SHOP, [2.1, -1.5], TAKE], 0.16), stand: path(70.6, [TAKE, [0.75, -1.38]], 0.16) };
+  function himAt(T) {
+    const walk = (p, o) => { const q = p.at(T); return { x: q.x, z: q.z, gait: q.moving ? q.gait : undefined, turn: q.moving ? q.turn : -0.3, ...o }; };
+    const stand = (spot, pose, expr, o) => ({ x: spot[0], z: spot[1], pose, expr, ...o });
+    if (T < 10.3) return { vis: false };
+    const lip = mouthAt(T, 26, 29, 'shout', 'angry');
+    if (T < 12.45) return walk(J.out, { pose: T < W(28) + 0.3 ? 'fists' : 'pointL', expr: lip || 'angry', marks: { flush: 0.5 } });
+    if (T < 13.1) return stand(FRONT, 'pointL', 'angry', { marks: { flush: 0.4 }, turn: -0.5 });
+    if (T < 16.15) { const slap = (T > W(37) - 0.05 && T < W(37) + 0.2) || (T > W(39) - 0.05 && T < W(39) + 0.2); return walk(J.win, { pose: slap ? 'pointR' : T > J.win.t1 ? 'shrug' : 'down', expr: T < W(37) ? 'angry' : 'worried' }); }
+    if (T < 16.85) return walk(J.ret, { pose: 'down', expr: 'worried' });
+    if (T < 18.75) { const tug = (T > W(44) + 0.15 && T < W(46)) || (T > W(46) + 0.2 && T < W(49)); return stand(FRONT, tug ? 'belt2' : 'belt', tug ? 'angry' : 'worried', { turn: -0.15, marks: tug ? { flush: 0.4, sweat: 1 } : {} }); }
+    if (T < 20.35) return stand(FRONT, 'heart', T < W(52) ? 'surprised' : 'smug', { turn: -0.2 });
+    if (T < 21.9) return stand(FRONT, 'pointL', 'smug', { turn: -0.6 });
+    if (T < 23.4) return walk(J.broom, { pose: T > W(63) - 0.1 ? 'broom' : 'down', expr: 'angry', broom: T > W(63) - 0.05 ? 'R' : 'door' });
+    if (T < 24.75) return walk(J.bench, { pose: 'broom', expr: T < W(66) ? 'angry' : 'smug', broom: 'R' });
+    if (T < 31.0) { const u = sm(24.75, 25.3, T), breathe = Math.sin(T * 2.2); return { x: BENCH[0], z: BENCH[1], y: 0, pose: 'lap', expr: T < W(68) ? 'sleepy' : breathe > 0.2 ? 'stunned' : 'sleepy', marks: { legs: 'seat' }, lean: u * (0.1 + 0.025 * breathe), broom: 'lap', turn: -0.15 }; }
+    if (T < 32.6) return stand([1.9, -1.25], T < W(88) - 0.1 ? 'down' : 'back', T < W(88) ? 'neutral' : T < W(90) ? 'worried' : 'angry', { broom: 'door', turn: -0.4, lean: T > W(88) - 0.1 && T < W(90) ? 0.06 : 0 });
+    if (T < 33.6) return walk(J.crate, { pose: 'down', expr: 'angry', broom: 'door' });
+    if (T < 34.35) return stand(TAKE, T < 33.95 ? 'boxL' : 'carry2', 'angry', { broom: 'door', crate: T < 33.95 ? 'ground' : 'hands', turn: -0.5, lean: T < 33.95 ? 0.14 : 0 });
+    if (T < 35.6) return walk(J.away, { pose: 'carry2', expr: 'smug', broom: 'door', crate: 'hands', vis: T < 35.45 });
+    if (T < 43.0) return { vis: false };
+    if (T < 46.9) return walk(J.alley, { pose: 'down', expr: T < J.alley.t1 - 0.3 ? 'back' : 'surprised', y: 0 });
+    if (T < 55.0) return stand([-3.0, -6.85], T > W(141) && T < 53 ? 'heart' : 'down', T < W(138) ? 'smug' : T < W(145) ? 'surprised' : T < 51.6 ? 'stunned' : 'sad', { y: 0, turn: 0.45 });
+    if (T < 61.35) return stand([-2.72, -6.85], 'down', T < 61.1 ? 'sad' : 'worried', { y: 0, turn: T < W(177) ? 0.4 : -0.6 });
+    if (T < W(184) - 0.02) return walk(J.sneak, { pose: 'reach', expr: 'worried', y: 0 });
+    if (T < 68.95) { const growl = T < W(188), jump = 0.07 * Math.sin(Math.PI * clamp01((T - W(184)) / 0.35)); return stand([-3.02, -6.85], growl || T < W(193) ? 'belly' : T < 67.15 ? 'down' : 'carry2', growl ? 'stunned' : T < W(193) ? 'worried' : T < W(196) ? 'sad' : T < 67.5 ? 'surprised' : T < 68.2 ? 'cry' : 'happy', { y: jump, turn: 0.4, lean: growl ? 0.1 : 0, marks: growl ? { sweat: 2 } : T > 67.5 && T < 68.2 ? { tears: 1, flush: 0.4 } : { flush: T > W(193) && T < W(198) ? 0.6 : 0 }, over: undefined, big: T > 67.15 }); }
+    if (T < 70.55) return walk(J.back, { pose: 'carry2', expr: 'worried', broom: 'door', crate: T < 70.4 ? 'hands' : 'ground', vis: T > 69.0 });
+    return walk(J.stand, { pose: T > W(211) ? 'belly' : 'down', expr: T < W(208) + 0.2 ? 'neutral' : T < W(210) ? 'surprised' : T < W(212) ? 'worried' : T < W(214) ? 'sad' : 'cry', broom: 'door', marks: T > W(215) - 0.1 ? { flush: 0.35 } : {} });
+  }
+
+  // ============================================================ the others
+  const girlWalk = path(27.5, [[1.7, 0.6], [0.5, -0.5], [-1.6, -0.75], [-3.6, -1.6], [-4.1, -2.9], [-4.1, -4.4]], 0.2, 0.5);
+  const gSide = path(50.65, [[-0.75, -6.65], [0.75, -7.75]], 0.18, 0.4), mSide = path(51.65, [[-1.85, -6.62], [-2.2, -8.0]], 0.18, 0.4), oIn = path(50.95, [[0.35, -7.5], [-0.4, -6.65]], 0.2, 0.4), oSide = path(52.6, [[-0.4, -6.65], [0.15, -7.4]], 0.2, 0.4);
+  const boyWalk = path(53.9, [[-0.3, 3.4], [-1.6, 0.2], [-2.7, -0.9], [-4.1, -2.4], [-4.1, -4.4]], 0.22, 0.42);
+  const nA = path(58.1, [[2.6, 1.4], [0.0, -0.66]], 0.24, 0.52), nB = path(58.4, [[3.1, 2.0], [0.55, -0.12]], 0.24, 0.52);
+  const walkS = (p, T, o) => { const q = p.at(T); return { x: q.x, z: q.z, gait: q.moving ? q.gait : undefined, turn: q.moving ? q.turn : 0, ...o }; };
+  function girlAt(T) {
+    if (T < 27.4) return { vis: false };
+    if (T < 31.6) return walkS(girlWalk, T, { pose: 'carry2', expr: T < W(81) ? 'worried' : T < W(84) ? 'happy' : T < 30.4 ? 'smug' : 'back', basket: true, vis: T < 31.55 });
+    if (T < 46) return { vis: false };
+    if (T < 50.65) return { x: -0.75, z: -6.65, y: 0, pose: 'carry2', expr: T < 50.15 ? 'surprised' : 'laugh', basket: true, loaf: T > 50.15, turn: -0.3 };
+    if (T < 55) return walkS(gSide, T, { pose: 'carry2', expr: 'happy', basket: true, loaf: true, y: 0 });
+    return { vis: false };
+  }
+  function motherAt(T) {
+    if (T < 46 || T > 55) return { vis: false };
+    if (T < 51.65) return { x: -1.85, z: -6.62, y: 0, pose: T < 50.6 ? 'heart' : T < 51.15 ? 'reach' : 'chest', expr: T < 50.6 ? 'worried' : T < 51.15 ? 'surprised' : 'cry', marks: T > 51.15 ? { tears: 1 } : {}, loaf: T > 51.15, turn: 0.3 };
+    return walkS(mSide, T, { pose: 'chest', expr: 'happy', loaf: true, y: 0 });
+  }
+  function oldAt(T) {
+    if (T < 46 || T > 55) return { vis: false };
+    if (T < 51.9) return walkS(oIn, T, { pose: T > oIn.t1 ? 'reach' : 'down', expr: 'happy', y: 0 });
+    if (T < 52.6) return { x: -0.4, z: -6.65, y: 0, pose: T < 52.0 ? 'reach' : 'chest', expr: 'laugh', loaf: T > 52.0, turn: -0.2 };
+    return walkS(oSide, T, { pose: 'chest', expr: 'laugh', loaf: true, y: 0 });
+  }
+  function boyAt(T) {
+    if (T < 53.8 || T > 58.4) return { vis: false };
+    const q = walkS(boyWalk, T, { pose: 'carry2', bag: true });
+    return Object.assign(q, { expr: T < W(158) ? 'surprised' : T < 56.5 ? 'happy' : T < 57.3 ? 'laugh' : 'back', vis: T < 58.3 });
+  }
+  const nosyAt = (p, pose, faces) => (T) => { if (T < 58.0 || T > 62) return { vis: false }; return walkS(p, T, { pose: T < W(173) ? 'down' : T < W(174) + 0.1 ? pose[0] : pose[1], expr: at(faces, T), turn: T < p.t1 ? undefined : -0.7, y: undefined }); };
+  const nAat = nosyAt(nA, ['scratch', 'shrug'], [[58, 'neutral'], [58.9, 'surprised'], [W(173), 'worried'], [W(175), 'stunned']]), nBat = nosyAt(nB, ['heart', 'scratch'], [[58, 'smug'], [59.2, 'surprised'], [W(174), 'worried']]);
+
+  // ============================================================ the cat on the barrel
+  const cat = (() => { const fur = SD('#d98a3a'), dk = SD('#7a4418'), g = new THREE.Group(), body = M(new THREE.SphereGeometry(0.17, 14, 10).scale(1.4, 0.85, 0.9), fur), head = new THREE.Group(); head.add(M(new THREE.SphereGeometry(0.1, 14, 10), fur)); for (const s of [-1, 1]) { const e = M(new THREE.ConeGeometry(0.035, 0.075, 8), fur); e.position.set(s * 0.055, 0.095, 0); head.add(e, M(new THREE.SphereGeometry(0.014, 8, 6).translate(s * 0.036, 0.018, -0.092), SD('#2a2018'), false)); } head.add(M(new THREE.SphereGeometry(0.012, 8, 6).translate(0, -0.015, -0.098), SD('#e2808a'), false)); const tail = M(new THREE.TorusGeometry(0.14, 0.026, 8, 16, 2.4), fur); tail.position.set(0.2, 0.03, 0.04); tail.rotation.z = -0.9; for (const x of [-0.08, 0.04, 0.13]) body.add(M(box(0.028, 0.02, 0.28, x, 0.14, 0), dk, false)); g.add(body, head, tail); g.name = 'cat'; g.position.set(-4.62, 0.94, -5.6); s.add(noRay(g)); return { g, head, body, tail }; })();
+
+  // ============================================================ everything, every frame
+  steps.push((T) => {
+    const a = herAt(T); put(her, a); const b = himAt(T); put(him, b);
+    const g = girlAt(T); put(cards.girl, g); const mo = motherAt(T); put(cards.mother, mo); const ol = oldAt(T); put(cards.old, ol); const bo = boyAt(T); put(cards.boy, bo); put(cards.nosyA, nAat(T)); put(cards.nosyB, nBat(T));
+    // --- the brush, dipped in the colour that is going on
+    const pc = (COATS.findLast((k) => T >= k[0]) || COATS[0])[2]; T_.brush.userData.paint.color.set(pc);
+    if (a.brush === 'box') drop(T_.brush, -2.25, 1.0, -1.72, -1.2); else if (a.brush && a.vis !== false) { const side = a.brush, k = side === 'L' ? 1 : -1; hold(T_.brush, her, side, { rot: k * 1.05, dy: 0.01 }); } else if (T >= 38.12 && T < 56.4) drop(T_.brush, -2.25, 1.0, -1.72, -1.2); else T_.brush.visible = false;
+    // --- the apron: on her, in her hands, on the door, in her hands, on her
+    const door = api.door.parent, onDoor = () => { if (T_.apron.parent !== door) door.add(T_.apron); T_.apron.position.set(0.5, 1.12, 0.055); T_.apron.rotation.set(0, 0, 0.025 * Math.sin((T - NAIL2) * 11) * Math.exp(-Math.max(0, T - NAIL2) * 2.2)); T_.apron.scale.setScalar(1); T_.apron.visible = true; };
+    if (T < APRON_OFF || T >= APRON_ON) { T_.apron.visible = false; for (const n of T_.nails) n.visible = false; }
+    else {
+      if (T < 39.5) { const u = sm(APRON_OFF, 39.45, T), from = V(her.group.position.x, 0.78, her.group.position.z + 0.12), to = V(-1.15, 1.22, -1.9); drop(T_.apron, lerp(from.x, to.x, u), lerp(from.y, to.y, u), lerp(from.z, to.z, u), 0.2 * Math.sin(Math.PI * u)); }
+      else if (T < APRON_UP) onDoor();
+      else { const u = sm(APRON_UP, APRON_ON, T), to = V(her.group.position.x, 0.78, her.group.position.z + 0.12); drop(T_.apron, lerp(-1.15, to.x, u), lerp(1.22, to.y, u), lerp(-1.9, to.z, u), -0.2 * Math.sin(Math.PI * u)); }
+      T_.nails.forEach((n, i) => { const t = i ? NAIL2 : NAIL1, sx = i ? 0.11 : -0.11; if (n.parent !== T_.apron) T_.apron.add(n); n.position.set(sx, 0.52, T < t ? 0.07 : 0.015); n.visible = true; n.scale.setScalar(1); });
+    }
+    if (a.hammer) hold(T_.hammer, her, 'L', { rot: -1.25, dy: 0.0, z: 0.1 }); else drop(T_.hammer, -2.38, 1.04, -1.74, 1.5);
+    // --- the broom and the crate
+    if (b.broom === 'R' && b.vis !== false) hold(T_.broom, him, 'R', { dy: -0.16, rot: 0.06 }); else if (b.broom === 'lap' && b.vis !== false) hold(T_.broom, him, 'R', { at: [CX, T0 + 262], rot: 1.45, z: 0.1 }); else drop(T_.broom, 1.5, 0.82, -1.9, -0.09);
+    if (b.broom === 'lap') { for (const side of ['L', 'R']) { const f = side === 'R' ? him.fistR : him.fistL, [px, py] = handOf(him.pose, side), [x, y] = local(px, py, true); f.visible = true; f.position.set(x, y, 0.15); } }
+    if (b.crate === 'hands') { hold(T_.crate, him, 'R', { at: [CX, T0 + 250], z: 0.1, dy: -0.04 }); for (const side of ['L', 'R']) { const f = side === 'R' ? him.fistR : him.fistL, [px, py] = handOf(him.pose, side), [x, y] = local(px, py); f.visible = b.vis !== false; f.position.set(x, y, 0.22); } if (b.vis === false) T_.crate.visible = false; }
+    else if (T < 33.95 || T >= 70.4) drop(T_.crate, CRATE0[0], 0.0, CRATE0[1]); else if (T < 69.0) drop(T_.crate, 3.9, 0.83, -2.6); else T_.crate.visible = false;
+    // --- the girl's basket, the boy's bag, the loaves
+    if (g.vis !== false && g.basket) { hold(T_.basket, cards.girl, 'R', { at: [CX, T0 + 220], z: 0.09 }); for (const side of ['L', 'R']) { const f = side === 'R' ? cards.girl.fistR : cards.girl.fistL, [px, py] = handOf(cards.girl.pose, side), [x, y] = local(px, py); f.visible = true; f.position.set(x, y, 0.2); } } else T_.basket.visible = false;
+    if (bo.vis !== false && bo.bag) hold(T_.bag, cards.boy, 'R', { z: 0.09 }); else T_.bag.visible = false;
+    // three loaves: on the shelf, in her hands at the sill, across to the next pair of hands
+    const recv = [[cards.girl, g, 50.15, [CX, T0 + 190]], [cards.mother, mo, 51.15, [CX, T0 + 135]], [cards.old, ol, 52.05, [CX, T0 + 135]]];
+    recv.forEach(([c, st, t, pt], i) => { const L = T_.loaf[i], shelf = [-1.6 + i * 0.4, 1.06, -6.1];
+      if (T < t - 0.5) drop(L, ...shelf); else if (T < t - 0.22) { const h = handWorld(her, 'R'), u = sm(t - 0.5, t - 0.22, T); drop(L, lerp(shelf[0], h.x, u), lerp(shelf[1], h.y, u), lerp(shelf[2], h.z - 0.24, u)); }
+      else if (T < t) { const from = her.group.position.clone().add(V(0, 1.06, -0.25)), c0 = c.group.position, to = V(c0.x, (pt[1] === T0 + 190 ? 0.52 : 0.98), c0.z + 0.12), u = sm(t - 0.22, t, T); drop(L, lerp(from.x, to.x, u), lerp(from.y, to.y, u) + 0.1 * Math.sin(Math.PI * u), lerp(from.z, to.z, u)); }
+      else if (st.vis !== false && T < 55) { hold(L, c, 'R', { at: pt, z: pt[1] === T0 + 190 ? 0.06 : 0.1, dy: i === 0 ? 0.03 : 0.0 }); if (i) for (const side of ['L', 'R']) { const f = side === 'R' ? c.fistR : c.fistL, [px, py] = handOf(c.pose, side), [x, y] = local(px, py); f.visible = true; f.position.set(x, y, 0.22); } }
+      else L.visible = false; });
+    // the biggest one
+    { const shelf = [-1.0, 1.15, -6.1], t0 = W(195) - 0.1, t1 = W(196) + 0.25, t2 = W(198) + 0.3;
+      if (T < t0) drop(T_.big, -1.2, 1.9, -5.02); else if (T < t1) { const u = sm(t0, t1, T); drop(T_.big, lerp(-1.2, shelf[0] - 0.2, u), lerp(1.9, 1.08, u), lerp(-5.02, -6.12, u)); } else if (T < t2) { const u = sm(t1, t2, T), c0 = him.group.position; drop(T_.big, lerp(shelf[0] - 0.2, c0.x, u), lerp(1.08, 0.93, u) + 0.22 * Math.sin(Math.PI * u), lerp(-6.12, c0.z + 0.16, u)); }
+      else if (T < 68.95) { hold(T_.big, him, 'R', { at: [CX, T0 + 190], z: 0.12 }); for (const side of ['L', 'R']) { const f = side === 'R' ? him.fistR : him.fistL, [px, py] = handOf(him.pose, side), [x, y] = local(px, py); f.visible = true; f.position.set(x, y, 0.3); } } else T_.big.visible = false; }
+    // her fists round the big loaf and the three small ones while she lifts them
+    { const lifting = [50.15, 51.15, 52.1].some((t) => T > t - 0.5 && T < t) || (T > W(195) && T < W(198) + 0.1); if (lifting) for (const side of ['L', 'R']) { const f = side === 'R' ? her.fistR : her.fistL, [px, py] = handOf(her.pose, side), [x, y] = local(px, py); f.visible = true; f.position.set(x, y, 0.16); } }
+    // --- the cat
+    const up = sm(44.0, 44.4, T) * (1 - sm(46.5, 47, T)), arch = sm(W(184), W(184) + 0.18, T) * (1 - sm(65.8, 66.3, T)); cat.head.position.set(-0.2, 0.1 + 0.13 * up + 0.1 * arch, -0.02); cat.body.scale.set(1 - 0.12 * arch, 1 + 0.4 * arch, 1); cat.tail.position.y = 0.03 + 0.12 * arch; cat.tail.rotation.z = -0.9 + 1.5 * arch + 0.15 * Math.sin(T * 2.1);
+  });
+
+  // ============================================================ Z's over the sleeper, and the drop of paint at frame 0
+  { const zt = canvasTex(128, 128, (x) => { x.font = '900 100px Georgia'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.lineWidth = 12; x.strokeStyle = '#3a2c2a'; x.strokeText('Z', 64, 68); x.fillStyle = '#ffffff'; x.fillText('Z', 64, 68); });
+    const zs = [0, 1, 2].map(() => { const z = new THREE.Sprite(new THREE.SpriteMaterial({ map: zt, transparent: true, fog: false })); z.raycast = () => {}; z.name = 'Z'; z.userData.flies = 'snore letters'; z.userData.popOk = 'snore'; s.add(z); return z; });
+    const drp = noRay(M(new THREE.SphereGeometry(0.035, 10, 8), SD('#8a55b5', { emissive: '#4a2a6a', emissiveIntensity: 0.5 }), false, false)); drp.name = 'paint drop'; drp.userData.flies = 'a drop of paint'; s.add(drp); const splat = noRay(M(new THREE.CircleGeometry(0.075, 14).rotateX(-Math.PI / 2), SD('#8a55b5'), false)); splat.position.set(-1.02, 0.106, -1.78); splat.userData.popOk = 'a drop lands'; s.add(splat);
+    steps.push((T) => { zs.forEach((z, i) => { const u = ((T - W(71)) * 0.55 - i / 3); const on = T > W(71) && T < 30.8 && u > 0; const f = ((u % 1) + 1) % 1; z.visible = on; z.position.set(0.5 + f * 0.35 + 0.05 * Math.sin(f * 9), 1.55 + f * 0.75, -1.5); z.scale.setScalar(0.1 + 0.16 * f); z.material.opacity = Math.min(1, (1 - f) * 1.8); });
+      const td = T > LEN - 0.2 ? T - LEN : T; drp.visible = td < 0.42; const y = 1.55 - 5.5 * Math.max(0, td + 0.18) ** 2 * 0.9; drp.position.set(-1.02, Math.max(0.12, y), -1.9 + 0.12 * clamp01(td * 2)); splat.visible = T > 0.42; splat.scale.setScalar(0.4 + 0.6 * sm(0.42, 0.55, T)); }); }
+  return { cards, things: T_ };
+}

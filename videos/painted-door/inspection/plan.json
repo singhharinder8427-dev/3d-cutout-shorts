@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 2,
- "passed": false,
- "time": "2027-01-01 19:36 UTC",
+ "round": 3,
+ "passed": true,
+ "time": "2027-01-01 19:41 UTC",
  "subject": "storyboard.md",
- "subject_sha": "ff25085df449f0ff6f19d22892515dd0d4daded096703fba21925d275bfc9315",
- "sources": "8e3caf525394dfd830e0de215dcc1331d603e3ff72d2c779549d9623cfbd8c80",
+ "subject_sha": "6ae28d2dd0b6ea5f90e094d1ffd584db3a68e89043515777112d3a08e985c222",
+ "sources": "9bf5192bc4054a587e477ad4ca3fa9779fafc49c6693601a2ef488b96a201734",
  "items": {
   "T1": [
    "pass",
@@ -36,8 +36,8 @@
    "0 s brush mid-sweep with a falling drop; 1-4 s the lens pulls down the street while she keeps painting and a neighbour gapes. Weak: she is small by seconds 2-3."
   ],
   "B3": [
-   "fail",
-   "57.66-60.9 s: apron off the door, tie it on, take the brush and sweep yellow must all happen while the door is in frame, about 57.7-58.5 s (projected from map.js camAt); each nosy window is then in frame only about 0.55 s (59.2-59.75, 60.15-60.65). Without sound the rule and the guessing cannot be read."
+   "pass",
+   "57.0 apron off, tied by 57.6, yellow sweep, then the yellow door with no apron is projected inside the frame from 57.6 to 60.6 (x 20-46 % at 58.4) with both neighbours walking up beside it: the rule and the guessing can now be read without sound. The door opening at 59.8 is listed separately."
   ],
   "B4": [
    "pass",
@@ -56,24 +56,24 @@
    "The tear and wet eyes are gone from beats 16-17; the other effects each have an end."
   ],
   "B8": [
-   "fail",
-   "Sound plan puts the growl on 'growls' 63.44-64.14 at 6 dB under the voice; no gap was opened near it, so the central gag sound is still talked over."
+   "pass",
+   "vo.wav is silent from 63.55 to 63.9 s and 'growls' starts 63.96: there is now a real gap before the growl (heard by level numbers only)."
   ],
   "B9": [
    "pass",
    "Height table added; checked against the KEYS heights in map.js: two climbs (54.65 and 69.15 s) and otherwise about 0.65-2.2 m."
   ],
   "B10": [
-   "fail",
-   "route_check.mjs runs and reproduces the stated numbers (3.13 m/s, 27 deg/s, never inside a wall box). It does not test heads in frame or people, and projecting the route myself shows the door out of frame at 11.6 and 58.6 s."
+   "pass",
+   "route_check.mjs runs: 3.01 m/s, 24 deg/s, 34 moves a minute, fastest 277 deg/s at 62.27 s, never inside a wall box, all 26 listed heads or doors in frame at their seconds. It still does not test people in the lens path between those seconds, and the thumbnail second is not in its list."
   ],
   "B12": [
-   "fail",
-   "Brush, nails and walking indoors now have rows and beats; but the apron is 'on her to the end' after 57.7 s, so in the yard at 61-68 s, the same night it hangs on the front door, she wears it."
+   "pass",
+   "The apron row now fits: off the door at 57.0, on her through the yard and to the end; the hand plan for apron, two nails and hammer at 38.3-41.1 s is written; boy's bag and brush have rows. Timing clashes at 56.4-58.0 s listed as small."
   ],
   "B11": [
-   "fail",
-   "58.6-59.0 s 'none' and onward: the yellow door with no apron, which is the picture of the words, has left the frame by 58.6 s."
+   "pass",
+   "58.6-59.0 s 'means none': the camera now holds on the apron-less door turning yellow; projected in frame through 60.6 s, where before it had left by 58.6 s."
   ],
   "EN-T1": [
    "pass",
@@ -89,7 +89,7 @@
   ],
   "EN-B5": [
    "fail",
-   "Thumbnail second 11.6: projecting her door from the camera there puts it about 3.3 half-frame-widths off the left edge, so 'her door behind him in two wet colours' is not in the picture."
+   "Second 20.9 s: her door is in frame (x 29 %) but the hatter at his planned spot x 2.2 projects to 114 % across, off the right edge. No second from 19.4 to 21.4 holds both a big hatter face and the door."
   ],
   "EN-B2": [
    "pass",
@@ -102,51 +102,31 @@
  },
  "faults": [
   {
-   "id": "B11",
-   "at": 58.6,
-   "weight": "serious",
-   "what": "The repaired beat still does not show the words. The lens leaves her door at 58.25 s and it is out of frame by 58.6 s, just as 'none' is said. Hold on the yellow door with no apron (and preferably a shut window) through 'means none', and do the apron removal where it has time."
-  },
-  {
-   "id": "B3",
-   "at": 57.7,
-   "weight": "serious",
-   "what": "About 0.8 s of visible door for apron off, tie on, brush out and yellow sweep, then a whip of up to 292 deg/s past two windows seen 0.55 s each: unreadable. Also the jump to 'another evening' and back to 'that night' at 61.2 s happens with one camera and no travel to carry it, so it reads as one evening. Simplest: stay in one time, e.g. nosy neighbours puzzle over an apron-less door held long enough to read."
-  },
-  {
-   "id": "B12",
-   "at": 61.2,
-   "weight": "small",
-   "what": "Apron continuity: she takes it off the door in the 'another evening' cutaway and wears it 'to the end', yet 61-68 s is the earlier bread night when it is on the front door. At 39.6 s she also holds apron, two nails and hammer in two hands with no plan for which hand holds what."
-  },
-  {
-   "id": "B10",
-   "at": 60.0,
-   "weight": "small",
-   "what": "Route test still lacks heads/subjects in frame and people in the lens path; it reports 14.6 m/s at 60.9 s and 292 deg/s at 60.0 s and nothing was changed for them."
-  },
-  {
-   "id": "B8",
-   "at": 63.4,
-   "weight": "small",
-   "what": "No gap for the growl; open about 0.4 s after 'growls' or after 'dog' and let it be heard."
-  },
-  {
    "id": "EN-B5",
-   "at": 11.6,
-   "weight": "small",
-   "what": "Her door is not in frame at 11.6 s; choose another second or compose the thumbnail frame separately and test it."
+   "at": 20.9,
+   "what": "Thumbnail second still wrong: the hatter's face is outside the frame at 20.9 s (114 % across); answers.md says face and door together. Pick and test another view, or compose the thumbnail frame separately, and add it to route_check's list.",
+   "weight": "small"
   },
   {
-   "at": 55.0,
-   "weight": "small",
-   "what": "The new boy has a bag and a feeling but no cast entry (hair, clothes, shoes)."
+   "at": 59.8,
+   "what": "New in the repair: base.js DOOR opens the front door 59.75-60.8 s (fully open 60.05-60.45), so the yellow face swings away to a narrow edge during 'keeps nosy people guessing', against beat 14 'the yellow door stays from 58.4 to 60.6'. No beat has her going in. Move that opening after 60.6 s or drop it.",
+   "weight": "small"
   },
   {
-   "at": 62.8,
-   "weight": "small",
-   "what": "words.json still has 0.05 s words from the snap step ('who' 14.02, 'to' 44.56, 'Her' 46.76, 'He' 61.18, 'but' 62.76); a caption could flash. The 'Red', 'green' and 'roars' starts match the sound."
+   "at": 57.6,
+   "what": "Beat 14 timings disagree: storyboard sweeps yellow 57.6-58.4, props table takes the brush out at 57.9, base.js paints 58.0-59.2 (only part yellow when 'none' starts at 58.6). Also the door is open 56.35-57.35 with the apron nailed to it, so the apron swings indoors while the lens 'holds' it and she lifts it off at 57.0.",
+   "weight": "small"
+  },
+  {
+   "at": 59.0,
+   "what": "The yellow door sits in the left third, not the middle, and the second neighbour stands at the right edge (x 88-94 %): her head may be clipped.",
+   "weight": "small"
+  },
+  {
+   "at": 61.0,
+   "what": "Noticed beside the repaired beat: 'He turns to sneak away' (61.0-62.1 s) plays while the lens is still travelling from the front door up the alley; the hatter is behind the house and only comes into view about 62.1 s, just before the 277 deg/s swing.",
+   "weight": "small"
   }
  ],
- "summary": "Most repairs are in: pauses, route file, height plan, props rows, boy, goatee, tear. The rule beat at 57.7-60.9 s still fails because the camera leaves the door before the line is said and the action cannot fit. Sound was judged only by loudness numbers and speech recognition; I cannot hear."
+ "summary": "Repair check: the serious rule beat is fixed, the growl has its gap and the apron continuity holds; only the thumbnail second still fails, and a newly added door opening at 59.8 s should be moved before the build. Sound was judged only by loudness numbers and word times; I cannot hear."
 }

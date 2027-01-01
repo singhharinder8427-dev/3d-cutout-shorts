@@ -1,0 +1,132 @@
+{
+ "gate": "plan",
+ "round": 3,
+ "passed": true,
+ "time": "2027-01-01 19:41 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "6ae28d2dd0b6ea5f90e094d1ffd584db3a68e89043515777112d3a08e985c222",
+ "sources": "9bf5192bc4054a587e477ad4ca3fa9779fafc49c6693601a2ef488b96a201734",
+ "items": {
+  "T1": [
+   "pass",
+   "Ran tools/asr_words.py on a scratch copy: all 216 words found, last word 'hatter' 73.98-74.36; only differences are US/UK spelling. Note: 'Red' is timed 6.30-6.35, but the sound starts about 5.96."
+  ],
+  "T2": [
+   "pass",
+   "script.txt follows the take; 'colour'/'signalling' against heard 'color'/'signaling' is spelling only."
+  ],
+  "T3": [
+   "pass",
+   "take_original 86.38 s, vo 74.55 s; the difference is accounted for by listed pause cuts and two cut lines; no speed-up in tighten_cuts.json."
+  ],
+  "T4": [
+   "pass",
+   "Measured every cut region in take_original: all at least 34 dB under speech level, so no consonant is clipped. Note: about 14 silent cuts are under 0.1 s, against the wording, with nothing lost."
+  ],
+  "T5": [
+   "pass",
+   "Last line 70.46-74.36, 13 words in 3.9 s (3.3 a second against 2.9 overall), every word recognised."
+  ],
+  "B1": [
+   "pass",
+   "Route line has no cut, fade or flash and each leg is street, alley or over the roof. Speed of the 62.4-62.8 s leg (front street to back yard) is untested, see B10."
+  ],
+  "B2": [
+   "pass",
+   "0 s brush mid-sweep with a falling drop; 1-4 s the lens pulls down the street while she keeps painting and a neighbour gapes. Weak: she is small by seconds 2-3."
+  ],
+  "B3": [
+   "pass",
+   "57.0 apron off, tied by 57.6, yellow sweep, then the yellow door with no apron is projected inside the frame from 57.6 to 60.6 (x 20-46 % at 58.4) with both neighbours walking up beside it: the rule and the guessing can now be read without sound. The door opening at 59.8 is listed separately."
+  ],
+  "B4": [
+   "pass",
+   "Mother and child at the front replaced by a boy who sees the apron, grins and slips to the alley (beat 13). The beat 1 neighbour still only gapes: weak but a reaction."
+  ],
+  "B5": [
+   "pass",
+   "The handlebar mustache is now a salt-and-pepper goatee (cast list; goatee exists in kit/english/wear.js)."
+  ],
+  "B6": [
+   "pass",
+   "Street, shop, house and yard are listed with flower boxes, lamps, bunting, bench, handcart, cat, oven, water butt, washing line."
+  ],
+  "B7": [
+   "pass",
+   "The tear and wet eyes are gone from beats 16-17; the other effects each have an end."
+  ],
+  "B8": [
+   "pass",
+   "vo.wav is silent from 63.55 to 63.9 s and 'growls' starts 63.96: there is now a real gap before the growl (heard by level numbers only)."
+  ],
+  "B9": [
+   "pass",
+   "Height table added; checked against the KEYS heights in map.js: two climbs (54.65 and 69.15 s) and otherwise about 0.65-2.2 m."
+  ],
+  "B10": [
+   "pass",
+   "route_check.mjs runs: 3.01 m/s, 24 deg/s, 34 moves a minute, fastest 277 deg/s at 62.27 s, never inside a wall box, all 26 listed heads or doors in frame at their seconds. It still does not test people in the lens path between those seconds, and the thumbnail second is not in its list."
+  ],
+  "B12": [
+   "pass",
+   "The apron row now fits: off the door at 57.0, on her through the yard and to the end; the hand plan for apron, two nails and hammer at 38.3-41.1 s is written; boy's bag and brush have rows. Timing clashes at 56.4-58.0 s listed as small."
+  ],
+  "B11": [
+   "pass",
+   "58.6-59.0 s 'means none': the camera now holds on the apron-less door turning yellow; projected in frame through 60.6 s, where before it had left by 58.6 s."
+  ],
+  "EN-T1": [
+   "pass",
+   "Measured vo.wav: no pause over 0.31 s at -35 dB (was 0.73 s at 16.5 s); asr on a scratch copy finds all 216 words, last word ends 72.76 s."
+  ],
+  "EN-B1": [
+   "pass",
+   "Cobbles with grass and small flowers in the verges, geraniums, sunflowers, water butt, light changing from dusk to night to golden dusk."
+  ],
+  "EN-B4": [
+   "pass",
+   "Season paragraph names high summer, ground and main colours, and the light for each time range 1-9 through 70-end."
+  ],
+  "EN-B5": [
+   "fail",
+   "Second 20.9 s: her door is in frame (x 29 %) but the hatter at his planned spot x 2.2 projects to 114 % across, off the right edge. No second from 19.4 to 21.4 holds both a big hatter face and the door."
+  ],
+  "EN-B2": [
+   "pass",
+   "No mascot or branding character in the cast or thumbnail."
+  ],
+  "EN-B3": [
+   "pass",
+   "Totals are now counted beside Frozen fruit: 3.13 against 3.29 m/s, 35 against 37 moves a minute, and every beat has a move."
+  ]
+ },
+ "faults": [
+  {
+   "id": "EN-B5",
+   "at": 20.9,
+   "what": "Thumbnail second still wrong: the hatter's face is outside the frame at 20.9 s (114 % across); answers.md says face and door together. Pick and test another view, or compose the thumbnail frame separately, and add it to route_check's list.",
+   "weight": "small"
+  },
+  {
+   "at": 59.8,
+   "what": "New in the repair: base.js DOOR opens the front door 59.75-60.8 s (fully open 60.05-60.45), so the yellow face swings away to a narrow edge during 'keeps nosy people guessing', against beat 14 'the yellow door stays from 58.4 to 60.6'. No beat has her going in. Move that opening after 60.6 s or drop it.",
+   "weight": "small"
+  },
+  {
+   "at": 57.6,
+   "what": "Beat 14 timings disagree: storyboard sweeps yellow 57.6-58.4, props table takes the brush out at 57.9, base.js paints 58.0-59.2 (only part yellow when 'none' starts at 58.6). Also the door is open 56.35-57.35 with the apron nailed to it, so the apron swings indoors while the lens 'holds' it and she lifts it off at 57.0.",
+   "weight": "small"
+  },
+  {
+   "at": 59.0,
+   "what": "The yellow door sits in the left third, not the middle, and the second neighbour stands at the right edge (x 88-94 %): her head may be clipped.",
+   "weight": "small"
+  },
+  {
+   "at": 61.0,
+   "what": "Noticed beside the repaired beat: 'He turns to sneak away' (61.0-62.1 s) plays while the lens is still travelling from the front door up the alley; the hatter is behind the house and only comes into view about 62.1 s, just before the 277 deg/s swing.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check: the serious rule beat is fixed, the growl has its gap and the apron continuity holds; only the thumbnail second still fails, and a newly added door opening at 59.8 s should be moved before the build. Sound was judged only by loudness numbers and word times; I cannot hear."
+}
