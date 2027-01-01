@@ -19,9 +19,14 @@
    "2027-01-01 19:26 UTC",
    "storyboard",
    "take trimmed to 75.5 s"
+  ],
+  [
+   "2027-01-01 19:30 UTC",
+   "storyboard",
+   "storyboard written"
   ]
  ],
  "stage": "storyboard",
- "note": "take trimmed to 75.5 s",
- "time": "2027-01-01 19:26 UTC"
+ "note": "storyboard written",
+ "time": "2027-01-01 19:30 UTC"
 }
