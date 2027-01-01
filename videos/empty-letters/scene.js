@@ -29,11 +29,13 @@ function world() {
   const none = () => {}; s.traverse((o) => { o.userData.keep = true; if (o.geometry && !o.userData.live) o.geometry.dispose = none; for (const m of [o.material].flat()) if (m) m.dispose = none; if (o.isInstancedMesh || o.isLight) o.dispose = none; }); s.clear = () => s;
   return (SHARED = w);
 }
+// Whoever is still riding or walking into the picture, or has just been left behind by a moving lens, is not yet (or no longer) what the shot is about.
+const ENTERING = { post: [[20.5, 21.35], [23.1, 23.35], [24.25, 24.75]], florist: [[35.8, 36.85], [38.05, 38.45]], boss: [[44.3, 44.9], [58.8, 59.5]], clerk: [[44.5, 44.85]] };
 /** One beat: a window on the shared world. stars: who the beat is about (everyone else is background for the framing audit). */
 function beat(s, stars, st = () => ({})) {
   const g = world(), w = new World(); w.scene = g.scene; w.cards = g.cards.slice(); w.sun = g.sun; w.grade = g.grade; w.api = g.api; w.len = s.to - s.from;
   w.cameraFn = (t, c) => { const k = camAt(s.from + t); c.position.set(k[0], k[1], k[2]); c.rotation.set(k[4], k[3], 0, 'YXZ'); c.fov = k[5]; c.updateProjectionMatrix(); };
-  w.update = (t) => { const T = s.from + t; for (const c of g.cards) c.extra = !stars.includes(c.name); const f = g.run(T, w.camera); w.dof = { focus: f, strength: 0.13 * f }; };
+  w.update = (t) => { const T = s.from + t; for (const c of g.cards) c.extra = !stars.includes(c.name) || (ENTERING[c.name] || []).some(([a, b]) => T >= a && T < b); const f = g.run(T, w.camera); w.dof = { focus: f, strength: 0.13 * f }; };
   const { keys = [], focus = [] } = st(g.api, g.api.C), at = (i) => wordAt(WORDS, s, i); w.keyTimes = keys.map(at); w.focus = focus.map(([name, obj, words, minArea = 0.02, dt = 0.2]) => ({ name, obj, minArea, times: words.map((i) => Math.min(w.len, at(i) + dt)) })); w.asserts = []; return w;
 }
 const who = (n) => (a, C, words) => [n, () => C[n].mesh, words];
@@ -43,7 +45,7 @@ const BEATS = [
   [46, [], () => ({ keys: [48, 54] })], [60, ['post', 'boss'], F('post', [62, 68])], [74, ['boss'], F('boss', [76, 78])], [81, ['boss'], F('boss', [86, 95])],
   [96, ['boss'], F('boss', [102, 109])], [111, ['florist', 'boss'], F('boss', [120, 124])], [125, ['florist', 'boss'], F('florist', [128, 134])],
   [135, ['boss', 'clerk'], F('boss', [140, 146])], [150, ['boss'], F('boss', [154], 0.01)], [155, ['post'], F('post', [157, 166])], [167, ['post'], F('post', [169, 176])],
-  [177, [], () => ({ keys: [191] })], [192, ['post', 'boss'], F('post', [201])], [202, ['sneak'], F('sneak', [206, 214])], [215, ['sneak'], F('sneak', [221, 225])], [226, ['clerk', 'sneak'], F('clerk', [232, 237])],
+  [177, [], () => ({ keys: [191] })], [192, ['post', 'boss'], F('post', [201])], [202, ['sneak'], F('sneak', [214])], [215, ['sneak'], F('sneak', [221, 225])], [226, ['clerk', 'sneak'], F('clerk', [232, 237])],
 ].map(([word, stars, st], i) => ({ word, size: [0, 8, 9].includes(i) ? 'wide' : undefined, build: (s) => beat(s, stars, st) }));
 void who;
 const SHOTS = onWords(WORDS, BEATS); SHOTS[SHOTS.length - 1].to = LEN;

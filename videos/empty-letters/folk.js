@@ -181,7 +181,7 @@ export function folk(w, api) {
   // every envelope was one more letter: they sail from the boss's thought into the bag
   const stream = Array.from({ length: 9 }, (_, i) => { const e = TH.envelope('', 0.22); return thing(e, (T) => { const t0 = W(192) + i * 0.24, u = (T - t0) / 1.0; if (u < 0 || u > 1 || T > 61) return null; const a = V(0.0, 1.02, -1.95), b = on(post, -0.3, 0.76, 0.3); const p = a.lerp(b, u * u * (3 - 2 * u)); p.y += 0.1 * Math.sin(Math.PI * u); return p; }, (T) => Math.sin(T * 9 + i) * 0.5, { flies: 'a memory of the envelopes, blown into the bag', popOk: 'drops into the mailbag' }); }); void stream;
 
-  early((T) => { post.behind = T < 25.6; boss.behind = within(T, 32.4, 42.6); });
+  early((T) => { post.behind = T < 25.6; boss.behind = within(T, 32.15, 42.6); });
 
   // ================================================================ the florist
   const fl = C.florist, flW = walker([{ t0: 35.7, from: 1.5, to: -1.35, steps: 7, tau: 0.25 }]), flNear = walker([{ t0: 40.35, from: -1.35, to: -2.05, steps: 2, tau: 0.125 }]);
@@ -190,15 +190,15 @@ export function folk(w, api) {
     else if (T < 37.7) walkStep(fl, flW, T, -1.15, 'happy');
     else if (T < 40.35) put(fl, T, true, [-1.35, -1.15], 0, [[37.7, 'stand', 'surprised', TL], [W(124), 'stunned', 'stunned', TL], [W(125), 'linkL', 'neutral', TL], [W(128), 'linkL', 'smug', TL]]);
     else if (T < 40.75) walkStep(fl, flNear, T, -1.15, 'angry');
-    else put(fl, T, T < 47, [-2.05, -1.15], 0, [[40.75, 'linkL', 'angry', TL], [W(131), 'linkL', 'shout', { turn: -0.6, flush: 0.5 }], [W(134) + 0.35, 'hips', 'angry', TL]]);
+    else put(fl, T, T < 54.8, [-2.05, -1.15], 0, [[40.75, 'linkL', 'angry', TL], [W(131), 'linkL', 'shout', { turn: -0.6, flush: 0.5 }], [W(134) + 0.35, 'hips', 'angry', TL]]);
   });
   const fc = thing(TH.birthdayCard(), (T) => { if (!within(T, 35.4, W(129) + 0.35) || !fl.group.visible) return null; const held = on(fl, 0.34, 1.02, 0.14); return T < W(126) ? held : held.lerp(SLOT, sm(W(126), W(129) + 0.35, T)); }, () => -0.1, { flies: 'in her hand', popOk: 'goes into the slot' });
   late((T) => { fc.scale.set(1, 1 - 0.9 * sm(W(129) + 0.1, W(129) + 0.35, T), 1); });
   arm(fl, 'R', () => fc.position.clone().add(V(0.09, -0.06, -0.02)), (T) => within(T, 38.0, W(129) + 0.35));
   const HIT = () => on(boss, 0.12, 1.62, 0.22);
   const tl = TH.tulips(); const grip = (T) => { const rest = on(fl, -0.42, 0.96, 0.14), high = on(fl, -0.36, 1.72, 0.16), hit = HIT().add(V(0.36, -0.22, 0)); const p = rest.lerp(high, sm(W(130), W(131) - 0.05, T)); return p.lerp(hit, sm(W(131) - 0.05, W(131) + 0.12, T)).lerp(rest.clone().lerp(high, 0.35), sm(W(133), W(134) + 0.3, T)); };
-  thing(tl, (T) => (fl.group.visible && T > 35.4 && T < 47 ? grip(T) : null), (T) => { const back = -0.5 * sm(W(130), W(131) - 0.05, T), hit = 1.4 * sm(W(131) - 0.05, W(131) + 0.12, T), rec = -0.9 * sm(W(133), W(134) + 0.3, T); return -0.15 + back + hit + rec; }, { flies: 'in her hand' });
-  arm(fl, 'L', () => tl.position, (T) => T > 35.4 && T < 47 && tl.visible, 0.12);
+  thing(tl, (T) => (fl.group.visible && T > 35.4 ? grip(T) : null), (T) => { const back = -0.5 * sm(W(130), W(131) - 0.05, T), hit = 1.4 * sm(W(131) - 0.05, W(131) + 0.12, T), rec = -0.9 * sm(W(133), W(134) + 0.3, T); return -0.15 + back + hit + rec; }, { flies: 'in her hand' });
+  arm(fl, 'L', () => tl.position, (T) => T > 35.4 && T < 54.8 && tl.visible, 0.12);
   const petals = noRay(new THREE.InstancedMesh(new THREE.PlaneGeometry(0.06, 0.08), BS('#ff4f6f', { side: THREE.DoubleSide }), 34)); petals.frustumCulled = false; petals.name = 'tulip petals'; petals.userData.flies = 'petals knocked off by the blow'; add(petals);
   late((T) => { const t = T - (W(131) + 0.1); petals.visible = t > 0 && t < 2.2; if (!petals.visible) return; const o = HIT(); for (let i = 0; i < 34; i++) { const a = hash(i, 7) * 6.283, r = (0.4 + hash(i, 8)) * Math.min(t, 0.6), y = o.y + (1.2 + hash(i, 9)) * t - 2.6 * t * t; Q.setFromEuler(new THREE.Euler(t * 7 + i, i, t * 5)); mx.compose(V(o.x + Math.cos(a) * r, Math.max(0.03, y), o.z + 0.1 + Math.sin(a) * r * 0.4), Q, V(1, 1, 1)); petals.setMatrixAt(i, mx); } petals.instanceMatrix.needsUpdate = true; });
 
