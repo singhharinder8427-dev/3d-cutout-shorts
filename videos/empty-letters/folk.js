@@ -36,11 +36,11 @@ export function folk(w, api) {
 
   // ================================================================ the clerk
   const clerk = C.clerk, SEATZ = DESK[1] - 0.6;
-  const SLOT = V(POST[0], 1.17, POST[1] + 0.3), CP = [-2.5, -1.32];
+  const SLOT = V(POST[0], 1.17, POST[1] + 0.3), CP = [-2.7, -1.2];
   const clerkWalk = walker([{ t0: 2.0, from: CP[0], to: DESK[0], steps: 7, tau: 0.3 }]);
-  const clerkOut = walker([{ t0: 43.7, from: DESK[0], to: -1.9, steps: 8, tau: 0.3 }]);
+  const clerkOut = walker([{ t0: 43.7, from: DESK[0], to: -0.6, steps: 10, tau: 0.27 }]);
   const clerkLine = walker([{ t0: 66.2, from: 2.6, to: -0.42, steps: 7, tau: 0.3 }]);
-  const zIn = (x) => lerp(SEATZ, CP[1], sm(-4.7, -2.7, x));
+  const zIn = (x) => (x > -3.6 ? lerp(-2.4, CP[1], sm(-3.6, -2.5, x)) : lerp(SEATZ, -2.4, sm(-4.3, -3.6, x)));
   early((T) => {
     if (T > END + 0.4) return;
     const K1 = [[0, 'linkR', 'smug', T1], [1.9, 'linkR', 'happy', T1]];
@@ -51,101 +51,102 @@ export function folk(w, api) {
       [W(39), 'hold', 'happy', SEAT], [W(42), 'hold', 'smug', SEAT], [W(45) + 0.5, 'hold', 'happy', SEAT], [W(74), 'hold', 'neutral', SEATL], [W(87), 'stand', 'worried', SEATL], [W(93), 'raise', 'surprised', SEATL], [30.75, 'linkR', 'shout', SEATL], [32.2, 'stand', 'happy', SEAT],
       [41.9, 'stand', 'worried', SEATL], [W(140), 'stunned', 'surprised', SEATL]]); }
     else if (T < 43.7) put(clerk, T, true, [DESK[0], SEATZ], 0, [[42.9, 'stand', 'sad', T1]]);
-    else if (T < 47.2) { walkStep(clerk, clerkOut, T, lerp(SEATZ, -2.2, sm(-5.0, -3.0, clerkOut.at(T).x)), 'sad'); if (T > 46.6) clerk.group.visible = false; }
+    else if (T < 47.2) { walkStep(clerk, clerkOut, T, lerp(SEATZ, -2.3, sm(-4.3, -3.6, clerkOut.at(T).x)), 'sad'); if (T > 46.6) clerk.group.visible = clerk.group.visible && T <= 46.6; }
     else if (T < 66.2) clerk.group.visible = false;
     else if (T < 68.6) walkStep(clerk, clerkLine, T, -1.75, 'happy');
     else put(clerk, T, true, [-0.42, -1.75], 0, [[68.6, 'linkL', 'happy', TL], [W(233), 'linkL', 'laugh', TL], [W(235), 'linkL', 'smug', TL]]);
     const nod = within(T, W(42), W(42) + 0.7) ? 0.07 * Math.sin((T - W(42)) * 14) : 0; clerk.motion.lean = nod;
   });
   // the envelope he posts on frame 0; it slides into the slot on "envelope"
-  const e0 = TH.envelope(); thing(e0, (T) => { if (!(T < W(6) + 0.28 || T > END + 0.4)) return null; const a = on(clerk, 0.44, 1.12, 0.14); return a.lerp(SLOT, sm(W(6) - 0.75, W(6) + 0.28, T)); }, (T) => 0.15 - 0.15 * sm(0.5, 1.9, T), { popOk: 'slides into the slot of the postbox', flies: 'in his hand' });
-  late((T) => { const k = sm(W(6) + 0.02, W(6) + 0.28, T); e0.scale.set(1, Math.max(0.05, 1 - 0.95 * k), 1); });
+  const e0 = TH.envelope(); thing(e0, (T) => { if (!(T < W(6) + 0.28 || T > END + 0.4)) return null; const a = V(POST[0] - 0.24, 1.2, POST[1] + 0.62); return a.lerp(SLOT, sm(W(6) - 0.75, W(6) + 0.28, T)); }, (T) => 0.15 - 0.15 * sm(0.5, 1.9, T), { popOk: 'slides into the slot of the postbox', flies: 'in his hand' });
+  late((T) => { const k = sm(W(6) + 0.02, W(6) + 0.28, T); e0.scale.set(1.2, 1.2 * Math.max(0.05, 1 - 0.95 * k), 1); });
   arm(clerk, 'R', (T) => e0.position.clone().add(V(0.13, -0.02, 0)).lerp(on(clerk, 0.3, 0.85), sm(W(6) + 0.28, W(6) + 0.6, T)), (T) => T < 2.0);
   // what he holds at his desk: this morning's letter, with a pencil; tomorrow's address
-  const e1 = thing(TH.envelope(), (T) => (within(T, 4.35, W(87) - 0.1) && (clerk.pose === 'hold') ? on(clerk, -0.03, 0.9 - seatDrop(clerk), 0.16) : null), () => 0.06, { flies: 'in his hands' });
+  const e1 = thing(TH.envelope(), (T) => (within(T, 4.35, W(87) - 0.1) && (clerk.pose === 'hold') ? on(clerk, -0.03, 0.9 - seatDrop(clerk) + 0.3 * sm(W(17), W(18), T) * (1 - sm(W(20) - 0.1, W(20) + 0.2, T)), 0.18) : null), (T) => 0.06 + (3.14 + 0.18 * Math.sin(T * 28)) * sm(W(18), W(19), T) * (1 - sm(W(20) - 0.1, W(20) + 0.2, T)), { flies: 'in his hands' });
   const pen = thing(TH.pencil(), (T) => (e1.visible ? on(clerk, 0.17 + (within(T, W(43), W(46)) ? 0.06 * Math.sin(T * 17) : 0), 0.99 - seatDrop(clerk), 0.2) : null), () => -0.6, { flies: 'in his hand' }); void pen;
-  for (const sx of [-1, 1]) { const f = ball(clerk); late((T) => { f.visible = e1.visible; if (f.visible) f.position.copy(on(clerk, sx * 0.17, 0.88 - seatDrop(clerk), 0.22)); }); }
+  for (const sx of [-1, 1]) { const f = ball(clerk); late((T) => { f.visible = e1.visible; if (f.visible) f.position.copy(on(clerk, sx * 0.17, 0.88 - seatDrop(clerk) + 0.3 * sm(W(17), W(18), T) * (1 - sm(W(20) - 0.1, W(20) + 0.2, T)), 0.24)); }); }
   // the mug: he throws the tea on the burning sleeve
-  const MUG = V(DESK[0] + 0.28, 0.985, DESK[1] - 0.06), mug = thing(TH.mug(), (T) => { if (!within(T, 30.75, 32.2)) return MUG; const h = on(clerk, 0.52, 1.18 - seatDrop(clerk), 0.14); return MUG.clone().lerp(h, sm(30.75, 31.0, T) * (1 - sm(31.9, 32.2, T))); }, (T) => -1.9 * sm(31.0, 31.25, T) * (1 - sm(31.6, 31.9, T)), { flies: 'stands on the desk or in his hand' });
+  const MUG = V(DESK[0] + 0.62, 0.985, DESK[1] - 0.16), mug = thing(TH.mug(), (T) => { if (!within(T, 30.75, 32.2)) return MUG; const h = on(clerk, 0.52, 1.18 - seatDrop(clerk), 0.14); return MUG.clone().lerp(h, sm(30.75, 31.0, T) * (1 - sm(31.9, 32.2, T))); }, (T) => -1.9 * sm(31.0, 31.25, T) * (1 - sm(31.6, 31.9, T)), { flies: 'stands on the desk or in his hand' });
   arm(clerk, 'R', () => mug.position, (T) => within(T, 30.75, 32.2));
   // pencils in a box as he leaves
-  const BOXAT = V(DESK[0] - 0.15, 1.0, DESK[1] + 0.05); thing(TH.pencilBox(), (T) => { if (T > 46.6 && T < END + 0.4) return null; if (T < 42.9 || T > END) return BOXAT; return BOXAT.clone().lerp(on(clerk, 0, 0.8, 0.22), sm(42.9, 43.4, T)); }, () => 0.05, { flies: 'on the desk, then carried in both hands', popOk: 'leaves the picture with him' });
+  const BOXAT = V(DESK[0] + 0.66, 1.0, DESK[1] + 0.14); thing(TH.pencilBox(), (T) => { if (T > 46.6 && T < END + 0.4) return null; if (T < 42.9 || T > END) return BOXAT; return BOXAT.clone().lerp(on(clerk, 0, 0.8, 0.22), sm(42.9, 43.4, T)); }, () => 0.05, { flies: 'on the desk, then carried in both hands', popOk: 'leaves the picture with him' });
   for (const sx of [-1, 1]) { const f = ball(clerk); late((T) => { f.visible = within(T, 42.9, 46.6) && clerk.group.visible; if (f.visible) f.position.copy(on(clerk, sx * 0.16, 0.8, 0.3)); }); }
   // the last stamp, held out to the boss (and to the lens)
   const stamp = thing(TH.stampPiece(), (T) => (T > 68.6 && T <= END + 0.4 ? on(clerk, -0.5, 1.18, 0.16).lerp(on(clerk, -0.38, 1.08, 0.38), sm(W(234), W(237), T)) : null), () => 0.1, { flies: 'in his hand' }); stamp.scale.setScalar(1.4);
   arm(clerk, 'L', () => stamp.position.clone().add(V(0.07, -0.05, -0.02)), (T) => T > 68.6 && T <= END + 0.4);
 
   // ================================================================ the boss
-  const boss = C.boss, BX = [-6.4, -3.75];
+  const boss = C.boss, BX = [-6.35, -2.9];
   const bossOut = walker([{ t0: 16.0, from: BX[0], to: 1.75, steps: 15, tau: 0.27 }]);
   const bossBarrel = walker([{ t0: 31.45, from: BX[0], to: BARREL[0] + 0.05, steps: 5, tau: 0.22 }]);
-  const bossBack = walker([{ t0: 41.75, from: BARREL[0], to: -4.35, steps: 3, tau: 0.25 }]);
-  const bossDoor = walker([{ t0: 55.5, from: -2.2, to: -0.25, steps: 5, tau: 0.27 }]);
+  const bossBack = walker([{ t0: 41.75, from: BARREL[0], to: -3.9, steps: 4, tau: 0.2 }]);
   const shoutA = mouth(32, 36, 'shout', 'angry'), shoutB = mouth(124, 124, 'shout', 'laugh'), readM = mouth(183, 188, 'surprised', 'worried');
   early((T) => {
     boss.motion.lean = 0;
     if (T < 16.0) put(boss, T, true, BX, 0, [
       [0, 'hips', 'angry', TF], [5.6, 'hold', 'smug', T1], [W(26) - 0.05, 'shrug', 'angry', T1], [W(28), 'shrug', 'surprised', T1], [W(30), 'shrug', 'angry', HOT],
       [W(32) - 0.05, 'lift', shoutA(T, 'shout'), HOT], [W(37), 'lift', 'angry', HOT], [W(39), 'hips', 'angry', HOTR], [W(43), 'hips', 'smug', T1]]);
-    else if (T < 20.2) walkStep(boss, bossOut, T, lerp(BX[1], -1.15, sm(-5.6, -2.6, bossOut.at(T).x)), 'angry');
-    else if (T < 25.25) put(boss, T, true, [1.75, -1.15], 0, [[20.2, 'stand', 'neutral', T1], [W(63), 'wave', 'happy', T1], [W(67) + 0.2, 'wave', 'laugh', T1], [W(69), 'linkL', 'happy', T1], [W(73), 'linkL', 'happy', TF], [W(74), 'linkL', 'smug', TF]]);
-    else if (T < 31.45) put(boss, T, true, BX, 0, [[25.25, 'linkL', 'smug', T1], [W(78), 'linkL', 'smug', { turn: 0.5, sweat: 1 }], [W(81), 'linkL', 'neutral', T1], [W(88), 'linkL', 'worried', SWEAT], [W(93), 'linkL', 'surprised', SWEAT], [W(95) - 0.05, 'cheer', 'scream', HOT], [31.15, 'shrug', 'stunned', SWEAT]]);
-    else if (T < 32.6) walkStep(boss, bossBarrel, T, lerp(BX[1], BARREL[1] - 0.04, sm(BX[0], -3.4, bossBarrel.at(T).x)), 'smug');
+    else if (T < 20.2) walkStep(boss, bossOut, T, lerp(BX[1], -1.15, sm(-4.3, -2.4, bossOut.at(T).x)), 'angry');
+    else if (T < 26.3) put(boss, T, true, [1.75, -1.15], 0, [[20.2, 'stand', 'neutral', T1], [W(63), 'wave', 'happy', T1], [W(67) + 0.2, 'wave', 'laugh', T1], [W(69), 'linkR', 'happy', T1], [W(73), 'linkR', 'happy', TF], [W(74), 'linkR', 'smug', TF]]);
+    else if (T < 31.45) put(boss, T, true, BX, 0, [[26.3, 'linkR', 'smug', T1], [W(78), 'linkR', 'smug', { turn: 0.5, sweat: 1 }], [W(81), 'linkR', 'neutral', T1], [W(88), 'linkR', 'worried', SWEAT], [W(93), 'linkR', 'surprised', SWEAT], [W(95) - 0.05, 'cheer', 'scream', HOT], [31.15, 'shrug', 'stunned', SWEAT]]);
+    else if (T < 32.6) walkStep(boss, bossBarrel, T, lerp(BX[1], BARREL[1] - 0.04, sm(-4.5, -3.2, bossBarrel.at(T).x)), 'smug');
     else if (T < 41.75) {
       const climb = sm(32.6, 33.15, T), up = sm(W(117) - 0.02, W(117) + 0.16, T), hop = Math.sin(Math.PI * climb) * 0.55;
       const y = (T < W(117) ? lerp(0, -0.38, climb) + hop : lerp(-0.38, 0.3, up) + 0.1 * Math.sin(Math.PI * clamp01((T - W(117)) / 0.35)));
       put(boss, T, true, [BARREL[0] + 0.05, BARREL[1] - 0.04], y, [[32.6, 'stand', 'smug', M0], [33.15, 'peek', 'neutral', M0], [W(102), 'peek', 'smug', T1], [W(107), 'peek', 'smug', { turn: 0.8 }], [W(112), 'peek', 'surprised', { turn: 0.8 }], [W(117) - 0.02, 'cheer', shoutB(T, 'shout'), HOTR], [W(124) + 0.5, 'cheer', 'laugh', HOTR], [W(127), 'shrug', 'stunned', SWEAT], [W(131), 'stunned', 'surprised', SWEAT], [W(131) + 0.35, 'clutch', 'sad', SWEAT]]);
       boss.motion.lean = 0.16 * Math.sin(Math.PI * clamp01((T - W(131)) / 0.4));
-    } else if (T < 42.55) walkStep(boss, bossBack, T, lerp(BARREL[1] - 0.04, -3.45, sm(BARREL[0], -4.2, bossBack.at(T).x)), 'angry', 0.3 * (1 - sm(41.75, 42.05, T)) + 0.35 * Math.sin(Math.PI * clamp01((T - 41.75) / 0.4)));
-    else if (T < 45.6) put(boss, T, true, [-4.35, -3.45], 0, [[42.55, 'hips', 'angry', HOT], [W(140) - 0.05, 'point', 'shout', HOT], [W(143), 'point', 'angry', HOTR], [W(146), 'shrug', 'smug', HOTR], [W(149), 'hips', 'smug', T1]]);
-    else if (T < 54) put(boss, T, true, [-6.5, -4.0], 0, [[45.6, 'hips', 'smug', T1], [W(152), 'hips', 'worried', T1], [W(155), 'stand', 'surprised', T1], [W(163), 'stand', 'worried', T1], [W(172), 'stunned', 'stunned', T1], [W(175), 'stunned', 'sad', T1]]);
-    else if (T < 57.0) walkStep(boss, bossDoor, T, -2.25, 'worried');
-    else if (T < 61.0) put(boss, T, true, [-0.25, -2.25], 0, [[57.0, 'stunned', 'stunned', { turn: 0.5, sweat: 2 }], [W(192), 'stand', 'sad', { turn: 0.5 }], [W(197), 'hold', 'sad', { turn: 0.5 }], [W(200), 'hold', 'surprised', { turn: 0.5 }]]);
+    } else if (T < 42.55) walkStep(boss, bossBack, T, lerp(BARREL[1] - 0.04, -2.8, sm(BARREL[0], -3.9, bossBack.at(T).x)), 'angry', 0.3 * (1 - sm(41.75, 42.05, T)) + 0.35 * Math.sin(Math.PI * clamp01((T - 41.75) / 0.4)));
+    else if (T < 45.6) put(boss, T, true, [-3.9, -2.8], 0, [[42.55, 'hips', 'angry', HOT], [W(140) - 0.05, 'point', 'shout', HOT], [W(143), 'point', 'angry', HOTR], [W(146), 'shrug', 'smug', HOTR], [W(149), 'hips', 'smug', T1]]);
+    else if (T < 52.9) put(boss, T, true, [-3.9, -2.8], 0, [[45.6, 'hips', 'smug', TL], [W(152), 'hips', 'worried', TL], [W(155), 'stand', 'surprised', T1], [W(163), 'stand', 'worried', T1], [W(172), 'stunned', 'stunned', T1], [W(175), 'stunned', 'sad', T1]]);
+    else if (T < 61.0) put(boss, T, true, [-0.25, -2.25], 0, [[52.9, 'hips', 'angry', { turn: 0.6, flush: 0.5 }], [W(182), 'stand', 'surprised', { turn: 0.6 }], [W(188), 'stand', 'worried', { turn: 0.5, sweat: 1 }], [W(189), 'stunned', 'stunned', { turn: 0.4, sweat: 2 }], [W(192), 'stand', 'sad', { turn: 0.5 }], [W(197), 'hold', 'sad', { turn: 0.5 }], [W(200), 'hold', 'surprised', { turn: 0.5 }]]);
     else boss.group.visible = false;
     if (T < 16) boss.motion.lean = 0.04 * Math.sin(T * 13) * (within(T, W(32), W(38)) ? 1 : 0);
   });
   // this morning's envelope: held, ripped in two on "rips", turned upside down
   const b0 = thing(TH.envelope(), (T) => (within(T, 5.6, W(26)) ? on(boss, 0, 0.93, 0.2) : null), (T) => 0.05 * Math.sin(T * 30) * sm(W(26) - 0.4, W(26), T), { flies: 'in both hands', popOk: 'torn in two' }); void b0;
   const halves = [-1, 1].map((sd) => thing(TH.halfEnvelope(sd), (T) => {
-    if (!within(T, W(26), W(39))) return null; const apart = sm(W(26), W(26) + 0.25, T);
+    if (!within(T, W(26), 26)) return null; const apart = sm(W(26), W(26) + 0.25, T), flat = V(DESK[0] - 0.12 + 0.2 * sd, 0.925, DESK[1] + 0.22 + 0.05 * sd); if (T >= W(39) + 0.4) return flat; if (T >= W(39)) return (sd > 0 ? hand(boss, 'R', 0.14) : hand(boss, 'L', 0.14)).lerp(flat, sm(W(39), W(39) + 0.4, T));
     if (T < W(32) - 0.05) return on(boss, sd * lerp(0.07, 0.34, apart) * (1 - 0.3 * sm(W(28) - 0.2, W(28), T)), 0.95 + 0.12 * sm(W(28) - 0.2, W(28), T), 0.22);
     return sd > 0 ? hand(boss, 'R', 0.14).add(V(0, -0.1 + 0.05 * Math.sin(T * 25), 0)) : hand(boss, 'L', 0.14).add(V(0, -0.06, 0));
   }, (T) => (sd > 0 ? 3.14 * sm(W(32) - 0.1, W(33), T) : sd * 0.2), { flies: 'in his hand', popOk: 'the two halves of the envelope he tears; he drops them on the desk when he turns away' }));
   void halves;
   for (const sd of [-1, 1]) { const f = ball(boss); late((T) => { f.visible = within(T, 5.6, W(32) - 0.05); if (f.visible) f.position.copy(T < W(26) ? on(boss, sd * 0.17, 0.9, 0.27) : halves[sd < 0 ? 0 : 1].position.clone().add(V(0, -0.07, 0.04))); }); }
   // the next envelope: from the basket into his hand, then over the candle
-  const CAND = V(DESK[0] - 0.42, 0.905, DESK[1] + 0.12), OVER = CAND.clone().add(V(0, 0.42, 0.02));
+  const CAND = V(DESK[0] - 0.42, 0.905, DESK[1] + 0.12), OVER = CAND.clone().add(V(0, 0.3, 0.02));
   const e2 = TH.envelope(); thing(e2, (T) => {
     if (T < W(68) - 0.3) return null;
-    if (T < 25.25) { const inBasket = api.basket(T), give = on(boss, -0.5, 1.12, 0.14); return inBasket.lerp(give, sm(W(72) - 0.1, W(73), T)); }
-    if (T < 31.15) { const held = on(boss, -0.52, 1.18, 0.16), over = OVER.clone().add(V(0.02 * Math.sin(T * 9), 0, 0)); return held.lerp(over, sm(W(82) - 0.1, W(86), T)).lerp(held, sm(W(91), W(92) + 0.2, T)); }
+    if (T < 26.3) { const inBasket = api.basket(T), give = on(boss, 0.5, 1.12, 0.14); return inBasket.lerp(give, sm(W(72) - 0.1, W(73), T)); }
+    if (T < 31.15) { const held = on(boss, 0.56, 1.06, 0.16), over = OVER.clone().add(V(0.02 * Math.sin(T * 9), 0, 0)); return held.lerp(over, sm(W(82) - 0.1, W(86), T)).lerp(held, sm(W(91), W(92) + 0.2, T)); }
     return null;
   }, (T) => 0.12 * Math.sin(T * 3), { flies: 'in a hand', popOk: 'he lets it fall on the desk when his sleeve burns' });
-  arm(boss, 'L', () => e2.position.clone().add(V(-0.1, -0.05, -0.02)), (T) => within(T, W(72) - 0.25, 31.15) && e2.visible && !walking(bossOut, T), 0.16);
-  thing(TH.envelope(), (T) => (within(T, 31.15, 41.5) ? V(DESK[0] - 0.05, 0.93, DESK[1] + 0.18) : null), () => 0.35, { flies: 'lies on the desk', popOk: 'dropped on the desk' });
+  arm(boss, 'R', () => e2.position.clone().add(V(0.1, -0.05, -0.02)), (T) => within(T, W(72) - 0.25, 31.15) && e2.visible && !walking(bossOut, T), 0.16);
+  const dropAt = V(DESK[0] - 0.05, 0.93, DESK[1] + 0.18); thing(TH.envelope(), (T) => (within(T, 31.15, 72) ? (T < 31.55 ? e2.position.clone().lerp(dropAt, sm(31.15, 31.55, T)) : dropAt) : null), () => 0.35, { flies: 'lies on the desk', popOk: 'dropped on the desk' });
   const candle = thing(TH.candle(), (T) => (within(T, 20.5, 41) ? CAND : null), () => 0, { flies: 'stands on the desk' });
   late((T) => { const k = 1 + 0.18 * Math.sin(T * 23) + 0.1 * Math.sin(T * 37); candle.flame.scale.set(1, k, 1); candle.flame.visible = T > 25; });
   // the sleeve catches, the tea puts it out, smoke rises
-  const fires = [0, 1, 2, 3].map((i) => thing(TH.flame(0.2), (T) => (within(T, W(93) - 0.15, 31.25) ? on(boss, -0.115, 0.99, 0.08).lerp(e2.position, 0.3 + 0.17 * i).add(V(0, 0.03, 0.09)) : null), () => 0.1, { popOk: 'the sleeve catches light and the tea puts it out' }));
-  late((T) => { const g = sm(W(93) - 0.15, W(93) + 0.15, T) * (1 - sm(31.1, 31.25, T)); fires.forEach((f, i) => f.scale.set(g, g * (1 + 0.3 * Math.sin(T * 21 + i * 2)), g)); });
+  const along = (t) => on(boss, 0.115, 0.985, 0.08).lerp(e2.position, t);
+  const fires = Array.from({ length: 11 }, (_, i) => thing(TH.flame(0.13 + 0.09 * hash(i, 3)), (T) => (within(T, W(93) - 0.15, 31.25) ? along(0.36 + 0.052 * i).add(V(0.025 * (hash(i, 4) - 0.5), -0.015 - 0.02 * hash(i, 5), 0.09 + 0.004 * i)) : null), (T) => 0.22 * Math.sin(T * 13 + i * 2.1), { popOk: 'the sleeve catches light and the tea puts it out' }));
+  const fireLight = new THREE.PointLight('#ffa040', 0, 3.5, 1.8); add(fireLight);
+  late((T) => { const g = sm(W(93) - 0.15, W(93) + 0.2, T) * (1 - sm(31.05, 31.25, T)); fires.forEach((f, i) => { if (f.visible) f.scale.set(g, g * (1 + 0.28 * Math.sin(T * 21 + i * 2.3) + 0.15 * Math.sin(T * 33 + i)), g); }); fireLight.intensity = 2.2 * g * (1 + 0.25 * Math.sin(T * 27)); if (g > 0) fireLight.position.copy(along(0.6)).add(V(0, 0.1, 0.35)); });
   const splash = noRay(new THREE.InstancedMesh(new THREE.SphereGeometry(0.028, 8, 6), SD('#c98a4a', { transparent: true, opacity: 0.9 }), 40)); splash.frustumCulled = false; splash.name = 'thrown tea'; splash.userData.flies = 'tea thrown from the mug'; add(splash);
   const smoke = noRay(new THREE.InstancedMesh(new THREE.SphereGeometry(1, 10, 8), new THREE.MeshBasicMaterial({ color: '#8f8a94', transparent: true, opacity: 0.35, depthWrite: false }), 24)); smoke.frustumCulled = false; smoke.name = 'smoke'; smoke.userData.flies = 'smoke'; add(smoke);
   const mx = new THREE.Matrix4(), Q = new THREE.Quaternion();
   late((T) => {
     const u = (T - 31.08) / 0.3; splash.visible = u > 0 && u < 1.8; if (splash.visible) { const a = mug.position, b = on(boss, 0.18, 1.02, 0.22); for (let i = 0; i < 40; i++) { const k = clamp01(u * 1.3 - i * 0.012), p = a.clone().lerp(b, k); p.y += 0.25 * Math.sin(Math.PI * k) + 0.08 * (hash(i, 1) - 0.5); p.x += 0.14 * (hash(i, 2) - 0.5); if (k >= 1) p.y -= (u - 0.75) * (0.4 + hash(i, 3)); const sc = k <= 0 ? 0.001 : 1; mx.compose(p, Q, V(sc, sc, sc)); splash.setMatrixAt(i, mx); } splash.instanceMatrix.needsUpdate = true; }
-    smoke.visible = T > 31.2 && T < 33.5 && boss.group.visible; if (smoke.visible) { const b = e2.position.clone().lerp(on(boss, -0.115, 0.99, 0.08), 0.4); for (let i = 0; i < 24; i++) { const t = T - 31.2 - i * 0.045, sc = t > 0 && t < 1.3 ? 0.04 + 0.07 * t : 0.001; mx.compose(V(b.x + 0.08 * Math.sin(i * 2 + t * 3), b.y + 0.4 * Math.max(0, t), b.z), Q, V(sc, sc, sc)); smoke.setMatrixAt(i, mx); } smoke.instanceMatrix.needsUpdate = true; }
+    smoke.visible = T > 31.2 && T < 33.5 && boss.group.visible; if (smoke.visible) { const b = e2.position.clone().lerp(on(boss, 0.115, 0.99, 0.08), 0.4); for (let i = 0; i < 24; i++) { const t = T - 31.2 - i * 0.045, sc = t > 0 && t < 1.3 ? 0.04 + 0.07 * t : 0.001; mx.compose(V(b.x + 0.08 * Math.sin(i * 2 + t * 3), b.y + 0.4 * Math.max(0, t), b.z), Q, V(sc, sc, sc)); smoke.setMatrixAt(i, mx); } smoke.instanceMatrix.needsUpdate = true; }
   });
   // the barrel lid on his head, and the fish
   thing(TH.lid(), (T) => { if (!within(T, 30, 41.75)) return null; const rim = V(BARREL[0] - 0.62, 0.3, BARREL[1] + 0.35); if (T < 33.1) return rim; if (T < W(117) - 0.02) return rim.clone().lerp(on(boss, 0, 1.66, 0.02), sm(33.1, 33.45, T)); return on(boss, 0, 1.66, 0.02).lerp(V(BARREL[0] - 0.85, 0.04, BARREL[1] + 0.5), sm(W(117), W(117) + 0.45, T)).add(V(0, 0.9 * Math.sin(Math.PI * sm(W(117), W(117) + 0.45, T)), 0)); }, (T) => 5 * sm(W(117), W(117) + 0.45, T), { flies: 'the lid of the barrel, pulled over his head and thrown off as he leaps' });
-  const fsh = thing(TH.fish(), (T) => { if (!within(T, W(117) - 0.02, 41.75)) return null; return V(BARREL[0], 0.5, BARREL[1]).lerp(on(boss, 0.03, 1.86, 0.1), sm(W(117), W(119) + 0.1, T)); }, (T) => 0.2 * Math.sin(T * 14) * (T < W(131) ? 1 : 0.2), { flies: 'a fish from the barrel stuck on his head', popOk: 'comes up out of the barrel with him and slides off behind it' }); fsh.scale.setScalar(1.15);
+  const fsh = thing(TH.fish(), (T) => { if (!within(T, W(117) - 0.02, 47)) return null; if (T > 41.6) return on(boss, 0.03, 1.86, 0.1).lerp(V(BARREL[0] - 0.65, 0.07, BARREL[1] - 0.3), sm(41.6, 42.1, T)); return V(BARREL[0], 0.5, BARREL[1]).lerp(on(boss, 0.03, 1.86, 0.1), sm(W(117), W(119) + 0.1, T)); }, (T) => 0.2 * Math.sin(T * 14) * (T < W(131) ? 1 : 0.2), { flies: 'a fish from the barrel stuck on his head', popOk: 'comes up out of the barrel with him and slides off behind it' }); fsh.scale.setScalar(1.15);
   // the tulips' petals and the name card on the desk
-  const card = TH.envelope('THE CLERK', 0.34); thing(card, (T) => (T < 61 ? V(DESK[0] + 0.5, 1.02, DESK[1] + 0.28) : null), () => 0, { flies: 'stands on the desk' });
+  const card = TH.envelope('THE CLERK', 0.34); thing(card, (T) => (T < 61 ? V(DESK[0] + 0.3, 1.02, DESK[1] + 0.3) : null), () => 0, { flies: 'stands on the desk' });
   late((T) => { const k = sm(W(146) - 0.1, W(146) + 0.2, T); if (k > 0) { card.rotateX(-1.5 * k); card.position.y -= 0.1 * k; } });
   arm(boss, 'R', () => card.position.clone().add(V(0.05, 0.12 - 0.08 * sm(W(146), W(146) + 0.2, card.userData.t || 0), 0.05)), (T) => within(T, W(144), W(149)) && boss.pose === 'shrug');
 
   // ================================================================ the postman
   const post = C.post, ridePath = [[20.3, 8.3, -0.55], [24.1, 3.2, -0.75]];
-  const postIn = walker([{ t0: 47.25, from: -1.9, to: -4.85, steps: 8, tau: 0.3 }]);
+  const postOff = walker([{ t0: 60.85, from: 1.95, to: 5.6, steps: 9, tau: 0.3 }]);
+  const postIn = walker([{ t0: 47.25, from: 2.0, to: -0.55, steps: 8, tau: 0.3 }]);
   const talk1 = mouth(167, 169, 'sad', 'neutral'), talk2 = mouth(172, 176, 'sad', 'neutral');
   const rideAt = (T) => path(ridePath, T);
   early((T) => {
@@ -153,11 +154,11 @@ export function folk(w, api) {
     if (T < 20.3) post.group.visible = false;
     else if (T < 25.6) { const [x, z] = rideAt(T), moving = T < 24.1; put(post, T, true, [x + 0.22, z - 0.12], 0.18, [[20.3, 'ride', 'happy', TL]]); post.set(moving ? (Math.floor(T / 0.24) % 2 ? 'ride' : 'rideL') : 'ride', T > W(67) ? 'laugh' : 'happy', TL); post.motion.lean = 0.06; }
     else if (T < 47.25) post.group.visible = false;
-    else if (T < 49.75) walkStep(post, postIn, T, lerp(-0.95, -3.15, sm(-3.7, -4.8, postIn.at(T).x)), 'sad');
-    else if (T < 57.0) put(post, T, true, [-4.85, -3.15], 0, [[49.75, 'stand', 'sad', TF], [W(167), 'shrug', talk1(T, 'sad'), TF], [W(170), 'stand', 'sad', TF], [W(172), 'hips', talk2(T, 'sad'), { turn: 0.15, tears: 0 }], [E(176), 'stand', 'sad', { turn: -0.2 }]]);
-    else if (T < 61) put(post, T, true, [1.95, -2.1], 0, [[57.0, 'stand', 'sad', TL], [W(196), 'stand', 'neutral', TL], [W(198), 'stand', 'surprised', TL], [W(200), 'raise', 'happy', TL]]);
-    else post.group.visible = false;
-    if (within(T, 50.4, 57)) post.motion.lean = 0.015 * Math.sin(T * 5);
+    else if (T < 49.75) walkStep(post, postIn, T, lerp(-1.2, -1.7, sm(0.9, -0.4, postIn.at(T).x)), 'sad');
+    else if (T < 54.4) put(post, T, true, [-0.55, -1.7], 0, [[49.75, 'linkR', 'sad', TF], [50.55, 'hold', 'sad', TF], [W(167), 'hold', talk1(T, 'sad'), TF], [W(170), 'hold', 'sad', TF], [W(172), 'hold', talk2(T, 'sad'), { turn: 0.15 }], [E(176), 'hold', 'sad', { turn: -0.2 }]]);
+    else if (T < 60.85) put(post, T, true, [1.95, -2.1], 0, [[54.4, 'stand', 'sad', TL], [W(196), 'stand', 'neutral', TL], [W(198), 'stand', 'surprised', TL], [W(200), 'raise', 'happy', TL]]);
+    else if (T < 64) { walkStep(post, postOff, T, -2.1, 'happy'); } else post.group.visible = false;
+    if (within(T, 50.4, 54.4)) post.motion.lean = 0.015 * Math.sin(T * 5);
   });
   // the bicycle and its basket
   const bk = TH.bike(); noRay(bk); add(bk); bk.userData.flies = 'ridden by the postman';
@@ -165,14 +166,18 @@ export function folk(w, api) {
   api.basket = (T) => { const [x, z] = rideAt(T); return V(x - 0.6, 0.93, z + 0.02); };
   thing(TH.envelope(), (T) => (within(T, 20.3, W(68) - 0.3) ? api.basket(T) : null), () => 0.25, { flies: 'in the basket', popOk: 'lifted out of the basket' });
   // cap: on his head, then in his hand
-  const cap = TH.capThing(); cap.scale.setScalar(0.85); const capHead = () => on(post, 0, 1.52, 0.1), capChest = () => on(post, 0.3, 0.74, 0.2), capSide = () => on(post, 0.56, 1.28, 0.2);
-  thing(cap, (T) => { if (!post.group.visible) return null; if (T < W(163)) return capHead(); if (T < 57) { const u = sm(W(163) + 0.1, W(166) + 0.2, T), a = capHead(), b = on(post, 0.62, 1.86, 0.2), c = on(post, 0.72, 1.05, 0.2), d = capChest(), v = 1 - u; return a.multiplyScalar(v * v * v).addScaledVector(b, 3 * v * v * u).addScaledVector(c, 3 * v * u * u).addScaledVector(d, u * u * u); } return T < 61 ? capHead() : null; }, (T) => -0.25 * sm(W(164), W(166), T) * (T < 57 ? 1 : 0), { flies: 'on his head or in his hand' });
-  arm(post, 'R', () => cap.position.clone().add(V(0.22, 0.02, -0.02)).lerp(cap.position.clone().add(V(0.08, -0.04, 0.02)), sm(W(164), W(166), cap.userData.t || 99)), (T) => within(T, W(163) - 0.15, 57), 0.18);
+  const cap = TH.capThing(); cap.scale.setScalar(0.62); const capHead = () => on(post, 0, 1.52, 0.1), capChest = () => on(post, 0.02, 0.8, 0.3), held = (T) => T >= W(163) && T < 54.4;
+  thing(cap, (T) => { if (!post.group.visible) return null; if (T < W(163) || T >= 54.4) return capHead(); const u = sm(W(163) + 0.1, 50.5, T), a = capHead(), b = on(post, 0.75, 1.9, 0.25), c = on(post, 0.6, 0.9, 0.3), d = capChest(), v = 1 - u; return a.multiplyScalar(v * v * v).addScaledVector(b, 3 * v * v * u).addScaledVector(c, 3 * v * u * u).addScaledVector(d, u * u * u); }, (T) => (held(T) ? -0.2 * Math.sin(Math.PI * sm(W(163), 50.5, T)) : 0), { flies: 'on his head or in his hands' });
+  late(() => { if (cap.visible && held(cap.userData.T)) cap.rotateX(0.5 * sm(W(164), 50.5, cap.userData.T)); });
+  arm(post, 'R', () => cap.position.clone().add(V(0.17, 0.0, -0.02)), (T) => { cap.userData.T = T; return within(T, W(163) - 0.15, 50.55); }, 0.18);
+  for (const sx of [-1, 1]) { const f = ball(post); late((T) => { f.visible = post.group.visible && within(T, 50.55, 54.4); if (f.visible) f.position.copy(on(post, 0.02 + sx * 0.19, 0.79, 0.4)); }); }
   // the mail bag, flat; it fattens as the envelopes come back
-  const bag = TH.satchel(); bag.scale.setScalar(0.68); thing(bag, (T) => (!post.group.visible ? null : T > 57 ? on(post, -0.2, 0.68, 0.2) : T > 47 ? on(post, -0.3, 0.66, 0.14) : on(post, 0.2, 0.82, -0.03)), () => 0.08, { flies: 'on his shoulder' });
-  late((T) => { const full = T > 57 && T < 61 ? sm(W(193), W(201), T) : 0; bag.body.scale.set(1 + 0.25 * full, 1 + 0.2 * full, T > 25 ? 0.45 + 1.3 * full : 1); bag.letters.forEach((e, i) => { e.visible = T < 25 || full > 0.3 + 0.2 * i; }); });
+  const bag = TH.satchel(); bag.scale.setScalar(0.68); thing(bag, (T) => (!post.group.visible ? null : T > 54.4 ? on(post, -0.3, 0.62, 0.2) : T > 47 ? on(post, -0.38, 0.62, 0.14) : on(post, 0.2, 0.82, -0.03)), () => 0.08, { flies: 'on his shoulder' });
+  late((T) => { const full = T > 54.4 && T < 64 ? sm(W(193), W(201), T) : 0; bag.body.scale.set(1 + 0.6 * full, 1 + 0.55 * full, T > 25 ? 0.45 + 1.9 * full : 1); bag.letters.forEach((e, i) => { e.visible = T < 25 || full > 0.3 + 0.2 * i; }); });
+  const strap = M(new THREE.CylinderGeometry(0.018, 0.018, 1, 6), SD('#6a3f22'), false, false); strap.name = 'bag strap'; strap.userData.flies = 'the strap of the bag over his shoulder'; noRay(strap); add(strap);
+  late((T) => { strap.visible = post.group.visible && T > 47; if (!strap.visible) return; const a = on(post, 0.11, 1.02, 0.12), b = bag.position.clone().add(V(0, 0.06, 0)), d = a.clone().sub(b); strap.position.copy(b).addScaledVector(d, 0.5); strap.scale.y = d.length(); strap.quaternion.setFromUnitVectors(V(0, 1, 0), d.normalize()); });
   // every envelope was one more letter: they sail from the boss's thought into the bag
-  const stream = Array.from({ length: 9 }, (_, i) => { const e = TH.envelope('', 0.22); return thing(e, (T) => { const t0 = W(192) + i * 0.24, u = (T - t0) / 1.0; if (u < 0 || u > 1 || T > 61) return null; const a = V(-0.35, 1.3, -2.0), b = on(post, -0.2, 0.86, 0.26); const p = a.lerp(b, u * u * (3 - 2 * u)); p.y += 0.18 * Math.sin(Math.PI * u); return p; }, (T) => Math.sin(T * 9 + i) * 0.5, { flies: 'a memory of the envelopes, blown into the bag', popOk: 'drops into the mailbag' }); }); void stream;
+  const stream = Array.from({ length: 9 }, (_, i) => { const e = TH.envelope('', 0.22); return thing(e, (T) => { const t0 = W(192) + i * 0.24, u = (T - t0) / 1.0; if (u < 0 || u > 1 || T > 61) return null; const a = V(0.0, 1.02, -1.95), b = on(post, -0.3, 0.76, 0.3); const p = a.lerp(b, u * u * (3 - 2 * u)); p.y += 0.1 * Math.sin(Math.PI * u); return p; }, (T) => Math.sin(T * 9 + i) * 0.5, { flies: 'a memory of the envelopes, blown into the bag', popOk: 'drops into the mailbag' }); }); void stream;
 
   // ================================================================ the florist
   const fl = C.florist, flW = walker([{ t0: 35.7, from: 1.5, to: -1.35, steps: 7, tau: 0.25 }]), flNear = walker([{ t0: 40.35, from: -1.35, to: -2.05, steps: 2, tau: 0.17 }]);
@@ -201,7 +206,9 @@ export function folk(w, api) {
     else if (T < 65.4) { walkStep(sn, snW, T, -1.1, 'worried'); sn.motion.lean = 0.12 * sm(61.2, 61.7, T) * (1 - sm(64.9, 65.3, T)); }
     else put(sn, T, true, [-1.25, -1.1], 0, [[65.4, 'stand', 'worried', TL], [W(216), 'hold', 'smug', TF], [W(219), 'hold', 'happy', TF], [W(223), 'hold', 'smug', TF], [W(229), 'hold', 'surprised', { turn: 0.7 }], [W(232), 'hold', 'stunned', { turn: 0.8, flush: 0.5 }], [W(235), 'hold', 'happy', { turn: 0.7, flush: 0.5 }]]);
   });
-  thing(TH.trilby(), (T) => (sn.group.visible ? on(sn, 0, 1.6 - 0.07 * (1 - sm(W(215), W(217), T)) + 0.08 * sm(W(215), W(217), T), 0.12) : null), () => -0.06, { flies: 'on his head' });
+  thing(TH.trilby(), (T) => (sn.group.visible ? on(sn, 0, 1.43 + 0.24 * sm(W(215), W(217) + 0.1, T), 0.2) : null), (T) => -0.05 - 0.05 * sm(W(215), W(217), T), { flies: 'on his head' });
+  const col = thing(TH.collar(), (T) => (sn.group.visible ? on(sn, 0, 1.13 - 0.3 * sm(W(215), W(217) + 0.1, T), 0.26 - 0.12 * sm(W(215), W(217), T)) : null), () => 0, { flies: 'the collar of his coat' });
+  late((T) => col.scale.setScalar(1 - 0.4 * sm(W(215), W(217) + 0.1, T)));
   const fn = thing(TH.fan(), (T) => (sn.group.visible && T > W(219) - 0.35 && sn.pose === 'hold' ? on(sn, 0, 0.94, 0.22) : null), () => 0, { flies: 'in both hands', popOk: 'drawn out from his coat' });
   late((T) => { const k = sm(W(219) - 0.35, W(220), T); fn.scale.setScalar(0.25 + 0.95 * k); });
   for (const sx of [-1, 1]) { const f = ball(sn); late(() => { f.visible = fn.visible; if (f.visible) f.position.copy(on(sn, sx * 0.14, 0.86, 0.3)); }); }
@@ -209,12 +216,12 @@ export function folk(w, api) {
   // ================================================================ the passers-by: the wind has them busy
   const fi = C.fisher, la = C.lady;
   early((T) => {
-    put(fi, T, true, [-10.35, -1.45], 0, [[0, 'hold', 'happy', SEAT], [W(32), 'hold', 'laugh', SEAT], [W(45), 'hold', 'happy', SEAT], [W(93), 'hold', 'surprised', SEAT], [33, 'hold', 'laugh', SEAT], [48, 'hold', 'sad', SEAT], [62, 'hold', 'sleepy', SEAT]]);
+    put(fi, T, true, [3.4, -2.35], 0, [[0, 'hold', 'happy', SEAT], [W(32), 'hold', 'laugh', SEAT], [W(45), 'hold', 'happy', SEAT], [W(93), 'hold', 'surprised', SEAT], [33, 'hold', 'laugh', SEAT], [48, 'hold', 'sad', SEAT], [62, 'hold', 'sleepy', SEAT]]);
     const lx = 5.1 + 0.25 * Math.sin(T * 0.9);
     put(la, T, true, [lx, -1.7], 0, [[0, 'raise', 'worried', TL], [W(46), 'raise', 'surprised', TL], [W(60), 'wave', 'happy', TL], [W(96), 'raise', 'worried', TL], [W(117), 'raise', 'surprised', TL], [W(131), 'stand', 'laugh', TL], [W(150), 'raise', 'worried', TL], [W(172), 'stand', 'sad', TL], [W(215), 'stand', 'smug', TL]]);
     fi.motion.lean = 0.02 * Math.sin(T * 3); la.motion.lean = 0.05 * Math.sin(T * 4.5);
   });
-  const net = thing(group0(), () => V(-10.35, 0.62, -1.05), () => 0, { flies: 'lies across his knees' }); void net;
+  const net = thing(group0(), () => V(3.4, 0.6, -1.98), () => 0, { flies: 'lies across his knees' }); void net;
   function group0() { const g = new THREE.Group(); for (let i = 0; i < 7; i++) { const a = M(cyl(0.006, 0.006, 0.8, 0, 0, 0, 5), SD('#5a7a5a')); a.rotation.z = 1.2; a.position.set(0, -0.15 + i * 0.05, 0); const b = a.clone(); b.rotation.z = -1.2; g.add(a, b); } g.name = 'fishing net'; return g; }
 }
 

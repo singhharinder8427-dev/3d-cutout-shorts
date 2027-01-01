@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import { addDaylight, makeSky, cloudSprites, grassTufts, realTree, barkMat, foliageMat, leafAtlas, paintedTexture, rng } from 'cutout';
 import { BS, box, cyl, group, hash, LEN, M, noRay, SD, sheet, sm, text, V } from './base.js';
 
-export const POST = [-1.9, -1.55], BARREL = [-3.15, -1.75], DESK = [-5.35, -3.55], DOOR = [0.75, -2.9], NOTICE = [0.75, 1.45, -2.86];
+export const POST = [-1.9, -1.55], BARREL = [-3.0, -0.55], DESK = [-5.1, -3.55], DOOR = [0.75, -2.9], NOTICE = [0.75, 1.45, -2.86];
 const tex = (key, w, h, draw, rep) => { const t = paintedTexture(key, w, h, draw); const c = t.clone(); c.needsUpdate = true; c.repeat.set(...rep); c.wrapS = c.wrapT = THREE.RepeatWrapping; return c; };
 const planks = (rep) => SD('#ffffff', { map: tex('el-plank', 256, 256, (x) => { for (let i = 0; i < 8; i++) { x.fillStyle = ['#b07b4a', '#a06c3e', '#bb8856', '#986436'][i % 4]; x.fillRect(0, i * 32, 256, 32); x.fillStyle = '#6a4326'; x.fillRect(0, i * 32, 256, 2); x.fillRect((i * 97) % 256, i * 32, 2, 32); } }, rep) });
 const cobble = (rep) => SD('#ffffff', { map: tex('el-cobble', 256, 256, (x) => { x.fillStyle = '#8f8a86'; x.fillRect(0, 0, 256, 256); for (let j = 0; j < 8; j++) for (let i = 0; i < 8; i++) { const r = hash(i, j); x.fillStyle = `hsl(${24 + 20 * r},${8 + 10 * r}%,${54 + 16 * hash(j, i)}%)`; x.beginPath(); x.roundRect(i * 32 + (j % 2) * 16 + 2, j * 32 + 2, 28, 28, 9); x.fill(); } }, rep) });
@@ -15,7 +15,7 @@ export function buildTown(w) {
   s.add(makeSky({ zenith: '#3f86d8', horizon: '#cfe6f6', radius: 500 }));
   const clouds = cloudSprites(Array.from({ length: 16 }, (_, i) => ({ pos: [-140 + 19 * i + 9 * hash(i), 24 + 30 * hash(i, 2), -120 - 50 * hash(i, 3)], size: 24 + 18 * hash(i, 4), v: i % 3, drift: 1.6 })), {}); s.add(clouds);
   s.fog = new THREE.Fog('#cfe2ee', 60, 260);
-  const { sun } = addDaylight(s, { dir: [-0.45, 0.72, 0.55], sun: 3.4, hemi: 0.5, color: '#fff8ee' }); w.sun = sun;
+  const { sun } = addDaylight(s, { dir: [-0.45, 0.72, 0.55], sun: 3.4, hemi: 0.5, color: '#f4f7ff' }); w.sun = sun;
   // ground: pavement, road, quay, sea
   const plane = (mat, gw, gd, x, y, z) => { const m = M(new THREE.PlaneGeometry(gw, gd).rotateX(-Math.PI / 2), mat, false, true); return add(m, x, y, z); };
   plane(cobble([16, 3]), 34, 5.6, 2, 0, -0.9); plane(cobble([10, 10]), 34, 4, 2, -0.012, 3.8); plane(SD('#c9b79a'), 34, 1.2, 2, 0.004, 2.0);
@@ -38,8 +38,8 @@ export function buildTown(w) {
   const wall = board('#9fdccb', [3, 2]); wall.emissive = new THREE.Color('#ffffff'); wall.emissiveMap = wall.map; wall.emissiveIntensity = 0.2;
   B(wall, 5.3, 3.4, 0.16, -6.35, 1.7, -6.85); B(wall, 0.16, 3.4, 3.9, -9.0, 1.7, -4.9); B(wall, 0.16, 3.4, 3.9, -3.72, 1.7, -4.9);
   B('#5f8f85', 5.4, 0.5, 0.35, -6.35, 3.3, -3.0); for (const x of [-9.0, -3.72]) B('#f4efe2', 0.22, 3.4, 0.22, x, 1.7, -3.0);
-  B(SD('#b8503a'), 5.9, 0.2, 4.4, -6.35, 3.7, -4.9, false);
-  { const sg = sheet(3.2, 0.42, (x, W2, H) => { x.fillStyle = '#f4efe2'; x.fillRect(0, 0, W2, H); text(x, 'HARBOUR CHANDLERS', W2 / 2, H / 2, 38, '#25406f'); }); add(sg, -6.35, 3.3, -2.8); }
+  B(SD('#b8503a'), 5.9, 0.2, 4.4, -6.35, 3.7, -4.9, false); { const ceil = M(new THREE.PlaneGeometry(5.3, 3.9).rotateX(Math.PI / 2), BS('#cfeadf'), false, false); ceil.position.set(-6.35, 3.52, -4.9); s.add(ceil); } B(BS('#5f9f92'), 5.4, 0.42, 0.06, -6.35, 3.3, -2.79, false);
+  { const sg = sheet(3.2, 0.36, (x, W2, H) => { x.fillStyle = '#f4efe2'; x.fillRect(0, 0, W2, H); text(x, 'HARBOUR CHANDLERS', W2 / 2, H / 2, 38, '#25406f'); }); add(sg, -6.35, 3.3, -2.74); }
   // back wall: window on the sea, shelves with ledgers and coiled rope, clock, calendar, coat pegs
   { const win = sheet(1.4, 1.1, (x, W2, H) => { const g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#8fc4f0'); g.addColorStop(0.6, '#d8ecf8'); g.addColorStop(0.6, '#2f86a6'); g.addColorStop(1, '#1f6a88'); x.fillStyle = g; x.fillRect(0, 0, W2, H); x.strokeStyle = '#f4efe2'; x.lineWidth = 26; x.strokeRect(0, 0, W2, H); x.lineWidth = 12; x.beginPath(); x.moveTo(W2 / 2, 0); x.lineTo(W2 / 2, H); x.stroke(); }); add(win, -6.5, 2.05, -6.75); }
   for (const y of [1.5, 2.15, 2.8]) { B('#8a5a34', 1.35, 0.06, 0.3, -8.15, y - 0.24, -6.62); for (let i = 0; i < 9; i++) B(['#c8392f', '#2f7d5b', '#3f6fd0', '#f2c230', '#6a2f86'][(i + Math.round(y * 3)) % 5], 0.11, 0.34 + 0.08 * hash(i, y), 0.22, -8.7 + i * 0.135, y - 0.02, -6.62); }
@@ -65,7 +65,7 @@ export function buildTown(w) {
   B('#8a5a34', 1.5, 0.7, 0.6, 6.4, 0.35, -2.5); B('#e8574c', 1.9, 0.12, 0.9, 6.4, 2.25, -2.6); for (const dx of [-0.72, 0.72]) B('#f4efe2', 0.07, 2.2, 0.07, 6.4 + dx, 1.1, -2.3);
   for (let i = 0; i < 26; i++) { const x = 5.75 + 0.052 * i; add(M(new THREE.SphereGeometry(0.075, 8, 6), SD(['#ff4f6f', '#ffd23f', '#b06ad8', '#ff8a2a'][i % 4]), false), x, 0.92 + 0.1 * hash(i, 5), -2.42 - 0.2 * hash(i, 6)); }
   // bench, bollards, crates, lamp post, washing line, bunting
-  for (const [x, z] of [[-10.4, -1.5]]) { B('#8a5a34', 1.4, 0.08, 0.45, x, 0.45, z); B('#8a5a34', 1.4, 0.4, 0.07, x, 0.75, z - 0.22); for (const dx of [-0.6, 0.6]) B('#3a3440', 0.08, 0.45, 0.4, x + dx, 0.22, z); }
+  for (const [x, z] of [[3.35, -2.45]]) { B('#8a5a34', 1.4, 0.08, 0.45, x, 0.45, z); B('#8a5a34', 1.4, 0.4, 0.07, x, 0.75, z - 0.22); for (const dx of [-0.6, 0.6]) B('#3a3440', 0.08, 0.45, 0.4, x + dx, 0.22, z); }
   for (const x of [-12.5, -8.6, -4.6, 5.2, 9.4]) add(M(cyl(0.12, 0.16, 0.65), SD('#33303a')), x, 0.32, 4.9);
   for (const [x, z, k] of [[-9.7, -2.5, 0.55], [-9.9, -2.4, 0.35], [4.95, -2.65, 0.45]]) B('#b07b4a', k, k, k, x, k / 2 + (k < 0.4 ? 0.55 : 0), z);
   const lampGlow = SD('#fff3c8', { emissive: '#ffd257', emissiveIntensity: 0.05 }); add(M(cyl(0.05, 0.08, 3.1), SD('#33303a')), -9.15, 1.55, 0.7); add(M(new THREE.SphereGeometry(0.17, 14, 10), lampGlow, false), -9.15, 3.22, 0.7); add(M(new THREE.ConeGeometry(0.22, 0.16, 12), SD('#33303a')), -9.15, 3.42, 0.7);

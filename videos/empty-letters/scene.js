@@ -3,7 +3,7 @@
 import { film, fitSun, LIT, onWords, wordAt, World } from 'cutout';
 import * as THREE from 'three';
 // Clean light (channel rule E8 as corrected): the kit's cream key and orange edge light come down; nothing is painted blue.
-Object.assign(LIT.card, { cream: '#fdfaf2', rim: '#dfe8f6', keyWarm: 0.4 }); Object.assign(LIT.grades.exterior, { contrast: 1.12, ev: 0.0, bloomThr: 0.9, bloomK: 0.35 });
+Object.assign(LIT.card, { cream: '#fdfaf2', rim: '#dfe8f6', keyWarm: 0.4 }); Object.assign(LIT.grades.exterior, { contrast: 1.12, ev: 0.0, bloomThr: 0.9, bloomK: 0.35, mul: [0.915, 0.995, 1.115] });
 import { END, LEN, lerp, sm, W, WORDS } from './base.js';
 import { camAt } from './camera.js';
 import { folk } from './folk.js';
@@ -24,6 +24,7 @@ function world() {
     for (const f of w.early) f(T, w);
     const f = k[6], ch = Math.cos(k[4]); fitSun(w.sun, [k[0] - Math.sin(k[3]) * f * ch, k[2] - Math.cos(k[3]) * f * ch], Math.min(16, 4.5 + 1.2 * f), 0.8);
     for (const c of w.cards) { if (!c.group.visible) continue; c.update(T); c.face(cam); c.light(w.sun, w.grade); if (d > 0) { const u = c.mat.uniforms, m = [lerp(1, 0.97, d), lerp(1, 0.94, d), lerp(1, 0.94, d)]; for (const q of [u.keyCol.value, u.shadowCol.value]) { q.r *= m[0]; q.g *= m[1]; q.b *= m[2]; } } }
+    { const pale = sm(W(188), W(190), T) * (1 - sm(W(199), W(201), T)), u = w.api.C.boss.mat.uniforms; if (pale > 0) for (const q of [u.keyCol.value, u.shadowCol.value]) { q.r *= 1 - 0.2 * pale; q.g *= 1 - 0.07 * pale; q.b *= 1 + 0.06 * pale; } }
     for (const g of w.after) g(T, w); return f; } catch (e) { console.error('RUN ' + e.stack); throw e; } };
   const none = () => {}; s.traverse((o) => { o.userData.keep = true; if (o.geometry && !o.userData.live) o.geometry.dispose = none; for (const m of [o.material].flat()) if (m) m.dispose = none; if (o.isInstancedMesh || o.isLight) o.dispose = none; }); s.clear = () => s;
   return (SHARED = w);
