@@ -8,7 +8,8 @@ for i, q in enumerate(k):
     e = SAY[q] + TAKE[q][1] - TAKE[q][0]; sh = max(j for j, c in enumerate(CUT) if c <= SAY[q]) + 1; gap = (SAY[k[i + 1]] if i + 1 < len(k) else CUT[-1]) - e; assert gap >= -.001, (q, 'runs into the next line', gap); rows.append((q, sh, e > CUT[sh] + .02, e, gap))
 over = [r for r in rows if r[2]]; print(len(rows), 'pieces, words match; over a cut:', [(r[0], round(r[3] - CUT[r[1]], 2)) for r in over], '; shortest gap', round(min(r[4] for r in rows), 2))
 if len(sys.argv) > 2: sys.exit()
-st = sorted(glob.glob(f'{D}/out/stills/*.png')); qa = json.load(open(f'{D}/out/qa.json')); N = len(CUT) - 1; assert len(st) == N, len(st); bad = [(q['shot'], h['prop'], h['who']) for q in qa for h in q.get('holds', []) if h['inside']]; assert not bad, f'a held thing passes through the hand: {bad}'
+pick = [l.split()[1].split(',') for l in open(f'{H}/house/stills_times.txt') if l.startswith(ch + ' ')]; st = sorted(glob.glob(f'{D}/out/stills/*.png')); tm = lambda f: float(re.search(r'(\d+\.\d+)', os.path.basename(f))[1])
+if pick and len(pick[0]) == len(CUT) - 1: al = {tm(f): f for f in sorted(st, key=os.path.getmtime)}; st = [al[float(x)] for x in pick[0]]; qa = json.load(open(f'{D}/out/qa.json')); N = len(CUT) - 1; assert len(st) == N, len(st); bad = [(q['shot'], h['prop'], h['who']) for q in qa for h in q.get('holds', []) if h['inside']]; assert not bad, f'a held thing passes through the hand: {bad}'
 c = ''
 for i, f in enumerate(st):
     q, (what, note, join) = qa[i], p.DO[i]; said = ' '.join(TEXT[r[0]] for r in rows if r[1] == i + 1); ck = ['Faces in frame' if q['people'] and not q['cut'] else '', 'Nothing blocks a face' if q['people'] and not q['hidden'] else '', f"Camera {q['speed']:.2f} m/s", 'Nothing through the floor' if not q['low'] else 'LOW'] + [f"{h['prop'].title()} not through the hand" for h in q.get('holds', [])]
