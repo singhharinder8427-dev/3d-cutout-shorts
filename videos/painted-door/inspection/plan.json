@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 1,
+ "round": 2,
  "passed": false,
- "time": "2027-01-01 19:31 UTC",
+ "time": "2027-01-01 19:36 UTC",
  "subject": "storyboard.md",
- "subject_sha": "9275c1f2887fa1ead6f531b3495b7ae78e32efaf13110955a94947ceadcc5c0e",
- "sources": "85b3d531e2667edc8eed9423151a3bb7122c5f202a96ad9c499fbe7c927fa806",
+ "subject_sha": "ff25085df449f0ff6f19d22892515dd0d4daded096703fba21925d275bfc9315",
+ "sources": "8e3caf525394dfd830e0de215dcc1331d603e3ff72d2c779549d9623cfbd8c80",
  "items": {
   "T1": [
    "pass",
@@ -37,47 +37,47 @@
   ],
   "B3": [
    "fail",
-   "58.98-62.4 s: the voice says any other colour means none, but the picture is the red door WITH the blue apron, which is the free-bread signal."
+   "57.66-60.9 s: apron off the door, tie it on, take the brush and sweep yellow must all happen while the door is in frame, about 57.7-58.5 s (projected from map.js camAt); each nosy window is then in frame only about 0.55 s (59.2-59.75, 60.15-60.65). Without sound the rule and the guessing cannot be read."
   ],
   "B4": [
-   "fail",
-   "The child at 55-58 s has no feeling, cause or action; the neighbour at 2-6 s only gapes."
+   "pass",
+   "Mother and child at the front replaced by a boy who sees the apron, grins and slips to the alley (beat 13). The beat 1 neighbour still only gapes: weak but a reaction."
   ],
   "B5": [
-   "fail",
-   "The hatter, again a mocking neighbour with a big handlebar mustache, repeats the neighbour of Frozen fruit (also handlebar mustache in holes-in-boat, penguin-guard, round-ship)."
+   "pass",
+   "The handlebar mustache is now a salt-and-pepper goatee (cast list; goatee exists in kit/english/wear.js)."
   ],
   "B6": [
    "pass",
    "Street, shop, house and yard are listed with flower boxes, lamps, bunting, bench, handcart, cat, oven, water butt, washing line."
   ],
   "B7": [
-   "fail",
-   "The effects list stops short of the hatter's tear at 70-74 s (also 'eyes wet' at 69 s): no fall, no trace."
+   "pass",
+   "The tear and wet eyes are gone from beats 16-17; the other effects each have an end."
   ],
   "B8": [
    "fail",
-   "The plan puts the stomach growl 'in the gap after stomach', but there is none: 'stomach' ends 65.06 and 'growls' starts 65.06. Hammer taps at 40.7 and 41.0 also sit on the words."
+   "Sound plan puts the growl on 'growls' 63.44-64.14 at 6 dB under the voice; no gap was opened near it, so the central gag sound is still talked over."
   ],
   "B9": [
-   "fail",
-   "No height plan anywhere. The route goes up and down repeatedly: brush, down the slope, climb, belt, face, past the clock, down to the sleeper, over the roof, down the street, into the yard, over the roof again."
+   "pass",
+   "Height table added; checked against the KEYS heights in map.js: two climbs (54.65 and 69.15 s) and otherwise about 0.65-2.2 m."
   ],
   "B10": [
    "fail",
-   "The storyboard says 'checked by route_check.mjs', but the folder has no route_check.mjs, no route and no numbers at all."
+   "route_check.mjs runs and reproduces the stated numbers (3.13 m/s, 27 deg/s, never inside a wall box). It does not test heads in frame or people, and projecting the route myself shows the door out of frame at 11.6 and 58.6 s."
   ],
   "B12": [
    "fail",
-   "Props table breaks at the brush tin (37.4 s), nails that 'appear' (40.7 s) and her going indoors unseen (about 22.6 s)."
+   "Brush, nails and walking indoors now have rows and beats; but the apron is 'on her to the end' after 57.7 s, so in the yard at 61-68 s, the same night it hangs on the front door, she wears it."
   ],
   "B11": [
    "fail",
-   "58.98-62.4 s: picture (apron on the door) is the opposite of the words 'any other colour means none'."
+   "58.6-59.0 s 'none' and onward: the yellow door with no apron, which is the picture of the words, has left the frame by 58.6 s."
   ],
   "EN-T1": [
-   "fail",
-   "Silence of about 0.7 s at 16.46-17.14 (join of a cut line), about 0.5 s at 62.2-62.7 and about 0.6 s at 53.7-54.3; finished films stayed at 0.15-0.42 s."
+   "pass",
+   "Measured vo.wav: no pause over 0.31 s at -35 dB (was 0.73 s at 16.5 s); asr on a scratch copy finds all 216 words, last word ends 72.76 s."
   ],
   "EN-B1": [
    "pass",
@@ -89,112 +89,64 @@
   ],
   "EN-B5": [
    "fail",
-   "Thumbnail is 'near 11.5 s or 39.3 s', two options. At 39.3 s the hatter is not in the scene, and at 11.5 s the lens is on him at his own door, so her two-colour door is not shown to be in frame."
+   "Thumbnail second 11.6: projecting her door from the camera there puts it about 3.3 half-frame-widths off the left edge, so 'her door behind him in two wet colours' is not in the picture."
   ],
   "EN-B2": [
    "pass",
    "No mascot or branding character in the cast or thumbnail."
   ],
   "EN-B3": [
-   "fail",
-   "Only a one-line claim of comparison with Frozen fruit; no table of moves, travel or turn per beat. Every line does have a move written."
+   "pass",
+   "Totals are now counted beside Frozen fruit: 3.13 against 3.29 m/s, 35 against 37 moves a minute, and every beat has a move."
   ]
  },
  "faults": [
   {
    "id": "B11",
-   "at": 59.0,
-   "what": "'Any other colour means none' plays over the red door with the blue apron still nailed on, which means bread tonight; a viewer gets the rule backwards. Show a door of another colour without the apron and a shut window, or neighbours peering at that.",
-   "weight": "serious"
+   "at": 58.6,
+   "weight": "serious",
+   "what": "The repaired beat still does not show the words. The lens leaves her door at 58.25 s and it is out of frame by 58.6 s, just as 'none' is said. Hold on the yellow door with no apron (and preferably a shut window) through 'means none', and do the apron removal where it has time."
   },
   {
    "id": "B3",
-   "at": 59.0,
-   "what": "Same beat: watched without sound, nothing shows 'no bread' or nosy people being fooled by another colour.",
-   "weight": "serious"
+   "at": 57.7,
+   "weight": "serious",
+   "what": "About 0.8 s of visible door for apron off, tie on, brush out and yellow sweep, then a whip of up to 292 deg/s past two windows seen 0.55 s each: unreadable. Also the jump to 'another evening' and back to 'that night' at 61.2 s happens with one camera and no travel to carry it, so it reads as one evening. Simplest: stay in one time, e.g. nosy neighbours puzzle over an apron-less door held long enough to read."
+  },
+  {
+   "id": "B12",
+   "at": 61.2,
+   "weight": "small",
+   "what": "Apron continuity: she takes it off the door in the 'another evening' cutaway and wears it 'to the end', yet 61-68 s is the earlier bread night when it is on the front door. At 39.6 s she also holds apron, two nails and hammer in two hands with no plan for which hand holds what."
   },
   {
    "id": "B10",
-   "at": 0.0,
-   "what": "No route test exists although the storyboard says route_check.mjs checked it (also for the lens never passing through walls or people). Speed, turns and heads in frame are untested; risky legs are 62.4-62.8 s and the four arcs at 6.3-8.4 s.",
-   "weight": "serious"
-  },
-  {
-   "id": "B9",
-   "at": 0.0,
-   "what": "No camera height plan, and the route as written keeps climbing and dipping within scenes.",
-   "weight": "serious"
-  },
-  {
-   "id": "B12",
-   "at": 37.4,
-   "what": "She sets the brush in a 'paint tin on her step' that is not in the table, after the hatter carried the crate off at 34.4 s; next dusk she takes the brush 'back from the crate', where it never was.",
-   "weight": "serious"
-  },
-  {
-   "id": "B12",
-   "at": 22.6,
-   "what": "She is on screen painting at about 21-22 s and simply 'gone' at her door by 24 s; no walk in, no door opening or closing is planned.",
-   "weight": "serious"
-  },
-  {
-   "id": "B12",
-   "at": 40.7,
-   "what": "Nails 'appear under the hammer's two blows': no row for where they are or which hand holds them (left holds the apron, right the hammer).",
-   "weight": "small"
-  },
-  {
-   "id": "B4",
-   "at": 55.0,
-   "what": "A 'mother and child' hurry to the alley. The only mother in the cast took her loaf at 51.6 s and would be seen coming again without it; the child is not in the cast and has no feeling.",
-   "weight": "small"
+   "at": 60.0,
+   "weight": "small",
+   "what": "Route test still lacks heads/subjects in frame and people in the lens path; it reports 14.6 m/s at 60.9 s and 292 deg/s at 60.0 s and nothing was changed for them."
   },
   {
    "id": "B8",
-   "at": 65.1,
-   "what": "The claimed gap for the growl does not exist. Open one (e.g. after 'guard dog' at 66.68) so the central gag sound can be heard.",
-   "weight": "small"
-  },
-  {
-   "id": "EN-T1",
-   "at": 16.5,
-   "what": "0.7 s dead pause at the cut-line join; also about 0.5-0.6 s at 53.7 and 62.2 s.",
-   "weight": "small"
-  },
-  {
-   "id": "EN-B3",
-   "at": 0.0,
-   "what": "Pace against Frozen fruit is asserted, not counted.",
-   "weight": "small"
+   "at": 63.4,
+   "weight": "small",
+   "what": "No gap for the growl; open about 0.4 s after 'growls' or after 'dog' and let it be heard."
   },
   {
    "id": "EN-B5",
-   "at": 11.5,
-   "what": "Thumbnail not decided, and neither named second clearly holds door plus hatter's face.",
-   "weight": "small"
+   "at": 11.6,
+   "weight": "small",
+   "what": "Her door is not in frame at 11.6 s; choose another second or compose the thumbnail frame separately and test it."
   },
   {
-   "id": "B7",
-   "at": 73.0,
-   "what": "Tear has no planned end.",
-   "weight": "small"
+   "at": 55.0,
+   "weight": "small",
+   "what": "The new boy has a bag and a feeling but no cast entry (hair, clothes, shoes)."
   },
   {
-   "id": "B5",
-   "at": 10.7,
-   "what": "Handlebar-mustache mocker neighbour again.",
-   "weight": "small"
-  },
-  {
-   "at": 6.3,
-   "what": "words.json times 'Red' at 6.30-6.35 (a 0.05 s word); the audio starts about 5.96, so the red stroke and its caption would be late and flash. Fix the timing before building.",
-   "weight": "small"
-  },
-  {
-   "at": 44.0,
-   "what": "Nothing early shows that she bakes (only chimney smoke), and the night section 43-70 s is over a third of the film: keep the window bright and the faces lit.",
-   "weight": "small"
+   "at": 62.8,
+   "weight": "small",
+   "what": "words.json still has 0.05 s words from the snap step ('who' 14.02, 'to' 44.56, 'Her' 46.76, 'He' 61.18, 'but' 62.76); a caption could flash. The 'Red', 'green' and 'roars' starts match the sound."
   }
  ],
- "summary": "The story and route read as one connected place, but one beat shows the opposite of its line (59 s), the route was never tested despite the storyboard saying so, there is no height plan, and the props table has holes. Sound was judged only by loudness numbers and speech recognition; I cannot hear."
+ "summary": "Most repairs are in: pauses, route file, height plan, props rows, boy, goatee, tear. The rule beat at 57.7-60.9 s still fails because the camera leaves the door before the line is said and the action cannot fit. Sound was judged only by loudness numbers and speech recognition; I cannot hear."
 }

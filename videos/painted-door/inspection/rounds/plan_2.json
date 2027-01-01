@@ -1,0 +1,152 @@
+{
+ "gate": "plan",
+ "round": 2,
+ "passed": false,
+ "time": "2027-01-01 19:36 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "ff25085df449f0ff6f19d22892515dd0d4daded096703fba21925d275bfc9315",
+ "sources": "8e3caf525394dfd830e0de215dcc1331d603e3ff72d2c779549d9623cfbd8c80",
+ "items": {
+  "T1": [
+   "pass",
+   "Ran tools/asr_words.py on a scratch copy: all 216 words found, last word 'hatter' 73.98-74.36; only differences are US/UK spelling. Note: 'Red' is timed 6.30-6.35, but the sound starts about 5.96."
+  ],
+  "T2": [
+   "pass",
+   "script.txt follows the take; 'colour'/'signalling' against heard 'color'/'signaling' is spelling only."
+  ],
+  "T3": [
+   "pass",
+   "take_original 86.38 s, vo 74.55 s; the difference is accounted for by listed pause cuts and two cut lines; no speed-up in tighten_cuts.json."
+  ],
+  "T4": [
+   "pass",
+   "Measured every cut region in take_original: all at least 34 dB under speech level, so no consonant is clipped. Note: about 14 silent cuts are under 0.1 s, against the wording, with nothing lost."
+  ],
+  "T5": [
+   "pass",
+   "Last line 70.46-74.36, 13 words in 3.9 s (3.3 a second against 2.9 overall), every word recognised."
+  ],
+  "B1": [
+   "pass",
+   "Route line has no cut, fade or flash and each leg is street, alley or over the roof. Speed of the 62.4-62.8 s leg (front street to back yard) is untested, see B10."
+  ],
+  "B2": [
+   "pass",
+   "0 s brush mid-sweep with a falling drop; 1-4 s the lens pulls down the street while she keeps painting and a neighbour gapes. Weak: she is small by seconds 2-3."
+  ],
+  "B3": [
+   "fail",
+   "57.66-60.9 s: apron off the door, tie it on, take the brush and sweep yellow must all happen while the door is in frame, about 57.7-58.5 s (projected from map.js camAt); each nosy window is then in frame only about 0.55 s (59.2-59.75, 60.15-60.65). Without sound the rule and the guessing cannot be read."
+  ],
+  "B4": [
+   "pass",
+   "Mother and child at the front replaced by a boy who sees the apron, grins and slips to the alley (beat 13). The beat 1 neighbour still only gapes: weak but a reaction."
+  ],
+  "B5": [
+   "pass",
+   "The handlebar mustache is now a salt-and-pepper goatee (cast list; goatee exists in kit/english/wear.js)."
+  ],
+  "B6": [
+   "pass",
+   "Street, shop, house and yard are listed with flower boxes, lamps, bunting, bench, handcart, cat, oven, water butt, washing line."
+  ],
+  "B7": [
+   "pass",
+   "The tear and wet eyes are gone from beats 16-17; the other effects each have an end."
+  ],
+  "B8": [
+   "fail",
+   "Sound plan puts the growl on 'growls' 63.44-64.14 at 6 dB under the voice; no gap was opened near it, so the central gag sound is still talked over."
+  ],
+  "B9": [
+   "pass",
+   "Height table added; checked against the KEYS heights in map.js: two climbs (54.65 and 69.15 s) and otherwise about 0.65-2.2 m."
+  ],
+  "B10": [
+   "fail",
+   "route_check.mjs runs and reproduces the stated numbers (3.13 m/s, 27 deg/s, never inside a wall box). It does not test heads in frame or people, and projecting the route myself shows the door out of frame at 11.6 and 58.6 s."
+  ],
+  "B12": [
+   "fail",
+   "Brush, nails and walking indoors now have rows and beats; but the apron is 'on her to the end' after 57.7 s, so in the yard at 61-68 s, the same night it hangs on the front door, she wears it."
+  ],
+  "B11": [
+   "fail",
+   "58.6-59.0 s 'none' and onward: the yellow door with no apron, which is the picture of the words, has left the frame by 58.6 s."
+  ],
+  "EN-T1": [
+   "pass",
+   "Measured vo.wav: no pause over 0.31 s at -35 dB (was 0.73 s at 16.5 s); asr on a scratch copy finds all 216 words, last word ends 72.76 s."
+  ],
+  "EN-B1": [
+   "pass",
+   "Cobbles with grass and small flowers in the verges, geraniums, sunflowers, water butt, light changing from dusk to night to golden dusk."
+  ],
+  "EN-B4": [
+   "pass",
+   "Season paragraph names high summer, ground and main colours, and the light for each time range 1-9 through 70-end."
+  ],
+  "EN-B5": [
+   "fail",
+   "Thumbnail second 11.6: projecting her door from the camera there puts it about 3.3 half-frame-widths off the left edge, so 'her door behind him in two wet colours' is not in the picture."
+  ],
+  "EN-B2": [
+   "pass",
+   "No mascot or branding character in the cast or thumbnail."
+  ],
+  "EN-B3": [
+   "pass",
+   "Totals are now counted beside Frozen fruit: 3.13 against 3.29 m/s, 35 against 37 moves a minute, and every beat has a move."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B11",
+   "at": 58.6,
+   "weight": "serious",
+   "what": "The repaired beat still does not show the words. The lens leaves her door at 58.25 s and it is out of frame by 58.6 s, just as 'none' is said. Hold on the yellow door with no apron (and preferably a shut window) through 'means none', and do the apron removal where it has time."
+  },
+  {
+   "id": "B3",
+   "at": 57.7,
+   "weight": "serious",
+   "what": "About 0.8 s of visible door for apron off, tie on, brush out and yellow sweep, then a whip of up to 292 deg/s past two windows seen 0.55 s each: unreadable. Also the jump to 'another evening' and back to 'that night' at 61.2 s happens with one camera and no travel to carry it, so it reads as one evening. Simplest: stay in one time, e.g. nosy neighbours puzzle over an apron-less door held long enough to read."
+  },
+  {
+   "id": "B12",
+   "at": 61.2,
+   "weight": "small",
+   "what": "Apron continuity: she takes it off the door in the 'another evening' cutaway and wears it 'to the end', yet 61-68 s is the earlier bread night when it is on the front door. At 39.6 s she also holds apron, two nails and hammer in two hands with no plan for which hand holds what."
+  },
+  {
+   "id": "B10",
+   "at": 60.0,
+   "weight": "small",
+   "what": "Route test still lacks heads/subjects in frame and people in the lens path; it reports 14.6 m/s at 60.9 s and 292 deg/s at 60.0 s and nothing was changed for them."
+  },
+  {
+   "id": "B8",
+   "at": 63.4,
+   "weight": "small",
+   "what": "No gap for the growl; open about 0.4 s after 'growls' or after 'dog' and let it be heard."
+  },
+  {
+   "id": "EN-B5",
+   "at": 11.6,
+   "weight": "small",
+   "what": "Her door is not in frame at 11.6 s; choose another second or compose the thumbnail frame separately and test it."
+  },
+  {
+   "at": 55.0,
+   "weight": "small",
+   "what": "The new boy has a bag and a feeling but no cast entry (hair, clothes, shoes)."
+  },
+  {
+   "at": 62.8,
+   "weight": "small",
+   "what": "words.json still has 0.05 s words from the snap step ('who' 14.02, 'to' 44.56, 'Her' 46.76, 'He' 61.18, 'but' 62.76); a caption could flash. The 'Red', 'green' and 'roars' starts match the sound."
+  }
+ ],
+ "summary": "Most repairs are in: pauses, route file, height plan, props rows, boy, goatee, tear. The rule beat at 57.7-60.9 s still fails because the camera leaves the door before the line is said and the action cannot fit. Sound was judged only by loudness numbers and speech recognition; I cannot hear."
+}
