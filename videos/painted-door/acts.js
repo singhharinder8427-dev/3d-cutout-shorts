@@ -29,8 +29,8 @@ Object.assign(P, {
   belly: { L: [SH_L, [CX - 138, T0 + 190], [CX + 26, T0 + 165]], R: mir([SH_L, [CX - 138, T0 + 200], [CX + 30, T0 + 215]]) },
   boxL: { L: [SH_L, [CX - 190, T0 + 150], [CX - 270, T0 + 190]], R: DOWN_R },
   apron: { L: [SH_L, [CX - 40, T0 + 130], [CX + 110, T0 + 20]], R: [SH_R, [CX + 220, T0 + 70], [CX + 330, T0 - 10]] },
-  hamA: { L: [SH_L, [CX - 190, T0 + 10], [CX - 40, CY - 20]], R: [SH_R, [CX + 240, T0 + 50], [CX + 320, T0 - 10]] },
-  hamB: { L: [SH_L, [CX - 30, T0 + 110], [CX + 210, T0 - 5]], R: [SH_R, [CX + 240, T0 + 50], [CX + 320, T0 - 10]] },
+  hamA: { L: [SH_L, [CX - 190, T0 + 80], [CX - 30, T0 + 40]], R: [SH_R, [CX + 240, T0 + 50], [CX + 320, T0 - 10]] },
+  hamB: { L: [SH_L, [CX - 30, T0 + 150], [CX + 215, T0 + 60]], R: [SH_R, [CX + 240, T0 + 50], [CX + 320, T0 - 10]] },
   reach: { L: [SH_L, [CX - 150, T0 + 80], [CX - 200, T0 + 40]], R: mir([SH_L, [CX - 150, T0 + 80], [CX - 200, T0 + 40]]) },
   scratch: { L: DOWN_L, R: [SH_R, [CX + 230, T0 - 10], [CX + 120, CY - 110]] },
   shrug: { L: [SH_L, [CX - 170, T0 + 150], [CX - 240, T0 + 90]], R: mir([SH_L, [CX - 170, T0 + 150], [CX - 240, T0 + 90]]), open: 'both' },
@@ -92,18 +92,18 @@ export function people(w, api) {
   const handWorld = (c, side) => { const [px, py] = handOf(c.pose, side), [x, y] = local(px, py, c.seat); c.group.updateMatrixWorld(true); return c.pivot.localToWorld(V(x, y, 0.07)); };
 
   // ============================================================ her
-  const her = cards.her, PS = [-0.52, -1.52], BOXSPOT = [-1.95, -1.56], LS = [-2.08, -1.5], WIN = [-1.2, -5.93], DOORIN = [-1.15, -2.75];
+  const her = cards.her, PS = [-0.52, -1.52], BOXSPOT = [-1.86, -1.56], LS = [-2.08, -1.5], WIN = [-1.2, -5.62], DOORIN = [-1.15, -2.75];
   const H = { in1: path(21.85, [PS, [-1.15, -1.7], DOORIN], 0.2), out1: path(31.15, [DOORIN, [-1.15, -1.75], PS], 0.2), box: path(37.45, [PS, BOXSPOT], 0.17), in2: path(41.62, [BOXSPOT, [-1.15, -1.8], DOORIN], 0.17), out3: path(56.45, [DOORIN, [-1.15, -1.8], BOXSPOT], 0.17), aside: path(57.38, [BOXSPOT, LS], 0.12), in3: path(60.82, [LS, [-1.2, -1.75], DOORIN], 0.17), out4: path(69.2, [DOORIN, [-1.15, -1.75], PS], 0.2) };
   // the four loaves: [lifted at, handed over at, who takes it, drawing point of their hands]
   const PASS = [[49.55, 50.15, 'girl', [CX, T0 + 190]], [50.55, 51.15, 'mother', [CX, T0 + 135]], [51.5, 52.1, 'old', [CX, T0 + 135]], [W(195) - 0.1, W(198) + 0.3, 'hatter', [CX, T0 + 190]]];
-  const SILL = [-1.2, 1.12, -6.02];
+  const SILL = [-1.2, 1.05, -6.08];
   /** Where loaf i is: up from under the sill in her hands, then across to the other pair of hands. */
   function passAt(i, T) { const [t0, t1, who, pt] = PASS[i], c = cards[who], [lx, ly] = local(pt[0], pt[1]), to = [c.group.position.x + lx * c.scale, c.group.position.y + ly * c.scale, c.group.position.z + 0.12];
-    const up = sm(t0, t0 + 0.24, T), over = sm(t1 - 0.34, t1, T), from = [SILL[0] + (to[0] > SILL[0] ? 0.16 : -0.16), SILL[1] - 0.55 * (1 - up), SILL[2]];
+    const up = sm(t0, t0 + 0.18, T), over = sm(t1 - 0.34, t1, T), from = [SILL[0] + (to[0] > SILL[0] ? 0.2 : -0.2), SILL[1] - 0.55 * (1 - up), lerp(-5.66, SILL[2], sm(t0 + 0.16, t0 + 0.34, T))];      // behind the wall until it is over the sill
     return [lerp(from[0], to[0], over), lerp(from[1], to[1], over) + 0.08 * Math.sin(Math.PI * over), lerp(from[2], to[2], over)]; }
   function passPose(T) { const i = PASS.findIndex(([t0, t1]) => T >= t0 && T < t1 + 0.1); if (i < 0) return null; const p = passAt(i, T); return reachPose(CX + (p[0] - WIN[0]) / PX_M, CARD_H - p[1] / PX_M, i === 3); }
   /** The apron's way: from her front to the door. */
-  const apronAt = (T) => { const u = sm(APRON_OFF, 39.45, T); return { x: lerp(BOXSPOT[0], -1.15, u), y: lerp(0.78, 1.22, u), z: lerp(BOXSPOT[1] + 0.12, -1.9, u), r: 0.2 * Math.sin(Math.PI * u) }; };
+  const apronAt = (T) => { const u = sm(APRON_OFF, 39.45, T); return { x: lerp(BOXSPOT[0], -1.15, u), y: lerp(0.66, 1.0, u), z: lerp(BOXSPOT[1] + 0.12, -1.9, u), r: 0.2 * Math.sin(Math.PI * u) }; };
   const coat = (T) => COATS.find((k) => T >= k[0] && T < k[1] + 0.12);
   const strokeAt = (T, side) => { const k = coat(T); if (!k) return null; return `paint${side}${Math.min(4, Math.floor(clamp01((T - k[0]) / (k[1] - k[0])) * 5))}`; };
   const rest = (T) => `paintL${[2, 3, 2, 1][Math.floor(T / 0.42) % 4]}`;
@@ -122,8 +122,9 @@ export function people(w, api) {
     if (T < H.box.t1) return walk(H.box, { pose: 'paintL4', expr: 'worried', brush: 'L' });
     if (T < APRON_OFF) return stand(BOXSPOT, 'boxL', 'smug', { brush: T < 38.12 ? 'L' : 'box', turn: -0.3 });
     if (T < 39.7) { const q = apronAt(T), x = q.x - BOXSPOT[0]; return stand(BOXSPOT, reachPose(CX + x / PX_M, CARD_H - (q.y + 0.12) / PX_M, true), 'angry', {}); }
-    if (T < NAIL1 - 0.16) return stand(BOXSPOT, 'hamA', 'angry', { hammer: 'L', turn: 0.4 });
-    if (T < 41.0) { const hit = (T > NAIL1 - 0.06 && T < NAIL1 + 0.12) || (T > NAIL2 - 0.06 && T < NAIL2 + 0.14); return stand(BOXSPOT, hit ? 'hamB' : 'hamA', 'angry', { hammer: 'L', turn: 0.4 }); }
+    // the hammer: out of the box in her left hand, across to the right, two blows on the two nails
+    if (T < 39.82) return stand(BOXSPOT, T < 39.7 ? 'boxL' : 'chest', 'angry', { hammer: T < 39.7 ? 'L' : 'C', turn: 0.4 });
+    if (T < 41.05) { const first = T < (NAIL1 + NAIL2) / 2, t = first ? NAIL1 : NAIL2, hit = T > t - 0.06 && T < t + 0.13, nx = -1.15 + (first ? -0.11 : 0.11) - BOXSPOT[0], hx = nx - 0.17 - (hit ? 0 : 0.14), hy = 1.5 + (hit ? 0 : 0.16); return stand(BOXSPOT, reachPose(CX + hx / PX_M, CARD_H - hy / PX_M), 'angry', { hammer: 'R', turn: 0.5 }); }
     if (T < 41.62) return stand(BOXSPOT, 'down', T < W(118) ? 'happy' : 'smug', { turn: 0.1 });
     if (T < 42.6) return walk(H.in2, { pose: 'down', expr: 'back', vis: T < 42.5 });
     if (T < 46) return { x: 0, z: 0, vis: false };
@@ -175,7 +176,7 @@ export function people(w, api) {
 
   // ============================================================ the others
   const girlWalk = path(27.5, [[1.7, 0.6], [0.5, -0.5], [-1.6, -0.75], [-3.6, -1.6], [-4.1, -2.9], [-4.1, -4.4]], 0.2, 0.5);
-  const gSide = path(50.65, [[-0.75, -6.25], [0.75, -7.75]], 0.18, 0.4), mSide = path(51.65, [[-1.85, -6.24], [-2.2, -8.0]], 0.18, 0.4), oIn = path(50.95, [[0.35, -7.5], [-0.4, -6.25]], 0.2, 0.4), oSide = path(52.6, [[-0.4, -6.25], [0.15, -7.4]], 0.2, 0.4);
+  const gSide = path(50.65, [[-0.75, -6.25], [0.75, -7.75]], 0.18, 0.4), mSide = path(51.65, [[-2.2, -6.24], [-2.6, -8.0]], 0.18, 0.4), oIn = path(50.95, [[0.35, -7.5], [-0.4, -6.25]], 0.2, 0.4), oSide = path(52.6, [[-0.4, -6.25], [0.15, -7.4]], 0.2, 0.4);
   const boyWalk = path(53.9, [[-0.3, 3.4], [-1.6, 0.2], [-2.7, -0.9], [-4.1, -2.4], [-4.1, -4.4]], 0.22, 0.42);
   const nA = path(58.1, [[2.6, 1.4], [0.0, -0.66]], 0.24, 0.52), nB = path(58.4, [[3.1, 2.0], [0.55, -0.12]], 0.24, 0.52);
   const walkS = (p, T, o) => { const q = p.at(T); return { x: q.x, z: q.z, gait: q.moving ? q.gait : undefined, turn: q.moving ? q.turn : 0, ...o }; };
@@ -189,7 +190,7 @@ export function people(w, api) {
   }
   function motherAt(T) {
     if (T < 46 || T > 55) return { vis: false };
-    if (T < 51.65) return { x: -1.85, z: -6.24, y: 0, pose: T < 50.6 ? 'heart' : T < 51.15 ? 'reach' : 'chest', expr: T < 50.6 ? 'worried' : T < 51.15 ? 'surprised' : 'cry', marks: T > 51.15 ? { tears: 1 } : {}, loaf: T > 51.15, turn: 0.3 };
+    if (T < 51.65) return { x: -2.2, z: -6.24, y: 0, pose: T < 50.6 ? 'heart' : T < 51.15 ? 'reach' : 'chest', expr: T < 50.6 ? 'worried' : T < 51.15 ? 'surprised' : 'cry', marks: T > 51.15 ? { tears: 1 } : {}, loaf: T > 51.15, turn: 0.3 };
     return walkS(mSide, T, { pose: 'chest', expr: 'happy', loaf: true, y: 0 });
   }
   function oldAt(T) {
@@ -217,15 +218,15 @@ export function people(w, api) {
     const pc = (COATS.findLast((k) => T >= k[0]) || COATS[0])[2]; T_.brush.userData.paint.color.set(pc);
     if (a.brush === 'box') drop(T_.brush, -2.25, 1.0, -1.72, -1.2); else if (a.brush && a.vis !== false) { const side = a.brush, k = side === 'L' ? 1 : -1; hold(T_.brush, her, side, { rot: k * 1.05, dy: 0.01 }); } else if (T >= 38.12 && T < 57.6) drop(T_.brush, -2.25, 1.0, -1.72, -1.2); else T_.brush.visible = false;
     // --- the apron: on her, in her hands, on the door, in her hands, on her
-    const door = api.door.parent, onDoor = () => { if (T_.apron.parent !== door) door.add(T_.apron); T_.apron.position.set(0.5, 1.12, 0.055); T_.apron.rotation.set(0, 0, 0.025 * Math.sin((T - NAIL2) * 11) * Math.exp(-Math.max(0, T - NAIL2) * 2.2)); T_.apron.scale.setScalar(1); T_.apron.visible = true; };
+    const door = api.door.parent, onDoor = () => { if (T_.apron.parent !== door) door.add(T_.apron); T_.apron.position.set(0.5, 0.9, 0.055); T_.apron.rotation.set(0, 0, 0.025 * Math.sin((T - NAIL2) * 11) * Math.exp(-Math.max(0, T - NAIL2) * 2.2)); T_.apron.scale.setScalar(1); T_.apron.visible = true; };
     if (T < APRON_OFF || T >= APRON_ON) { T_.apron.visible = false; for (const n of T_.nails) n.visible = false; }
     else {
       if (T < 39.5) { const q = apronAt(T); drop(T_.apron, q.x, q.y, q.z, q.r); for (const side of ['L', 'R']) { const f = side === 'R' ? her.fistR : her.fistL, h = handWorld(her, side); f.visible = true; f.position.set(h.x - her.group.position.x, h.y, q.z + 0.06 - her.group.position.z); } }
       else if (T < APRON_UP) onDoor();
-      else { const u = sm(APRON_UP, APRON_ON, T), to = V(her.group.position.x, 0.78, her.group.position.z + 0.12); drop(T_.apron, lerp(-1.15, to.x, u), lerp(1.22, to.y, u), lerp(-1.9, to.z, u), -0.2 * Math.sin(Math.PI * u)); }
+      else { const u = sm(APRON_UP, APRON_ON, T), to = V(her.group.position.x, 0.6, her.group.position.z + 0.12); drop(T_.apron, lerp(-1.15, to.x, u), lerp(1.0, to.y, u), lerp(-1.9, to.z, u), -0.2 * Math.sin(Math.PI * u)); }
       T_.nails.forEach((n, i) => { const t = i ? NAIL2 : NAIL1, sx = i ? 0.11 : -0.11; if (n.parent !== T_.apron) T_.apron.add(n); n.position.set(sx, 0.52, T < t ? 0.07 : 0.015); n.visible = true; n.scale.setScalar(1); });
     }
-    if (a.hammer) hold(T_.hammer, her, 'L', { rot: -1.25, dy: 0.0, z: 0.1 }); else drop(T_.hammer, -2.38, 1.04, -1.74, 1.5);
+    if (a.hammer === 'C') hold(T_.hammer, her, 'R', { at: [CX, T0 + 140], rot: -1.25, z: 0.1 }); else if (a.hammer) { const k = a.hammer === 'R' ? 1 : -1; hold(T_.hammer, her, a.hammer, { rot: -k * 1.25, z: 0.1 }); } else drop(T_.hammer, -2.38, 1.04, -1.74, 1.5);
     // --- the broom and the crate
     if (b.broom === 'R' && b.vis !== false) hold(T_.broom, him, 'R', { dy: -0.16, rot: 0.06 }); else if (b.broom === 'lap' && b.vis !== false) hold(T_.broom, him, 'R', { at: [CX, T0 + 262], rot: 1.45, z: 0.1 }); else drop(T_.broom, 1.5, 0.82, -1.9, -0.09);
     if (b.broom === 'lap') { for (const side of ['L', 'R']) { const f = side === 'R' ? him.fistR : him.fistL, [px, py] = handOf(him.pose, side), [x, y] = local(px, py, true); f.visible = true; f.position.set(x, y, 0.15); } }
