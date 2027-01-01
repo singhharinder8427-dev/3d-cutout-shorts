@@ -4,3 +4,7 @@
   `script-check` FAILs only for the missing "You see" lines, and that FAIL is expected. The reason is held back until line 15.
 - Shape: odd act (line 1), wrong guess (a secret code, lines 7-11), sudden turn (the sacking, line 12), reason (lines 15-18),
   final sting that answers line 1 (lines 19-21).
+- Voice (1 Jan 2027, via the parent chat): the user's take, 84.1 s as recorded, pauses trimmed to 72.0 s, no speed-up, no line cut.
+- The take says "Gotcha!" where the script said "Caught you!": the take wins.
+- Script gate: three rounds used; one extra inspection by a fresh inspector, given by the parent chat as the go-ahead it took from the user
+  (the user sent the takes and asked for the Shorts to be started by the rules; they did not answer the question in words).
