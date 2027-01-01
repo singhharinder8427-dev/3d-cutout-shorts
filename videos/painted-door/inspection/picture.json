@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 1,
+ "round": 2,
  "passed": false,
- "time": "2027-01-01 21:41 UTC",
+ "time": "2027-01-01 22:22 UTC",
  "subject": "scene.js",
- "subject_sha": "ca8888ff17c3300142bc683488aa3bba13b401a50cda260a8eeb3a69bda158c4",
- "sources": "a8a5005ef5c1b0ed7bae6e5ebcb5b2dd43df2bfea9fd0784061db66664879b1b",
+ "subject_sha": "3c82ea8b78b937fb0eef2c52487d7ecb48dcc401dd0a81d3710c714e0a3c4f6b",
+ "sources": "672a072344563eb27eae7d66fb83aeab613f9dbb95f7bc210198c4642bbbd9c2",
  "items": {
   "P1": [
    "pass",
@@ -21,7 +21,7 @@
   ],
   "P4": [
    "fail",
-   "One-frame pops: paint crate jumps from cobbles into his arms 33.93 to 33.97 s; broom jumps from upright to across his knees 25.03 to 25.07 s; apron leaves/joins her body 38.37 and 57.57 s, brush appears in her hand at 57.57."
+   "Crate now lifted by hand 33.8-34.3 s; apron goes door-hands-tied 57.2-57.85 s; broom slides into lap 25.1-25.4 s. Left: he still drops from upright to seated in one frame 25.03 to 25.07 s, and the held apron turns into the worn one 57.80-57.85 s (small)."
   ],
   "P5": [
    "pass",
@@ -29,7 +29,7 @@
   ],
   "P6": [
    "fail",
-   "Walk legs bow into loops and cross when facing the lens: 16.41, 23.65-23.95, 34.45-34.60, 37.55-37.70 s."
+   "Walk legs still bow into loops or cross: 23.8, 34.5, 37.6, 52.0, 62.3-62.7 s (small, as before)."
   ],
   "P7": [
    "pass",
@@ -37,19 +37,19 @@
   ],
   "P8": [
    "fail",
-   "The cat at 43-46 and 61.6-62.1 s is an orange lump with ears and a tube tail, reads as a loaf on a barrel."
+   "The grey thing on the barrel at 44.8-45.2 s reads as a kettle, not a cat (small)."
   ],
   "P9": [
    "pass",
    "Black line arms and round hands at 17.2, 39.9, 58.5, 64.2 s; a lone black hand dot shows at the sill at 50.0 s."
   ],
   "P10": [
-   "fail",
-   "Loaf crosses the sill alone while her hand stretches the other way (50.8-51.1, 51.8 s); big loaf floats before her mouth with no hand on it (67.0-67.6 s); apron slides off the door onto her while her hands are at her hips (57.25-57.5 s)."
+   "pass",
+   "Loaves sit in her hand or the taker's at 50.1-51.6 s; big loaf rises in both hands 66.97-67.1 s and is in his arms by 68.1 s; apron is held from door to waist 57.4-57.8 s."
   ],
   "P11": [
    "fail",
-   "Hatter on the bench at 26.0-27.4 s: the plank covers his thighs, shins straight below, knees never read as bent; looks like standing behind a small table."
+   "26.4 s: backrest and plank read better, but the plank still cuts him at the waist with straight shins below; it reads like standing behind a small table (small)."
   ],
   "P12": [
    "pass",
@@ -57,15 +57,15 @@
   ],
   "P13": [
    "fail",
-   "Snoring man has wide-open staring eyes (26.0-27.0 s). Faces cut by frame or window: hatter 15.1-15.5 s, her 59.7-60.4 s, her 65.2-65.8 s."
+   "Snorer's eyes are shut 25.1-28.8 s and the belt shot 65.4-66.1 s shows both. Left: hatter half off the left edge 15.1-15.3 s; the girl covers the sleeping hatter's whole face at 28.2 s (small)."
   ],
   "P14": [
    "pass",
    "Soft shadows from the feet, same side, at 0.5, 12.4, 33.6, 58.5 s."
   ],
   "P15": [
-   "fail",
-   "No drips visible on the green door on the word dries (9.6-10.3 s). Drop at 0.0-0.6 s and hat dust at 15.4 s complete."
+   "pass",
+   "Drip lines on the green door 9.7-10.1 s, clear at full size at 10.0 s."
   ],
   "P16": [
    "pass",
@@ -89,7 +89,7 @@
   ],
   "P21": [
    "fail",
-   "61.0-62.1 s: alley and blank wall with the hatter hidden while 'he turns to sneak away' is spoken; 65.2-65.8 s mostly bare wall."
+   "61.2-61.9 s: only sunflowers, wall, sky and cobbles, no person on screen, while 'to sneak' is spoken. Worse than before."
   ],
   "P22": [
    "pass",
@@ -101,7 +101,7 @@
   ],
   "P24": [
    "fail",
-   "Girl is not barefoot (white laced boots, 27.8-31 and 50 s); no visible belt tightening (16.5-18.7 s); he never visibly turns to sneak (61-62 s); returned paint is never set down in view (70.5 s); no wink."
+   "Crate lift, belt end pulled 17.2-18.0 s and drips are there. The sneak-away is still not in the picture (61.2-61.9 s empty yard); the girl's 'bare feet' read as white shoes (29.0 s)."
   ],
   "P26": [
    "pass",
@@ -124,8 +124,8 @@
    "pace.py PASS: 3.2 m/s, 23.8 deg/s, 31.5 moves a minute, no slow stretch."
   ],
   "EN-P5": [
-   "fail",
-   "cool.py on 30 evenly spaced frames: +6.7, TOO ORANGE (limit +6). By eye summer, cobbles keep their colour, but walls at 5-22 and 31-38 s carry a cream-orange veil."
+   "pass",
+   "cool.py on 30 even frames: +5.5, inside the limit; cobbles and brick keep their colour, summer by eye."
   ],
   "EN-P3": [
    "pass",
@@ -134,132 +134,53 @@
  },
  "faults": [
   {
-   "id": "P10",
-   "at": 50.8,
-   "what": "Bread hand-overs: the loaf travels across the sill on its own while her hand points the other way (50.8-51.1 to the mother, about 51.8 to the old man; the girl's is hidden behind her head and pops into the basket). This is the heart of the story.",
+   "id": "P24",
+   "at": 61.2,
+   "what": "'He turns to sneak away': the hatter is not on screen from about 61.0 to 61.9 s. We see her from behind at 61.0, then an empty yard with sunflowers 61.2-61.9 s; he appears at 62.0 facing the lens, then flips to his back. No turn, no sneak.",
    "weight": "serious"
   },
   {
-   "id": "P10",
-   "at": 67.1,
-   "what": "Biggest loaf floats in front of her face with no hand on it and drifts into his arms (67.0-67.7 s); the payoff is not a hand-over.",
+   "id": "P21",
+   "at": 61.6,
+   "what": "About 0.7 s of empty yard and sky with nobody in it at the twist.",
    "weight": "serious"
   },
   {
    "id": "P24",
-   "at": 28.0,
-   "what": "'Barefoot girl' wears white laced boots (27.8-31 s, again 47-52 s).",
-   "weight": "serious"
+   "at": 29.0,
+   "what": "'Barefoot girl': her feet are white with laces-like stripes and read as little white shoes.",
+   "weight": "small"
   },
   {
    "id": "P13",
-   "at": 26.0,
-   "what": "'He's snoring': eyes wide open, staring, with a round mouth (25.9-27.0 s); at other moments half-lidded, never closed.",
-   "weight": "serious"
-  },
-  {
-   "id": "P4",
-   "at": 33.97,
-   "what": "Paint crate teleports from the ground into his arms in one frame; he never bends or grips it. This is the plot turn.",
-   "weight": "serious"
-  },
-  {
-   "id": "P10",
-   "at": 57.3,
-   "what": "Apron floats in the doorway, slides off the door onto her by itself while her hands are at her hips, then at 57.57 is suddenly worn and a brush is in her hand.",
-   "weight": "serious"
-  },
-  {
-   "id": "P24",
-   "at": 61.2,
-   "what": "'He turns to sneak away': he is off screen or behind the wall until about 62.0 and then just stands facing the lens with arms out; no turn, no sneak.",
-   "weight": "serious"
+   "at": 28.2,
+   "what": "The girl walks right over the sleeping hatter's face; also hatter half off the left edge at 15.1-15.3 s.",
+   "weight": "small"
   },
   {
    "id": "P4",
    "at": 25.07,
-   "what": "Broom and his seat change in one frame in the middle of the 'by ten' shot (upright broom to broom across knees).",
+   "what": "He jumps from upright to seated in one frame; apron changes drawing in one frame at 57.85 s.",
    "weight": "small"
   },
   {
    "id": "P6",
    "at": 23.8,
-   "what": "Walking legs loop and cross (also 16.4, 34.5, 37.6 s). At 37.6 it happens in the close frightened shot.",
-   "weight": "small"
-  },
-  {
-   "id": "P13",
-   "at": 65.4,
-   "what": "'She looks at his belt': she is half cut by the window frame or overlapping him, his belt is off screen (65.2-65.8 s).",
-   "weight": "serious"
-  },
-  {
-   "id": "P13",
-   "at": 15.3,
-   "what": "Hatter half off the left edge while 'hasn't sold one hat' (15.1-15.5 s); she is half cut at 59.7-60.4 s.",
-   "weight": "small"
-  },
-  {
-   "id": "P24",
-   "at": 17.2,
-   "what": "'Tightens his belt a notch': only hands on hips; no belt pull is visible, so the later belt payoff has no set-up.",
-   "weight": "small"
-  },
-  {
-   "id": "P15",
-   "at": 9.9,
-   "what": "No drips on 'dries'.",
+   "what": "Legs loop and cross when walking (also 34.5, 37.6, 52.0, 62.4 s).",
    "weight": "small"
   },
   {
    "id": "P11",
    "at": 26.4,
-   "what": "Bench sitting does not read as sitting.",
+   "what": "Bench sitting still reads weakly.",
    "weight": "small"
   },
   {
    "id": "P8",
-   "at": 61.7,
-   "what": "Cat looks like a loaf with ears; large in the foreground.",
-   "weight": "small"
-  },
-  {
-   "id": "P21",
-   "at": 61.6,
-   "what": "Blank wall and empty alley for about a second.",
-   "weight": "small"
-  },
-  {
-   "id": "EN-P5",
-   "at": 8.0,
-   "what": "Balance +6.7 over 30 even frames, slightly over the orange limit.",
-   "weight": "small"
-  },
-  {
-   "at": 43.0,
-   "what": "'The hatter creeps round': at 42.5-43.4 s only the empty house front is on screen while he is named.",
-   "weight": "small"
-  },
-  {
-   "at": 45.0,
-   "what": "From behind, his head reads as a grey lampshade under a hat.",
-   "weight": "small"
-  },
-  {
-   "at": 15.4,
-   "what": "Dust off the hats looks like a string of pale beads.",
-   "weight": "small"
-  },
-  {
-   "at": 69.4,
-   "what": "He is in the back yard with his loaf, and about a second later at the front with the crate.",
-   "weight": "small"
-  },
-  {
-   "at": 35.0,
-   "what": "Her alarm as he takes the paint happens half off the left edge (33.8-35.0 s); she never reaches after him.",
+   "at": 44.8,
+   "what": "Cat on the barrel reads as a kettle.",
    "weight": "small"
   }
  ],
- "summary": "Camera and pace pass, but the key actions are not performed: loaves, crate and apron move by themselves or pop, the barefoot girl wears boots, the snorer's eyes are open and the sneak-away is off screen. Sound was not judged at this picture gate (I cannot hear)."
+ "summary": "Most of round 1 is repaired: loaves, crate and apron are handled by hands, the snorer's eyes are shut and the colour passes (+5.5). One serious fault remains: at 61-62 s the sneak-away is still not shown and the yard is empty for most of a second; the rest is small. Sound was not judged (I cannot hear)."
 }

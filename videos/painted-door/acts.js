@@ -153,7 +153,7 @@ export function people(w, api) {
 
   // ============================================================ the hatter
   const him = cards.hatter, BENCH = [0.36, -1.66], SHOP = [2.28, -2.45], FRONT = [2.2, -1.45], CRATE0 = [0.28, -1.18], TAKE = [0.66, -1.16];
-  const J = { out: path(10.3, [SHOP, FRONT], 0.14), win: path(13.1, [FRONT, [2.9, -1.4]], 0.22), ret: path(16.15, [[2.9, -1.4], FRONT], 0.18), broom: path(21.9, [FRONT, [1.55, -1.5]], 0.2), bench: path(23.55, [[1.55, -1.5], [0.55, -1.4]], 0.2), crate: path(32.6, [[1.9, -1.25], TAKE], 0.22), away: path(34.35, [TAKE, [1.6, -1.2], [2.28, -1.7], SHOP], 0.17), alley: path(42.5, [[-4.1, -0.1], [-4.1, -5.4], [-3.7, -6.6], [-3.0, -6.85]], 0.2, 0.48), sneak: path(62.25, [[-2.15, -6.75], [-2.75, -6.9]], 0.26, 0.3), up: path(66.4, [[-2.75, -6.9], [-2.1, -6.27]], 0.22, 0.34), home: path(68.75, [[-2.1, -6.27], [-3.9, -6.5], [-4.1, -4.6]], 0.17, 0.55), back: path(69.8, [SHOP, [2.1, -1.5], TAKE], 0.15), stand: path(70.75, [TAKE, [0.75, -1.38]], 0.16) };
+  const J = { out: path(10.3, [SHOP, FRONT], 0.14), win: path(13.1, [FRONT, [2.9, -1.4]], 0.22), ret: path(16.15, [[2.9, -1.4], FRONT], 0.18), broom: path(21.9, [FRONT, [1.55, -1.5]], 0.2), bench: path(23.55, [[1.55, -1.5], [0.55, -1.4]], 0.2), crate: path(32.6, [[1.9, -1.25], TAKE], 0.22), away: path(34.35, [TAKE, [1.6, -1.2], [2.28, -1.7], SHOP], 0.17), alley: path(42.5, [[-4.1, -0.1], [-4.1, -5.4], [-3.7, -6.6], [-3.0, -6.85]], 0.2, 0.48), sneak: path(W(177) + 0.5, [[-2.15, -6.75], [-2.75, -6.9]], 0.32, 0.22), up: path(66.4, [[-2.75, -6.9], [-2.1, -6.27]], 0.22, 0.34), home: path(68.75, [[-2.1, -6.27], [-3.9, -6.5], [-4.1, -4.6]], 0.17, 0.55), back: path(69.8, [SHOP, [2.1, -1.5], TAKE], 0.15), stand: path(70.75, [TAKE, [0.75, -1.38]], 0.16) };
   function himAt(T) {
     const walk = (p, o) => { const q = p.at(T); return { x: q.x, z: q.z, gait: q.moving ? q.gait : undefined, turn: q.moving ? q.turn : -0.3, ...o }; };
     const stand = (spot, pose, expr, o) => ({ x: spot[0], z: spot[1], pose, expr, ...o });
@@ -168,7 +168,7 @@ export function people(w, api) {
     if (T < 21.9) return stand(FRONT, 'pointL', 'smug', { turn: -0.6 });
     if (T < 23.4) return walk(J.broom, { pose: T > W(63) - 0.1 ? 'broom' : 'down', expr: 'angry', broom: T > W(63) - 0.05 ? 'R' : 'door' });
     if (T < 24.75) return walk(J.bench, { pose: 'broom', expr: T < W(66) ? 'angry' : 'smug', broom: 'R' });
-    if (T < 31.0) { const u = sm(24.75, 25.3, T), breathe = Math.sin(T * 2.2); if (T < 25.05) { const k = sm(24.75, 25.05, T); return stand([lerp(0.55, BENCH[0], k), lerp(-1.4, BENCH[1], k)], 'broom', 'sleepy', { broom: 'R' }); } return { x: BENCH[0], z: BENCH[1], y: 0, pose: 'lap', expr: 'pd_snore', marks: { legs: 'seat' }, lean: u * (0.17 + 0.03 * breathe), broom: 'lap', turn: -0.15 }; }
+    if (T < 31.0) { const u = sm(24.75, 25.3, T), breathe = Math.sin(T * 2.2); if (T < 25.05) { const k = sm(24.75, 25.05, T); return stand([lerp(0.55, BENCH[0], k), lerp(-1.4, BENCH[1], k)], 'broom', 'sleepy', { broom: 'R', y: -0.17 * sm(24.85, 25.05, T), lean: 0.14 * k }); } return { x: BENCH[0], z: BENCH[1], y: 0.12 * (1 - sm(25.05, 25.35, T)), pose: 'lap', expr: 'pd_snore', marks: { legs: 'seat' }, lean: u * (0.17 + 0.03 * breathe), broom: 'lap', turn: -0.15 }; }
     if (T < 32.6) return stand([1.9, -1.25], T < W(88) - 0.1 ? 'down' : 'back', T < W(88) ? 'neutral' : T < W(90) ? 'worried' : 'angry', { broom: 'door', turn: -0.4, lean: T > W(88) - 0.1 && T < W(90) ? 0.06 : 0 });
     if (T < 33.6) return walk(J.crate, { pose: 'down', expr: 'angry', broom: 'door' });
     if (T < 34.35) return stand(TAKE, T < 33.95 ? 'boxL' : 'carry2', 'angry', { broom: 'door', crate: T < 33.95 ? 'ground' : 'hands', turn: -0.5, lean: T < 33.95 ? 0.14 : 0 });
@@ -176,9 +176,8 @@ export function people(w, api) {
     if (T < 43.0) return { vis: false };
     if (T < 46.9) return walk(J.alley, { pose: 'down', expr: T < J.alley.t1 - 0.3 ? 'back' : 'surprised', y: 0 });
     if (T < 55.0) return stand([-3.0, -6.85], T > W(141) && T < 53 ? 'heart' : 'down', T < W(138) ? 'smug' : T < W(145) ? 'surprised' : T < 51.6 ? 'stunned' : 'sad', { y: 0, turn: 0.45 });
-    if (T < 62.1) return stand([-2.15, -6.75], 'down', 'sad', { y: 0, turn: 0.4 });
-    // he turns his back and tiptoes off, until his stomach stops him
-    if (T < W(184) - 0.04) return walk(J.sneak, { pose: 'down', expr: 'back', y: 0 });
+    if (T < W(177) + 0.15) return stand([-2.15, -6.75], 'down', 'back', { y: 0 });
+    if (T < W(184) - 0.04) return walk(J.sneak, { pose: 'shrug', expr: T < W(179) ? 'worried' : 'smug', y: 0.035 * Math.abs(Math.sin((T - W(177)) * 7)), turn: J.sneak.at(T).moving ? undefined : -0.6 });
     if (T >= 66.4 && T < 68.75) return walk(J.up, { pose: T < 67.3 ? 'down' : 'carry2', expr: T < 67.5 ? 'surprised' : T < 68.2 ? 'cry' : 'happy', y: 0, turn: J.up.at(T).moving ? undefined : 0.4, marks: T > 67.5 && T < 68.2 ? { tears: 1, flush: 0.4 } : {} });
     if (T >= 68.75 && T < 69.75) return walk(J.home, { pose: 'carry2', expr: 'happy', y: 0, vis: T < 69.7 });
     if (T < 66.4) { const growl = T < W(188), jump = 0.07 * Math.sin(Math.PI * clamp01((T - W(184)) / 0.35)); return stand([-2.75, -6.9], growl || T < W(193) ? 'belly' : T < 67.15 ? 'down' : 'carry2', growl ? 'stunned' : T < W(193) ? 'worried' : T < W(196) ? 'sad' : T < 67.5 ? 'surprised' : T < 68.2 ? 'cry' : 'happy', { y: jump, turn: 0.4, lean: growl ? 0.1 : 0, marks: growl ? { sweat: 2 } : T > 67.5 && T < 68.2 ? { tears: 1, flush: 0.4 } : { flush: T > W(193) && T < W(198) ? 0.6 : 0 }, over: undefined, big: T > 67.15 }); }
@@ -187,13 +186,13 @@ export function people(w, api) {
   }
 
   // ============================================================ the others
-  const girlWalk = path(27.5, [[1.7, 0.6], [0.5, -0.5], [-1.6, -0.75], [-3.6, -1.6], [-4.1, -2.9], [-4.1, -4.4]], 0.2, 0.5);
+  const girlWalk = path(26.55, [[-0.6, 5.6], [-0.45, 0.4], [-1.6, -0.75], [-3.6, -1.6], [-4.1, -2.9], [-4.1, -4.4]], 0.17, 0.5);
   const gSide = path(50.65, [[-0.28, -6.25], [0.9, -7.75]], 0.18, 0.4), mSide = path(51.65, [[-2.05, -6.24], [-2.6, -8.0]], 0.18, 0.4), oIn = path(50.95, [[0.35, -7.5], [-0.4, -6.25]], 0.2, 0.4), oSide = path(52.6, [[-0.45, -6.25], [0.15, -7.4]], 0.2, 0.4);
   const boyWalk = path(53.9, [[-0.3, 3.4], [-1.6, 0.2], [-2.7, -0.9], [-4.1, -2.4], [-4.1, -4.4]], 0.22, 0.42);
-  const nA = path(58.1, [[2.6, 1.4], [0.0, -0.66]], 0.24, 0.52), nB = path(58.4, [[3.1, 2.0], [0.55, -0.12]], 0.24, 0.52);
+  const nA = path(57.8, [[2.6, 1.4], [0.0, -0.66]], 0.24, 0.52), nB = path(58.1, [[3.1, 2.0], [0.55, -0.12]], 0.24, 0.52);
   const walkS = (p, T, o) => { const q = p.at(T); return { x: q.x, z: q.z, gait: q.moving ? q.gait : undefined, turn: q.moving ? q.turn : 0, ...o }; };
   function girlAt(T) {
-    if (T < 27.4) return { vis: false };
+    if (T < 26.5) return { vis: false };
     if (T < 31.6) return walkS(girlWalk, T, { pose: 'carry2', expr: T < W(81) ? 'worried' : T < W(84) ? 'happy' : T < 30.4 ? 'smug' : 'back', basket: true, vis: T < 31.55 });
     if (T < 46) return { vis: false };
     if (T < 50.65) return { x: -0.28, z: -6.25, y: 0, pose: 'carry2', expr: T < 50.15 ? 'surprised' : 'laugh', basket: true, loaf: T > 50.15, turn: -0.3 };
@@ -216,11 +215,11 @@ export function people(w, api) {
     const q = walkS(boyWalk, T, { pose: 'carry2', bag: true });
     return Object.assign(q, { expr: T < W(158) ? 'surprised' : T < 56.5 ? 'happy' : T < 57.3 ? 'laugh' : 'back', vis: T < 58.3 });
   }
-  const nosyAt = (p, pose, faces) => (T) => { if (T < 58.0 || T > 62) return { vis: false }; return walkS(p, T, { pose: T < W(173) ? 'down' : T < W(174) + 0.1 ? pose[0] : pose[1], expr: at(faces, T), turn: T < p.t1 ? undefined : -0.7, y: undefined }); };
+  const nosyAt = (p, pose, faces) => (T) => { if (T < 57.75 || T > 62) return { vis: false }; return walkS(p, T, { pose: T < W(173) ? 'down' : T < W(174) + 0.1 ? pose[0] : pose[1], expr: at(faces, T), turn: T < p.t1 ? undefined : -0.7, y: undefined }); };
   const nAat = nosyAt(nA, ['scratch', 'shrug'], [[58, 'neutral'], [58.9, 'surprised'], [W(173), 'worried'], [W(175), 'stunned']]), nBat = nosyAt(nB, ['heart', 'scratch'], [[58, 'smug'], [59.2, 'surprised'], [W(174), 'worried']]);
 
   // ============================================================ the cat on the barrel
-  const cat = (() => { const fur = SD('#8b909c'), dk = SD('#4a4e58'), g = new THREE.Group(), body = M(new THREE.SphereGeometry(0.17, 14, 10).scale(1.4, 0.85, 0.9), fur), head = new THREE.Group(); head.add(M(new THREE.SphereGeometry(0.1, 14, 10), fur)); for (const s of [-1, 1]) { const e = M(new THREE.ConeGeometry(0.045, 0.115, 8), fur); e.position.set(s * 0.055, 0.095, 0); head.add(e, M(new THREE.SphereGeometry(0.014, 8, 6).translate(s * 0.036, 0.018, -0.092), SD('#2a2018'), false)); } head.add(M(new THREE.SphereGeometry(0.012, 8, 6).translate(0, -0.015, -0.098), SD('#e2808a'), false)); const tail = M(new THREE.TorusGeometry(0.14, 0.026, 8, 16, 2.4), fur); tail.position.set(0.2, 0.03, 0.04); tail.rotation.z = -0.9; for (const x of [-0.08, 0.04, 0.13]) body.add(M(box(0.028, 0.02, 0.28, x, 0.14, 0), dk, false)); g.add(body, head, tail); g.name = 'cat'; g.position.set(-4.62, 0.94, -5.6); s.add(noRay(g)); return { g, head, body, tail }; })();
+  const cat = (() => { const fur = SD('#8b909c'), dk = SD('#4a4e58'), g = new THREE.Group(), body = M(new THREE.SphereGeometry(0.17, 14, 10).scale(1.4, 0.85, 0.9), fur), head = new THREE.Group(); head.add(M(new THREE.SphereGeometry(0.125, 14, 10), fur)); for (const s of [-1, 1]) { for (let i = 0; i < 2; i++) { const wk = M(box(0.15, 0.007, 0.004, s * 0.11, -0.022 - i * 0.026, -0.118), SD('#f4f4f8'), false); wk.rotation.z = s * (0.06 - i * 0.16); head.add(wk); } } for (const s of [-1, 1]) { const e = M(new THREE.ConeGeometry(0.045, 0.115, 8), fur); e.position.set(s * 0.072, 0.125, 0); head.add(e, M(new THREE.SphereGeometry(0.014, 8, 6).translate(s * 0.046, 0.024, -0.117), SD('#2a2018'), false)); } head.add(M(new THREE.SphereGeometry(0.012, 8, 6).translate(0, -0.018, -0.124), SD('#e2808a'), false)); const tail = M(new THREE.TorusGeometry(0.14, 0.026, 8, 16, 2.4), fur); tail.position.set(0.2, 0.03, 0.04); tail.rotation.z = -0.9; for (const x of [-0.08, 0.04, 0.13]) body.add(M(box(0.028, 0.02, 0.28, x, 0.14, 0), dk, false)); g.add(body, head, tail); g.name = 'cat'; g.position.set(-4.62, 0.94, -5.6); s.add(noRay(g)); return { g, head, body, tail }; })();
 
   // ============================================================ everything, every frame
   steps.push((T) => {

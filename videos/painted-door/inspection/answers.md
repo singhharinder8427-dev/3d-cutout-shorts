@@ -40,3 +40,8 @@
 - Girl: small bare feet. Sleeper: eyes shut. He turns his back and tiptoes off before the growl, then turns round clutching his belly. A two-shot holds her eyes and his belt. Belt: he drags its end out from the buckle.
 - Drips on the finished coat; broom slides into his lap; alley start earlier; cat grey with bigger ears; dust as soft puffs; lamps and window less orange.
 - Left as they are: the back of his head is the kit's own back view. 69 s: the loaf goes home with him and the next shot is "next evening", said by the voice, with the light changing on the way.
+
+## Picture gate, round 2: what was done
+- The camera leaves the neighbours at 60.4, goes up the alley and is in the yard as he turns: he stands with his back to the lens looking at the window, turns round, and tiptoes off with raised hands (a sly face) until the growl stops him.
+- Sitting down and the broom take a moment; the girl comes from further down the street and no longer covers his face; pink bare feet; the cat has a bigger head, ears and whiskers; the hat sweep keeps him whole.
+- Left as they are: the card drawing's knees cross in some walking steps (the locked kit's walk), and he sits on the bench facing the lens.
