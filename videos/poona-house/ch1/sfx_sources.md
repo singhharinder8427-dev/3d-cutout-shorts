@@ -1,4 +1,4 @@
-# Recorded sounds in chapter 1: all public domain (CC0 1.0)
+# Recorded sounds in the film (chapters 1 to 3): all public domain (CC0 1.0)
 
 From the research collection FSD50K (Hugging Face `Fhrozen/FSD50k`), whose own list gives each clip's licence (read 31 Dec 2026). Page of a clip: `https://freesound.org/s/<id>/`. No Epidemic Sound, no code-made sound: the heartbeat is a recorded thud, filtered.
 
@@ -44,3 +44,31 @@ From the research collection FSD50K (Hugging Face `Fhrozen/FSD50k`), whose own l
 | 131876 | dev | Door Slam.wav | sKydran |
 | 125343 | dev | wood stove latch.wav | adeluc4 |
 | 273466 | dev | Big door creak.wav | jemburyturner |
+| 398741 | dev | rain - outside window.wav | Anthousai |
+| 388391 | dev | Horse and Carriage.mp3 | maadmacs |
+| 182504 | eval | Horse Clip Clopping Downhill (stereo) | swiftoid |
+| 207387 | dev | pigeon_take_off | sinewave1kHz |
+| 411911 | dev | Bird Chirping | Dekpi |
+| 266832 | dev | Bird chirping | supercell10 |
+| 378400 | dev | Writing by chalk on the blackboard.wav | 13FPanska_Stranska_Michaela |
+| 416703 | dev | Laugh Group of Children.wav | FunWithSound |
+| 200318 | eval | Hand Bell.wav | WebbFilmsUK |
+| 410995 | eval | paper.mp3 | chucklez22 |
+| 16031 | dev | toycarwheels.wav | hookhead |
+| 410559 | dev | Old camera flash.wav | MichelleGrobler |
+| 382732 | eval | Flashbulb heavy | schots |
+| 9922 | eval | steam_locomotive_close.aif | Heigh-hoo |
+| 203175 | dev | Jacobite Steam Train.wav | BenNevis |
+| 71778 | dev | Steam Whistle.mp3 | Bidone |
+| 406428 | dev | Cutlery-003.wav | kretopi |
+| 388504 | dev | Footsteps.wav | singingmonk02 |
+| 169811 | dev | Female scream 02 | missozzy |
+| 232472 | dev | surprised gasps.wav | Reitanna |
+| 346213 | eval | Women gasping.wav | FloydP |
+| 401620 | dev | Bottle clink | Roxis_Boy |
+| 235605 | eval | Small_GlassBottle_Roll_WoodFloor.wav | tcrocker68 |
+| 414469 | dev | Old clock ticking | giddster |
+| 434108 | dev | 8 year old boy laughing mix | thenudo |
+| 434352 | dev | 2 distant thunder claps.wav | mattoad |
+| 419471 | dev | 15 - glass bottles.wav | 14G_Panska_Vagnerova_Adela |
+| 154509 | dev | Laugh 4.wav | ecfike |

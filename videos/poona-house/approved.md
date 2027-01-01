@@ -22,3 +22,4 @@
 - 1 Jan 2027, chapter 1 finished (90 s): "Mind blowing. The video is awesome. To the point, the sound effects really engaging. I must say, it looked like some sort of high end horror movie. I want to finish its full part." Chapter 1 APPROVED: keep its look, sound style, pace and captions for chapters 2 to 9.
 - 1 Jan 2027: the user sent the voices for chapters 2 and 3 (narrator twice, Ramkrishna). Storyboards made, sent for approval.
 - 1 Jan 2027: "Approve, build both" (storyboards of chapters 2 and 3). Next STOP: stills and QA sheets before any render.
+- 1 Jan 2027: "Render both chapters" (yes to the full render of chapters 2 and 3).
