@@ -48,7 +48,7 @@ export function folk(w, api) {
     else if (T < 4.35) walkStep(clerk, clerkWalk, T, zIn(clerkWalk.at(T).x), 'smug');
     else if (T < 42.9) { put(clerk, T, true, [DESK[0], SEATZ], 0, [
       [4.35, 'hold', 'happy', SEAT], [W(11), 'shrug', 'smug', SEAT], [W(19), 'hold', 'happy', SEAT], [W(20), 'hold', 'neutral', SEATL], [W(28), 'hold', 'worried', SEATL], [W(32), 'hold', 'worried', SEATL],
-      [W(39), 'hold', 'happy', SEAT], [W(42), 'hold', 'smug', SEAT], [W(45) + 0.5, 'hold', 'happy', SEAT], [W(74), 'hold', 'neutral', SEATL], [W(87), 'stand', 'worried', SEATL], [W(93), 'raise', 'surprised', SEATL], [31.0, 'linkR', 'shout', SEATL], [31.9, 'stand', 'happy', SEAT],
+      [W(39), 'hold', 'happy', SEAT], [W(42), 'hold', 'smug', SEAT], [W(45) + 0.5, 'hold', 'happy', SEAT], [W(74), 'hold', 'neutral', SEATL], [W(87), 'stand', 'worried', SEATL], [W(93), 'raise', 'surprised', SEATL], [30.75, 'linkR', 'shout', SEATL], [32.2, 'stand', 'happy', SEAT],
       [41.9, 'stand', 'worried', SEATL], [W(140), 'stunned', 'surprised', SEATL]]); }
     else if (T < 43.7) put(clerk, T, true, [DESK[0], SEATZ], 0, [[42.9, 'stand', 'sad', T1]]);
     else if (T < 47.2) { walkStep(clerk, clerkOut, T, lerp(SEATZ, -2.2, sm(-5.0, -3.0, clerkOut.at(T).x)), 'sad'); if (T > 46.6) clerk.group.visible = false; }
@@ -66,10 +66,10 @@ export function folk(w, api) {
   const pen = thing(TH.pencil(), (T) => (e1.visible ? on(clerk, 0.17 + (within(T, W(43), W(46)) ? 0.06 * Math.sin(T * 17) : 0), 0.99 - seatDrop(clerk), 0.2) : null), () => -0.6, { flies: 'in his hand' }); void pen;
   for (const sx of [-1, 1]) { const f = ball(clerk); late((T) => { f.visible = e1.visible; if (f.visible) f.position.copy(on(clerk, sx * 0.17, 0.88 - seatDrop(clerk), 0.22)); }); }
   // the mug: he throws the tea on the burning sleeve
-  const mug = thing(TH.mug(), (T) => (within(T, 31.0, 31.9) ? on(clerk, 0.52, 1.18 - seatDrop(clerk), 0.14) : null), (T) => -1.9 * sm(31.0, 31.25, T), { flies: 'in his hand', popOk: 'picked up from the desk' }); void mug;
-  arm(clerk, 'R', () => mug.position, (T) => within(T, 31.0, 31.9));
+  const MUG = V(DESK[0] + 0.28, 0.985, DESK[1] - 0.06), mug = thing(TH.mug(), (T) => { if (!within(T, 30.75, 32.2)) return MUG; const h = on(clerk, 0.52, 1.18 - seatDrop(clerk), 0.14); return MUG.clone().lerp(h, sm(30.75, 31.0, T) * (1 - sm(31.9, 32.2, T))); }, (T) => -1.9 * sm(31.0, 31.25, T) * (1 - sm(31.6, 31.9, T)), { flies: 'stands on the desk or in his hand' });
+  arm(clerk, 'R', () => mug.position, (T) => within(T, 30.75, 32.2));
   // pencils in a box as he leaves
-  thing(TH.pencilBox(), (T) => (within(T, 42.9, 46.6) && clerk.group.visible ? on(clerk, 0, 0.8, 0.22) : null), () => 0.05, { flies: 'carried in both hands', popOk: 'lifted from his desk' });
+  const BOXAT = V(DESK[0] - 0.15, 1.0, DESK[1] + 0.05); thing(TH.pencilBox(), (T) => { if (T > 46.6 && T < END + 0.4) return null; if (T < 42.9 || T > END) return BOXAT; return BOXAT.clone().lerp(on(clerk, 0, 0.8, 0.22), sm(42.9, 43.4, T)); }, () => 0.05, { flies: 'on the desk, then carried in both hands', popOk: 'leaves the picture with him' });
   for (const sx of [-1, 1]) { const f = ball(clerk); late((T) => { f.visible = within(T, 42.9, 46.6) && clerk.group.visible; if (f.visible) f.position.copy(on(clerk, sx * 0.16, 0.8, 0.3)); }); }
   // the last stamp, held out to the boss (and to the lens)
   const stamp = thing(TH.stampPiece(), (T) => (T > 68.6 && T <= END + 0.4 ? on(clerk, -0.5, 1.18, 0.16).lerp(on(clerk, -0.38, 1.08, 0.38), sm(W(234), W(237), T)) : null), () => 0.1, { flies: 'in his hand' }); stamp.scale.setScalar(1.4);
