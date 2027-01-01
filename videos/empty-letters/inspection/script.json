@@ -1,94 +1,95 @@
 {
  "gate": "script",
- "round": 1,
+ "round": 2,
  "passed": false,
- "time": "2027-01-01 19:11 UTC",
+ "time": "2027-01-01 19:12 UTC",
  "subject": "script.txt",
- "subject_sha": "bd9aed0e7d774103c112a6b3d5ec240cc7e676c9c6545e78c7507cde49ce9a1a",
+ "subject_sha": "1b7857c6323bf95f7c80edbb4c2f0b72d152ec1d1190bf25305b76cabd13336e",
  "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
  "items": {
   "S1": [
    "na",
-   "Made-up story (sources.md says so); the script states nothing as a real fact, no real names or places"
+   "Made-up story: sources.md says fiction, no facts claimed; no line of the 20 states a real fact, place or person, so there were no sources to open."
   ],
   "S2": [
    "pass",
-   "Ran script-check: 9 pass, 2 warn (number, It's like), 1 FAIL (missing 'You see'); all three are listed as switched off in approved.md under E11"
+   "Ran script-check: 9 pass, 2 warn, 1 FAIL (missing 'You see'). approved.md lines 3-4 list exactly that as switched off (E11 mystery)."
   ],
   "S3": [
    "pass",
-   "All 20 lines have something to draw: envelope, candle and burning sleeve, fish barrel, tulips, flat mailbag, queue at the postbox. Lines 7 and 18 are thoughts but can be acted with the envelope and the bag"
+   "Read all 20 lines: each has a drawable subject (stamp, envelope, notice, candle, barrel, tulips, mailbag, cap, queue). Line 12 'no desk' is the weakest but can be drawn as the clerk leaving with his box."
   ],
   "S4": [
    "fail",
-   "Line 6 'pedals up with the next one' follows line 5 about a notice, so 'next one' reads as the next notice and line 7's 'it' is lost. The notice of lines 5 and 17 is never said to say anything"
+   "Lines 1-2 and 12: it is never said that the letters go to the office. 'Mails himself' sounds like home, so the boss ripping it open is unexplained, and 'no desk to mail to' arrives from nowhere."
   ],
   "S5": [
-   "pass",
-   "Grepped videos/*/script.txt for stamp, envelope, postman, barrel, sleeve on fire, candle, secret code, tulips, fish on head, collar and hat, fired: no reused gag or twist (seagull in holes-in-boat and candle simile in jet-tank are different uses); made.sh shows no same premise"
+   "fail",
+   "No gag object copied from the scripts in the tree. But painted-door, same batch (branch inspector/english-3/painted-door), has the same shape: odd daily act, mocker roars, 'she just...', secret kindness, mocker ends up doing the act too."
   ],
   "S6": [
    "pass",
-   "No real or named people; nobody is hurt beyond a singed sleeve and a tulip whack (lines 8, 11)"
+   "All 20 lines: no named people, no places, no deaths."
   ],
   "S7": [
    "pass",
-   "Line 21, the clerk holding out a stamp, reads into line 1, 'Every morning, a clerk licks a stamp'"
+   "Line 20 ends 'holding out a stamp'; line 1 starts 'a clerk licks a stamp'."
   ],
   "EN-S1": [
    "pass",
-   "Openly invented; no 'true story' or 'You see' line. No publish.md yet, so the fiction line in the description still has to be checked later"
+   "No 'true story' or 'You see' fact line; sources.md marks it fiction. The description does not exist yet and must say fiction."
   ],
   "EN-S2": [
    "pass",
-   "240 words by script-check, about 69 s at 210 wpm; top of the 225-240 range"
+   "wc: 240 words; script-check: about 69 s at 210 wpm. At the top of the 225-240 range."
   ],
   "EN-S3": [
-   "pass",
-   "Line 1 gives the odd act with its twist ('with nothing inside'); the 'not to..., but to...' half is withheld because the reason is the mystery"
+   "fail",
+   "Line 1 is the odd act plus '— with nothing inside'. It has no 'not to ..., but to ...' turn, and approved.md does not switch the hook shape off."
   ],
   "EN-S4": [
    "pass",
-   "Mystery style switches off the You see and It's like lines; what remains is there: quoted mockery (line 3), calm clerk (line 4), stamp and envelope running gag, gag in lines 20-21"
+   "Mocker quoted on line 3, calm clerk line 4, boss tries candle and barrel, with and without the letters (lines 12-15), stamp gag in line 20. 'You see', 'It's like' and number are switched off."
   ],
   "EN-S5": [
    "pass",
-   "'The Clerk Who Mailed Himself Empty Letters': 'The ___ Who ___', 7 words, does not give away the postman's round"
+   "title.txt: 'The Clerk Who Mailed Himself Empty Letters', 7 words, 'The ___ Who ___', reason not given away."
   ]
  },
  "faults": [
   {
    "id": "S4",
-   "at": "line 6",
-   "what": "'The old postman ... pedals up with the next one': the last thing named is the notice (line 5), so a listener hears 'the next notice', and 'it's a secret code' (line 7) then has no clear subject. Say envelope.",
+   "at": 0.0,
+   "what": "Lines 1, 2 and 12: the office delivery is never stated. A stranger pictures the clerk's home, cannot tell how the boss gets the envelope, and stumbles at 'now there's no desk to mail to' (why not mail to his house?), which is the hinge of the reveal. Say in line 1 that he mails himself at the office, and make line 12 follow (e.g. the boss bans his letters).",
    "weight": "serious"
   },
   {
-   "id": "S4",
-   "at": "lines 5 and 17",
-   "what": "'A new notice flaps' and later 'The boss stares at that flapping notice, and slowly turns pale': the script never says what the notice says, so the turn the whole reveal hangs on has to be guessed. Keep it unread at line 5 if wanted, but give its words by line 17 (quiet rounds close).",
-   "weight": "serious"
-  },
-  {
-   "at": "lines 2-3",
-   "what": "Nothing says why the clerk's own envelope lands on the boss's desk, or why the boss cares about the stamp (the office's stamps? the office's address?)",
+   "id": "S5",
+   "at": 0.0,
+   "what": "Same premise and ending twist as painted-door in the same batch: a mocked daily habit turns out to be secret help and the mocker takes it up. The idea came from the batch list, so the parent/user should know; not fixable by a line edit alone.",
    "weight": "small"
   },
   {
-   "at": "lines 13-15",
-   "what": "The clerk mails to save the round, yet seems to stop once fired ('no letter comes'), and one missing envelope leaves the mailbag flat; 'no envelope reaches the boss' is never explained",
+   "id": "EN-S3",
+   "at": 0.0,
+   "what": "Line 1 lacks the 'not to ..., but to ...' hook shape.",
    "weight": "small"
   },
   {
-   "at": "lines 19-21",
-   "what": "We never learn whether the round is saved; the postman, the reason for it all, is absent from the ending",
+   "at": 16.0,
+   "what": "Line 5 calls the notice 'new', but the clerk was already mailing 'every morning' to save the round before it went up. Cause comes before the threat; drop 'new'.",
    "weight": "small"
   },
   {
-   "at": "line 3",
-   "what": "'thrown to the seagulls' is an odd idiom with no sea anywhere in the story",
+   "at": 31.0,
+   "what": "Line 9 'the clerk's partner' was never set up; for a secret code, 'whoever's getting the message' is clearer.",
+   "weight": "small"
+  },
+  {
+   "at": 55.0,
+   "what": "Line 16 'Quiet rounds close Friday' is post-office jargon and the key clue; 'Quiet mail rounds end Friday' reads at once.",
    "weight": "small"
   }
  ],
- "summary": "The idea and the ending gag work and the numbers pass, but two links are broken for a first-time listener: 'the next one' points at the notice, and the notice's message is never given. Script-only check; nothing was heard."
+ "summary": "A clear, drawable, funny chain with a good reveal at line 17, but the listener is never told the letters are delivered to the office, so the boss opening them and 'no desk to mail to' do not follow. The premise also matches painted-door from the same batch."
 }

@@ -1,0 +1,95 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": false,
+ "time": "2027-01-01 19:12 UTC",
+ "subject": "script.txt",
+ "subject_sha": "1b7857c6323bf95f7c80edbb4c2f0b72d152ec1d1190bf25305b76cabd13336e",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "Made-up story: sources.md says fiction, no facts claimed; no line of the 20 states a real fact, place or person, so there were no sources to open."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 9 pass, 2 warn, 1 FAIL (missing 'You see'). approved.md lines 3-4 list exactly that as switched off (E11 mystery)."
+  ],
+  "S3": [
+   "pass",
+   "Read all 20 lines: each has a drawable subject (stamp, envelope, notice, candle, barrel, tulips, mailbag, cap, queue). Line 12 'no desk' is the weakest but can be drawn as the clerk leaving with his box."
+  ],
+  "S4": [
+   "fail",
+   "Lines 1-2 and 12: it is never said that the letters go to the office. 'Mails himself' sounds like home, so the boss ripping it open is unexplained, and 'no desk to mail to' arrives from nowhere."
+  ],
+  "S5": [
+   "fail",
+   "No gag object copied from the scripts in the tree. But painted-door, same batch (branch inspector/english-3/painted-door), has the same shape: odd daily act, mocker roars, 'she just...', secret kindness, mocker ends up doing the act too."
+  ],
+  "S6": [
+   "pass",
+   "All 20 lines: no named people, no places, no deaths."
+  ],
+  "S7": [
+   "pass",
+   "Line 20 ends 'holding out a stamp'; line 1 starts 'a clerk licks a stamp'."
+  ],
+  "EN-S1": [
+   "pass",
+   "No 'true story' or 'You see' fact line; sources.md marks it fiction. The description does not exist yet and must say fiction."
+  ],
+  "EN-S2": [
+   "pass",
+   "wc: 240 words; script-check: about 69 s at 210 wpm. At the top of the 225-240 range."
+  ],
+  "EN-S3": [
+   "fail",
+   "Line 1 is the odd act plus '— with nothing inside'. It has no 'not to ..., but to ...' turn, and approved.md does not switch the hook shape off."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mocker quoted on line 3, calm clerk line 4, boss tries candle and barrel, with and without the letters (lines 12-15), stamp gag in line 20. 'You see', 'It's like' and number are switched off."
+  ],
+  "EN-S5": [
+   "pass",
+   "title.txt: 'The Clerk Who Mailed Himself Empty Letters', 7 words, 'The ___ Who ___', reason not given away."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S4",
+   "at": 0.0,
+   "what": "Lines 1, 2 and 12: the office delivery is never stated. A stranger pictures the clerk's home, cannot tell how the boss gets the envelope, and stumbles at 'now there's no desk to mail to' (why not mail to his house?), which is the hinge of the reveal. Say in line 1 that he mails himself at the office, and make line 12 follow (e.g. the boss bans his letters).",
+   "weight": "serious"
+  },
+  {
+   "id": "S5",
+   "at": 0.0,
+   "what": "Same premise and ending twist as painted-door in the same batch: a mocked daily habit turns out to be secret help and the mocker takes it up. The idea came from the batch list, so the parent/user should know; not fixable by a line edit alone.",
+   "weight": "small"
+  },
+  {
+   "id": "EN-S3",
+   "at": 0.0,
+   "what": "Line 1 lacks the 'not to ..., but to ...' hook shape.",
+   "weight": "small"
+  },
+  {
+   "at": 16.0,
+   "what": "Line 5 calls the notice 'new', but the clerk was already mailing 'every morning' to save the round before it went up. Cause comes before the threat; drop 'new'.",
+   "weight": "small"
+  },
+  {
+   "at": 31.0,
+   "what": "Line 9 'the clerk's partner' was never set up; for a secret code, 'whoever's getting the message' is clearer.",
+   "weight": "small"
+  },
+  {
+   "at": 55.0,
+   "what": "Line 16 'Quiet rounds close Friday' is post-office jargon and the key clue; 'Quiet mail rounds end Friday' reads at once.",
+   "weight": "small"
+  }
+ ],
+ "summary": "A clear, drawable, funny chain with a good reveal at line 17, but the listener is never told the letters are delivered to the office, so the boss opening them and 'no desk to mail to' do not follow. The premise also matches painted-door from the same batch."
+}
