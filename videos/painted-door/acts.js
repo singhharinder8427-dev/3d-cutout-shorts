@@ -193,7 +193,7 @@ export function people(w, api) {
   const walkS = (p, T, o) => { const q = p.at(T); return { x: q.x, z: q.z, gait: q.moving ? q.gait : undefined, turn: q.moving ? q.turn : 0, ...o }; };
   function girlAt(T) {
     if (T < 26.5) return { vis: false };
-    if (T < 31.6) return walkS(girlWalk, T, { pose: 'carry2', expr: T < W(81) ? 'worried' : T < W(84) ? 'happy' : T < 30.4 ? 'smug' : 'back', basket: true, vis: T < 31.55 });
+    if (T < 31.6) return walkS(girlWalk, T, { pose: 'carry2', expr: 'back', basket: true, vis: T < 31.55 });
     if (T < 46) return { vis: false };
     if (T < 50.65) return { x: -0.28, z: -6.25, y: 0, pose: 'carry2', expr: T < 50.15 ? 'surprised' : 'laugh', basket: true, loaf: T > 50.15, turn: -0.3 };
     if (T < 55) return walkS(gSide, T, { pose: 'carry2', expr: 'happy', basket: true, loaf: true, y: 0 });

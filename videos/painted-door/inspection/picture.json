@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 2,
+ "round": 3,
  "passed": false,
- "time": "2027-01-01 22:22 UTC",
+ "time": "2027-01-01 23:14 UTC",
  "subject": "scene.js",
  "subject_sha": "3c82ea8b78b937fb0eef2c52487d7ecb48dcc401dd0a81d3710c714e0a3c4f6b",
- "sources": "672a072344563eb27eae7d66fb83aeab613f9dbb95f7bc210198c4642bbbd9c2",
+ "sources": "77a81f3148a9a583a0d96043dd353180e49e531c92d92d9b4288dafa0e47f105",
  "items": {
   "P1": [
    "pass",
@@ -21,7 +21,7 @@
   ],
   "P4": [
    "fail",
-   "Crate now lifted by hand 33.8-34.3 s; apron goes door-hands-tied 57.2-57.85 s; broom slides into lap 25.1-25.4 s. Left: he still drops from upright to seated in one frame 25.03 to 25.07 s, and the held apron turns into the worn one 57.80-57.85 s (small)."
+   "Sitting down now takes several frames (24.97-25.30 s). Left: the held apron turns into the worn one in one frame, 57.82 to 57.85 s (small)."
   ],
   "P5": [
    "pass",
@@ -29,15 +29,15 @@
   ],
   "P6": [
    "fail",
-   "Walk legs still bow into loops or cross: 23.8, 34.5, 37.6, 52.0, 62.3-62.7 s (small, as before)."
+   "Walking legs still loop or cross: 23.8, 34.5, 37.6, 52.0, 62.2-62.4 s (small, left as the kit's walk)."
   ],
   "P7": [
-   "pass",
-   "41.6-41.9 her from behind into the door; 30.4-31.2 girl from behind up the alley; 43.5-45.6 hatter from behind."
+   "fail",
+   "28.2-30.4 s: the girl faces the lens while moving straight away from it into the alley (camera path against her path: cos -0.77 to -1.0); she walks backwards and turns her back only at 30.4 s."
   ],
   "P8": [
-   "fail",
-   "The grey thing on the barrel at 44.8-45.2 s reads as a kettle, not a cat (small)."
+   "pass",
+   "60.8 s enlarged: the cat has ears, whiskers, head and curled tail and reads as a cat, if a plain one."
   ],
   "P9": [
    "pass",
@@ -49,15 +49,15 @@
   ],
   "P11": [
    "fail",
-   "26.4 s: backrest and plank read better, but the plank still cuts him at the waist with straight shins below; it reads like standing behind a small table (small)."
+   "26.4 s: broom across the lap and feet on the paint box help, but the bench sit still reads weakly (small)."
   ],
   "P12": [
    "pass",
    "From above at 53.6 and 69.1 s and from behind at 45.0 s they hold up at this size; the back of his head reads a bit like a lampshade (listed in also)."
   ],
   "P13": [
-   "fail",
-   "Snorer's eyes are shut 25.1-28.8 s and the belt shot 65.4-66.1 s shows both. Left: hatter half off the left edge 15.1-15.3 s; the girl covers the sleeping hatter's whole face at 28.2 s (small)."
+   "pass",
+   "The girl no longer covers the sleeping face (28.2-28.8 s) and the hatter is whole at 14.9-15.5 s. At 29.0-29.2 s he is half out of frame only as the lens leaves him."
   ],
   "P14": [
    "pass",
@@ -88,8 +88,8 @@
    "Nothing shows the bread before the shutter slides at 47.5-47.9 s."
   ],
   "P21": [
-   "fail",
-   "61.2-61.9 s: only sunflowers, wall, sky and cobbles, no person on screen, while 'to sneak' is spoken. Worse than before."
+   "pass",
+   "The old empty stretch is gone. About 60.7-61.15 s still has no person, but the lens is travelling up the alley past the cat, sunflowers, cobbles and wall, so it is not a nearly blank frame."
   ],
   "P22": [
    "pass",
@@ -101,7 +101,7 @@
   ],
   "P24": [
    "fail",
-   "Crate lift, belt end pulled 17.2-18.0 s and drips are there. The sneak-away is still not in the picture (61.2-61.9 s empty yard); the girl's 'bare feet' read as white shoes (29.0 s)."
+   "The sneak-away is now in the picture: from behind 61.17-61.30 s, turns at 61.33 s, tiptoes with raised hands and a sly face 61.87-62.6 s. Left: at 29.0 s the girl's bare feet still read as white shoes with dark soles (small)."
   ],
   "P26": [
    "pass",
@@ -134,53 +134,45 @@
  },
  "faults": [
   {
-   "id": "P24",
-   "at": 61.2,
-   "what": "'He turns to sneak away': the hatter is not on screen from about 61.0 to 61.9 s. We see her from behind at 61.0, then an empty yard with sunflowers 61.2-61.9 s; he appears at 62.0 facing the lens, then flips to his back. No turn, no sneak.",
-   "weight": "serious"
-  },
-  {
-   "id": "P21",
-   "at": 61.6,
-   "what": "About 0.7 s of empty yard and sky with nobody in it at the twist.",
+   "id": "P7",
+   "at": 29.6,
+   "what": "Barefoot girl walks backwards into the alley: face-on while receding from about 28.2 to 30.4 s (stills 29.5, 29.7, 29.9, 30.1, 30.3 s), back view only from 30.4 s. The longer path added in the repair (girlWalk in acts.js starts at z 5.6, expr 'back' only after 30.4) makes it a long stretch. Show her back while she goes away, or route her walk across or toward the lens.",
    "weight": "serious"
   },
   {
    "id": "P24",
    "at": 29.0,
-   "what": "'Barefoot girl': her feet are white with laces-like stripes and read as little white shoes.",
-   "weight": "small"
-  },
-  {
-   "id": "P13",
-   "at": 28.2,
-   "what": "The girl walks right over the sleeping hatter's face; also hatter half off the left edge at 15.1-15.3 s.",
+   "what": "Bare feet still read as white shoes with dark soles.",
    "weight": "small"
   },
   {
    "id": "P4",
-   "at": 25.07,
-   "what": "He jumps from upright to seated in one frame; apron changes drawing in one frame at 57.85 s.",
+   "at": 57.85,
+   "what": "Held apron swaps to worn apron in one frame.",
    "weight": "small"
   },
   {
    "id": "P6",
    "at": 23.8,
-   "what": "Legs loop and cross when walking (also 34.5, 37.6, 52.0, 62.4 s).",
+   "what": "Legs loop or cross when walking (also 34.5, 37.6, 52.0, 62.3 s).",
    "weight": "small"
   },
   {
    "id": "P11",
    "at": 26.4,
-   "what": "Bench sitting still reads weakly.",
+   "what": "Bench sit reads weakly.",
    "weight": "small"
   },
   {
-   "id": "P8",
-   "at": 44.8,
-   "what": "Cat on the barrel reads as a kettle.",
+   "at": 60.9,
+   "what": "About half a second (60.7-61.15 s) with nobody on screen while the caption says 'he turns'.",
+   "weight": "small"
+  },
+  {
+   "at": 61.33,
+   "what": "His turn is a one-frame flip from back view to front view.",
    "weight": "small"
   }
  ],
- "summary": "Most of round 1 is repaired: loaves, crate and apron are handled by hands, the snorer's eyes are shut and the colour passes (+5.5). One serious fault remains: at 61-62 s the sneak-away is still not shown and the yard is empty for most of a second; the rest is small. Sound was not judged (I cannot hear)."
+ "summary": "The serious sneak-away fault is repaired and the empty yard is no longer a blank stretch. One serious fault stands in the repaired seconds: the girl walks backwards into the alley at about 28.2-30.4 s; sound was not judged because I cannot hear."
 }
