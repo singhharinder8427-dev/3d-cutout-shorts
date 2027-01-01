@@ -1,0 +1,82 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": true,
+ "time": "2027-01-01 19:10 UTC",
+ "subject": "script.txt",
+ "subject_sha": "400a8f308ff3ff7da785dc369e0501047f950fd438830a7c3bf513c522bc4679",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "sources.md says original fiction (E11): no fact is told as true, no real people or places; no sources to open"
+  ],
+  "S2": [
+   "pass",
+   "ran script-check: 9 pass, 2 warn (21 lines, no It's like), 1 fail ('You see' missing); that fail and the It's like warn are switched off in approved.md line 4 for the made-up mystery style"
+  ],
+  "S3": [
+   "pass",
+   "all 21 lines have a picture: claps, turning heads, leaves, handbag, mittens, nailed portrait, door frame, hands stopped over the keys (line 12), flashback of claps (15-16), ticket; lines 13 and 17 need the picture to carry them but it can"
+  ],
+  "S4": [
+   "pass",
+   "each line follows; manager enters line 3, woman line 4, rival line 5, pianist line 2; the twist at 15-17 is set up by lines 1-2 and 12-14. Two small snags listed under also (line 2 glare, line 4 order)"
+  ],
+  "S5": [
+   "pass",
+   "grep of videos/*/script.txt for clap, concert, piano, mittens, ticket, handbag, door, fingers, blame: no reuse of premise, gag or twist (only Pisa's 'buys a ticket' line, unrelated)"
+  ],
+  "S6": [
+   "pass",
+   "no real or named person; nobody dies or is hurt for effect, the handbag send-off on line 20 is slapstick"
+  ],
+  "S7": [
+   "pass",
+   "last line 'offers him a ticket for tomorrow' leads back into line 1 'At every concert, one man claps'; no subscribe"
+  ],
+  "EN-S1": [
+   "pass",
+   "no 'true story' or fact line anywhere in the 21 lines; sources.md declares fiction (the description must say so: no publish.md yet)"
+  ],
+  "EN-S2": [
+   "pass",
+   "script-check: 240 words, about 69 s; top of the 225-240 range"
+  ],
+  "EN-S3": [
+   "pass",
+   "line 1: 'one man claps, not at the end, but in the middle', odd act then contrast, 14 words"
+  ],
+  "EN-S4": [
+   "pass",
+   "quoted mockery lines 4, 8, 20; running gag ticket (3, 21) and handbag (4, 20); mittens and the silent night test both sides (6-7, 11-14); gag on line 21; You see and It's like switched off for made-up mystery"
+  ],
+  "EN-S5": [
+   "pass",
+   "'The Man Who Clapped at the Wrong Moment': 'The ___ Who ___', 8 words, does not give the reason away"
+  ]
+ },
+ "faults": [
+  {
+   "at": 2,
+   "what": "Line 2 'the young pianist glares' at the man whose clap (line 16) is covering her; at the reveal a viewer may ask why she glared. 'the young pianist freezes' would plant the clue and remove the contradiction",
+   "weight": "small"
+  },
+  {
+   "at": 4,
+   "what": "The woman's 'That man hates music!' and handbag (line 4) come after he has already been thrown out and bought another ticket (line 3); the picture must show him back in his seat or she swings at nobody",
+   "weight": "small"
+  },
+  {
+   "at": 9,
+   "what": "'Not tonight!' hints that tonight is special, but line 11 only says the hall is packed",
+   "weight": "small"
+  },
+  {
+   "at": 21,
+   "what": "'the man makes room, and offers him a ticket': 'him' is the manager only if the picture shows it; also a manager needing a ticket is a loose callback",
+   "weight": "small"
+  }
+ ],
+ "summary": "The script passes all applicable checks: a clear odd hook, a fair late reveal and a looping ending, with no reuse found on this branch. Four small wording or staging snags, the clearest being the pianist glaring at the man who is protecting her; I judged by reading and script-check, not by hearing a voice."
+}
