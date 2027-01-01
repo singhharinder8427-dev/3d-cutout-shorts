@@ -1,0 +1,115 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": false,
+ "time": "2027-01-01 19:12 UTC",
+ "subject": "script.txt",
+ "subject_sha": "0438c0c3adcfac2c4c7539a34056e1f7f349ff056114d8b9fd7a508e92cc0e3b",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "sources.md declares original fiction: no line is told as true, no real person or named place appears, so there are no sources to open"
+  ],
+  "S2": [
+   "pass",
+   "ran script-check: 9 pass, 2 warn, 1 fail; the only FAIL is 'You see', listed as switched off in approved.md"
+  ],
+  "S3": [
+   "pass",
+   "each line has a thing to draw: door and brush, hatter, belt, broom, bare feet, paint pots, apron, window and bread; line 14 (hiding, whispering) is the weakest and is reported under S4"
+  ],
+  "S4": [
+   "fail",
+   "read in order: line 14 'The other colours just hide the blue' does not follow; blue was never one of her colours (line 2) and a stranger cannot tell what is hidden from whom"
+  ],
+  "S5": [
+   "pass",
+   "searched videos/*/script.txt for door, paint, hat, bread, belt, secret, growl: no door-signal or secret-bread premise found; only the 'mocker copies it too' ending repeats, noted under also"
+  ],
+  "S6": [
+   "pass",
+   "hatter, woman and families are all unnamed and invented; nobody dies"
+  ],
+  "S7": [
+   "pass",
+   "last line 'Next evening... the hatter is painting his door too' answers line 1 'Every evening... paints her front door'"
+  ],
+  "EN-S1": [
+   "pass",
+   "openly made up: no 'true story' or real-fact line; publish.md does not exist yet, so the fiction label in the description is still to be written"
+  ],
+  "EN-S2": [
+   "pass",
+   "237 words, about 68 s at 210 wpm by script-check, inside 225-240"
+  ],
+  "EN-S3": [
+   "fail",
+   "line 1 is the odd act alone, without 'not to..., but to...'; approved.md switches this off on purpose, and the odd act only lands after 'Every evening, at the top of a steep street'"
+  ],
+  "EN-S4": [
+   "fail",
+   "mockery line 3, calm hero line 4, hat/belt gag and last-line gag are there; there is no 'It's like' picture to make the blue-door rule clear (only 'like a guard dog', line 15)"
+  ],
+  "EN-S5": [
+   "pass",
+   "'The Woman Who Painted Her Door Every Night': The...Who shape, 8 words, reason not given away"
+  ]
+ },
+ "faults": [
+  {
+   "id": "S4",
+   "at": 56,
+   "what": "Line 14, the key to the mystery, is muddled: 'The other colours just hide the blue' (blue never appeared in line 2's list, and 'hide' from whom is unsaid), then 'mothers whisper the secret' and 'loudmouths' are crammed into the same sentence. A viewer cannot work out the signal rule. Say plainly that any other colour means no bread and is there so that outsiders cannot guess that blue is the sign.",
+   "weight": "serious"
+  },
+  {
+   "id": "EN-S3",
+   "at": 0,
+   "what": "Hook lacks the 'not to..., but to...' shape (deliberate, per approved.md)",
+   "weight": "small"
+  },
+  {
+   "id": "EN-S4",
+   "at": 56,
+   "what": "No 'It's like' picture; one would help the signal rule",
+   "weight": "small"
+  },
+  {
+   "at": 19,
+   "what": "Lines 5-6: 'tightens his belt another notch' (no first notch, and it has nothing to do with a sweetheart) and then 'catch the man' with a broom: why a sweetheart angers him is never given",
+   "weight": "small"
+  },
+  {
+   "at": 28,
+   "what": "Line 7: the barefoot visitor is never tied to the bread in words, and no door colour is given for that night; the picture must show it is a hungry child",
+   "weight": "small"
+  },
+  {
+   "at": 32,
+   "what": "Line 8: 'he's had enough' follows him sleeping through; enough of what is unclear",
+   "weight": "small"
+  },
+  {
+   "at": 50,
+   "what": "Lines 12-13: she was never shown baking and the line does not say whose window opens; 'her back window' would fix it",
+   "weight": "small"
+  },
+  {
+   "at": 66,
+   "what": "Last line: which colour does the hatter paint? He has no bread, so blue would send hungry people to him; name a non-blue colour so it reads as him helping keep the secret",
+   "weight": "small"
+  },
+  {
+   "at": 66,
+   "what": "The 'now the mocker does it too' ending was already used in cow-magnets and buried-underwear",
+   "weight": "small"
+  },
+  {
+   "at": 0,
+   "what": "Title says 'Every Night', the script says 'Every evening'",
+   "weight": "small"
+  }
+ ],
+ "summary": "The story is drawable and the apron turn is strong, but the explanation in line 14 is muddled, so the payoff of the mystery does not land. Sent back for that; the other points are small (nothing was heard, script judged by reading only)."
+}
