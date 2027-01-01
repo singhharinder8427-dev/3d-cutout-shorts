@@ -26,3 +26,11 @@
 - B10: route_check.mjs now projects every main head at its key second.
 - B8: 0.45 s of silence inserted between "stomach" and "growls" (a story pause for the hero sound).
 - EN-B5: thumbnail second 20.9 (face and door together). Boy added to the cast. No caption shorter than 0.14 s.
+
+## One-go check (picture), the maker's look at every LOOK
+- Brush, broom, hammer, crate "jumps": arm drawings step from pose to pose (painting strokes, hammer blows, picking up); the thing stays in the hand.
+- Apron "appears" 38.37 / "vanishes" 57.57: it leaves her drawing and becomes the loose apron in the same frame, and back again when she ties it on.
+- Loaves and big loaf "move with a still hand" (50.0, 51.0, 51.9, 67.6) and the apron at 57.1: the last 0.3 s of a hand-over, from her hand into the other person's.
+- "Flips front to back": that person turns to walk away or into the door and is drawn from behind (rule: whoever walks away is seen from behind).
+- "Jumps" of people (25.07 sitting down on the bench, 34.77 turning with the crate, 69.17 stepping out of the door): a change of drawing at the start of a move.
+- Beat framing: the beat's people are listed only while the beat is about them; the camera leaves the girl at 50.5 and the hatter at 73.35 on purpose.
