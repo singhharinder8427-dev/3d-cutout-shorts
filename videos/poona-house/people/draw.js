@@ -106,6 +106,7 @@ export function drawPerson(c, p, { expr = p.expr || 'calm', look = p.look || [0,
 export function drawSeated(c, p, { seat = 285, tuck = 0, rise = 0, ...o } = {}) {
   const HY = -p.H * (p.hip || .37), tk = Array.isArray(tuck) ? tuck : [tuck, tuck], up = -seat - HY - 40 - rise;
   for (const k of [-1, 1]) { const q = tk[k > 0 ? 1 : 0], kx = k * (90 + 8 * q), l = `M${k * 48} ${-seat - 22 - rise} L${kx} ${-seat + 26 - 18 * q} L${k * (84 - 26 * q)} ${-34 - 46 * q}`; line(c, l, 84); line(c, l, 68, p.low); const x = k * (68 - 26 * q), y = -4 - 46 * q; c.save(); c.translate(x + k * 16, y); c.rotate(k * .5 * q); shape(c, `M${-k * 16} 0 q0 -30 ${k * 22} -30 q${k * 34} 4 ${k * 40} 24 q0 8 ${-k * 8} 8Z`, p.shoe || '#4a2a18', 6); c.restore(); }
+  if (p.lap) { const y = -seat - 64 - rise; shape(c, `M-70 ${y} C-150 ${y + 20} -158 ${y + 80} -150 ${y + 130} L-136 -52 Q0 -34 136 -52 L150 ${y + 130} C158 ${y + 80} 150 ${y + 20} 70 ${y}Z`, p.lap, 8); for (const k of [-3, -2, -1, 0, 1, 2, 3]) line(c, `M${k * 27} ${y + 104 + 6 * k * k} L${k * 34} -66`, 4, 'rgba(20,10,20,.38)'); line(c, `M-142 ${y + 96} Q0 ${y + 130} 142 ${y + 96}`, 5, 'rgba(20,10,20,.42)'); line(c, 'M-134 -62 Q0 -44 134 -62', 9, p.border || p.lap); }
   c.save(); c.beginPath(); c.rect(-700, -1500, 1400, 1500 - seat - 34 - rise * .4); c.clip(); c.translate(0, up); drawPerson(c, { ...p, flat: 1 }, { ...o, only: 'body' }); c.restore();
   c.save(); c.translate(0, up); drawPerson(c, { ...p, flat: 1 }, { ...o, only: 'arms' }); c.restore();
 }
