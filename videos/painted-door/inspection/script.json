@@ -1,43 +1,43 @@
 {
  "gate": "script",
- "round": 1,
- "passed": false,
- "time": "2027-01-01 19:12 UTC",
+ "round": 3,
+ "passed": true,
+ "time": "2027-01-01 19:14 UTC",
  "subject": "script.txt",
- "subject_sha": "0438c0c3adcfac2c4c7539a34056e1f7f349ff056114d8b9fd7a508e92cc0e3b",
+ "subject_sha": "f916d4e8aeb7a62f888ee021459f6dad644ea683890a8f9ee164b27c96e2e864",
  "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
  "items": {
   "S1": [
    "na",
-   "sources.md declares original fiction: no line is told as true, no real person or named place appears, so there are no sources to open"
+   "sources.md declares original fiction; no line is told as true, no real person or named place in lines 1-18, so no sources to open"
   ],
   "S2": [
    "pass",
-   "ran script-check: 9 pass, 2 warn, 1 fail; the only FAIL is 'You see', listed as switched off in approved.md"
+   "ran script-check on the current file: 9 pass, 2 warn, 1 fail; the only FAIL is 'You see', listed as switched off in approved.md"
   ],
   "S3": [
    "pass",
-   "each line has a thing to draw: door and brush, hatter, belt, broom, bare feet, paint pots, apron, window and bread; line 14 (hiding, whispering) is the weakest and is reported under S4"
+   "repaired line 5 is drawable: belt pulled one notch tighter; other lines unchanged, each with door, brush, broom, apron, window or bread"
   ],
   "S4": [
-   "fail",
-   "read in order: line 14 'The other colours just hide the blue' does not follow; blue was never one of her colours (line 2) and a stranger cannot tell what is hidden from whom"
+   "pass",
+   "read lines 4-6 around the repair: she paints, hatter tightens his belt and suspects a sweetheart, then waits with a broom; follows, and line 17 pays off the belt"
   ],
   "S5": [
    "pass",
-   "searched videos/*/script.txt for door, paint, hat, bread, belt, secret, growl: no door-signal or secret-bread premise found; only the 'mocker copies it too' ending repeats, noted under also"
+   "grepped videos/*/script.txt for belt, notch, sweetheart, broom, door painting: only an unrelated 'one notch higher' in avalanche-cannon"
   ],
   "S6": [
    "pass",
-   "hatter, woman and families are all unnamed and invented; nobody dies"
+   "hatter, woman, girl and families are unnamed and invented; nobody dies"
   ],
   "S7": [
    "pass",
-   "last line 'Next evening... the hatter is painting his door too' answers line 1 'Every evening... paints her front door'"
+   "line 18 'Next evening, she paints her door orange' answers line 1 'Every night at sunset... paints her front door'"
   ],
   "EN-S1": [
    "pass",
-   "openly made up: no 'true story' or real-fact line; publish.md does not exist yet, so the fiction label in the description is still to be written"
+   "openly made up: no 'true story' or real-fact line; the fiction label in the description is still to be written (no publish.md yet)"
   ],
   "EN-S2": [
    "pass",
@@ -45,24 +45,18 @@
   ],
   "EN-S3": [
    "fail",
-   "line 1 is the odd act alone, without 'not to..., but to...'; approved.md switches this off on purpose, and the odd act only lands after 'Every evening, at the top of a steep street'"
+   "line 1 is still the odd act alone with no 'not to..., but to...'; unchanged, left so on purpose per approved.md"
   ],
   "EN-S4": [
-   "fail",
-   "mockery line 3, calm hero line 4, hat/belt gag and last-line gag are there; there is no 'It's like' picture to make the blue-door rule clear (only 'like a guard dog', line 15)"
+   "pass",
+   "mockery line 3, calm hero line 4, both nights lines 13-14 and 18, It's like line 15, belt gag lines 5 and 17; 'You see' switched off for made-up mystery"
   ],
   "EN-S5": [
    "pass",
-   "'The Woman Who Painted Her Door Every Night': The...Who shape, 8 words, reason not given away"
+   "title.txt 'The Woman Who Painted Her Door Every Night': The...Who shape, 8 words, reason not given away"
   ]
  },
  "faults": [
-  {
-   "id": "S4",
-   "at": 56,
-   "what": "Line 14, the key to the mystery, is muddled: 'The other colours just hide the blue' (blue never appeared in line 2's list, and 'hide' from whom is unsaid), then 'mothers whisper the secret' and 'loudmouths' are crammed into the same sentence. A viewer cannot work out the signal rule. Say plainly that any other colour means no bread and is there so that outsiders cannot guess that blue is the sign.",
-   "weight": "serious"
-  },
   {
    "id": "EN-S3",
    "at": 0,
@@ -70,46 +64,10 @@
    "weight": "small"
   },
   {
-   "id": "EN-S4",
-   "at": 56,
-   "what": "No 'It's like' picture; one would help the signal rule",
-   "weight": "small"
-  },
-  {
-   "at": 19,
-   "what": "Lines 5-6: 'tightens his belt another notch' (no first notch, and it has nothing to do with a sweetheart) and then 'catch the man' with a broom: why a sweetheart angers him is never given",
-   "weight": "small"
-  },
-  {
-   "at": 28,
-   "what": "Line 7: the barefoot visitor is never tied to the bread in words, and no door colour is given for that night; the picture must show it is a hungry child",
-   "weight": "small"
-  },
-  {
-   "at": 32,
-   "what": "Line 8: 'he's had enough' follows him sleeping through; enough of what is unclear",
-   "weight": "small"
-  },
-  {
-   "at": 50,
-   "what": "Lines 12-13: she was never shown baking and the line does not say whose window opens; 'her back window' would fix it",
-   "weight": "small"
-  },
-  {
    "at": 66,
-   "what": "Last line: which colour does the hatter paint? He has no bread, so blue would send hungry people to him; name a non-blue colour so it reads as him helping keep the secret",
-   "weight": "small"
-  },
-  {
-   "at": 66,
-   "what": "The 'now the mocker does it too' ending was already used in cow-magnets and buried-underwear",
-   "weight": "small"
-  },
-  {
-   "at": 0,
-   "what": "Title says 'Every Night', the script says 'Every evening'",
+   "what": "Paint pots: words still have the hatter take all her paint (line 8) and never return it before line 18 paints orange. answers.md says the storyboard shows him bringing them back, but no storyboard exists in the folder yet; the plan gate must check that picture",
    "weight": "small"
   }
  ],
- "summary": "The story is drawable and the apron turn is strong, but the explanation in line 14 is muddled, so the payoff of the mystery does not land. Sent back for that; the other points are small (nothing was heard, script judged by reading only)."
+ "summary": "Repair check: 'tightens his belt a notch' fixes the awkward line 5 and breaks nothing beside it. The paint-pot fix is only a promise for the picture, to be checked at the plan gate; judged by reading, nothing was heard."
 }

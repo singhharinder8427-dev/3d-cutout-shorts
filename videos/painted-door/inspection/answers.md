@@ -8,3 +8,7 @@
 - Window: "Her back window". She is seen baking in the picture; chimney smoke in the storyboard.
 - Last line: changed; no "the mocker does it too" any more. She paints orange (no bread) and the hatter is sad.
 - Title "Every Night": line 1 now says "Every night".
+
+## Round 2 small faults
+- Line 5 "pulls his belt in a hole": changed to "tightens his belt a notch".
+- Line 8 paint pots: the picture shows the hatter bringing them back after the night at the window (storyboard), before line 18.

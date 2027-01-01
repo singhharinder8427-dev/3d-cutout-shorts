@@ -1,0 +1,78 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2027-01-01 19:13 UTC",
+ "subject": "script.txt",
+ "subject_sha": "9786257f3241799cc2701dba6dd2621df3f1ab2d017ea815371508dbe368be3d",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "na",
+   "sources.md declares original fiction: no line is told as true, no real person or named place appears, so there are no sources to open"
+  ],
+  "S2": [
+   "pass",
+   "ran script-check: 9 pass, 2 warn, 1 fail; the only FAIL is 'You see', listed as switched off in approved.md"
+  ],
+  "S3": [
+   "pass",
+   "each line has a thing to draw: door and brush, hatter, belt, broom, bare feet, paint pots, apron, window and bread; line 14 (hiding, whispering) is the weakest and is reported under S4"
+  ],
+  "S4": [
+   "pass",
+   "read lines 1-18 in order: blue is now in line 2, lines 13-14 say plainly blue means free loaves and any other colour means none, line 12 says whose window opens; the sweetheart, barefoot girl and 'stiff and cross' steps now follow. One new small gap at line 18 (paint never returned)"
+  ],
+  "S5": [
+   "pass",
+   "searched videos/*/script.txt for door, paint, hat, bread, belt, secret, growl: no door-signal or secret-bread premise found; only the 'mocker copies it too' ending repeats, noted under also"
+  ],
+  "S6": [
+   "pass",
+   "hatter, woman and families are all unnamed and invented; nobody dies"
+  ],
+  "S7": [
+   "pass",
+   "last line 'Next evening... the hatter is painting his door too' answers line 1 'Every evening... paints her front door'"
+  ],
+  "EN-S1": [
+   "pass",
+   "openly made up: no 'true story' or real-fact line; publish.md does not exist yet, so the fiction label in the description is still to be written"
+  ],
+  "EN-S2": [
+   "pass",
+   "237 words, about 68 s at 210 wpm by script-check, inside 225-240"
+  ],
+  "EN-S3": [
+   "fail",
+   "line 1 is still the odd act alone, no 'not to..., but to...'; left so on purpose and listed in approved.md, the act now lands within the first sentence"
+  ],
+  "EN-S4": [
+   "pass",
+   "mockery line 3, calm hero line 4, It's like picture now at line 15, blue and non-blue nights both shown (lines 13-14, 18), belt gag lines 5 and 17, gag in line 18; 'You see' is switched off for made-up mystery stories"
+  ],
+  "EN-S5": [
+   "pass",
+   "'The Woman Who Painted Her Door Every Night': The...Who shape, 8 words, reason not given away"
+  ]
+ },
+ "faults": [
+  {
+   "id": "EN-S3",
+   "at": 0,
+   "what": "Hook lacks the 'not to..., but to...' shape (deliberate, per approved.md)",
+   "weight": "small"
+  },
+  {
+   "at": 66,
+   "what": "New with the repaired last line: line 8 has the hatter march off with all her paint and nothing gives it back, yet line 18 has her painting the door orange. Show him carrying the pots back (at line 17 or 18) in the picture, or say so in words",
+   "weight": "small"
+  },
+  {
+   "at": 19,
+   "what": "Line 5: 'pulls his belt in a hole' reads awkwardly and can be heard as putting the belt into a hole; the picture must show him tightening it, since line 17 pays it off",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check: the serious fault is gone, the blue-door rule is now clear and the It's like line helps it. Two small things remain in the repaired lines plus the deliberate hook shape; 238 words, script-check's only FAIL is the switched-off 'You see'; judged by reading, nothing was heard."
+}
