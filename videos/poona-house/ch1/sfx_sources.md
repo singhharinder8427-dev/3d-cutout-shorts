@@ -89,3 +89,33 @@ From the research collection FSD50K (Hugging Face `Fhrozen/FSD50k`), whose own l
 | 406716 | dev | Tea Cups Clinking_quiet and soft.wav | tlcolbe |
 | 348024 | eval | Rain on Canvas 01.wav | mikala_oidua |
 | 361030 | dev | splat2.ogg | gprosser |
+| 389804 | dev | Shattering Glass.wav | krnash |
+| 245410 | dev | breaking glass.wav | Spankous |
+| 203368 | dev | glass-shattering-hit_01.ogg | C_Rogers |
+| 203372 | dev | glass-shattering_04.ogg | C_Rogers |
+| 349905 | dev | Slow Motion Glass Shatter | benjaminharveydesign |
+| 418860 | dev | Coins.mp3 | LittleRainySeasons |
+| 85645 | dev | Coins.wav | yabeloko |
+| 391942 | dev | dropping coins | ssierra1202 |
+| 171037 | dev | jingles.wav | tweemaster1 |
+| 431156 | dev | Rattling_chain_necklace_01.wav | _Stregone_ |
+| 50048 | dev | pot_crash.wav | dADDoiT |
+| 265003 | dev | two knocks.wav | sethlind |
+| 144946 | dev | Knock_3b.wav | Adam_N |
+| 152898 | dev | Dropping keys on the floor  | davidkyoku |
+| 157916 | eval | Keys jangling then dropped.wav | lolamadeus |
+| 125385 | eval | Keys Table.wav | thegoose09 |
+| 331656 | dev | Keyboard Typing | Trollarch2 |
+| 263483 | dev | crow wings flutter.wav | lwdickens |
+| 426271 | dev | cough_female.m4a | Clurky |
+| 369639 | dev | 01-29 Footsteps, Wood, Barefoot, Running 1.wav | SpliceSound |
+| 218291 | dev | 01-18 Footsteps, Tile, Female Heels, Running V2.wav | SpliceSound |
+| 316924 | dev | Footsteps Running Away Fading | Rudmer_Rotteveel |
+| 373290 | dev | Flute - vibrato sustain - A5 (LDFlute_susvib_A4_v1_1.wav) | Samulis |
+| 373286 | dev | Flute - non-vibrato sustain - C5 (LDFlute_susNV_C4_v3_1.wav) | Samulis |
+| 373278 | dev | Flute - non-vibrato sustain - E5 (LDFlute_susNV_E4_v1_1.wav) | Samulis |
+| 373299 | dev | Flute - vibrato sustain - E5 (LDFlute_susvib_E4_v1_2.wav) | Samulis |
+| 260124 | dev | Indoor adult murmur, couple.wav | SpliceSound |
+| 260121 | dev | Indoor adult murmur, small group.wav | SpliceSound |
+| 406646 | dev | Blowing Out Candle_softer.wav | tlcolbe |
+| 362761 | dev | coin spinning on ceramic plate.wav | tec studios |

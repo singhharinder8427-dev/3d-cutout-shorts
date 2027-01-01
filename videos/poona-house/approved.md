@@ -34,3 +34,4 @@
 - 1 Jan 2027: "Meanwhile build the story board for remaining parts ... we dont want to do it one by one": storyboards of chapters 5 to 9 drawn together (`boards/ch5.js` to `ch9.js`), waiting for approval. From now on: batches, not one chapter at a time.
 - 1 Jan 2027: "Approve, build 5 to 9" (storyboards of chapters 5 to 9). All five built together, stills and QA sheets first, render only after the next yes.
 - "Approve, build 5 to 9" (1 Jan 2027): chapters 5 to 9 are built, 128 shots, stills and QA sheets shown. NOT rendered: waits for their yes.
+- "Render 5 to 9" (1 Jan 2027): yes to render, with sound and captions.
