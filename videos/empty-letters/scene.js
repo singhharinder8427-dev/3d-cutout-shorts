@@ -40,11 +40,11 @@ const who = (n) => (a, C, words) => [n, () => C[n].mesh, words];
 const F = (n, words, min = 0.03) => (a, C) => ({ keys: words, focus: [[n, () => C[n].mesh, words, min]] });
 const BEATS = [
   [0, ['clerk'], F('clerk', [6, 10])], [20, ['boss'], F('boss', [26, 31])], [32, ['boss'], F('boss', [33, 38])], [39, ['clerk'], F('clerk', [42, 45])],
-  [46, [], () => ({ keys: [48, 54] })], [60, ['post', 'boss'], F('post', [62, 68])], [74, ['boss'], F('boss', [76, 80])], [81, ['boss'], F('boss', [86, 95])],
+  [46, [], () => ({ keys: [48, 54] })], [60, ['post', 'boss'], F('post', [62, 68])], [74, ['boss'], F('boss', [76, 78])], [81, ['boss'], F('boss', [86, 95])],
   [96, ['boss'], F('boss', [102, 109])], [111, ['florist', 'boss'], F('boss', [120, 124])], [125, ['florist', 'boss'], F('florist', [128, 134])],
   [135, ['boss', 'clerk'], F('boss', [140, 146])], [150, ['boss'], F('boss', [154], 0.01)], [155, ['post'], F('post', [157, 166])], [167, ['post'], F('post', [169, 176])],
-  [177, ['boss'], F('boss', [191])], [192, ['post', 'boss'], F('post', [201])], [202, ['sneak'], F('sneak', [206, 214])], [215, ['sneak'], F('sneak', [221, 225])], [226, ['clerk', 'sneak'], F('clerk', [232, 237])],
-].map(([word, stars, st]) => ({ word, build: (s) => beat(s, stars, st) }));
+  [177, [], () => ({ keys: [191] })], [192, ['post', 'boss'], F('post', [201])], [202, ['sneak'], F('sneak', [206, 214])], [215, ['sneak'], F('sneak', [221, 225])], [226, ['clerk', 'sneak'], F('clerk', [232, 237])],
+].map(([word, stars, st], i) => ({ word, size: [0, 8, 9].includes(i) ? 'wide' : undefined, build: (s) => beat(s, stars, st) }));
 void who;
 const SHOTS = onWords(WORDS, BEATS); SHOTS[SHOTS.length - 1].to = LEN;
-export default film({ words: WORDS, tech: { pcss: true, ao: true, sunSize: 0.018 }, shots: SHOTS.map((s) => ({ from: s.from, to: s.to, build: () => s.build(s) })) });
+export default film({ words: WORDS, tech: { pcss: true, ao: true, sunSize: 0.018 }, shots: SHOTS.map((s) => ({ from: s.from, to: s.to, size: s.size, build: () => s.build(s) })) });
