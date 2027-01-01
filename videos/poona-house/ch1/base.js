@@ -1,6 +1,6 @@
 // Chapter 1: the closed room (metres; bed along x, the camera's side is +z). Times and moves live in time.js.
 import * as THREE from 'three';
-import { paintedTexture, roundedBox, merge } from 'cutout';
+import { paintedTexture, roundedBox, merge } from 'cutout'; import { wallMaps } from './relief.js';
 export const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z), TAU = Math.PI * 2, lerp = (a, b, k) => a + (b - a) * k;
 export const sm = (a, b, x) => { const u = Math.min(1, Math.max(0, (x - a) / (b - a))); return u * u * (3 - 2 * u); };
 export const hash = (a, b = 0) => { const s = Math.sin(a * 127.1 + b * 311.7) * 43758.5453; return s - Math.floor(s); };
@@ -20,8 +20,8 @@ export const BED = { len: 1.76, wid: .86, top: .56, leg: .42, z: -.12 };
 export function room(w) {
   const s = w.scene, add = (o) => (s.add(o), o); s.background = new THREE.Color('#0b080c');
   const ft = FLOOR(0), fb = FLOOR(1); const floor = add(mesh(new THREE.PlaneGeometry(7.2, 6.4).rotateX(-Math.PI / 2), mat('#ffffff', { map: ft, bumpMap: fb, bumpScale: 1.4, roughness: .62 }), 0, 0, .7, false)); floor.name = 'ground';
-  const wt = WALL(), wm = mat('#ffffff', { map: wt, roughness: .96 }); const H = 3.1;
-  w.backWall = add(mesh(new THREE.PlaneGeometry(6, H), wm, 0, H / 2, -2.3, false)); w.wallMat = wm; add(mesh(new THREE.PlaneGeometry(6.4, H).rotateY(Math.PI / 2), wm, -2.9, H / 2, .9, false)); add(mesh(new THREE.PlaneGeometry(6.4, H).rotateY(-Math.PI / 2), mat('#ffffff', { map: wt, roughness: .96, emissive: '#ffffff', emissiveMap: wt, emissiveIntensity: .13 }), 2.9, H / 2, .9, false));
+  const H = 3.1, wp = wallMaps('ph', 6.2, H, [150, 146, 118], { seed: 13, peel: .6, dado: [.3, [98, 56, 42]], line: [216, 196, 138], px: 300, cap: 2048, soot: .5, low: .08 }), wt = wp.map, wm = mat('#ffffff', { map: wt, normalMap: wp.normalMap, normalScale: new THREE.Vector2(.9, .9), roughness: .96 }); void WALL;
+  w.backWall = add(mesh(new THREE.PlaneGeometry(6, H), wm, 0, H / 2, -2.3, false)); w.wallMat = wm; add(mesh(new THREE.PlaneGeometry(6.4, H).rotateY(Math.PI / 2), wm, -2.9, H / 2, .9, false)); add(mesh(new THREE.PlaneGeometry(6.4, H).rotateY(-Math.PI / 2), mat('#ffffff', { map: wt, normalMap: wp.normalMap, roughness: .96, emissive: '#ffffff', emissiveMap: wt, emissiveIntensity: .13 }), 2.9, H / 2, .9, false));
   const dark = wood('dark', '#4a2c1c'), mid = wood('mid', '#7a4c2e'), dm = mat('#ffffff', { map: dark, roughness: .6 }), mm = mat('#ffffff', { map: mid, roughness: .55 }), iron = mat('#33333a', { roughness: .4, metalness: .6 }), brass = mat('#d6a43c', { roughness: .3, metalness: .7, emissive: '#5a3a08', emissiveIntensity: .35 });
   add(mesh(roundedBox(5.8, .14, .05, .01), dm, 0, .07, -2.27)); w.ceiling = new THREE.Group(); s.add(w.ceiling); w.ceiling.add(mesh(new THREE.PlaneGeometry(6, 6.4).rotateX(Math.PI / 2), mat('#3a2a20'), 0, H, .9, false)); for (let i = 0; i < 5; i++) w.ceiling.add(mesh(roundedBox(6, .2, .16, .02), dm, 0, H - .1, -2 + i * 1.1, false));
   // the door, shut, with its bolt across: seen behind the boy

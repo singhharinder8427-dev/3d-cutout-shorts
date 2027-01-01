@@ -25,3 +25,4 @@
 - 1 Jan 2027: "Render both chapters" (yes to the full render of chapters 2 and 3).
 - 1 Jan 2027, chapters 2 and 3 watched (said in Hindi): very scary feeling, sound effects "number one", character building, story building, suspense, the boy in the air and all the cuts perfect; "this video will go viral". ONE thing missing: **the scenes are not as detailed as in our Shorts**. Examples given: names on the books, more behind Miss Kohn when she comes, trees and more in the scenes. Asked first: does this use more resources, yes or no? They decide after the answer. Nothing to be changed before that.
 - 1 Jan 2027: "Detail 3 shots first" (street, bookshelf, Miss Kohn under the banyan; before/after stills and real render time; then they decide about the rest).
+- 1 Jan 2027: "Detail all 3 chapters" (after seeing the 3 detailed shots). Order: detail everything, stills, then STOP; render only after their yes. Acting, cameras, timing, sound unchanged.

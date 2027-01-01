@@ -19,3 +19,11 @@ Found only in the real frames, so always look for them: a pose held still for 2 
 `house/rich.js` (old plaster over brick, earth, real leaves, tiles, signs, pots, sacks, cow, well, bicycle, diya ...), `house/rich_ch2.js` (`richStreet`, `richShelf`, `richLane`, `spine`). Contact shadows and soft shadows are on for all of chapter 2 (`tech` in `ch2/scene.js`): the other 14 shots have NOT been looked at with them yet.
 Measured, full HD, 4 workers, the same 60 frames: street 0.19 -> 0.41 s a frame, shelf 0.14 -> 0.24, banyan 0.20 -> 0.36. Setting up a detailed shot takes about 20 s more.
 `qa.html?shots=1,3,6` checks only those shots.
+
+## Full detail, all three chapters (1 Jan 2027, "Detail all 3 chapters")
+- `ch1/relief.js`: walls and floors with relief (plaster, brick, cracks, flower tiles). `house/spines.js`: 26 named book backs. `house/deco.js`: `dress(w, [[name, ...], ...])`, everything a room is dressed with.
+- `house/rich_ch1.js`, `rich_ch2.js`, `rich_ch3.js`: each chapter's own extra detail. Contact shadows and soft shadows (`tech`) are on in all three.
+- Acting, cameras, cuts, sound and voice are unchanged. The chair in ch2 shot 13 stands alone on purpose: nothing near it.
+- Checks: every shot, pen/watch/book/letter inside a hand = 0, no head newly cut or hidden.
+- Measured at full HD, 4 workers, 60 frames each: 0.29 (ch1), 0.21 (ch2), 0.30 (ch3) s/frame, plus set-up per shot.
+- `house/stills_times.txt` + `house/stills_sheet.py` make the chapter sheets and before/after. Not rendered yet: waiting for the user's yes.
