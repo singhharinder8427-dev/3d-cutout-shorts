@@ -30,3 +30,5 @@
 - 1 Jan 2027, after the detailed chapters 1 to 3: "Everything is perfect, just perfect... details are on point." **Chapters 1, 2 and 3 are LOCKED: "We won't fix anything else."** From chapter 4 on: more detailed still, "everything should have meaning, should look real". Named as not detailed enough: the ant on the sill under the floating feet (ch3), the train (ch3). The standard is in `DETAIL.md`.
 - 1 Jan 2027: the user sent all recordings for chapters 4 to 9 (narrator in one file, four short lines of other people). Placed per chapter, see `takes.md`. Storyboard of chapter 4 drawn (`boards/ch4.js`), waiting for the user's approval.
 - 1 Jan 2027: "Approve, build Chapter 4" (storyboard of 20 shots). Stills and QA sheet first, render only after the next yes.
+- 1 Jan 2027: "Render Chapter 4": rendered with sound and captions, `ch4/out/pune-house-chapter-4.mp4` (97.5 s).
+- 1 Jan 2027: "Meanwhile build the story board for remaining parts ... we dont want to do it one by one": storyboards of chapters 5 to 9 drawn together (`boards/ch5.js` to `ch9.js`), waiting for approval. From now on: batches, not one chapter at a time.

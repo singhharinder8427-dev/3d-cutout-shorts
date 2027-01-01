@@ -1,4 +1,4 @@
-# Recorded sounds in the film (chapters 1 to 3): all public domain (CC0 1.0)
+# Recorded sounds in the film (chapters 1 to 4): all public domain (CC0 1.0)
 
 From the research collection FSD50K (Hugging Face `Fhrozen/FSD50k`), whose own list gives each clip's licence (read 31 Dec 2026). Page of a clip: `https://freesound.org/s/<id>/`. No Epidemic Sound, no code-made sound: the heartbeat is a recorded thud, filtered.
 
@@ -72,3 +72,20 @@ From the research collection FSD50K (Hugging Face `Fhrozen/FSD50k`), whose own l
 | 434352 | dev | 2 distant thunder claps.wav | mattoad |
 | 419471 | dev | 15 - glass bottles.wav | 14G_Panska_Vagnerova_Adela |
 | 154509 | dev | Laugh 4.wav | ecfike |
+| 250133 | dev | Egg cracking.wav | FngerSounds |
+| 395423 | dev | Bone break/crack 4 | ihitokage |
+| 148972 | dev | Squelch_4.wav | Adam_N |
+| 395593 | eval | Fly.wav | BeeProductive |
+| 232918 | dev | Key In Door.mp3 | bmusic92 |
+| 261465 | dev | Wooden Door opening and closing with key | kd_jack |
+| 386427 | dev | Water + glass bottle , sloshing 1 | giddster |
+| 388014 | dev | bucket sloshing.mp3 | supersplat1 |
+| 138073 | dev | mop_dripping_in_water_bucket.wav | daboy291 |
+| 389656 | dev | Dripping water; close.wav | TylerAM |
+| 427297 | dev | CABINET CLOSE.wav | tmrobin1 |
+| 427296 | dev | CABINET OPEN.wav | tmrobin1 |
+| 347353 | eval | Squeaky cork pull | Kinoton |
+| 332112 | dev | newspaper_open_point.wav | rambler52 |
+| 406716 | dev | Tea Cups Clinking_quiet and soft.wav | tlcolbe |
+| 348024 | eval | Rain on Canvas 01.wav | mikala_oidua |
+| 361030 | dev | splat2.ogg | gprosser |

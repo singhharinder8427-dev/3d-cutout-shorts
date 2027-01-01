@@ -34,3 +34,9 @@ Measured, full HD, 4 workers, the same 60 frames: street 0.19 -> 0.41 s a frame,
 - Ours, not record: the last shot (egg turning, shadow of a hand that is not there: the hand is drawn with colorWrite off, only its shadow shows), the egg seller, the guest's looks, the fly, the ants, the wording of the diary line.
 - To do after the yes: sound (bottle clink, air, cork, liquid, egg splats, key, fly, rain), captions, render.
 - Sheets pick the newest still of a second (old ones stay in `out/stills`).
+
+## Storyboards of chapters 5 to 9 (1 Jan 2027), drawn together, waiting for the user's approval
+`boards/kit.js` (short sketch helpers), `ch5.js` 21 shots 1:44, `ch6.js` 28 shots 2:11, `ch7.js` 26 shots 1:59, `ch8.js` 26 shots 1:58, `ch9.js` 27 shots 2:05; `boardsN.html` draws sheet N into `out/` (`storyboard_chN.png`). Film in all about 16 minutes.
+Threads through the chapters (build them in where they start): corks with dates on the sill (5, 8, 9) · her diary in pencil from chapter 5 on · marbles (5, 6) · slipper in the passage (6) · the wooden horse goes to the boy (7), the album (8), the table (9) · the bent flame (2, 8) · the pulled out sixth chair (2, 8, 9) · the picture turned to the wall, on the wall from chapter 5 on, turns in 9 · the gentle last inch (bottle 4, polish 6, boy's head and keys 9) · chalk rings round the bed legs (7).
+**Ours, not record**: gossip and the neighbour's pot, the ink on the page (5), the chair seat giving way, the coins with a hole (6), the horse, the Major's club, the boy's plate that stays, the shadow in the window (7), the cook, the half roti, who the album boy's horse was, the writing chalk, the night at the window, the floating things, faces (8), everything after "पर याद करो" except the two facts of how the boys were set down (9).
+Chapters 1 to 3 are locked: chapter 9 shows their moments again from new angles and must not claim details that are not in them.
