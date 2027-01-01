@@ -14,9 +14,19 @@
    "2027-01-01 19:24 UTC",
    "voice",
    "take received, extra script inspection allowed via parent"
+  ],
+  [
+   "2027-01-01 19:27 UTC",
+   "storyboard",
+   ""
+  ],
+  [
+   "2027-01-01 19:44 UTC",
+   "storyboard",
+   "storyboard v1"
   ]
  ],
- "stage": "voice",
- "note": "take received, extra script inspection allowed via parent",
- "time": "2027-01-01 19:24 UTC"
+ "stage": "storyboard",
+ "note": "storyboard v1",
+ "time": "2027-01-01 19:44 UTC"
 }
