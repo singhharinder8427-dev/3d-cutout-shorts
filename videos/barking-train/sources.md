@@ -8,14 +8,14 @@ Opened and read 2 Jan 2027, unless marked.
 - **F** Mental Floss, 17 Jan 2018: https://www.mentalfloss.com/transportation/trains/forget-horns-some-trains-japan-bark-dogs-scare-away-deer
 - **G** Norimono News, 13 Oct 2015 (iron, lion dung): https://trafficnews.jp/post/44164
 - **H** SoraNews24, 17 Oct 2015 (iron, lion dung): https://soranews24.com/2015/10/17/want-some-deer-this-revolutionary-lump-of-iron-is-guaranteed-to-bring-them-right-to-you/
-- **I** Norimono News, 9 Jun 2021 (a regular line fits barking speakers to its trains): https://trafficnews.jp/post/107818
+- **I** Norimono News, 9 Jun 2021 (a railway tries barking speakers on trains of a regular line): https://trafficnews.jp/post/107818
 - **J** The researchers' second paper, 2021, abstract only: https://www.jstage.jst.go.jp/article/rtriqr/62/4/62_287/_article/-char/en
 - **K** Inquirer (AFP), search extract only, page blocked: https://technology.inquirer.net/?p=71493
 - World Economic Forum answered 403, the BBC page could not be opened, NPR answered 403: not used.
 
 | Line | Fact | Sources |
 |---|---|---|
-| 1 | Speakers on a train in Japan play dog barking to keep deer off the line; trains on a regular line did it in 2021 | A, B, C, D, I |
+| 1 | Speakers on a train in Japan play dog barking to keep deer off the line; a regular line tried it in 2021 | A, B, C, D, I |
 | 5 | The snort is the deer's alarm call to other deer | A ("an alarm call emitted in case of danger"), C, D, F |
 | 6 | Deer come onto the lines; iron from the rails is one explanation | on the lines: A, D; iron: F, G, H. G and H both report one company's finding, so the script says "maybe" |
 | 7 | Fences, flashing lights, lion dung tried; no final answer | fences: A, B, F; lights: F (A and B: lights that warn the driver); lion dung: F, G, H |

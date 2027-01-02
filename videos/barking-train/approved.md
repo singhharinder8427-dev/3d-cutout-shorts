@@ -3,3 +3,6 @@
 ## For the storyboard
 - Hero sounds: the snort (lines 2, 9, 16) and the barks (1, 13, 17, 20). Each gets a gap after its sentence.
 - If the take runs over 76 s: first cut line 4, then line 12.
+- Lines 12-13: the herd scene is at the crossing right beside the station, so the stationmaster is there and his dog is seen ASLEEP before line 13 (he slept through the brakes: that is the joke).
+- Line 4: she looks calm and pleased, so the snort reads as on purpose, not as a fault.
+- Line 20 is staging: the description says these were tests and a trial, not regular service everywhere.
