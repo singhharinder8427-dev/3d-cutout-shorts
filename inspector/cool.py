@@ -6,7 +6,7 @@ or summer looks like summer: that is judged by eye (EN-P5). One picture alone is
 import glob, os, subprocess, sys
 import cv2, numpy as np
 # Called too orange: Airship rope +19.9, Cherry +19.6, Elephant fence +14.1, Buried underwear +19.7. Called "all shooted in winter": -10.7, -16.8, -16.9, -20.2, -27.8
-FILM, THUMB = (-6.0, 6.0), (-15.0, 0.0)     # ours, between the two verdicts; correct them with the next one
+FILM, THUMB = (0.0, 10.0), (-15.0, 0.0)     # ours. Film was -6 to +6; 2 Jan 2027 the user missed the warm colours (batch english-2 measured about +2 to +5). Correct with the next verdict
 PIC = ('.jpg', '.jpeg', '.png')
 def frames(p):
     if os.path.isdir(p): return [(os.path.basename(f), cv2.imread(f)) for f in sorted(glob.glob(f'{p}/*.jpg') + glob.glob(f'{p}/*.png'))]
