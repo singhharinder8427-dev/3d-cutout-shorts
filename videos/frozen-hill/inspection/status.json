@@ -14,9 +14,14 @@
    "2027-01-02 04:33 UTC",
    "voice",
    "take in, timing the words"
+  ],
+  [
+   "2027-01-02 04:40 UTC",
+   "storyboard",
+   "map, camera curve and storyboard"
   ]
  ],
- "stage": "voice",
- "note": "take in, timing the words",
- "time": "2027-01-02 04:33 UTC"
+ "stage": "storyboard",
+ "note": "map, camera curve and storyboard",
+ "time": "2027-01-02 04:40 UTC"
 }
