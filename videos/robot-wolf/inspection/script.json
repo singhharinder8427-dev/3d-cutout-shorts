@@ -1,84 +1,90 @@
 {
  "gate": "script",
- "round": 2,
+ "round": 3,
  "passed": true,
- "time": "2027-01-02 04:13 UTC",
+ "time": "2027-01-02 04:15 UTC",
  "subject": "script.txt",
- "subject_sha": "369f4cf522b1910f8f4af2007894027347be76e02c95fe6cf34e0d0ad1e3c6c8",
+ "subject_sha": "97a015308d97f5d073186b2686076e158aafa4c6cd97eaa1a34c9e4445f6e055",
  "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
  "items": {
   "S1": [
-   "fail",
-   "Line 16: the unsupported 'so' is gone, 'but in 2016' claims no cause. Line 18 now ties the surge to bears, held by C, D, E and H. But 'orders tripled' is flat, and only C and H's headline say it, probably one root; B, D and E say about 50 orders so far; D and E (AFP) add that this beats a usual year."
+   "pass",
+   "Opened A, B, C, the AFP report (Arab News copy) and the two wolf pages. Hold: 'just a wolf scarecrow', 2016, small factory, about 50 sounds with gunshots and human voices, farmers asking to keep it, 50 orders by mid-May 'more than the usual volume for an entire year', 1889/1905. The keep-it and order counts all go back to the maker. D and E gave me 403, so I read AFP elsewhere."
   ],
   "S2": [
    "pass",
-   "Ran script-check: 12 pass, 1 warning (256 words, about 73 s), 0 fail."
+   "Ran script-check: 12 pass, 1 warning (258 words, about 74 s), 0 fail."
   ],
   "S3": [
    "pass",
-   "New line 2 draws well: several workers up one ladder. Line 18 now has bears in a town to draw, better than bare orders. Lines 14 and 15 still need a prop or action in the storyboard."
+   "Lines 1-13 and 19 are all actions. Lines 14 (fifty sounds) and 15 (jump scare) are the two weakest to draw and need an action in the storyboard."
   ],
   "S4": [
-   "pass",
-   "Line 11 'in the wolf's field' is clear at once. Line 14 now names the wolf, so the hanging 'it' is gone. Line 7 'So he hands' follows line 6. One new loose word, 'like it' in line 16, listed under also."
+   "fail",
+   "Line 14 'And it has about fifty sounds' follows 'the neighbour jumps into his scarecrow's arms': the nearest 'it' is the scarecrow. Rest follows; everyone is introduced before acting."
   ],
   "S5": [
-   "pass",
-   "Searched videos/*/script.txt for ladder and climbing: Cherry helicopter line 2 has ladders toppling, Cow eyes line 13 a neighbour up a tree; nobody runs up a ladder in fright. The dive joke is gone."
+   "fail",
+   "Searched videos/*/script.txt: no scarecrow, leash or jump scare elsewhere. But the frame is close to Elephant fence: corn, 'at night' raiders in line 5, a mocking prop handed over, 'That night, the ground shakes' / 'the corn starts to shake', mocker ends as customer with his prop."
   ],
   "S6": [
    "pass",
-   "Repaired lines 2, 14, 16 to 18 name no real person and give nobody invented words; bears in line 18 are only 'wandered into towns', no deaths shown."
+   "No real person named; the quotes in lines 3 and 7 belong to an invented neighbour; no death shown, bears only 'wandered into towns'."
   ],
   "S7": [
    "pass",
-   "Line 19 unchanged: neighbour with a wolf, scarecrow holding the leash, answers lines 1 and 7. No subscribe."
+   "Line 19 pays off the leash of line 7 and the wolf of line 1; no subscribe."
   ],
   "EN-S1": [
    "pass",
-   "Line 16 'really built one like it' separates the film's wolf from the real one; sources.md lists the ladder's workers as our cartoon in the table, though its staging list still says 'behind the tractor'."
+   "sources.md lists neighbour, scarecrow, leash, ladder and the one-night test as invented, for the description; line 16 'really built' marks the true part."
   ],
   "EN-S2": [
    "fail",
-   "256 words by wc, only one fewer than round 1 and 16 over the 225-240 aim; about 73 s by the tool, under the accepted 76 s."
+   "258 words by wc, 18 over the 225-240 aim and longer than the 12 finished scripts I counted (226-255); about 74 s by the tool, inside the accepted 76 s."
   ],
   "EN-S3": [
    "pass",
-   "Line 1 unchanged: glowing red eyes, 'not for a horror movie, but to guard a field of corn'."
+   "Line 1: robot wolf with glowing red eyes, 'not for a horror movie, but to guard a field of corn'."
   ],
   "EN-S4": [
    "pass",
-   "Mockery 3, calm combing 4, You see 5, leash 7 and 19, both fields 9 to 13, jump scare 15, You see with 2016 in 16: all still there after the repair."
+   "Mockery 3, calm combing 4, stakes 5, leash 7 and 19, both fields 9-13, jump scare 15, You see with 2016 in 16, gag last in 19."
   ],
   "EN-S5": [
    "pass",
-   "'Why Japan Built a Robot Wolf' unchanged: 6 plain words, does not give the answer away."
+   "'Why Japan Built a Robot Wolf': 6 plain words, Why shape, reason not given away."
   ]
  },
  "faults": [
   {
+   "id": "S4",
+   "at": 14,
+   "what": "Line 14: 'it' points at the scarecrow or the neighbour of line 13. Say 'And the wolf has about fifty sounds'.",
+   "weight": "small"
+  },
+  {
    "id": "EN-S2",
-   "at": 18,
-   "what": "Length was not repaired: 256 words, 16 over the aim. The cuts went, but line 18 grew. Easy cuts: line 10 'Then the whole gang digs in', line 16 'really', line 6 'with its polite smile and straw hat' to 'in its straw hat'.",
+   "at": 14,
+   "what": "258 words, 18 over the aim. Possible cuts: 'really' in 16, 'in its straw hat' in 6 (line 9 shows the hat), 'And' in 14 and 17-18.",
    "weight": "small"
   },
   {
-   "id": "S1",
-   "at": 18,
-   "what": "Line 18 'orders tripled' rests on the maker's count in C, with H's headline probably the same root; B, D and E give about 50 orders, and D and E (both AFP) say that beats a usual year. 'orders beat a whole normal year' is safer: every count agrees with it.",
+   "id": "S5",
+   "at": 8,
+   "what": "Same skeleton and some near-same wording as Elephant fence (corn, night raid, 'That night, the ... shakes', mocker turned customer). The jokes themselves are new. Another crop is allowed by the brief (melons, rice), or at least reword line 8.",
    "weight": "small"
   },
   {
-   "at": 16,
-   "what": "Line 16 'built one like it': the nearest 'it' is the real wolves or the jump scare, not the film's robot. 'a small factory really built a robot one' is clear.",
+   "at": 13,
+   "what": "The neighbour is suddenly in the field at night; no line puts him there. The storyboard must show him before line 13.",
    "weight": "small"
   },
   {
-   "at": 2,
-   "what": "sources.md, 'Invented staging', still says 'the workers behind the tractor'; that list goes into the description and must say the ladder.",
+   "at": 13,
+   "what": "The result of the test is never said: whether the wolf's corn still stands. The picture must show it, his field eaten, the other whole.",
    "weight": "small"
   }
  ],
- "summary": "Repair check, full answer because round 1 had passed. Four of the six small faults are gone (cause in line 16, dive joke, hanging 'it', 'next door') and the bear link is now in line 18; length is not repaired, and 'tripled' is firmer than its sources. Nothing serious."
+ "summary": "Round 3, a full fresh read: facts hold against the pages I opened, though demand and farmers' reactions all come from the maker. Nothing serious; three small failed checks (a loose 'it' in line 14, 258 words, a frame close to Elephant fence) and two points for the storyboard."
 }

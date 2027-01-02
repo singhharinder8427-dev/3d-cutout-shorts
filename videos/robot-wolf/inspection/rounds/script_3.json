@@ -1,0 +1,90 @@
+{
+ "gate": "script",
+ "round": 3,
+ "passed": true,
+ "time": "2027-01-02 04:15 UTC",
+ "subject": "script.txt",
+ "subject_sha": "97a015308d97f5d073186b2686076e158aafa4c6cd97eaa1a34c9e4445f6e055",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Opened A, B, C, the AFP report (Arab News copy) and the two wolf pages. Hold: 'just a wolf scarecrow', 2016, small factory, about 50 sounds with gunshots and human voices, farmers asking to keep it, 50 orders by mid-May 'more than the usual volume for an entire year', 1889/1905. The keep-it and order counts all go back to the maker. D and E gave me 403, so I read AFP elsewhere."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 12 pass, 1 warning (258 words, about 74 s), 0 fail."
+  ],
+  "S3": [
+   "pass",
+   "Lines 1-13 and 19 are all actions. Lines 14 (fifty sounds) and 15 (jump scare) are the two weakest to draw and need an action in the storyboard."
+  ],
+  "S4": [
+   "fail",
+   "Line 14 'And it has about fifty sounds' follows 'the neighbour jumps into his scarecrow's arms': the nearest 'it' is the scarecrow. Rest follows; everyone is introduced before acting."
+  ],
+  "S5": [
+   "fail",
+   "Searched videos/*/script.txt: no scarecrow, leash or jump scare elsewhere. But the frame is close to Elephant fence: corn, 'at night' raiders in line 5, a mocking prop handed over, 'That night, the ground shakes' / 'the corn starts to shake', mocker ends as customer with his prop."
+  ],
+  "S6": [
+   "pass",
+   "No real person named; the quotes in lines 3 and 7 belong to an invented neighbour; no death shown, bears only 'wandered into towns'."
+  ],
+  "S7": [
+   "pass",
+   "Line 19 pays off the leash of line 7 and the wolf of line 1; no subscribe."
+  ],
+  "EN-S1": [
+   "pass",
+   "sources.md lists neighbour, scarecrow, leash, ladder and the one-night test as invented, for the description; line 16 'really built' marks the true part."
+  ],
+  "EN-S2": [
+   "fail",
+   "258 words by wc, 18 over the 225-240 aim and longer than the 12 finished scripts I counted (226-255); about 74 s by the tool, inside the accepted 76 s."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: robot wolf with glowing red eyes, 'not for a horror movie, but to guard a field of corn'."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery 3, calm combing 4, stakes 5, leash 7 and 19, both fields 9-13, jump scare 15, You see with 2016 in 16, gag last in 19."
+  ],
+  "EN-S5": [
+   "pass",
+   "'Why Japan Built a Robot Wolf': 6 plain words, Why shape, reason not given away."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S4",
+   "at": 14,
+   "what": "Line 14: 'it' points at the scarecrow or the neighbour of line 13. Say 'And the wolf has about fifty sounds'.",
+   "weight": "small"
+  },
+  {
+   "id": "EN-S2",
+   "at": 14,
+   "what": "258 words, 18 over the aim. Possible cuts: 'really' in 16, 'in its straw hat' in 6 (line 9 shows the hat), 'And' in 14 and 17-18.",
+   "weight": "small"
+  },
+  {
+   "id": "S5",
+   "at": 8,
+   "what": "Same skeleton and some near-same wording as Elephant fence (corn, night raid, 'That night, the ... shakes', mocker turned customer). The jokes themselves are new. Another crop is allowed by the brief (melons, rice), or at least reword line 8.",
+   "weight": "small"
+  },
+  {
+   "at": 13,
+   "what": "The neighbour is suddenly in the field at night; no line puts him there. The storyboard must show him before line 13.",
+   "weight": "small"
+  },
+  {
+   "at": 13,
+   "what": "The result of the test is never said: whether the wolf's corn still stands. The picture must show it, his field eaten, the other whole.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Round 3, a full fresh read: facts hold against the pages I opened, though demand and farmers' reactions all come from the maker. Nothing serious; three small failed checks (a loose 'it' in line 14, 258 words, a frame close to Elephant fence) and two points for the storyboard."
+}

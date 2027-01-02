@@ -34,9 +34,12 @@ Opened and read 2 Jan 2027, unless marked.
 - **No region named:** the maker is in Hokkaido, where the 2016 wolf was made for deer. Wild boar live further south, where it was tested against them (G). The film's village is invented.
 - **"Or a human voice":** A says shouting people, B and F human voices.
 
+- **Melons:** the pages speak of farm crops, a paddy and deer or boar damage in general, not of melons. The melon field is our staging and is named as such.
+- **Order counts and "wanted to keep it"** all go back to the maker: the description says "according to the maker".
+
 ## Invented staging (goes in the description)
-The neighbour, his words, his scarecrow and the leash; the workers on the ladder; the one-night test of two fields. The inventor is a role, no real name. The wolf is our own design with the same features.
+The melon field; the neighbour, his words, his scarecrow and the leash; the workers on the ladder; the one-night test of two fields. The inventor is a role, no real name. The wolf is our own design with the same features.
 **Gag check:** no leash, scarecrow or jump scare in any `videos/*/script.txt`.
 
 ## Other titles
-The Robot Wolf Everyone Laughed At · Why Farmers Trust a Robot Wolf · The Scarecrow That Howls Back · How a Robot Wolf Saved the Corn
+The Robot Wolf Everyone Laughed At · Why Farmers Trust a Robot Wolf · The Scarecrow That Howls Back · How a Robot Wolf Saved the Melons
