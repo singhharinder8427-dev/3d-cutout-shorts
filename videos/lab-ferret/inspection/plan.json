@@ -1,0 +1,178 @@
+{
+ "gate": "plan",
+ "round": 1,
+ "passed": false,
+ "time": "2027-01-02 04:48 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "bb1bd6d3aaa8d524683e294aed2b6aa9a91c375d1cd3f10fdf78edc0d4058458",
+ "sources": "ae072415063c67280a29487b1d8667288880d5614c7eeba563523ed9a1488ce9",
+ "items": {
+  "T1": [
+   "pass",
+   "Ran small.en on vo.wav myself: all 19 lines heard, last line complete ('just one happy ferret, asleep in her diaper'). Mishearings only: dry/try, mason/Meson, lunchbox."
+  ],
+  "T2": [
+   "pass",
+   "No wording difference between take and script; caption words follow words.json."
+  ],
+  "T3": [
+   "pass",
+   "trim.py only cuts silence, no stretching: 80.67 s to 73.66 s, 31 cuts."
+  ],
+  "T4": [
+   "pass",
+   "Measured every cut piece in take_original.wav: loudest 10 ms is -40.0 dB (cut at 64.87-65.13), so no consonant is in a cut; gaps under about 0.09 s left alone. By numbers, not by ear."
+  ],
+  "T5": [
+   "pass",
+   "68.56-73.38 s: last line has its own 0.21 s pause before it and words at the normal spacing; no speed-up."
+  ],
+  "B1": [
+   "pass",
+   "Followed the route in map.js landing by landing: every arrow is a path over ground or through an open pipe; no cut, fade or wipe; 73.75-74.8 s flies home to frame 0."
+  ],
+  "B2": [
+   "pass",
+   "Frame 0: swinging the ferret. 1.9 s release, 2.3 s inside the pipe behind her, 3.2 s diaper in front, 4.7 s out. Lens travels 0.74, 1.0, 4.6, 6.6 m in the first four seconds."
+  ],
+  "B3": [
+   "pass",
+   "Read all 19 beats without the words: each has an action and a result on a named word, and the order string, run, swab, steel, tray is clear as pictures. Framing trouble in beats 6 and 7 is under B11 and B10."
+  ],
+  "B4": [
+   "pass",
+   "Every named person has a feeling and an act in the beats table and in 'Every person, every beat', e.g. listener moves his ear along the pipe, far crew woman bites her nails."
+  ],
+  "B5": [
+   "pass",
+   "Prairie laboratory of 1971 is not in the used list; cast is new, hair, shirts and boots differ; no earlier script has a ferret, lunch box or hoodie. One echo, under 'also': the mocker's walrus moustache."
+  ],
+  "B6": [
+   "pass",
+   "Barn, tree line, buffalo, road, trestles, crates, drum, crane, blackboard, prairie flowers named; the open hall not looking empty is listed as a weak area to build first."
+  ],
+  "B7": [
+   "pass",
+   "'Every effect to its end' covers dive, bead, bite, spool, swab, hood, with what each leaves (tray of chips, dust on the crate, wrapper)."
+  ],
+  "B8": [
+   "pass",
+   "Three hero sounds with seconds; checked against the waveform: silences at 48.15 (0.35 s) and 50.94 (0.54 s), and short gaps at 57.11 and 59.76. Numbers only, not heard."
+  ],
+  "B9": [
+   "pass",
+   "route_check: 2.4 height turns per 10 s (limit 3); 1.42 held through the chief scenes, 1.38 through spool and hoodie."
+  ],
+  "B10": [
+   "fail",
+   "The route was tested (jolt 103, turn 321, 'no problems found'), but the test never asks whether people appear in view or can reach. I did: three sets of people pop into the open picture (4.6, 32.6, 43.0-43.2 s), and the welder in beat 7 stands 0.68 m from the pipe he is meant to be in up to the shoulder."
+  ],
+  "B12": [
+   "fail",
+   "Nearly every prop has its row and hand, but Felicia gets into a box that was snapped shut at 51.12 with no word how, the hamburger is laid in at 51.0 and the lid shut 0.12 s later, and the swab lies on the tray 'to the end' while the tray is taken away before 62.5."
+  ],
+  "B11": [
+   "fail",
+   "Last ten seconds fit (68.56-73.38: lid, empty wrapper, ferret on 'happy ferret'). But on 'droppings' (24.24) the welder whose sniff and thumb are the joke is outside the picture, x = 1.15 of the width."
+  ],
+  "EN-T1": [
+   "pass",
+   "Measured: sentence pauses 0.18-0.28 s, inside about 0.1-0.16 s. Longest 0.54 s at 50.94, over the usual 0.42, but it is the string that stops and is named as on purpose."
+  ],
+  "EN-B1": [
+   "pass",
+   "Green grass with straw seed heads, gold, purple and white flowers; light goes morning, noon, afternoon, late sun. No water in the story."
+  ],
+  "EN-B4": [
+   "pass",
+   "Table gives light, ground and natural colours for all 19 beats: high summer, brown soil, honey wood, blue sky, no veil."
+  ],
+  "EN-B6": [
+   "pass",
+   "Each row names two or more warm things with one or two strong ones in bold (orange tie, red string, red barn, rust hoodie, rust drum)."
+  ],
+  "EN-B5": [
+   "pass",
+   "8.90 s: chief's shocked face over the box with diaper and tail, blue sky behind, no caption, does not say why."
+  ],
+  "EN-B2": [
+   "pass",
+   "No mascot; 'no emblem anywhere'; Felicia is the story's own animal, not branding."
+  ],
+  "EN-B3": [
+   "pass",
+   "pace.py on this route: 3.7 m/s, 19.4 deg/s, 31.3 moves a minute, 20.7% still, all inside the limits; a move on nearly every line. The table answers only about half of Frozen fruit's 16 beats and the moves are fewer than its 37; only slow stretch is 71.8-73.4 on the last joke."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B10",
+   "at": 4.6,
+   "what": "The chief appears at the table (STAND from 4.6) while the lens looks straight at his place: it is at x -2.18, his head at 42% across and 37% down, 6.3 m away, and his spot is visible through the pipe's bright end from about 4.3 s. He pops in mid-picture in the first five seconds. Put him there from 0.",
+   "weight": "serious"
+  },
+  {
+   "id": "B10",
+   "at": 32.6,
+   "what": "The scientist appears at the ring (STAND from 32.6) during the chief's lip-synced bet: his spot is in view from 30.33 to 35.07, head at 15% across, 41% down, beside the chief. The storyboard says changes are always outside the picture. He leaves the trolley view at 28.8, so place him by 29.7-30.2, when the ring spot is out of view; Felicia must come with him.",
+   "weight": "serious"
+  },
+  {
+   "id": "B10",
+   "at": 43.1,
+   "what": "Crew woman (43.0), scientist and chief (43.2) appear at the west mouth while the lens flies straight at them: the spots are in view from 42.07, the crew woman's at 52% across, 13-17 m away. Three people pop into an open hall on 'Meson'. The scientist and chief are last seen at 41.87 and 41.73, so move them at about 41.95 and the crew woman earlier.",
+   "weight": "serious"
+  },
+  {
+   "id": "B10",
+   "at": 26.9,
+   "what": "The arm gag does not fit the map: the welder stands at x 13.12, the pipe's open end is at 13.8 and the chips at 15.1. Drawn arms reach about 0.65 m (kit README), so his hand only gets to the rim, not in to the shoulder with the cheek on the rim. Even with his shoulder at the rim the hand ends near 14.45, 0.65 m short, not a hand's breadth. On 'too deep' the chips at 15.1 are also at 91-103% of the width; route_check tests 14.9 there.",
+   "weight": "serious"
+  },
+  {
+   "id": "B11",
+   "at": 24.24,
+   "what": "On 'droppings' the welder is outside the picture (x 1.15); he is whole only from about 24.6, and by 25.0, in the same unbroken view, his arm must 'already' be in the glass pipe. Nose, sniff, thumb up and arm-in cannot fit in 0.4 s. Frame him on the word, or give the reaction to the scientist and start the welder with his arm in.",
+   "weight": "serious"
+  },
+  {
+   "id": "B12",
+   "at": 51.05,
+   "what": "The plant for the last joke is thin: hamburger laid in at 51.0, lid snapped at 51.12, and the box sits at 13-21% of the width, its left part cut, before it leaves the picture by 51.3. Start laying it in about 50.5 and centre the box.",
+   "weight": "small"
+  },
+  {
+   "id": "B12",
+   "at": 69.0,
+   "what": "Felicia is 'asleep in the box from 69.0', a box with two latches snapped shut at 51.12. Nothing says how she got in. Leave a latch or the lid open when it passes at about 63.9.",
+   "weight": "small"
+  },
+  {
+   "id": "B12",
+   "at": 62.5,
+   "what": "The swab 'lies on the west crate's tray to the end', but the tray is taken off before 62.5. One of the two rows is wrong.",
+   "weight": "small"
+  },
+  {
+   "at": 52.1,
+   "what": "Signs 100 FT and 200 FT are in view for about 0.14 s each and 300 FT for about 0.23 s (spots assumed a third apart) at 23-39 m/s; the listener's frightened face for 0.16 s. None can be read. The 300 FT sign should stand at the east mouth, still in the picture at 53 s.",
+   "weight": "small"
+  },
+  {
+   "at": 5.5,
+   "what": "The rat leaves the picture at about 5.5 s, so its scramble off the table (5.5-6.2, 'in the corner of the picture') is not seen; the fall has half a second.",
+   "weight": "small"
+  },
+  {
+   "at": 21.3,
+   "what": "The crew woman at the magnet in beat 5 has no entry in STAND or in 'Who changes place', so neither her framing nor her distance from the lens was tested.",
+   "weight": "small"
+  },
+  {
+   "at": 7.5,
+   "what": "The mocker is again a loud man with a walrus moustache, as in Empty crossroads, Stolen sun and Ice warship. Give the chief another face.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The story, the pictures and the lively route are strong, and the take is clean by measurement and speech recognition (I cannot hear it). Sent back for five staging faults that can be fixed in the map now: people popping into view at 4.6, 32.6 and 43 s, a welder whose reaction is off screen on its word, and an arm that cannot reach into the pipe."
+}
