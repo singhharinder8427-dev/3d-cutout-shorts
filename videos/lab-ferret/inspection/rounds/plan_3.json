@@ -1,0 +1,133 @@
+{
+ "gate": "plan",
+ "round": 3,
+ "passed": true,
+ "time": "2027-01-02 04:58 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "7688a0996100a93bdd85c260dbd4d0d729ab0fe00c34d06e4bc3d5c5c5569d83",
+ "sources": "b8adbb675978a1deb5c1181c16dcd9ca666e5a3835b334870a12dc2152cba75a",
+ "items": {
+  "T1": [
+   "pass",
+   "Ran small.en on vo.wav myself: all 19 lines heard, last line complete ('just one happy ferret, asleep in her diaper'). Mishearings only: dry/try, mason/Meson, lunchbox."
+  ],
+  "T2": [
+   "pass",
+   "No wording difference between take and script; caption words follow words.json."
+  ],
+  "T3": [
+   "pass",
+   "trim.py only cuts silence, no stretching: 80.67 s to 73.66 s, 31 cuts."
+  ],
+  "T4": [
+   "pass",
+   "Measured every cut piece in take_original.wav: loudest 10 ms is -40.0 dB (cut at 64.87-65.13), so no consonant is in a cut; gaps under about 0.09 s left alone. By numbers, not by ear."
+  ],
+  "T5": [
+   "pass",
+   "68.56-73.38 s: last line has its own 0.21 s pause before it and words at the normal spacing; no speed-up."
+  ],
+  "B1": [
+   "pass",
+   "Followed the route in map.js landing by landing: every arrow is a path over ground or through an open pipe; no cut, fade or wipe; 73.75-74.8 s flies home to frame 0."
+  ],
+  "B2": [
+   "pass",
+   "Frame 0: swinging the ferret. 1.9 s release, 2.3 s inside the pipe behind her, 3.2 s diaper in front, 4.7 s out. Lens travels 0.74, 1.0, 4.6, 6.6 m in the first four seconds."
+  ],
+  "B3": [
+   "pass",
+   "Read all 19 beats without the words: each has an action and a result on a named word, and the order string, run, swab, steel, tray is clear as pictures. Framing trouble in beats 6 and 7 is under B11 and B10."
+  ],
+  "B4": [
+   "pass",
+   "Every named person has a feeling and an act in the beats table and in 'Every person, every beat', e.g. listener moves his ear along the pipe, far crew woman bites her nails."
+  ],
+  "B5": [
+   "pass",
+   "Prairie laboratory of 1971 is not in the used list; cast is new, hair, shirts and boots differ; no earlier script has a ferret, lunch box or hoodie. One echo, under 'also': the mocker's walrus moustache."
+  ],
+  "B6": [
+   "pass",
+   "Barn, tree line, buffalo, road, trestles, crates, drum, crane, blackboard, prairie flowers named; the open hall not looking empty is listed as a weak area to build first."
+  ],
+  "B7": [
+   "pass",
+   "'Every effect to its end' covers dive, bead, bite, spool, swab, hood, with what each leaves (tray of chips, dust on the crate, wrapper)."
+  ],
+  "B8": [
+   "pass",
+   "Three hero sounds with seconds; checked against the waveform: silences at 48.15 (0.35 s) and 50.94 (0.54 s), and short gaps at 57.11 and 59.76. Numbers only, not heard."
+  ],
+  "B9": [
+   "pass",
+   "route_check: 2.4 height turns per 10 s (limit 3); 1.42 held through the chief scenes, 1.38 through spool and hoodie."
+  ],
+  "B10": [
+   "pass",
+   "Projected every moved thing through the lens with my own script, with wider boxes than route_check. Felicia and string are at the ring from 29.85; that place is in view from 30.3. Felicia, string, open box, hamburger and rule are at the west mouth from 41.95; first in view 42.04 to 42.08. Trolley left at 29.2, out of view since 28.60. route_check, which now tests things too: 'no problems found'."
+  ],
+  "B12": [
+   "pass",
+   "Felicia has a holder or a place for every second 20.6 to 73.97; beat 8 says what the two do at the ring. Hamburger laid in 50.88 to 51.05: box centre at 17% to 32% across, 59% down, whole. Lid and nap have one time, 66.6 to 68.3; the drum is in view only from 68.76. Small slips left in three rows, under faults."
+  ],
+  "B11": [
+   "pass",
+   "17.3 to 18.1 s: welder's hand in the glass at 48% across when he snatches it out at 17.70, clear before the beads at 18.06; arm back in at 22, glass end not in view until 22.38."
+  ],
+  "EN-T1": [
+   "pass",
+   "Measured: sentence pauses 0.18-0.28 s, inside about 0.1-0.16 s. Longest 0.54 s at 50.94, over the usual 0.42, but it is the string that stops and is named as on purpose."
+  ],
+  "EN-B1": [
+   "pass",
+   "Green grass with straw seed heads, gold, purple and white flowers; light goes morning, noon, afternoon, late sun. No water in the story."
+  ],
+  "EN-B4": [
+   "pass",
+   "Table gives light, ground and natural colours for all 19 beats: high summer, brown soil, honey wood, blue sky, no veil."
+  ],
+  "EN-B6": [
+   "pass",
+   "Each row names two or more warm things with one or two strong ones in bold (orange tie, red string, red barn, rust hoodie, rust drum)."
+  ],
+  "EN-B5": [
+   "pass",
+   "8.90 s: chief's shocked face over the box with diaper and tail, blue sky behind, no caption, does not say why."
+  ],
+  "EN-B2": [
+   "pass",
+   "No mascot; 'no emblem anywhere'; Felicia is the story's own animal, not branding."
+  ],
+  "EN-B3": [
+   "pass",
+   "pace.py on this route: 3.7 m/s, 19.4 deg/s, 31.3 moves a minute, 20.7% still, all inside the limits; a move on nearly every line. The table answers only about half of Frozen fruit's 16 beats and the moves are fewer than its 37; only slow stretch is 71.8-73.4 on the last joke."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B12",
+   "at": 66.6,
+   "what": "Felicia's row says she is out of the picture from 66.6 and climbs into the box from then. At 66.6 she is still at 15% across; the crate is clear only from about 66.85. map.js keeps her there to 68.3, which is right. Start the climb at 66.9 in the table.",
+   "weight": "small"
+  },
+  {
+   "id": "B12",
+   "at": 46.7,
+   "what": "The yellow rule is 'out of the picture 46', then put in her belt off screen. The crew woman's side comes back in view about 46.7 to 47.3 and 48.1 to 48.5. Keep it lowered in her hand until 50.5, as map.js does, and say so.",
+   "weight": "small"
+  },
+  {
+   "id": "B12",
+   "at": 51.05,
+   "what": "The same right hand lets go of the hamburger at 51.05 and slams the lid at 51.14: 0.09 s, under three frames. Let the left hand bring the lid down. map.js still has snap at 51.12, the storyboard 51.14: one number.",
+   "weight": "small"
+  },
+  {
+   "at": 30.0,
+   "what": "Beat 8 has the welder 'behind, off to the right' licking his lips, but he is out of the picture from about 28.4 until the beat ends. Nobody will see it: drop it, or give it to someone in view.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check by arithmetic on the route and by reading; no pictures exist at this gate and nothing was heard. Both serious faults (Felicia popping in at 33.2, and she and the props at 43.2) are gone, and the three small ones are repaired; what is left are four small slips of wording or hands."
+}

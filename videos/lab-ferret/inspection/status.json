@@ -24,9 +24,14 @@
    "2027-01-02 04:43 UTC",
    "storyboard",
    "camera route tested in numbers"
+  ],
+  [
+   "2027-01-02 05:01 UTC",
+   "build",
+   "plan passed (round 3); world, ferret, props built; scene in work"
   ]
  ],
- "stage": "storyboard",
- "note": "camera route tested in numbers",
- "time": "2027-01-02 04:43 UTC"
+ "stage": "build",
+ "note": "plan passed (round 3); world, ferret, props built; scene in work",
+ "time": "2027-01-02 05:01 UTC"
 }
