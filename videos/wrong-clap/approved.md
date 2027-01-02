@@ -7,3 +7,4 @@
 - The recogniser hears "prides" for "pries"; captions follow the script.
 - The user with the takes (parent chat): read the English rules before planning; use the locked new characters (`kit/english`, lock says LOCKED).
 - 2 Jan 2027, the user in this chat: "Allow 4th inspection" (of the plan, after three rounds).
+- 2 Jan 2027, the user in this chat, asked "run a fifth storyboard inspection, or skip it and go on to the picture check?": "Skip and go on". The plan gate stays recorded as sent back (round 4); its one serious fault was repaired and is not re-inspected.

@@ -39,9 +39,14 @@
    "2027-01-02 03:51 UTC",
    "stuck",
    "plan round 4: one serious fault, repaired but not re-inspected; need the user's OK"
+  ],
+  [
+   "2027-01-02 03:55 UTC",
+   "build",
+   "user: skip the 5th plan inspection, go on"
   ]
  ],
- "stage": "stuck",
- "note": "plan round 4: one serious fault, repaired but not re-inspected; need the user's OK",
- "time": "2027-01-02 03:51 UTC"
+ "stage": "build",
+ "note": "user: skip the 5th plan inspection, go on",
+ "time": "2027-01-02 03:55 UTC"
 }
