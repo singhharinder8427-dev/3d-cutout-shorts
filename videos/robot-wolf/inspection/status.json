@@ -14,9 +14,14 @@
    "2027-01-02 04:33 UTC",
    "voice",
    "take received, timing it"
+  ],
+  [
+   "2027-01-02 04:42 UTC",
+   "storyboard",
+   "storyboard v1 at the plan gate"
   ]
  ],
- "stage": "voice",
- "note": "take received, timing it",
- "time": "2027-01-02 04:33 UTC"
+ "stage": "storyboard",
+ "note": "storyboard v1 at the plan gate",
+ "time": "2027-01-02 04:42 UTC"
 }
