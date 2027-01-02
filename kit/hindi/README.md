@@ -45,5 +45,9 @@ This is for storytelling Shorts (a clever or odd act, mocked, then the turn), no
 - Rules H2 to H14 stay. Standing Order 13 stays too: deadpan is a feeling held back, not a person who does nothing.
 
 ## State
-Built: `style.js` (moods, ten faces, face timing, cast check), `look.py` (colour check), `style.test.mjs` (numbers only, passes). **Nothing has been seen as a picture yet;** the grades come from arithmetic and will be tuned on the first approved stills. Not built: the costumes (made for the chosen story), rim light per mood.
-Ideas offered: `ideas.md`.
+**First pictures, 2 Jan 2027** (the user: "render our finalized character style in these new colours ... 5 such shots ... new clothes, new caps, props ... show me before and after"): `videos/style-test/`, five scenes, each built once and lit twice. Even seconds = our old light, odd = the new mood:
+`node tools/render-sw.mjs videos/style-test --stills 0.5,1.5,2.5,3.5,4.5,5.5,6.5,7.5,8.5,9.5 --workers 4` (about 15 s). **Verdict of the user: waiting.**
+- "Finalized character style" was read as the locked figures of `kit/english/` (the only style the user locked): paper-white face, brush line. Here they wear Indian clothes. This is for the experiment only; whether Hindi films may use them for good (rule 18: Indian skin tones) is the user's decision.
+- Built: moods with sky, grade and the people's own light (`mood`, `dressLight`), ten faces, face timing, cast check, `look.py`; in the test folder ten Indian costumes, seven kinds of headgear, eleven props.
+- Measured: all five new pictures have plum or violet shadows, three of the old five do not. Still off the report's numbers: day is brighter (146, report about 111), the street night is at 79 (report about 60), dusk leans to red.
+- The five scenes are one per story idea; no story is chosen yet. Ideas offered: `ideas.md`.

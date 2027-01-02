@@ -1,22 +1,23 @@
 // EXPERIMENT (2 Jan 2027): the visual style of the user's research report, for Hindi Shorts. Read README.md in this folder first.
 // Opt-in: only a film that imports this file changes. Grades are added under new names, faces under new names; nothing old is replaced.
+import * as THREE from 'three';
 import { EXPRESSIONS, EXTRA, GEO, LIT, makeSky } from 'cutout';
 
 const { R, INK, stroke } = GEO;
 /** The report's palettes. key = the named light of the shot, warm = the second, warm light of a night. */
 export const PALETTES = {
-  day: { zenith: '#2F7FD6', horizon: '#BFE3FA', key: '#FFE2B0', shadow: '#352933', grade: 'hi-day' },
-  dusk: { zenith: '#5B3A8C', horizon: '#FF9A76', key: '#FFB86B', shadow: '#3A2340', grade: 'hi-dusk' },
-  night: { zenith: '#10163A', horizon: '#3B3F8F', key: '#8FA2FF', warm: '#FFB454', shadow: '#171328', grade: 'hi-night' },
-  indoor: { walls: '#1E1A22', key: '#FFD28A', shadow: '#120E14', grade: 'hi-indoor' },
+  day: { zenith: '#124fb4', horizon: '#BFE3FA', key: '#FFE2B0', shadow: '#352933', grade: 'hi-day', card: { key: '#fff4e2', shadow: '#c9b4d2', lum: 0.72, rim: '#ffd9a0', rimAmt: 0.35 } },
+  dusk: { zenith: '#43287e', horizon: '#FF9A76', key: '#FFB86B', shadow: '#3A2340', grade: 'hi-dusk', card: { key: '#ffd9b0', shadow: '#a07fc0', lum: 0.6, rim: '#ff9a5a', rimAmt: 0.6 } },
+  night: { zenith: '#10163A', horizon: '#3B3F8F', key: '#8FA2FF', warm: '#FFB454', shadow: '#171328', grade: 'hi-night', card: { key: '#ffdcae', shadow: '#6f62b8', lum: 0.5, rim: '#8fa2ff', rimAmt: 0.6 } },
+  indoor: { walls: '#1E1A22', key: '#FFD28A', shadow: '#120E14', grade: 'hi-indoor', card: { key: '#ffe2b0', shadow: '#8a6c96', lum: 0.5, rim: '#ffc878', rimAmt: 0.5 } },
 };
 // mul and add work on linear light before saturation: a little less green everywhere, and a plum lift that only the dark tones feel.
 // Worked out on paper from the report's measured colours (style.test.mjs); to be tuned on the first approved stills.
 Object.assign(LIT.grades, {
-  'hi-day': { ev: -0.3, contrast: 1.22, sat: 1.1, bloomThr: 0.75, bloomK: 0.55, mul: [1.0, 0.95, 1.07], add: [0.002, -0.006, 0.008] },
-  'hi-dusk': { ev: -0.35, contrast: 1.18, sat: 1.12, bloomThr: 0.72, bloomK: 0.65, mul: [1.03, 0.9, 1.06], add: [0.005, -0.006, 0.010] },
-  'hi-night': { ev: 0.1, contrast: 1.12, sat: 1.1, bloomThr: 0.6, bloomK: 0.75, mul: [0.97, 0.82, 1.0], add: [0.003, -0.007, 0.003] },
-  'hi-indoor': { ev: -0.1, contrast: 1.16, sat: 1.05, bloomThr: 0.65, bloomK: 0.7, mul: [1.02, 0.93, 1.0], add: [0.002, -0.004, 0.003] },
+  'hi-day': { ev: -0.38, contrast: 1.2, sat: 1.12, bloomThr: 0.8, bloomK: 0.4, mul: [1.0, 0.95, 1.06], add: [0.003, -0.003, 0.007] },
+  'hi-dusk': { ev: -0.1, contrast: 1.12, sat: 1.02, bloomThr: 0.8, bloomK: 0.5, mul: [0.98, 0.93, 1.06], add: [0.004, -0.001, 0.009] },
+  'hi-night': { ev: -0.25, contrast: 1.1, sat: 1.0, bloomThr: 0.8, bloomK: 0.5, mul: [0.92, 0.88, 1.08], add: [0.003, -0.001, 0.007] },
+  'hi-indoor': { ev: -0.05, contrast: 1.1, sat: 1.0, bloomThr: 0.8, bloomK: 0.5, mul: [1.0, 0.95, 1.02], add: [0.003, -0.001, 0.004] },
 });
 /** Sky and grade of a mood on a world: const P = mood(world, 'night'). The film still places its own named lamp, window or moon. */
 export function mood(world, name, { stars = name === 'night' } = {}) {
@@ -24,10 +25,17 @@ export function mood(world, name, { stars = name === 'night' } = {}) {
   world.grade = P.grade; if (P.zenith) world.scene.add(makeSky({ zenith: P.zenith, horizon: P.horizon, stars })); return P;
 }
 
+/** People in the mood's own light: lit side, shade side and a rim. Call once for each card after it is made. */
+export function dressLight(card, P) {
+  const old = card.light.bind(card), c = (h) => new THREE.Color(h).convertLinearToSRGB(), lum = (q) => 0.2126 * q.r + 0.7152 * q.g + 0.0722 * q.b, L = P.card;
+  card.light = (sun, grade) => { old(sun, grade); const u = card.mat.uniforms, key = c(L.key), sh = c(L.shadow); sh.multiplyScalar((L.lum * lum(key)) / lum(sh)); u.keyCol.value.copy(key); u.shadowCol.value.copy(sh); u.rimCol.value.copy(c(L.rim)); u.rimAmt.value = L.rimAmt; };
+  return card;
+}
+
 // ---------------------------------------------------------------- faces: eyes and brows do the acting
 const pair = (draw) => (ctx, ex, ey, turn) => { const skin = lidColour(ctx, ex, ey); for (const s of [-1, 1]) { ctx.save(); draw(ctx, ex + s * R * 0.3, ey, R * 0.115, R * 0.19, s, skin); ctx.restore(); } };
 /** The person's own skin, a little darker, read off the face between the eyes: for the lids. */
-const lidColour = (c, x, y) => { const m = c.getTransform(), [q, g, b, a] = c.getImageData(Math.round(m.a * x + m.c * y + m.e), Math.round(m.b * x + m.d * y + m.f), 1, 1).data; return a ? `rgb(${[q, g, b].map((v) => Math.round(v * 0.9)).join(',')})` : '#d8c8c4'; };
+const lidColour = (c, x, y) => { const m = c.getTransform(), [q, g, b, a] = c.getImageData(Math.round(m.a * x + m.c * y + m.e), Math.round(m.b * x + m.d * y + m.f), 1, 1).data; return a ? `rgb(${[q, g, b].map((v) => Math.round(v * 0.9)).join(',')})` : '#e9e2ea'; };
 /** White eye with a ring; the pupil sits at px, py (-1..1); lid 0-1 closes it from above. */
 const ball = (px, py, { size = 0.5, lid = 0, big = 1.5 } = {}) => pair((c, x, y, w, h, s, skin) => {
   const a = w * big, b = h * big * 0.82; c.beginPath(); c.ellipse(x, y, a, b, 0, 0, 7); c.fillStyle = '#fffdf7'; c.fill(); c.save(); c.clip();
