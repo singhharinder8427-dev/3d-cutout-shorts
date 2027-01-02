@@ -14,7 +14,8 @@ def steps(a, b, g, gap=0.2):
     while t < b: c(t, 'footsteps', g, 0.6, n=1, dur=0.2); t += gap
 # ---- air: the evening outside, the hall inside
 c(0, 'wind', -31, 0.4, dur=4); c(0, 'rustle', -24, 0.4, dur=2.2); c(W(31), 'birds', -33, 0.4, dur=3); c(W(213), 'wind', -30, 0.4, dur=5)
-# ---- 1: HERO the clap
+# ---- 1: he walks in up the aisle; HERO the clap
+steps(0.05, 1.4, -20, 0.22); c(1.47, 'whoosh', -20, dur=0.3)
 claps(W(5), 1.0); c(W(5, 0.12), 'gasp', -18, pitch=260); claps(W(13), -1.0, 2); c(W(13, 0.3), 'crowd', -26, 0.5, dur=1.0)
 # ---- 2: the heads
 for i in range(9): c(W(16, -0.2) + 0.09 * i, 'creak', -24, 0.6, dur=0.18, pan=(-0.5, 0.4, -0.2, 0.5, 0.1)[i % 5])
@@ -52,7 +53,7 @@ c(W(189), 'gasp', -18, pitch=240); c(W(197), 'bell', -9, 0.8, pitch=2100); c(W(1
 # ---- 19: HERO the handbag again
 c(W(200, 0.05), 'yell', -21, pitch=300); c(bag2 - 0.4, 'whoosh', -10, dur=0.45); c(bag2, 'thud', -3, 0.8); c(bag2, 'handclap', -6, 0.8, pitch=0.65); c(bag2 + 0.08, 'boing', -11); c(bag2 + 0.22, 'slam', -10, 0.75); c(bag2 + 0.3, 'whoosh', -9, dur=0.9); c(land2, 'flop', -6); c(land2 + 0.02, 'rustle', -9, dur=0.9)
 # ---- 20: the step
-steps(W(222, -0.65), W(222, 0.2), -22); c(W(220), 'rustle', -20, 0.6, dur=0.4); c(W(223), 'paper', -14); c(W(226, 0.2), 'paper', -17); c(W(228, 0.1), 'chuckle', -19, pitch=150); c(END + 0.35, 'handclap', -9, 0); c(END + 0.75, 'whoosh', -12, 0, dur=0.6)
+steps(W(222, -0.65), W(222, 0.2), -22); steps(END + 0.2, END + 1.35, -21, 0.22); c(W(220), 'rustle', -20, 0.6, dur=0.4); c(W(223), 'paper', -14); c(W(226, 0.2), 'paper', -17); c(W(228, 0.1), 'chuckle', -19, pitch=150); c(END + 0.35, 'handclap', -9, 0); c(END + 0.75, 'whoosh', -12, 0, dur=0.6)
 music = {'style': 'score', 'loop': LEN, 'seed': 37, 'gain_db': -20.5, 'chords': ['Bm', 'G', 'D', 'A', 'Bm', 'G', 'Em', 'A', 'D', 'A', 'Bm', 'G', 'Em', 'A', 'D', 'Bm', 'G', 'D', 'Em', 'A', 'Bm', 'G', 'A', 'D', 'G', 'D', 'Em', 'A', 'D', 'G', 'A', 'D'], 'hits': [round(x, 2) for x in (W(5), land1, slam, W(185), bag2)], 'lead': [24, 30],
          'breaks': [[W(4, -0.1), W(5, 0.8), 0.15], [W(140, -0.3), W(151), 0.08], [W(185, -0.6), W(188), 0.1], [slam - 0.3, slam + 0.6, 0.1]]}
 tension = [[0, 0.75], [W(5), 0.9], [W(24), 0.6], [shove, 0.85], [W(38), 0.4], [bag1, 0.7], [W(49), 0.35], [W(62), 0.4], [W(84), 0.85], [W(86), 0.75], [slam, 0.9], [W(119), 0.35], [W(134), 0.55], [W(140), 0.85], [W(145), 0.6], [W(157), 0.7], [W(165), 0.45], [W(180), 0.7], [W(185), 1.0], [W(197), 0.5], [bag2, 0.9], [W(213), 0.35], [END, 0.4], [LEN, 0.75]]
