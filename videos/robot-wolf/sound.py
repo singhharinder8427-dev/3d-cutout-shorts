@@ -55,18 +55,23 @@ c(53.85, 'whoosh', -20, dur=0.6)
 for k in range(9): c(53.5 + 0.205 * k, 'squeak' if k % 3 == 2 else 'footsteps', -23, dur=0.15, **({} if k % 3 == 2 else {'n': 1}))
 c(W(185), 'knock', -10, n=3); c(W(186, 0.15), 'chuckle', -18, pitch=230); c(EV['boo'] - 0.01, 'impact', -11); c(EV['boo'] + 0.08, 'scream', -11, pitch=200, dur=0.7); c(EV['boo'] + 0.1, 'boing', -17)
 # ---- 16: stone, then steel
-c(56.95, 'whoosh', -16, dur=0.9); c(57.7, 'chime', -17); c(W(198), 'bell', -19); c(W(199), 'rustle', -21, dur=0.5); c(W(199, 0.12), 'breath' if False else 'whoosh', -24, dur=0.5); c(W(204), 'whoosh', -19, dur=0.6)
-for k in range(7): c(60.5 + 0.476 * (k + 0.02) * 0.5 * 1.0, 'clang' if k % 2 else 'clank', -17 - (k % 2) * 3, pan=(-0.2, 0.25)[k % 2])
-for k in range(4): c(W(208) + 0.30 * k, 'clank', -16)
+c(56.95, 'whoosh', -16, dur=0.9); c(57.7, 'chime', -17); c(W(198), 'bell', -19); c(W(199, 0.12), 'breath' if False else 'whoosh', -24, dur=0.5); c(W(204), 'whoosh', -19, dur=0.6)
+# a stroke lands when ham() in scene.js is at the bottom: 2.1 a second, hers and his in turn
+for i, last in ((0, W(212)), (1, 63.3)):
+    for n in range(120, 134):
+        t = (n + 0.80 - 0.5 * i) / 2.1
+        if 60.4 < t < last: c(t, 'clang' if i else 'clank', -16 - 3 * i, pan=(-0.25, 0.2)[i])
+c(W(212, 0.34), 'clank', -21, pan=-0.1)      # her hammer drops on the sledge
 c(W(212), 'clicks', -13, n=2); c(W(212, 0.06), 'cheer', -18); c(63.0, 'whoosh', -16, dur=0.6)
 # ---- 17: give it back
 c(W(214), 'laugh', -14, pitch=300, n=4, pan=-0.3); c(W(214, 0.06), 'laugh', -15, pitch=170, n=4, pan=0.1); c(EV['tried'] - 0.22, 'gasp', -14, pitch=280); c(W(218, 0.1), 'chime', -18)
 for k in range(5): c(W(221) + 0.21 * k, 'squeak', -16 - (k % 2) * 2)
 c(W(222), 'yell', -18, pitch=190); c(W(223), 'creak', -16, dur=0.5); c(W(221), 'wood_scrape', -18, dur=0.9)
 # ---- 18: news and paper
-c(66.3, 'whoosh', -16, dur=0.9); c(W(226), 'beep', -20, n=3, gap=0.12); c(EV['bear'], 'clicks', -15, n=1); c(W(230, 0.2), 'snort', -18); c(W(232, 0.1), 'whoosh', -18, dur=0.5)
-for k in range(6): c(W(232) + 0.36 * k, 'paper', -13 - (k % 2) * 2, pan=-0.2 + 0.08 * k)
+c(66.3, 'whoosh', -16, dur=0.9); c(W(226), 'beep', -20, n=3, gap=0.12); c(EV['bear'], 'clicks', -15, n=1); c(W(230, 0.2), 'snort', -18)
+for k in range(5): c(W(232) + 0.40 * k, 'paper', -13 - (k % 2) * 2, pan=-0.2 + 0.08 * k)
 c(W(234), 'sweep_broom', -17, dur=1.6); c(W(237, 0.3), 'bell', -13); c(W(240), 'cheer', -17); c(W(240, 0.02), 'slam', -17)
+for n in (3, 5): c(65 + 0.95 * n + 0.1, 'paper', -19, pan=-0.35)      # the next order comes out of the slot
 # ---- 19: who holds the leash
 c(71.55, 'whoosh', -14, dur=1.1)
 for k in range(3): c(72.7 + 0.57 * k, 'sweep_broom', -18, dur=0.34)
