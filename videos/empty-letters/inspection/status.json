@@ -54,9 +54,14 @@
    "2027-01-02 05:09 UTC",
    "render",
    "full render"
+  ],
+  [
+   "2027-01-02 05:40 UTC",
+   "sound",
+   "mixed; final inspection"
   ]
  ],
- "stage": "render",
- "note": "full render",
- "time": "2027-01-02 05:09 UTC"
+ "stage": "sound",
+ "note": "mixed; final inspection",
+ "time": "2027-01-02 05:40 UTC"
 }
