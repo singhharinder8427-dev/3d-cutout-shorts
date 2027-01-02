@@ -6,3 +6,4 @@
 - **Line cut to stay under 76 s:** "A seat creaks, someone coughs, and her chin begins to shake." ("The next note is gone" was cut first; the plan Inspector showed the ending needs it, so it is back.)
 - The recogniser hears "prides" for "pries"; captions follow the script.
 - The user with the takes (parent chat): read the English rules before planning; use the locked new characters (`kit/english`, lock says LOCKED).
+- 2 Jan 2027, the user in this chat: "Allow 4th inspection" (of the plan, after three rounds).

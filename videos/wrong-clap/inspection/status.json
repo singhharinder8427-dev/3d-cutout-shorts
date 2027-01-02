@@ -29,9 +29,14 @@
    "2027-01-01 20:24 UTC",
    "stuck",
    "plan gate: 3 rounds used; 2 serious faults of round 3 repaired but not re-inspected; need the user's OK for one more inspection"
+  ],
+  [
+   "2027-01-02 02:54 UTC",
+   "storyboard",
+   "user allowed a 4th plan inspection"
   ]
  ],
- "stage": "stuck",
- "note": "plan gate: 3 rounds used; 2 serious faults of round 3 repaired but not re-inspected; need the user's OK for one more inspection",
- "time": "2027-01-01 20:24 UTC"
+ "stage": "storyboard",
+ "note": "user allowed a 4th plan inspection",
+ "time": "2027-01-02 02:54 UTC"
 }
