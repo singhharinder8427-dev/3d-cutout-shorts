@@ -3,7 +3,7 @@
 import { film, fitSun, LIT, onWords, wordAt, World } from 'cutout';
 import * as THREE from 'three';
 // Clean light (channel rule E8 as corrected): the kit's cream key and orange edge light come down; nothing is painted blue.
-Object.assign(LIT.card, { cream: '#fdfaf2', rim: '#dfe8f6', keyWarm: 0.4 }); Object.assign(LIT.grades.exterior, { contrast: 1.12, ev: 0.0, bloomThr: 0.9, bloomK: 0.35, mul: [0.915, 0.995, 1.115] });
+Object.assign(LIT.card, { cream: '#fdfaf2', rim: '#dfe8f6', keyWarm: 0.4 }); Object.assign(LIT.grades.exterior, { contrast: 1.12, ev: 0.0, bloomThr: 0.9, bloomK: 0.35, mul: [0.9, 0.995, 1.13] });
 import { END, LEN, lerp, sm, W, WORDS } from './base.js';
 import { camAt } from './camera.js';
 import { folk } from './folk.js';

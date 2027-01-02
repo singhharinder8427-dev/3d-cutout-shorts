@@ -1,0 +1,231 @@
+{
+ "gate": "picture",
+ "round": 1,
+ "passed": false,
+ "time": "2027-01-02 03:58 UTC",
+ "subject": "scene.js",
+ "subject_sha": "9c24d9c8f3ae0317d4969c99a65efebcf57373728549701b1650501597abd3d9",
+ "sources": "061c147d3e30a0af7379155bbc0b240977a83283f92e1113a1811bf3b7cef2c7",
+ "items": {
+  "P1": [
+   "pass",
+   "onego report (newer than folk.js): all 20 beats pass; qa.mjs camera rerun passes against calm.json"
+  ],
+  "P2": [
+   "pass",
+   "by numbers: tremble 0.49 deg, jolt 60, stop-and-go 5.3 of 5.5, height changes 1.2 per 10 s; not judged in motion"
+  ],
+  "P3": [
+   "pass",
+   "stills and full-size frames 0-72 s: faces sharp, no blur on people"
+  ],
+  "P4": [
+   "fail",
+   "39.95 to 40.08 s: the birthday card in the florist's right hand is gone between two frames, with her standing in front of the postbox and no posting visible"
+  ],
+  "P5": [
+   "pass",
+   "dusk and dawn frames 45.6/45.66, 61.1, 71.8-72.3 change gradually; no patch jumps"
+  ],
+  "P6": [
+   "fail",
+   "32.2-32.4 s boss walks into the barrel through its side; 41.85-42.0 s he hops out with legs through the barrel wall; 63.0-64.4 s disguised man's feet stacked and crossed"
+  ],
+  "P7": [
+   "pass",
+   "clerk leaving 44.7-46 s goes sideways/forward then behind the postbox; postman leaves sideways; nobody walks backwards"
+  ],
+  "P8": [
+   "na",
+   "only a dead fish and distant gulls; no walking animal"
+  ],
+  "P9": [
+   "fail",
+   "30.75-31.1 s: boss has three arms, both raised in the scream plus the long arm still reaching to the envelope with flames on it"
+  ],
+  "P10": [
+   "fail",
+   "33.2-33.45 s the barrel lid flies from the ground to his head with no hand; 20.6-25 s the bicycle rolls with the postman's hands not on the handlebar"
+  ],
+  "P11": [
+   "fail",
+   "21.12 s postman is not on a saddle; he reads as walking or standing behind the bicycle"
+  ],
+  "P12": [
+   "pass",
+   "nobody lying or falling; the barrel climb and disguise frames 62-66 s read as the kit cards seen near front-on"
+  ],
+  "P13": [
+   "fail",
+   "28.0-29.2 s the clerk's face is covered by two envelopes; 37.9 s the fish covers the boss's eyes; 52-53.4 s the boss's face is half hidden behind the postman"
+  ],
+  "P14": [
+   "pass",
+   "shadows start at the boots and fall one way in the street and office frames"
+  ],
+  "P15": [
+   "fail",
+   "fire to tea: drops and wet patch show, but 31.4, 31.6 and 32.0 s show no smoke after the flames die"
+  ],
+  "P16": [
+   "pass",
+   "barrel fills the lower frame at 2.0 s but the lens stays outside it; no wall or person crossed in the frames seen"
+  ],
+  "P17": [
+   "fail",
+   "0.0-1.5 s the envelope reads THE CLERK'S, then THE CLERK'S D: his hand and the frame edge hide DESK in the hook"
+  ],
+  "P18": [
+   "fail",
+   "40-42 s the postbox directly behind the florist reads as a long red skirt on her; 62.3 s the barrel swallows the creeping man"
+  ],
+  "P19": [
+   "pass",
+   "fastest turn 185 deg/s at 15.6 s"
+  ],
+  "P20": [
+   "fail",
+   "68.43-68.9 s the grinning clerk is already plainly in the picture before 'Behind him' is spoken (69.0)"
+  ],
+  "P21": [
+   "pass",
+   "18.3 s the door and blank notice fill much of the frame but brick and sign stay visible; 26.5-26.9 s empty door is brief"
+  ],
+  "P22": [
+   "pass",
+   "cobbles, brick, shelves with books, bunting, grass, flower stall, window boxes present"
+  ],
+  "P23": [
+   "fail",
+   "51.05, 51.2, 51.35, 51.7, 52.4 s: the postman's quoted lines show no mouth at all, the moustache hides it; boss shout 10.05-11 s and Gotcha 39 s do move"
+  ],
+  "P24": [
+   "fail",
+   "27.4-31 s no candle is visible, only a small flame tip behind the name card; card posting (40 s) not shown; fisherman's laugh at 10-13 s not in frame"
+  ],
+  "P26": [
+   "pass",
+   "badges are plain brass shield shapes; no red cross, logos or real emblems"
+  ],
+  "P25": [
+   "pass",
+   "last word ends 71.84 s, film 72.34 s; 72.3 to 0.0 same postbox, clerk and prop (barrel and boss change at the loop, as a different framing)"
+  ],
+  "EN-P1": [
+   "pass",
+   "lock.mjs says LOCKED; white skin, stroke legs and boots, distinct hair colours, three or more items on main shirts"
+  ],
+  "EN-P2": [
+   "pass",
+   "no glowing red eyes in any frame seen"
+  ],
+  "EN-P4": [
+   "pass",
+   "pace.py passes: 3.1 m/s, 34.9 moves a minute, no slow stretch"
+  ],
+  "EN-P5": [
+   "fail",
+   "cool.py on 36 evenly spaced stills: balance +6.8, TOO ORANGE (limit +6). By eye: spring, own colours of brick, wood, mint walls, no veil"
+  ],
+  "EN-P3": [
+   "pass",
+   "camera numbers inside inspector/calm/english.json limits (jolt 60, tremble 0.49, stops 5.3, turn 185)"
+  ]
+ },
+ "faults": [
+  {
+   "id": "P9",
+   "at": 30.9,
+   "what": "Boss has three arms as the sleeve burns (30.75-31.1 s): both up in the scream pose while the reaching 3D arm to the envelope is still drawn",
+   "weight": "serious"
+  },
+  {
+   "id": "P24",
+   "at": 28.0,
+   "what": "'Holds it over a candle': no candle is seen from 27.4 to 31 s, only a tiny flame tip; the candle stands hidden behind the THE CLERK name card, and the two envelopes cover the clerk's face, so the act is unreadable",
+   "weight": "serious"
+  },
+  {
+   "id": "P23",
+   "at": 51.2,
+   "what": "Postman says 'Not enough mail... Friday is my last day' with no visible mouth at any moment; the moustache covers the lip sync",
+   "weight": "serious"
+  },
+  {
+   "id": "P10",
+   "at": 33.3,
+   "what": "Barrel lid flies up from the ground by itself, through the barrel wall, onto his head (no hand); the bicycle at 20.6-25 s also rolls with no hand on the handlebar",
+   "weight": "serious"
+  },
+  {
+   "id": "P4",
+   "at": 40.0,
+   "what": "The birthday card vanishes from the florist's hand just as 'birthday card' is said; the slot is behind her body, so it is never seen being mailed",
+   "weight": "serious"
+  },
+  {
+   "id": "P6",
+   "at": 41.9,
+   "what": "Legs pass through the barrel: walking in through its side (32.2-32.4 s) and hopping out (41.85-42.0 s); disguised man's feet cross (63.0-64.4 s)",
+   "weight": "small"
+  },
+  {
+   "id": "P11",
+   "at": 21.1,
+   "what": "Postman does not sit on the bicycle; reads as walking behind it",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 52.8,
+   "what": "Faces covered: clerk behind envelopes 28-29 s, fish over boss's eyes 37.9 s, boss behind postman 52-53.4 s",
+   "weight": "small"
+  },
+  {
+   "id": "P15",
+   "at": 31.6,
+   "what": "No smoke seen after the sleeve fire is doused",
+   "weight": "small"
+  },
+  {
+   "id": "P17",
+   "at": 1.0,
+   "what": "Hook envelope never shows the word DESK in the first 2 s (hand and frame edge cover it)",
+   "weight": "small"
+  },
+  {
+   "id": "P18",
+   "at": 40.9,
+   "what": "Postbox behind the florist looks like a red skirt; barrel hides the creeping man at 62 s",
+   "weight": "small"
+  },
+  {
+   "id": "P20",
+   "at": 68.5,
+   "what": "Clerk visible about half a second before 'Behind him in line stands the clerk'",
+   "weight": "small"
+  },
+  {
+   "id": "EN-P5",
+   "at": 65.0,
+   "what": "Colour balance measure fails, +6.8 TOO ORANGE (limit +6); no veil seen by eye",
+   "weight": "small"
+  },
+  {
+   "at": 38.5,
+   "what": "The fish hovers just above his hair with sky showing between at several moments, not resting on his head",
+   "weight": "small"
+  },
+  {
+   "at": 21.8,
+   "what": "The fisherman's net is a loose criss-cross of thin lines floating in front of him, reads as a drawing glitch or wire",
+   "weight": "small"
+  },
+  {
+   "at": 18.4,
+   "what": "The folded notice is a blank cream square that looks like an unfinished sign",
+   "weight": "small"
+  }
+ ],
+ "summary": "Sent back: three arms on the burning sleeve, no visible candle, no mouth on the postman's big lines, a self-flying lid and unheld bicycle, and a birthday card that just vanishes. No sound was judged by ear; lip sync was judged from stills only."
+}

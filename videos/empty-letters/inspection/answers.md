@@ -26,3 +26,9 @@
 - 4.37 pencil appears: he picks it up as he sits. 31.4 wet patch: where the thrown tea lands.
 - 59.17 envelope appears: one of the memory envelopes starting its flight to the bag. 68.93 stamp: he brings his hand up with it.
 - 28.4, 30.87, 40.17 "jumps": a reaching hand starting to move. 65.0-65.2 collar / hide / sneak: the disguise changing to the boss's own drawing under the collar and hat, which then move away.
+
+# Picture gate, round 1: what was done
+- 1: one reaching arm while the other is raised. 2: candle moved to the front of the desk, larger, envelope held over it. 3: moustaches drawn as beards so the speaking mouth shows; postman's talking mouth open and shut.
+- 4: he takes the lid in his left hand and sets it on his head; the postman sits higher with a hand on each end of the handlebar. 5: the card is carried across and into the slot in plain sight (39.7-40.3).
+- Small: in and out of the barrel over the rim; smoke from the sleeve; DESK clear of the hand; clerk out of sight until "Behind"; net drawn as a net; fish lower; cooler grade; creases on the folded notice.
+- Left: his feet cross as he creeps (63-64.4), part of the sneaking walk; the boss passes behind the postman on the way to the door; faces briefly half behind the held envelope at 28-29.
