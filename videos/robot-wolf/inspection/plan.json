@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 1,
- "passed": false,
- "time": "2027-01-02 04:46 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2027-01-02 04:51 UTC",
  "subject": "storyboard.md",
- "subject_sha": "ecee6b0dedc934a71bda8b0b3e886850ef9ed3a4ab81ea5f3330ff1c7e22b283",
- "sources": "8f2e2202aa3ddeb243708690f3d511c6251f30b5321b9a3d4ca9c6a2607610ff",
+ "subject_sha": "10df2241eb175db11099b1b77317adee7f8f208c1fcc38c8e64fc9e48175e864",
+ "sources": "7ef6db65f7b58987e22fcce2b977f186b4a7df9f2f42777686869ec5f75238b9",
  "items": {
   "T1": [
    "pass",
@@ -36,12 +36,12 @@
    "0 s skull snaps, ratchet, sparks while the lens rushes 2.75 m; 1 s on round the head; 3.1 s lamps flicker; 3.6 s eyes burn red"
   ],
   "B3": [
-   "fail",
-   "the result of two key lines is outside the picture: the neighbour's leap at 56.56 s is out of frame by 56.8 s; the doe's red-lit face at 39.4-40.1 s is off to the right from 39.3 s"
+   "pass",
+   "re-projected through map.js: roar and leap at 56.25 s, his head at 66-73% of the width, 30-34% down, whole until 56.95 s with the wolf's eyes at 24-32%; doe's head at 65-71% from 38.3 to 43.4 s beside the wolf at 36%, her blown coat seen 43.6 to about 44.4 s"
   ],
   "B4": [
    "fail",
-   "the two workers' reactions in the hook are planned where the lens no longer sees them: B's head has left by 0.9 s, A's by about 1.9 s, but she drops her jaw at 3.6 s and he hides his face at 5.1 s"
+   "half repaired: Worker A's dropped jaw is clear at 4.0 s (head at 35%, skull starts near 50%), but Worker B's shriek at 5.1-5.7 s is behind the steel skull: at 5.4 s his face spans about 42-58% of the width, the skull 34-56% at the same height and 2 m nearer"
   ],
   "B5": [
    "pass",
@@ -64,32 +64,32 @@
    "1.42 m held 13-21 s and 23-28 s, 1.4 m held 48-57 s, 1.45-1.55 m held 60-71 s; 2.5 height turns in 10 s, limit 3"
   ],
   "B10": [
-   "fail",
-   "route_check.mjs ran clean (59 m/s2, 140 deg/s), but its list leaves out the planned reactions, the cart and the calendar, and it only tests the fence north of z -0.2 while the lens crosses at y 0.83 (22.8 s) and 0.96 (46.0 s) further south"
+   "pass",
+   "route_check.mjs run again: no problems, 63 m/s2, 136 deg/s, 2.5 height turns; the fence now ends at z -0.95 and the lens passes at z 1.1 to 1.5; panel, calendar and A, B's real places are tested. It tests the frame, not whether something stands in front"
   ],
   "B12": [
-   "fail",
-   "props table: no row for the hand cart and its wolf (arrives when, goes where), the second wolf and the pile; the shed front is in view at 0-1.2 and 11-12.5 s, before they exist"
+   "pass",
+   "rows now exist for hand cart, second wolf, sliding door, pile, panel; cart's yard place is out of the picture 58 to 63.3 s and 66.6 to 71.6 s, and the shut door hides the shed's inside at 0-1.2 and 11-12.5 s. One old row is left wrong, see faults"
   ],
   "B11": [
-   "fail",
-   "25.5-25.8 s: 'scarecrow. So he hands': the neighbour is at two places in one pan. 62.9-63.5 s: the inventor is too. 71.3 s: the lens whips away on the word 'May'"
+   "pass",
+   "neighbour jogs 24.9 to 26.15 s as one continuous path beside the lens; inventor is not in the shed at all and is at the cart from 62.4 s, before it comes into view at 63.5 s; MAY is up and in the picture 70.9-71.5 s"
   ],
   "EN-T1": [
    "pass",
    "gaps in words.js are 0.1 to 0.26 s between lines, longest 0.42 s after 'You see' (57.2 s); the 1.2 s after 'howls' is kept for the hero sound"
   ],
   "EN-B1": [
-   "fail",
-   "grass with white, yellow and violet flowers and changing light are planned, but the canal with red spider lilies (z 5.2) is never in the picture: the lens looks north for the whole film"
+   "pass",
+   "ditch with lilies moved to z -10.3 on the north edge: projected in the picture at 8, 16-22, 38-42 and 54-56 s and behind the yard at 64 s, plus clumps at the fence and shrine; grass with three flower colours"
   ],
   "EN-B4": [
    "pass",
    "table names light for beats 1-19, end of summer, soil dark brown, leaves green, rice golden, night leaves still green; no veil planned"
   ],
   "EN-B6": [
-   "fail",
-   "warm things are named for every group of beats, but for 17-19 the strong one is the red spider lilies, which the lens never sees; beat 17 is left with a yellow shirt and cart wood"
+   "pass",
+   "beats 17-19 now have lilies the lens looks at (behind yard and fields), farmers' clothes, television glow, orange plaid and straw; the other scenes keep their named warm things"
   ],
   "EN-B5": [
    "pass",
@@ -100,108 +100,53 @@
    "no mascot anywhere in the cast or signs; the wolf and scarecrow belong to this story only"
   ],
   "EN-B3": [
-   "fail",
-   "the comparison table is there and moves are 34.6 a minute, but pace.py says FAIL on travel: 2.995 m/s against at least 3.0 (Frozen fruit 3.29); the storyboard shows it as met"
+   "pass",
+   "inspector/pace.py run again: all four PASS, travel 3.0 m/s, turning 17.3, 33 moves a minute, 7.2% nearly still, no slow stretch; the table says the same"
   ]
  },
  "faults": [
   {
-   "id": "B3",
-   "at": 56.6,
-   "what": "Jump scare unseen: the roar and the neighbour's leap start at 56.56 s, but the lens is already leaving; his head is at 77% of the width at 56.7 s, at the edge at 56.8 s and gone after. About 0.2 s of the joke the whole line builds to. Roar earlier (for example on 'see it', 56.3 s) or leave later, into 'You see'",
-   "weight": "serious"
-  },
-  {
-   "id": "B3",
-   "at": 39.4,
-   "what": "The doe's reaction to the red eyes (face turns red, eyes wide, ears flat, 39.4-40.1 s) is out of frame: her head leaves at 39.3 s and returns only at about 44.2 s, so her blown-back coat is seen for about 0.6 s while the lens whips past. Keep her in the picture with the eyes, and during the howl",
-   "weight": "serious"
-  },
-  {
    "id": "B4",
-   "at": 3.6,
-   "what": "Hook: Worker A's dropped jaw (3.6 s) and Worker B hiding his face (5.1 s) happen outside the picture; B is out by 0.9 s, A by 1.9 s. Grinder laid down at 6.0 s is at the left edge too. Bring one frightened face into the frame beside the red eyes",
-   "weight": "serious"
-  },
-  {
-   "id": "B11",
-   "at": 25.6,
-   "what": "The neighbour pats the scarecrow until 25.5 s (in frame to 25.57 s) and stands at the fence 4 m away, leash in hand, when the same pan reaches it at 25.73 s. STAND gives him 25.2 to 26.0 s and the storyboard has no walk. He will jump or glide. Give him real steps in the picture, or have the bow beside the fence",
-   "weight": "serious"
-  },
-  {
-   "id": "B11",
-   "at": 62.9,
-   "what": "The inventor rivets inside the shed in full view (18% of the width at 62.9 s, gone only at 63.1 s) but STAND moves him to the cart at 63.0 s; he is then seen at the cart, 7 m away, from 63.5 s. He vanishes in the picture and is in two places. Let only A and B build the second wolf, or let him leave the frame first",
-   "weight": "serious"
-  },
-  {
-   "id": "B11",
-   "at": 71.3,
-   "what": "'by May': the calendar lands on 'May' at 71.3 s while the lens is already whipping out (the pile centre goes from 36% to off screen between 71.3 and 71.5 s). Turn the page on 'by' (70.98 s) or leave later; the calendar is not in the route check",
-   "weight": "small"
-  },
-  {
-   "id": "B10",
-   "at": 22.8,
-   "what": "Lens crosses the fence line at 0.83 m (z 1.09) and at 46.0 s at 0.96 m (z 1.48), below the 1.25 m the check itself calls safe; it does not test south of z -0.2 and nothing says where the fence ends, while the storyboard says 'over the fence'. I cannot tell if the lens goes through it: write the fence's south end into map.js and test it",
-   "weight": "small"
-  },
-  {
-   "id": "B10",
-   "at": 69.6,
-   "what": "Worker A 'sticks out of the pile', but STAND keeps her at the second wolf, off the right edge (106-120%) at 69.6-71.2 s; Worker B's place at 60-61.6 s is 2.8 m from the wolf he is said to rivet and he is out of frame on 'built'. Give both their real places and test them",
+   "at": 5.4,
+   "what": "Worker B's shriek (5.1-5.7 s) is hidden: he stands straight behind the steel skull and the inventor, so his covered face is almost all behind metal. The frame check passes because it does not test what is in front. He is clear at 4.6-4.9 s (head 92 to 72%), or move him about 0.8 m to the right so that his face is beside the skull on 'horror'. Draw a still at 5.3 s before animating",
    "weight": "small"
   },
   {
    "id": "B12",
-   "at": 63.4,
-   "what": "Hand cart with its wolf, second wolf and pile of orders have no row: when each comes and goes. The cart's place is in view at 6.9-7.3 s and 11.3-12.6 s, the shed front at 0-1.2 and 11.0-12.5 s, when they must not be there",
+   "at": 60.2,
+   "what": "Old props row still says 'Hammer, drill: inventor right hand, A both hands, before 60.2', but the inventor must not be in the shed (63.0 s fault of round 1). Change it to A and B, or the builder puts him back in two places",
    "weight": "small"
   },
   {
-   "id": "EN-B1",
-   "at": 0,
-   "what": "The canal with red spider lilies and the farm road are never on screen: the lens looks north all 76 s. Put the lilies where it looks (field edges, shed yard) and do not build the canal for nothing",
+   "at": 56.25,
+   "what": "'Hero sounds' still puts the roar at 56.75 s; the roar and leap are now at 56.25 s. Placed from that line, the sound would come half a second after the leap",
    "weight": "small"
   },
   {
-   "id": "EN-B6",
-   "at": 63.4,
-   "what": "Beats 17 to 19 count the unseen red spider lilies as their strong warm thing; beat 17 then has only a yellow shirt and wood. Name a visible one",
+   "at": 56.1,
+   "what": "He turns to us 'relieved' at 56.1 s and the roar comes at 56.25 s: 0.15 s is too short to see him relax, and the joke needs it. Turn him on 'best when' (55.5-55.9 s)",
    "weight": "small"
   },
   {
-   "id": "EN-B3",
-   "at": 0,
-   "what": "inspector/pace.py fails: travel 2.995 m/s, at least 3.0 needed. A hair, but the camera's pace is what this user has complained about twice, and fixing the faults above by holding longer will lower it further",
+   "at": 44.5,
+   "what": "Text says both heads stay in one picture to 44.9 s and she braces until then; the lens really leaves her at about 44.5 s, and she must run over 6 m to the fence by 45.6 s. End the bracing at about 44.4 s and start her run off screen",
    "weight": "small"
   },
   {
-   "at": 18.1,
-   "what": "The doe photograph slides through: centre at 74% at 18.1 s, 47% at 18.3 s, 22% at 18.6 s. About 0.3 s whole and never at rest, too short for the rind on her nose or the small 'NIGHT CAMERA 02:14'",
+   "at": 25.8,
+   "what": "On the jog the neighbour overtakes the lens: his head centre is at 100-104% of the width from 25.7 to 25.95 s, then back in at 80%. Half a man leaves and returns on 'he hands'. Slow him or lead him a little",
    "weight": "small"
   },
   {
-   "at": 53.0,
-   "what": "Sound panel's centre sits at 65-67% of the height from 52.4 to 53.7 s, the caption band starts at 68%: the lower part of its pictures (bang, shouting face) is likely under the caption. Raise it or aim lower",
+   "at": 71.2,
+   "what": "Worker A's head is right under the MAY calendar (67% and 72% of the width, edges touching at about 41% down) and she waves a sheet: keep that arm on the left or it covers MAY on its word",
    "weight": "small"
   },
   {
-   "at": 28.3,
-   "what": "The leash is hung on the post out of frame (the inventor leaves at 27.5 s, the post at 27.9 s); it is only found there at 45.3-46.1 s. The last line depends on it, so show the hanging",
-   "weight": "small"
-  },
-  {
-   "at": 75.0,
-   "what": "The neighbour's salute to the scarecrow is unseen: his head leaves the picture at about 73.7 s",
-   "weight": "small"
-  },
-  {
-   "at": 49.2,
-   "what": "The scarecrow has 'a broom-handle arm' in the cast and 'broom arms' that close round him here. An arm that closes by itself looks alive; say how his weight does it",
+   "at": 28.4,
+   "what": "The leash is still hung on the post unseen: the inventor is out of the picture from about 27.6 s, not 28.4 s as the props table says. It is found there at 45.6 s in a fast pass; tolerable, as the last line shows it again",
    "weight": "small"
   }
  ],
- "summary": "The story, the land, the voice trim and the one-camera route hold up, and the route numbers are calm; sound was judged by numbers and speech recognition only, I cannot hear. Sent back because the lens misses the jump scare, the doe's fright and the workers' fright in the hook, and because the neighbour (25.6 s) and the inventor (63.0 s) are in two places within one continuous shot."
+ "summary": "All five serious faults are repaired when followed through the camera numbers: jump scare, doe, neighbour's walk and inventor are right, and one frightened worker is now beside the red eyes; the second worker's shriek is still hidden behind the skull, and small text leftovers need correcting before the build. Judged from the plan's geometry and timings with estimated sizes, no scene pictures exist yet, and I cannot hear the sound."
 }

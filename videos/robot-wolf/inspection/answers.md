@@ -1,3 +1,4 @@
 # Answers to the inspectors
 - Plan, round 1: all five serious faults are repaired in map.js and storyboard v2, and every planned reaction is now a line in `route_check.mjs`. The animals and the wolf were built on a test bench (`lab/`) while the plan was being read, because they are the riskiest things and do not depend on the plan; no scene is built.
 - Lilies: the ditch moved to the north edge of the fields, so it is in most pictures.
+- Plan, round 2 (passed), small points taken into the build, the approved storyboard text is left as it was judged: Worker B stands where the skull does not hide him and shrieks at 4.6 to 5.7; the hammer is in A's and B's hands; the roar's sound sits at 56.25 s; he turns to us, relieved, from 55.5; the doe braces to 44.4; the lens leads the jogging neighbour; A waves her sheet on the left, clear of MAY.

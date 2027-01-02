@@ -8,7 +8,7 @@ export const HEAD = 1.36, FENCEX = 5.1, FENCEZ = [-9.6, -0.95];      // the fenc
 export const WOLF = [-2.4, -3.6], WYAW = 0.6, WS = 1.22, WBASE = 0.15;
 /** A point of the wolf (metres ahead, up, to its left) in the world. */
 export const wolfAt = (f, y, l = 0) => [WOLF[0] + Math.sin(WYAW) * f + Math.cos(WYAW) * l, y, WOLF[1] + Math.cos(WYAW) * f - Math.sin(WYAW) * l];
-export const MUZ = wolfAt(0.78, 1.25), SHED = { x0: -12, x1: -6.4, z: -6.6, back: -9.6, h: 2.9 }, LADDER = [-5.72, -5.6], SHRINE = [-16.5, -3.7];
+export const MUZ = wolfAt(0.78, 1.25), SHED = { x0: -12, x1: -5.2, z: -6.6, back: -9.6, h: 2.9 }, LADDER = [-5.72, -5.6], SHRINE = [-16.5, -3.7];
 export const INV0 = [-1.82, -3.87], WKA0 = [-2.85, -4.6], WKB0 = [-1.25, -4.65], WKA1 = [-3.45, -4.75], WKB1 = [-4.25, -4.95], DOEH = [-1.33, 1.2, -3.02], BOARD = [1.6, -1.9], RIND = [2.75, -0.95], SCARE = [11.1, -3.4], LAMP = [14.45, -4.25];
 export const N1 = [5.8, -2.2], N2 = [9.85, -3.1], N3 = [5.9, -1.95], INV2 = [4.35, -1.95], N4 = [13.65, -3.9], N5 = [13.6, -3.35], NWOLF = [12.55, -3.25];
 export const FAX = [-10.9, -8.35], PILE = [-9.55, -8.0], TV = [-11.25, 1.78, -8.9], SIGN = [-9.2, 2.62, -6.5], CAL = [-8.75, 1.95, -9.45], PANEL = [-2.58, 0.98, -2.74], WOLF2 = [-7.55, -7.7], CART = [-4.85, -2.55], FARM = [[-6.45, -2.25], [-5.95, -2.95], [-5.62, -1.95]], INV3 = [-3.95, -2.2];

@@ -19,9 +19,14 @@
    "2027-01-02 04:42 UTC",
    "storyboard",
    "storyboard v1 at the plan gate"
+  ],
+  [
+   "2027-01-02 04:52 UTC",
+   "build",
+   "plan passed, building the village"
   ]
  ],
- "stage": "storyboard",
- "note": "storyboard v1 at the plan gate",
- "time": "2027-01-02 04:42 UTC"
+ "stage": "build",
+ "note": "plan passed, building the village",
+ "time": "2027-01-02 04:52 UTC"
 }
