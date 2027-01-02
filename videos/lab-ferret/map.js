@@ -23,6 +23,12 @@ export const STAND = {
   chief: [[0, 18, ...CH1], [22.9, 41.93, ...CH2], [41.95, 52, ...CH3], [56.5, 62.2, ...CH3], [66.6, 73.97, ...CH4], [73.97, LEN, ...CH1]],
   arm: [[7.5, 33.2, ...ARM], [45, 58, ...ARMF]], crew: [[11, 22.85, ...CREW0], [25, 52, ...CREW], [62.2, 74.3, ...CREW]], far: [[45, 58, ...FAR]], hood: [[52.5, 66.3, ...HOOD]], listen: [[36, 58, ...LISTEN]],
 };
+/** Where the things are that change place, in the same way: [from, to, x, y, z]. Tested like the people. A row that begins where the one before ends is a hand-over in the picture (carried, thrown, walked). */
+export const THINGS = {
+  felicia: [[0, 18, 2.8, 0.95, 0], [20.6, 29.2, 12.3, 1.0, -0.7], [29.85, 41.9, 7.9, 1.0, -4.1], [41.95, 53, -35.1, 0.85, -20], [53, 58.3, -0.75, 0.85, -20], [62.2, 68.3, -35.15, 0.85, -20], [68.3, 73.97, -38.2, 0.85, -19.62], [73.97, LEN, -16.6, 1.15, -0.45]],
+  'lunch box': [[0, 18.2, 4.15, 0.9, -0.1], [41.95, 73.97, -38.2, 0.86, -19.62], [73.97, LEN, 4.15, 0.9, -0.1]], rat: [[0, 6.2, -0.55, 0.9, -0.36], [73.97, LEN, -0.55, 0.9, -0.36]],
+  'yellow rule': [[41.95, 50.5, -33.9, 1.15, -20.5]], 'string to the spool': [[41.95, 55.6, -36.3, 0.95, -19.7]], 'swab and bucket': [[45, 57.5, -0.1, 0.9, -19.95]], tray: [[56.5, 61.3, -35.2, 0.75, -20]], speck: [[20.3, 34, 15.15, 1, -1]], newspaper: [[62.2, 68.3, -35.9, 1.1, -20.7]], 'hoodie string': [[52.5, 66.3, -38.25, 0.95, -17.1]], napkins: [[8.3, 18.2, 4.0, 0.8, 0.1]],
+};
 // ================================================================ the camera
 const K = (T, pos, look, fov = 58, f) => ({ T, pos, look, fov, f });
 /** Aim so that the head ([x, z] on the ground, or [x, y, z]) sits `frac` of the frame height from the top; dx shifts the aim sideways (+ = right). */

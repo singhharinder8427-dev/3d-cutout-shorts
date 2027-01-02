@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 1,
+ "round": 2,
  "passed": false,
- "time": "2027-01-02 04:48 UTC",
+ "time": "2027-01-02 04:52 UTC",
  "subject": "storyboard.md",
- "subject_sha": "bb1bd6d3aaa8d524683e294aed2b6aa9a91c375d1cd3f10fdf78edc0d4058458",
- "sources": "ae072415063c67280a29487b1d8667288880d5614c7eeba563523ed9a1488ce9",
+ "subject_sha": "5d31b23468eefbe17fcd18592ea6cc61ac6dcc3a51fd8115c7f25e557fdcb954",
+ "sources": "74a61cdc9a6a37a42764ac5d82610d10335025c326a04b28b8660581d6fabba9",
  "items": {
   "T1": [
    "pass",
@@ -65,15 +65,15 @@
   ],
   "B10": [
    "fail",
-   "The route was tested (jolt 103, turn 321, 'no problems found'), but the test never asks whether people appear in view or can reach. I did: three sets of people pop into the open picture (4.6, 32.6, 43.0-43.2 s), and the welder in beat 7 stands 0.68 m from the pipe he is meant to be in up to the shoulder."
+   "People are fixed: I projected every STAND change through the lens myself; the chief stands at the table from 0, the scientist reaches the ring at 29.85 (place in view from 30.46), crew woman, scientist and chief are at the west mouth before it comes into view at 42.04; route_check says 'no problems found'. The arm now fits: shoulder 13.45, finger tips 14.42, first chip 14.55, all in the picture at 26.4 s. But the things those people hold were left at the old times in the props table: Felicia at 33.2 and six things at 43.2 still start in the open picture."
   ],
   "B12": [
    "fail",
-   "Nearly every prop has its row and hand, but Felicia gets into a box that was snapped shut at 51.12 with no word how, the hamburger is laid in at 51.0 and the lid shut 0.12 s later, and the swab lies on the tray 'to the end' while the tray is taken away before 62.5."
+   "Open latch now explains how she gets into the box, and the tray and swab rows agree (carried off 61 to 62.2, tray out of view 59.64 to 64.20). But no row says where Felicia is from 28.5 to 33.2, while the scientist's hands at the ring are in view from about 30.5, and the 43.2 rows start in view."
   ],
   "B11": [
-   "fail",
-   "Last ten seconds fit (68.56-73.38: lid, empty wrapper, ferret on 'happy ferret'). But on 'droppings' (24.24) the welder whose sniff and thumb are the joke is outside the picture, x = 1.15 of the width."
+   "pass",
+   "24.24 s, 'droppings': the welder's head is at 77% across, 42% down, 3.1 m away, and stays whole to about 25.8, with his arm already in the pipe, so sniff and thumb have room."
   ],
   "EN-T1": [
    "pass",
@@ -107,72 +107,33 @@
  "faults": [
   {
    "id": "B10",
-   "at": 4.6,
-   "what": "The chief appears at the table (STAND from 4.6) while the lens looks straight at his place: it is at x -2.18, his head at 42% across and 37% down, 6.3 m away, and his spot is visible through the pipe's bright end from about 4.3 s. He pops in mid-picture in the first five seconds. Put him there from 0.",
+   "at": 33.2,
+   "what": "Felicia appears in the scientist's hands in the picture. Props table: trolley to 28.5, then 'his hands 33.2 to 34.05'. He is in view at the ring from 30.46 to 34.96, hands at 12% across, 47% down, 4.9 m away at 33.2, where she is about a quarter of the picture wide, beside the chief on his lip-synced bet. The last verdict said she must come with him. Put her (and the string end in his right hand) in his hands from 29.85, and say what the two do there.",
    "weight": "serious"
   },
   {
    "id": "B10",
-   "at": 32.6,
-   "what": "The scientist appears at the ring (STAND from 32.6) during the chief's lip-synced bet: his spot is in view from 30.33 to 35.07, head at 15% across, 41% down, beside the chief. The storyboard says changes are always outside the picture. He leaves the trolley view at 28.8, so place him by 29.7-30.2, when the ring spot is out of view; Felicia must come with him.",
-   "weight": "serious"
-  },
-  {
-   "id": "B10",
-   "at": 43.1,
-   "what": "Crew woman (43.0), scientist and chief (43.2) appear at the west mouth while the lens flies straight at them: the spots are in view from 42.07, the crew woman's at 52% across, 13-17 m away. Three people pop into an open hall on 'Meson'. The scientist and chief are last seen at 41.87 and 41.73, so move them at about 41.95 and the crew woman earlier.",
-   "weight": "serious"
-  },
-  {
-   "id": "B10",
-   "at": 26.9,
-   "what": "The arm gag does not fit the map: the welder stands at x 13.12, the pipe's open end is at 13.8 and the chips at 15.1. Drawn arms reach about 0.65 m (kit README), so his hand only gets to the rim, not in to the shoulder with the cheek on the rim. Even with his shoulder at the rim the hand ends near 14.45, 0.65 m short, not a hand's breadth. On 'too deep' the chips at 15.1 are also at 91-103% of the width; route_check tests 14.9 there.",
-   "weight": "serious"
-  },
-  {
-   "id": "B11",
-   "at": 24.24,
-   "what": "On 'droppings' the welder is outside the picture (x 1.15); he is whole only from about 24.6, and by 25.0, in the same unbroken view, his arm must 'already' be in the glass pipe. Nose, sniff, thumb up and arm-in cannot fit in 0.4 s. Frame him on the word, or give the reaction to the scientist and start the welder with his arm in.",
+   "at": 43.2,
+   "what": "The people at the west mouth were moved to 41.95, their things were not: Felicia on the crate, the string from collar to spool, the open lunch box, the chief's hamburger and the yellow rule all start at 43.2. The crate is in view from 42.06 to 44.84; at 43.2 she is at 31% across, 55% down, 14 m away, the lens flying straight at her. The heroine pops in on 'Meson'. Start all these rows at 41.95 or before, and let route_check test props as it tests STAND.",
    "weight": "serious"
   },
   {
    "id": "B12",
-   "at": 51.05,
-   "what": "The plant for the last joke is thin: hamburger laid in at 51.0, lid snapped at 51.12, and the box sits at 13-21% of the width, its left part cut, before it leaves the picture by 51.3. Start laying it in about 50.5 and centre the box.",
+   "at": 50.8,
+   "what": "Better, not as written: the storyboard says the box is whole in the picture while the hamburger is laid in, 50.72 to 50.95. Its middle is at -23% at 50.72, -1% at 50.80, 20% at 50.90; it is whole only from about 50.9 to 51.25. The laying-in is seen for under 0.1 s, then the burger lies in the open box 0.2 s. Lay it in at about 50.88 to 51.06, or turn earlier. The snap is also given as 51.12 in some places and 51.14 in others.",
    "weight": "small"
   },
   {
    "id": "B12",
-   "at": 69.0,
-   "what": "Felicia is 'asleep in the box from 69.0', a box with two latches snapped shut at 51.12. Nothing says how she got in. Leave a latch or the lid open when it passes at about 63.9.",
+   "at": 67.2,
+   "what": "The lunch box row says she opens the lid, eats and falls asleep 'while the lens is away (51.5 to 66)'; the Felicia row has her on the west crate 62.5 to 67.2 and in the box from 68.3. One time for both: between 67.2 and 68.3.",
    "weight": "small"
   },
   {
-   "id": "B12",
-   "at": 62.5,
-   "what": "The swab 'lies on the west crate's tray to the end', but the tray is taken off before 62.5. One of the two rows is wrong.",
-   "weight": "small"
-  },
-  {
-   "at": 52.1,
-   "what": "Signs 100 FT and 200 FT are in view for about 0.14 s each and 300 FT for about 0.23 s (spots assumed a third apart) at 23-39 m/s; the listener's frightened face for 0.16 s. None can be read. The 300 FT sign should stand at the east mouth, still in the picture at 53 s.",
-   "weight": "small"
-  },
-  {
-   "at": 5.5,
-   "what": "The rat leaves the picture at about 5.5 s, so its scramble off the table (5.5-6.2, 'in the corner of the picture') is not seen; the fall has half a second.",
-   "weight": "small"
-  },
-  {
-   "at": 21.3,
-   "what": "The crew woman at the magnet in beat 5 has no entry in STAND or in 'Who changes place', so neither her framing nor her distance from the lens was tested.",
-   "weight": "small"
-  },
-  {
-   "at": 7.5,
-   "what": "The mocker is again a loud man with a walrus moustache, as in Empty crossroads, Stolen sun and Ice warship. Give the chief another face.",
+   "at": 17.8,
+   "what": "New since the welder stands at the glass pipe from 7.5: he is in the picture from 17.3 to 18.0 and his hand in the glass until about 18.4, as the beads of light shoot through that same glass on 'shoots' (18.06). Beat 5 does not mention him. Give him an act there (peeking, arm still out), or put the arm in after 18.5.",
    "weight": "small"
   }
  ],
- "summary": "The story, the pictures and the lively route are strong, and the take is clean by measurement and speech recognition (I cannot hear it). Sent back for five staging faults that can be fixed in the map now: people popping into view at 4.6, 32.6 and 43 s, a welder whose reaction is off screen on its word, and an arm that cannot reach into the pipe."
+ "summary": "Repair check, by arithmetic on the route and by reading; there are no pictures at this gate. Gone: the three groups of people popping in, the arm that could not reach, the welder off screen on 'droppings', the tray clash, the unreadable 300 FT sign (readable from 52.9), the rat, the untested crew woman and the moustache. Still open: the props table kept the old times, so Felicia pops in at 33.2 and, with the lunch box, burger, string and rule, at 43.2; both are changes of numbers in the table."
 }
