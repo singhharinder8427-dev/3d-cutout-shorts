@@ -88,7 +88,7 @@ export function people(w, api) {
   }
   /** Hang a thing on a person's hand (side 'L' / 'R') or at a drawing point; the fist closes in front of it. */
   function hold(obj, c, side, { dx = 0, dy = 0, z = 0.07, rot = 0, grip = true, at: pt, scale = 1 } = {}) {
-    if (obj.parent !== c.pivot) c.pivot.add(obj); const [px, py] = pt || handOf(c.pose, side), [x, y] = local(px, py, c.seat); obj.position.set(x + dx, y + dy, z); obj.rotation.set(0, 0, rot); obj.scale.setScalar(scale / (c.scale || 1)); obj.visible = c.vis;
+    if (obj.parent !== c.pivot) c.pivot.add(obj); const [px, py] = pt || handOf(c.pose, side), [x, y] = local(px, py, c.seat), far = c.expr === 'back'; if (far) z = -Math.abs(z) - 0.16; obj.position.set(x + dx, y + dy, z); obj.rotation.set(0, 0, rot); obj.scale.setScalar(scale / (c.scale || 1)); obj.visible = c.vis;
     if (grip && !pt) { const f = side === 'R' ? c.fistR : c.fistL; f.visible = c.vis; f.position.set(x, y, z + 0.06); }
   }
   const drop = (obj, x, y, z, rz = 0, vis = true, ry = 0) => { if (obj.parent !== s) s.add(obj); obj.position.set(x, y, z); obj.rotation.set(0, ry, rz); obj.scale.setScalar(1); obj.visible = vis; };
@@ -249,7 +249,7 @@ export function people(w, api) {
     else if (b.crate === 'hands') { hold(T_.crate, him, 'R', { at: [CX, T0 + 250], z: 0.1, dy: -0.04 }); for (const side of ['L', 'R']) { const f = side === 'R' ? him.fistR : him.fistL, [px, py] = handOf(him.pose, side), [x, y] = local(px, py); f.visible = b.vis !== false; f.position.set(x, y, 0.22); } if (b.vis === false) T_.crate.visible = false; }
     else if (T < 33.95 || T >= 70.65) drop(T_.crate, CRATE0[0], 0.0, CRATE0[1]); else if (T < 69.75) drop(T_.crate, 3.9, 0.83, -2.6); else T_.crate.visible = false;
     // --- the girl's basket, the boy's bag, the loaves
-    if (g.vis !== false && g.basket) { hold(T_.basket, cards.girl, 'R', { at: [CX, T0 + 220], z: 0.09 }); for (const side of ['L', 'R']) { const f = side === 'R' ? cards.girl.fistR : cards.girl.fistL, [px, py] = handOf(cards.girl.pose, side), [x, y] = local(px, py); f.visible = true; f.position.set(x, y, 0.2); } } else T_.basket.visible = false;
+    if (g.vis !== false && g.basket) { hold(T_.basket, cards.girl, 'R', { at: [CX, T0 + 220], z: 0.09 }); if (g.expr !== 'back') for (const side of ['L', 'R']) { const f = side === 'R' ? cards.girl.fistR : cards.girl.fistL, [px, py] = handOf(cards.girl.pose, side), [x, y] = local(px, py); f.visible = true; f.position.set(x, y, 0.2); } } else T_.basket.visible = false;
     if (bo.vis !== false && bo.bag) hold(T_.bag, cards.boy, 'R', { z: 0.09 }); else T_.bag.visible = false;
     // the loaves: under the sill, up in her hand, into the other hand, drawn in to the chest and carried off: never in the air on its own
     [g, mo, ol, b].forEach((st, i) => { const L = i < 3 ? T_.loaf[i] : T_.big, [t0, t1, who, pt] = PASS[i], c = cards[who], gone = i < 3 ? 55 : 69.75, big = i === 3;
