@@ -1,0 +1,1786 @@
+{
+ "tail": 1.491,
+ "lufs": -14,
+ "limit": 0.8,
+ "voice_margin": 13,
+ "max_density": 190,
+ "music": {
+  "style": "score",
+  "loop": 73.83,
+  "seed": 51,
+  "gain_db": -15.0,
+  "chords": [
+   "C",
+   "G",
+   "Am",
+   "F",
+   "C",
+   "E",
+   "Am",
+   "G",
+   "F",
+   "G",
+   "C",
+   "Am",
+   "Dm",
+   "G",
+   "C",
+   "G",
+   "F",
+   "C",
+   "Dm",
+   "G",
+   "Am",
+   "F",
+   "C",
+   "G",
+   "Am",
+   "F",
+   "C",
+   "G",
+   "F",
+   "G",
+   "C",
+   "G"
+  ],
+  "hits": [
+   5.7,
+   14.64,
+   31.24,
+   61.46,
+   63.08
+  ],
+  "breaks": [
+   [
+    9.44,
+    9.92,
+    0.25
+   ],
+   [
+    12.48,
+    13.57,
+    0.3
+   ],
+   [
+    18.05,
+    18.540000000000003,
+    0.12
+   ],
+   [
+    21.9,
+    23.06,
+    0.25
+   ],
+   [
+    29.58,
+    30.64,
+    0.08
+   ],
+   [
+    35.4,
+    36.54,
+    0.1
+   ],
+   [
+    43.88,
+    45.44,
+    0.1
+   ],
+   [
+    56.66,
+    58.0,
+    0.35
+   ],
+   [
+    59.24,
+    59.93,
+    0.2
+   ],
+   [
+    65.47,
+    65.94,
+    0.25
+   ],
+   [
+    67.84,
+    68.76,
+    0.3
+   ],
+   [
+    69.18,
+    72.58,
+    0.16
+   ],
+   [
+    72.48,
+    72.88,
+    0.05
+   ]
+  ]
+ },
+ "tension": [
+  [
+   0,
+   0.7
+  ],
+  [
+   3.66,
+   0.55
+  ],
+  [
+   5.7,
+   0.6
+  ],
+  [
+   7.76,
+   0.35
+  ],
+  [
+   9.92,
+   0.55
+  ],
+  [
+   13.62,
+   0.35
+  ],
+  [
+   16.34,
+   0.8
+  ],
+  [
+   19.2,
+   0.5
+  ],
+  [
+   21.58,
+   0.4
+  ],
+  [
+   24.62,
+   0.55
+  ],
+  [
+   25.74,
+   0.35
+  ],
+  [
+   29.0,
+   0.25
+  ],
+  [
+   31.14,
+   0.75
+  ],
+  [
+   33.38,
+   0.6
+  ],
+  [
+   35.66,
+   0.6
+  ],
+  [
+   37.9,
+   0.65
+  ],
+  [
+   39.6,
+   0.75
+  ],
+  [
+   42.44,
+   0.95
+  ],
+  [
+   43.58,
+   0.35
+  ],
+  [
+   44.94,
+   0.2
+  ],
+  [
+   45.9,
+   0.5
+  ],
+  [
+   48.16,
+   0.8
+  ],
+  [
+   49.82,
+   0.65
+  ],
+  [
+   50.98,
+   0.4
+  ],
+  [
+   54.9,
+   0.55
+  ],
+  [
+   57.08,
+   0.45
+  ],
+  [
+   59.44,
+   0.55
+  ],
+  [
+   60.28,
+   0.7
+  ],
+  [
+   63.02,
+   0.85
+  ],
+  [
+   64.3,
+   0.8
+  ],
+  [
+   65.28,
+   0.7
+  ],
+  [
+   66.14,
+   0.35
+  ],
+  [
+   68.76,
+   0.3
+  ],
+  [
+   71.52,
+   0.4
+  ],
+  [
+   72.08,
+   0.3
+  ],
+  [
+   73.83,
+   0.65
+  ]
+ ],
+ "sfx": [
+  {
+   "file": "out/sfx/ring.wav",
+   "t": 0,
+   "gain_db": -10.5,
+   "fade_in": 0.004,
+   "fade_out": 0.02,
+   "duck": 0.74
+  },
+  {
+   "file": "out/sfx/pings.wav",
+   "t": 0,
+   "gain_db": -19,
+   "fade_in": 0.004,
+   "fade_out": 0.02,
+   "duck": 0.6
+  },
+  {
+   "file": "out/sfx/slide.wav",
+   "t": 0,
+   "gain_db": -10.5,
+   "fade_in": 0.004,
+   "fade_out": 0.02,
+   "duck": 0.74
+  },
+  {
+   "file": "out/sfx/cabin.wav",
+   "t": 0,
+   "gain_db": -33,
+   "fade_in": 0.004,
+   "fade_out": 0.02,
+   "duck": 0.4
+  },
+  {
+   "file": "out/sfx/crunch.wav",
+   "t": 0,
+   "gain_db": -7,
+   "fade_in": 0.004,
+   "fade_out": 0.02,
+   "duck": 0
+  },
+  {
+   "file": "out/sfx/sneeze.wav",
+   "t": 0,
+   "gain_db": -9.5,
+   "fade_in": 0.004,
+   "fade_out": 0.02,
+   "duck": 0.66
+  },
+  {
+   "t": 0,
+   "kind": "birds",
+   "dur": 5,
+   "gain_db": -28.5,
+   "duck": 0.4
+  },
+  {
+   "t": 0,
+   "kind": "rustle",
+   "dur": 0.3,
+   "gain_db": -19.5,
+   "duck": 0.72
+  },
+  {
+   "t": 0.2,
+   "kind": "whoosh",
+   "dur": 0.35,
+   "gain_db": -20.5,
+   "duck": 0.72
+  },
+  {
+   "t": 0.6,
+   "kind": "thud",
+   "gain_db": -14.5,
+   "duck": 0.72
+  },
+  {
+   "t": 0.86,
+   "kind": "whoosh",
+   "dur": 0.35,
+   "gain_db": -22.5,
+   "duck": 0.72
+  },
+  {
+   "t": 1.26,
+   "kind": "thud",
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 1.68,
+   "kind": "flop",
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 0.598,
+   "kind": "rustle",
+   "dur": 0.3,
+   "gain_db": -19.5,
+   "duck": 0.72
+  },
+  {
+   "t": 1.198,
+   "kind": "whoosh",
+   "dur": 0.35,
+   "gain_db": -20.5,
+   "duck": 0.72
+  },
+  {
+   "t": 1.598,
+   "kind": "thud",
+   "gain_db": -14.5,
+   "duck": 0.72
+  },
+  {
+   "t": 1.858,
+   "kind": "whoosh",
+   "dur": 0.35,
+   "gain_db": -22.5,
+   "duck": 0.72
+  },
+  {
+   "t": 2.258,
+   "kind": "thud",
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 2.678,
+   "kind": "flop",
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 1.595,
+   "kind": "rustle",
+   "dur": 0.3,
+   "gain_db": -19.5,
+   "duck": 0.72
+  },
+  {
+   "t": 2.195,
+   "kind": "whoosh",
+   "dur": 0.35,
+   "gain_db": -20.5,
+   "duck": 0.72
+  },
+  {
+   "t": 2.595,
+   "kind": "thud",
+   "gain_db": -14.5,
+   "duck": 0.72
+  },
+  {
+   "t": 2.855,
+   "kind": "whoosh",
+   "dur": 0.35,
+   "gain_db": -22.5,
+   "duck": 0.72
+  },
+  {
+   "t": 3.255,
+   "kind": "thud",
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 3.675,
+   "kind": "flop",
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 2.593,
+   "kind": "rustle",
+   "dur": 0.3,
+   "gain_db": -19.5,
+   "duck": 0.72
+  },
+  {
+   "t": 3.193,
+   "kind": "whoosh",
+   "dur": 0.35,
+   "gain_db": -20.5,
+   "duck": 0.72
+  },
+  {
+   "t": 3.593,
+   "kind": "thud",
+   "gain_db": -14.5,
+   "duck": 0.72
+  },
+  {
+   "t": 3.853,
+   "kind": "whoosh",
+   "dur": 0.35,
+   "gain_db": -22.5,
+   "duck": 0.72
+  },
+  {
+   "t": 4.253,
+   "kind": "thud",
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 4.673,
+   "kind": "flop",
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 3.591,
+   "kind": "rustle",
+   "dur": 0.3,
+   "gain_db": -19.5,
+   "duck": 0.72
+  },
+  {
+   "t": 4.191,
+   "kind": "whoosh",
+   "dur": 0.35,
+   "gain_db": -20.5,
+   "duck": 0.72
+  },
+  {
+   "t": 4.591,
+   "kind": "thud",
+   "gain_db": -14.5,
+   "duck": 0.72
+  },
+  {
+   "t": 4.851,
+   "kind": "whoosh",
+   "dur": 0.35,
+   "gain_db": -22.5,
+   "duck": 0.72
+  },
+  {
+   "t": 5.251,
+   "kind": "thud",
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 5.671,
+   "kind": "flop",
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 1.64,
+   "kind": "gasp",
+   "pitch": 300,
+   "gain_db": -22.5,
+   "duck": 0.72
+  },
+  {
+   "t": 2.15,
+   "kind": "chuckle",
+   "pitch": 300,
+   "gain_db": -23.5,
+   "duck": 0.72
+  },
+  {
+   "t": 3.3,
+   "kind": "creak",
+   "dur": 0.6,
+   "gain_db": -20.5,
+   "duck": 0.72
+  },
+  {
+   "t": 4.6,
+   "kind": "whoosh",
+   "dur": 0.7,
+   "gain_db": -16.5,
+   "duck": 0.72
+  },
+  {
+   "t": 6.25,
+   "kind": "whoosh",
+   "dur": 0.6,
+   "gain_db": -17.5,
+   "duck": 0.72
+  },
+  {
+   "t": 7.76,
+   "kind": "paper",
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 8.12,
+   "kind": "paper",
+   "gain_db": -21.5,
+   "duck": 0.72
+  },
+  {
+   "t": 8.94,
+   "kind": "paper",
+   "gain_db": -13.5,
+   "duck": 0.72
+  },
+  {
+   "t": 9.49,
+   "kind": "gulp",
+   "gain_db": -14.5,
+   "duck": 0.72
+  },
+  {
+   "t": 9.86,
+   "kind": "whoosh",
+   "dur": 0.35,
+   "gain_db": -19.5,
+   "duck": 0.72
+  },
+  {
+   "t": 12.16,
+   "kind": "rustle",
+   "dur": 0.4,
+   "gain_db": -16.5,
+   "duck": 0.72
+  },
+  {
+   "t": 12.48,
+   "kind": "pop",
+   "gain_db": -16.5,
+   "duck": 0.72
+  },
+  {
+   "t": 13.13,
+   "kind": "boing",
+   "gain_db": -24.5,
+   "duck": 0.72
+  },
+  {
+   "t": 13.41,
+   "kind": "boing",
+   "gain_db": -25.5,
+   "duck": 0.72
+  },
+  {
+   "t": 13.69,
+   "kind": "boing",
+   "gain_db": -26.5,
+   "duck": 0.72
+  },
+  {
+   "t": 13.97,
+   "kind": "boing",
+   "gain_db": -27.5,
+   "duck": 0.72
+  },
+  {
+   "t": 13.45,
+   "kind": "laugh",
+   "pitch": 170,
+   "n": 4,
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 13.61,
+   "kind": "whoosh",
+   "dur": 0.7,
+   "gain_db": -16.5,
+   "duck": 0.72
+  },
+  {
+   "t": 13.96,
+   "kind": "rustle",
+   "dur": 0.6,
+   "gain_db": -17.5,
+   "duck": 0.72
+  },
+  {
+   "t": 14.64,
+   "kind": "clicks",
+   "n": 1,
+   "gain_db": -7.5,
+   "duck": 0.72
+  },
+  {
+   "t": 14.65,
+   "kind": "clank",
+   "pitch": 1.4,
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 15.24,
+   "kind": "rustle",
+   "dur": 0.3,
+   "gain_db": -19.5,
+   "duck": 0.72
+  },
+  {
+   "t": 15.56,
+   "kind": "flop",
+   "gain_db": -14.5,
+   "duck": 0.72
+  },
+  {
+   "t": 16.51,
+   "kind": "chime",
+   "gain_db": -22.5,
+   "duck": 0.72
+  },
+  {
+   "t": 16.85,
+   "kind": "chime",
+   "gain_db": -22.5,
+   "duck": 0.72
+  },
+  {
+   "t": 17.19,
+   "kind": "chime",
+   "gain_db": -22.5,
+   "duck": 0.72
+  },
+  {
+   "t": 17.53,
+   "kind": "chime",
+   "gain_db": -22.5,
+   "duck": 0.72
+  },
+  {
+   "t": 17.87,
+   "kind": "chime",
+   "gain_db": -22.5,
+   "duck": 0.72
+  },
+  {
+   "t": 19.2,
+   "kind": "squelch",
+   "dur": 0.4,
+   "gain_db": -16.5,
+   "duck": 0.72
+  },
+  {
+   "t": 19.25,
+   "kind": "hum",
+   "dur": 1.0,
+   "gain_db": -20.5,
+   "duck": 0.72
+  },
+  {
+   "t": 19.94,
+   "kind": "chuckle",
+   "pitch": 210,
+   "gain_db": -21.5,
+   "duck": 0.72
+  },
+  {
+   "t": 20.08,
+   "kind": "whoosh",
+   "dur": 0.6,
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 20.2,
+   "kind": "chime",
+   "gain_db": -16.5,
+   "duck": 0.72
+  },
+  {
+   "t": 20.29,
+   "kind": "chime",
+   "gain_db": -17.0,
+   "duck": 0.72
+  },
+  {
+   "t": 20.38,
+   "kind": "chime",
+   "gain_db": -17.5,
+   "duck": 0.72
+  },
+  {
+   "t": 20.47,
+   "kind": "chime",
+   "gain_db": -18.0,
+   "duck": 0.72
+  },
+  {
+   "t": 21.19,
+   "kind": "whoosh",
+   "dur": 0.6,
+   "gain_db": -17.5,
+   "duck": 0.72
+  },
+  {
+   "t": 21.53,
+   "kind": "beep",
+   "n": 1,
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 22.46,
+   "kind": "downer",
+   "dur": 0.5,
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 23.06,
+   "kind": "whoosh",
+   "dur": 0.6,
+   "gain_db": -19.5,
+   "duck": 0.72
+  },
+  {
+   "t": 24.42,
+   "kind": "tick",
+   "gain_db": -13.5,
+   "duck": 0.72
+  },
+  {
+   "t": 24.505,
+   "kind": "tick",
+   "gain_db": -13.7,
+   "duck": 0.72
+  },
+  {
+   "t": 24.59,
+   "kind": "tick",
+   "gain_db": -13.9,
+   "duck": 0.72
+  },
+  {
+   "t": 24.675,
+   "kind": "tick",
+   "gain_db": -14.1,
+   "duck": 0.72
+  },
+  {
+   "t": 24.76,
+   "kind": "tick",
+   "gain_db": -14.3,
+   "duck": 0.72
+  },
+  {
+   "t": 24.845,
+   "kind": "tick",
+   "gain_db": -14.5,
+   "duck": 0.72
+  },
+  {
+   "t": 24.93,
+   "kind": "tick",
+   "gain_db": -14.7,
+   "duck": 0.72
+  },
+  {
+   "t": 25.015,
+   "kind": "tick",
+   "gain_db": -14.9,
+   "duck": 0.72
+  },
+  {
+   "t": 25.1,
+   "kind": "tick",
+   "gain_db": -15.1,
+   "duck": 0.72
+  },
+  {
+   "t": 25.185,
+   "kind": "tick",
+   "gain_db": -15.3,
+   "duck": 0.72
+  },
+  {
+   "t": 25.27,
+   "kind": "tick",
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 25.355,
+   "kind": "tick",
+   "gain_db": -15.7,
+   "duck": 0.72
+  },
+  {
+   "t": 25.46,
+   "kind": "bell",
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 25.51,
+   "kind": "crickets",
+   "dur": 0.6,
+   "gain_db": -21.5,
+   "duck": 0.72
+  },
+  {
+   "t": 26.0,
+   "kind": "rumble",
+   "dur": 1.0,
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 27.18,
+   "kind": "clank",
+   "gain_db": -19.5,
+   "duck": 0.72
+  },
+  {
+   "t": 28.12,
+   "kind": "plastic",
+   "dur": 0.35,
+   "gain_db": -12.5,
+   "duck": 0.72
+  },
+  {
+   "t": 28.84,
+   "kind": "plastic",
+   "dur": 0.3,
+   "gain_db": -14.5,
+   "duck": 0.72
+  },
+  {
+   "t": 30.0,
+   "kind": "plastic",
+   "dur": 0.25,
+   "gain_db": -14.5,
+   "duck": 0.72
+  },
+  {
+   "t": 30.4,
+   "kind": "clock",
+   "dur": 0.45,
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 30.64,
+   "kind": "whoosh",
+   "dur": 0.6,
+   "gain_db": -16.5,
+   "duck": 0.72
+  },
+  {
+   "t": 31.19,
+   "kind": "sweep_broom",
+   "dur": 0.5,
+   "gain_db": -9.5,
+   "duck": 0.72
+  },
+  {
+   "t": 31.22,
+   "kind": "tinkle",
+   "dur": 0.45,
+   "gain_db": -12.5,
+   "duck": 0.72
+  },
+  {
+   "t": 31.48,
+   "kind": "flop",
+   "pan": -0.5,
+   "gain_db": -16.5,
+   "duck": 0.72
+  },
+  {
+   "t": 31.58,
+   "kind": "flop",
+   "pan": 0.4,
+   "gain_db": -17.5,
+   "duck": 0.72
+  },
+  {
+   "t": 31.68,
+   "kind": "flop",
+   "pan": -0.2,
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 31.78,
+   "kind": "flop",
+   "pan": 0.6,
+   "gain_db": -16.5,
+   "duck": 0.72
+  },
+  {
+   "t": 31.88,
+   "kind": "flop",
+   "pan": -0.6,
+   "gain_db": -17.5,
+   "duck": 0.72
+  },
+  {
+   "t": 31.98,
+   "kind": "flop",
+   "pan": 0.2,
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 32.08,
+   "kind": "flop",
+   "pan": 0.5,
+   "gain_db": -16.5,
+   "duck": 0.72
+  },
+  {
+   "t": 32.18,
+   "kind": "flop",
+   "pan": -0.3,
+   "gain_db": -17.5,
+   "duck": 0.72
+  },
+  {
+   "t": 31.62,
+   "kind": "crowd",
+   "dur": 3.0,
+   "gain_db": -22.5,
+   "duck": 0.72
+  },
+  {
+   "t": 32.52,
+   "kind": "chuckle",
+   "pitch": 300,
+   "gain_db": -22.5,
+   "duck": 0.72
+  },
+  {
+   "t": 34.36,
+   "kind": "laugh",
+   "pitch": 170,
+   "n": 4,
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 34.7,
+   "kind": "whoosh",
+   "dur": 0.5,
+   "gain_db": -20.5,
+   "duck": 0.72
+  },
+  {
+   "t": 36.35,
+   "kind": "gasp",
+   "pitch": 280,
+   "gain_db": -20.5,
+   "duck": 0.72
+  },
+  {
+   "t": 36.56,
+   "kind": "whoosh",
+   "dur": 0.5,
+   "gain_db": -19.5,
+   "duck": 0.72
+  },
+  {
+   "t": 36.94,
+   "kind": "bigyawn",
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 37.06,
+   "kind": "pop",
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 37.14,
+   "kind": "yell",
+   "pitch": 220,
+   "gain_db": -22.5,
+   "duck": 0.72
+  },
+  {
+   "t": 37.66,
+   "kind": "whoosh",
+   "dur": 0.5,
+   "gain_db": -19.5,
+   "duck": 0.72
+  },
+  {
+   "t": 37.71,
+   "kind": "knock",
+   "n": 1,
+   "gain_db": -20.5,
+   "duck": 0.72
+  },
+  {
+   "t": 37.91,
+   "kind": "knock",
+   "n": 1,
+   "gain_db": -20.1,
+   "duck": 0.72
+  },
+  {
+   "t": 38.11,
+   "kind": "knock",
+   "n": 1,
+   "gain_db": -19.7,
+   "duck": 0.72
+  },
+  {
+   "t": 38.31,
+   "kind": "knock",
+   "n": 1,
+   "gain_db": -19.3,
+   "duck": 0.72
+  },
+  {
+   "t": 38.51,
+   "kind": "knock",
+   "n": 1,
+   "gain_db": -18.9,
+   "duck": 0.72
+  },
+  {
+   "t": 38.71,
+   "kind": "knock",
+   "n": 1,
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 38.91,
+   "kind": "knock",
+   "n": 1,
+   "gain_db": -18.1,
+   "duck": 0.72
+  },
+  {
+   "t": 39.11,
+   "kind": "knock",
+   "n": 1,
+   "gain_db": -17.7,
+   "duck": 0.72
+  },
+  {
+   "t": 39.31,
+   "kind": "knock",
+   "n": 1,
+   "gain_db": -17.3,
+   "duck": 0.72
+  },
+  {
+   "t": 37.95,
+   "kind": "thud",
+   "pitch": 130,
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 38.16,
+   "kind": "thud",
+   "pitch": 130,
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 38.37,
+   "kind": "thud",
+   "pitch": 130,
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 38.58,
+   "kind": "thud",
+   "pitch": 130,
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 38.79,
+   "kind": "thud",
+   "pitch": 130,
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 39.0,
+   "kind": "thud",
+   "pitch": 130,
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 38.86,
+   "kind": "clicks",
+   "n": 1,
+   "gain_db": -12.5,
+   "duck": 0.72
+  },
+  {
+   "t": 39.14,
+   "kind": "clicks",
+   "n": 1,
+   "gain_db": -11.5,
+   "duck": 0.72
+  },
+  {
+   "t": 39.46,
+   "kind": "sob",
+   "pitch": 230,
+   "gain_db": -22.5,
+   "duck": 0.72
+  },
+  {
+   "t": 39.5,
+   "kind": "whoosh",
+   "dur": 0.8,
+   "gain_db": -17.5,
+   "duck": 0.72
+  },
+  {
+   "t": 39.94,
+   "kind": "wobble",
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 40.28,
+   "kind": "wobble",
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 41.04,
+   "kind": "wobble",
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 41.14,
+   "kind": "whoosh",
+   "dur": 0.5,
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 42.44,
+   "kind": "sweep_broom",
+   "dur": 0.13,
+   "gain_db": -13.5,
+   "duck": 0.72
+  },
+  {
+   "t": 42.56,
+   "kind": "sweep_broom",
+   "dur": 0.13,
+   "gain_db": -13.5,
+   "duck": 0.72
+  },
+  {
+   "t": 42.68,
+   "kind": "sweep_broom",
+   "dur": 0.13,
+   "gain_db": -13.5,
+   "duck": 0.72
+  },
+  {
+   "t": 42.8,
+   "kind": "sweep_broom",
+   "dur": 0.13,
+   "gain_db": -13.5,
+   "duck": 0.72
+  },
+  {
+   "t": 42.92,
+   "kind": "sweep_broom",
+   "dur": 0.13,
+   "gain_db": -13.5,
+   "duck": 0.72
+  },
+  {
+   "t": 43.04,
+   "kind": "sweep_broom",
+   "dur": 0.13,
+   "gain_db": -13.5,
+   "duck": 0.72
+  },
+  {
+   "t": 43.16,
+   "kind": "sweep_broom",
+   "dur": 0.13,
+   "gain_db": -13.5,
+   "duck": 0.72
+  },
+  {
+   "t": 43.28,
+   "kind": "sweep_broom",
+   "dur": 0.13,
+   "gain_db": -13.5,
+   "duck": 0.72
+  },
+  {
+   "t": 42.44,
+   "kind": "paper",
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 42.56,
+   "kind": "scream",
+   "pitch": 330,
+   "dur": 0.6,
+   "gain_db": -20.5,
+   "duck": 0.72
+  },
+  {
+   "t": 43.48,
+   "kind": "sob",
+   "pitch": 300,
+   "gain_db": -21.5,
+   "duck": 0.72
+  },
+  {
+   "t": 43.5,
+   "kind": "whoosh",
+   "dur": 0.9,
+   "gain_db": -14.5,
+   "duck": 0.72
+  },
+  {
+   "t": 43.72,
+   "kind": "bees",
+   "dur": 1.0,
+   "gain_db": -19.5,
+   "duck": 0.72
+  },
+  {
+   "t": 45.3,
+   "kind": "bees",
+   "dur": 0.5,
+   "gain_db": -20.5,
+   "duck": 0.72
+  },
+  {
+   "t": 45.44,
+   "kind": "squeak",
+   "gain_db": -20.5,
+   "duck": 0.72
+  },
+  {
+   "t": 45.9,
+   "kind": "rumble",
+   "dur": 1.6,
+   "gain_db": -21.5,
+   "duck": 0.72
+  },
+  {
+   "t": 46.0,
+   "kind": "chime",
+   "gain_db": -19.5,
+   "duck": 0.72
+  },
+  {
+   "t": 46.42,
+   "kind": "chime",
+   "gain_db": -19.0,
+   "duck": 0.72
+  },
+  {
+   "t": 46.84,
+   "kind": "chime",
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 47.26,
+   "kind": "chime",
+   "gain_db": -18.0,
+   "duck": 0.72
+  },
+  {
+   "t": 47.97,
+   "kind": "tick",
+   "gain_db": -13.5,
+   "duck": 0.72
+  },
+  {
+   "t": 48.07,
+   "kind": "tick",
+   "gain_db": -13.5,
+   "duck": 0.72
+  },
+  {
+   "t": 48.17,
+   "kind": "tick",
+   "gain_db": -13.5,
+   "duck": 0.72
+  },
+  {
+   "t": 48.27,
+   "kind": "tick",
+   "gain_db": -13.5,
+   "duck": 0.72
+  },
+  {
+   "t": 48.37,
+   "kind": "tick",
+   "gain_db": -13.5,
+   "duck": 0.72
+  },
+  {
+   "t": 48.47,
+   "kind": "tick",
+   "gain_db": -13.5,
+   "duck": 0.72
+  },
+  {
+   "t": 48.57,
+   "kind": "tick",
+   "gain_db": -13.5,
+   "duck": 0.72
+  },
+  {
+   "t": 48.67,
+   "kind": "tick",
+   "gain_db": -13.5,
+   "duck": 0.72
+  },
+  {
+   "t": 48.77,
+   "kind": "tick",
+   "gain_db": -13.5,
+   "duck": 0.72
+  },
+  {
+   "t": 47.82,
+   "kind": "whoosh",
+   "dur": 1.0,
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 48.78,
+   "kind": "beep",
+   "n": 2,
+   "gain_db": -16.5,
+   "duck": 0.72
+  },
+  {
+   "t": 49.4,
+   "kind": "cheer",
+   "gain_db": -24.5,
+   "duck": 0.72
+  },
+  {
+   "t": 50.22,
+   "kind": "whoosh",
+   "dur": 0.9,
+   "gain_db": -14.5,
+   "duck": 0.72
+  },
+  {
+   "t": 50.98,
+   "kind": "glug",
+   "n": 4,
+   "gain_db": -13.5,
+   "duck": 0.72
+  },
+  {
+   "t": 52.44,
+   "kind": "drip",
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 52.67,
+   "kind": "glug",
+   "n": 2,
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 52.82,
+   "kind": "gasp",
+   "pitch": 310,
+   "gain_db": -20.5,
+   "duck": 0.72
+  },
+  {
+   "t": 53.26,
+   "kind": "chuckle",
+   "pitch": 330,
+   "gain_db": -20.5,
+   "duck": 0.72
+  },
+  {
+   "t": 54.9,
+   "kind": "hum",
+   "dur": 1.1,
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 55.92,
+   "kind": "chime",
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 56.74,
+   "kind": "rustle",
+   "dur": 0.3,
+   "gain_db": -20.5,
+   "duck": 0.72
+  },
+  {
+   "t": 57.18,
+   "kind": "flop",
+   "gain_db": -10.5,
+   "duck": 0.72
+  },
+  {
+   "t": 58.0,
+   "kind": "whoosh",
+   "dur": 0.5,
+   "gain_db": -20.5,
+   "duck": 0.72
+  },
+  {
+   "t": 58.66,
+   "kind": "chuckle",
+   "pitch": 170,
+   "gain_db": -20.5,
+   "duck": 0.72
+  },
+  {
+   "t": 59.44,
+   "kind": "glug",
+   "n": 3,
+   "gain_db": -10.5,
+   "duck": 0.72
+  },
+  {
+   "t": 59.54,
+   "kind": "squelch",
+   "dur": 0.6,
+   "gain_db": -12.5,
+   "duck": 0.72
+  },
+  {
+   "t": 59.8,
+   "kind": "gasp",
+   "pitch": 320,
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 59.98,
+   "kind": "whoosh",
+   "dur": 0.9,
+   "gain_db": -14.5,
+   "duck": 0.72
+  },
+  {
+   "t": 60.88,
+   "kind": "squeak",
+   "gain_db": -20.5,
+   "duck": 0.72
+  },
+  {
+   "t": 61.45,
+   "kind": "clicks",
+   "n": 1,
+   "gain_db": -5.5,
+   "duck": 0.72
+  },
+  {
+   "t": 61.46,
+   "kind": "clank",
+   "pitch": 1.5,
+   "gain_db": -13.5,
+   "duck": 0.72
+  },
+  {
+   "t": 61.5,
+   "kind": "rustle",
+   "dur": 0.5,
+   "gain_db": -14.5,
+   "duck": 0.72
+  },
+  {
+   "t": 61.62,
+   "kind": "paper",
+   "gain_db": -12.5,
+   "duck": 0.72
+  },
+  {
+   "t": 62.0,
+   "kind": "flop",
+   "gain_db": -13.5,
+   "duck": 0.72
+  },
+  {
+   "t": 62.44,
+   "kind": "tick",
+   "gain_db": -11.5,
+   "duck": 0.72
+  },
+  {
+   "t": 62.512,
+   "kind": "tick",
+   "gain_db": -11.5,
+   "duck": 0.72
+  },
+  {
+   "t": 62.585,
+   "kind": "tick",
+   "gain_db": -11.5,
+   "duck": 0.72
+  },
+  {
+   "t": 62.657,
+   "kind": "tick",
+   "gain_db": -11.5,
+   "duck": 0.72
+  },
+  {
+   "t": 62.73,
+   "kind": "tick",
+   "gain_db": -11.5,
+   "duck": 0.72
+  },
+  {
+   "t": 62.803,
+   "kind": "tick",
+   "gain_db": -11.5,
+   "duck": 0.72
+  },
+  {
+   "t": 62.875,
+   "kind": "tick",
+   "gain_db": -11.5,
+   "duck": 0.72
+  },
+  {
+   "t": 62.948,
+   "kind": "tick",
+   "gain_db": -11.5,
+   "duck": 0.72
+  },
+  {
+   "t": 63.1,
+   "kind": "bell",
+   "gain_db": -10.5,
+   "duck": 0.72
+  },
+  {
+   "t": 63.68,
+   "kind": "sting_win",
+   "gain_db": -20.5,
+   "duck": 0.72
+  },
+  {
+   "t": 63.73,
+   "kind": "whoosh",
+   "dur": 0.9,
+   "gain_db": -13.5,
+   "duck": 0.72
+  },
+  {
+   "t": 64.3,
+   "kind": "birds",
+   "dur": 2.6,
+   "gain_db": -27.5,
+   "duck": 0.4
+  },
+  {
+   "t": 64.75,
+   "kind": "thud",
+   "pan": 0.2,
+   "gain_db": -11.5,
+   "duck": 0.72
+  },
+  {
+   "t": 65.15,
+   "kind": "thud",
+   "pan": -0.2,
+   "gain_db": -11.5,
+   "duck": 0.72
+  },
+  {
+   "t": 65.55,
+   "kind": "thud",
+   "pan": 0.2,
+   "gain_db": -11.5,
+   "duck": 0.72
+  },
+  {
+   "t": 65.95,
+   "kind": "thud",
+   "pan": -0.2,
+   "gain_db": -11.5,
+   "duck": 0.72
+  },
+  {
+   "t": 66.35,
+   "kind": "thud",
+   "pan": 0.2,
+   "gain_db": -11.5,
+   "duck": 0.72
+  },
+  {
+   "t": 64.88,
+   "kind": "laugh",
+   "pitch": 260,
+   "n": 3,
+   "gain_db": -21.5,
+   "duck": 0.72
+  },
+  {
+   "t": 65.57,
+   "kind": "cheer",
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 65.94,
+   "kind": "whoosh",
+   "dur": 0.8,
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 66.88,
+   "kind": "whisper",
+   "gain_db": -17.5,
+   "duck": 0.72
+  },
+  {
+   "t": 67.5,
+   "kind": "downer",
+   "dur": 0.6,
+   "gain_db": -22.5,
+   "duck": 0.72
+  },
+  {
+   "t": 68.14,
+   "kind": "whoosh",
+   "dur": 0.7,
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 69.02,
+   "kind": "drip",
+   "gain_db": -15.5,
+   "duck": 0.72
+  },
+  {
+   "t": 69.82,
+   "kind": "elerumble",
+   "dur": 0.5,
+   "gain_db": -18.5,
+   "duck": 0.72
+  },
+  {
+   "t": 70.66,
+   "kind": "plastic",
+   "dur": 0.2,
+   "gain_db": -19.5,
+   "duck": 0.72
+  },
+  {
+   "t": 71.82,
+   "kind": "weep",
+   "pitch": 180,
+   "dur": 0.5,
+   "gain_db": -24.5,
+   "duck": 0.72
+  },
+  {
+   "t": 72.68,
+   "kind": "whoosh",
+   "dur": 0.8,
+   "gain_db": -16.5,
+   "duck": 0.72
+  },
+  {
+   "t": 72.432,
+   "kind": "rustle",
+   "dur": 0.3,
+   "gain_db": -20.5,
+   "duck": 0.72
+  },
+  {
+   "t": 73.032,
+   "kind": "whoosh",
+   "dur": 0.3,
+   "gain_db": -21.5,
+   "duck": 0.72
+  },
+  {
+   "t": 72.435,
+   "kind": "thud",
+   "gain_db": -16.5,
+   "duck": 0.72
+  },
+  {
+   "t": 73.43,
+   "kind": "rustle",
+   "dur": 0.3,
+   "gain_db": -20.5,
+   "duck": 0.72
+  },
+  {
+   "t": 73.432,
+   "kind": "thud",
+   "gain_db": -16.5,
+   "duck": 0.72
+  }
+ ]
+}
