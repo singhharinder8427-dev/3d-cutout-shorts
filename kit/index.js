@@ -2,10 +2,12 @@
 // the pieces a chapter's scene.js is built from. A scene module's default export is the factory film() returns:
 //   async (canvas, { width, height, fps, blur, probe }) => ({ render(t), timing(), probeFrame() })
 import * as THREE from 'three';
+import { askAt, askCovers, askTimes } from './ask.js';
 import { createCore, disposeWorld, FPS, framing, H, W, World } from './core.js';
 import { hindiGroups } from './lang.js';
 import { setLook } from './light.js';
 
+export * from './ask.js';
 export * from './camera.js';
 export * from './caption.js';
 export * from './card.js';
@@ -159,10 +161,11 @@ export function clearLens(world, len, { r = 2.5, step = 0.25 } = {}) {
  * Worlds are built lazily on first use; at most KEEP_WORLDS stay built. Motion-blur sub-frames stay in the frame's shot.
  * Captions come from `words` (captions()) unless a shot sets `caption` (a string, or (tLocal, t) → string) or the film
  * sets `caption` (a function of chapter t, or false for none).
+ * `ask` (opt-in): the like or subscribe button, one or a list: { kind: 'like', word: 152, text: 'Like if she is right' } (kit/ask.js).
  * Returns the scene factory: async (canvas, { width, height, fps, blur, probe }) → { render(t), timing(), probeFrame() }.
  */
-export function film({ shots, words = [], caption, tech, wide = false } = {}) {
-  checkShots(shots);
+export function film({ shots, words = [], caption, tech, wide = false, ask } = {}) {
+  checkShots(shots); const asks = askTimes(ask, words);
   const capFn = typeof caption === 'function' ? caption : caption === false ? () => '' : captions(words);
   const duration = shots[shots.length - 1].to;
   return async function scene(canvas, opts = {}) {
@@ -190,7 +193,7 @@ export function film({ shots, words = [], caption, tech, wide = false } = {}) {
       render(t) {
         const i = shotAt(t), s = shots[i], w = worldFor(i);
         const text = s.caption === undefined ? capFn(t) : typeof s.caption === 'function' ? s.caption(t - s.from, t) : String(s.caption ?? '');
-        w.caption = () => text;
+        w.caption = () => text; w.ask = asks.length ? askAt(asks, t) : null;
         return core.renderFrame(w, t - s.from, { blur });
       },
       /** The shot index and shot-local time at chapter time t (for checks and storyboards). */
@@ -202,7 +205,11 @@ export function film({ shots, words = [], caption, tech, wide = false } = {}) {
       timing() { return { duration }; },
       probeFrame() { return {}; },
       /** Dev and test aid (not used by the engine): framing problems and early moves over the whole film. */
-      audit(opts) { return auditShots(shots, worldFor, opts); },
+      audit(opts) {
+        const out = auditShots(shots, worldFor, opts), seen = new Set();
+        for (const a of asks) for (let t = a.at; t < Math.min(a.to, duration); t += 0.1) { const i = shotAt(t), w = worldFor(i); w.update(t - shots[i].from); for (const f of askCovers(a, core.faces(w))) if (!seen.has(a.at + f.name)) { seen.add(a.at + f.name); out.push({ shot: i + 1, t: +t.toFixed(2), name: f.name, issue: 'under-ask', detail: `the ${a.kind} button covers this face: move it with x, y` }); } }
+        return out;
+      },
     };
   };
 }

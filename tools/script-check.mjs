@@ -4,6 +4,7 @@
 //   node tools/script-check.mjs path/to/script.txt [--title "Why Sailors Carried Storm Oil"] [--wpm 210] [--max 60]
 // Hindi: a folder with lang.txt = hi (or --lang hi) is checked as Devanagari Hindi (guide/hindi.md).
 // Horror: a folder with genre.txt = horror (or --genre horror) is checked against guide/horror.md instead of the explainer rules.
+// English (Story Not Heard): also the channel's own checks from the 2 Jan 2027 report (channels/english/RULES.md E11-E13), ask.json among them.
 // Prints PASS / WARN / FAIL per rule and a one-line summary. Exit code 1 when anything FAILs.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -53,7 +54,8 @@ const out = [];
 const add = (level, rule, detail) => out.push({ level, rule, detail });
 
 // length
-const lo = MAX ? MAX * 0.75 : 55, hi = MAX ? MAX : 70, aim = MAX ? `under ${MAX} s (about ${Math.round(MAX * 0.75 * WPM / 60)}–${Math.round(MAX * 0.95 * WPM / 60)} words)` : HI ? '55–70 s' : '190–245 words, 55–70 s';
+const EN = !HI && !HORROR;      // the English channel: 65-78 s in the finished film (E2)
+const lo = MAX ? MAX * 0.75 : EN ? 62 : 55, hi = MAX ? MAX : EN ? 74 : 70, aim = MAX ? `under ${MAX} s (about ${Math.round(MAX * 0.75 * WPM / 60)}–${Math.round(MAX * 0.95 * WPM / 60)} words)` : HI ? '55–70 s' : '225–250 words, 65–78 s as finished';
 if (HI) {
   const latin = [...new Set((text.match(/[A-Za-z]+/g) || []))];
   if (latin.length) add('FAIL', 'letters', `write Hindi in Devanagari, English words too: ${latin.slice(0, 8).join(' ')}`); else add('PASS', 'letters', 'all Devanagari');
@@ -66,8 +68,8 @@ if (HI) {
 }
 const report = () => {
   for (const r of out) console.log(`${r.level.padEnd(4)}  ${r.rule.padEnd(15)} ${r.detail}`);
-  const f = out.filter((r) => r.level === 'FAIL').length, w = out.filter((r) => r.level === 'WARN').length;
-  console.log(`\n${f ? 'FAIL' : w ? 'OK with warnings' : 'PASS'}: ${out.length - f - w} pass, ${w} warn, ${f} fail · ${nWords} words · ≈${seconds.toFixed(0)} s`);
+  const f = out.filter((r) => r.level === 'FAIL').length, w = out.filter((r) => r.level === 'WARN').length, lk = out.filter((r) => r.level === 'LOOK').length;
+  console.log(`\n${f ? 'FAIL' : w ? 'OK with warnings' : 'PASS'}: ${out.length - f - w - lk} pass, ${w} warn, ${f} fail · ${nWords} words · ≈${seconds.toFixed(0)} s`);
   process.exit(f ? 1 : 0);
 };
 if (HORROR) horror();
@@ -128,7 +130,35 @@ else {
   else add('PASS', 'title', `"${title}"`);
 }
 
+if (EN) english();
 report();
+
+// Story Not Heard, from the numbers of 44 videos (channels/english/RULES.md E11 to E13)
+function english() {
+  const first = words(hook).slice(0, 6).join(' ');
+  if (/\b1\d{3}\b|\b20\d{2}\b/.test(first)) add('FAIL', 'no year first', `"${first} ...": open with the person and what they do; the year goes in the "You see" fact (E11)`);
+  else add('PASS', 'no year first', `"${first} ..."`);
+  let n = 0; const at = lines.map((l) => { const t = (n / 200) * 60; n += words(l).length; return t; });      // about 200 words a minute in the finished films
+  const mid = lines.map((l, i) => i).filter((i) => i && at[i] < 20);
+  add('LOOK', '5 to 20 s', mid.map((i) => `${at[i].toFixed(0)} s: ${words(lines[i]).slice(0, 7).join(' ')} ...`).join(' | ') + '  Is there trouble or a new question by 10 s, and something new in each line? (E11)');
+  const lastW = words(last).length; add('LOOK', 'last line', `${lastW} words, about ${((lastW / 200) * 60).toFixed(1)} s (a "short gag" film: 12 words or fewer, E13)`);
+  // the like button: ask.json = { kind, word, text } or a list
+  const f = path.join(isDir ? target : path.dirname(target), 'ask.json');
+  if (!fs.existsSync(f)) return add('FAIL', 'like button', 'no ask.json: {"kind": "like", "word": <index of the word it pops up on>, "text": "Like if ..."} (E12)');
+  let asks; try { asks = [JSON.parse(fs.readFileSync(f, 'utf8'))].flat(); } catch (e) { return add('FAIL', 'like button', `ask.json: ${e.message}`); }
+  const likes = asks.filter((a) => a.kind === 'like'), subs = asks.filter((a) => a.kind === 'subscribe'), all = words(text), secs = all.length / 200 * 60;
+  if (likes.length !== 1 || subs.length > 1 || likes.length + subs.length !== asks.length) return add('FAIL', 'like button', 'exactly one "like", and at most one "subscribe"');
+  for (const a of asks) {
+    const name = `${a.kind} button`, bad = [], k = a.word, where = k / all.length;
+    if (!Number.isInteger(k) || k < 0 || k >= all.length) { add('FAIL', name, `word ${k}: the script has words 0 to ${all.length - 1}`); continue; }
+    if (!a.text || words(a.text).length > 6 || a.text.length > 26) bad.push('text: 1 to 6 words, at most 26 letters');
+    if (a.kind === 'like') {
+      if (where < 0.4 || where > 0.75) bad.push(`at ${Math.round(where * 100)}%: keep it between 40% and 75%`);
+      if (ys.length > 1) { const fact = lines.slice(0, ys[ys.length - 1][0] - 1).reduce((s, l) => s + words(l).length, 0); if ((fact - k) * 0.3 < 2.4) bad.push('it must be gone before the last "You see" fact starts'); }
+    } else if (where < 0.9) bad.push('only over the last line');
+    add(bad.length ? 'FAIL' : 'PASS', name, bad.length ? bad.join('; ') : `"${a.text}" on "${all[k]}", ${Math.round(where * 100)}%, about ${(where * secs).toFixed(0)} s`);
+  }
+}
 
 // horror Shorts (guide/horror.md): no explainer rules; length, hook, few "you" words, a loop and a checked logic table
 function horror() {

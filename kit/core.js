@@ -3,6 +3,7 @@
 // → glow (half-res bloom, emissive-only via the alpha mask) → grade → caption → RGBA8 pixels (bottom-up rows).
 import { drawMirror, installPCSS, makeAO, pcssRadius } from './gfx.js';
 import * as THREE from 'three';
+import { askLayer } from './ask.js';
 import { captionLayer } from './caption.js';
 import { LIT, look } from './light.js';
 
@@ -209,7 +210,7 @@ export function createCore({ canvas, width = W, height = H, msaa = 4, captionFon
     dofMixMat.uniforms.tS.value = src.texture; fsPass(dofMixMat, rtDof);
     return rtDof;
   }
-  const cap = captionLayer({ font: captionFont });
+  const cap = captionLayer({ font: captionFont }); let askL = null;
   const gradeMat = passMat(GRADE, {
     tSrc: { value: null }, tB1: { value: rtA.texture }, tB2: { value: rtB.texture }, tCap: { value: cap.texture },
     sat: { value: 1.12 }, contrast: { value: 1.2 }, bloomK: { value: 0.9 }, capRect: { value: cap.rect }, capOn: { value: 0 }, seed: { value: 0 },
@@ -277,6 +278,7 @@ export function createCore({ canvas, width = W, height = H, msaa = 4, captionFon
     const text = world.caption(t) || '';
     gradeMat.uniforms.capOn.value = cap.set(text) ? 1 : 0;
     fsPass(gradeMat, rtOut);                                     // rtOut null = the canvas itself
+    if (world.ask) { askL ??= askLayer({ font: captionFont }); if (askL.set(world.ask)) fsPass(askL.material, rtOut, false); }      // opt-in (kit/ask.js)
     if (read && rtOut) renderer.readRenderTargetPixels(rtOut, 0, 0, W, H, outBuf);
     renderer.setRenderTarget(null);
     const ms = performance.now() - t0;

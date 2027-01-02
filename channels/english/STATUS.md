@@ -8,6 +8,23 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 
 **New people since 30 Dec 2026 (rule E10):** every new film uses the locked style in `kit/english/`. First used in batch english-2 (five films, below). What it can and cannot do yet: its README.
 
+## The next 10 films: the test of the report (rule E13, 2 Jan 2027)
+Every film has the like button (E12) and the first 20 seconds of E11. Take the first free slot, write the film's name in it, and put the slot's plan in `results.csv` with the numbers 48 hours after the upload.
+| Slot | Topic | Last gag | Subscribe button | Film |
+|---|---|---|---|---|
+| 1 | strange trick | short | yes | |
+| 2 | strange trick | usual | no | |
+| 3 | strange trick | short | no | |
+| 4 | other | usual | yes | |
+| 5 | strange trick | usual | yes | |
+| 6 | strange trick | short | no | |
+| 7 | other | short | yes | |
+| 8 | strange trick | usual | no | |
+| 9 | strange trick | usual | yes | |
+| 10 | other | short | no | |
+
+The button has been tested by numbers only (`node kit/ask.test.mjs`); **the user has not seen it yet.** Show it on the first film's board.
+
 ## Being made in other chats: do not touch (Standing Order 30)
 Each belongs to the chat that is making it. Do not open its folder, use its notes or report on it, unless the user started this chat for that video. Its progress is in its own folder, not here.
 - Why Ski Towns Fired Cannons at Mountains: `videos/avalanche-cannon/`, listed 26 Dec 2026

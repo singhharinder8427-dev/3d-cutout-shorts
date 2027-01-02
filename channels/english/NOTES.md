@@ -153,3 +153,20 @@ Only for English videos. Never apply these to a Hindi one. Moved here from `DIRE
 - **How the ideas were found:** the most viewed Shorts of the reference channel were read from its own page: Why Perfect Railroads Don't Work 38M, The Ancient Jar That Warned an Empire 38M, The Job Nobody Wants in Japan 20M, Why Sailors Carried Storm Oil 18M, This Shape Saved Roller Coasters 17M. We take the shape, never the story.
 - **Ideas offered and not used:** wavy brick wall, cone-shaped train wheels, canary cage with an oxygen tank, bus stop where no bus comes, chicken gun, the night Sweden switched sides, whisky geese, the firefighter's escape fire, Fosbury flop, flying mountain goats.
 - **Thumbnails (ours):** two of the first ones were film frames with a caption word on them. A thumbnail is drawn without the caption, shows the odd act with a face reacting, and does not give the answer away.
+
+## The channel report, checked (user, 2 Jan 2027). Rules E11 to E13 come from it
+The user: "analyze it and cross check the verifications in the report. And I want you to implement all these things that are included in this report so that we can improve our channel, increase the engagement rate, and increase the followers and the likes." The report: "Story Not Heard: what works and what doesn't", Studio lifetime data of 44 videos, 26 Oct 2026 to 1 Jan 2027. Its table is saved as `results.csv`.
+
+**Recomputed from its table, correct:** total views, likes, both halves of old and new, subscribers per 1,000 (1.65 and 0.33), top 5 = 57% of views, the group above 75% stayed (13 films, median 4,781), top 8 against bottom 8 at 10 s (96 and 85) and at the end (57 and 41), the two length groups.
+**Could not be checked (not in the report's table):** the curve at 1, 3, 5, 20 and 30 s, the topic groups' exact members, countries, traffic, shares, the 14 points lost at the end. Subscribers add up to 93 per video against +81 net: people who left again would explain it.
+
+**Where the numbers say something else than the report's text (ours):**
+1. **The swipe matters at least as much as seconds 5 to 20.** Stayed to watch: top 8 80.6%, bottom 8 67.0%. Rank link with views over the 32 new films: stayed 0.68, at 10 s 0.41, end 0.51. Four films held 96 to 104% at 10 s but under 75% stayed: median 1,906 views (Cannons, Walls of Fire, Leaning Tower, Night Black).
+2. **Both together are what works:** the 8 films with 75% stayed AND 95% at 10 s have a median of 12,650 views, the other 24 have 1,730.
+3. **Year first is a weak suspect, not proven.** Five of the new films did it, not two: Race Car (77.2% stayed) and Ice Warship (76.3%) opened with a year and still held people; the two bad ones were also the two oldest. Kept as a rule because it costs nothing.
+4. **Short films were worse mostly because they were early.** From 24 Dec on only three are 62 s or shorter; one of them (Graveyard Wall) stayed at 79.9%. Length itself has almost no link with views (0.06).
+5. **The ending:** in 25 of our films the time from the last "You see" fact to the end runs from 11 to 22 s and has no link with end retention (-0.07). Frozen fruit has 14.8 s, holes in the boat 16.0. So the short gag is a test, not a cure.
+6. **Likes:** median 15.2 per 1,000 views; a film's like rate does not follow its views (Snow in Sawdust 27.7, Toll Booth 26.1, Graveyard Wall 24.3). This is the number the like button (E12) has to beat.
+7. **Young films:** those of 30 Dec to 1 Jan had only 1 to 3 days to collect views.
+- **New people (E10), first five films:** stayed 83.6, 81.8, 77.2, 76.3 and 72.5%; nothing suggests they hold fewer people than the old ones.
+- **Like and subscribe buttons:** we looked for a real study of where to put them in a Short and found none, only advice. Hence the test.

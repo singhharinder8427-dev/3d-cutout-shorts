@@ -5,10 +5,12 @@ Not read, because other chats were still making them: Avalanche cannon, Chicken 
 
 ## Extra checks for this channel
 **EN-S1** True stories only. Nothing invented is presented as real; invented roles (the rival, the salesman) are named as invented in the description. (user, E1)
-**EN-S2** Length: 225-240 words, about 69 s once trimmed, "not shorter". Up to about 76 s has been accepted (Fish plane 76.1, Cherry 74.5). "You" stories: under 55 s, about 165 words. (user, E2, 26 Dec; "you" stories 23 Dec)
+**EN-S2** Length: 225-250 words, 65 to 78 s once trimmed, not shorter. "You" stories: under 55 s, about 165 words. (user, E2, 26 Dec 2026 and 2 Jan 2027; "you" stories 23 Dec)
 **EN-S3** Hook in the shape that has worked: the odd act, then "not to ..., but to ...". (line 1 of 12 of the 20 films; Frozen fruit, 25.1K views in 16 hours)
 **EN-S4** The full house beats: quoted mockery, calm hero, "You see" stakes, running gag, both sides tested, "You see" fact with a number, "It's like" picture, gag in the last line. Switched off for love stories and "you" stories: no mocker, no invented quotes.
 **EN-S5** Title: "Why ___", "How ___" or "The ___ That/Who ___", 4-8 plain words, not giving the answer away.
+**EN-S6** Line 1 opens with the person and the act, no year in it. Line 2 brings trouble or a second question by about 10 s, more than someone laughing; every line from 5 to 20 s brings something new. (user, E11)
+**EN-S7** `ask.json` has one like button, in the story's own words, where the audience first sees the hero was right (40 to 75%), gone before the last "You see" fact. The film's slot in `STATUS.md` is followed: short gag or not, subscribe button or not. (user, E12, E13)
 **EN-T1** Pauses about 0.2 s between sentences and 0.1 s inside, "like the Frozen fruit Short". Longest silence in the finished takes: 0.15 to 0.42 s. (user, Elephant fence)
 **EN-B1** Outdoor scenes are colourful: thick grass with small flowers in two or three colours, light that changes with the story, water with reflections and a natural shore. (user, E6, Fish plane)
 **EN-B4** The storyboard names, for every beat, the season, the light and the natural colour of the ground and the main things. No orange tint over the picture, and no blue one either: soil is brown, wood is wood, summer looks like summer. Blue all through only for a story really set in snow, night or storm. (user, E8 as corrected: "like they are all shooted in winter season")
@@ -19,9 +21,11 @@ Not read, because other chats were still making them: Avalanche cannon, Chicken 
 **EN-B3** The storyboard was compared with Frozen fruit beat by beat (`videos/frozen-fruit/storyboard.md`): as many camera moves, the same drive, a clear move on nearly every line. (user, E7, Buried underwear: "the camera is too slow")
 **EN-P4** `python inspector/pace.py videos/<slug>` passes: the camera is about as lively as Frozen fruit's. Name any stretch where the picture only drifts. (user, E7)
 **EN-P5** `/home/user/venv/bin/python inspector/cool.py videos/<slug>/out/stills` passes (or `--cold-story` with a reason that is true of the story). Then by eye, in five places: which season does it look like, is it the story's? Is the soil, floor, wood, brick its own colour? No orange veil, no blue veil. (user, E8 as corrected)
+**EN-P6** The like button (and the subscribe button, if the slot has one) is readable, covers no face, hand or reveal, and is gone when `ask.json` says. Frame 0 shows the odd act, big, clear without sound. (user, E11, E12)
 **EN-P3** Camera, measured: inside `calm/english.json`. If one number is over, look at that second in motion and say why it is right (a chase, a crash) or fail it.
 **EN-F1** Sound: score-style music that follows the tension plus 70-90 effects, voice at least 13 dB over the bed on average; hero sounds 5 to 9 dB under the voice at their peak. (accepted on Fish plane and Elephant fence)
 **EN-F3** `inspector/cool.py` passes on the finished film and on `thumbnail.png`; season and ground colours still read as in EN-P5; the thumbnail is a frame of this film, reads at the size of a stamp, and `publish.md` names its second. (user, E8)
+**EN-F4** The like button's pop and click are heard softly and hide no word. (ours, E12)
 **EN-F2** Description: what is true, what is invented, sources, "Voice: AI generated", 5-7 hashtags, one question.
 
 ## Film by film: what was said, and what it taught
