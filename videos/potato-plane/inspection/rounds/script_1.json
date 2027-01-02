@@ -1,0 +1,86 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": false,
+ "time": "2027-01-02 04:10 UTC",
+ "subject": "script.txt",
+ "subject_sha": "c0b838b15ae43256aa393d2f247e7a610e0dc76fef5b6fc439cf05c109c4a36d",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "fail",
+   "Line 1 'In 2012, Boeing engineers fill a plane' says more than the sources. 2012 is only the announcement (19 Dec 2012). NBC/AP, opened: 'Video and photos of the work, which started in 2006, show a decommissioned airplane loaded with row upon row of potato sacks'. No page I opened dates the filling to 2012, and sources.md itself says '2012 is the announcement'. Everything else checked holds. 20,000 pounds: NBC, CNN/WTVR, Electronic Design, Register, New Atlas, KSL. Still for days: NBC. Two weeks to 10 hours: CNN, Register, New Atlas (KSL alone says 10 days, disclosed, and the line says 'Boeing said'). Food bank: CNN, Register. Real people for the final check: CNN, New Atlas. Water and waves: NBC, KSL. Movement shifts the signal: KSL, New Atlas."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 12 pass, 1 warn (246 words, aim up to 245), 0 fail."
+  ],
+  "S3": [
+   "pass",
+   "Went through all 17 lines; each has a picture: tray, buckled sack, bouncing waves, chips held to a potato, sneeze/stretch/peanut, map turning to scribble, antenna down the aisle, food bank crates. Line 15 (two weeks to 10 hours) is the most talk-like but works as a calendar against a clock."
+  ],
+  "S4": [
+   "pass",
+   "Chief comes in at line 2 before he speaks in line 3; engineer in line 4 comes from 'Boeing engineers' in line 1; volunteers come in at line 8 before they fidget in line 9. One small stumble at line 12, 'Her antenna', listed as a fault."
+  ],
+  "S5": [
+   "fail",
+   "Line 2 'the cabin chief drops his whole tray' repeats Pisa tower line 2, 'the souvenir seller drops a whole tray of tiny towers': same gag, same words, same beat. The gag check in sources.md does not mention the tray. Searched videos/*/script.txt for chips, carrot, peanut, gravy, dummy, sneeze: no other film has them."
+  ],
+  "S6": [
+   "pass",
+   "No person is named; lines 3, 7 and 8 are spoken by the invented cabin chief; Boeing is given only its own claim in line 15. No deaths."
+  ],
+  "S7": [
+   "pass",
+   "Line 17, the mocker must now sit perfectly still, answers line 1, why potatoes were needed in the seats. No 'subscribe'."
+  ],
+  "EN-S1": [
+   "fail",
+   "Same fault as S1: the year in the first words is told as true and is not supported. The invented roles, test and quotes are listed in sources.md for the description."
+  ],
+  "EN-S2": [
+   "pass",
+   "246 words, about 70 s by script-check: 6 over the 225-240 target, inside the accepted length of up to about 76 s. Do not add words when repairing."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1 has the odd act, then 'not to fly them anywhere, but to fix the Wi-Fi'."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery line 3, calm hero line 4, 'You see' stakes line 5, chips gag lines 7 and 17, both sides tested lines 8-12, 'You see' fact line 13, 'It's like' line 14. The fact's number comes two lines later (two weeks to 10 hours, line 15), not in the 'You see' line itself."
+  ],
+  "EN-S5": [
+   "pass",
+   "'Why Boeing Filled a Plane With Potatoes': Why pattern, 7 words, does not say Wi-Fi."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S1",
+   "at": 0,
+   "what": "Line 1: 'In 2012' dates the filling of the plane, but 2012 is only when Boeing announced it; NBC/AP says the work started in 2006. Drop the year and open on 'Boeing engineers fill a plane...', which also gets to the odd act sooner. Correct the 2012 row in sources.md and add NBC's 2006 to its note.",
+   "weight": "serious"
+  },
+  {
+   "id": "EN-S1",
+   "at": 0,
+   "what": "Same fault as S1, one repair: the unsupported year 2012 in line 1 is told as true.",
+   "weight": "serious"
+  },
+  {
+   "id": "S5",
+   "at": 6,
+   "what": "Line 2: the dropped whole tray is Pisa tower's line 2 gag almost word for word. Give the chief another reaction that belongs to this cabin.",
+   "weight": "small"
+  },
+  {
+   "id": "S4",
+   "at": 43,
+   "what": "Line 12: 'Her antenna' is the first time the engineer is a woman, and the lines just before are about potatoes and volunteers, so a listener must work out who 'her' is. Say 'The engineer's antenna', or make her 'she' in line 4.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Sent back for one factual fault: the first words date the potato test to 2012, which is only the announcement year. The story, gags and other facts hold; the repeated tray gag and an unclear 'her' are small and can be fixed in the same pass. Opened six of the listed sources (NBC, Electronic Design, WTVR/CNN, Register, New Atlas, KSL); Phys.org answered 429 and the Boeing release was not tried. Script only, no sound judged."
+}

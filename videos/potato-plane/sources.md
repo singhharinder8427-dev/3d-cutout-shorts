@@ -13,7 +13,6 @@ Opened and read 2 Jan 2027, unless marked.
 | Line | Fact | Sources |
 |---|---|---|
 | 1 | Sacks of potatoes on the seats of a decommissioned plane, to improve cabin Wi-Fi | A, B, C, D, F |
-| 1 | 2012 is when Boeing announced it | A to H |
 | 3 | 20,000 pounds | A, B, C, D, E, F, G |
 | 5 | Some seats strong, some weak; bodies absorb and reflect the signal | G (a Boeing engineer: "Some seats might have very strong signal and some might have very weak signal"), A ("spotty", "absorb and reflect") |
 | 6 | People would have had to sit still for days | A ("motionless for days"), F (two weeks), C (weeks); B says "many hours" |
@@ -28,15 +27,15 @@ Opened and read 2 Jan 2027, unless marked.
 ## Kept careful
 - **"10 hours":** G alone says "10 days"; four others say hours. Spoken as Boeing's own figure. The gain is from the whole new test method, not the potatoes alone: the line says "its new test".
 - **One origin:** most reports go back to Boeing's announcement; two outlets are not two measurements. The description says so.
-- **2012** is the announcement. B's photo caption puts early potato tests in a laboratory in 2006. The description says "announced in December 2012".
+- **No year is spoken.** December 2012 is only when Boeing announced it; A says the work started in 2006, and B's photo caption shows early potato tests in a laboratory that year. The description says "announced in December 2012".
 - **The plane never flies** with the potatoes. It is decommissioned and on the ground.
 - **Order inside line 16:** no page says when the food bank got them; F only says people replace the potatoes. Not told as "then".
 - **Food bank:** "every last sack" is not claimed.
 - **SPUDS** (Synthetic Personnel Using Dielectric Substitution; C, E, F, G): for a sign in the picture and the description.
 
 ## Invented staging (goes in the description)
-The cabin chief, his tray, cart, chips and every quoted word; the engineer as one person; the side-by-side test of volunteers against potatoes, the sneeze and the peanut; the seat belts on the sacks. No real person is named and no real person's words are used.
-**Gag check:** chips, carrot pilot, peanut, gravy, crash test dummy are in no other `videos/*/script.txt`.
+The cabin chief, his passenger list, cart, chips and every quoted word; the engineer as one person; the side-by-side test of volunteers against potatoes, the sneeze and the peanut; the seat belts on the sacks. No real person is named and no real person's words are used.
+**Gag check:** the dropped tray of the first version was too near Pisa tower's line 2, so it is now a passenger list; chips, carrot pilot, peanut, gravy, crash test dummy are in no other `videos/*/script.txt`.
 
 ## Other titles
 Why 20,000 Pounds of Potatoes Got Plane Seats · The Plane That Was Full of Potatoes · How Potatoes Fixed Airplane Wi-Fi · The Potatoes That Replaced Airline Passengers
