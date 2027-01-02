@@ -4,6 +4,7 @@
 - Plan, round 2 (passed), small points taken into the build, the approved storyboard text is left as it was judged: Worker B stands where the skull does not hide him and shrieks at 4.6 to 5.7; the hammer is in A's and B's hands; the roar's sound sits at 56.25 s; he turns to us, relieved, from 55.5; the doe braces to 44.4; the lens leads the jogging neighbour; A waves her sheet on the left, clear of MAY.
 - Left out or changed since the storyboard: no crow on the photo board (our underwear film had the crow), so two photographs, deer and boar; the "cart" of beat 17 is the wolf's own sledge pulled by a rope; Worker A stands beside the pile of orders, not buried in it.
 - One-go LOOKs that are right as they are:
+  - 9.63 s "wolf changes size": the rivets on the skull shrink away under the fur as the coat closes over them; they cannot be seen.
   - 34.0 s the scarecrow moves by itself: the boar lets go of its straw and the pole springs back.
   - 39.3 to 40.4 s and 42.0 s the light jumps: the red eyes light up on "light up", the lamps flash on "the lights flash". At 3.1 s the eye lamps flicker once while the inventor tightens them.
   - The neighbour off the ground: in the scarecrow's arms (48.6 to 51 s) and in the air after the jump scare (56.3 to 57.2 s).
