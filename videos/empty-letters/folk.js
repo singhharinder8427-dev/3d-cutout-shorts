@@ -39,7 +39,7 @@ export function folk(w, api) {
   const SLOT = V(POST[0], 1.17, POST[1] + 0.3), CP = [-2.7, -1.2];
   const clerkWalk = walker([{ t0: 2.0, from: CP[0], to: DESK[0], steps: 7, tau: 0.28 }]);
   const clerkOut = walker([{ t0: 43.7, from: DESK[0], to: -0.6, steps: 10, tau: 0.27 }]);
-  const clerkLine = walker([{ t0: 67.45, from: 2.4, to: -0.42, steps: 6, tau: 0.22 }]);
+  const clerkLine = walker([{ t0: 67.45, from: 2.4, to: -0.42, steps: 6, tau: 0.2 }]);
   const zIn = (x) => (x > -3.6 ? lerp(-2.4, CP[1], sm(-3.6, -2.5, x)) : lerp(SEATZ, -2.4, sm(-4.3, -3.6, x)));
   early((T) => {
         const K1 = [[0, 'linkR', 'smug', T1], [1.9, 'linkR', 'happy', T1]];
@@ -61,7 +61,7 @@ export function folk(w, api) {
   late((T) => { const k = sm(W(6) + 0.02, W(6) + 0.28, T); e0.scale.set(1.2, 1.2 * Math.max(0.05, 1 - 0.95 * k), 1); });
   arm(clerk, 'R', (T) => e0.position.clone().add(V(0.13, -0.02, 0)).lerp(on(clerk, 0.3, 0.85), sm(W(6) + 0.28, W(6) + 0.6, T)), (T) => T < 2.0);
   // what he holds at his desk: this morning's letter, with a pencil; tomorrow's address
-  const e1 = thing(TH.envelope(), (T) => (T >= 47 ? null : T >= W(87) - 0.1 || (T > 4.35 && clerk.pose !== 'hold') ? V(DESK[0] - 0.02, 0.93, DESK[1] - 0.2) : T > 4.35 ? on(clerk, -0.03, 0.9 - seatDrop(clerk) + 0.3 * sm(W(17), W(18), T) * (1 - sm(W(20) - 0.1, W(20) + 0.2, T)), 0.18) : null), (T) => 0.06 + (3.14 + 0.18 * Math.sin(T * 28)) * sm(W(18), W(19), T) * (1 - sm(W(20) - 0.1, W(20) + 0.2, T)), { flies: 'in his hands' });
+  const e1 = thing(TH.envelope(), (T) => (T >= W(87) - 0.1 || (T > 4.35 && clerk.pose !== 'hold') ? V(DESK[0] - 0.02, 0.93, DESK[1] - 0.2) : T > 4.35 ? on(clerk, -0.03, 0.9 - seatDrop(clerk) + 0.3 * sm(W(17), W(18), T) * (1 - sm(W(20) - 0.1, W(20) + 0.2, T)), 0.18) : null), (T) => 0.06 + (3.14 + 0.18 * Math.sin(T * 28)) * sm(W(18), W(19), T) * (1 - sm(W(20) - 0.1, W(20) + 0.2, T)), { flies: 'in his hands' });
   const pen = thing(TH.pencil(), (T) => (e1.visible && clerk.pose === 'hold' ? on(clerk, 0.17 + (within(T, W(43), W(46)) ? 0.06 * Math.sin(T * 17) : 0), 0.99 - seatDrop(clerk), 0.2) : null), () => -0.6, { flies: 'in his hand' }); void pen;
   for (const sx of [-1, 1]) { const f = ball(clerk); late((T) => { f.visible = e1.visible && clerk.pose === 'hold'; if (f.visible) f.position.copy(on(clerk, sx * 0.17, 0.88 - seatDrop(clerk) + 0.3 * sm(W(17), W(18), T) * (1 - sm(W(20) - 0.1, W(20) + 0.2, T)), 0.24)); }); }
   // the mug: he throws the tea on the burning sleeve
