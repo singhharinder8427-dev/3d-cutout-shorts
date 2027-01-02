@@ -21,7 +21,7 @@ near = lambda d, r: np.minimum(1, r / np.maximum(d, .5)); at = lambda k, T: floa
 big = [fade(norm(load(220904, 0.0, 0.34)), .002, .06), fade(norm(load(220904, 0.355, 0.72)), .002, .06)]
 horn = lambda x: norm(np.tanh(2.2 * (bp(x, 260, 4200) + .55 * bp(x, 620, 1500))))
 o = np.zeros(N)
-for i, T in enumerate(EV['bark']): x = room(horn(pitch(big[i % 2], .86)), .45, .22); put(o, x, T - .01, near(at('dist', T), 7) * (1.0 if i not in (0, 7, 10) else .5))
+for i, T in enumerate(EV['bark']): x = room(horn(pitch(big[i % 2], .86)), .45, .22); put(o, x, T - .01, near(at('dist', T), 7) * {0: .5, 4: .6, 5: .55, 6: .55, 7: .5, 8: .8, 9: .8, 10: .5}.get(i, 1.0))
 sv('bark_train', o)
 # ---- the old dog: one retriever, slightly deeper; the same voice quietly in the microphone
 r0 = load(146343); olds = [fade(norm(r0[int(a * SR):int((a + .26) * SR)]), .003, .07) for a in (.085, .405, .725, 1.045)]
