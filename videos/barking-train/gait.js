@@ -42,7 +42,7 @@ export const SIZE = { stag: 1.14, buck: 1.02, d1: 1.0, d2: 1.03, d3: 0.97, d4: 1
 const Z = SIZE, herd = (n, a, b, yaw, t, to, run) => [stroll(Z[n], b ? [[H0, ...a], [t, ...a], [t + 0.5, lerp(a[0], b[0], 0.22), lerp(a[1], b[1], 0.22)], [t + 1.5, lerp(a[0], b[0], 0.8), lerp(a[1], b[1], 0.8)], [t + 2.0, ...b], [run - PRE, ...b]] : [[H0, ...a], [run - PRE, ...a]], [[H0, yaw], ...(b ? [[t + 2.0, to]] : [])]), bolt(Z[n], run, b || a, [(b || a)[0] + 1.2 * (hash2(n) - 0.35) * 3, -17.5 - 2 * hash2(n + 'q')], b ? to : yaw, 2.5)];
 const hash2 = (s) => { let h = 7; for (const c of s) h = (h * 31 + c.charCodeAt(0)) % 997; return h / 997; };
 const night = (n, a, yaw, dt) => [still(Z[n], N0, N1 + dt - PRE, a, yaw), bolt(Z[n], N1 + dt, a, [a[0] + 3 * (hash2(n) - 0.4), -18], yaw, 2.3)];
-export const STAGX = XS + 0.42 + 0.27 + 0.86;
+export const STAGX = XS + 0.37 + 0.12 + 0.83;
 export const DEER = {
   stag: life([still(Z.stag, F0, HE, [13.35, -5.7], 0.75), ...herd('stag', [43.2, -2.5], [STAGX, 0.02], -0.9, ST, Wd, H1 + 0.02), ...night('stag', [57.3, -0.25], -0.85, 0.0)]),
   buck: life([still(Z.buck, F0, HE, [12.55, -7.5], 1.3), ...herd('buck', [45.3, -1.9], [43.6, 0.75], -0.5, ST + 0.25, -0.75, H1 + 0.10), ...night('buck', [55.9, -1.5], -0.5, 0.10)]),
@@ -59,7 +59,7 @@ export const SEATY = 0.47;
 const dv = EV.dive, off = (T) => (T < dv - 0.05 ? SEATY : T < dv + 0.34 ? SEATY * (1 - ((T - dv + 0.05) / 0.39) ** 2) + 0.10 * Math.sin(Math.PI * clamp01((T - dv + 0.05) / 0.39)) : 0);
 /** The old dog on his own feet: on the bench, down, under it; and on the bench again at the end. On the train he lies (scene.js). */
 export const dog = life([
-  { kind: 'dog', gait: 'run', lift: off, keys: [[-0.1, BENCH[0], BENCH[1] - 0.02], [dv - 0.18, BENCH[0], BENCH[1] - 0.02], [dv, BENCH[0] - 0.20, BENCH[1] + 0.06], [dv + 0.34, BENCH[0] - 1.16, BENCH[1] + 0.62], [dv + 0.62, BENCH[0] - 1.10, BENCH[1] + 0.22], [dv + 0.98, BENCH[0] - 0.24, BENCH[1] + 0.06], [dv + 1.15, BENCH[0] + 0.02, BENCH[1] + 0.02], [20.6, BENCH[0] + 0.02, BENCH[1] + 0.02]], turns: [[-0.1, 0.05], [dv - 0.16, -0.9], [dv + 1.0, 0.35]] },
+  { kind: 'dog', gait: 'run', lift: off, keys: [[-0.1, BENCH[0], BENCH[1] - 0.02], [dv - 0.18, BENCH[0], BENCH[1] - 0.02], [dv, BENCH[0] - 0.20, BENCH[1] + 0.06], [dv + 0.34, BENCH[0] - 0.98, BENCH[1] + 0.66], [dv + 0.62, BENCH[0] - 1.02, BENCH[1] + 0.24], [dv + 0.98, BENCH[0] - 0.24, BENCH[1] + 0.06], [dv + 1.15, BENCH[0] + 0.02, BENCH[1] + 0.02], [20.6, BENCH[0] + 0.02, BENCH[1] + 0.02]], turns: [[-0.1, 0.05], [dv - 0.16, -0.9], [dv + 1.0, 0.35]] },
   { kind: 'dog', lift: () => SEATY, keys: [[67.3, BENCH[0], BENCH[1] - 0.02], [LEN + 0.1, BENCH[0], BENCH[1] - 0.02]], turns: [[67.3, 0.05]] },
 ]);
 void PY;
