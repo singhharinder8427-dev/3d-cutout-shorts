@@ -1,0 +1,166 @@
+{
+ "gate": "plan",
+ "round": 1,
+ "passed": false,
+ "time": "2027-01-02 04:48 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "8c922201df7b91914323842bd758b7923caeb11cdcae4a0fa43eac8f84f4ed98",
+ "sources": "ce3c62b9008ce21098623f37a5cb28fc14b29f057c3ff6691d88e2619514a2af",
+ "items": {
+  "T1": [
+   "pass",
+   "words.json against script.txt: 243 of 243 words equal and in order; last word 'crunch' 70.66-70.92 s."
+  ],
+  "T2": [
+   "pass",
+   "Take and script do not differ; 'Wi-Fi' written as two words by the recogniser is the only difference and is noted as such."
+  ],
+  "T3": [
+   "pass",
+   "trim.py only removes silence and never stretches; the storyboard says no speed-up."
+  ],
+  "T4": [
+   "pass",
+   "tighten_cuts.json: pauses brought to 0.2 and 0.1 s, cuts only where the level is under -39 dB; every word is still recognised after trimming. Judged by numbers, not by ear."
+  ],
+  "T5": [
+   "pass",
+   "Last line runs 5.3 syllables a second against 4.7 for the whole take and 5.6-5.9 for lines 5 and 12: not rushed. Last word is complete."
+  ],
+  "B1": [
+   "fail",
+   "One place, one written route, no cuts. But at 30.35-30.45 s the chief is in two places in one running shot, and at 42.95 s the engineer is removed while still in the picture."
+  ],
+  "B2": [
+   "pass",
+   "0 s: sack in the air and lens moving; 1.54 second catch, 2-3 s stacking, 3.6-4.9 s the red sign. Lens moves 1.2 to 3.3 m in each of the first four seconds."
+  ],
+  "B3": [
+   "pass",
+   "Read all 17 beats without the words: each has an act, a result and a cue, and the cues agree with words.json except the sneeze (word ends 35.68, not 35.5)."
+  ],
+  "B4": [
+   "pass",
+   "Every named person has feeling, cause and act in each beat; the passengers of rows 15-19 and of the last check have one each."
+  ],
+  "B5": [
+   "pass",
+   "Cabin interior with a screen wall and instrument bay is new against the 'already used' list; people, chips, carrot, peanut and gravy are new too."
+  ],
+  "B6": [
+   "pass",
+   "Hangar with pallets, chocks and lines, cabin with cloths, curtain, cart and bay; outside thick grass with poppies, daisies, buttercups, tower and trees."
+  ],
+  "B7": [
+   "pass",
+   "Own section: ring, sneeze, gravy, water, calendar, slide and curtain each run from contact to what they leave behind."
+  ],
+  "B8": [
+   "fail",
+   "Three hero sounds are named, but none has a gap. Pauses in vo.wav round them are 0.12 s (18.08), 0.14 s (35.68) and 0.10 s (64.66); all three peaks lie on spoken words."
+  ],
+  "B9": [
+   "pass",
+   "Ran route_check: height turns 1.9 per 10 s; 1.46-1.66 m held from 5 to 37 s, long climb over her head at 47 s, one dip to the slide at 64.4 s."
+  ],
+  "B10": [
+   "fail",
+   "Ran route_check: 'no problems found', jolt 107, turn 307. But it leaves out two people the lens meets: the engineer after 48.1 s and loader 3 at the slide door."
+  ],
+  "B12": [
+   "fail",
+   "Most things have a row and a hand. Missing: the hero potato and sack of row 1 window (gone when the lady sits there), where the engineer and antenna go at 48.3 s, where the gravy boat comes from and ends."
+  ],
+  "B11": [
+   "pass",
+   "Followed line by line; the last ten seconds show food bank, full rows and the chief with the chip on their own words."
+  ],
+  "EN-T1": [
+   "pass",
+   "silencedetect on vo.wav: longest silence 0.19 s; word gaps mostly 0.1-0.2 s. The 0.52 s word gap at 58.9 is a word-timing tail, real silence there is 0.16 s."
+  ],
+  "EN-B1": [
+   "pass",
+   "Beats 1, 16 and the tail: thick summer grass with flowers in three colours, morning to golden afternoon. No water in this story."
+  ],
+  "EN-B4": [
+   "pass",
+   "Light table covers all 17 beats; high summer, green grass, light-grey concrete, brown carpet, tan sacks, white walls; 'no veil'."
+  ],
+  "EN-B6": [
+   "pass",
+   "Table names warm things for every beat with the strong ones in bold: orange vests, burgundy and gold, red curtain, yellow slide, orange-red chips; whites stay white."
+  ],
+  "EN-B5": [
+   "pass",
+   "28.95 s by the route: chief's head at 22% across and 24% high, potato at 86%, bag between them, white cabin. Head's left edge is at about 1%: tight."
+  ],
+  "EN-B2": [
+   "pass",
+   "No mascot and no branding character anywhere in the storyboard."
+  ],
+  "EN-B3": [
+   "pass",
+   "Read frozen-fruit/storyboard.md beside it; ran pace.py: 3.0 m/s, 22.4 deg/s, 30.6 moves a minute, 15.7% nearly still, all PASS; no slow stretch over 1.5 s."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B1",
+   "at": 30.4,
+   "weight": "serious",
+   "what": "The chief is in two places in one unbroken shot. At row 9 (0.12,-12.25) he is in the picture until 30.35 s (right edge, 1.5 m from the lens); his white cuffs grip the curtain, 7.6 m further on, at 30.45 s, and he is revealed there from 30.58. The curtain is in the picture all the time (x 38-57% from 30.1 s), so nothing hides the jump and no time can pass. Give the lens a real look away long enough for him to get there, or let it follow him, or have somebody else throw the curtain open."
+  },
+  {
+   "id": "B10",
+   "at": 49.65,
+   "weight": "serious",
+   "what": "The engineer has no place after her walk. map.js walkZ leaves her at (0,-5.2) from 48.3 s; the lens flies back along the aisle and passes 0.02 m from that spot at 49.65 s at 1.59 m height, through her head and antenna. route_check tests her only to 48.1 s, and the storyboard says both 'to 48.2' and 'parked beside the bay', 9 m further on, without saying when she gets there. Fix her place from 48.2 to 59.4 s, add it to STAND and test it."
+  },
+  {
+   "id": "B10",
+   "at": 63.88,
+   "weight": "serious",
+   "what": "Loader 3 pushes the sacks at the top of the slide 'in the doorway's side', and the lens goes through that same 1.3 m wide door in its middle at 63.9 and again at 64.8 s: at most about 0.6 m from him, with sacks at his hands under the lens. He is not in STAND or in the check, so 'the lens keeps 0.95 m from everybody who stands' is not true here. Move him outside beside the slide, or push from out of the lens's path, and test him and the sacks."
+  },
+  {
+   "id": "B8",
+   "at": 17.5,
+   "weight": "serious",
+   "what": "No hero sound has a gap in the voice, and the storyboard says otherwise. The ring is loudest 17.2-17.9 on 'around a cabin', spoken without a pause; the slide 63.9-64.6 on 'go to a food bank', the words of the line; the sneeze 35.15-35.55 on 'sneezes', which ends at 35.68, not 35.5, with 0.14 s after it. The user's one complaint about Cherry helicopter was a big sound that could not be heard. Move the peaks to pauses or keep a longer pause of the original take (trim.py HOLD) for at least the ring and the slide, then re-time."
+  },
+  {
+   "id": "B12",
+   "at": 49.97,
+   "weight": "small",
+   "what": "Row 1 right has two hero potatoes side by side, last seen at 44.8 s. At 49.97 s the lady sits in the window seat and that potato with its sack is gone; no row says who took it. Put one potato elsewhere or write its exit. The gravy boat also has no starting place (who took it from where before 57.2) and no end after 59.3."
+  },
+  {
+   "id": "B1",
+   "at": 42.95,
+   "weight": "small",
+   "what": "STAND takes the engineer out of the bay at 42.95 s, but her place is in the picture (x 22-33%, 5 to 7 m away) until about 43.4 s. Keep her there until 43.5."
+  },
+  {
+   "at": 62.9,
+   "weight": "small",
+   "what": "'Sacks leave the seats at 62.9-63.4 (the lens looks at the bay wall)' is not what the route does: it is flying past the right-hand rows then. Row 10 comes into the picture at 62.67, row 6 at 62.87, row 1 at 63.2. Empty them before 62.6."
+  },
+  {
+   "at": 65.1,
+   "weight": "small",
+   "what": "'Every row is full of people' needs about 65 people; the cast has twelve passengers, the chief, the lady and the crew. Say how many different people there are and how repeats are kept apart, or seat fewer."
+  },
+  {
+   "at": 64.0,
+   "weight": "small",
+   "what": "The food bank picture lasts about 1.3 s (63.4-64.7) and holds sacks on the slide, two catchers, one falling, the van sign, a hugging grandmother and a child. On a phone two of these will be read: make slide and sign the big ones."
+  },
+  {
+   "at": 47.9,
+   "weight": "small",
+   "what": "The antenna passes only rows 1 to 4 (z -1.9 to -5.2), yet every row to the back lights up. Let the light visibly run on from her, or a viewer will wonder how the rest was measured."
+  }
+ ],
+ "summary": "A rich, clear and funny plan with a lively route, but it goes back for four things: the chief is at row 9 and at the curtain within a tenth of a second, the lens flies through the engineer at 49.65 s and brushes loader 3 in the slide door, neither of them in the route check, and the hero sounds have no gap in the voice. Sound and voice were judged by numbers and word timings only, not by ear."
+}

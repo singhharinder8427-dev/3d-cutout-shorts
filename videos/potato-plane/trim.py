@@ -3,8 +3,8 @@
 Silence is measured on the waveform (soft breaths included; half the kept pause stays on each side)."""
 import json, wave, numpy as np, os
 V = os.path.dirname(os.path.abspath(__file__)); LINE, INNER, THR = 0.20, 0.10, -39; G = 1.0
-GAP = {}
-HOLD = {}
+GAP = {54: 0.42, 117: 0.42}      # the take has no pause here: room tone from the same gap is added
+HOLD = {98: 0.45, 218: 0.45}      # the potato that does not answer, the slide (B8)
 w = wave.open(f'{V}/take_original.wav'); sr = w.getframerate(); x = np.frombuffer(w.readframes(w.getnframes()), '<i2').astype(np.float32)
 ws = json.load(open(f'{V}/words_take.json')); ws = ws['words'] if isinstance(ws, dict) else ws
 f = int(.005 * sr); n = len(x) // f; db = 20 * np.log10(np.sqrt((x[:n * f].reshape(n, f) ** 2).mean(1)) / 32768 + 1e-6)
