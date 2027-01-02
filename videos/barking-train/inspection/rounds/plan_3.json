@@ -1,0 +1,127 @@
+{
+ "gate": "plan",
+ "round": 3,
+ "passed": true,
+ "time": "2027-01-02 04:56 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "93fb27e01fe58fda1f7f45001915aa8c56d4eb95967be291f7e5227d3fe9d996",
+ "sources": "977336efaab5b79595249761433f083905de92550de410d8922912de6a4da7cf",
+ "items": {
+  "T1": [
+   "pass",
+   "Speech recognition of vo.wav (232 words) against script.txt: every word is there, 'Good boy!' at 72.9 s included. Only 'howls' is heard as 'how's' and 'barked' as 'bark'."
+  ],
+  "T2": [
+   "pass",
+   "Script matches the take; the fences line that was cut from the take is also out of script.txt."
+  ],
+  "T3": [
+   "pass",
+   "trim.py only removes silence (90.7 to 73.7 s, one sentence of it cut); no tempo change anywhere."
+  ],
+  "T4": [
+   "pass",
+   "tighten_cuts.json: 36 entries, smallest cut 0.105 s (79.185 of the take); no cut under 0.1 s is left. Speech recognition of the new vo.wav still has every word to 'Good boy'. I cannot hear the joins."
+  ],
+  "T5": [
+   "pass",
+   "Beat 19, 66.4 to 73.4 s: 21 words in 7.1 s, slower than the film's average, with 0.28 s after 'barks' and 0.26 s before 'Good boy!'."
+  ],
+  "B1": [
+   "pass",
+   "Followed the route arrow by arrow against map.js: station, track, forest edge, rail, herd meadow, stop, night meadow, deer board and back are one line of x from -2 to 66; no cut or fade. The fastest joins are 40 m/s at 66.6 and 349 deg/s at 32.2."
+  ],
+  "B2": [
+   "pass",
+   "Frame 0: horn in the picture (x 0.25) in mid-bark, board and her beside it; taps at 1.2 and 1.55, stick sweeps at 2.3, bark at 3.02 and 3.5."
+  ],
+  "B3": [
+   "pass",
+   "The link bark, idea, new sound is now in the picture: bark 45.62 with the dog at x 0.45, herd runs, her face in frame from 47.7 s (x 0.30 to 0.68, head 18% high) above the dog, mixer from 48.2."
+  ],
+  "B4": [
+   "pass",
+   "61.5 s: office man x 0.76 and hiker x 0.28 both in, rice ball and grandma's scream dropped from the board. 47.7 to 48.2 s: only wide eyes, mouth and finger are left, her face at x 0.51 to 0.68."
+  ],
+  "B5": [
+   "pass",
+   "Mountain station, seven new people and sika deer: none in the already-used list. The flying cap is a cousin of Duck army's, but what it does (worn by the stag) is new."
+  ],
+  "B6": [
+   "pass",
+   "Station with bench, tubs, lantern, bowls, board; line with milestone, broken fence, susuki, river, footbridge. No bare stretch in the map."
+  ],
+  "B7": [
+   "pass",
+   "Snort, bark, sparks, leaf heap, smoke, iron dust and falling deer each have contact, reaction and leftover in 'Every effect finished'."
+  ],
+  "B8": [
+   "pass",
+   "The line now says which hero sounds have a gap (9.0, 54.7, 45.62, 57.1, 69.3, echo 33.2) and that the brakes and the dog's answer are kept lower under the words, which agrees with the levels measured last round."
+  ],
+  "B9": [
+   "pass",
+   "Heights held at 1.4 to 1.75 through scenes; 2.3 direction changes per 10 s (limit 3); low points only at the bench 0.9 and the rail 0.6."
+  ],
+  "B10": [
+   "pass",
+   "Ran route_check.mjs again: no problems, turn 332 of 375, jolt 103 of 420; it now tests STAND switches, props and named reactions, and my own framing numbers agree. It tests the blackboard only as one point, see EN-B5."
+  ],
+  "B11": [
+   "pass",
+   "EV.lever is 64.56, the start of '45'; night barks 56.70 and 57.10 have the horn in the picture (x 0.31 and 0.17), the deer are in from 57.2. Board and map.js agree."
+  ],
+  "B12": [
+   "pass",
+   "Slider 1.25 m up at (38.28, 1.62), about 0.9 m from her shoulder on her left side, microphone on a half-metre stick reaches the dog on her right. Mixer comes at 46.3 and goes at 52.6, out of the picture. Panel width is not written down, see faults."
+  ],
+  "EN-T1": [
+   "pass",
+   "Word gaps: 0.24 to 0.48 s between sentences, up to 0.36 s inside (after 'Japan,'); the one silence over 0.3 s at -38 dB is 0.30 s at 32.95."
+  ],
+  "EN-B1": [
+   "pass",
+   "Green moss and grass with wildflowers and susuki, maples in several colours, river with stones and white water; light goes late afternoon, morning, dusk, night, morning."
+  ],
+  "EN-B4": [
+   "pass",
+   "Season (late autumn in a green valley), light per beat group and natural colours of gravel, soil, sleepers, trunks, grass are all named; no tint, kit's orange rim turned down."
+  ],
+  "EN-B6": [
+   "pass",
+   "Table names two or three warm things per light group, strongest one marked: maple and lantern, red hanky, lit doorway, lit windows at night. Beat 18 is the thinnest: scarf, brown board, one maple."
+  ],
+  "EN-B5": [
+   "pass",
+   "Recomputed from camAt at 3.10 s: blackboard edges x 0.64 and 0.94, her head centre 0.53, horn rims 0.16 and 0.20, both eyes of the train in (near eye 0.01 to 0.06, tight). Board's right edge is at most 0.94 from 0 to 3.75 s, so WOOF is whole in the opening too."
+  ],
+  "EN-B2": [
+   "pass",
+   "Plain shield and wheel patch, no logo, no mascot."
+  ],
+  "EN-B3": [
+   "pass",
+   "Compared with the Frozen fruit storyboard; pace.py run again: travel 3.5 (3.3), turning 16.2 (12.1), nearly still 25% (37%), clear moves 29.7 a minute, fewer than its 37 but over the limit of 28. No stretch over 1.5 s is still."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B12",
+   "at": 49.8,
+   "weight": "small",
+   "what": "New from moving the mixer: in the push on 'three seconds of snorting' (49.6 to 50.4 s) the panel's centre is at x 0.86 to 0.88. Only 0.27 m to the right of it still fits; a panel 0.8 m wide has its right edge at x 1.05 to 1.06, so its writing and the end of the bars are cut. route_check tests only the centre. Write down the panel's width and test both edges (aim about 0.3 m further right, or a panel of at most 0.5 m)."
+  },
+  {
+   "id": "B4",
+   "at": 51.4,
+   "weight": "small",
+   "what": "New from moving the leaf heap: on 'twenty of barking' (51.0 to 51.9 s) the stationmaster's head centre is at x 0.94 to 1.01 (it was 0.87 to 0.92), so the right part of his head and the hand on that ear are outside (edge at x 1.08). route_check passes him because it tests one point. Turn the lens about 0.3 m to the right there, or test him as a head."
+  },
+  {
+   "at": 3.1,
+   "weight": "small",
+   "what": "In the thumbnail frame the train's near eye now touches the left edge (x 0.01 to 0.06). It is inside, but there is no margin; check in the first still that the front still reads as a face."
+  }
+ ],
+ "summary": "Repair check: all eight faults of round 2 are gone; WOOF is whole at 3.1 s and through the opening, the train starts at 52.34 after the lens has left, she stays in at the lever (x at most 0.91), and the writing changes at 6.5 s out of the picture. Moving the mixer and the heap pushed both towards the right edge at 49.6 to 51.9 s, two small framing points. Judged from storyboard, map.js and computed framing; no stills were drawn and nothing was judged by ear."
+}

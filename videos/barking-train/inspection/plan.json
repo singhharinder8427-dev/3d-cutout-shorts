@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 2,
- "passed": false,
- "time": "2027-01-02 04:53 UTC",
+ "round": 3,
+ "passed": true,
+ "time": "2027-01-02 04:56 UTC",
  "subject": "storyboard.md",
- "subject_sha": "b0a910b9462b79af95ef6cc893e08cdd9b82da7e93e10c4bb9b355ecde2c7b42",
- "sources": "a148c827bcb2b0c172a1f8c4cb6ebb6b83b528ae87d176871c8dcca987bd2922",
+ "subject_sha": "93fb27e01fe58fda1f7f45001915aa8c56d4eb95967be291f7e5227d3fe9d996",
+ "sources": "977336efaab5b79595249761433f083905de92550de410d8922912de6a4da7cf",
  "items": {
   "T1": [
    "pass",
@@ -41,7 +41,7 @@
   ],
   "B4": [
    "pass",
-   "Computed from camAt: her face at 47.7 to 52.0 in; grandma and office man both in from 4.65 to 5.55; stationmaster holding his ears in from 51.0 to 52.0. The reactions that were outside the frame are moved or dropped. Remaining: two that are still not seen in beat 17, see faults."
+   "61.5 s: office man x 0.76 and hiker x 0.28 both in, rice ball and grandma's scream dropped from the board. 47.7 to 48.2 s: only wide eyes, mouth and finger are left, her face at x 0.51 to 0.68."
   ],
   "B5": [
    "pass",
@@ -57,7 +57,7 @@
   ],
   "B8": [
    "pass",
-   "Measured in vo.wav at -38 dB: quiet 9.00 to 9.72 after the first snort, 45.62 to 45.97, 54.69 to 55.09, 57.07 to 57.58 at the night barks, 69.20 to 69.53. Two smaller ones have no gap, see faults."
+   "The line now says which hero sounds have a gap (9.0, 54.7, 45.62, 57.1, 69.3, echo 33.2) and that the brakes and the dog's answer are kept lower under the words, which agrees with the levels measured last round."
   ],
   "B9": [
    "pass",
@@ -73,7 +73,7 @@
   ],
   "B12": [
    "pass",
-   "Stationmaster leaves the nose in steps 30.48 to 31.53 to (6.75, 2.62), out of the left edge, and changes to the train at 33.3 to 33.4 with the lens 15 m ahead. Phone, book, rice ball have a row. The slider is out of her reach, see faults."
+   "Slider 1.25 m up at (38.28, 1.62), about 0.9 m from her shoulder on her left side, microphone on a half-metre stick reaches the dog on her right. Mixer comes at 46.3 and goes at 52.6, out of the picture. Panel width is not written down, see faults."
   ],
   "EN-T1": [
    "pass",
@@ -92,8 +92,8 @@
    "Table names two or three warm things per light group, strongest one marked: maple and lantern, red hanky, lit doorway, lit windows at night. Beat 18 is the thinnest: scarf, brown board, one maple."
   ],
   "EN-B5": [
-   "fail",
-   "3.10 s computed again: horn x 0.29, her x 0.60, but the CENTRE of the blackboard is at x 0.99. Its right half is outside whatever its width, so WOOF cannot be read."
+   "pass",
+   "Recomputed from camAt at 3.10 s: blackboard edges x 0.64 and 0.94, her head centre 0.53, horn rims 0.16 and 0.20, both eyes of the train in (near eye 0.01 to 0.06, tight). Board's right edge is at most 0.94 from 0 to 3.75 s, so WOOF is whole in the opening too."
   ],
   "EN-B2": [
    "pass",
@@ -106,50 +106,22 @@
  },
  "faults": [
   {
-   "id": "EN-B5",
-   "at": 3.1,
-   "weight": "serious",
-   "what": "The thumbnail still cannot exist as planned. At 3.0 to 3.4 s the centre of the blackboard is at x 0.98 to 0.99, so half of it and half of WOOF are cut by the right edge. The storyboard says 'measured: the blackboard is inside the picture from 0 to 3.85 s'; route_check.mjs tests only the board's centre point, with a limit of 1.02. With a board 1 m wide facing the lens the right edge is already out from 1.2 s (x 1.02 to 1.19), so the WOOF is also cut in the opening itself. Move the board nearer to her, or step back / turn right at the 2.98 s landing, write the board's width down, and test both edges. From 0 to 1.0 s everything is in."
-  },
-  {
    "id": "B12",
-   "at": 49.6,
+   "at": 49.8,
    "weight": "small",
-   "what": "Her left hand cannot reach the slider. She stands in the doorway at z 0.90, 0.75 m up; the panel is on the ground at z 2.02, 1.1 m in front of her, and the kit's arms reach about 0.65 m. At the same time her right hand holds the microphone to the dog a metre to the side. Bring the crate to the door (or on to the door sill), or let her stand on the ground beside it."
+   "what": "New from moving the mixer: in the push on 'three seconds of snorting' (49.6 to 50.4 s) the panel's centre is at x 0.86 to 0.88. Only 0.27 m to the right of it still fits; a panel 0.8 m wide has its right edge at x 1.05 to 1.06, so its writing and the end of the bars are cut. route_check tests only the centre. Write down the panel's width and test both edges (aim about 0.3 m further right, or a panel of at most 0.5 m)."
   },
   {
    "id": "B4",
-   "at": 61.5,
+   "at": 51.4,
    "weight": "small",
-   "what": "Beat 17: on 'smoke' only the hiker (x 0.28) and the office man (x 0.76) are in the picture. Grandma is at x 1.26 and the schoolgirl at x 1.78, so the rice ball in the air and grandma's scream are not seen. Give the thrown thing to the office man, or swap the seats."
+   "what": "New from moving the leaf heap: on 'twenty of barking' (51.0 to 51.9 s) the stationmaster's head centre is at x 0.94 to 1.01 (it was 0.87 to 0.92), so the right part of his head and the hand on that ear are outside (edge at x 1.08). route_check passes him because it tests one point. Turn the lens about 0.3 m to the right there, or test him as a head."
   },
   {
-   "id": "B4",
-   "at": 47.9,
+   "at": 3.1,
    "weight": "small",
-   "what": "Her idea has about 0.5 s (47.7 to 48.2) before she bends to the microphone, and four acts are written into it: looks after the deer, looks at the dog, eyes wide, finger up. Let her already look at the dog when the lens arrives and keep only the wide eyes and the finger."
-  },
-  {
-   "id": "B8",
-   "at": 37.8,
-   "weight": "small",
-   "what": "'Hero sounds, each with a gap in the voice: 0.28 to 0.51 s' is not true for the brakes at 37.8 and the dog at 70.6: vo.wav has no quiet of 0.15 s there. Put the squeal's peak elsewhere or plan it under the voice, and correct the line."
-  },
-  {
-   "at": 51.7,
-   "weight": "small",
-   "what": "The train now starts at 51.69 (DP) while the mixer shot is still held: by 52.0 she, the dog and the door have slid 0.3 m along behind the standing crate, with her microphone cable still on it, and the stationmaster in the leaves. Start the train after about 52.3, when the lens has left."
-  },
-  {
-   "at": 65.1,
-   "weight": "small",
-   "what": "Just after she pulls the lever she drifts to the right edge: x 0.99 from 65.1 to 65.5, half of her cut off, while the deer fall. route_check stops testing her at 64.76."
-  },
-  {
-   "at": 5.95,
-   "weight": "small",
-   "what": "The writing on the blackboard changes from WOOF to SNORT '5.9 to 6.9 s', but the swing passes the board at 5.95 (x 0.80). Change it from 6.1 s on."
+   "what": "In the thumbnail frame the train's near eye now touches the left edge (x 0.01 to 0.06). It is inside, but there is no margin; check in the first still that the front still reads as a face."
   }
  ],
- "summary": "Repair check: the two serious staging faults are really gone (the stationmaster walks off the track and boards unseen; her idea after the bark is in the picture), and lever, barks, pauses and gaps are put right. The thumbnail frame is not: at 3.1 s the blackboard's centre lies on the right edge, so WOOF is cut in half. Judged from storyboard, map.js and computed framing; the voice only by speech recognition and levels, not by ear."
+ "summary": "Repair check: all eight faults of round 2 are gone; WOOF is whole at 3.1 s and through the opening, the train starts at 52.34 after the lens has left, she stays in at the lever (x at most 0.91), and the writing changes at 6.5 s out of the picture. Moving the mixer and the heap pushed both towards the right edge at 49.6 to 51.9 s, two small framing points. Judged from storyboard, map.js and computed framing; no stills were drawn and nothing was judged by ear."
 }

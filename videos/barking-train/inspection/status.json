@@ -19,9 +19,14 @@
    "2027-01-02 04:43 UTC",
    "storyboard",
    "storyboard v1, route checked"
+  ],
+  [
+   "2027-01-02 05:01 UTC",
+   "build",
+   "plan gate open; first stills"
   ]
  ],
- "stage": "storyboard",
- "note": "storyboard v1, route checked",
- "time": "2027-01-02 04:43 UTC"
+ "stage": "build",
+ "note": "plan gate open; first stills",
+ "time": "2027-01-02 05:01 UTC"
 }
