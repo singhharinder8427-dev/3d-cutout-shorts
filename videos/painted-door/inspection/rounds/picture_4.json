@@ -1,0 +1,177 @@
+{
+ "gate": "picture",
+ "round": 4,
+ "passed": true,
+ "time": "2027-01-02 03:14 UTC",
+ "subject": "scene.js",
+ "subject_sha": "3c82ea8b78b937fb0eef2c52487d7ecb48dcc401dd0a81d3710c714e0a3c4f6b",
+ "sources": "6568727698fc9833d5ba09c8c4ceef1ce5b350a7f0237f5873b4bdafc921532c",
+ "items": {
+  "P1": [
+   "pass",
+   "qa.mjs --beats 1-17: all PASS; qa.mjs camera: all 7 PASS (fastest turn 297 deg/s at 62.3 s)."
+  ],
+  "P2": [
+   "pass",
+   "Camera numbers: tremble 0.62 deg, height direction 1.6 per 10 s, no wobble; roof climbs at 52-56 and 68-70 s look like single moves in the sheets."
+  ],
+  "P3": [
+   "pass",
+   "Faces and props sharp in every sheet, incl. 9.9, 36.8, 58.5, 64.2 s; no smear."
+  ],
+  "P4": [
+   "fail",
+   "At 57.82 to 57.85 s the held apron still turns into the worn one in one frame (small)."
+  ],
+  "P5": [
+   "pass",
+   "Dusk to night to dawn changes happen while the lens travels (23-25, 42-43, 68-70 s); no light patch jumps in joins_01/02."
+  ],
+  "P6": [
+   "fail",
+   "Legs still cross or knot in walking frames at 23.8, 51.97 and 62.2-62.4 s (small, the kit's walk)."
+  ],
+  "P7": [
+   "pass",
+   "Girl is seen from behind on every frame looked at, 28.0-31.2 s (sheets repaired_01/02, full-size stills 28.7-28.9 and 30.4); she no longer walks backwards. Her basket is on her front side, showing only below and behind her body."
+  ],
+  "P8": [
+   "pass",
+   "60.8 s enlarged: the cat has ears, whiskers, head and curled tail and reads as a cat, if a plain one."
+  ],
+  "P9": [
+   "pass",
+   "Back view 28.7-30.6 s: arm lines joined at the shoulders with cuffs, hands mostly hidden in front of her holding the basket; one fist shows at the side at 28.9 s, which is natural."
+  ],
+  "P10": [
+   "pass",
+   "Loaves sit in her hand or the taker's at 50.1-51.6 s; big loaf rises in both hands 66.97-67.1 s and is in his arms by 68.1 s; apron is held from door to waist 57.4-57.8 s."
+  ],
+  "P11": [
+   "fail",
+   "At 26.6-28.0 s the bench sit still reads weakly, he can look as if standing behind the bench (small)."
+  ],
+  "P12": [
+   "pass",
+   "From above at 53.6 and 69.1 s and from behind at 45.0 s they hold up at this size; the back of his head reads a bit like a lampshade (listed in also)."
+  ],
+  "P13": [
+   "pass",
+   "The girl no longer covers the sleeping face (28.2-28.8 s) and the hatter is whole at 14.9-15.5 s. At 29.0-29.2 s he is half out of frame only as the lens leaves him."
+  ],
+  "P14": [
+   "pass",
+   "Soft shadows from the feet, same side, at 0.5, 12.4, 33.6, 58.5 s."
+  ],
+  "P15": [
+   "pass",
+   "Drip lines on the green door 9.7-10.1 s, clear at full size at 10.0 s."
+  ],
+  "P16": [
+   "pass",
+   "No lens through wall or person in any sheet, roof climbs 52-56 and 68-70 s included."
+  ],
+  "P17": [
+   "pass",
+   "HATS and NEW HATS complete and at rest at 14.5 s; NEW HATS later runs off the right edge at 15.1-15.5 after it was readable."
+  ],
+  "P18": [
+   "pass",
+   "No empty coat or headless shape; apron on door reads as an apron (40-57 s)."
+  ],
+  "P19": [
+   "pass",
+   "Fastest turn 297 deg/s at 62.3 s; no flick pushes."
+  ],
+  "P20": [
+   "pass",
+   "Nothing shows the bread before the shutter slides at 47.5-47.9 s."
+  ],
+  "P21": [
+   "pass",
+   "The old empty stretch is gone. About 60.7-61.15 s still has no person, but the lens is travelling up the alley past the cat, sunflowers, cobbles and wall, so it is not a nearly blank frame."
+  ],
+  "P22": [
+   "pass",
+   "Cobbles, brick, bunting, clouds, hats, sunflowers, flower box: comparable detail at 2.0, 13.0, 46.6 s."
+  ],
+  "P23": [
+   "pass",
+   "Hatter's mouth changes through 10.7-12.2 s (teeth, open); nobody else mouths speech."
+  ],
+  "P24": [
+   "fail",
+   "At 28.7-30.4 s, full size, the girl's bare feet still read as white shoes with dark soles (small)."
+  ],
+  "P26": [
+   "pass",
+   "No real emblem: patches are heart, star, square (girl, boy, neighbours)."
+  ],
+  "P25": [
+   "pass",
+   "Last word ends 73.16 s, film 74.46 s; 74.43 equals frame 0 in loop_01."
+  ],
+  "EN-P1": [
+   "pass",
+   "lock.mjs says LOCKED; white skin, stroke legs, different hair, shirt items seen on hatter, her, boy, girl."
+  ],
+  "EN-P2": [
+   "pass",
+   "No red eyes; hatter frowns only (11.0, 17.2 s)."
+  ],
+  "EN-P4": [
+   "pass",
+   "pace.py PASS: 3.2 m/s, 23.8 deg/s, 31.5 moves a minute, no slow stretch."
+  ],
+  "EN-P5": [
+   "pass",
+   "cool.py on 30 even frames: +5.5, inside the limit; cobbles and brick keep their colour, summer by eye."
+  ],
+  "EN-P3": [
+   "pass",
+   "Inside calm/english.json: jolt 95/420, tremble 0.62/1.0, stops 5.0/5.5, turn 297/375."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P24",
+   "at": 29.0,
+   "what": "Bare feet still read as white shoes with dark soles.",
+   "weight": "small"
+  },
+  {
+   "id": "P4",
+   "at": 57.85,
+   "what": "Held apron swaps to worn apron in one frame.",
+   "weight": "small"
+  },
+  {
+   "id": "P6",
+   "at": 23.8,
+   "what": "Legs loop or cross when walking (also 51.97 and 62.2-62.4 s).",
+   "weight": "small"
+  },
+  {
+   "id": "P11",
+   "at": 26.6,
+   "what": "Bench sit reads weakly.",
+   "weight": "small"
+  },
+  {
+   "at": 29.4,
+   "what": "Seen from behind, only the lower part of the basket shows under her shirt, and in the alley (30.4 s) it is brown against a brown barrel, so on the word 'basket' it is easy to miss and its emptiness cannot be seen.",
+   "weight": "small"
+  },
+  {
+   "at": 60.9,
+   "what": "About half a second (60.7-61.15 s) with nobody on screen while the caption says 'he turns'.",
+   "weight": "small"
+  },
+  {
+   "at": 61.33,
+   "what": "His turn is a one-frame flip from back view to front view.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The serious fault is gone: the girl goes away seen from behind with the basket in front of her, and nothing next to the repair is broken; only small faults remain. This repair check covers the sent-back items and repaired seconds only, and sound was not judged because I cannot hear."
+}

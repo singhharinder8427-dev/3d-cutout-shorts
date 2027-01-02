@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 3,
- "passed": false,
- "time": "2027-01-01 23:14 UTC",
+ "round": 4,
+ "passed": true,
+ "time": "2027-01-02 03:14 UTC",
  "subject": "scene.js",
  "subject_sha": "3c82ea8b78b937fb0eef2c52487d7ecb48dcc401dd0a81d3710c714e0a3c4f6b",
- "sources": "77a81f3148a9a583a0d96043dd353180e49e531c92d92d9b4288dafa0e47f105",
+ "sources": "6568727698fc9833d5ba09c8c4ceef1ce5b350a7f0237f5873b4bdafc921532c",
  "items": {
   "P1": [
    "pass",
@@ -21,7 +21,7 @@
   ],
   "P4": [
    "fail",
-   "Sitting down now takes several frames (24.97-25.30 s). Left: the held apron turns into the worn one in one frame, 57.82 to 57.85 s (small)."
+   "At 57.82 to 57.85 s the held apron still turns into the worn one in one frame (small)."
   ],
   "P5": [
    "pass",
@@ -29,11 +29,11 @@
   ],
   "P6": [
    "fail",
-   "Walking legs still loop or cross: 23.8, 34.5, 37.6, 52.0, 62.2-62.4 s (small, left as the kit's walk)."
+   "Legs still cross or knot in walking frames at 23.8, 51.97 and 62.2-62.4 s (small, the kit's walk)."
   ],
   "P7": [
-   "fail",
-   "28.2-30.4 s: the girl faces the lens while moving straight away from it into the alley (camera path against her path: cos -0.77 to -1.0); she walks backwards and turns her back only at 30.4 s."
+   "pass",
+   "Girl is seen from behind on every frame looked at, 28.0-31.2 s (sheets repaired_01/02, full-size stills 28.7-28.9 and 30.4); she no longer walks backwards. Her basket is on her front side, showing only below and behind her body."
   ],
   "P8": [
    "pass",
@@ -41,7 +41,7 @@
   ],
   "P9": [
    "pass",
-   "Black line arms and round hands at 17.2, 39.9, 58.5, 64.2 s; a lone black hand dot shows at the sill at 50.0 s."
+   "Back view 28.7-30.6 s: arm lines joined at the shoulders with cuffs, hands mostly hidden in front of her holding the basket; one fist shows at the side at 28.9 s, which is natural."
   ],
   "P10": [
    "pass",
@@ -49,7 +49,7 @@
   ],
   "P11": [
    "fail",
-   "26.4 s: broom across the lap and feet on the paint box help, but the bench sit still reads weakly (small)."
+   "At 26.6-28.0 s the bench sit still reads weakly, he can look as if standing behind the bench (small)."
   ],
   "P12": [
    "pass",
@@ -101,7 +101,7 @@
   ],
   "P24": [
    "fail",
-   "The sneak-away is now in the picture: from behind 61.17-61.30 s, turns at 61.33 s, tiptoes with raised hands and a sly face 61.87-62.6 s. Left: at 29.0 s the girl's bare feet still read as white shoes with dark soles (small)."
+   "At 28.7-30.4 s, full size, the girl's bare feet still read as white shoes with dark soles (small)."
   ],
   "P26": [
    "pass",
@@ -134,12 +134,6 @@
  },
  "faults": [
   {
-   "id": "P7",
-   "at": 29.6,
-   "what": "Barefoot girl walks backwards into the alley: face-on while receding from about 28.2 to 30.4 s (stills 29.5, 29.7, 29.9, 30.1, 30.3 s), back view only from 30.4 s. The longer path added in the repair (girlWalk in acts.js starts at z 5.6, expr 'back' only after 30.4) makes it a long stretch. Show her back while she goes away, or route her walk across or toward the lens.",
-   "weight": "serious"
-  },
-  {
    "id": "P24",
    "at": 29.0,
    "what": "Bare feet still read as white shoes with dark soles.",
@@ -154,13 +148,18 @@
   {
    "id": "P6",
    "at": 23.8,
-   "what": "Legs loop or cross when walking (also 34.5, 37.6, 52.0, 62.3 s).",
+   "what": "Legs loop or cross when walking (also 51.97 and 62.2-62.4 s).",
    "weight": "small"
   },
   {
    "id": "P11",
-   "at": 26.4,
+   "at": 26.6,
    "what": "Bench sit reads weakly.",
+   "weight": "small"
+  },
+  {
+   "at": 29.4,
+   "what": "Seen from behind, only the lower part of the basket shows under her shirt, and in the alley (30.4 s) it is brown against a brown barrel, so on the word 'basket' it is easy to miss and its emptiness cannot be seen.",
    "weight": "small"
   },
   {
@@ -174,5 +173,5 @@
    "weight": "small"
   }
  ],
- "summary": "The serious sneak-away fault is repaired and the empty yard is no longer a blank stretch. One serious fault stands in the repaired seconds: the girl walks backwards into the alley at about 28.2-30.4 s; sound was not judged because I cannot hear."
+ "summary": "The serious fault is gone: the girl goes away seen from behind with the basket in front of her, and nothing next to the repair is broken; only small faults remain. This repair check covers the sent-back items and repaired seconds only, and sound was not judged because I cannot hear."
 }

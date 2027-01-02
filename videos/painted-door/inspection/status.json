@@ -39,9 +39,14 @@
    "2027-01-01 23:15 UTC",
    "stuck",
    "picture gate used its 3 rounds: P7 girl walked facing the lens; fixed after round 3, unverified by an Inspector. Waiting for a decision."
+  ],
+  [
+   "2027-01-02 03:15 UTC",
+   "render",
+   "picture gate passed in round 4 (approved by the user); full render started"
   ]
  ],
- "stage": "stuck",
- "note": "picture gate used its 3 rounds: P7 girl walked facing the lens; fixed after round 3, unverified by an Inspector. Waiting for a decision.",
- "time": "2027-01-01 23:15 UTC"
+ "stage": "render",
+ "note": "picture gate passed in round 4 (approved by the user); full render started",
+ "time": "2027-01-02 03:15 UTC"
 }
