@@ -29,16 +29,16 @@ for i in range(11): c(20.4 + .34 * i, 'clicks', -17 + min(i, 4), n=3, pan=.5 - .
 c(20.5, 'bell', -12, .5, pitch=1500); c(20.75, 'bell', -12, .5, pitch=1500); c(W(66), 'chuckle', -20, pitch=200); c(W(68), 'squeak', -17, dur=.3); c(E(69, .02), 'bell', -15, pitch=1500); c(24.1, 'squeak', -13, dur=.4); c(W(73), 'paper', -11); c(E(73, .1), 'chime', -17)
 # ---- 7, 8: the code, the candle, THE FIRE AND THE TEA
 c(25.9, 'whoosh', -9, dur=.9); c(W(79), 'sting_dark', -17, .55); c(W(86, -.1), 'ignite', -12, dur=.4); c(W(87), 'clock', -18, dur=1.2); c(W(89), 'wobble', -19)
-c(W(93, -.15), 'ignite', -5, .4, dur=.6); c(W(93), 'fire', -10, .4, dur=1.4); c(W(94), 'yell', -11, .45, pitch=170); c(W(95, .15), 'sizzle', -10, .5, dur=.5)
-c(30.85, 'whoosh', -10, dur=.4); c(31.08, 'splash', -6, .35, dur=.7); c(31.15, 'sizzle', -9, .45, dur=.9); c(31.4, 'drip', -13); c(31.6, 'drip', -15); c(31.55, 'paper', -16, dur=.3)
+c(W(93, -.15), 'ignite', -3, .4, dur=.6); c(W(93), 'fire', -8, .4, dur=1.4); c(W(94), 'yell', -11, .45, pitch=170); c(W(95, .15), 'sizzle', -10, .5, dur=.5)
+c(30.85, 'whoosh', -10, dur=.4); c(31.08, 'splash', -4, .35, dur=.7); c(31.15, 'sizzle', -7, .45, dur=.9); c(31.4, 'drip', -13); c(31.6, 'drip', -15); c(31.55, 'paper', -16, dur=.3)
 # ---- 9: into the barrel, the lid
 steps(31.5, 32.3, .17, -13); c(32.35, 'whoosh', -12, dur=.5); c(32.85, 'thud', -8, .5, pitch=90); c(32.9, 'creak', -14, dur=.4); c(33.15, 'wood_scrape', -13, dur=.4); c(33.55, 'knock', -10, n=1, pitch=260)
 c(W(104), 'tick', -12); c(W(107), 'tick', -12); c(W(108), 'chuckle', -20, pitch=170); c(W(110), 'riser', -18, .55, dur=.6)
 # ---- 10, 11: the florist, THE LEAP, the card, THE WHACK
 steps(35.75, 37.4, .24, -15, .4); c(W(112), 'birds', -19, dur=1.4)
-c(W(117, -.05), 'boing', -6, .4); c(W(117), 'slam', -5, .4); c(W(117, .05), 'rocks', -12, .5, dur=.4); c(W(117, .45), 'wood_scrape', -13, dur=.3); c(W(119, .1), 'flop', -9, .5); c(W(124), 'gasp', -14, .5, pitch=320, pan=.4)
+c(W(117, -.05), 'boing', -6, .3); c(W(117), 'slam', -6, .3); c(W(117, .05), 'rocks', -12, .5, dur=.4); c(W(117, .45), 'wood_scrape', -13, dur=.3); c(W(119, .1), 'flop', -9, .5); c(W(124), 'gasp', -14, .5, pitch=320, pan=.4)
 c(W(126), 'whoosh', -17, dur=.5); c(40.28, 'clank', -11, pitch=1.3); c(40.35, 'thud', -17, pitch=140)
-steps(40.4, 40.8, .095, -14); c(W(130, .05), 'riser', -15, .5, dur=.45); c(W(131, -.02), 'whoosh', -7, .4, dur=.3); c(W(131, .1), 'slam', -2, .25); c(W(131, .11), 'impact', -6, .4); c(W(131, .15), 'rustle', -8, .4, dur=.7); c(W(134, .2), 'wobble', -12)
+steps(40.4, 40.8, .095, -14); c(W(130, .05), 'riser', -15, .5, dur=.45); c(W(131, -.02), 'whoosh', -7, .4, dur=.3); c(W(131, .1), 'slam', -1, .25); c(W(131, .11), 'impact', -4, .3); c(W(131, .15), 'rustle', -8, .4, dur=.7); c(W(134, .2), 'wobble', -12)
 # ---- 12: the sacking
 c(41.6, 'whoosh', -12, dur=.5); c(42.05, 'thud', -12); c(41.9, 'flop', -14); steps(42.05, 42.55, .16, -12); c(W(140), 'drum_hit', -12, .5); c(W(141), 'whoosh', -13, dur=.4); c(43.0, 'wood_scrape', -17, dur=.3); steps(43.7, 45.9, .27, -16, .3); c(W(146), 'slam', -9, .5); c(W(146, .02), 'downer', -14, .5)
 # ---- 13: the night goes by
@@ -59,11 +59,12 @@ c(W(225, .02), 'chuckle', -19, pitch=170)
 # ---- 20: the clerk behind him
 steps(68.35, 69.35, .15, -15, .4); c(W(232), 'chime', -12); c(W(232, .1), 'gasp', -17, pitch=160); c(W(233), 'chuckle', -18, pitch=300, pan=.4); c(W(236), 'pop', -12); c(E(237, .02), 'bell', -13, .5, pitch=880); c(LEN - .4, 'whoosh', -15, dur=.4)
 # about 90 effects (the channel's measure): where cues crowd within a fifth of a second, the louder one stays
-keep = []
-for q in sorted(S, key=lambda q: -q['gain_db']):
+HERO = [(W(26, -.1), W(26, .45)), (W(93, -.2), 31.9), (W(117, -.1), W(117, .55)), (W(131, -.05), W(131, .6))]
+keep = [q for q in S if any(a <= q['t'] <= b for a, b in HERO)]
+for q in sorted((q for q in S if q not in keep), key=lambda q: -q['gain_db']):
     if len(keep) < 90 and all(abs(q['t'] - o['t']) > 0.22 for o in keep): keep.append(q)
 S[:] = sorted(keep, key=lambda q: q['t'])
-music = {'style': 'score', 'loop': LEN, 'seed': 37, 'gain_db': -16.4, 'chords': ['C', 'G', 'C', 'F', 'Am', 'G', 'C', 'G', 'F', 'C', 'Am', 'Em', 'Am', 'F', 'G', 'C', 'F', 'G', 'Em', 'Am', 'Dm', 'G', 'Am', 'Am', 'F', 'C', 'G', 'C', 'Am', 'F', 'G', 'C'], 'hits': [W(26), W(93), 31.08, W(117), round(W(131, .1), 2), W(183)], 'lead': [28, 31],
+music = {'style': 'score', 'loop': LEN, 'seed': 37, 'gain_db': -17.0, 'chords': ['C', 'G', 'C', 'F', 'Am', 'G', 'C', 'G', 'F', 'C', 'Am', 'Em', 'Am', 'F', 'G', 'C', 'F', 'G', 'Em', 'Am', 'Dm', 'G', 'Am', 'Am', 'F', 'C', 'G', 'C', 'Am', 'F', 'G', 'C'], 'hits': [W(26), W(93), 31.08, W(117), round(W(131, .1), 2), W(183)], 'lead': [28, 31],
   'breaks': [[W(32, -.2), E(36, .1), .2], [W(153), W(155), .2], [W(167, -.2), E(176, .1), .15], [W(183, -.3), W(192), .15], [W(215), W(217, -.05), .1], [W(226), W(232), .25]]}
 if '--fx' in sys.argv: music['gain_db'] = -80
 tension = [[0, .55], [W(11), .45], [W(20), .55], [W(26), .8], [W(39), .4], [W(46), .45], [W(60), .55], [W(74), .5], [W(82), .65], [W(93), .9], [W(96), .45], [W(110), .65], [W(117), .9], [W(125), .5], [W(131), .9], [W(135), .65], [W(150), .25], [W(167), .2], [W(177), .45], [W(183), .7], [W(192), .45], [W(200), .75], [W(202), .35], [W(215), .6], [W(217), .85], [W(226), .5], [W(232), .85], [END, .6], [LEN, .55]]
