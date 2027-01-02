@@ -32,5 +32,7 @@ Caveats
 - Slide size: S4 heard 600,000 yards for one slide. Three official or later sources say 200,000. Not the 1.5 million yard slide of March 1934.
 - The method came from Prussia, for mine shafts (S2, S3): never call it a first.
 - S5 says the digging ended by November 1936; S1 says April 1937. "All winter" follows S1 and S2, the plant's running time.
-- Pictures: the big shovels were ELECTRIC (S2), not steam. Work went on all night under floodlights (S2). The freezer stood in a sheet-iron building above the slide (S2), on a ledge (S5). Two refrigerating machines (S3). Pipes only inches apart (S4), in an arc.
+- Pictures: the big shovels were ELECTRIC (S2), not steam. Work went on all night under floodlights (S2). The freezer stood in a sheet-iron building above the slide (S2), on a ledge (S5). Two refrigerating machines (S3). Pipes in an arc: 377 of them, 40 feet long, 3 inches wide, 30 inches apart (S2; S4's "a few inches apart" is loose).
 - After the plant was removed the gap was also filled on purpose (S2); "bumps into concrete" is the short version.
+- **The freeze took weeks, not a night:** two machines ran at full capacity for six weeks from 24 August (S2). Lines 8 to 12 squeeze this together; show time passing on line 11, and say it in the description.
+- Concrete work normally shut down in the coldest weeks (S2): no nonstop pouring in deep snow on line 16.

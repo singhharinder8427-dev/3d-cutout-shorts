@@ -1,0 +1,88 @@
+{
+ "gate": "script",
+ "round": 1,
+ "passed": true,
+ "time": "2027-01-02 04:11 UTC",
+ "subject": "script.txt",
+ "subject_sha": "1166773701e3de0a6eb44c4ccc02172aa5975c4f663c229b3ba378f292a83102",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Opened S1 (sec2a, sec2b), S2 (HAER pp. 19-20, 143-146), S3, S4, S5. 200,000 yards, two feet an hour, six miles of pipe, about 100 feet wide, solid rock, failed timbers, hard as rock, slide stopped: each is in at least two. Line 17's moving clay is in S1 and S5. The one-night freeze (lines 8-12) is staging; see the small fault."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 13 pass, 0 warn, 0 fail, 242 words, about 69 s, longest line 23 words."
+  ],
+  "S3": [
+   "pass",
+   "All 18 lines name a thing to draw: freezer and pipes, lunch under clay, timbers snapping, valve, frost, stuck hand, peas, concrete. Line 5 is the most talk-like but has the dam, the clay and the rock below."
+  ],
+  "S4": [
+   "pass",
+   "Read line by line: engineer in 1, foreman in 2 before he roars in 3, bottle mocked in 3 and thrown in 7, timbers built in 7 and broken in 8, pipe grabbed in 13 and hand freed in 18. Nobody acts before being introduced."
+  ],
+  "S5": [
+   "pass",
+   "Searched videos/*/script.txt and the remote branches: no other hot-water bottle, bag of peas or hand frozen to a pipe. Only the 'tosses her X: For your Y!' wording repeats; see also."
+  ],
+  "S6": [
+   "pass",
+   "Only unnamed roles, the engineer and the foreman, speak; no real person is named and nobody is hurt beyond a stuck hand."
+  ],
+  "S7": [
+   "pass",
+   "Line 18 ends on the hot-water bottle and line 1 opens in August heat with a freezer, so hot runs into cold; no subscribe."
+  ],
+  "EN-S1": [
+   "pass",
+   "True event. sources.md lists engineer, foreman, lunch, bottle, stuck hand, the one-night order and all quotes as invented; the description must repeat that."
+  ],
+  "EN-S2": [
+   "pass",
+   "242 words, about 69 s: two words over the 225-240 band, on the target time."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: hooks a giant freezer up to a hill, 'not to go skiing, but to save her dam'. Odd act, then the asked shape."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery line 3, calm hero 4, 'You see' stakes 5, gag 3, 7 and 18, timbers against ice 7-12, 'You see' with numbers 14, 'It's like' 15, gag in the last line."
+  ],
+  "EN-S5": [
+   "pass",
+   "'Why Engineers Froze a Hill in Summer': Why pattern, 7 plain words, does not say what the ice was for. Line 14 corrects 'a hill' to its foot."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S1",
+   "what": "Lines 8-12 show the clay freezing within one night. HAER p. 145: two machines ran at full capacity for six weeks from 24 August to chill the ground. sources.md calls the one-night order invented but never mentions the six weeks. Add it there and say in the description that the freeze took weeks.",
+   "weight": "small"
+  },
+  {
+   "id": "S1",
+   "what": "sources.md picture note says the pipes stood 'only inches apart' (Pyle). The engineers' record in S2, p. 144, says 377 pipes, 40 feet long, 3 inches wide, 30 inches apart. Correct it before the storyboard draws the pipes.",
+   "weight": "small"
+  },
+  {
+   "what": "Line 15: many people know frozen peas as the loose ones that pour out of the bag, so 'frozen, they're a brick' can jar. Wet sand or wet mud frozen in a bucket would be truer to clay and is as easy to draw.",
+   "weight": "small"
+  },
+  {
+   "what": "Line 18: the freezer is already off in line 17, so his hand would thaw anyway and the bottle is not really what frees him. Also he seems stuck from summer to spring: fine as a joke, but the picture must play it as one.",
+   "weight": "small"
+  },
+  {
+   "what": "Line 7 'tosses her a hot-water bottle: \"For your hill!\"' has the same wording as Runway fire ('For your dragon!'), Round ship ('tosses over a wooden spoon: \"For your bowl!\"') and Elephant fence. The object is new, the sentence is not.",
+   "weight": "small"
+  },
+  {
+   "what": "Line 16 'All winter ... crews pour the dam': HAER p. 145 mentions normal winter shutdowns of concrete work. The ice did hold all winter; do not show nonstop pouring in deep snow.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The facts hold against the five sources opened, the story follows line by line and every house beat is there. Six small points, none serious: mainly the six-week freeze missing from the notes, the pipe spacing, and the pea comparison."
+}
