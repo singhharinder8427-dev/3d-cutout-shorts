@@ -561,7 +561,16 @@ def knock(p):
     n = p.get('n', 2); gap = p.get('gap', 0.16); f = p.get('pitch', 420); out = np.zeros(int(SR * (n * gap + 0.3)))
     for k in range(n): t = T(0.2); h = np.sin(2 * np.pi * f * t) * np.exp(-t / 0.022) + 0.7 * np.sin(2 * np.pi * f * 2.3 * t) * np.exp(-t / 0.012) + 0.5 * band(noise(0.2), 600, 3500) * np.exp(-t / 0.006); i = int(k * gap * SR); out[i:i + len(h)] += h
     return norm(out)
+def handclap(p):
+    """Two cupped palms: a hard slap, a second one a hair later, and a short room tail (Wrong clap, Jan 2027). `pitch` 1 = a man's hands."""
+    d = p.get('dur', 0.45); t = T(d); k = p.get('pitch', 1.0); x = np.zeros(len(t))
+    for at, a in ((0.0, 1.0), (0.011, 0.75)):
+        u = np.maximum(0, t - at); x += a * band(noise(d), 800 * k, 3800 * k) * np.exp(-u / 0.014) * (t >= at)
+    x += 0.5 * np.sin(2 * np.pi * 190 * k * t) * np.exp(-t / 0.025) + 0.16 * band(noise(d), 500, 2600) * np.exp(-t / 0.12) * np.minimum(1, t / 0.02)
+    return norm(x)
+
 SFX = {k: v for k, v in globals().items() if callable(v) and k in (
+    'handclap',
     'caw', 'wingbeat', 'munch', 'rooster', 'knock',
     'elesteps', 'bees', 'trumpet', 'elerumble', 'earclap', 'steelgroan', 'crickets',
     'propplane', 'bray', 'bigyawn', 'fishflap', 'fishrain', 'slidewhistle',

@@ -1,0 +1,32 @@
+[
+ {
+  "name": "the first clap",
+  "from": 2.01,
+  "to": 2.46
+ },
+ {
+  "name": "the second clap",
+  "from": 4.23,
+  "to": 4.68
+ },
+ {
+  "name": "the clap with the bitten mittens off",
+  "from": 25.75,
+  "to": 26.2
+ },
+ {
+  "name": "the door slams",
+  "from": 36.28,
+  "to": 36.8
+ },
+ {
+  "name": "the manager claps",
+  "from": 60.01,
+  "to": 60.46
+ },
+ {
+  "name": "the handbag sends him flying",
+  "from": 68.08,
+  "to": 68.5
+ }
+]
