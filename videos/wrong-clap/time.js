@@ -7,4 +7,4 @@ export const sm = (a, b, x) => { const u = clamp01((x - a) / (b - a)); return u 
 export const hash = (a, b = 0) => { const s = Math.sin(a * 127.1 + b * 311.7) * 43758.5453; return s - Math.floor(s); };
 /** Smooth keys: track([[T, value], ...])(T). */
 export const track = (keys) => (t) => { if (t <= keys[0][0]) return keys[0][1]; for (let i = 1; i < keys.length; i++) if (t < keys[i][0]) return lerp(keys[i - 1][1], keys[i][1], sm(keys[i - 1][0], keys[i][0], t)); return keys[keys.length - 1][1]; };
-export const W = (i) => WORDS[i].start, E = (i) => WORDS[i].end, END = WORDS[WORDS.length - 1].end, LEN = +(END + 0.95).toFixed(3);      // then the camera flies back to frame 0
+export const W = (i) => WORDS[i].start, E = (i) => WORDS[i].end, END = WORDS[WORDS.length - 1].end, LEN = +(END + 1.4).toFixed(3);      // then the camera flies back to frame 0

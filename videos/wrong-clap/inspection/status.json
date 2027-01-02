@@ -34,9 +34,14 @@
    "2027-01-02 02:54 UTC",
    "storyboard",
    "user allowed a 4th plan inspection"
+  ],
+  [
+   "2027-01-02 03:51 UTC",
+   "stuck",
+   "plan round 4: one serious fault, repaired but not re-inspected; need the user's OK"
   ]
  ],
- "stage": "storyboard",
- "note": "user allowed a 4th plan inspection",
- "time": "2027-01-02 02:54 UTC"
+ "stage": "stuck",
+ "note": "plan round 4: one serious fault, repaired but not re-inspected; need the user's OK",
+ "time": "2027-01-02 03:51 UTC"
 }

@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 3,
+ "round": 4,
  "passed": false,
- "time": "2027-01-01 20:21 UTC",
+ "time": "2027-01-02 03:45 UTC",
  "subject": "storyboard.md",
- "subject_sha": "33fb3bd780226d9865aeee720fe617f7cbcaf2cc9d9a87b6fa8a3486002a6f43",
- "sources": "5603d0d9b51aaec7bbe0b686f4857fb7fe44c6fb8f2b2949386864b38c0ca32a",
+ "subject_sha": "d5c9489c447e34a6aacf8f8457f2c59cf5b425010325640cdc07c1bdcc8139f4",
+ "sources": "f955518949652618d217fcc27c4339da618177e47f827d0a2ad14e395332e78f",
  "items": {
   "T1": [
    "pass",
@@ -37,11 +37,11 @@
   ],
   "B3": [
    "fail",
-   "Fixed: 53.9-55.5 man seen in the open doorway, clap and point at himself visible; 64.6-65.5 smile and gold note on screen; 70.8-71.4 'makes room' no longer blocked. Still: 11.4-12.3 no ticket hatch in view, the ticket is a speck, so 'buys another ticket' does not read."
+   "68.1-69.2 s 'sends him flying': the flight and landing are not shown. 11.4-12.4 s 'buys another ticket': no hatch and no ticket in view (11.45, 11.8, 12.0, 12.2), his right side is behind the door jamb."
   ],
   "B4": [
-   "fail",
-   "Background paragraph and scene.js moods unchanged: 15.0-15.7 townspeople smile or smirk at the handbag hit; no planned reaction to the throw, handbag, slam or memory lines."
+   "pass",
+   "15.0-15.8 s townspeople include startled O faces at the handbag; 36.4-36.7 s round eyes and open mouths at the slam. Some still smile or smirk at 15.0 and 24.6 s (small)."
   ],
   "B5": [
    "pass",
@@ -73,7 +73,7 @@
   ],
   "B11": [
    "fail",
-   "Payoff at 64.6-65.5 now right, but at 70.1-70.65, on 'step, the man', the screen shows only leaf pile, cobbles and ticket booth with nobody in it."
+   "The 70.0-70.7 s gap is fixed (man on the step, manager in the leaves, 69.6-73.0). But the repair moved the emptiness earlier: at 68.5 the manager's face fills the lens, then 68.6-69.0 on 'him flying' shows only backs of heads, then bare floor and wall with no manager."
   ],
   "EN-T1": [
    "pass",
@@ -96,55 +96,43 @@
    "No mascot or branding character anywhere in the storyboard."
   ],
   "EN-B3": [
-   "fail",
-   "Storyboard still gives a totals line, not beat by beat, and says 37 moves a minute; route_check measures 35.8."
+   "pass",
+   "Storyboard has a section comparing with Frozen fruit by stretches (0-9, 9-31, 41-47, 49-58, 60-69). Its numbers are stale: says 3.4 m/s and 36 moves, route_check now measures 3.0 and 34.9."
   ]
  },
  "faults": [
   {
    "id": "B11",
-   "at": 70.1,
-   "what": "Empty picture in the final gag: from about 70.0 to 70.7 s, while the voice says 'step, the man', no person is on screen (frames 70.1, 70.3, 70.5, 70.65); the lens swings over the leaf pile to the ticket booth. Keep the man on the step, or the manager in the leaves, in frame all the way round.",
-   "weight": "serious"
-  },
-  {
-   "at": 24.55,
-   "what": "The man still pops: 24.5 s walking in the aisle, 24.55-24.7 s gone, 24.75 s standing there again, right on 'the man bites'. scene.js ends the walk at IN (24.54), then puts him in the seat until BITE1-0.6 (24.74), then back at x -0.4.",
+   "at": 68.6,
+   "what": "The final gag is lost: 'her handbag sends him flying' has no visible flight. The manager passes through the lens as a screen-filling face at 68.5 s and from 68.6 to about 69.1 s the picture is backs of heads, bare floor and wall, then the doorway; he is never seen flying or landing. Caused by the round-3 change of the camera key in map.js (the old key at W(211)+0.35 that went with him was replaced by W(212)+0.6). Keep him whole in frame from the hit to the leaf pile.",
    "weight": "serious"
   },
   {
    "id": "B3",
    "at": 11.5,
-   "what": "'buys another ticket': no ticket hatch in view and the ticket is barely visible.",
+   "what": "'buys another ticket': neither ticket hatch nor pink ticket can be seen; he just grins in the leaves, partly behind the door jamb.",
    "weight": "small"
   },
   {
-   "id": "B4",
-   "at": 15.0,
-   "what": "Townspeople still smile or smirk through the throw, handbag and slam with no planned reaction.",
+   "at": 8.43,
+   "what": "Background people turn from face to back in one frame (8.40 to 8.43) in plain view with the camera nearly still; the answers say this now happens only inside a turn.",
    "weight": "small"
   },
   {
-   "id": "EN-B3",
-   "at": 0.0,
-   "what": "No beat-by-beat comparison with Frozen fruit; the move count (37) is stale.",
+   "at": 55.7,
+   "what": "The manager's head still covers the man below the shoulders as he points to the stage.",
    "weight": "small"
   },
   {
-   "at": 55.6,
-   "what": "On 'not her' the manager walks into the foreground and his head covers the man from the chest down, so the point to the stage is hardly seen.",
+   "at": 28.7,
+   "what": "The poster half-turned on its way to the door reads mirrored.",
    "weight": "small"
   },
   {
-   "at": 69.3,
-   "what": "The manager does not land in the leaf pile (LEAF x -0.7) but 1.45 m beside it (LAND2P x 0.75), on bare cobbles, and looks to be standing rather than sitting, unlike the storyboard.",
-   "weight": "small"
-  },
-  {
-   "at": 36.6,
-   "what": "Slam dust reads as rows of white balls on the door.",
+   "at": 73.3,
+   "what": "Just after 'tomorrow' the picture is only door frame and bare wall on the way back to frame 0.",
    "weight": "small"
   }
  ],
- "summary": "Repair check from stills and the route check: the found note, the reveal in the doorway and 'makes room' are now visible. Sent back for two things: nobody on screen at 70.0-70.7 s and the man still vanishing and reappearing at 24.55-24.75 s; no sound was judged in this round (I cannot hear)."
+ "summary": "Repair check from stills and route_check: the 70 s gap and the man blinking out at 24.55 s are fixed. Sent back for one serious fault the repair created: on 'sends him flying' (68.5-69.1 s) the manager's flight is not on screen; no sound was judged (I cannot hear)."
 }

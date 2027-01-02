@@ -29,15 +29,16 @@ const LAND = [
   [W(162), xz([0.9, 2.4, 1.8], [-0.55, 1.35, 6.6], 52)], [W(166), xz([-1.1, 2.4, 3.6], [-0.65, 1.35, 6.6], 48)], [W(171), xz([0.5, 2.4, 2.4], [-0.6, 1.35, 6.6], 48)],
   [W(176), xz([0.5, 2.7, -2.4], [-0.5, 1.0, 1.2], 52)], [W(181), xz([-0.8, 2.4, -3.4], [-0.3, 1.4, 1.2], 48)], [W(185) + 0.1, xz([0.4, 2.4, -1.9], [-0.25, 1.4, 1.2], 50)],
   [W(188) + 0.1, xz([-1.2, 2.8, 5.8], [-0.2, 1.1, -2.0], 60)], [W(192), xz([1.2, 2.8, 3.6], [-0.2, 1.1, -2.2], 60)], [W(197), xz([0.8, 2.4, -3.2], [0.35, 1.35, -6.5], 48)],
-  [W(202) + 0.25, xz([0.15, 2.4, 5.0], [-0.65, 1.28, -3.0], 54)], [W(207), xz([0.2, 2.4, 4.0], [-0.65, 1.35, 0.4], 56)], [W(212) + 0.6, xz([-0.1, 2.2, 4.4], [0.3, 0.9, 8.2], 58)], [W(218) + 0.2, xz([0.6, 2.1, 3.4], [-0.05, 1.0, 7.3], 54)], [W(221) + 0.3, xz([-0.6, 2.0, 3.9], [-0.05, 1.0, 7.3], 50)], [W(225), xz([0.4, 2.0, 3.5], [-0.05, 1.0, 7.3], 50)], [END - 0.05, xz([-0.15, 2.05, 3.8], [-0.05, 1.0, 7.3], 50)],
+  [W(202) + 0.25, xz([0.15, 2.4, 5.0], [-0.65, 1.12, -3.0], 54)], [W(209), { ...xz([0.15, 2.4, -2.1], [-0.5, 0.9, 3.0], 60), still: true }], [W(212) + 0.5, xz([0.2, 2.35, 0.9], [0.35, 0.9, 8.0], 58)],
+  [W(218) + 0.2, xz([0.6, 2.1, 3.4], [-0.05, 1.0, 7.3], 54)], [W(221) + 0.3, xz([-0.6, 2.0, 3.9], [-0.05, 1.0, 7.3], 50)], [W(225), xz([0.4, 2.0, 3.5], [-0.05, 1.0, 7.3], 50)], [END + 0.3, xz([-0.15, 2.05, 3.8], [-0.05, 1.0, 7.3], 50)], [END + 0.98, { ...xz([0.9, 2.4, 5.6], [-1.9, 0.9, 1.4], 60), still: true }],
 ];
 const SPREAD = [2.0, 1.8, 1.0];
-for (const [i, [t, c]] of LAND.entries()) { if (c.pos[2] > 6.6 || (t > W(202) && t < W(208)) || t > W(212)) continue; const [kx, ka, kb] = SPREAD, k = i % 2 ? ka : kb; c.pos = [Math.max(-2.4, Math.min(2.4, c.pos[0] * kx)), c.pos[1], Math.max(-8.2, Math.min(6.1, c.look[2] + (c.pos[2] - c.look[2]) * k))]; }
+for (const [i, [t, c]] of LAND.entries()) { if (c.pos[2] > 6.6 || t > W(202)) continue; const [kx, ka, kb] = SPREAD, k = i % 2 ? ka : kb; c.pos = [Math.max(-2.4, Math.min(2.4, c.pos[0] * kx)), c.pos[1], Math.max(-8.2, Math.min(6.1, c.look[2] + (c.pos[2] - c.look[2]) * k))]; }
 const MOVE = 1.15, lp = (a, b, u) => a.map((v, i) => v + (b[i] - v) * u), Kc = (T, c) => ({ T, pos: c.pos, look: c.look, fov: c.fov });
 export const ROUTE = (() => {
   const L = [[0, F0], ...LAND, [LEN, F0]], out = [Kc(0, F0)];
   for (let i = 1; i < L.length; i++) { const [t0, a] = L[i - 1], [t1, b] = L[i], mv = Math.min(MOVE, (t1 - t0) * 0.7), leave = t1 - mv;
-    if (leave - t0 > 0.12) out.push(Kc(leave, { pos: lp(a.pos, b.pos, 0.292), look: lp(a.look, b.look, 0.248), fov: a.fov }));
+    if (leave - t0 > 0.12) out.push(Kc(leave, { pos: lp(a.pos, b.pos, b.still ? 0.02 : 0.292), look: lp(a.look, b.look, b.still ? 0.01 : 0.248), fov: a.fov }));
     // a long swing goes round its subject, not through it
     const m = lp(a.pos, b.pos, 0.5), lk = lp(a.look, b.look, 0.5), d = Math.hypot(m[0] - lk[0], m[2] - lk[2]), ch = Math.hypot(b.pos[0] - a.pos[0], b.pos[2] - a.pos[2]);
     if (false && i < L.length - 1) { const r = 2.5 / Math.max(0.3, d); out.push(Kc(t1 - mv / 2, { pos: [Math.max(-5.3, Math.min(5.3, lk[0] + (m[0] - lk[0]) * r)), m[1], m[2] > 6 !== lk[2] > 6 ? m[2] : lk[2] + (m[2] - lk[2]) * r], look: lk, fov: (a.fov + b.fov) / 2 })); }

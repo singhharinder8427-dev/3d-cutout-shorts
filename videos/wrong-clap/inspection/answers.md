@@ -22,3 +22,7 @@ Picture: `plan3_fixes.jpg`.
 ## Before inspection 4 (allowed by the user, 2 Jan 2027)
 A full trace of the built scene was run. Repaired: background people swapped back/front in view at 8.4 s (now only inside a turn); the poster sat on the door before it was hung; poster, hammer, mittens and ticket now unroll or come out instead of appearing in one frame; the pianist held to 46.7 for the missing note.
 Still open for the picture gate (not plan): the beat checks (small heads, heads over heads, throw flights read as floating).
+
+## Round 4 (plan): 1 serious, repaired afterwards; NOT re-inspected
+- Flight off screen (68.5-69.1): the lens turns to the doors before the swing and stays behind him; whole flight and landing in frame (route check now tests it point by point).
+- Small: ticket held toward the middle and larger; townspeople turn back in a ripple; poster faces the room; loop holds on the two men to about 73.3 and passes the rows; numbers in the storyboard updated. Left: the manager stands a little further aside at 55.7 (not checked in pictures).

@@ -9,7 +9,7 @@ here = os.path.dirname(os.path.abspath(__file__)); root = os.path.abspath(os.pat
 mode = sys.argv[1] if len(sys.argv) > 1 else 'draft'; only = [float(x) for x in sys.argv[sys.argv.index('--only') + 1].split(',')] if '--only' in sys.argv else None
 step = float(os.environ.get('STEP', 6)); workers = os.environ.get('WK', '4')
 env = dict(os.environ, CHROME=os.environ.get('CHROME', '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell'))
-w = json.load(open(os.path.join(here, 'words.json'))); w = w['words'] if isinstance(w, dict) else w; dur = round(w[-1]["end"] + 0.95, 3)
+w = json.load(open(os.path.join(here, 'words.json'))); w = w['words'] if isinstance(w, dict) else w; dur = round(w[-1]["end"] + 1.4, 3)
 opt = ['--width', '720', '--blur', 'off', '--crf', '20'] if mode == 'draft' else ['--blur', 'off', '--crf', '14']
 out = os.path.join(here, 'out'); parts = os.path.join(out, 'parts_' + mode); os.makedirs(parts, exist_ok=True)
 count = lambda f: int((subprocess.run(['ffprobe', '-v', 'error', '-count_packets', '-select_streams', 'v', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', f], capture_output=True, text=True).stdout.strip().strip(',') or 0)) if os.path.exists(f) else 0
