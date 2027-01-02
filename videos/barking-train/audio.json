@@ -246,7 +246,7 @@
   {
    "file": "out/sfx/snort.wav",
    "t": 0,
-   "gain_db": -7.0,
+   "gain_db": -9.8,
    "fade_in": 0.004,
    "fade_out": 0.02,
    "duck": 0.45
@@ -254,18 +254,18 @@
   {
    "file": "out/sfx/bark_train.wav",
    "t": 0,
-   "gain_db": -6.5,
+   "gain_db": -13.0,
    "fade_in": 0.004,
    "fade_out": 0.02,
-   "duck": 0.45
+   "duck": 0.3
   },
   {
    "file": "out/sfx/dog.wav",
    "t": 0,
-   "gain_db": -7.5,
+   "gain_db": -10.3,
    "fade_in": 0.004,
    "fade_out": 0.02,
-   "duck": 0.35
+   "duck": 0.3
   },
   {
    "file": "out/sfx/brakes.wav",

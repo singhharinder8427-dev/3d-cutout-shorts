@@ -7,7 +7,7 @@ W = lambda i, d=0.0: round(w[i]['start'] + d, 3); E = lambda i, d=0.0: round(w[i
 def c(t, kind, gain, duck=0.72, **k): S.append({'t': round(max(0, t), 3), 'kind': kind, **k, 'gain_db': gain, **({'duck': duck} if duck else {})})
 def f(name, gain, duck): S.append({'file': f'out/sfx/{name}.wav', 't': 0, 'gain_db': gain, 'fade_in': 0.004, 'fade_out': 0.02, **({'duck': duck} if duck else {})})
 # the long files: heroes first
-f('snort', -7.0, 0.45); f('bark_train', -6.5, 0.45); f('dog', -7.5, 0.35); f('brakes', -13.5, 0.5); f('roll', -17.5, 0.6); f('bell', -19.0, 0.6); f('hooves', -13.0, 0.55); f('voices', -14.5, 0.6); f('doe', -13.5, 0.5); f('night', -29.0, 0.4)
+f('snort', -9.8, 0.45); f('bark_train', -13.0, 0.3); f('dog', -10.3, 0.3); f('brakes', -13.5, 0.5); f('roll', -17.5, 0.6); f('bell', -19.0, 0.6); f('hooves', -13.0, 0.55); f('voices', -14.5, 0.6); f('doe', -13.5, 0.5); f('night', -29.0, 0.4)
 # ---- air
 c(0, 'birds', -30, 0.4, dur=30); c(62.6, 'birds', -29, 0.4, dur=LEN - 62.8)
 # ---- 1: stick on the board, leaves, passengers, deer
