@@ -1,0 +1,145 @@
+{
+ "gate": "final",
+ "round": 3,
+ "passed": true,
+ "time": "2027-01-02 17:30 UTC",
+ "subject": "out/wrong-clap.mp4",
+ "subject_sha": "fdc944043951dd6702e7e6578a6cab312cfdc908ec5ea3cd14fe45d8f8a5cb56",
+ "sources": "36336b5873497defe2270314be3f44e36369f0ac24941f48ac33d816f0f2e7d6",
+ "items": {
+  "F1": [
+   "pass",
+   "film_check report for this file: no FAIL. LOOKs opened: P5 moments are pans, thought clouds, handbag stars, the walk in at 73.1-73.9; P8 soft 73.5-73.77 is a plain corner wall, not blur."
+  ],
+  "F2": [
+   "fail",
+   "No tremble or colour jump seen; close faces clean at 2.2, 44.5, 72.3. But 32.4-34.2 s the man's card head is sliced by the door jamb (a sliver of hair pokes past the post at 33.0), and at 73.77-73.85 his card is seen edge-on."
+  ],
+  "F3": [
+   "pass",
+   "Checked 2.0 'claps,', 12.0 'ticket.', 33.3 'not tonight!', 65.0 'he hates', 72.3 'a ticket': the words match script and timing (recognised times within 0.02 s of words.js)."
+  ],
+  "F4": [
+   "pass",
+   "By numbers only: claps at 2.1, 4.3, 25.8, 60.1, slam 36.3, handbag 68.1 are all at least -10 dB under the voice as a phone plays them; no approaching vehicle in this story."
+  ],
+  "F5": [
+   "pass",
+   "faster-whisper small.en on film and bare take: same differences in both ('prides' for 'pries', an extra 'way' at 26.5, 'three hundred' written differently); nothing lost in the mix."
+  ],
+  "F6": [
+   "fail",
+   "Claps 2.03, slam 36.3, handbag 15.6 and 68.1 sit on their pictures, but a handclap at -9 dB plays at 73.29 s (audio.json) where nobody claps: the man's hands are at his sides."
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264, 9.3 Mbit/s video, 88 MB, 74.34 s."
+  ],
+  "F8": [
+   "pass",
+   "publish.md: title, description, pinned comment, voice/animation/music credits, thumbnail second; fiction stated, sources.md says original."
+  ],
+  "F9": [
+   "pass",
+   "approved.md: pauses shortened, cut line, new E10 people (seen throughout); no user line about this video broken."
+  ],
+  "EN-F1": [
+   "fail",
+   "Voice over bed 13.4 dB, score music present. But 190 effects (56 footsteps, 20 handclaps) against 70-90, and claps at 60.1 (-3.8) and 25.8/2.1 sit hotter than or near the 5 dB line."
+  ],
+  "EN-F2": [
+   "pass",
+   "Description says people, town and hall are invented, 'Voice: AI generated', 6 hashtags, one question."
+  ],
+  "EN-F3": [
+   "fail",
+   "cool.py passes: film +2.2, thumbnail -1.3, and it is the film at about 26.1 s. As a stamp the clapping hands are hidden behind a foreground woman's head and a flying mitten, her face is the biggest thing, and the sign reads 'APPING'."
+  ],
+  "P2": [
+   "pass",
+   "film_check P6 0.86 px, P7 none; motion sheets show smooth continuous moves, no bob."
+  ],
+  "P3": [
+   "pass",
+   "Subjects sharp at 2.1, 25.8, 44.5, 68.2, 72.3; no smear."
+  ],
+  "P4": [
+   "pass",
+   "Joins sheets and P5 frames: nothing appears in one frame except intended stars at 15.63; 73.8 is a card turning as the lens moves."
+  ],
+  "P9": [
+   "pass",
+   "Arms joined, black round hands at 2.07 clap, 20.7 mittens, 29.2 hammer, 72.3 ticket. The pianist's hands stay at chest height in the same pose playing and stopped (listed under also)."
+  ],
+  "P10": [
+   "pass",
+   "Poster (26-29), hammer (29), mittens (21), handbag by its handle (68.2-68.4), tickets (11.7, 72) each have a hand on them; mittens leave by his teeth."
+  ],
+  "P13": [
+   "fail",
+   "32.4-34.2 s, the begging line: the man's face is cut on the right by the door jamb and partly covered by the manager's head. Other faces read: cheeky 2.1, glaring 6.7, frightened 46.3, struck 48.3, laughing 72.3."
+  ],
+  "P16": [
+   "pass",
+   "73.3-73.55 the lens passes close by the man at the door but does not go through him or the frame; 67.3 the woman is near but she is the subject."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P13",
+   "at": 33.7,
+   "what": "The begging man's face is sliced by the door jamb from about 32.4 to 34.2 s, with the manager's head over his other side.",
+   "weight": "small"
+  },
+  {
+   "id": "F2",
+   "at": 73.8,
+   "what": "At the loop the man's card shows edge-on as a thin blade in the lower left (73.77-73.85), after half a second of empty corner wall (73.55-73.75).",
+   "weight": "small"
+  },
+  {
+   "id": "F6",
+   "at": 73.29,
+   "what": "A loud handclap sounds with no clap in the picture.",
+   "weight": "small"
+  },
+  {
+   "id": "EN-F1",
+   "at": 0,
+   "what": "190 effects where the rule says 70-90.",
+   "weight": "small"
+  },
+  {
+   "id": "EN-F3",
+   "at": 26.1,
+   "what": "Thumbnail: the odd act does not read; the hands are behind a foreground head and a mitten, the sign is cut to 'APPING'.",
+   "weight": "small"
+  },
+  {
+   "at": 25.9,
+   "what": "'claps anyway' is the punchline but his hands are hidden behind the woman's hair bun in the foreground (25.75-26.3).",
+   "weight": "small"
+  },
+  {
+   "at": 73.15,
+   "what": "During 'tomorrow' the man's legs lift and cross while he still looks seated on the step, as he starts walking for the loop (73.07-73.35).",
+   "weight": "small"
+  },
+  {
+   "at": 44.4,
+   "what": "'her hands stop above the keys': her hands barely move while she plays and do not visibly change when she stops; at 64.1 she 'finds the note' without a finger going to a key.",
+   "weight": "small"
+  },
+  {
+   "at": 35.3,
+   "what": "'pries off his fingers' is not shown: the manager's hand goes to the man's body and back to his hip; the fingers are never touched.",
+   "weight": "small"
+  },
+  {
+   "at": 71.0,
+   "what": "'the man makes room' shows no shift over; he just sits while the lens pans.",
+   "weight": "small"
+  }
+ ],
+ "summary": "No fault found that I judge would stop the film: the story reads, the camera is smooth by the numbers, captions match, and speech recognition finds the same words in the mix as in the bare take (I cannot hear). The small faults are the door jamb over the begging face, an unmatched clap and weak half second at the loop, an effects count far above the rule, and a thumbnail whose clap is hidden."
+}
