@@ -18,15 +18,14 @@ Opened and read 2 Jan 2027, unless marked.
 | 1 | Speakers on a train in Japan play dog barking to keep deer off the line; a regular line tried it in 2021 | A, B, C, D, I |
 | 5 | The snort is the deer's alarm call to other deer | A ("an alarm call emitted in case of danger"), C, D, F |
 | 6 | Deer come onto the lines; iron from the rails is one explanation | on the lines: A, D; iron: F, G, H. G and H both report one company's finding, so the script says "maybe" |
-| 7 | Fences, flashing lights, lion dung tried; no final answer | fences: A, B, F; lights: F (A and B: lights that warn the driver); lion dung: F, G, H |
-| 9, 10 | Snort alone: deer became alert but went onto the track anyway | A, section 4.1 (speaker beside a gap in the fence, 2 deer visits, both went on); B ("do not necessarily cause the deer to move"). Two visits by a fence, not a herd before a train: our scene stages it |
-| 14 | 3 seconds of deer alarm call, then 20 seconds of dog barking | A, B (3 calls, 20 s), C, D, E |
-| 16, 17 | Snort makes them look up, barking makes them leave; played at deer near the track, they ran at once | A, B, C, F |
-| 19 | Sightings per 100 km of train down about 45 percent | A (13.6 to 7.5), B, C, D, E |
+| 8, 9 | Snort alone: deer became alert but went onto the track anyway | A, section 4.1 (speaker beside a gap in the fence, 2 deer visits, both went on); B ("do not necessarily cause the deer to move"). Two visits by a fence, not a herd before a train: our scene stages it |
+| 13 | 3 seconds of deer alarm call, then 20 seconds of dog barking | A, B (3 calls, 20 s), C, D, E |
+| 15, 16 | Snort makes them look up, barking makes them leave; played at deer near the track, they ran at once | A, B, C, F |
+| 18 | Sightings per 100 km of train down about 45 percent | A (13.6 to 7.5), B, C, D, E |
 
 ## Kept careful
 - **45 percent is SIGHTINGS from the train in early winter tests, not collisions.** The script says "spotted". The 2021 paper measures something else: deer ran away 30 percent more often (J).
-- **Fences do help** (A says so); the trouble is gaps and level crossings. The line says only that the deer kept coming.
+- **Cut from the take for length:** "Railways tried fences, flashing lights, even lion poop, but the deer kept coming." True (fences: A, B, F; lights: F; lion dung: F, G, H) and may be used in the description. Fences do help (A); the trouble is gaps and level crossings.
 - **Cut for length:** 613 cases in 2016 of trains stopped or delayed 30 minutes or more by animals (D; K, extract). May be used in the description.
 - **Season:** the tests ran in January and February in snow. The film's autumn is staging.
 - **No deer is hit** in the film.
