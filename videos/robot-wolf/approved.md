@@ -5,3 +5,5 @@
 - Lines 14, 15 and 18 are mostly talk: each needs a prop and an action. Bears appear only as news.
 - Keep clear of the Elephant fence film: no corn, no shaking ground, no fence salesman.
 - If the take runs over 76 s, cut line 10 first, then line 15.
+- Line 14-15: the picture shows the sounds changing (they play at random), so the jump scare comparison lands.
+- 2 Jan 2027: script gate passed in round 4 (255 words, about 73 s). Small points left: length, and "by May" in line 18 is a little hard to catch by ear.

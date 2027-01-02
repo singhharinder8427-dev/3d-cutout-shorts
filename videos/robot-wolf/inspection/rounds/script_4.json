@@ -1,0 +1,83 @@
+{
+ "gate": "script",
+ "round": 4,
+ "passed": true,
+ "time": "2027-01-02 04:16 UTC",
+ "subject": "script.txt",
+ "subject_sha": "8bddb940aa3310a88fb2e1f5aac2c84d75a7128e06ddae54c6e4541fc7c7478c",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Opened A (Kurashigoto), B (DIME) and C (Yomiuri): 2016, pipe frame with fake fur, red LED eyes, head turning, about 50 sounds with gunshots and voices, 'just a wolf scarecrow', farmers who doubted and then kept or bought it, over three times normal orders. Search results of the AFP reports confirm about 50 orders by mid-May, more than a usual full year. Wolves 1905 confirmed. D and E returned 403 to me, so not read."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 12 pass, 1 warning (length), 0 fail"
+  ],
+  "S3": [
+   "pass",
+   "Every line has a picture: fur pulled on, ladder, leash, rolling melons, hat eaten, red eyes, fence leap. Weakest is line 14 (list of sounds) but gunshot and voice can be acted by the wolf"
+  ],
+  "S4": [
+   "pass",
+   "Read line by line: inventor, workers and the farmer next door are introduced before they act; line 9 explains the rolling melons. One small gap: nothing says the neighbour is out at night before he jumps in line 13"
+  ],
+  "S5": [
+   "pass",
+   "Searched all videos/*/script.txt: scarecrow, leash, wolf and jump scare occur only here. The neighbour's mocking gift returning in the last line is the house form, with a new object"
+  ],
+  "S6": [
+   "pass",
+   "Inventor and neighbour are unnamed roles, the maker's name is not used, no death is shown or told"
+  ],
+  "S7": [
+   "pass",
+   "Last line (neighbour has a wolf, scarecrow holds the leash) pays off line 7 and leads back to the wolf of line 1; no subscribe"
+  ],
+  "EN-S1": [
+   "pass",
+   "sources.md names the melon field, neighbour, leash, ladder and one-night test as invented staging for the description; no claim that it stops bears"
+  ],
+  "EN-S2": [
+   "fail",
+   "255 words, about 73 s by the script check; the range is 225-240. Still under the 76 s accepted before"
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: odd act (robot wolf with red eyes), then 'not for a horror movie, but to guard a field of melons'"
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery line 3, calm combing line 4, You see stakes line 5, leash gag 7 and 19, both fields tested 8-13, You see fact with 2016 line 16, It's like line 15, gag last"
+  ],
+  "EN-S5": [
+   "pass",
+   "'Why Japan Built a Robot Wolf': Why form, 6 plain words, answer not given"
+  ]
+ },
+ "faults": [
+  {
+   "id": "EN-S2",
+   "at": "whole script",
+   "what": "255 words, 15 over the range; about 73 s, inside what was accepted before. Trim if the take runs past 76 s",
+   "weight": "small"
+  },
+  {
+   "at": "line 18",
+   "what": "'orders beat a whole normal year by May' is hard to catch by ear at first hearing; plainer: 'by May it had more orders than in a whole normal year'",
+   "weight": "small"
+  },
+  {
+   "at": "line 13",
+   "what": "The neighbour is suddenly outdoors at night; the storyboard should show him out there before the howl",
+   "weight": "small"
+  },
+  {
+   "at": "lines 14-15",
+   "what": "The script never says why there are fifty sounds (random, so animals do not get used to them), so the jump scare picture hangs a little loose; the picture must show the sounds changing",
+   "weight": "small"
+  }
+ ],
+ "summary": "The facts I could open hold, the story is clear and the leash gag closes well; only small points remain, chiefly 255 words. Two cited pages (D, E) refused me, and their order claim was checked only through search results of the same AFP report."
+}
