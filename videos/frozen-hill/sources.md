@@ -36,3 +36,4 @@ Caveats
 - After the plant was removed the gap was also filled on purpose (S2); "bumps into concrete" is the short version.
 - **The freeze took weeks, not a night:** two machines ran at full capacity for six weeks from 24 August (S2). Lines 8 to 12 squeeze this together; show time passing on line 11, and say it in the description.
 - Concrete work normally shut down in the coldest weeks (S2): no nonstop pouring in deep snow on line 16.
+- After the take, line 9 was cut: from there on the line numbers in this table are one higher than in `script.txt`.
