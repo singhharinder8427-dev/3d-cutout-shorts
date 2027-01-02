@@ -14,7 +14,7 @@ const snap = track([[EV.snap - 0.03, 0], [EV.snap + 0.35, 0.34], [EV.snap + 0.95
 const near = track([[W(218) - 0.1, 0], [EV.slide2, 0.18], [EV.bump, 1]]);
 export const snapAt = snap;
 export const frontAt = (x, T) => { const n = 0.34 * Math.sin(x * 1.7 + 0.6) + 0.2 * Math.sin(x * 3.9 + 2), fz = arcZ(x) + 0.66;
-  if (T > EV.snap - 0.03) { const s = T < 41 ? snap(T) * Math.exp(-(((x - 0.3) / 5.2) ** 4)) : 1, a = lerp(WALL.z - 0.1, fz + 0.5 * n * (1 - sm(43, 46, T)) * 0.5, s); return T > W(217) && x < 4.9 ? lerp(a, 1.66 - (1 - near(T)) * 0.0 + n * 0.25 * (1 - near(T)), near(T) * sm(4.9, 3.9, x)) : a; }
+  if (T > EV.snap - 0.03) { const s = T < 41 ? snap(T) * Math.exp(-(((x - 0.3) / 5.2) ** 4)) : 1, a = lerp(WALL.z - 0.1, fz + 0.5 * n * (1 - sm(43, 46, T)) * 0.5, s); if (T < W(217)) return a; return x < 4.9 ? lerp(a, 1.66 + n * 0.25 * (1 - near(T)), near(T) * sm(4.9, 3.9, x)) : lerp(a, REST, near(T) * sm(4.9, 6.9, x)); } // the east end stays up the hill: the ground behind the valve is as it was at the start, so the film joins itself
   if (T > AT.things) { const wall = WALL.z - 0.1; return x > WALL.x0 - 0.1 ? wall : lerp(wall, Math.max(wall, west(T) + n), sm(WALL.x0 - 0.1, WALL.x0 - 1.1, x)); }
   const a = lerp(REST, mid(T) + n * 0.8, bell(x, -2.6, 3.0)), rim = T > 14 ? Math.exp(-(((x + 3.9) / 1.7) ** 4)) : 0, b0 = lerp(REST, west(T) + n * 0.5, bell(x, -15.5, -2.6)), b = lerp(b0, 1.68 + 0.06 * Math.sin(x * 3.1), rim); return Math.max(a, b); };
 const thick = track([[EV.slide, 1.0], [14, 1.05], [14.1, 1.0], [AT.things, 1.1], [AT.things + 0.01, 2.35], [EV.snap, 2.45], [EV.snap + 0.8, 1.55], [41, 1.5], [W(138), 1.5], [W(143), 1.62], [W(217), 1.55], [EV.bump, 2.3], [70, 2.5]]);
