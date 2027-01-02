@@ -60,7 +60,7 @@ Taken from Frozen fruit: action from frame 0, a move on nearly every line, ridin
 | 14 to 17 | night, blue | headlight beam on the deer; lit train windows (17, strongest), glow of the little grill |
 | 18 | fresh morning after the night, thin mist in the forest | brown wooden deer and board; her mustard scarf; yellow maple |
 **Dawn and dusk always glide** during a travel (at least 0.9 s).
-**Thumbnail:** 3.10 s, no caption (measured in `route_check.mjs`: both rims of the horn, her whole head and **both edges of the blackboard, 0.9 m wide,** are inside the picture from 0 to 3.85 s; at 3.1 s the horn is at x 0.25, she at 0.55, the board from 0.66 to 0.96): the train's surprised "face" barking at the blackboard WOOF, her between them with flying braids and a laugh. One big subject, cream and green train against green forest, red maple in a corner.
+**Thumbnail:** 3.10 s, no caption (measured in `route_check.mjs`: both rims of the horn, her whole head and **both edges of the blackboard, 0.9 m wide,** are inside the picture from 0 to 3.85 s; at 3.1 s the horn is at x 0.19, she at 0.53, the board from 0.64 to 0.94): the train's surprised "face" barking at the blackboard WOOF, her between them with flying braids and a laugh. One big subject, cream and green train against green forest, red maple in a corner.
 
 ## Cast (the locked new people, `kit/english`; all new)
 | Who | Hair | Look, items on the shirt | Temper |
