@@ -1,0 +1,283 @@
+{
+ "gate": "picture",
+ "round": 1,
+ "passed": false,
+ "time": "2027-01-02 07:24 UTC",
+ "subject": "scene.js",
+ "subject_sha": "36b3e46399e45764630265c078bf8c4836f8ec4b19470acae4d277703662541f",
+ "sources": "f6753c46a2ec216687819e4211170141ef05d0f193df881473f24d56f13ea036",
+ "items": {
+  "P1": [
+   "pass",
+   "onego report 07:00: all 20 beats pass the numbers. Camera rows recomputed from out/camera_path.json (06:32) with calm.json all pass (my own qa.mjs camera rerun timed out at 300 s). Picture faults listed below pass the numbers."
+  ],
+  "P2": [
+   "pass",
+   "height changes 2.6/10 s, tilt 5.5, tremble 0.52 deg, jolt 58, fastest turn 237 deg/s at 73.7 s; no shake seen in the sheets."
+  ],
+  "P3": [
+   "pass",
+   "No focus hunting or smear on any sheet; full frames 43.2 and 72.4 are sharp."
+  ],
+  "P4": [
+   "fail",
+   "40.20 to 40.23 s the whole audience turns from faces to backs in one frame (also 8.80, 47.50); the man is not in the aisle at 74.30 s and is there at 0.00."
+  ],
+  "P5": [
+   "pass",
+   "Lamp pools and floor shadows steady on the join sheets 4.9 to 69.4 s; report: light none."
+  ],
+  "P6": [
+   "fail",
+   "68.2 to 69.2 s the manager floats upright in a walking pose across the man's head; 9.6 to 10.5 s the thrown man drifts upright."
+  ],
+  "P7": [
+   "fail",
+   "19.4 to 20.1 s manager and man walk to the doors facing the lens; 30.2 s the man goes to the door facing us; 56.4 to 57.1 s he steps back out facing us."
+  ],
+  "P8": [
+   "na",
+   "No animals in the film."
+  ],
+  "P9": [
+   "pass",
+   "Hands are black line arms with round hands, joined, on the man, manager, woman and pianist (12 s, 22 s, 43.2 s full frame)."
+  ],
+  "P10": [
+   "fail",
+   "21.5 to 21.7 s a mitten hangs at the manager's hip away from his hand; 28.55 s the poster hangs beside him unheld; 36.1 to 36.3 s the right door shuts with no hand on it."
+  ],
+  "P11": [
+   "fail",
+   "69.6 to 73 s the man is said to sit on the step but stands; the pianist stands behind the keyboard, no stool (43.2 s)."
+  ],
+  "P12": [
+   "fail",
+   "68.45 to 68.65 s the woman is seen edge-on: a sliced flat face and no body depth at the right of the aisle."
+  ],
+  "P13": [
+   "fail",
+   "41.2 to 44.5 s music notes lie across the pianist's eyes and mouth; 5.8 s the word 'heads' is across the man's face; 9.0 to 9.5 s the throw faces are behind other heads."
+  ],
+  "P14": [
+   "pass",
+   "Shadows start at the feet and fall one way in the aisle (0.5, 22, 58 s); soft, not black."
+  ],
+  "P15": [
+   "fail",
+   "29.0 to 29.6 s the hammer never meets the poster or a tack, so 'nails' has no contact; the slam at 36.3 to 36.55 s leaves only a few specks."
+  ],
+  "P16": [
+   "pass",
+   "No lens through a wall or person in the sheets or in 73.4 to 74.0 s stills; very large foreground heads noted under 'also'."
+  ],
+  "P17": [
+   "fail",
+   "The 'PIANO TONIGHT' wall poster is cut by a pillar ('ANO / IGHT', 8.8, 39.9, 61.25 s); 28.7 to 30 s the manager's head cuts 'CLAPPING'; thought cloud drawings run off the left and top edges (17.25, 19.3, 48.15, 50.2 s)."
+  ],
+  "P18": [
+   "fail",
+   "57 to 61 s the red mittens on the empty chair read as two fire extinguishers or bottles, the thing the manager is meant to look at."
+  ],
+  "P19": [
+   "pass",
+   "Fastest turn 237 deg/s (73.7 s), under 400; no push shorter than 0.3 s seen."
+  ],
+  "P20": [
+   "pass",
+   "Gold note appears only at 64.1 s with 'finds'; memory cloud starts on 'remembers'; nothing gives the reason away early."
+  ],
+  "P21": [
+   "fail",
+   "48.2 to 50.2 s a blank white cloud fills the upper third; 73.6 to 74.0 s bare wall and floor fill the frame."
+  ],
+  "P22": [
+   "fail",
+   "Walls are flat grey-beige panels, buildings outside flat boxes with square windows, no sky in any frame, no galleries or plants."
+  ],
+  "P23": [
+   "pass",
+   "Shriek 13 s, 'never again' 27.6 s and 'not tonight' 33.6 s open on the speaker only; checked on stills, not frame by frame against the audio."
+  ],
+  "P24": [
+   "fail",
+   "Missing or changed and not listed: man sitting on the step and shifting over, cracked piano in the theory cloud, galleries, manager's finger to nose, hands gripping the door frame, fingers pried off."
+  ],
+  "P25": [
+   "fail",
+   "Loop: 74.30 s has an empty aisle and 0.00 has the man standing mid-aisle, so he pops in."
+  ],
+  "P26": [
+   "pass",
+   "No emblems or logos; only a '$' coin bag and the drawn NO CLAPPING face."
+  ],
+  "EN-P1": [
+   "pass",
+   "lock.mjs says LOCKED; paper-white skin, brush line, boots, differing hair, three or more shirt items on the leads."
+  ],
+  "EN-P2": [
+   "pass",
+   "No red glowing eyes on any face."
+  ],
+  "EN-P4": [
+   "pass",
+   "pace.py: 3.1 m/s, 30.6 deg/s, 30.7 moves a minute, 3.3 % still; no slow stretch over 1.5 s."
+  ],
+  "EN-P5": [
+   "fail",
+   "cool.py on out/stills: balance +15.0 (limit 6), TOO ORANGE, blue 1 %. By eye 2, 12, 43, 58, 72 s: autumn, materials keep their colours, but the promised blue dusk sky is never seen."
+  ],
+  "EN-P3": [
+   "pass",
+   "All calm/english.json numbers are inside limits (jolt 58/420, tremble 0.52/1.0, stops 4.8/5.5, turn 237/375)."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P25",
+   "at": 74.3,
+   "what": "Loop seam: the man is absent from the aisle on the last frames and present in frame 0. He pops into being in the first second of the replay.",
+   "weight": "serious"
+  },
+  {
+   "id": "P4",
+   "at": 40.23,
+   "what": "Dozens of townspeople swap from front drawing to back drawing in one frame (also 8.80 and 47.50 s). The maker calls it the swing of the lens, but on screen the whole hall flips at once.",
+   "weight": "serious"
+  },
+  {
+   "id": "P7",
+   "at": 19.75,
+   "what": "Manager and man walk backwards to the doors (19.4-20.1 s); the man again at 30.2 s and stepping out of the doorway 56.4-57.1 s. The user's named flaw.",
+   "weight": "serious"
+  },
+  {
+   "id": "P6",
+   "at": 68.8,
+   "what": "The flying manager is drawn on top of the man's head, upright with legs walking, and seems to pass through him (68.75-68.9 s); no tumble, no landing in the leaves that reads.",
+   "weight": "serious"
+  },
+  {
+   "id": "P24",
+   "at": 32.0,
+   "what": "'Grips the door frame' and 'pries off his fingers' do not happen: the man's hands are spread in mid-air away from the frame from 31 to 36 s and the manager never touches them. Lines 9 and 10 have no picture.",
+   "weight": "serious"
+  },
+  {
+   "id": "P15",
+   "at": 29.1,
+   "what": "'Nails the picture to the door': the hammer is beside the manager's own head, never on the poster; no blow, no tack going in.",
+   "weight": "serious"
+  },
+  {
+   "id": "P13",
+   "at": 9.3,
+   "what": "The throw cannot be read (9.0-9.6 s): manager and man are buried behind big foreground heads, no hand takes the man or shoves him, then he simply floats towards shut doors.",
+   "weight": "serious"
+  },
+  {
+   "id": "P11",
+   "at": 70.5,
+   "what": "Last line: the man does not sit and does not make room; both just stand on the step, and at 72.4 s the boots are gone, legs ending in the stone.",
+   "weight": "serious"
+  },
+  {
+   "id": "P17",
+   "at": 48.5,
+   "what": "Both thought clouds are broken: mostly blank white with grey door-like shapes showing through, drawings cut off at the left and top (17.25, 19.3, 48.15-50.5 s). The key reveal is three tiny stick icons that a phone viewer cannot read.",
+   "weight": "serious"
+  },
+  {
+   "id": "P11",
+   "at": 43.2,
+   "what": "The pianist stands behind a small separate keyboard on legs, with the grand piano unplayed beside her; her hands stay out to the sides, so 'her hands stop above the keys' is not visible.",
+   "weight": "serious"
+  },
+  {
+   "id": "P10",
+   "at": 36.3,
+   "what": "The door slams by itself: the manager's hand is out to the other side, not on the door.",
+   "weight": "serious"
+  },
+  {
+   "id": "P12",
+   "at": 68.5,
+   "what": "The woman turns edge-on into flat slices with a cut face after the swing; the handbag drops away at the bottom of the frame.",
+   "weight": "serious"
+  },
+  {
+   "id": "P18",
+   "at": 58.5,
+   "what": "The mittens on the empty chair look like red fire extinguishers; 'stares at the empty seat' does not land.",
+   "weight": "serious"
+  },
+  {
+   "id": "P10",
+   "at": 21.6,
+   "what": "A mitten floats at the manager's hip with no hand on it; the 'button' is never seen.",
+   "weight": "small"
+  },
+  {
+   "id": "P10",
+   "at": 28.55,
+   "what": "The poster is held by no hand before it goes on the door.",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 44.3,
+   "what": "Music notes cover the pianist's face on her surprise.",
+   "weight": "small"
+  },
+  {
+   "id": "P17",
+   "at": 39.9,
+   "what": "'PIANO TONIGHT' poster cut by a pillar; 'CLAPPING' half hidden behind the manager.",
+   "weight": "small"
+  },
+  {
+   "id": "P21",
+   "at": 73.9,
+   "what": "Bare wall and floor fill the frame during the loop swing.",
+   "weight": "small"
+  },
+  {
+   "id": "P22",
+   "at": 72.0,
+   "what": "Flat walls, box buildings, no sky, no galleries: below the channel's best detail.",
+   "weight": "small"
+  },
+  {
+   "id": "EN-P5",
+   "at": 46.9,
+   "what": "cool.py fails: TOO ORANGE (+15, blue 1 %).",
+   "weight": "small"
+  },
+  {
+   "at": 2.0,
+   "what": "In the opening seconds a huge orange head fills the lower third and hides the aisle; similar big foreground heads at 9.4, 11.6, 25.7 and 66.9 s.",
+   "weight": "small"
+  },
+  {
+   "at": 66.9,
+   "what": "On 'shrieks the woman' the lens swings off her to empty chairs and a bare wall; her face fills the bottom edge and is gone by 67.2 s.",
+   "weight": "small"
+  },
+  {
+   "at": 25.2,
+   "what": "The mitten over the man's mouth reads as a dark red blot, not as biting; the mittens look like boxing gloves.",
+   "weight": "small"
+  },
+  {
+   "at": 11.4,
+   "what": "'Buys another ticket' has no ticket hatch or seller in view; he only holds up a tiny pink slip.",
+   "weight": "serious"
+  },
+  {
+   "at": 15.0,
+   "what": "The man beams with eyes shut while the woman shrieks at him and in many later beats the same few faces repeat; townspeople mostly smirk whatever happens.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Not ready to render: the loop pops the man in, the audience flips in one frame, people walk backwards, and several lines (throw, door grip, prying, nailing, sitting on the step, the memory cloud, the piano) have no readable picture. Sound was not judged at this gate; I cannot hear."
+}
