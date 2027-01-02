@@ -133,3 +133,31 @@ Only for Hindi videos. Never apply these to an English one. Moved here from `DIR
 - **Said on the way:** test: "mind blowing" sound effects; chapters 1 to 3: "details are on point", yet the ant and the train were too simple, so "everything should have meaning, should look real" (`long/DETAIL.md`); a pen went through a hand in chapter 1, shot 18: "we can't repeat this mistake"; no pendulum-like movement; the narrator's recording is not to be changed; do not work one chapter at a time.
 - **Thumbnails:** first wanted from ChatGPT, then "Make the thumbnail in code. Don't use any third-party app", zoomed in, bigger text. Three delivered (`videos/poona-house/thumb/`).
 - **Description:** for the long film the user asked for an SEO description and tags; Shorts keep the short shape of 26 Dec 2026.
+
+## YouTube results of the whole channel, 24 Dec 2026 to 1 Jan 2027 (report from the user, 2 Jan 2027)
+The user: decode it, see what works and what does not, choose new topics by it, and make more of the horror that works.
+628K views, 4,944 watch hours, 324 net subscribers. Films of 1 and 2 Jan are incomplete.
+
+| Film (folder) | Length | Views | Stayed | Viewed | Subs |
+|---|---|---|---|---|---|
+| No One Cries in This Village (`no-one-cries`) | 1:03 | 453,751 | 81.2% | 78.5% | 266 |
+| Seven Children, Six Chairs (`musical-chairs`) | 1:05 | 36,191 | 87.1% | 79.7% | 19 |
+| Don't Come Home (`dont-come-home`) | 0:58 | 34,680 | 83.2% | 79.2% | 13 |
+| Whose Hand Are You Holding? (`lost-at-the-mela`) | 1:01 | 30,803 | 81.7% | 80.0% | 24 |
+| The Second Packet of Milk (`milk-packet`) | 0:59 | 30,004 | 85.4% | 82.1% | 20 |
+| Who Knocked Back? (`two-knocks`) | 0:55 | 19,111 | 82.3% | 76.9% | 9 |
+| Don't Forget Dadi's Plate (`grandmothers-plate`) | 0:56 | 8,198 | 77.0% | 77.0% | 1 |
+| Never Stay After the Last Train (`ghost-station`) | 1:12 | 5,756 | 78.5% | 60.2% | 10 |
+| Never Answer at Night, Part 1 (`manali-tent-1`) | 0:57 | 2,850 | 74.3% | 73.7% | 2 |
+| Footprints That Only Came In (`footprints-in-snow`) | 1:10 | 2,260 | 77.8% | 64.0% | 3 |
+| The House Is Full (`house-is-full`) | 1:10 | 1,536 | 67.9% | 59.5% | 3 |
+| Never Light the Lamp Again (`second-lamp`) | 0:53 | 1,532 | 70.4% | 65.0% | 3 |
+| The Lake Full of Skeletons (`skeleton-lake`) | 1:13 | 1,157 | 71.7% | 46.2% | 2 |
+| The House With One Extra Hand, long (`poona-house`) | 16:27 | 318 | - | 11.4% | 1 |
+
+**Reading (ours, not the user's; 13 Shorts, so a lead and not proof):**
+- All six films above 19K are invented, set in family or childhood life, and run 0:55 to 1:05. All three real-case Shorts are 1:10 or longer and were viewed 64% or less, so topic and length cannot be separated yet.
+- Short length alone does not save a film: The Second Lamp is the shortest (0:53) and lost people at once.
+- The winners' first line is understood alone and is already wrong. The House Is Full needed three lines to explain its deal.
+- No One Cries is not explained by its numbers: Seven Children holds people better with a twelfth of the views. Do not promise a repeat.
+- Long film: 2.4% click-through on 12.1K impressions, less than a day old. Too early to judge.
