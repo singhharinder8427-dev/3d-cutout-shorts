@@ -44,9 +44,14 @@
    "2027-01-02 03:15 UTC",
    "render",
    "picture gate passed in round 4 (approved by the user); full render started"
+  ],
+  [
+   "2027-01-02 04:13 UTC",
+   "done",
+   "final gate passed, 14 small faults; film delivered in chat"
   ]
  ],
- "stage": "render",
- "note": "picture gate passed in round 4 (approved by the user); full render started",
- "time": "2027-01-02 03:15 UTC"
+ "stage": "done",
+ "note": "final gate passed, 14 small faults; film delivered in chat",
+ "time": "2027-01-02 04:13 UTC"
 }

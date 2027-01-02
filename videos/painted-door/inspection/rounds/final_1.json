@@ -1,0 +1,135 @@
+{
+ "gate": "final",
+ "round": 1,
+ "passed": true,
+ "time": "2027-01-02 04:13 UTC",
+ "subject": "out/painted-door_sound.mp4",
+ "subject_sha": "cf76bd8cd2e1cbfa3a37227a629a826445e1b555e560874468b71fc3b37f5653",
+ "sources": "6568727698fc9833d5ba09c8c4ceef1ce5b350a7f0237f5873b4bdafc921532c",
+ "items": {
+  "F1": [
+   "pass",
+   "film_check report matches the file (sha cf76bd8c), 0 FAIL. Opened all 21 sheets. LOOK seconds judged: 10.53 whip pan; 17.8-18.4 face swaps on the belt tugs; 33.63, 61.4, 63.97, 65.23 pose or face changes; 37.5-38.0 step and motion softness; 46.8, 60.53 camera move; 64.0 stomach shake; 63.5 silence is the listed growl gap."
+  ],
+  "F2": [
+   "pass",
+   "Frame sequences at 38.35, 39.75, 40.25, 61.25, 61.7, 62.4, 28.6 and full-size faces and hands: no lens tremble, nothing cutting through ground or walls, no colour jump. Faces, HATS and NEW HATS signs and clock read clean. Small motion faults are listed under also."
+  ],
+  "F3": [
+   "pass",
+   "Checked 12.67 roars, 26.67 her blue, 50.0 bread, 70.67 orange, 73.0 the hatter: captions match the words and words.json. Speech recognition word starts agree within 0.25 s except growls, where the inserted gap confuses it."
+  ],
+  "F4": [
+   "na",
+   "No hero thing approaches the lens and there is no wind. The three hero sounds (roar 10.46, hammer 39.85, growl 63.52) measure -6.2, -6.7 and -3.8 dB against the voice at their loudest, all audible by numbers."
+  ],
+  "F5": [
+   "pass",
+   "small.en on vo.wav and on the film heard the same 217 words; the only differences from the script in both are colour/color, signalling/signaling, ten/10 and any heard as 'and the' at 57.6, so the mix loses no word."
+  ],
+  "F6": [
+   "fail",
+   "Growl starts 63.52 but he keeps the sly face and spread hands until 63.97, when the hands clamp the belly: the sound is 0.45 s ahead of its contact frame. Hammer knocks at 39.85 and 40.43: the head never visibly meets a nail, at 40.45 it is well to the right of the right nail."
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264, 58 MB, plays and decodes. Bitrate is 6.3 Mbit/s, under the 8 to 10 written, which is lighter; I saw no blocking in full-size frames."
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title, description, pinned comment, thumbnail second 5.35, credits and sources (original fiction)."
+  ],
+  "F9": [
+   "pass",
+   "approved.md user line: girl seen from behind at 28-31 has the basket on her far side; she at 22.05 holds the brush out to the side, not across her back; hatter from behind at 43-46 holds nothing. 63.5 s silence is the approved gap."
+  ],
+  "EN-F1": [
+   "fail",
+   "Voice is about 16 dB over the bed (needs 13), roar and hammer are inside 5 to 9 dB under the voice, but audio.json has 110 effect entries against 70 to 90, and the growl peaks only 3.8 dB under the voice."
+  ],
+  "EN-F3": [
+   "pass",
+   "cool.py passes: film +4.5, thumbnail -1.6, stills +0.8. By eye at 2, 26, 45, 55 and 73 s: summer dusk and night, cream walls, brown wood, grey-brown cobbles, no veil. Thumbnail is the 5.35 frame and reads small; publish.md names the second."
+  ],
+  "EN-F2": [
+   "pass",
+   "Description says it is fiction and all invented, has 'Voice: AI generated', six hashtags and one question; no true-story line."
+  ]
+ },
+ "faults": [
+  {
+   "id": "F6",
+   "at": 63.5,
+   "what": "The growl hero sound starts 0.45 s before he reacts: he still smirks with hands spread until 63.97.",
+   "weight": "small"
+  },
+  {
+   "id": "F6",
+   "at": 40.4,
+   "what": "Hammer blows do not land: the head is beside the nail (second blow clearly misses to the right) while the knock sounds.",
+   "weight": "small"
+  },
+  {
+   "id": "EN-F1",
+   "at": 0,
+   "what": "110 effect entries against 70-90; growl 3.8 dB under the voice instead of 5-9.",
+   "weight": "small"
+  },
+  {
+   "at": 29.0,
+   "what": "'Barefoot girl': at full size her feet read as white shoes with dark soles and lace marks, at 28-31 and 50.0. Tiny on a phone.",
+   "weight": "small"
+  },
+  {
+   "at": 62.4,
+   "what": "Hatter's knees and boots cross over each other on the tiptoe 'sneak away' (61.8-62.9), large in frame; also at 16.3, 34.5 and 66.7. The girl's legs form an X in her walk 28.3-30.5.",
+   "weight": "small"
+  },
+  {
+   "at": 28.5,
+   "what": "Girl from behind: hands show out at her hips while the basket hangs below with no hand on it, and it barely reads as an empty basket.",
+   "weight": "small"
+  },
+  {
+   "at": 58.0,
+   "what": "She paints the door yellow although the hatter marched off with all her paint at 34 s and brings it back only at 70 s.",
+   "weight": "small"
+  },
+  {
+   "at": 38.4,
+   "what": "Apron goes from worn to held in front of her face in one frame.",
+   "weight": "small"
+  },
+  {
+   "at": 17.8,
+   "what": "Hatter's face flips pink-strained to white-worried in single frames twice (17.8-18.4); looks like a flicker.",
+   "weight": "small"
+  },
+  {
+   "at": 61.4,
+   "what": "His turn from back view to front is a one-frame card flip.",
+   "weight": "small"
+  },
+  {
+   "at": 54.5,
+   "what": "About 1.5 s of slate roofs fill the frame during 'loaves tonight, so' (and again about 69.3-70).",
+   "weight": "small"
+  },
+  {
+   "at": 67.8,
+   "what": "Getting the biggest loaf he bawls with the same crying face used for sadness at 73 (the mother too at 51.4); it can read as upset, not thankful, and spends the final joke early.",
+   "weight": "small"
+  },
+  {
+   "at": 46.9,
+   "what": "Coming round the corner the hatter covers the girl and the mother almost completely; three figures stack up.",
+   "weight": "small"
+  },
+  {
+   "at": 2.0,
+   "what": "'Sunset' opening looks like midday: blue sky, white clouds, neutral light.",
+   "weight": "small"
+  }
+ ],
+ "summary": "No serious fault: one continuous moving camera, clean faces, captions in step, every word recognised in the mix. Small faults in sound contact (growl, hammer), legs, and a few props; I cannot hear, so sound is judged only by loudness numbers, timing and speech recognition."
+}
