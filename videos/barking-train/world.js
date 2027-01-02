@@ -30,8 +30,8 @@ function groundMat(u) {
     s.fragmentShader = `uniform sampler2D tG, tD, tS, tL; varying vec3 vW;\n` + s.fragmentShader.replace('#include <map_fragment>', `vec2 p = vW.xz; float n1 = texture2D(tD, p * 0.11).r, n2 = texture2D(tD, p * 0.037 + 0.4).r;
       vec3 g = mix(texture2D(tG, p * 0.29).rgb, texture2D(tG, p * 0.051 + 0.3).rgb, 0.45), d = mix(texture2D(tD, p * 0.42).rgb, texture2D(tD, p * 0.09 + 0.2).rgb, 0.3), st = mix(texture2D(tS, p * 0.42).rgb, texture2D(tS, p * 0.13 + 0.31).rgb, 0.3); vec4 lf = texture2D(tL, p * 0.36), lf2 = texture2D(tL, vec2(-p.y, p.x) * 0.23 + 0.4);
       float north = smoothstep(-4.6, -8.5, p.y + (n1 - 0.3) * 5.0), trail = smoothstep(1.3, 0.4, abs(p.x - 15.1 - 0.5 * sin(p.y * 0.7)) + (n1 - 0.3) * 1.2) * smoothstep(-13.0, -9.0, p.y) * step(p.y, 0.0), path = smoothstep(1.5, 0.7, abs(p.y - 6.9 + 0.5 * sin(p.x * 0.21)) + (n1 - 0.3) * 1.6);
-      vec3 c = mix(g, d * 0.9, max(north * 0.72, max(trail * 0.85, path * 0.72)));
-      float lk = clamp(north * 1.0 + smoothstep(0.34, 0.52, n2) * 0.55, 0.0, 1.0); c = mix(c, lf2.rgb * 0.82, lf2.a * lk * 0.72 * step(0.16, lk)); c = mix(c, lf.rgb, lf.a * lk * 0.8 * step(0.25, lk));
+      vec3 c = mix(g, d * vec3(0.84, 0.90, 0.88), max(north * 0.60, max(trail * 0.85, path * 0.72)));
+      float lk = clamp(north * 1.0 + smoothstep(0.34, 0.52, n2) * 0.55, 0.0, 1.0); c = mix(c, lf2.rgb * 0.82, lf2.a * lk * 0.52 * step(0.16, lk)); c = mix(c, lf.rgb, lf.a * lk * 0.58 * step(0.25, lk));
       float bed = smoothstep(2.25, 1.75, abs(p.y) + (n1 - 0.3) * 0.9); c = mix(c, st * vec3(1.0, 0.97, 0.93), bed); c = mix(c, c * vec3(0.72, 0.62, 0.55), bed * smoothstep(0.34, 0.06, abs(abs(p.y) - ${GA.toFixed(3)})) * 0.6);
       float shore = smoothstep(12.2, 15.2, p.y); c = mix(c, texture2D(tS, p * 0.16).rgb * vec3(1.05, 1.03, 0.98), shore * step(p.y, 30.0)); diffuseColor.rgb *= c;`); }; return m;
 }
