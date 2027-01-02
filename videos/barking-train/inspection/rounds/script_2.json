@@ -1,0 +1,77 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2027-01-02 04:38 UTC",
+ "subject": "script.txt",
+ "subject_sha": "2b28a1d981926b193964b63b5c552ca33cba0b0e5d41594ac47580af26a671fa",
+ "sources": "6dc5a5bfed59ba2cfd79a3143956f0d9502a47c93e328e530b41cf6fbdda0343",
+ "items": {
+  "S1": [
+   "pass",
+   "Opened the RTRI paper (A), Mental Floss (F) and SoraNews24 (H) again. Snort = alarm call (A, F); 3 s then 20 s on trains (A); snort alone did not stop the deer on both occasions (A 4.1); sightings per 100 km down 45 percent (A, F); iron filings on the rails (H), hedged with 'maybe'. The cut line takes no needed fact with it. A has two visits, not a herd; sources.md says so."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check on the cut script: 13 pass, 0 warn, 0 fail, 231 words."
+  ],
+  "S3": [
+   "pass",
+   "All 19 lines still have a picture, from the speaker on the train to the hanky in the last line; line 18 (45 percent) is the abstract one and needs a drawn count of deer."
+  ],
+  "S4": [
+   "pass",
+   "Everyone is introduced before acting. Read line 6 into line 7, the new join: 'lick iron dust off the rails. So the stationmaster ties a giant hanky' no longer follows from the line before; the sneeze of line 3 still explains the hanky, so small, see also."
+  ],
+  "S5": [
+   "pass",
+   "Searched all videos/*/script.txt again for hanky, sneeze, fire alarm, stationmaster, stag, 'Good boy': only this film has them."
+  ],
+  "S6": [
+   "pass",
+   "No real person is named, quotes belong to the invented stationmaster, and line 10 stops the train before the stag."
+  ],
+  "S7": [
+   "pass",
+   "Line 19 'the train barks, the old dog barks back' runs into line 1 'teaches a train to bark like a dog'. No subscribe."
+  ],
+  "EN-S1": [
+   "pass",
+   "Invented roles, hanky, stag stop and quotes are listed in sources.md for the description; the core matches the paper."
+  ],
+  "EN-S2": [
+   "pass",
+   "231 words, inside 225-240. vo.wav measures 73.7 s, above the 69 s target but under the accepted 76 s."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1 unchanged: odd act, then 'not to wake the passengers, but to save the deer'."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery line 3, calm hero 4, 'You see' stakes 5-6, hanky gag 7 and 19, snort tested 8-10, bark 15-16, 'It's like' 17, number 18, gag in the last line. The cut removed none of the beats."
+  ],
+  "EN-S5": [
+   "pass",
+   "'Why Trains in Japan Bark Like Dogs': Why form, 7 words, deer not given away."
+  ]
+ },
+ "faults": [
+  {
+   "at": "lines 6-7, 24.6-27.5 s",
+   "what": "The cut leaves a loose 'So': deer lick iron dust off the rails, 'So the stationmaster ties a giant hanky to the train's nose'. The hanky answers the sneeze of line 3, about 11 s earlier. Either trim the word 'So' (25.22-25.42 s, a dip follows it at 25.48 s) from voice, script and words, or let the train snort in the picture just before the hanky.",
+   "weight": "small"
+  },
+  {
+   "at": "lines 2 and 11-12",
+   "what": "The plan now puts the stationmaster and dog on the train, but line 2 leaves the dog under a station bench. Show them boarding or already aboard, dog asleep, before the brakes scream.",
+   "weight": "small"
+  },
+  {
+   "at": "line 19",
+   "what": "Carried over: 'Now every evening' sounds like regular service; the description must say tests and a trial. approved.md still calls this line 20.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Round 2, full list answered because one line was cut from the script after round 1 passed. The cut is true to the facts, script.txt matches words.json word for word (231), and the splice at 25.1 s sits in measured silence (not heard, only measured and checked by speech recognition); it leaves one loose 'So' before the hanky."
+}

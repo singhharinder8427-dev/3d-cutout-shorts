@@ -1,82 +1,77 @@
 {
  "gate": "script",
- "round": 1,
+ "round": 2,
  "passed": true,
- "time": "2027-01-02 04:12 UTC",
+ "time": "2027-01-02 04:38 UTC",
  "subject": "script.txt",
- "subject_sha": "3850a1809286342edd6ec76c312ae9f4d4c1525829844b87635ad7921c07fbd1",
- "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "subject_sha": "2b28a1d981926b193964b63b5c552ca33cba0b0e5d41594ac47580af26a671fa",
+ "sources": "6dc5a5bfed59ba2cfd79a3143956f0d9502a47c93e328e530b41cf6fbdda0343",
  "items": {
   "S1": [
    "pass",
-   "Opened the 2018 RTRI paper (A) plus C, D, F, G, H, I. Snort = alarm call (A, F); 3 s + 20 s on trains (A, C, D); 45 percent fewer sightings per 100 km, 13.6 to 7.5 (A, C); snort alone did not stop deer, two visits (A 4.1); lion dung (F, G, H); iron hedged with 'maybe' (F, G, H). Line 19 says 'spotted', as the sources do. Only 'every evening' in line 20 leans past them, see also."
+   "Opened the RTRI paper (A), Mental Floss (F) and SoraNews24 (H) again. Snort = alarm call (A, F); 3 s then 20 s on trains (A); snort alone did not stop the deer on both occasions (A 4.1); sightings per 100 km down 45 percent (A, F); iron filings on the rails (H), hedged with 'maybe'. The cut line takes no needed fact with it. A has two visits, not a herd; sources.md says so."
   ],
   "S2": [
    "pass",
-   "Ran script-check: 13 pass, 0 warn, 0 fail, 244 words, about 70 s."
+   "Ran script-check on the cut script: 13 pass, 0 warn, 0 fail, 231 words."
   ],
   "S3": [
    "pass",
-   "Every line has a picture: speaker on a train, dog under bench, hanky on the nose, herd, stag at the nose, man in leaves, herd fleeing. Line 19 (45 percent) is the only abstract one and needs a drawn count of deer."
+   "All 19 lines still have a picture, from the speaker on the train to the hanky in the last line; line 18 (45 percent) is the abstract one and needs a drawn count of deer."
   ],
   "S4": [
    "pass",
-   "Each line follows and scientist, stationmaster, dog and deer are all introduced before they act. One soft spot at lines 12-13: nobody has said the stationmaster and dog are where the train stops; listed as small."
+   "Everyone is introduced before acting. Read line 6 into line 7, the new join: 'lick iron dust off the rails. So the stationmaster ties a giant hanky' no longer follows from the line before; the sneeze of line 3 still explains the hanky, so small, see also."
   ],
   "S5": [
    "pass",
-   "Searched all videos/*/script.txt: sneeze, hanky, fire alarm, stationmaster, stag, 'Good boy' occur nowhere else. Penguin guard has a barking dog, but as a guard; here the train barks. Only phrasing is shared, see also."
+   "Searched all videos/*/script.txt again for hanky, sneeze, fire alarm, stationmaster, stag, 'Good boy': only this film has them."
   ],
   "S6": [
    "pass",
-   "No real person is named; all quotes belong to the invented stationmaster. Line 11 stops the train before the stag, no deer is hit."
+   "No real person is named, quotes belong to the invented stationmaster, and line 10 stops the train before the stag."
   ],
   "S7": [
    "pass",
-   "Line 20 'the train barks, the old dog barks back' runs straight into line 1 'teaches a train to bark like a dog'. No subscribe."
+   "Line 19 'the train barks, the old dog barks back' runs into line 1 'teaches a train to bark like a dog'. No subscribe."
   ],
   "EN-S1": [
    "pass",
-   "Core is true. sources.md names as invented, for the description: one scientist for a team of three, stationmaster, dog giving the idea, hanky, stag stop, quotes."
+   "Invented roles, hanky, stag stop and quotes are listed in sources.md for the description; the core matches the paper."
   ],
   "EN-S2": [
    "pass",
-   "244 words, 4 over the 225-240 target, about 70 s. Finished films had 244 (Holes in boat), 245 (Round ship), 255 (Fan car). approved.md names lines to cut if the take passes 76 s."
+   "231 words, inside 225-240. vo.wav measures 73.7 s, above the 69 s target but under the accepted 76 s."
   ],
   "EN-S3": [
    "pass",
-   "Line 1: odd act, then 'not to wake the passengers, but to save the deer', 22 words."
+   "Line 1 unchanged: odd act, then 'not to wake the passengers, but to save the deer'."
   ],
   "EN-S4": [
    "pass",
-   "Quoted mockery line 3, calm hero line 4, 'You see' stakes 5-7, hanky gag 8 and 20, snort tested 9-11 against bark 15-17, number line 19, 'It's like' line 18, gag in last line."
+   "Mockery line 3, calm hero 4, 'You see' stakes 5-6, hanky gag 7 and 19, snort tested 8-10, bark 15-16, 'It's like' 17, number 18, gag in the last line. The cut removed none of the beats."
   ],
   "EN-S5": [
    "pass",
-   "'Why Trains in Japan Bark Like Dogs': Why form, 7 words, does not say it is about deer."
+   "'Why Trains in Japan Bark Like Dogs': Why form, 7 words, deer not given away."
   ]
  },
  "faults": [
   {
-   "at": "lines 12-13",
-   "what": "The stationmaster and his dog were last seen at the station, the dog under a bench; now they are beside the stopped train in the leaves, and the dog has slept through screaming brakes. The turning point rests on this. Put both on board (or the crossing beside the station) and show the dog asleep before line 13.",
+   "at": "lines 6-7, 24.6-27.5 s",
+   "what": "The cut leaves a loose 'So': deer lick iron dust off the rails, 'So the stationmaster ties a giant hanky to the train's nose'. The hanky answers the sneeze of line 3, about 11 s earlier. Either trim the word 'So' (25.22-25.42 s, a dip follows it at 25.48 s) from voice, script and words, or let the train snort in the picture just before the hanky.",
    "weight": "small"
   },
   {
-   "at": "lines 1-5",
-   "what": "Line 1 promises a bark, line 2 says the first try 'only snorts', which sounds like a broken bark, until line 5 shows the snort was meant. A stranger is unsure for about 8 s whether it failed; her calm, pleased face in line 4 must show it is on purpose.",
+   "at": "lines 2 and 11-12",
+   "what": "The plan now puts the stationmaster and dog on the train, but line 2 leaves the dog under a station bench. Show them boarding or already aboard, dog asleep, before the brakes scream.",
    "weight": "small"
   },
   {
-   "at": "line 20",
-   "what": "'Now every evening, the train barks' sounds like regular service. The 2018 paper asks for more tests before service, and source I describes the 2021 Hachiko Line speakers as a trial. sources.md calls it 'a regular line fits barking speakers'. Say in the description that these were tests.",
-   "weight": "small"
-  },
-  {
-   "at": "lines 2-4",
-   "what": "House phrases again: 'howls' after the mocking quote is in at least 7 earlier scripts, and 'dives under a bench' is close to Chicken glasses' 'dives into a bucket' in the same line 2 slot.",
+   "at": "line 19",
+   "what": "Carried over: 'Now every evening' sounds like regular service; the description must say tests and a trial. approved.md still calls this line 20.",
    "weight": "small"
   }
  ],
- "summary": "A clear, true and funny script; facts checked against the researchers' paper and six articles hold, and no gag is reused. Four small points, chiefly where the stationmaster and dog are when the train stops; nothing the user would stop the film for."
+ "summary": "Round 2, full list answered because one line was cut from the script after round 1 passed. The cut is true to the facts, script.txt matches words.json word for word (231), and the splice at 25.1 s sits in measured silence (not heard, only measured and checked by speech recognition); it leaves one loose 'So' before the hanky."
 }
