@@ -19,9 +19,14 @@
    "2027-01-02 04:35 UTC",
    "storyboard",
    "take matches the script; 80.7 s trimmed to 73.7 s, pauses only"
+  ],
+  [
+   "2027-01-02 04:43 UTC",
+   "storyboard",
+   "camera route tested in numbers"
   ]
  ],
  "stage": "storyboard",
- "note": "take matches the script; 80.7 s trimmed to 73.7 s, pauses only",
- "time": "2027-01-02 04:35 UTC"
+ "note": "camera route tested in numbers",
+ "time": "2027-01-02 04:43 UTC"
 }
