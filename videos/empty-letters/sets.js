@@ -15,7 +15,7 @@ export function buildTown(w) {
   s.add(makeSky({ zenith: '#3f86d8', horizon: '#cfe6f6', radius: 500 }));
   const clouds = cloudSprites(Array.from({ length: 16 }, (_, i) => ({ pos: [-140 + 19 * i + 9 * hash(i), 24 + 30 * hash(i, 2), -120 - 50 * hash(i, 3)], size: 24 + 18 * hash(i, 4), v: i % 3, drift: 1.6 })), {}); s.add(clouds);
   s.fog = new THREE.Fog('#cfe2ee', 60, 260);
-  const { sun } = addDaylight(s, { dir: [-0.45, 0.72, 0.55], sun: 3.4, hemi: 0.5, color: '#f4f7ff' }); w.sun = sun;
+  const { sun } = addDaylight(s, { dir: [-0.45, 0.72, 0.55], sun: 3.4, hemi: 0.5, color: '#eaf2ff' }); w.sun = sun;
   // ground: pavement, road, quay, sea
   const plane = (mat, gw, gd, x, y, z) => { const m = M(new THREE.PlaneGeometry(gw, gd).rotateX(-Math.PI / 2), mat, false, true); return add(m, x, y, z); };
   plane(cobble([16, 3]), 34, 5.6, 2, 0, -0.9); plane(cobble([10, 10]), 34, 4, 2, -0.012, 3.8); plane(SD('#c9b79a'), 34, 1.2, 2, 0.004, 2.0);
