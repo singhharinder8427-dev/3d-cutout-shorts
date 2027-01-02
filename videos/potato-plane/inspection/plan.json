@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 1,
- "passed": false,
- "time": "2027-01-02 04:48 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2027-01-02 04:54 UTC",
  "subject": "storyboard.md",
- "subject_sha": "8c922201df7b91914323842bd758b7923caeb11cdcae4a0fa43eac8f84f4ed98",
- "sources": "ce3c62b9008ce21098623f37a5cb28fc14b29f057c3ff6691d88e2619514a2af",
+ "subject_sha": "339bf240c6ee45e08fd1a16bf9db6fbf83974c24d46b22e481b2d144afa0ea7e",
+ "sources": "0e7e4a69a29176a955e49f262f28ad23488c40f742945d95c956a3793b97e073",
  "items": {
   "T1": [
    "pass",
@@ -29,7 +29,7 @@
   ],
   "B1": [
    "fail",
-   "One place, one written route, no cuts. But at 30.35-30.45 s the chief is in two places in one running shot, and at 42.95 s the engineer is removed while still in the picture."
+   "Both old faults are gone: from 30.4 to 30.75 s the chief's place (x below -24%) and the curtain are both outside the picture while the potato is looked at, and the engineer stays in the bay until she has left the picture at 44.3 s. But the repair moves the engineer from row 4 to the bay inside one shot at 59.9-60.3 s (small, see faults)."
   ],
   "B2": [
    "pass",
@@ -56,20 +56,20 @@
    "Own section: ring, sneeze, gravy, water, calendar, slide and curtain each run from contact to what they leave behind."
   ],
   "B8": [
-   "fail",
-   "Three hero sounds are named, but none has a gap. Pauses in vo.wav round them are 0.12 s (18.08), 0.14 s (35.68) and 0.10 s (64.66); all three peaks lie on spoken words."
+   "pass",
+   "Measured in vo.wav: real quiet at 18.0-18.45 (ring), 36.25-36.6 (sneeze), 65.55-65.9 s (slide), and the lens is in the ring's wake, on the sneezer and above the slide then. The sneeze's first 0.15 s still lies on the end of its word. By numbers, not by ear."
   ],
   "B9": [
    "pass",
    "Ran route_check: height turns 1.9 per 10 s; 1.46-1.66 m held from 5 to 37 s, long climb over her head at 47 s, one dip to the slide at 64.4 s."
   ],
   "B10": [
-   "fail",
-   "Ran route_check: 'no problems found', jolt 107, turn 307. But it leaves out two people the lens meets: the engineer after 48.1 s and loader 3 at the slide door."
+   "pass",
+   "Ran route_check.mjs: 'no problems found', jolt 103, turn 307. Engineer now at (0.66,-4.72), 1.11 m from the lens at 50.5 s; loader 3 at (1.15,2.62), 1.22 m at 64.5 s and never in the picture himself; both are in STAND and tested."
   ],
   "B12": [
-   "fail",
-   "Most things have a row and a hand. Missing: the hero potato and sack of row 1 window (gone when the lady sits there), where the engineer and antenna go at 48.3 s, where the gravy boat comes from and ends."
+   "pass",
+   "Row 1's second potato now goes to row 2 in the lady's arms at 48-49.5 s, behind the lens, with its sack in the entrance; gravy boat starts and ends on the galley counter; antenna stays with the engineer. One contradiction about the chip bag at 30.3-30.8 (small)."
   ],
   "B11": [
    "pass",
@@ -77,7 +77,7 @@
   ],
   "EN-T1": [
    "pass",
-   "silencedetect on vo.wav: longest silence 0.19 s; word gaps mostly 0.1-0.2 s. The 0.52 s word gap at 58.9 is a word-timing tail, real silence there is 0.16 s."
+   "silencedetect on the new vo.wav: pauses mostly 0.1-0.19 s; only the deliberate ones are longer: 0.12 to 0.44 s at 18.4, 30.7, 36.5 and 65.9 s."
   ],
   "EN-B1": [
    "pass",
@@ -107,60 +107,37 @@
  "faults": [
   {
    "id": "B1",
-   "at": 30.4,
-   "weight": "serious",
-   "what": "The chief is in two places in one unbroken shot. At row 9 (0.12,-12.25) he is in the picture until 30.35 s (right edge, 1.5 m from the lens); his white cuffs grip the curtain, 7.6 m further on, at 30.45 s, and he is revealed there from 30.58. The curtain is in the picture all the time (x 38-57% from 30.1 s), so nothing hides the jump and no time can pass. Give the lens a real look away long enough for him to get there, or let it follow him, or have somebody else throw the curtain open."
-  },
-  {
-   "id": "B10",
-   "at": 49.65,
-   "weight": "serious",
-   "what": "The engineer has no place after her walk. map.js walkZ leaves her at (0,-5.2) from 48.3 s; the lens flies back along the aisle and passes 0.02 m from that spot at 49.65 s at 1.59 m height, through her head and antenna. route_check tests her only to 48.1 s, and the storyboard says both 'to 48.2' and 'parked beside the bay', 9 m further on, without saying when she gets there. Fix her place from 48.2 to 59.4 s, add it to STAND and test it."
-  },
-  {
-   "id": "B10",
-   "at": 63.88,
-   "weight": "serious",
-   "what": "Loader 3 pushes the sacks at the top of the slide 'in the doorway's side', and the lens goes through that same 1.3 m wide door in its middle at 63.9 and again at 64.8 s: at most about 0.6 m from him, with sacks at his hands under the lens. He is not in STAND or in the check, so 'the lens keeps 0.95 m from everybody who stands' is not true here. Move him outside beside the slide, or push from out of the lens's path, and test him and the sacks."
-  },
-  {
-   "id": "B8",
-   "at": 17.5,
-   "weight": "serious",
-   "what": "No hero sound has a gap in the voice, and the storyboard says otherwise. The ring is loudest 17.2-17.9 on 'around a cabin', spoken without a pause; the slide 63.9-64.6 on 'go to a food bank', the words of the line; the sneeze 35.15-35.55 on 'sneezes', which ends at 35.68, not 35.5, with 0.14 s after it. The user's one complaint about Cherry helicopter was a big sound that could not be heard. Move the peaks to pauses or keep a longer pause of the original take (trim.py HOLD) for at least the ring and the slide, then re-time."
+   "at": 59.94,
+   "weight": "small",
+   "what": "New, from the repair: the engineer changes place in the picture. map.js STAND removes her from row 4 at 59.94 s, when she is clear at x 83%, and puts her in the bay at 60.26 s, clear at x 45%, 11 m further on (storyboard: 59.5 and 60.1, where the bay is also in the picture at x 51%). About 90 px tall in a fast flight, so small, but the line 'every change of place happens outside the picture; tested' is not true here. Both places are hidden behind the chief at 59.65-59.8 s: make the change at 59.7 in STAND, storyboard and props table."
   },
   {
    "id": "B12",
-   "at": 49.97,
+   "at": 30.3,
    "weight": "small",
-   "what": "Row 1 right has two hero potatoes side by side, last seen at 44.8 s. At 49.97 s the lady sits in the window seat and that potato with its sack is gone; no row says who took it. Put one potato elsewhere or write its exit. The gravy boat also has no starting place (who took it from where before 57.2) and no end after 59.3."
+   "what": "The chip bag: beat 8 says he draws it out of the picture before the potato is alone at 30.3-30.7 s, the props table says it stays in front of the potato until 30.8. Correct the table, or a bag will hang there without a hand."
   },
   {
-   "id": "B1",
-   "at": 42.95,
+   "id": "B10",
+   "at": 50.5,
    "weight": "small",
-   "what": "STAND takes the engineer out of the bay at 42.95 s, but her place is in the picture (x 22-33%, 5 to 7 m away) until about 43.4 s. Keep her there until 43.5."
+   "what": "The antenna 'beside her' at row 4 has no coordinates and is not tested; its head is 1.2 m high. Put it on her window side, not in the aisle where the lens passes at x -0.45."
   },
   {
-   "at": 62.9,
+   "at": 30.5,
    "weight": "small",
-   "what": "'Sacks leave the seats at 62.9-63.4 (the lens looks at the bay wall)' is not what the route does: it is flying past the right-hand rows then. Row 10 comes into the picture at 62.67, row 6 at 62.87, row 1 at 63.2. Empty them before 62.6."
+   "what": "'Its blank face filling the frame' is not what the route gives: the potato of row 9 is about 21-26% of the picture's width, and the lens rests on it only about 0.25 s. This is the joke's answer and what covers the chief's run; go closer if the curve allows."
   },
   {
-   "at": 65.1,
+   "at": 56.9,
    "weight": "small",
-   "what": "'Every row is full of people' needs about 65 people; the cast has twelve passengers, the chief, the lady and the crew. Say how many different people there are and how repeats are kept apart, or seat fewer."
+   "what": "STAND puts the chief at the gravy place from 56.88 s, when the edge of his head would already be in the picture at the left. The storyboard's 57.4 is right; use that."
   },
   {
-   "at": 64.0,
+   "at": 66.0,
    "weight": "small",
-   "what": "The food bank picture lasts about 1.3 s (63.4-64.7) and holds sacks on the slide, two catchers, one falling, the van sign, a hugging grandmother and a child. On a phone two of these will be read: make slide and sign the big ones."
-  },
-  {
-   "at": 47.9,
-   "weight": "small",
-   "what": "The antenna passes only rows 1 to 4 (z -1.9 to -5.2), yet every row to the back lights up. Let the light visibly run on from her, or a viewer will wonder how the rest was measured."
+   "what": "'The rows are full' with 40 passengers and the chief, but rows 1-10 and the two behind the bay have 46 seats. Say which five stay empty (furthest from the lens) or who sits there."
   }
  ],
- "summary": "A rich, clear and funny plan with a lively route, but it goes back for four things: the chief is at row 9 and at the curtain within a tenth of a second, the lens flies through the engineer at 49.65 s and brushes loader 3 in the slide door, neither of them in the route check, and the hero sounds have no gap in the voice. Sound and voice were judged by numbers and word timings only, not by ear."
+ "summary": "The four serious faults are gone: the chief gets a real look away, the engineer and loader 3 have tested places clear of the lens, and the three hero sounds have measured quiet in the voice. Small things remain, above all the engineer changing place in view at 59.9-60.3 s, which a 0.2 s shift hides; sound was judged by numbers only, not by ear."
 }

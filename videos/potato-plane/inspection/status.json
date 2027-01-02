@@ -19,9 +19,14 @@
    "2027-01-02 04:44 UTC",
    "storyboard",
    "storyboard v1 and tested route"
+  ],
+  [
+   "2027-01-02 04:57 UTC",
+   "build",
+   "plan passed in round 2; world, people and props draw"
   ]
  ],
- "stage": "storyboard",
- "note": "storyboard v1 and tested route",
- "time": "2027-01-02 04:44 UTC"
+ "stage": "build",
+ "note": "plan passed in round 2; world, people and props draw",
+ "time": "2027-01-02 04:57 UTC"
 }
