@@ -16,7 +16,7 @@ Opened and read 2 Jan 2027, unless marked.
 |---|---|---|
 | 1 | A robot wolf with red glowing eyes, made to keep animals off farm crops | A, B, D, E, G |
 | 2 | Fake fur over a steel pipe frame | A, E |
-| 2 | His own workers doubted it ("what is he doing?"); diving behind a tractor is our cartoon | A |
+| 2 | His own workers doubted it ("what is he doing?"); running up a ladder is our cartoon | A |
 | 3 | Called "just a wolf scarecrow" to the maker's face; experts: "a joke, kid stuff" | A, B; "ridicule" E, "gimmick" F |
 | 5 | Deer damage to crops was the reason it was made; boar damage too | A, B, C, E; boar G |
 | 11-12 | Sensor, red eyes, head turns side to side, flashing LEDs, howl at car-horn loudness | A, B, D, F |
@@ -24,13 +24,13 @@ Opened and read 2 Jan 2027, unless marked.
 | 16 | Wolves died out: Hokkaido 1889, the rest of Japan 1905 | I, J, K |
 | 16 | Finished in 2016 by a small machine shop (C says development began in 2016) | A, B, E, F |
 | 17 | It was laughed at; farmers who doubted it tried it, then asked to keep it or bought it | A ("wait a moment, let us try it longer", then bought), B (farmers who had sneered bought at once) |
-| 18 | 2026: more than three times the orders of a normal year (a waiting list too, cut for length) | C, H (title: orders tripled); wait: C, D. D counts it differently: 50 orders by May, more than it usually makes in a year |
+| 18 | 2026: orders more than three times a normal year (the maker's own count), as bears came into homes, schools and shops | C, H (orders; possibly one root source), D and E (bears; about 50 orders by May, more than a usual full year) |
 
 ## Kept careful
 - **How well it works:** the film shows one invented night. Field reports are good but come from the maker, the seller and a farm cooperative (A, B, G), not from an independent study. H says it is no cure-all. The script gives no percentage and never says animals "never come back".
 - **"wanted to keep it":** reported by the maker (A, B). No number is given.
-- **"so in 2016":** the maker was told by a professor that the wolf is wild animals' natural enemy (A, B). That is why it is a wolf. Nobody knows if the animals recognise one (B), so the script does not claim it.
-- **Bears left out:** the 2026 demand came mostly from bear attacks (C, D). The description must say so, because the film shows only deer and boar.
+- **Why a wolf:** the maker says a professor told him the wolf is wild animals' natural enemy (A, B). Nobody knows if the animals recognise one (B), so the script claims no cause: "but in 2016", not "so".
+- **Bears:** the 2026 demand came mostly from bear attacks (C, D), so line 18 says it. No claim that the wolf stops bears; the description repeats this. Bears appear only as news.
 - **No region named:** the maker is in Hokkaido, where the 2016 wolf was made for deer. Wild boar live further south, where it was tested against them (G). The film's village is invented.
 - **"Or a human voice":** A says shouting people, B and F human voices.
 
