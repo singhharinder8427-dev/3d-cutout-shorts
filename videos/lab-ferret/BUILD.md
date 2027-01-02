@@ -7,3 +7,4 @@ The storyboard was passed by the plan gate and is left as it was. Changed while 
 - Beat 18: the board hangs higher; Felicia starts to climb down at 66.9, outside the picture. No crumbs outside the lunch box.
 - Beat 19: she sleeps curled up with her chin on the front edge of the box, not on her back: her face and her diaper can both be seen.
 - The crew woman and the listener stand on low step boxes, so their faces come over the pipe.
+- Colour: the drum under the lunch box is blue and the hall's ceiling a pale apricot, so that the film stays under the limit for orange (`inspector/cool.py`); hats, hair, hoodie, wood and the ending's sun keep their warmth.

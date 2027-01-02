@@ -4,3 +4,4 @@
 - **chief / chiefK (40.30):** the same man with ketchup on his face; the change happens while the hamburger covers his mouth, in the bite.
 - **hood / hoodM / hoodN / hoodC (63.0 to 63.3):** one person; the hood is pulled shut in four drawings, two frames each, while she pulls the string.
 - **Slowest stretch (71.8 to 73.4):** the last picture, the sleeping ferret, is held on purpose (storyboard, beat 19). She breathes and kicks, he cries and covers her.
+- **Dust changes size (58.97) and is swapped (59.07, 59.13):** the same puffs, seen by the report as one thing because they all carry the name "dust".
