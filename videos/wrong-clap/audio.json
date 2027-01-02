@@ -270,20 +270,32 @@
   {
    "t": 2.03,
    "kind": "handclap",
-   "gain_db": 1.0,
-   "duck": 0.9
+   "gain_db": 0.0
+  },
+  {
+   "t": 2.04,
+   "kind": "thud",
+   "gain_db": -14.0
   },
   {
    "t": 2.39,
    "kind": "handclap",
-   "gain_db": -2.5,
-   "duck": 0.75
+   "gain_db": -3.5
+  },
+  {
+   "t": 2.4,
+   "kind": "thud",
+   "gain_db": -17.5
   },
   {
    "t": 2.75,
    "kind": "handclap",
-   "gain_db": -6.0,
-   "duck": 0.75
+   "gain_db": -7.0
+  },
+  {
+   "t": 2.76,
+   "kind": "thud",
+   "gain_db": -21.0
   },
   {
    "t": 2.18,
@@ -295,14 +307,32 @@
   {
    "t": 4.25,
    "kind": "handclap",
-   "gain_db": -1.0,
-   "duck": 0.9
+   "gain_db": 1.5
+  },
+  {
+   "t": 4.26,
+   "kind": "thud",
+   "gain_db": -12.5
   },
   {
    "t": 4.61,
    "kind": "handclap",
-   "gain_db": -4.5,
-   "duck": 0.75
+   "gain_db": -2.0
+  },
+  {
+   "t": 4.62,
+   "kind": "thud",
+   "gain_db": -16.0
+  },
+  {
+   "t": 4.97,
+   "kind": "handclap",
+   "gain_db": -5.5
+  },
+  {
+   "t": 4.98,
+   "kind": "thud",
+   "gain_db": -19.5
   },
   {
    "t": 4.58,
@@ -807,20 +837,32 @@
   {
    "t": 25.77,
    "kind": "handclap",
-   "gain_db": 1.0,
-   "duck": 0.9
+   "gain_db": -1.0
+  },
+  {
+   "t": 25.78,
+   "kind": "thud",
+   "gain_db": -15.0
   },
   {
    "t": 26.13,
    "kind": "handclap",
-   "gain_db": -2.5,
-   "duck": 0.75
+   "gain_db": -4.5
+  },
+  {
+   "t": 26.14,
+   "kind": "thud",
+   "gain_db": -18.5
   },
   {
    "t": 26.49,
    "kind": "handclap",
-   "gain_db": -6.0,
-   "duck": 0.75
+   "gain_db": -8.0
+  },
+  {
+   "t": 26.5,
+   "kind": "thud",
+   "gain_db": -22.0
   },
   {
    "t": 25.95,
@@ -924,14 +966,12 @@
   {
    "t": 36.3,
    "kind": "slam",
-   "gain_db": -1.0,
-   "duck": 0.85
+   "gain_db": -2.0
   },
   {
    "t": 36.31,
    "kind": "boom",
-   "gain_db": -17,
-   "duck": 0.75
+   "gain_db": -15
   },
   {
    "t": 36.42,
@@ -1152,20 +1192,32 @@
   {
    "t": 60.03,
    "kind": "handclap",
-   "gain_db": 3.0,
-   "duck": 0.9
+   "gain_db": 2.0
+  },
+  {
+   "t": 60.04,
+   "kind": "thud",
+   "gain_db": -12.0
   },
   {
    "t": 60.39,
    "kind": "handclap",
-   "gain_db": -0.5,
-   "duck": 0.75
+   "gain_db": -1.5
+  },
+  {
+   "t": 60.4,
+   "kind": "thud",
+   "gain_db": -15.5
   },
   {
    "t": 60.75,
    "kind": "handclap",
-   "gain_db": -4.0,
-   "duck": 0.75
+   "gain_db": -5.0
+  },
+  {
+   "t": 60.76,
+   "kind": "thud",
+   "gain_db": -19.0
   },
   {
    "t": 60.26,
@@ -1259,15 +1311,13 @@
   {
    "t": 68.1,
    "kind": "thud",
-   "gain_db": -3,
-   "duck": 0.8
+   "gain_db": -1
   },
   {
    "t": 68.1,
    "kind": "handclap",
    "pitch": 0.65,
-   "gain_db": -6,
-   "duck": 0.8
+   "gain_db": 0
   },
   {
    "t": 68.18,
