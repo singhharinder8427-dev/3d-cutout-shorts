@@ -28,7 +28,7 @@ c(21.8, 'creak', -17, dur=0.4); c(23.0, 'thud', -15); c(22.0, 'footsteps', -18, 
 # 7: ten o'clock, snores, bare feet
 c(W(69), 'church_bell', -20, pitch=520); 
 for t0 in (25.9, 28.0, 30.1): c(t0, 'slidewhistle', -25, 0.5, dur=0.8)
-c(27.9, 'footsteps', -22, n=8); c(W(84), 'pop', -20)
+c(27.9, 'footsteps', -23, n=10); c(W(84), 'pop', -20)
 # 8: paint, groan, the crate, his shop
 c(31.3, 'creak', -18, dur=0.4); c(W(87), 'whoosh', -18, dur=0.5); c(W(88), 'creak', -16, dur=0.5); c(W(92), 'footsteps', -16, n=5); c(33.75, 'clank', -11); c(33.95, 'chuckle', -19, pitch=220); c(34.4, 'footsteps', -18, n=5); c(35.45, 'slam', -17)
 # 9-10: fright, apron, hammer
@@ -40,11 +40,11 @@ c(W(137), 'wood_scrape', -13, dur=0.6); c(48.2, 'thud', -18)
 for t0, i in ((50.15, 0), (51.15, 1), (52.1, 2)): c(t0 - 0.45, 'whoosh', -21, dur=0.35); c(t0, 'pop', -14); c(t0 + 0.05, 'rustle', -21, dur=0.35)
 c(50.35, 'laugh', -22, pitch=340, n=3); c(51.4, 'sob', -22, pitch=250); c(52.35, 'chuckle', -19, pitch=170)
 # 13: over the roof, the boy, the door
-c(53.0, 'whoosh', -15, dur=1.4); c(54.7, 'footsteps', -19, n=8); c(W(158), 'laugh', -23, pitch=360, n=2); c(56.4, 'creak', -17, dur=0.4); c(57.05, 'rustle', -18, dur=0.5)
+c(53.0, 'whoosh', -15, dur=1.4); c(54.7, 'footsteps', -19, n=8); c(W(158), 'laugh', -23, pitch=360, n=2); c(56.4, 'creak', -17, dur=0.4); c(57.45, 'rustle', -16, dur=0.5); c(57.85, 'pop', -22)
 # 14: yellow, the neighbours
-c(W(165), 'whoosh', -13, dur=0.6); c(W(166), 'squelch', -17, dur=0.4); c(58.3, 'footsteps', -19, n=6); c(W(173), 'boing', -23); c(W(175), 'downer', -19); c(60.9, 'creak', -19, dur=0.4)
+c(58.1, 'whoosh', -13, dur=0.6); c(58.3, 'squelch', -17, dur=0.4); c(58.0, 'footsteps', -20, n=6); c(W(173), 'boing', -23); c(W(175), 'downer', -19); c(60.9, 'creak', -19, dur=0.4)
 # 15: sneak, THE GROWL
-c(W(176), 'whoosh', -20, dur=0.7); c(61.4, 'footsteps', -21, n=2); f(GROWL, 'growl', -6.5, 0.8); c(W(184, .25), 'squeak', -16); c(W(187), 'squeak', -20)
+c(W(176), 'whoosh', -20, dur=0.7); c(62.35, 'footsteps', -22, n=3); f(GROWL, 'growl', -6.5, 0.8); c(W(184, .25), 'squeak', -16); c(W(187), 'squeak', -20)
 # 16: the biggest loaf
 c(W(193), 'slidewhistle', -23, dur=0.5); c(W(195), 'wood_scrape', -19, dur=0.4); c(W(196, .25), 'whoosh', -16, dur=0.4); c(W(198, .3), 'thud', -12); c(W(199, .2), 'sob', -22, pitch=190); c(68.6, 'wood_scrape', -18, dur=0.5)
 # 17: the next evening, orange
