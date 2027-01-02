@@ -14,9 +14,14 @@
    "2027-01-02 04:33 UTC",
    "voice",
    "the user's take, 84.1 s raw"
+  ],
+  [
+   "2027-01-02 04:44 UTC",
+   "storyboard",
+   "storyboard v1 and tested route"
   ]
  ],
- "stage": "voice",
- "note": "the user's take, 84.1 s raw",
- "time": "2027-01-02 04:33 UTC"
+ "stage": "storyboard",
+ "note": "storyboard v1 and tested route",
+ "time": "2027-01-02 04:44 UTC"
 }
