@@ -44,7 +44,7 @@ function world() {
   // ------------------------------------------------ the people
   /** [from, to, waypoints]: on foot from one place to the next, planted steps. */
   const walkOn = (o, T, list) => { for (const [t0, t1, pts] of list) { if (T < t0 || T > t1) continue; const len = pts.slice(1).map((p, i) => Math.hypot(p[0] - pts[i][0], p[1] - pts[i][1])), all = len.reduce((a, b) => a + b, 0); let d = all * sm(0, 1, (T - t0) / (t1 - t0)), i = 0; while (i < len.length - 1 && d > len[i]) d -= len[i++]; const u = Math.min(1, d / Math.max(0.01, len[i])), ph = ((T - t0) / 0.2) % 2; return { ...o, vis: true, x: lerp(pts[i][0], pts[i + 1][0], u), z: lerp(pts[i][1], pts[i + 1][1], u), y: 0.05 * Math.abs(Math.sin(Math.PI * ph)), marks: { legs: ph < 1 ? 'run' : 'runL' }, pose: o.pose === 'mitts' ? 'mitts' : 'stand', lean: 0.05, sx: 1 }; } return o; };
-  const HIDE = [-2.35, DOORZ + 0.9], MIT_M = [-0.45, 5.35], MIT_G = [0.55, 5.35], MGP = [0.98, 4.5], POST = [0.2, DOORZ - 0.5], PRY = [-0.3, DOORZ - 0.35], SEATM = [MANS[0], MANS[1]], IN = [-0.4, 1.45];
+  const HIDE = [-2.35, DOORZ + 0.9], MIT_M = [-0.45, 5.35], MIT_G = [0.55, 5.35], MGP = [0.35, 4.5], POST = [0.2, DOORZ - 0.5], PRY = [-0.3, DOORZ - 0.35], SEATM = [MANS[0], MANS[1]], IN = [-0.4, 1.45];
   const man = figure('man', LOOKS.man), mgr = figure('mgr', LOOKS.mgr), pia = figure('pian', LOOKS.pian), wom = figure('wom', LOOKS.wom);
   const AUD = []; { let n = 0; ROWS.forEach((z, r) => SEATS.forEach((x, q) => { if (r === 3 && (x === MANS[0] || x === WOM[0])) return; const k = (r * 8 + q * 3 + r) % 22, c = figure(`col-${n++}`, FOLK[k], r === 0 || r >= 4 ? 1 : 1.5); AUD.push({ c, x, z, r, q, n: k }); })); }
   early.push((T) => {
@@ -71,26 +71,26 @@ function world() {
       else if (within(T, W(159) - 1.2, W(173) + 1.2)) { const cl = within(T, W(166) - 0.1, W(166) + 0.15) || within(T, W(166) + 0.3, W(166) + 0.5); o = { ...o, x: -0.8, z: DOORZ + 0.42, turn: 0.15, pose: T < W(166) - 0.4 ? 'stand' : T < W(168) ? (cl ? 'clapC' : 'clapO') : T < W(171) - 0.05 ? 'atSelf' : 'atStage', expr: T < W(166) - 0.4 ? 'worried' : T < W(168) ? 'happy' : T < W(171) ? 'smug' : 'sad' }; }
       else if (T > W(204)) { const u = sm(W(221) - 0.1, W(221) + 0.35, T); o = { ...o, x: lerp(0.0, -0.55, u), z: DOORZ + 0.62, y: -0.06, turn: 0.4, marks: { legs: 'seat' }, floor: 0, pose: T > W(223) - 0.05 && T < W(226) + 0.25 ? 'offerR' : 'stand', expr: T < W(213) ? 'sad' : T < LAND2 ? 'surprised' : T < W(221) ? 'smug' : 'happy' }; }
       else o.vis = false;
-      o = walkOn(o, T, [[W(38) - 0.25, W(44), [[BOOTH[0] + 0.45, BOOTH[1] + 0.25], [0, DOORZ], IN, SEATM]], [W(62) - 1.1, W(62) + 0.35, [SEATM, IN, MIT_M]], [W(74) - 0.3, W(74) + 1.1, [MIT_M, IN]], [W(99) - 2.0, W(99) - 0.1, [IN, [-0.4, DOORZ - 0.5], [-0.5, DOORZ + 0.34]]], [SLAM + 0.15, SLAM + 1.5, [[-0.62, DOORZ + 1.14], HIDE]], [W(159) - 1.2, W(159) - 0.35, [HIDE, [-0.8, DOORZ + 0.42]]], [W(173) + 0.3, W(173) + 1.2, [[-0.8, DOORZ + 0.42], HIDE]]]);
-      set(man, o); }
+      o = walkOn(o, T, [[W(38) - 0.25, W(44), [[BOOTH[0] + 0.45, BOOTH[1] + 0.25], [0, DOORZ], IN, SEATM]], [W(62) - 1.1, W(62) + 0.35, [SEATM, IN, MIT_M]], [W(74) - 0.3, W(74) + 1.1, [MIT_M, IN]], [W(99) - 1.25, W(99) + 0.25, [IN, [-0.4, DOORZ - 0.5], [-0.5, DOORZ + 0.34]]], [SLAM + 0.15, SLAM + 1.5, [[-0.62, DOORZ + 1.14], HIDE]], [W(159) - 1.2, W(159) - 0.35, [HIDE, [-0.8, DOORZ + 0.42]]], [W(173) + 0.3, W(173) + 1.2, [[-0.8, DOORZ + 0.42], HIDE]]]);
+      set(man, o); man.behind = T >= SHOVE && T < LAND1 + 0.05; }
     // ---- the manager
     { let o = { x: 0.75, z: 5.2, expr: 'angry', pose: 'hips', turn: -0.35 }; const m = mouthAt(T, 86, 87, 'yell', 'angry');
       if (T < W(19)) { o.expr = within(T, W(5), W(16)) ? (within(T, W(5), W(5) + 0.8) ? 'surprised' : 'angry') : 'angry'; if (T > W(5) && T < W(9)) o.pose = 'stunned'; }
-      else if (T < SHOVE - 0.35) { const p = steps(T, W(19), SHOVE - 0.4, [0.75, 5.2], [0.25, 1.3]); o = { ...o, x: p.x, z: p.z, y: p.y, marks: p.legs ? { legs: p.legs } : {}, turn: -0.6, pose: p.on ? 'stand' : 'atStage' }; }
-      else if (T < SHOVE + 0.5) { const u = sm(SHOVE - 0.35, SHOVE, T); o = { ...o, x: lerp(0.25, 0.1, u), z: 1.3, turn: -0.6, pose: T < SHOVE - 0.05 ? 'offerL' : 'push' }; if (o.pose === 'push') o.sx = -1; }
-      else if (T < W(49) - 0.6) { const p = steps(T, SHOVE + 0.6, SHOVE + 2.6, [0.1, 1.3], [0.98, 4.5]); o = { ...o, x: p.x, z: p.z, y: p.y, marks: p.legs ? { legs: p.legs } : {}, expr: 'smug' }; }
-      else if (T < W(62) - 0.4) { o = { x: 0.98, z: 4.5, turn: -0.3, pose: 'chin', expr: T < W(54) ? 'smug' : T < W(59) ? 'angry' : 'surprised' }; }
+      else if (T < SHOVE - 0.35) { const p = steps(T, W(19), SHOVE - 0.4, [0.75, 5.2], [0.42, 1.3]); o = { ...o, x: p.x, z: p.z, y: p.y, marks: p.legs ? { legs: p.legs } : {}, turn: -0.6, pose: p.on ? 'stand' : 'atStage' }; }
+      else if (T < SHOVE + 0.5) { const u = sm(SHOVE - 0.35, SHOVE, T); o = { ...o, x: lerp(0.42, 0.28, u), z: 1.3, turn: -0.6, pose: T < SHOVE - 0.05 ? 'offerL' : 'push' }; if (o.pose === 'push') o.sx = -1; }
+      else if (T < W(49) - 0.6) { const p = steps(T, SHOVE + 0.6, SHOVE + 2.6, [0.28, 1.3], [0.35, 4.5]); o = { ...o, x: p.x, z: p.z, y: p.y, marks: p.legs ? { legs: p.legs } : {}, expr: 'smug' }; }
+      else if (T < W(62) - 0.4) { o = { x: 0.35, z: 4.5, turn: -0.3, pose: 'chin', expr: T < W(54) ? 'smug' : T < W(59) ? 'angry' : 'surprised' }; }
       else if (T < W(74) - 0.25) { o = { x: 0.55, z: 5.35, turn: -0.45, pose: T < MIT[0] - 0.25 ? 'stand' : T < MIT[0] + 0.25 ? 'offerL' : T < W(69) ? 'stand' : T < MIT[1] - 0.1 ? 'offerL' : T < W(73) ? 'clapO' : 'hips', expr: T < MIT[1] + 0.2 ? 'angry' : 'smug' }; if (within(T, W(71), W(73) - 0.1)) o.pose = Math.floor(T * 9) % 2 ? 'clapO' : 'clapC'; }
-      else if (T < W(86) - 0.7) { o = { x: 0.98, z: 4.5, expr: 'angry', pose: 'hips' }; }
+      else if (T < W(86) - 0.7) { o = { x: 0.35, z: 4.5, expr: 'angry', pose: 'hips' }; }
       else if (T < W(99) - 0.9) { const hit = HIT.some((t) => within(T, t - 0.03, t + 0.14)); o = { x: 0.2, z: DOORZ - 0.5, turn: 0.2, pose: T < W(91) - 0.25 ? 'gripW' : hit ? 'hamHit' : 'ham', expr: m || (T > HIT[2] + 0.5 ? 'smug' : 'angry') }; if (T < W(87) + 0.4) o.pose = 'stunned'; }
       else if (T < W(119)) { const t1 = W(111), t2 = W(114); o = { x: 0.28, z: DOORZ - 0.35, turn: -0.5, pose: T < t1 - 0.25 ? 'stand' : T < t2 - 0.2 ? 'offerL' : T < SLAM - 0.35 ? 'offerL' : T < SLAM + 0.35 ? 'push' : 'hips', expr: T < SLAM ? 'angry' : 'smug', lean: within(T, t1, t1 + 0.3) || within(T, t2, t2 + 0.3) ? 0.16 : 0, sx: within(T, SLAM - 0.35, SLAM + 0.35) ? -1 : 1 }; }
-      else if (T < W(173) - 0.9) { o = { x: 0.98, z: 4.5, turn: -0.2, pose: 'hips', expr: 'smug' }; if (T > W(140)) { o.expr = 'worried'; o.pose = 'stand'; } if (T > W(145) - 0.05) { o.expr = 'stunned'; o.pose = 'stunned'; } if (T > W(151)) { o.expr = 'surprised'; o.pose = 'chin'; } if (T > W(158)) { o.expr = 'sad'; o.pose = 'stand'; } }
-      else if (T < BAG2) { const p = steps(T, W(173) - 0.9, W(175) + 0.1, [0.98, 4.5], [-0.25, 1.15]); o = { x: p.x, z: p.z, y: p.y, marks: p.legs ? { legs: p.legs } : {}, turn: -0.4, pose: 'stand', expr: 'sad' }; const cp = clapPose(T, CLAPS_MGR); if (T > W(180) - 0.1) { o.pose = 'clapO'; o.expr = 'worried'; } if (cp) o.pose = cp; if (T > W(185) - 0.07) { o.expr = T < W(200) ? 'shout' : 'worried'; if (!cp) o.pose = 'clapO'; } if (within(T, W(186) + 0.4, W(200))) { o.pose = Math.floor((T - W(186)) * 3.2) % 2 ? 'clapC' : 'clapO'; o.expr = 'happy'; } }
-      else if (T < LAND2) { const u = (T - BAG2) / (LAND2 - BAG2), a = [-0.25, 1.15], door = [0, DOORZ], v = 0.62; const p = u < v ? [lerp(a[0], door[0], u / v), lerp(a[1], door[1], u / v)] : [lerp(door[0], LAND2P[0], (u - v) / (1 - v)), lerp(door[1], LAND2P[1], (u - v) / (1 - v))]; o = { x: p[0], z: p[1], y: 1.05 * Math.sin(Math.PI * u) - 0.16 * u, pose: 'cheer', expr: 'scream', marks: { legs: 'runL' }, lean: -0.4 * Math.sin(Math.PI * u) }; }
+      else if (T < W(173) - 0.9) { o = { x: 0.35, z: 4.5, turn: -0.2, pose: 'hips', expr: 'smug' }; if (T > W(140)) { o.expr = 'worried'; o.pose = 'stand'; } if (T > W(145) - 0.05) { o.expr = 'stunned'; o.pose = 'stunned'; } if (T > W(151)) { o.expr = 'surprised'; o.pose = 'chin'; } if (T > W(158)) { o.expr = 'sad'; o.pose = 'stand'; } }
+      else if (T < BAG2) { const p = steps(T, W(173) - 0.9, W(175) + 0.1, [0.35, 4.5], [-0.25, 1.15]); o = { x: p.x, z: p.z, y: p.y, marks: p.legs ? { legs: p.legs } : {}, turn: -0.4, pose: 'stand', expr: 'sad' }; const cp = clapPose(T, CLAPS_MGR); if (T > W(180) - 0.1) { o.pose = 'clapO'; o.expr = 'worried'; } if (cp) o.pose = cp; if (T > W(185) - 0.07) { o.expr = T < W(200) ? 'shout' : 'worried'; if (!cp) o.pose = 'clapO'; } if (within(T, W(186) + 0.4, W(200))) { o.pose = Math.floor((T - W(186)) * 3.2) % 2 ? 'clapC' : 'clapO'; o.expr = 'happy'; } }
+      else if (T < LAND2) { const u = (T - BAG2) / (LAND2 - BAG2), a = [-0.25, 1.15], door = [0, DOORZ], v = 0.62; const p = u < v ? [lerp(a[0], door[0], u / v), lerp(a[1], door[1], u / v)] : [lerp(door[0], LAND2P[0], (u - v) / (1 - v)), lerp(door[1], LAND2P[1], (u - v) / (1 - v))]; o = { x: p[0], z: p[1], y: 1.05 * Math.sin(Math.PI * u) - 0.16 * u, pose: 'cheer', expr: 'scream', marks: { legs: 'runL' }, lean: -0.2 * Math.sin(Math.PI * u) }; }
       else if (T < W(222) - 0.65) o = { x: LAND2P[0], z: LAND2P[1], y: -0.16, pose: 'shrug', expr: 'stunned', marks: { legs: 'seat' } };
       else { const sit = W(222) + 0.25, p = steps(T, W(222) - 0.65, sit, [LAND2P[0], LAND2P[1]], [0.45, DOORZ + 0.72]); o = { x: p.x, z: p.z, y: T > sit ? -0.06 : p.y - 0.16 * (1 - sm(W(222) - 0.65, W(222) - 0.35, T)), marks: T > sit ? { legs: 'seat' } : p.legs ? { legs: p.legs } : {}, turn: -0.4, pose: T > W(225) + 0.05 ? 'offerL' : 'stand', expr: T < W(223) ? 'sad' : T < W(225) ? 'surprised' : 'happy', floor: 0 }; }
-      o = walkOn(o, T, [[W(62) - 0.75, W(62) + 0.35, [MGP, MIT_G]], [W(74) - 0.3, W(74) + 0.8, [MIT_G, MGP]], [W(86) - 1.1, W(86) - 0.1, [MGP, POST]], [W(99) - 1.2, W(99) - 0.5, [POST, PRY]], [W(119) - 0.1, W(119) + 2.4, [PRY, MGP]]]);
-      set(mgr, o); }
+      o = walkOn(o, T, [[W(62) - 0.75, W(62) + 0.35, [MGP, MIT_G]], [W(74) - 0.3, W(74) + 0.8, [MIT_G, MGP]], [W(86) - 1.1, W(86) - 0.1, [MGP, POST]], [W(99) - 1.2, W(99) - 0.5, [POST, PRY]], [W(119) - 0.1, W(119) + 2.4, [PRY, MGP]], [W(159) - 0.9, W(159) - 0.1, [MGP, [1.05, 4.5]]]]); if (T > W(159) - 0.1 && T <= W(171)) o = { ...o, x: 1.05 }; else o = walkOn(o, T, [[W(171), W(173) - 0.95, [[1.05, 4.5], MGP]]]);
+      set(mgr, o); mgr.behind = T >= BAG2 && T < LAND2 + 0.05; }
     // ---- the pianist, behind the keys
     { const play = Math.sin(T * 7.4) > 0 ? 'keys' : 'keysUp'; let o = { x: PIAN[0], z: PIAN[1], y: STAGE, floor: STAGE, marks: { legs: 'seat' }, pose: play, expr: Math.sin(T * 0.9) > 0 ? 'happy' : 'sleepy', turn: -0.15, lean: 0.03 * Math.sin(T * 2.3) };
       if (within(T, W(23) - 0.25, W(23) + 0.8)) { o.pose = 'keysUp'; o.expr = 'angry'; o.turn = 0.35; }
@@ -99,7 +99,7 @@ function world() {
       if (within(T, W(204), W(213))) o.expr = 'surprised';
       set(pia, o); }
     // ---- the woman with the handbag
-    { const up = within(T, W(38) - 0.25, W(49)) || within(T, W(200) - 0.2, BAG2 + 1.0); let o = { x: up ? (T < W(100) ? -0.5 : -0.75) : WOM[0], z: up ? 1.45 : WOM[1], marks: up ? {} : { legs: 'seat' }, pose: 'bagLow', expr: 'smug', turn: 0.4 };
+    { const up = within(T, W(38) - 0.25, W(49)) || within(T, W(200) - 0.2, BAG2 + 1.0); let o = { x: up ? (T < W(100) ? -0.35 : -0.9) : WOM[0], z: up ? 1.45 : WOM[1], marks: up ? {} : { legs: 'seat' }, pose: 'bagLow', expr: 'smug', turn: 0.4 };
       const first = T < W(100), t = first ? BAG1 : BAG2, to = first ? [MANS[0], MANS[1]] : [mgr.group.position.x, mgr.group.position.z];
       if (up) { o.pose = T < t - 0.55 ? 'bagLow' : T < t - 0.05 ? 'bagUp' : T < t + 0.4 ? 'bagHit' : 'bagLow'; o.expr = (first ? mouthAt(T, 38, 41, 'yell', 'angry') : mouthAt(T, 206, 209, 'yell', 'angry')) || (T > t ? 'smug' : 'angry'); }
       set(wom, o); if (up && side(wom, to[0], to[1], T) < 0) { o.pose += 'L'; set(wom, o); } }
@@ -158,16 +158,16 @@ function world() {
 /** One beat: a window on the shared world. stars: who the beat is about (everyone else is background for the framing audit). */
 function beat(s, stars, keys, focus) {
   const g = world(), w = new World(); w.scene = g.scene; w.cards = g.cards.slice(); w.sun = g.sun; w.grade = g.grade; w.C = g.C; w.api = g.api; w.len = s.to - s.from;
-  w.update = (t) => { const T = s.from + t; w.T = T; for (const c of g.cards) c.extra = !stars.includes(c.name); const f = g.run(T, w.camera); w.dof = { focus: f, strength: 0.12 * f }; };
+  w.update = (t) => { const T = s.from + t; w.T = T; for (const c of g.cards) c.extra = !stars.some((q) => (typeof q === 'string' ? q === c.name : q[0] === c.name && T >= q[1] && T < q[2])); const f = g.run(T, w.camera); w.dof = { focus: f, strength: 0.12 * f }; };
   const at = (i) => wordAt(WORDS, s, i); w.keyTimes = keys.map(at); w.focus = focus.map(([name, words, minArea = 0.02]) => ({ name, obj: () => g.C[name].mesh, minArea, times: words.map((i) => Math.min(w.len, at(i) + 0.2)) })); return w;
 }
 // ================================================================ the beats: [first word, whom it is about, key words, who must be seen]
 const BEATS = [
-  [0, ['man'], [5, 10], [['man', [5, 13]]]], [14, ['pian'], [17, 22], [['pian', [22], 0.01]]], [24, ['man', 'mgr'], [28, 31, 35], [['man', [35], 0.02]]], [38, ['wom', 'man'], [40, 46], [['wom', [40]], ['man', [48]]]],
+  [0, ['man'], [5, 10], [['man', [5, 13]]]], [14, ['pian'], [17, 22], [['pian', [22], 0.01]]], [24, ['man', 'mgr'], [28, 31, 35], [['man', [35], 0.02]]], [38, ['wom', ['man', W(44) + 0.3, LEN]], [40, 46], [['wom', [40]], ['man', [48]]]],
   [49, ['mgr'], [52, 56, 59], [['mgr', [52, 59]]]], [62, ['man', 'mgr'], [65, 67, 73], [['man', [73]]]], [74, ['man'], [80, 84], [['man', [80, 84]]]], [86, ['mgr'], [87, 92, 97], [['mgr', [87, 92]]]],
-  [99, ['man'], [101, 107], [['man', [102, 107]]]], [109, ['mgr', 'man'], [111, 116], [['mgr', [111, 118]]]], [119, [], [123, 127], []], [129, ['pian'], [132, 136], [['pian', [132, 136]]]],
+  [99, ['man'], [101, 107], [['man', [102, 107]]]], [109, ['mgr', ['man', 0, SLAM - 0.2]], [111, 116], [['mgr', [111, 118]]]], [119, [], [123, 127], []], [129, ['pian'], [132, 136], [['pian', [132, 136]]]],
   [140, ['pian'], [142, 144], [['pian', [142, 144]]]], [145, ['mgr'], [148], [['mgr', [148]]]], [151, ['mgr'], [154, 157], [['mgr', [157], 0.01]]], [159, ['man'], [166, 171], [['man', [166, 171]]]],
-  [173, ['mgr'], [178, 180, 185], [['mgr', [180, 185]]]], [186, ['pian'], [188, 197, 199], [['pian', [198], 0.005]]], [200, ['wom', 'mgr'], [204, 210], [['wom', [202]]]], [213, ['man', 'mgr'], [221, 223, 226], [['man', [221, 226]], ['mgr', [226]]]],
-].map(([word, stars, keys, focus]) => ({ word, build: (s) => beat(s, stars, keys, focus) }));
+  [173, [['mgr', W(175) - 0.15, LEN]], [178, 180, 185], [['mgr', [180, 185]]]], [186, ['pian'], [188, 197, 199], [['pian', [198], 0.005]]], [200, [['wom', W(202) + 0.3, W(210) + 0.1], ['mgr', W(209), LEN]], [204, 210], [['wom', [202]]]], [213, ['man', 'mgr'], [221, 223, 226], [['man', [221, 226]], ['mgr', [226]]]],
+].map(([word, stars, keys, focus]) => ({ word, size: [14, 86, 109, 186, 200].includes(word) ? 'wide' : undefined, build: (s) => beat(s, stars, keys, focus) }));
 const SHOTS = onWords(WORDS, BEATS); SHOTS[SHOTS.length - 1].to = LEN;
-export default film({ words: WORDS, tech: { pcss: true, ao: true, sunSize: 0.018 }, shots: SHOTS.map((s) => ({ from: s.from, to: s.to, build: () => s.build(s) })) });
+export default film({ words: WORDS, tech: { pcss: true, ao: true, sunSize: 0.018 }, shots: SHOTS.map((s) => ({ from: s.from, to: s.to, size: s.size, build: () => s.build(s) })) });
