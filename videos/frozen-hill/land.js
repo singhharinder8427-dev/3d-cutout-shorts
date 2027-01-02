@@ -39,10 +39,11 @@ export function clayMaterial() {
     s.vertexShader = 'attribute vec2 fz; varying vec2 vF; varying vec3 vW; varying vec3 vNw;\n' + s.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n vF = fz; vW = position; vNw = normal;');
     s.fragmentShader = 'uniform sampler2D tC, tN; uniform float snow; varying vec2 vF; varying vec3 vW; varying vec3 vNw;\n' + NOISE + s.fragmentShader.replace('#include <map_fragment>', `
       vec2 uv1 = vec2(vW.x, vW.z - vF.y - vW.y * 0.9) * 0.27, uv2 = vec2(vW.x, vW.z - vF.y) * 0.07 + 0.37; vec3 kk = mix(texture2D(tC, uv1).rgb, texture2D(tC, uv2).rgb, 0.4); kk *= 1.05;
-      float fr = smoothstep(0.30, 0.62, vF.x + 0.32 * (vq(vW.xz * 5.0 + vW.y * 3.0) - 0.5) + 0.2 * (vq(vW.xz * 17.0) - 0.5)); float fur = 0.84 + 0.16 * vq(vec2(vW.x * 30.0, vW.z * 30.0 + vW.y * 38.0)); vec3 ice = mix(vec3(0.80, 0.89, 0.97), vec3(0.97, 0.985, 1.0), vq(vec2(vW.x * 2.3, vW.z * 2.3 + vW.y * 3.1))) * fur; ice = mix(ice, kk * 1.5, 0.16);
+      float fr = smoothstep(0.30, 0.62, vF.x + 0.32 * (vq(vW.xz * 5.0 + vW.y * 3.0) - 0.5) + 0.2 * (vq(vW.xz * 17.0) - 0.5)); float fur = 0.84 + 0.16 * vq(vec2(vW.x * 30.0, vW.z * 30.0 + vW.y * 38.0)); vec3 ice = mix(vec3(0.56, 0.68, 0.80), vec3(0.78, 0.84, 0.90), vq(vec2(vW.x * 2.3, vW.z * 2.3 + vW.y * 3.1))) * fur; ice = mix(ice, kk * 1.5, 0.16);
       float sn = snow * smoothstep(0.6, 0.9, vNw.y) * smoothstep(0.42, 0.66, vq(vW.xz * 0.9) * 0.6 + vq(vW.xz * 3.1) * 0.35); vec3 cc = mix(mix(kk, ice, fr), vec3(0.91, 0.94, 0.98), sn * 0.8); diffuseColor.rgb *= cc;`)
       .replace('#include <roughnessmap_fragment>', '#include <roughnessmap_fragment>\n roughnessFactor = max(mix(roughnessFactor, 0.9, fr), mix(0.95, 0.44, smoothstep(0.25, 0.65, vNw.y)));')
-      .replace('#include <normal_fragment_maps>', `vec3 nn = texture2D(tN, uv1).xyz * 2.0 - 1.0; normal = normalize(normal + mix(0.75, 0.35, fr) * (viewMatrix * vec4(nn.x, 0.0, nn.y, 0.0)).xyz);`); };
+      .replace('#include <normal_fragment_maps>', `vec3 nn = texture2D(tN, uv1).xyz * 2.0 - 1.0; normal = normalize(normal + mix(0.75, 0.35, fr) * (viewMatrix * vec4(nn.x, 0.0, nn.y, 0.0)).xyz);`)
+      .replace('#include <opaque_fragment>', 'outgoingLight = totalDiffuse + min(totalSpecular, vec3(0.15)) + totalEmissiveRadiance;\n#include <opaque_fragment>'); };       // wet, but no glare along its edges
   return m;
 }
 /** A grid mesh over uneven x and z lines, heights from f. */
