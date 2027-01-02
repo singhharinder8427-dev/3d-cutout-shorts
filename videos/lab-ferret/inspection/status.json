@@ -14,9 +14,14 @@
    "2027-01-02 04:33 UTC",
    "voice",
    "take received, timing it"
+  ],
+  [
+   "2027-01-02 04:35 UTC",
+   "storyboard",
+   "take matches the script; 80.7 s trimmed to 73.7 s, pauses only"
   ]
  ],
- "stage": "voice",
- "note": "take received, timing it",
- "time": "2027-01-02 04:33 UTC"
+ "stage": "storyboard",
+ "note": "take matches the script; 80.7 s trimmed to 73.7 s, pauses only",
+ "time": "2027-01-02 04:35 UTC"
 }
