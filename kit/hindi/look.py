@@ -18,7 +18,7 @@ if __name__ == '__main__':
     if not ps: sys.exit(__doc__)
     for p in ps:
         for name, im in frames(p):
-            r, g, b, m, lo, hi = one(im); why = [] if r > g and b > g else ['shadows ' + ('olive' if b <= g < r else 'teal' if r <= g < b else 'green')]
-            if night: why += [f'too {"bright" if m > 75 else "dark"}'] * (not 45 <= m <= 75) + ['blacks are grey'] * (lo > 30) + ['no bright lamp'] * (hi < 150)
+            r, g, b, m, lo, hi = one(im); why = [] if r > g and b > g else ['shadows ' + ('olive or green' if b <= g else 'teal')]
+            if night: why += [f'too {"bright" if m > 75 else "dark"}'] * int(not 45 <= m <= 75) + ['blacks are grey'] * int(lo > 30) + ['no bright lamp'] * int(hi < 150)
             n += 1; bad += bool(why); print(f"{'FAIL' if why else 'PASS'}  {name}: shadow #{round(r):02x}{round(g):02x}{round(b):02x}, mean {m:.0f}, dark {lo:.0f}, bright {hi:.0f}  {', '.join(why)}")
     print(f'{n - bad} of {n} pictures pass'); sys.exit(1 if bad or not n else 0)
