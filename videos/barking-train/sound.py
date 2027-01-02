@@ -11,7 +11,7 @@ f('snort', -9.8, 0.45); f('bark_train', -13.0, 0.3); f('dog', -10.3, 0.3); f('br
 # ---- air
 c(0, 'birds', -30, 0.4, dur=30); c(62.6, 'birds', -29, 0.4, dur=LEN - 62.8)
 # ---- 1: stick on the board, leaves, passengers, deer
-c(W(2, .10), 'knock', -17, n=1); c(W(4, .05), 'knock', -16, n=2); c(EV['bark'][1] + .12, 'rustle', -19, dur=.9); c(4.0, 'whoosh', -18, dur=.6); c(W(14, .04), 'gasp', -19, pitch=260); c(W(14, .1), 'thud', -18); c(5.68, 'whoosh', -17, dur=.55); c(EV['hop'] + .25, 'rustle', -17, dur=.8)
+c(W(2, .10), 'knock', -17, n=1); c(W(4, .05), 'knock', -16, n=2); c(EV['bark'][1] + .12, 'rustle', -19, dur=.9); c(4.0, 'whoosh', -18, dur=.6); c(W(14, .04), 'gasp', -19, pitch=260); c(W(14, .1), 'thud', -18); c(5.55, 'whoosh', -17, dur=.55); c(EV['hop'] + .15, 'rustle', -17, dur=.8)
 # ---- 2: the button, the snort, the dog
 c(6.95, 'whoosh', -18, dur=.5); c(EV['press'], 'clicks', -13, n=1); c(EV['snort'][0] + .1, 'rustle', -16, dur=1.2); c(W(30, .3), 'whoosh', -21, dur=.5); c(EV['dive'] - .05, 'wood_scrape', -16, dur=.35); c(EV['dive'] + .34, 'thud', -15)
 for k in range(5): c(EV['dive'] + .40 + .12 * k, 'clicks', -21, n=2)
