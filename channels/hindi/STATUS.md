@@ -4,7 +4,7 @@ Only Hindi videos. Update after every Hindi Short. Moved here from `START_HERE.m
 
 ## Being made in other chats: do not touch (Standing Order 30)
 Each belongs to the chat that is making it. Do not open its folder, use its notes or report on it, unless the user started this chat for that video. Its progress is in its own folder, not here.
-- None at the moment.
+- **No One Takes Photos in This Village** (`videos/no-photos-village/`, branch `claude/funny-curie-1vddnj`, 2 Jan 2027).
 
 ## The last long film
 **"The House With One Extra Hand"** (`videos/poona-house/`, finished 1 Jan 2027, Hindi, real case, Poona 1928, 16:26, 1920x1080, 9 chapters): the Ketkar house poltergeist, an orphan of eight, and a hand nobody sees.
