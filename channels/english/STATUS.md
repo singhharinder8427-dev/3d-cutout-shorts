@@ -9,7 +9,7 @@ The channel has **no mascot: never put a character in the branding.** Files, col
 **New people since 30 Dec 2026 (rule E10):** every new film uses the locked style in `kit/english/`. First used in batch english-2 (five films, below). What it can and cannot do yet: its README.
 
 ## The next 10 films: the test of the report (rule E13, 2 Jan 2027)
-Every film has the like button (E12) and the first 20 seconds of E11. Take the first free slot, write the film's name in it, and put the slot's plan in `results.csv` with the numbers 48 hours after the upload.
+Every film follows the first 20 seconds of E11. **No like button: the user dropped it on 2 Jan 2027 (E12).** The subscribe button of the report's test uses the same sign: ask the user before using it. Take the first free slot, write the film's name in it, and put the slot's plan in `results.csv` with the numbers 48 hours after the upload.
 | Slot | Topic | Last gag | Subscribe button | Film |
 |---|---|---|---|---|
 | 1 | strange trick | short | yes | |

@@ -71,7 +71,8 @@ The numbers behind E11 to E13, and what we could and could not confirm: `NOTES.m
 - **Something new in every line from 5 to 20 s:** a new problem, place, person or turn. No line that only repeats the mockery.
 - **Topic:** an ordinary person, town or animal doing a strange physical thing, with something to lose (a harvest, a catch, a season). War and dated history only now and then.
 
-## E12. The like button in the middle of every film (user, 2 Jan 2027)
+## E12. The like button in the middle of every film (user, 2 Jan 2027). DROPPED the same day
+**Not in force.** The user, later on 2 Jan 2027, translated from Hindi: "for now let us drop that idea" of asking for likes in the video. Put no like button in a film until they ask again. The code (`kit/ask.js`) stays, unused. Kept for the record:
 "I also want you to add something in the video so that in short, to encourage people to like our video. I think we should add it in mid of the video or something where the suitable place is."
 - **What:** a small button that pops up over the picture for 2.4 s, is pressed, turns blue and goes (`kit/ask.js`). Nothing is spoken: the story never stops, and the user records nothing extra.
 - **Where (our choice, to be corrected by the user's word and the numbers):** the moment the audience first sees that the hero was right, between 40% and 75% of the film, and gone before the last "You see" fact starts. People are happiest there and still want to know why it works. Never in the first 20 s, never over the biggest gag or a reveal.

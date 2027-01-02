@@ -144,10 +144,10 @@ function english() {
   const lastW = words(last).length; add('LOOK', 'last line', `${lastW} words, about ${((lastW / 200) * 60).toFixed(1)} s (a "short gag" film: 12 words or fewer, E13)`);
   // the like button: ask.json = { kind, word, text } or a list
   const f = path.join(isDir ? target : path.dirname(target), 'ask.json');
-  if (!fs.existsSync(f)) return add('FAIL', 'like button', 'no ask.json: {"kind": "like", "word": <index of the word it pops up on>, "text": "Like if ..."} (E12)');
+  if (!fs.existsSync(f)) return;      // no button: the like button was dropped (E12, 2 Jan 2027)
   let asks; try { asks = [JSON.parse(fs.readFileSync(f, 'utf8'))].flat(); } catch (e) { return add('FAIL', 'like button', `ask.json: ${e.message}`); }
   const likes = asks.filter((a) => a.kind === 'like'), subs = asks.filter((a) => a.kind === 'subscribe'), all = words(text), secs = all.length / 200 * 60;
-  if (likes.length !== 1 || subs.length > 1 || likes.length + subs.length !== asks.length) return add('FAIL', 'like button', 'exactly one "like", and at most one "subscribe"');
+  if (likes.length > 1 || subs.length > 1 || likes.length + subs.length !== asks.length) return add('FAIL', 'like button', 'at most one "like" and one "subscribe"');
   for (const a of asks) {
     const name = `${a.kind} button`, bad = [], k = a.word, where = k / all.length;
     if (!Number.isInteger(k) || k < 0 || k >= all.length) { add('FAIL', name, `word ${k}: the script has words 0 to ${all.length - 1}`); continue; }
