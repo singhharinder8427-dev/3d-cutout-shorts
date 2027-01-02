@@ -1,0 +1,123 @@
+{
+ "gate": "plan",
+ "round": 4,
+ "passed": true,
+ "time": "2027-01-02 03:12 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "643378e81b764081f99ad1c2fcf937ffa174ca7916390048250144197c2fa0a2",
+ "sources": "bbe87e271edf7893ec74134008a315acc889078259203e1ad0b73be570435c49",
+ "items": {
+  "T1": [
+   "pass",
+   "words.json has 238 words against 238 in script.txt, no differences, last line ends at 71.84 s with 'stamp.' (compared the two; vo.wav is 72.02 s)."
+  ],
+  "T2": [
+   "pass",
+   "Captions follow the take: 'Gotcha!' at 39.0 s is in words.json, script.txt and on the storyboard."
+  ],
+  "T3": [
+   "pass",
+   "tighten_cuts.json: 84.12 to 72.02 s by 38 cuts only, no speed factor in trim.py."
+  ],
+  "T4": [
+   "pass",
+   "trim.py cuts only stretches under -44 dB and leaves runs under 0.1 s; word list complete after the cuts. Judged by numbers and ASR, not by ear."
+  ],
+  "T5": [
+   "pass",
+   "Word rate 60-72 s is 3.0-3.4 words/s against 3.2-3.6 before it; 0.4 s quiet after 'stamp'."
+  ],
+  "B1": [
+   "pass",
+   "41.5-41.9 s the florist stands beside the barrel; at 42.0 s she is cut by the right edge and from 42.2 s the lens has swung to the office, so nothing vanishes in view; 42.87/42.90/42.93 s are continuous."
+  ],
+  "B2": [
+   "pass",
+   "Frame 0 shows the envelope marked THE CLERK'S DESK going to the slot; 0-4 s something happens in every second; the barrel is no longer walked through (2.0-3.0 s)."
+  ],
+  "B3": [
+   "pass",
+   "61.5-65.17 s only eyes and mouth show between hat brim and collar, no hair crown or moustache; the collar drops and moustache shows on 'the boss' (65.27-65.45 s)."
+  ],
+  "B4": [
+   "pass",
+   "Fisherman and lady are on screen 19-24 s, cheerful and startled; boss turns blue-pale with sweat 56.8-58 s; postman sad then delighted 50-61 s."
+  ],
+  "B5": [
+   "pass",
+   "Kit people with ginger, auburn, silver, dark waves, new clothes; 1954 harbour street differs from holes-in-boat's 1712 harbour in the dressing (post office, chandler's)."
+  ],
+  "B6": [
+   "pass",
+   "Office has shelves, window, clock, calendar, desks, lamp; street has postbox, barrel, stall, window boxes, bunting (stills 3-31 s)."
+  ],
+  "B7": [
+   "fail",
+   "Not repaired in look: 31.12-31.50 s the thrown tea is an opaque brown-orange braided string, arcing from the mug (31.18-31.32 s) and then hanging from the boss's hand to the floor (31.40-31.50 s). Fire dies and smoke works."
+  ],
+  "B8": [
+   "pass",
+   "Hero sounds named with times (rip 7.86, sleeve and tea 29.9-31.4, leap 37.5, whack 41.0); 31.06-31.58 s leaves room for the splash."
+  ],
+  "B9": [
+   "pass",
+   "camera.js: four climbs (3.1, 16.6, 45.8, 62 s), otherwise about 1.75 m."
+  ],
+  "B10": [
+   "pass",
+   "My own run on a copy of the scene: camera and pace lines all PASS, no clipping, and framing counts (head-cut, body-hidden, small) are zero in all 20 beats; 72.2-72.37 s only the hat brim touches the left edge."
+  ],
+  "B12": [
+   "pass",
+   "44.40-45.30 s: the boss's arm is a normal length at the desk card, and the clerk carries the pencil box out in both hands."
+  ],
+  "B11": [
+   "pass",
+   "25.0-26.4 s the boss holds the envelope with a suspicious face through 'decides it's a secret'; the lens leaves only on 'code'. The boss walks in behind the postman for 'the boss reads' and is clear from 54.2 s; the postman is walking in by 47.9 s."
+  ],
+  "EN-T1": [
+   "fail",
+   "Unchanged: measured 0.45 s under -40 dB at 15.68 s before 'Outside', just over the 0.42 s of finished takes; nothing over 0.35 s under -44 dB."
+  ],
+  "EN-B1": [
+   "pass",
+   "Sea, a boat mast, quay and lighthouse show at 16.0-17.2 s; thick grass with coloured flowers 0-2 s and 33-35 s; dusk light from 61 s."
+  ],
+  "EN-B4": [
+   "pass",
+   "Season (April 1954, spring), light and ground colours named once for the one place plus dusk at 60.8 s; stills show no orange veil. cool.py on my stills folder says +12.4 (brick, wood, red postbox), over the +6 band."
+  ],
+  "EN-B5": [
+   "pass",
+   "30.5 s: boss's shocked face fully clear, sleeve ablaze beside it, one big subject, natural colours."
+  ],
+  "EN-B2": [
+   "pass",
+   "No mascot or branding character anywhere."
+  ],
+  "EN-B3": [
+   "pass",
+   "The storyboard now has the Frozen fruit table by beat groups; in stills 0.4 s apart the view changes throughout, 50-53 s included (slow arc)."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B7",
+   "at": 31.4,
+   "what": "Thrown tea reads as a brown rope or string of beads, not liquid, for about 0.5 s (31.12-31.6 s). Make it a thin see-through splash that breaks apart, with drops landing and a wet patch; repair before the picture gate.",
+   "weight": "small"
+  },
+  {
+   "id": "EN-T1",
+   "at": 15.68,
+   "what": "0.45 s near-silence before 'Outside' still not shortened.",
+   "weight": "small"
+  },
+  {
+   "at": 47.0,
+   "what": "out/onego/report.json was written 7 s before the last change to folk.js, so it does not match the current scene; run the full one-go check again before the picture gate. My own stills show the desk envelope staying at 46.97-47.03 s.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The one serious fault of round 3, the florist vanishing at 42.9 s, is gone and I found no serious damage next to it; the tea still looks like a rope and the short pause is unchanged, both small. Judged from my own stills and level measurements; I cannot hear."
+}

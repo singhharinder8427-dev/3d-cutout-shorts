@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 3,
- "passed": false,
- "time": "2027-01-01 21:48 UTC",
+ "round": 4,
+ "passed": true,
+ "time": "2027-01-02 03:12 UTC",
  "subject": "storyboard.md",
  "subject_sha": "643378e81b764081f99ad1c2fcf937ffa174ca7916390048250144197c2fa0a2",
- "sources": "5ab8d5146da2f3e176afdfd6514f70c63e63f6480adc385555bbe793cabb4152",
+ "sources": "bbe87e271edf7893ec74134008a315acc889078259203e1ad0b73be570435c49",
  "items": {
   "T1": [
    "pass",
@@ -28,8 +28,8 @@
    "Word rate 60-72 s is 3.0-3.4 words/s against 3.2-3.6 before it; 0.4 s quiet after 'stamp'."
   ],
   "B1": [
-   "fail",
-   "Both old pop-ins are gone (the boss walks in from the left at 52.8 s; the disguised man is found by the pan at 61.5 s). New: the florist and her tulips, a large figure at the right of the picture at 42.87 s, vanish in one frame at 42.90 s (folk.js, put(fl, T, T < 42.9, ...))."
+   "pass",
+   "41.5-41.9 s the florist stands beside the barrel; at 42.0 s she is cut by the right edge and from 42.2 s the lens has swung to the office, so nothing vanishes in view; 42.87/42.90/42.93 s are continuous."
   ],
   "B2": [
    "pass",
@@ -53,7 +53,7 @@
   ],
   "B7": [
    "fail",
-   "The clerk's hand and mug now show at 30.95-31.1 s and the flames die, but the tea reads as a string of tan beads or nuts that hangs in front of the boss to his feet at 31.25-31.55 s."
+   "Not repaired in look: 31.12-31.50 s the thrown tea is an opaque brown-orange braided string, arcing from the mug (31.18-31.32 s) and then hanging from the boss's hand to the floor (31.40-31.50 s). Fire dies and smoke works."
   ],
   "B8": [
    "pass",
@@ -77,7 +77,7 @@
   ],
   "EN-T1": [
    "fail",
-   "Unchanged: a 0.7 s word gap before 'Outside'; the longest quiet under -40 dB is 0.455 s at 15.67 s (0.2 s under -44 dB, so it is a faint breath), just over the 0.42 s of finished takes. Numbers only."
+   "Unchanged: measured 0.45 s under -40 dB at 15.68 s before 'Outside', just over the 0.42 s of finished takes; nothing over 0.35 s under -44 dB."
   ],
   "EN-B1": [
    "pass",
@@ -102,33 +102,22 @@
  },
  "faults": [
   {
-   "id": "B1",
-   "at": 42.9,
-   "what": "Florist and tulips disappear in one frame while large in the picture (right side, as the boss 'fires'). Keep her until the lens has left her, or walk her out of the frame.",
-   "weight": "serious"
-  },
-  {
    "id": "B7",
-   "at": 31.3,
-   "what": "The thrown tea looks like a chain of beads or a rope hanging by the boss for about half a second, not liquid.",
+   "at": 31.4,
+   "what": "Thrown tea reads as a brown rope or string of beads, not liquid, for about 0.5 s (31.12-31.6 s). Make it a thin see-through splash that breaks apart, with drops landing and a wet patch; repair before the picture gate.",
    "weight": "small"
   },
   {
    "id": "EN-T1",
-   "at": 15.67,
-   "what": "About 0.45 s of near-silence before 'Outside' still not shortened.",
+   "at": 15.68,
+   "what": "0.45 s near-silence before 'Outside' still not shortened.",
    "weight": "small"
   },
   {
-   "at": 26.6,
-   "what": "About 0.4 s with nobody on screen (26.5-26.9 s) as the lens whips from the post office to the office.",
-   "weight": "small"
-  },
-  {
-   "at": 68.9,
-   "what": "The maker's out/onego/report.md is older than the scene and still lists framing FAILs; run the full one-go check again before the picture gate.",
+   "at": 47.0,
+   "what": "out/onego/report.json was written 7 s before the last change to folk.js, so it does not match the current scene; run the full one-go check again before the picture gate. My own stills show the desk envelope staying at 46.97-47.03 s.",
    "weight": "small"
   }
  ],
- "summary": "The old faults are repaired apart from the tea's look and the short pause, but a new one-frame disappearance of the florist at 42.9 s keeps the gate shut. Judged from my own stills and numbers; I cannot hear, so the pause is judged by levels only."
+ "summary": "The one serious fault of round 3, the florist vanishing at 42.9 s, is gone and I found no serious damage next to it; the tea still looks like a rope and the short pause is unchanged, both small. Judged from my own stills and level measurements; I cannot hear."
 }
