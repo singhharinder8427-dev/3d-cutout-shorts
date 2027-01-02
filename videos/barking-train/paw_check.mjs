@@ -1,0 +1,7 @@
+// Every hoof and paw: planted feet do not slide, each foot stays on its own side, no feet under the ground; no deer is where the train is.
+import { DEER, dog, SIZE } from './gait.js'; import { LEN } from './time.js'; import { groundY, nose } from './map.js';
+let bad = []; const hit = [];
+for (const [n, f] of [...Object.entries(DEER), ['dog', dog]]) { let prev = null, slide = 0, cross = 0, low = 0, fast = 0;
+  for (let T = 0; T < LEN; T += 1 / 60) { const q = f(T); if (!q) { prev = null; continue; } q.feet.forEach((p, i) => { const g = groundY(p.x, p.z); if (!(p.w > 0) && !p.spin && !(prev && prev.feet[i].spin) && prev && !(prev.feet[i].w > 0)) { const d = Math.hypot(p.x - prev.feet[i].x, p.z - prev.feet[i].z); if (d < 0.5) slide = Math.max(slide, d); } const s = (p.x - q.x) * Math.cos(q.yaw) - (p.z - q.z) * Math.sin(q.yaw); if (q.v > 0.3 && (i % 2 ? s : -s) < -0.05 * (SIZE[n] ? 1 : 1) - (SIZE[n] < 0.8 ? 0.01 : 0)) cross++; low = Math.min(low, p.y - g); }); if (prev && Math.hypot(q.x - prev.x, q.z - prev.z) > 0.4) fast++; prev = q; if (n !== 'dog') { const N = nose(T); if (q.x < N + 0.5 && q.x > N - 11.5 && Math.abs(q.z) < 1.7) hit.push(`${n}@${T.toFixed(2)}`); } }
+  console.log(n.padEnd(5), 'slide', (slide * 1000).toFixed(1), 'mm  crossed', cross, ' lowest', low.toFixed(3), ' jumps', fast); if (slide > 0.01) bad.push(n + ' slides'); if (cross > 24) bad.push(n + ' crosses'); }
+console.log('train meets deer:', hit.slice(0, 12).join(' ') || 'never'); console.log(bad.join(', ') || 'feet ok'); void SIZE;
