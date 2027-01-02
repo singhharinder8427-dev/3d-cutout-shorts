@@ -26,3 +26,10 @@ Still open for the picture gate (not plan): the beat checks (small heads, heads 
 ## Round 4 (plan): 1 serious, repaired afterwards; NOT re-inspected
 - Flight off screen (68.5-69.1): the lens turns to the doors before the swing and stays behind him; whole flight and landing in frame (route check now tests it point by point).
 - Small: ticket held toward the middle and larger; townspeople turn back in a ripple; poster faces the room; loop holds on the two men to about 73.3 and passes the rows; numbers in the storyboard updated. Left: the manager stands a little further aside at 55.7 (not checked in pictures).
+
+# Maker's answers: picture gate (the one-go LOOKs), before the inspection
+- "col-N flips front to back": the townspeople are cards with a face and a back drawing. At 5.6-6.2 and 61.1-61.9 it is the action (heads spin round). The others swap while the lens swings through 90 degrees (8.8, 40.2, 47.5, 64.9, 67.0, 73.8).
+- "man/mgr jumps": walking fast, running or being thrown; every change of place is walked.
+- Handbag, mittens, hammer, tickets, poster, leaf "jumps": they move with a hand whose pose changes on the beat (swing, bite, blow, take).
+- Poster at 28.6: the manager slaps it onto the door. At 68.3: it is nailed to the door and rides it as the door bursts open.
+- The beat checks: every beat passes. Five shots are marked wide (24, 86, 109, 186, 200), one more than one in four: hall shots where the figures are small by design. A few beats name who the shot is about for part of the beat only.
