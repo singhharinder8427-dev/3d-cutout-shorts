@@ -1,0 +1,173 @@
+{
+ "gate": "picture",
+ "round": 2,
+ "passed": false,
+ "time": "2027-01-02 04:48 UTC",
+ "subject": "scene.js",
+ "subject_sha": "697660d0f319fd7ec38b364942da224164c025ac749973069a0c301d70862ffb",
+ "sources": "d056b0b0382b77c4f27a29bf3263239347b72cbd8cc75740c0d5c670512ce938",
+ "items": {
+  "P1": [
+   "pass",
+   "onego report (newer than folk.js): all 20 beats pass; qa.mjs camera rerun passes against calm.json"
+  ],
+  "P2": [
+   "pass",
+   "by numbers: tremble 0.49 deg, jolt 60, stop-and-go 5.3 of 5.5, height changes 1.2 per 10 s; not judged in motion"
+  ],
+  "P3": [
+   "pass",
+   "stills and full-size frames 0-72 s: faces sharp, no blur on people"
+  ],
+  "P4": [
+   "pass",
+   "40.10-40.30: the card is carried across to the slot in plain sight and goes in"
+  ],
+  "P5": [
+   "pass",
+   "dusk and dawn frames 45.6/45.66, 61.1, 71.8-72.3 change gradually; no patch jumps"
+  ],
+  "P6": [
+   "fail",
+   "33.05-33.25: the lid-hand's sleeve comes out through the barrel side; 63.0-64.4 the sneaking feet still cross. In and out of the barrel now goes over the rim (32.4-32.8, 41.6-41.95)"
+  ],
+  "P7": [
+   "pass",
+   "clerk leaving 44.7-46 s goes sideways/forward then behind the postbox; postman leaves sideways; nobody walks backwards"
+  ],
+  "P8": [
+   "na",
+   "only a dead fish and distant gulls; no walking animal"
+  ],
+  "P9": [
+   "pass",
+   "30.70-31.10: the boss has two arms while the sleeve burns"
+  ],
+  "P10": [
+   "pass",
+   "33.25-33.65: he holds the lid and sets it on his head; 21.0 and 23.6 postman's hands are on the handlebar"
+  ],
+  "P11": [
+   "pass",
+   "21.0 and 23.6: the postman sits higher with hands on both grips and reads as riding"
+  ],
+  "P12": [
+   "pass",
+   "nobody lying or falling; the barrel climb and disguise frames 62-66 s read as the kit cards seen near front-on"
+  ],
+  "P13": [
+   "fail",
+   "28.2-28.6 clerk's face still half behind the envelopes and candle; 37.9 fish over the boss's eyes for a moment"
+  ],
+  "P14": [
+   "pass",
+   "shadows start at the boots and fall one way in the street and office frames"
+  ],
+  "P15": [
+   "pass",
+   "31.6-32.0: small grey smoke puffs after the fire is doused"
+  ],
+  "P16": [
+   "pass",
+   "barrel fills the lower frame at 2.0 s but the lens stays outside it; no wall or person crossed in the frames seen"
+  ],
+  "P17": [
+   "pass",
+   "0.0-0.7: THE CLERK'S DESK is whole and readable"
+  ],
+  "P18": [
+   "fail",
+   "62.0-62.3: the creeping man is still behind the barrel and looks as if he stands in it. The postbox no longer reads as the florist's skirt"
+  ],
+  "P19": [
+   "pass",
+   "fastest turn 185 deg/s at 15.6 s"
+  ],
+  "P20": [
+   "fail",
+   "68.65-68.9: the clerk is already at the right edge before 'Behind' (68.98); much shorter than before"
+  ],
+  "P21": [
+   "pass",
+   "18.3 s the door and blank notice fill much of the frame but brick and sign stay visible; 26.5-26.9 s empty door is brief"
+  ],
+  "P22": [
+   "pass",
+   "cobbles, brick, shelves with books, bunting, grass, flower stall, window boxes present"
+  ],
+  "P23": [
+   "fail",
+   "51.00-51.57 and the 'Friday' line 52.4-53.3: a mouth now shows, but the whole face swaps with it, so his eyes flip between wide ring eyes and small dark eyes several times a second in close-up"
+  ],
+  "P24": [
+   "pass",
+   "27.0-28.6: candle and flame are clearly seen under the envelope; card posting seen at 40.1-40.3"
+  ],
+  "P26": [
+   "pass",
+   "badges are plain brass shield shapes; no red cross, logos or real emblems"
+  ],
+  "P25": [
+   "pass",
+   "last word ends 71.84 s, film 72.34 s; 72.3 to 0.0 same postbox, clerk and prop (barrel and boss change at the loop, as a different framing)"
+  ],
+  "EN-P1": [
+   "pass",
+   "lock.mjs says LOCKED; white skin, stroke legs and boots, distinct hair colours, three or more items on main shirts"
+  ],
+  "EN-P2": [
+   "pass",
+   "no glowing red eyes in any frame seen"
+  ],
+  "EN-P4": [
+   "pass",
+   "pace.py passes: 3.1 m/s, 34.9 moves a minute, no slow stretch"
+  ],
+  "EN-P5": [
+   "pass",
+   "cool.py on 36 fresh evenly spaced stills: balance +4.7, PASS"
+  ],
+  "EN-P3": [
+   "pass",
+   "camera numbers inside inspector/calm/english.json limits (jolt 60, tremble 0.49, stops 5.3, turn 185)"
+  ]
+ },
+ "faults": [
+  {
+   "id": "P23",
+   "at": 51.1,
+   "what": "New with the mouth repair: the postman's eyes flicker between wide surprised eyes and small sad eyes every 0.03-0.3 s while he speaks (51.00-51.57, again 52.4-53.3), because talk1/talk2 in folk.js swap whole faces 'surprised' and 'sad'. It reads as a twitching glitch on the saddest line. Only the mouth should change",
+   "weight": "serious"
+  },
+  {
+   "id": "P6",
+   "at": 33.1,
+   "what": "The arm to the barrel lid passes through the barrel wall; sneaking feet cross at 63-64.4",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 28.4,
+   "what": "Clerk's face half covered by the envelopes and candle",
+   "weight": "small"
+  },
+  {
+   "id": "P18",
+   "at": 62.2,
+   "what": "Creeping man reads as standing inside the barrel",
+   "weight": "small"
+  },
+  {
+   "id": "P20",
+   "at": 68.7,
+   "what": "Clerk enters the frame about 0.3 s before 'Behind him'",
+   "weight": "small"
+  },
+  {
+   "at": 18.4,
+   "what": "The folded notice still looks like a blank unfinished sign",
+   "weight": "small"
+  }
+ ],
+ "summary": "The serious picture faults are repaired (two arms, visible candle, held lid, card posted), but the postman's new talking mouth swaps his eyes too, so they flicker in close-up: send back for that one. No sound was heard; lip sync was judged from stills and consecutive frames."
+}

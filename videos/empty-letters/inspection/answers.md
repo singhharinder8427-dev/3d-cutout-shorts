@@ -32,3 +32,7 @@
 - 4: he takes the lid in his left hand and sets it on his head; the postman sits higher with a hand on each end of the handlebar. 5: the card is carried across and into the slot in plain sight (39.7-40.3).
 - Small: in and out of the barrel over the rim; smoke from the sleeve; DESK clear of the hand; clerk out of sight until "Behind"; net drawn as a net; fish lower; cooler grade; creases on the folded notice.
 - Left: his feet cross as he creeps (63-64.4), part of the sneaking walk; the boss passes behind the postman on the way to the door; faces briefly half behind the held envelope at 28-29.
+
+# Picture gate, round 2: what was done
+- Serious: the postman's talking face keeps his own eyes and brows; only the mouth opens (`sadTalk`).
+- Small: lid rests on the barrel rim, so the hand never crosses the wall; the sneaking feet are set wider and he passes in front of the barrel; the clerk's face is clear of the envelope; the clerk comes into view later; greyed lines show through the folded notice.
