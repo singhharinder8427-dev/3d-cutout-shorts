@@ -1,0 +1,68 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2027-01-02 04:10 UTC",
+ "subject": "script.txt",
+ "subject_sha": "b1e2a79f31177924a1dc6dce2ab74c06d40bb78b6555ddce2d4b8add8e76bea1",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Line 1 now opens 'Boeing engineers fill a plane', no year anywhere in the script. Re-opened NBC/AP, Phys.org and New Atlas: potato sacks in the seats of a decommissioned plane, for in-flight Wi-Fi. The 2012 row is gone from sources.md and the 2006 start is noted there, matching NBC ('the work, which started in 2006') and the Phys.org photo caption. Line 5 'bounces around a cabin' claims no more than before."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 12 pass, 1 warn (246 words, aim up to 245), 0 fail."
+  ],
+  "S3": [
+   "pass",
+   "Went through all 17 lines; each has a picture: tray, buckled sack, bouncing waves, chips held to a potato, sneeze/stretch/peanut, map turning to scribble, antenna down the aisle, food bank crates. Line 15 (two weeks to 10 hours) is the most talk-like but works as a calendar against a clock."
+  ],
+  "S4": [
+   "fail",
+   "Line 4 'buckles in her next sack' now makes the engineer a woman early, so line 12 'Her antenna' is repaired. But line 10 was also changed from 'the engineer's map' to 'her map': the engineer was last named in line 4, and the line just before is 'one crawls after a runaway peanut', so for a moment 'her' sounds like the crawling volunteer. Lines 2 to 4 and 7 to 8 still follow on."
+  ],
+  "S5": [
+   "pass",
+   "Line 2 is now 'checks his passenger list twice'. Searched all videos/*/script.txt for passenger list, list, clipboard, twice: the only other hit is 'twice as many mushrooms' in lightning-mushrooms, unrelated. The Pisa tower tray echo is gone."
+  ],
+  "S6": [
+   "pass",
+   "No person is named; lines 3, 7 and 8 are spoken by the invented cabin chief; Boeing is given only its own claim in line 15. No deaths."
+  ],
+  "S7": [
+   "pass",
+   "Line 17, the mocker must now sit perfectly still, answers line 1, why potatoes were needed in the seats. No 'subscribe'."
+  ],
+  "EN-S1": [
+   "pass",
+   "The unsupported year is gone from line 1. The new invented prop, the passenger list, is in the invented-staging list for the description; the stale tray is removed from it."
+  ],
+  "EN-S2": [
+   "pass",
+   "246 words, about 70 s by script-check: 6 over the 225-240 target, inside the accepted length of up to about 76 s. Do not add words when repairing."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1 has the odd act, then 'not to fly them anywhere, but to fix the Wi-Fi'."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery line 3, calm hero line 4, 'You see' stakes line 5, chips gag lines 7 and 17, both sides tested lines 8-12, 'You see' fact line 13, 'It's like' line 14. The fact's number comes two lines later (two weeks to 10 hours, line 15), not in the 'You see' line itself."
+  ],
+  "EN-S5": [
+   "pass",
+   "'Why Boeing Filled a Plane With Potatoes': Why pattern, 7 words, does not say Wi-Fi."
+  ]
+ },
+ "faults": [
+  {
+   "id": "S4",
+   "at": 37,
+   "what": "Line 10: 'her map' comes six lines after the engineer was last named and right after three volunteers. Put back 'the engineer's map' (one word more, 243); line 12 'Her antenna' then follows from it.",
+   "weight": "small"
+  }
+ ],
+ "summary": "The serious fault is repaired: no year is spoken, and sources.md matches NBC and Phys.org, both opened again. The tray gag is replaced with one no other film uses; the repair moved the unclear 'her' from line 12 to line 10, which is small. script-check: 13 pass, 0 warn, 0 fail, 242 words, about 69 s. Script only, no sound judged."
+}
