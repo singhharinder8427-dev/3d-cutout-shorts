@@ -4,9 +4,14 @@
    "2027-01-02 04:09 UTC",
    "script",
    "script written, going to its inspector"
+  ],
+  [
+   "2027-01-02 04:12 UTC",
+   "waiting_voice",
+   "script passed its gate (round 2); title changed from the working title; needs the voice take"
   ]
  ],
- "stage": "script",
- "note": "script written, going to its inspector",
- "time": "2027-01-02 04:09 UTC"
+ "stage": "waiting_voice",
+ "note": "script passed its gate (round 2); title changed from the working title; needs the voice take",
+ "time": "2027-01-02 04:12 UTC"
 }

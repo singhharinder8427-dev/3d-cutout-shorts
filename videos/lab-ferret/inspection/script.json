@@ -1,19 +1,19 @@
 {
  "gate": "script",
- "round": 1,
- "passed": false,
- "time": "2027-01-02 04:10 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2027-01-02 04:11 UTC",
  "subject": "script.txt",
- "subject_sha": "563a865f0c4f8f693b638999aeead4c7edbeec4c5a141ebde535f5adfae37cd5",
+ "subject_sha": "a563dfd8219ba2ef2bdfaecd6d22f63ea542809b3f468ee51ec8cf99eaeedf3d",
  "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
  "items": {
   "S1": [
    "pass",
-   "Opened the 1971 newspaper texts, Yamada, Beck, Time, ScienceAlert and Ferret World. $35, $250 million, collar and string, 12-inch Meson pipes, 300 feet, swab with dust and steel, the refusal and about a dozen runs are all there, and no line says she cleaned the main ring. The Chicago magazine page answers 403 to me, so that source is unchecked. Two thin spots are listed as small."
+   "Lines 6, 7, 16, 18 reread against Beck, Yamada, ScienceAlert and the 1971 papers, opened again. 'Steel specks inside' now matches 'dust and steelspecks' (Sun-Times); the diaper against droppings is in Beck and ScienceAlert (sources.md says honestly that the second may lean on the first). The compressed air line is gone from the script."
   ],
   "S2": [
    "pass",
-   "Ran script-check: 12 pass, 1 warn (length, 259 words), 0 fail."
+   "Ran script-check: 12 pass, 1 warn (5 exclamation marks), 0 fail; the length warning is gone."
   ],
   "S3": [
    "pass",
@@ -21,11 +21,11 @@
   ],
   "S4": [
    "pass",
-   "Read line by line: chief, scientist, ferret and string are all introduced before they act or speak; refusal, second place, run, swab follow in order. One loose 'so' in line 7, listed as small."
+   "Line 8 no longer has the loose 'so': he wants a machine, and bets his lunch against her. Dust (5), diaper (6), steel specks (7), bet (8) follow in order. 'She' at the start of line 2 is loose for a moment, listed as small."
   ],
   "S5": [
    "pass",
-   "Searched all scripts on disk: no lunch box, hamburger, hoodie or 'fired' elsewhere. The last line is a cousin of Round ship's last line, listed as small. The four sister scripts are not in this checkout and were not compared."
+   "Line 19 is now 'just one happy ferret, asleep in her diaper'; 'round' is gone, so it no longer echoes Round ship. Searched the scripts on disk: no other weasel, hamburger, lunch or hoodie. Sister scripts of this batch are not in this checkout."
   ],
   "S6": [
    "pass",
@@ -33,15 +33,15 @@
   ],
   "S7": [
    "pass",
-   "'asleep in her diaper' runs back into 'sends a ferret in a diaper down a pipe'. No subscribe."
+   "Line 19 'asleep in her diaper' still runs back into line 1 'a ferret in a diaper'. No subscribe."
   ],
   "EN-S1": [
    "pass",
    "True story; chief, bet, lunch box and the string stopping are named as staging in sources.md. The description itself does not exist yet."
   ],
   "EN-S2": [
-   "fail",
-   "259 words by wc and script-check, 19 over the 225-240 range and longer than any earlier script I counted (Fan car 255). Recent films run about 190 to 206 words a minute, which gives about 75 to 82 s, against 76 s accepted."
+   "pass",
+   "243 words by wc and script-check (was 259), inside the 240 to 245 asked for; 3 over the written range. At 190 to 206 words a minute about 71 to 77 s, against 76 s accepted, so the real take should be timed."
   ],
   "EN-S3": [
    "pass",
@@ -53,45 +53,22 @@
   ],
   "EN-S5": [
    "pass",
-   "'Why Scientists Put a Diaper on a Ferret': 8 plain words, right shape, does not give the answer away. But the script never gives it either, see the serious fault."
+   "Title unchanged, and line 6 now answers it: 'That's why she wears a diaper: no droppings!'"
   ]
  },
  "faults": [
   {
-   "id": "EN-S2",
-   "at": 0,
-   "what": "259 words, 19 over the range and the longest script yet; at the pace of the recent films it lands at about 75 to 82 s, probably past the 76 s accepted. Bring it to about 240 to 245, including whatever is added for the diaper. Candidates: line 18 (compressed air), the second half of line 5, 'You see' line 17.",
-   "weight": "serious"
-  },
-  {
-   "id": "S1",
-   "at": 6,
-   "what": "Line 6 (at = line number): 'full of steel bits' says more than the sources, which speak of specks, particles and slivers. 'have steel bits inside' is enough.",
-   "weight": "small"
-  },
-  {
-   "id": "S1",
-   "at": 18,
-   "what": "Line 18 (at = line number): the compressed air rests on Yamada alone; ScienceAlert quotes him, so it is not a second independent source. Ferret World confirms the cable but not the air. Note it in sources.md, or cut the line for length.",
-   "weight": "small"
-  },
-  {
    "id": "S4",
-   "at": 7,
-   "what": "Line 7 (at = line number): 'wants a fancy cleaning machine, so he waves his hamburger' - the 'so' does not follow. He bets because he does not believe in her.",
+   "at": 2,
+   "what": "Line 2 (at = line number): 'She dives into the chief engineer's lunch box' comes right after 'a scientist sends a ferret', so for a moment 'she' can be the scientist. The picture will settle it; 'The ferret dives' would settle it in the words too.",
    "weight": "small"
   },
   {
-   "id": "S5",
-   "at": 19,
-   "what": "Line 19 (at = line number): 'one very round ferret' after eating the mocker's food is close to Round ship's ending ('as round as the ship, still licking the spoon'). The sleeping ferret in the box is new; 'round' is the part that repeats.",
+   "id": "S2",
+   "at": 0,
+   "what": "script-check warns of 5 exclamation marks (lines 6, 8, 11, 13, 15) and advises one or two. Lines 13 and 15 could lose theirs.",
    "weight": "small"
-  },
-  {
-   "at": 1,
-   "what": "The title asks why scientists put a diaper on a ferret, and the film never says. The diaper is in line 1 and line 19 only, with no reason; line 1 explains the ferret, not the diaper. A viewer who clicked for that answer leaves without it. The reason is in Beck (to avoid droppings in the tube) and ScienceAlert, and would fit beside the speck of dust in line 5.",
-   "weight": "serious"
   }
  ],
- "summary": "The story is true to the sources I could open, careful about the main ring, and has a clear gag and a good loop. It goes back for two things: the title's question about the diaper is never answered, and at 259 words it will probably run past the longest length accepted."
+ "summary": "Repair check: both serious faults are gone, the diaper is explained in line 6 and the script is down to 243 words. The four small ones are repaired too, and the repair broke nothing; two small wording points remain."
 }

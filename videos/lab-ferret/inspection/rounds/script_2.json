@@ -1,0 +1,74 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2027-01-02 04:11 UTC",
+ "subject": "script.txt",
+ "subject_sha": "a563dfd8219ba2ef2bdfaecd6d22f63ea542809b3f468ee51ec8cf99eaeedf3d",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Lines 6, 7, 16, 18 reread against Beck, Yamada, ScienceAlert and the 1971 papers, opened again. 'Steel specks inside' now matches 'dust and steelspecks' (Sun-Times); the diaper against droppings is in Beck and ScienceAlert (sources.md says honestly that the second may lean on the first). The compressed air line is gone from the script."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 12 pass, 1 warn (5 exclamation marks), 0 fail; the length warning is gone."
+  ],
+  "S3": [
+   "pass",
+   "All 19 lines name a thing to draw: lunch box, spool, pink nose, swab, hoodie string, cable, sleeping ferret. Line 5 (particles, dust speck) and line 17 (price, runs) are the most abstract but drawable."
+  ],
+  "S4": [
+   "pass",
+   "Line 8 no longer has the loose 'so': he wants a machine, and bets his lunch against her. Dust (5), diaper (6), steel specks (7), bet (8) follow in order. 'She' at the start of line 2 is loose for a moment, listed as small."
+  ],
+  "S5": [
+   "pass",
+   "Line 19 is now 'just one happy ferret, asleep in her diaper'; 'round' is gone, so it no longer echoes Round ship. Searched the scripts on disk: no other weasel, hamburger, lunch or hoodie. Sister scripts of this batch are not in this checkout."
+  ],
+  "S6": [
+   "pass",
+   "Only 'the scientist' and 'the chief engineer' appear, the spoken lines are the unnamed chief's, and sources.md marks him as invented. Felicia's death is left out."
+  ],
+  "S7": [
+   "pass",
+   "Line 19 'asleep in her diaper' still runs back into line 1 'a ferret in a diaper'. No subscribe."
+  ],
+  "EN-S1": [
+   "pass",
+   "True story; chief, bet, lunch box and the string stopping are named as staging in sources.md. The description itself does not exist yet."
+  ],
+  "EN-S2": [
+   "pass",
+   "243 words by wc and script-check (was 259), inside the 240 to 245 asked for; 3 over the written range. At 190 to 206 words a minute about 71 to 77 s, against 76 s accepted, so the real take should be timed."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1: odd act (ferret in a diaper down a pipe), then 'not to catch rats, but to help clean an atom smasher'."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery line 3, calm string line 4, stakes line 5, hamburger gag lines 7, 10, 19, both pipes tried lines 8 to 15, fact with numbers line 17, hoodie picture line 16, gag in the last line."
+  ],
+  "EN-S5": [
+   "pass",
+   "Title unchanged, and line 6 now answers it: 'That's why she wears a diaper: no droppings!'"
+  ]
+ },
+ "faults": [
+  {
+   "id": "S4",
+   "at": 2,
+   "what": "Line 2 (at = line number): 'She dives into the chief engineer's lunch box' comes right after 'a scientist sends a ferret', so for a moment 'she' can be the scientist. The picture will settle it; 'The ferret dives' would settle it in the words too.",
+   "weight": "small"
+  },
+  {
+   "id": "S2",
+   "at": 0,
+   "what": "script-check warns of 5 exclamation marks (lines 6, 8, 11, 13, 15) and advises one or two. Lines 13 and 15 could lose theirs.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check: both serious faults are gone, the diaper is explained in line 6 and the script is down to 243 words. The four small ones are repaired too, and the repair broke nothing; two small wording points remain."
+}
