@@ -1,97 +1,84 @@
 {
  "gate": "script",
- "round": 1,
+ "round": 2,
  "passed": true,
- "time": "2027-01-02 04:12 UTC",
+ "time": "2027-01-02 04:13 UTC",
  "subject": "script.txt",
- "subject_sha": "21909546c60f3dbb7a2fc104f9608a29a0c82f8cf4ba40aba495335d087f1755",
+ "subject_sha": "369f4cf522b1910f8f4af2007894027347be76e02c95fe6cf34e0d0ad1e3c6c8",
  "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
  "items": {
   "S1": [
    "fail",
-   "Opened A, B, C, G, H, the ministry PDF (I) and Wikipedia (J); D gave 403, its AFP figures seen only in search results. Hold: fur on steel pipe, red eyes, turning head, 'just a wolf scarecrow' (A), about 50 random sounds with gunshots and human voices (A, B), 2016, laughed at then bought (A, B), wolves gone 1889 (I, J). Not held: the 'so' in line 16. Nobody says it was built because the wolves died out. Line 18 'three times' is in C and H's headline only; AFP says about 50 orders by May, more than a usual year."
+   "Line 16: the unsupported 'so' is gone, 'but in 2016' claims no cause. Line 18 now ties the surge to bears, held by C, D, E and H. But 'orders tripled' is flat, and only C and H's headline say it, probably one root; B, D and E say about 50 orders so far; D and E (AFP) add that this beats a usual year."
   ],
   "S2": [
    "pass",
-   "Ran it: 12 pass, 1 warning (257 words, about 73 s), 0 fail."
+   "Ran script-check: 12 pass, 1 warning (256 words, about 73 s), 0 fail."
   ],
   "S3": [
    "pass",
-   "Lines 1-19 draw: fur pulled on, dive, combing, leash, hat eaten, red eyes, leap into the scarecrow's arms. Line 14 (sounds), 15 (jump scare) and 18 (orders) are talk and need a prop or action in the storyboard."
+   "New line 2 draws well: several workers up one ladder. Line 18 now has bears in a town to draw, better than bare orders. Lines 14 and 15 still need a prop or action in the storyboard."
   ],
   "S4": [
    "pass",
-   "Farmer next door is brought in on line 3 as he speaks, then called the neighbour in 6; inventor, workers, boar and deer all arrive as they act. One loose joint at 13-14, listed as a fault."
+   "Line 11 'in the wolf's field' is clear at once. Line 14 now names the wolf, so the hanging 'it' is gone. Line 7 'So he hands' follows line 6. One new loose word, 'like it' in line 16, listed under also."
   ],
   "S5": [
-   "fail",
-   "Searched videos/*/script.txt: no leash, scarecrow, boar, straw hat or jump scare elsewhere. But line 2 'his own workers dive behind the tractor' is Cherry helicopter's line 2 'his pickers dive under the truck', same joke in the same place; Chicken glasses line 2 also has a farmhand diving."
+   "pass",
+   "Searched videos/*/script.txt for ladder and climbing: Cherry helicopter line 2 has ladders toppling, Cow eyes line 13 a neighbour up a tree; nobody runs up a ladder in fright. The dive joke is gone."
   ],
   "S6": [
    "pass",
-   "Inventor and neighbour are unnamed roles; quotes in 3 and 7 are the invented neighbour's. Nobody, animals included, is hurt in 9-13."
+   "Repaired lines 2, 14, 16 to 18 name no real person and give nobody invented words; bears in line 18 are only 'wandered into towns', no deaths shown."
   ],
   "S7": [
    "pass",
-   "Line 19, neighbour with a wolf too and scarecrow holding the leash, answers line 1's wolf on guard and line 7's leash. No subscribe."
+   "Line 19 unchanged: neighbour with a wolf, scarecrow holding the leash, answers lines 1 and 7. No subscribe."
   ],
   "EN-S1": [
    "pass",
-   "Line 16 'really built one' marks the true part; sources.md lists neighbour, words, scarecrow, leash, workers' dive and the one-night test as invented, for the description, which is not written yet."
+   "Line 16 'really built one like it' separates the film's wolf from the real one; sources.md lists the ladder's workers as our cartoon in the table, though its staging list still says 'behind the tractor'."
   ],
   "EN-S2": [
    "fail",
-   "257 words by wc, 17 over the 225-240 aim; the longest of the 17 finished English scripts I counted was Fan car, 255. About 73 s by the tool, still under the accepted 76 s."
+   "256 words by wc, only one fewer than round 1 and 16 over the 225-240 aim; about 73 s by the tool, under the accepted 76 s."
   ],
   "EN-S3": [
    "pass",
-   "Line 1: robot wolf with glowing red eyes, 'not for a horror movie, but to guard a field of corn'."
+   "Line 1 unchanged: glowing red eyes, 'not for a horror movie, but to guard a field of corn'."
   ],
   "EN-S4": [
    "pass",
-   "Mockery 3, calm combing 4, You see stakes 5, leash 7 and 19, scarecrow field 9-10 against wolf field 11-13, jump scare 15, You see with 2016 in 16, gag in 19."
+   "Mockery 3, calm combing 4, You see 5, leash 7 and 19, both fields 9 to 13, jump scare 15, You see with 2016 in 16: all still there after the repair."
   ],
   "EN-S5": [
    "pass",
-   "'Why Japan Built a Robot Wolf': 6 plain words, Why shape, does not say what it guards or how it works."
+   "'Why Japan Built a Robot Wolf' unchanged: 6 plain words, does not give the answer away."
   ]
  },
  "faults": [
   {
    "id": "EN-S2",
-   "at": 14,
-   "what": "257 words, 17 over the aim. Easy cuts: line 14 'all mixed up', line 17 'People really laughed' (second 'really' after line 16), line 5 'at night', line 6 'a polite one with'.",
-   "weight": "small"
-  },
-  {
-   "id": "S1",
-   "at": 16,
-   "what": "Line 16: 'wolves died out over a century ago, so in 2016 a small factory really built one' gives a cause no source gives; A and B say a professor called the wolf the animals' natural enemy, after deer damage. Replace 'so' with 'and' or 'but'.",
+   "at": 18,
+   "what": "Length was not repaired: 256 words, 16 over the aim. The cuts went, but line 18 grew. Easy cuts: line 10 'Then the whole gang digs in', line 16 'really', line 6 'with its polite smile and straw hat' to 'in its straw hat'.",
    "weight": "small"
   },
   {
    "id": "S1",
    "at": 18,
-   "what": "Line 18 follows the farmers, so a viewer takes the 2026 orders as farmers' orders; the sources tie the surge mainly to bear attacks. sources.md already promises this in the description: it must be there. Also note that C and H's headline may be one source, and AFP counts differently.",
+   "what": "Line 18 'orders tripled' rests on the maker's count in C, with H's headline probably the same root; B, D and E give about 50 orders, and D and E (both AFP) say that beats a usual year. 'orders beat a whole normal year' is safer: every count agrees with it.",
    "weight": "small"
   },
   {
-   "id": "S5",
+   "at": 16,
+   "what": "Line 16 'built one like it': the nearest 'it' is the real wolves or the jump scare, not the film's robot. 'a small factory really built a robot one' is clear.",
+   "weight": "small"
+  },
+  {
    "at": 2,
-   "what": "Line 2 'his own workers dive behind the tractor' repeats Cherry helicopter line 2 'his pickers dive under the truck'. Give the workers another fright.",
-   "weight": "small"
-  },
-  {
-   "id": "S4",
-   "at": 14,
-   "what": "Line 14 'Next time, it might be a gunshot': the last thing named is the neighbour in the scarecrow's arms, so 'it' hangs. 'Next time, the wolf might fire a gunshot sound, or shout like a man' is clear, and avoids hearing a real gun.",
-   "weight": "small"
-  },
-  {
-   "at": 11,
-   "what": "Line 11 'But next door': next door to whom? Line 3 used 'next door' for the neighbour, here it means the inventor's field. 'But in the wolf's field' is instant.",
+   "what": "sources.md, 'Invented staging', still says 'the workers behind the tractor'; that list goes into the description and must say the ladder.",
    "weight": "small"
   }
  ],
- "summary": "Script passes with small points only: a clear, funny story with a strong hook and last line, whose main facts hold in the sources I opened. Worth fixing before the voice take: length, the unsupported 'so' in line 16, the dive joke already used in Cherry helicopter, and the unclear 'it' in line 14."
+ "summary": "Repair check, full answer because round 1 had passed. Four of the six small faults are gone (cause in line 16, dive joke, hanging 'it', 'next door') and the bear link is now in line 18; length is not repaired, and 'tripled' is firmer than its sources. Nothing serious."
 }

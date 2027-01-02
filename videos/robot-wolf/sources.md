@@ -24,7 +24,7 @@ Opened and read 2 Jan 2027, unless marked.
 | 16 | Wolves died out: Hokkaido 1889, the rest of Japan 1905 | I, J, K |
 | 16 | Finished in 2016 by a small machine shop (C says development began in 2016) | A, B, E, F |
 | 17 | It was laughed at; farmers who doubted it tried it, then asked to keep it or bought it | A ("wait a moment, let us try it longer", then bought), B (farmers who had sneered bought at once) |
-| 18 | 2026: orders more than three times a normal year (the maker's own count), as bears came into homes, schools and shops | C, H (orders; possibly one root source), D and E (bears; about 50 orders by May, more than a usual full year) |
+| 18 | 2026: by May about 50 orders, more than the maker builds in a usual full year, as bears came into homes, schools and shops | D, E (both from AFP); C and H (Yomiuri, 13-14 May) say more than three times a normal year, so "beat a normal year" is the careful version of both |
 
 ## Kept careful
 - **How well it works:** the film shows one invented night. Field reports are good but come from the maker, the seller and a farm cooperative (A, B, G), not from an independent study. H says it is no cure-all. The script gives no percentage and never says animals "never come back".
@@ -35,7 +35,7 @@ Opened and read 2 Jan 2027, unless marked.
 - **"Or a human voice":** A says shouting people, B and F human voices.
 
 ## Invented staging (goes in the description)
-The neighbour, his words, his scarecrow and the leash; the workers behind the tractor; the one-night test of two fields. The inventor is a role, no real name. The wolf is our own design with the same features.
+The neighbour, his words, his scarecrow and the leash; the workers on the ladder; the one-night test of two fields. The inventor is a role, no real name. The wolf is our own design with the same features.
 **Gag check:** no leash, scarecrow or jump scare in any `videos/*/script.txt`.
 
 ## Other titles
