@@ -1,0 +1,245 @@
+{
+ "gate": "picture",
+ "round": 1,
+ "passed": false,
+ "time": "2027-01-02 06:06 UTC",
+ "subject": "scene.js",
+ "subject_sha": "864aca1d2481663114b0cacd7c47563a205bee8a5b441743ef658d9fcfb3c2af",
+ "sources": "b412b4a1346d70a9312aebdc930972bccb973a628716ecc5793feba173830529",
+ "items": {
+  "P1": [
+   "pass",
+   "I ran qa.mjs camera: 7 of 7 pass; the one-go report says all 19 beats pass the numbers. I did not rerun the beats myself"
+  ],
+  "P2": [
+   "pass",
+   "numbers: height 2.2 changes per 10 s, tremble 0.77 deg, no jolts; frame rows at 21-25 s and 36.7-40 s glide. Stop-and-go is 5.4 against 5.5, close to the limit"
+  ],
+  "P3": [
+   "pass",
+   "stills have no motion blur so only focus is judged: faces sharp at 14.3, 27.5, 74.6 s; only near gravel is soft at 23.6-24.8 s"
+  ],
+  "P4": [
+   "fail",
+   "42.17 to 42.20 s: an orange leaf is on his bald head in one frame, still inside the train. Joins on both joins sheets are clean"
+  ],
+  "P5": [
+   "pass",
+   "day to dusk 31.0-32.4 s, dusk to night 52.2-53.8 s, night to morning 62.0-62.8 s all glide; the 32.03 s jump in the report is not visible in 32.00/32.03"
+  ],
+  "P6": [
+   "fail",
+   "29.2-30.05 s: in the bow both his legs run into one boot, he stands on a single foot. Otherwise good: his steps 30.60-30.87 s, deer 22.0-22.7 s"
+  ],
+  "P7": [
+   "pass",
+   "fleeing deer seen from behind at 46.3-47.3 and 57.2-58.2 s; the stationmaster leaves sideways at 30.6-31.0 s, not backwards"
+  ],
+  "P8": [
+   "fail",
+   "12.05-12.45 s: crawling dog has a front leg folded up over its shoulder and back, belly smeared flat on the ground. 23.7-24.5 s: the tongue misses the rail. Walking deer are good front (22.0-22.7) and back (46.4)"
+  ],
+  "P9": [
+   "fail",
+   "29.1-30.47 s: the stationmaster has more than two arms, plainly four at 30.05-30.45 s. Grandma has a third hand at 61.95-62.0 s"
+  ],
+  "P10": [
+   "fail",
+   "26.25-27.27 s: hanky leaves his hands behind his back and is not seen on \"ties\", then grows out from under the horn at 27.30 with no hand on it"
+  ],
+  "P11": [
+   "pass",
+   "passengers sit behind the window sills on red seats, 4.85 and 60.0 s; no seat faults seen, the legs are not in the picture"
+  ],
+  "P12": [
+   "pass",
+   "the fall 42.2-42.9 s is upright and feet first, then head and arms in the heap at 43.3 s; not a flat card"
+  ],
+  "P13": [
+   "fail",
+   "64.9-65.2 s: her face is cut by the right edge on \"45 percent\". 8.4-9.6 and 17.1-17.5 s: the box antenna stands across her eye. Feelings otherwise clear"
+  ],
+  "P14": [
+   "pass",
+   "platform shadows at 13.2-15.9 s start at the boots and fall one way; the heap and deer shadows at 20.45 s are soft"
+  ],
+  "P15": [
+   "pass",
+   "snort 31.9, 32.18, 32.4 s; leaves 42.9, 43.3, 44.3 s; board deer 65.8, 66.1, 66.4 s all show contact, spread and settling"
+  ],
+  "P16": [
+   "pass",
+   "lens stays outside solids; at 25.20 s a dark post fills the left quarter for a moment and at 6.4-6.8 s the dog passes close, both in passing"
+  ],
+  "P17": [
+   "pass",
+   "WOOF, SNORT, LOCAL, FIRE, DEER SEEN are spelled right and inside their edges; board at rest 62.8-64.6 s. Captions over the mixer are listed under also"
+  ],
+  "P18": [
+   "fail",
+   "6.2-7.0 s on \"save the deer\": the big dog and a flower tub are in front, the two deer are tiny behind them and half hidden by the post"
+  ],
+  "P19": [
+   "pass",
+   "measured: fastest turn 334 deg/s at 32.6 s; the pushes at 14.1-14.4 and 64.5-64.9 s take longer than 0.3 s"
+  ],
+  "P20": [
+   "pass",
+   "the board deer fall only after \"less\" (65.5 to 65.8 s), smoke comes at 61.1-61.2 s on \"smell\"; dog asleep till \"wakes\" at 43.9 s"
+  ],
+  "P21": [
+   "pass",
+   "mist at 26.0-26.5 s whites out only the right third; 55.0 and 56.54 s are dark empty track for under 0.3 s"
+  ],
+  "P22": [
+   "pass",
+   "gravel, moss, leaves, maples, susuki, flowers, straps and bells in the train at 5.2, 20.45, 34.4, 60.0 s: rich"
+  ],
+  "P23": [
+   "pass",
+   "his mouth opens and shuts through 13.2-15.0, 29.2-30.45 and 74.0-74.4 s; the grinning others do not move as if speaking"
+  ],
+  "P24": [
+   "fail",
+   "promised: only a nose and two eyes look out from under the bench. Shown: the dog walks out in front of it at 12.6-13.0 s. Promised empty end on \"gone\": seven deer are still in view to 58.2 s"
+  ],
+  "P26": [
+   "pass",
+   "his cap badge is a plain gold ring, shield patch plain, train has no logo: 14.33, 27.5, 74.6 s"
+  ],
+  "P25": [
+   "pass",
+   "last word ends about 74.72 s, his face is held to about 75.1 s, then the pan; 75.93 s matches 0.00 s"
+  ],
+  "EN-P1": [
+   "pass",
+   "lock.mjs says LOCKED; white skin, brush line, boots, differing hair; tie, badge and hanky on him, patch, pens and belt on her at 15.0 and 1.0 s"
+  ],
+  "EN-P2": [
+   "pass",
+   "no glowing red eyes; angriest faces are hers at 8.4 s and grandma at 5.2 s, both with ordinary dark eyes"
+  ],
+  "EN-P4": [
+   "pass",
+   "pace: 3.6 m/s, 16.9 deg/s, 30 moves a minute, 25.7% nearly still; no stretch over 1.5 s that only drifts"
+  ],
+  "EN-P5": [
+   "pass",
+   "cool.py passes at +8.7 (limit +10, near the warm end). 5.2, 20.5, 34.4, 55.8, 66 s: late autumn, grey gravel, brown soil and sleepers, no veil"
+  ],
+  "EN-P3": [
+   "pass",
+   "all seven camera limits pass in my own run; stop-and-go 5.4 of 5.5 is the nearest to its limit"
+  ]
+ },
+ "faults": [
+  {
+   "id": "P9",
+   "at": 29.1,
+   "what": "29.1-30.47 s, \"Bless you, choo-choo!\": two sets of arms at once. Plain at 30.05-30.45 s: both card arms raised plus an extra sleeved arm hanging left and another up beside his face, four hands, close to the lens while he speaks. At 29.5-29.9 s an extra hand shows at his left hip",
+   "weight": "serious"
+  },
+  {
+   "id": "P8",
+   "at": 12.05,
+   "what": "12.05-12.45 s, \"under a bench\": the crawling dog's near front leg folds backwards up over its shoulder and back (12.10, 12.35), at 12.15-12.25 it has no front legs at all, and the belly smears flat along the ground. Close-up, on the gag",
+   "weight": "serious"
+  },
+  {
+   "id": "P8",
+   "at": 23.7,
+   "what": "23.7-24.5 s, \"lick iron dust off the rails\": the mouth is between the rails and the tongue hangs from the back of the jaw towards its own hoof. It never touches a rail; the dust lies on the near rail, well in front of it. It looks as if it licks its leg",
+   "weight": "serious"
+  },
+  {
+   "id": "P18",
+   "at": 6.2,
+   "what": "6.2-7.0 s, \"to save the deer\", the point of the hook: the dog on the bench fills the picture, then a flower tub; the doe and fawn are tiny behind them, rumps to us, the fawn behind the lamp post. A stranger sees a dog, not deer being saved",
+   "weight": "serious"
+  },
+  {
+   "id": "P10",
+   "at": 26.25,
+   "what": "26.25-27.27 s: the bunched hanky slides behind his body and no cloth is seen on \"ties\", his hand is in the empty horn; at 27.30 the cloth grows out from under the horn",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 12.6,
+   "what": "12.6-13.0 s: the dog comes out in front of the bench instead of hiding under it with only nose and eyes showing",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 57.8,
+   "what": "57.8-58.2 s, \"they're gone!\": seven white rumps are still clearly in view on the slope until the train covers them",
+   "weight": "small"
+  },
+  {
+   "id": "P4",
+   "at": 42.2,
+   "what": "42.20 s: the leaf appears on his bald head in one frame, before he has fallen into the leaves",
+   "weight": "small"
+  },
+  {
+   "id": "P6",
+   "at": 29.2,
+   "what": "29.2-30.05 s: both legs end in one boot while he bows",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 64.9,
+   "what": "64.9-65.2 s: the push cuts her face at the right edge on \"45 percent\"",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 8.4,
+   "what": "8.4-9.6 and 17.1-17.5 s: the control box antenna stands across her eye",
+   "weight": "small"
+  },
+  {
+   "id": "P9",
+   "at": 61.95,
+   "what": "61.95-62.0 s: grandma has both hands up and a third one still holding the book",
+   "weight": "small"
+  },
+  {
+   "at": 67.8,
+   "what": "67.8-68.3 s, \"every evening\": bright blue midday sky, nothing says evening",
+   "weight": "small"
+  },
+  {
+   "at": 57.5,
+   "what": "57.5-57.9 s: the bark rings are seen edge-on and read as white posts standing in the grass",
+   "weight": "small"
+  },
+  {
+   "at": 47.7,
+   "what": "47.70-47.76 s: caption \"the trees.\" lies on the mixer's SNORT line, and the picture has already left the trees",
+   "weight": "small"
+  },
+  {
+   "at": 43.0,
+   "what": "42.6-45.9 s: a square yellow glow hangs in the dark back window over the dog, looks like a glitch",
+   "weight": "small"
+  },
+  {
+   "at": 62.8,
+   "what": "62.5-64.6 s: DEER SEEN 0% over twenty standing deer reads as \"no deer seen\" until the number moves",
+   "weight": "small"
+  },
+  {
+   "at": 59.0,
+   "what": "58.8-62.0 s: grandma's book is a plain red block, nobody will know what it is",
+   "weight": "small"
+  },
+  {
+   "at": 10.6,
+   "what": "10.6-11.0 s: the tip of the dog's tail pokes through the underside of the bench seat",
+   "weight": "small"
+  }
+ ],
+ "summary": "Rich, lively, well-coloured film with clean joins and a clear story, but four places would be named by the user: the stationmaster with four arms at 30 s, the dog's broken front legs under the bench at 12 s, the deer that licks beside the rail at 24 s, and the hook's \"save the deer\" showing a dog. Judged from stills and numbers only: no motion film exists and nothing was heard."
+}
