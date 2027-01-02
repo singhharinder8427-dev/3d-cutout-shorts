@@ -10,4 +10,5 @@ __pycache__/
 *.mkv
 # working folders of videos/character-lab/shoot.sh (links to other films)
 videos/lab-*/
+!videos/lab-ferret/
 videos/*/*/out/
