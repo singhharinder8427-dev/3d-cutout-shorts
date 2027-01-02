@@ -1,11 +1,11 @@
 {
  "gate": "plan",
- "round": 1,
- "passed": false,
- "time": "2027-01-02 04:45 UTC",
+ "round": 2,
+ "passed": true,
+ "time": "2027-01-02 04:52 UTC",
  "subject": "storyboard.md",
- "subject_sha": "c266c56c7bb8b5bec248b659bd7e771f1213501165de72a9f2cd5a72a361e70c",
- "sources": "30c498242415e651d95691bd6db29b9bd38a248a833e9a75521f5a92df6ae1be",
+ "subject_sha": "e4fe89f56e3666b78ade21e531b31f4118e0c1512442b143d2559eefea2ae114",
+ "sources": "fbf9d9d77f122bc01ec145a1defc3631d4f6b75c7bfc215c7af5e5c042fac3c6",
  "items": {
   "T1": [
    "pass",
@@ -36,12 +36,12 @@
    "Second 0 wrench pull and sweat, second 1 clank at 1.7, second 2 the lens flies back 5 m to the freezer, second 3 swing to the hill and the man on planks."
   ],
   "B3": [
-   "fail",
-   "Lines all have an action and a word, but the hero's part in beats 7, 11 and 12 is played outside the frame: ENG3 is at x 107-132% of the width from 31.5 to 34.4 s, ENG4 is not in the picture at any moment between 43.2 and 53 s."
+   "pass",
+   "Measured with my own projection: engineer at the bottle is in frame 31.0-35.5 s (x 76-81% at 32.5-34.2, foreman 20-25%, bottle 49-53% between them, nobody covers anybody). Power shovel whole at x 14-23% from 25.7 to 26.7 s, driver is now c1. Board of days enters at 43.6, DAY 1 at 43.8 stands at x 14%, readable until after DAY 42 at 44.7."
   ],
   "B4": [
-   "fail",
-   "Feelings are written for everyone, but the engineer's raised eyebrow (33-34 s), held breath (46.9 s) and amused tilt (51 s) cannot be seen with this camera and these places."
+   "pass",
+   "Engineer at the ice is in frame 45.4-50.65 and 51.15-62 s: held breath 46.9 s at x 60% with the foreman at 34%, relief 47.8 s at 66%, tilted head 51.9 s at 82%. She is out for 0.5 s only, while the lens is close on the grab."
   ],
   "B5": [
    "pass",
@@ -65,11 +65,11 @@
   ],
   "B10": [
    "pass",
-   "Ran route_check.mjs myself: 41 m/s2, 157 deg/s, 40 points in frame, no problems. It does not test ENG3, ENG4, shovel, board or the walks, which is where the faults are."
+   "Ran route_check.mjs again after the camera changes: no problems, jolt 43 m/s2, 157 deg/s, 35.8 moves a minute, loop gap 0.000; the new places and 36 changes of place are now tested."
   ],
   "B12": [
-   "fail",
-   "Scarf is 'round his neck from 61.9' with no hand while he is in full view (x 26-56%, 61.8-62.9 s); seven card holders have no way in or out of the shot; the foreman's way out of the pipe in spring is missing; hat, second keg and the bottle in beat 17 have no complete row."
+   "pass",
+   "Cards are seen only 53.65-58.9 s, come at 47.6 and go at 59.6, both out of frame, gap x 30-68% leaves foreman (58%) and engineer (63%) free. Scarf dropped, c2 walks in with the wreath. At 65.2 foreman, engineer, bottle and sawn pipe are all behind the new dam (ray test). Rows for hat, kegs, hacksaw, stump and bottle are there. Small leftovers under faults."
   ],
   "B11": [
    "pass",
@@ -81,7 +81,7 @@
   ],
   "EN-B1": [
    "pass",
-   "Sagebrush, straw grass, yellow flowers, blue river, green spring slopes, light from noon to night to snow to April. Flowers are only yellow, see the small fault."
+   "Yellow flowers with violet asters and white yarrow in August, yellow, violet and white in April (colour table, beats 1-4 and 16-17)."
   ],
   "EN-B4": [
    "pass",
@@ -106,80 +106,40 @@
  },
  "faults": [
   {
-   "id": "B3",
-   "at": 33.0,
-   "weight": "serious",
-   "what": "Beat 7: the engineer 'stands right beside' the bottle, arms folded, eyebrow up, but her place ENG3 (2.35,-3.2) is never in the frame (x 107-132% from 31.5 to 34.4 s). The mocked person is missing from the joke. route_check does not test ENG3."
-  },
-  {
-   "id": "B4",
-   "at": 46.9,
-   "weight": "serious",
-   "what": "Beats 11 and 12: her held breath with arms spread, her breathing out and her amused tilt of the head happen at ENG4 (3.95,-1.7), which is outside the frame from 43.2 to 53 s. The hero is not seen from about 41 s until she is tiny at 54 s, so nobody we care for reacts when the hill stops. route_check does not test ENG4."
+   "id": "B12",
+   "at": 65.2,
+   "weight": "small",
+   "what": "The foreman is seen at the pipe until about 65.05 s (x 85%, 158 px tall) and already on his keg in the yard from 65.35 s (x 102 to 47%, about 230-280 px): 0.3 s apart in one shot. The yard place is out of frame 66.15-66.75 s, so put him there at about 66.4 instead of 65.2."
   },
   {
    "id": "B12",
-   "at": 52.7,
-   "weight": "serious",
-   "what": "Seven card holders: no entrance or exit is planned. Place 5 (0.20,-2.26) is in the frame without a break from 50 to 60 s and place 4 from 52.65 to 58.8 s, so these two would pop in and out, or stand in front of the foreman in beats 12 and 14. At 57 s place 5 also covers him exactly (x 69% both, 0.7 m in front), so 'tiny in the middle: the foreman, still pulling' is hidden."
+   "at": 28.3,
+   "weight": "small",
+   "what": "The timber wall itself has no time of appearance in the plan and is not in UNSEEN. Its west end (-4.6, -6.6) is in frame until 28.5 s (x 85% at 28.3) and again from 29.1. Bring it in between 28.55 and 29.05, not with the other things at 28.3."
   },
   {
    "id": "B12",
-   "at": 61.9,
-   "weight": "serious",
-   "what": "Winter falls on the foreman in full view (he is in frame from 45 to 64.3 s without a break), yet the orange scarf is simply 'round his neck from 61.9' with no hand, and c2 with her wreath has no way into the shot by 62.1. Plan who puts the scarf on and where she comes from; say how snow cap and icicles grow."
+   "at": 37.9,
+   "weight": "small",
+   "what": "Second keg and lantern 'go under the clay', but they stand at z -3.05 while the clay is planned to stop round the front pipes at z about -3.6, and foreman and engineer stand at z -2.95 and -2.75 afterwards. Say that the slide pushes them out of the picture, or move them back to the pipes."
   },
   {
    "id": "B12",
-   "at": 66.0,
-   "weight": "serious",
-   "what": "The foreman's move to the yard 'unseen, 66-69.5' is not unseen. His place at the pipe is in frame until 65.8 s, the yard place is in frame 65.4-66.1 and 66.8-67.45 s, and the gap he must cross is in frame from 67.0 to 68.2 s. At the listed times he walks 6 m through the sliding clay in the shot of the bump. Also nowhere planned: how the pipe was cut so that a stump stays in his hand, and where the wreath goes."
+   "at": 49.3,
+   "weight": "small",
+   "what": "The table says his left hand is on the pipe, but the pipe is at the viewer's left of him (x -0.5, he at 0.25). Facing the lens in beats 14 and 15 that is his right arm, or the left one crosses his body. In the yard the lump must be on the same hand."
   },
   {
    "id": "B12",
-   "at": 37.0,
+   "at": 68.4,
    "weight": "small",
-   "what": "Props rows missing or open: the foreman's hat (in his hands at 36.7, on his head later), the second keg after the slide, and the hot-water bottle in beat 17 (row stops at 'filled at the kettle'; whose hands at 71.5, 73 and 74-75.4)."
+   "what": "c1 and c7 on the rising dam, and c2 on its top at the bump, have no line in 'who changes place'. The top is out of frame about 65.6-68.4 s, so it can be done unseen; write it down and test it."
   },
   {
-   "id": "B3",
-   "at": 25.5,
+   "at": 57.3,
    "weight": "small",
-   "what": "The power shovel (-12.6, 0.3) with driver c4 throwing up his arms is never in the frame between 24 and 29 s; only things east of about x = -10.5 are. At best the end of its arm shows. It is also the strong warm colour named for beats 5-6."
-  },
-  {
-   "id": "B3",
-   "at": 44.3,
-   "weight": "small",
-   "what": "The DAY board counts from 42.4 s but enters the frame only at 44.25 s, at the edge, so DAY 1 and most of the count are not seen; about 1 s of it is readable. This board carries the honest 'six weeks'."
-  },
-  {
-   "id": "B12",
-   "at": 38.5,
-   "weight": "small",
-   "what": "The slide 'closes round the feet of her pipes', but the props table has the bottle in clay 'to its neck'; it hangs at 1.42 m and the pipes are 1.9 m high. Both cannot be true, and the foreman's pipe is grabbed at 1.3 m."
-  },
-  {
-   "id": "EN-B1",
-   "at": 65.5,
-   "weight": "small",
-   "what": "Flowers are only yellow, in August and in spring; the rule asks for two or three colours where the place allows it, and a dry canyon in April does."
-  },
-  {
-   "at": 57.0,
-   "weight": "small",
-   "what": "100 FEET is the number of the film, but at 32 m a 1 m card is about 45 of 1920 pixels high, smaller than the caption. Make the cards much bigger or come closer."
-  },
-  {
-   "at": 74.9,
-   "weight": "small",
-   "what": "'Back to August by the loop' has no plan: green April slopes, opened flowers and a finished dam must become brown August in the last second while the lens is on them, or it pops at frame 0."
-  },
-  {
-   "at": 29.6,
-   "weight": "small",
-   "what": "c4 drives the shovel at 24-28 s in the west and pulls the beam's rope at the wall at 29.6 s, 12 m away. Use another person for one of them."
+   "what": "The last card, T, spans x 93-101% of the width: about an eighth of it is cut off at the right edge, and before 56.5 s more. route_check tests only the card's middle. Move the right-hand cards about 0.5 m left."
   }
  ],
- "summary": "The story, rhythm, light, sound plan and camera numbers are strong, and the voice is complete. Sent back because the hero is outside the frame at three of her reactions, and because card holders, scarf and the foreman's way to the yard would pop or walk through shots the plan calls unseen. Voice judged by speech recognition and levels only."
+ "summary": "All five serious faults of round 1 are gone: the engineer is in the picture at all three reactions, cards, wreath and the move to the yard happen unseen, and the repaired route still passes its numbers. What is left is small and can be corrected while building; no sound was judged in this repair check."
 }

@@ -25,4 +25,4 @@ export const thaw = track([[W(212), 0], [W(216), 0.55], [W(219), 1]]);
 export const furAt = (x, T) => clamp01((T - frostAt(x)) / 0.5) * (1 - thaw(T));
 /** Half the width of the white ring round the pipes. */
 export const ringAt = (x, T) => 1.45 * sm(0.12, 1.5, T - frostAt(x)) * (1 - thaw(T));
-export const day = (T) => Math.min(42, 1 + Math.floor(41.99 * sm(EV.frost + 0.35, EV.hard - 0.05, T)));
+export const day = (T) => Math.min(42, 1 + Math.floor(41.99 * sm(EV.frost + 1.25, EV.hard + 0.05, T)));

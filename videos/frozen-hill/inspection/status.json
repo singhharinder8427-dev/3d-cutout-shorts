@@ -24,9 +24,14 @@
    "2027-01-02 04:48 UTC",
    "storyboard",
    "plan at the inspector; world being built"
+  ],
+  [
+   "2027-01-02 05:01 UTC",
+   "build",
+   "world, people, props and effects written; first pictures"
   ]
  ],
- "stage": "storyboard",
- "note": "plan at the inspector; world being built",
- "time": "2027-01-02 04:48 UTC"
+ "stage": "build",
+ "note": "world, people, props and effects written; first pictures",
+ "time": "2027-01-02 05:01 UTC"
 }

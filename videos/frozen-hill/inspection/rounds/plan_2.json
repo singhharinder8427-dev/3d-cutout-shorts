@@ -1,0 +1,145 @@
+{
+ "gate": "plan",
+ "round": 2,
+ "passed": true,
+ "time": "2027-01-02 04:52 UTC",
+ "subject": "storyboard.md",
+ "subject_sha": "e4fe89f56e3666b78ade21e531b31f4118e0c1512442b143d2559eefea2ae114",
+ "sources": "fbf9d9d77f122bc01ec145a1defc3631d4f6b75c7bfc215c7af5e5c042fac3c6",
+ "items": {
+  "T1": [
+   "pass",
+   "Ran small.en on vo.wav with 0.7 s of silence in front: every script word is heard, first 'In' included (the plain run misses it because the take starts at once), last 'one hot water bottle' at 72.7-73.98."
+  ],
+  "T2": [
+   "pass",
+   "Heard text and script.txt agree word for word; only spellings such as 'a hundred' for 100 differ, and the cut line is out of the script as well."
+  ],
+  "T3": [
+   "pass",
+   "trim.py only removes pieces of silence and one line (83.4 to 74.24 s); there is no tempo change in it."
+  ],
+  "T4": [
+   "pass",
+   "Cuts sit in parts under -44 dB with 0.1 to 0.2 s kept and 10 ms crossfades; a few cuts are 0.08 s but all words on both sides are still recognised. By numbers only, I cannot hear it."
+  ],
+  "T5": [
+   "pass",
+   "Line 17 takes 70.0-73.98 s for 14 words, a slower pace than the film's average, with a pause before 'one hot-water bottle'."
+  ],
+  "B1": [
+   "pass",
+   "Followed all arrows in ROUTE in map.js: one curve, real paths between coupling, hill, pit, wall, valve, band and yard; loop gap 0.000; no cut or fade planned."
+  ],
+  "B2": [
+   "pass",
+   "Second 0 wrench pull and sweat, second 1 clank at 1.7, second 2 the lens flies back 5 m to the freezer, second 3 swing to the hill and the man on planks."
+  ],
+  "B3": [
+   "pass",
+   "Measured with my own projection: engineer at the bottle is in frame 31.0-35.5 s (x 76-81% at 32.5-34.2, foreman 20-25%, bottle 49-53% between them, nobody covers anybody). Power shovel whole at x 14-23% from 25.7 to 26.7 s, driver is now c1. Board of days enters at 43.6, DAY 1 at 43.8 stands at x 14%, readable until after DAY 42 at 44.7."
+  ],
+  "B4": [
+   "pass",
+   "Engineer at the ice is in frame 45.4-50.65 and 51.15-62 s: held breath 46.9 s at x 60% with the foreman at 34%, relief 47.8 s at 66%, tilted head 51.9 s at 82%. She is out for 0.5 s only, while the lens is close on the grab."
+  ],
+  "B5": [
+   "pass",
+   "Dam site on the Columbia in 1936, nine new people with own hair and boots, hot-water bottle gag: none is in the 'already used' list."
+  ],
+  "B6": [
+   "pass",
+   "Ledge, yard and pit have crates, truck, stove, kegs, fence, road sign, sagebrush, crane, lamps; no empty ground in the map."
+  ],
+  "B7": [
+   "pass",
+   "'Every effect finished' follows coupling, lunch, wall, brine, frost, mud, snow, bump and bottle through to what stays behind, e.g. puddle and two ice halves at 74 s."
+  ],
+  "B8": [
+   "pass",
+   "Five hero sounds named; the slide at 37.6 has a measured 0.39 s silence in the voice (38.04-38.43), the creak and bump have gaps of about 0.19 s after them."
+  ],
+  "B9": [
+   "pass",
+   "Height plan: 1.6 through scenes, one dive to -3.4, climbs to 12.4 and 7.4; route_check gives 2.5 height turns per 10 s (max 3), no wobble."
+  ],
+  "B10": [
+   "pass",
+   "Ran route_check.mjs again after the camera changes: no problems, jolt 43 m/s2, 157 deg/s, 35.8 moves a minute, loop gap 0.000; the new places and 36 changes of place are now tested."
+  ],
+  "B12": [
+   "pass",
+   "Cards are seen only 53.65-58.9 s, come at 47.6 and go at 59.6, both out of frame, gap x 30-68% leaves foreman (58%) and engineer (63%) free. Scarf dropped, c2 walks in with the wreath. At 65.2 foreman, engineer, bottle and sawn pipe are all behind the new dam (ray test). Rows for hat, kegs, hacksaw, stump and bottle are there. Small leftovers under faults."
+  ],
+  "B11": [
+   "pass",
+   "Checked each line against its beat: freezer, hill, dam, name 1936, rock, 100 FEET cards, bucket, rising dam, bump, bottle at 72.9-73.7 are what the voice says then."
+  ],
+  "EN-T1": [
+   "pass",
+   "Measured at -38 dB: pauses between sentences 0.16-0.24 s, inside 0.10-0.15 s; the longest is 0.39 s at 38.0 s, kept for the slide."
+  ],
+  "EN-B1": [
+   "pass",
+   "Yellow flowers with violet asters and white yarrow in August, yellow, violet and white in April (colour table, beats 1-4 and 16-17)."
+  ],
+  "EN-B4": [
+   "pass",
+   "The light and season table gives season, light and ground colour for all 17 beats; clay stays brown, no veil in either direction."
+  ],
+  "EN-B6": [
+   "pass",
+   "Every row of the table has two or three warm things with the strong ones in bold; night has floodlights and lantern (34.5-42 s), winter has scarf, ribbon and lit window."
+  ],
+  "EN-B5": [
+   "pass",
+   "51.3 s planned, without caption: foreman's face about 20% of the height, hand frozen to the white pipe, brown hill and blue sky; it does not show that the hill stops."
+  ],
+  "EN-B2": [
+   "pass",
+   "No mascot and no branding figure anywhere in cast, signs or ending."
+  ],
+  "EN-B3": [
+   "pass",
+   "Compared with Frozen fruit's storyboard: travel 3.1 against 3.3, turning 18 against 12, 34 moves a minute against 37, mockery, rescue, fact and picture at similar seconds, a move on each line."
+  ]
+ },
+ "faults": [
+  {
+   "id": "B12",
+   "at": 65.2,
+   "weight": "small",
+   "what": "The foreman is seen at the pipe until about 65.05 s (x 85%, 158 px tall) and already on his keg in the yard from 65.35 s (x 102 to 47%, about 230-280 px): 0.3 s apart in one shot. The yard place is out of frame 66.15-66.75 s, so put him there at about 66.4 instead of 65.2."
+  },
+  {
+   "id": "B12",
+   "at": 28.3,
+   "weight": "small",
+   "what": "The timber wall itself has no time of appearance in the plan and is not in UNSEEN. Its west end (-4.6, -6.6) is in frame until 28.5 s (x 85% at 28.3) and again from 29.1. Bring it in between 28.55 and 29.05, not with the other things at 28.3."
+  },
+  {
+   "id": "B12",
+   "at": 37.9,
+   "weight": "small",
+   "what": "Second keg and lantern 'go under the clay', but they stand at z -3.05 while the clay is planned to stop round the front pipes at z about -3.6, and foreman and engineer stand at z -2.95 and -2.75 afterwards. Say that the slide pushes them out of the picture, or move them back to the pipes."
+  },
+  {
+   "id": "B12",
+   "at": 49.3,
+   "weight": "small",
+   "what": "The table says his left hand is on the pipe, but the pipe is at the viewer's left of him (x -0.5, he at 0.25). Facing the lens in beats 14 and 15 that is his right arm, or the left one crosses his body. In the yard the lump must be on the same hand."
+  },
+  {
+   "id": "B12",
+   "at": 68.4,
+   "weight": "small",
+   "what": "c1 and c7 on the rising dam, and c2 on its top at the bump, have no line in 'who changes place'. The top is out of frame about 65.6-68.4 s, so it can be done unseen; write it down and test it."
+  },
+  {
+   "at": 57.3,
+   "weight": "small",
+   "what": "The last card, T, spans x 93-101% of the width: about an eighth of it is cut off at the right edge, and before 56.5 s more. route_check tests only the card's middle. Move the right-hand cards about 0.5 m left."
+  }
+ ],
+ "summary": "All five serious faults of round 1 are gone: the engineer is in the picture at all three reactions, cards, wreath and the move to the yard happen unseen, and the repaired route still passes its numbers. What is left is small and can be corrected while building; no sound was judged in this repair check."
+}
