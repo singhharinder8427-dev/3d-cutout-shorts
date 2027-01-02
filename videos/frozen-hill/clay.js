@@ -9,7 +9,7 @@ import { landY, scar } from './site.js';
 const REST = -7.3, bell = (x, a, b, s = 2.1) => sm(a - s, a + s * 0.3, x) * sm(b + s, b - s * 0.3, x);
 /** Edge of the slide in the middle (behind her, the lunch), and in the west (the stake, the rim of the pit). */
 const mid = track([[EV.slide - 0.12, REST], [W(28) - 0.1, -5.5], [W(29), -3.55], [EV.gulp - 0.15, -1.9], [EV.gulp + 0.5, -1.25], [19, -1.2], [19.1, REST]]);
-const west = track([[14, REST], [14.1, -1.55], [W(74), -1.5], [W(77), -1.18], [W(81), -0.58], [W(83), -0.12], [E(84), 0.16], [W(86), 0.28], [33, 0.3], [33.1, -6.9]]);
+const west = track([[14, REST], [14.1, -1.55], [W(74), -1.5], [W(77), -1.3], [W(81), -0.9], [W(83), -0.64], [E(84), -0.46], [W(86), -0.3], [33, -0.28], [33.1, -6.9]]);
 const snap = track([[EV.snap - 0.03, 0], [EV.snap + 0.35, 0.34], [EV.snap + 0.95, 0.82], [EV.snap + 1.7, 1]]);
 const near = track([[W(218) - 0.1, 0], [EV.slide2, 0.18], [EV.bump, 1]]);
 export const snapAt = snap;

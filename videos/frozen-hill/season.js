@@ -3,12 +3,12 @@ import { clamp01, E, END, LEN, sm, track, W } from './time.js';
 import { EV } from './map.js';
 /** zen/hor = sky, sun = key light and I its strength, hemi, gnd, H; card = how bright people are drawn; dir = towards the key. */
 export const MOOD = {
-  noon: { zen: '#2f78d0', hor: '#cfe4f2', fog: '#cfdfe8', sun: '#fff3df', I: 4.0, hemi: '#cfe0f4', gnd: '#8a6a4a', H: 2.2, card: 1, dir: [-0.42, 0.72, 0.58], stars: 0 },
-  late: { zen: '#3f7cc8', hor: '#e6e2d4', fog: '#ddd8cc', sun: '#ffe9c8', I: 3.9, hemi: '#cddcf0', gnd: '#8a6a4a', H: 2.0, card: 1, dir: [-0.66, 0.5, 0.56], stars: 0 },
+  noon: { zen: '#2f78d0', hor: '#cfe4f2', fog: '#cfdfe8', sun: '#fffaf0', I: 4.0, hemi: '#cfe0f4', gnd: '#82756a', H: 2.2, card: 1, dir: [-0.42, 0.72, 0.58], stars: 0 },
+  late: { zen: '#3f7cc8', hor: '#e6e2d4', fog: '#ddd8cc', sun: '#ffefd6', I: 3.9, hemi: '#cddcf0', gnd: '#82756a', H: 2.0, card: 1, dir: [-0.66, 0.5, 0.56], stars: 0 },
   night: { zen: '#0f1a38', hor: '#2f4066', fog: '#2f3f60', sun: '#b9cdf6', I: 1.8, hemi: '#859ed6', gnd: '#3a3030', H: 1.2, card: 0.86, dir: [-0.40, 0.66, 0.64], stars: 1 },
-  dawn: { zen: '#6fa4dc', hor: '#f4e2c6', fog: '#e4dccb', sun: '#ffe6bd', I: 3.7, hemi: '#c6daf2', gnd: '#8a6e52', H: 1.9, card: 1, dir: [0.60, 0.5, 0.62], stars: 0 },
+  dawn: { zen: '#6fa4dc', hor: '#f4e2c6', fog: '#e4dccb', sun: '#ffecd0', I: 3.7, hemi: '#c6daf2', gnd: '#82756a', H: 1.9, card: 1, dir: [0.60, 0.5, 0.62], stars: 0 },
   winter: { zen: '#8fa8c0', hor: '#dfe6ea', fog: '#d9e1e6', sun: '#f4f6fa', I: 2.7, hemi: '#d3dfec', gnd: '#8d857c', H: 2.3, card: 0.98, dir: [-0.38, 0.74, 0.55], stars: 0 },
-  spring: { zen: '#3a86dc', hor: '#d6eaf4', fog: '#d3e4ea', sun: '#fff6e4', I: 4.0, hemi: '#d2e4f6', gnd: '#7f7a4e', H: 2.2, card: 1, dir: [-0.42, 0.72, 0.58], stars: 0 },
+  spring: { zen: '#3a86dc', hor: '#d6eaf4', fog: '#d3e4ea', sun: '#fffaf0', I: 4.0, hemi: '#d2e4f6', gnd: '#7c7a68', H: 2.2, card: 1, dir: [-0.42, 0.72, 0.58], stars: 0 },
 };
 export const NAMES = Object.keys(MOOD);
 const seq = [[0, 'noon'], [W(85), 'noon'], [W(93), 'late'], [E(103), 'late'], [W(107), 'night'], [EV.frost + 0.3, 'night'], [W(133), 'dawn'], [E(143), 'dawn'], [W(146) + 0.3, 'noon'], [E(199), 'noon'], [W(202) + 0.2, 'winter'], [E(209) - 0.1, 'winter'], [W(212) + 0.1, 'spring'], [END + 0.4, 'spring'], [LEN - 0.05, 'noon']];

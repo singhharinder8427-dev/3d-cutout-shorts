@@ -29,9 +29,14 @@
    "2027-01-02 05:01 UTC",
    "build",
    "world, people, props and effects written; first pictures"
+  ],
+  [
+   "2027-01-02 05:31 UTC",
+   "build",
+   "all 17 beats built; full one-go check running"
   ]
  ],
  "stage": "build",
- "note": "world, people, props and effects written; first pictures",
- "time": "2027-01-02 05:01 UTC"
+ "note": "all 17 beats built; full one-go check running",
+ "time": "2027-01-02 05:31 UTC"
 }
