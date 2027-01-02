@@ -8,3 +8,4 @@
 - The take says "Gotcha!" where the script said "Caught you!": the take wins.
 - Script gate: three rounds used; one extra inspection by a fresh inspector, given by the parent chat as the go-ahead it took from the user
   (the user sent the takes and asked for the Shorts to be started by the rules; they did not answer the question in words).
+- Plan gate: three rounds used; the user allowed one extra inspection ("Allow extra inspection", in this chat, 2 Jan 2027 UTC).
