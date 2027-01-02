@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 2,
- "passed": false,
- "time": "2027-01-02 04:48 UTC",
+ "round": 3,
+ "passed": true,
+ "time": "2027-01-02 05:08 UTC",
  "subject": "scene.js",
  "subject_sha": "697660d0f319fd7ec38b364942da224164c025ac749973069a0c301d70862ffb",
- "sources": "d056b0b0382b77c4f27a29bf3263239347b72cbd8cc75740c0d5c670512ce938",
+ "sources": "db5faeee5329dea83255f908d0ec9db985262fe52f51235d41a3dc328a29ee02",
  "items": {
   "P1": [
    "pass",
@@ -28,8 +28,8 @@
    "dusk and dawn frames 45.6/45.66, 61.1, 71.8-72.3 change gradually; no patch jumps"
   ],
   "P6": [
-   "fail",
-   "33.05-33.25: the lid-hand's sleeve comes out through the barrel side; 63.0-64.4 the sneaking feet still cross. In and out of the barrel now goes over the rim (32.4-32.8, 41.6-41.95)"
+   "pass",
+   "33.07-33.60: the arm comes up from the right of the barrel to the lid on the rim, no sleeve through the wall. 63.0-64.6: feet set wider; legs still cross for one passing step at 63.75 and stack at 63.9, which reads as a sneaking walk"
   ],
   "P7": [
    "pass",
@@ -56,8 +56,8 @@
    "nobody lying or falling; the barrel climb and disguise frames 62-66 s read as the kit cards seen near front-on"
   ],
   "P13": [
-   "fail",
-   "28.2-28.6 clerk's face still half behind the envelopes and candle; 37.9 fish over the boss's eyes for a moment"
+   "pass",
+   "28.20-28.80: candle clear, clerk's eyes, glasses and mouth show (worried by 28.8), frame edge only just at his right lens; 37.8-38.4 the fish sits on the boss's head with eyes clear (it still crosses them briefly at 37.9 on the way up)"
   ],
   "P14": [
    "pass",
@@ -76,16 +76,16 @@
    "0.0-0.7: THE CLERK'S DESK is whole and readable"
   ],
   "P18": [
-   "fail",
-   "62.0-62.3: the creeping man is still behind the barrel and looks as if he stands in it. The postbox no longer reads as the florist's skirt"
+   "pass",
+   "62.5-63.4: the creeping man passes clearly in front of the barrel, boots on the cobbles; 61.9-62.3 he is small and at the left edge but no longer reads as standing inside it"
   ],
   "P19": [
    "pass",
    "fastest turn 185 deg/s at 15.6 s"
   ],
   "P20": [
-   "fail",
-   "68.65-68.9: the clerk is already at the right edge before 'Behind' (68.98); much shorter than before"
+   "pass",
+   "68.90 and 68.98: no clerk; first sliver of him at 69.05, after 'Behind'; he steps in and stands by 69.4"
   ],
   "P21": [
    "pass",
@@ -96,8 +96,8 @@
    "cobbles, brick, shelves with books, bunting, grass, flower stall, window boxes present"
   ],
   "P23": [
-   "fail",
-   "51.00-51.57 and the 'Friday' line 52.4-53.3: a mouth now shows, but the whole face swaps with it, so his eyes flip between wide ring eyes and small dark eyes several times a second in close-up"
+   "pass",
+   "50.90-53.00 (repaired_02): only the mouth opens and shuts; eyes and brows are the same sad ones in every frame of both quoted lines"
   ],
   "P24": [
    "pass",
@@ -134,40 +134,20 @@
  },
  "faults": [
   {
-   "id": "P23",
-   "at": 51.1,
-   "what": "New with the mouth repair: the postman's eyes flicker between wide surprised eyes and small sad eyes every 0.03-0.3 s while he speaks (51.00-51.57, again 52.4-53.3), because talk1/talk2 in folk.js swap whole faces 'surprised' and 'sad'. It reads as a twitching glitch on the saddest line. Only the mouth should change",
-   "weight": "serious"
-  },
-  {
-   "id": "P6",
-   "at": 33.1,
-   "what": "The arm to the barrel lid passes through the barrel wall; sneaking feet cross at 63-64.4",
+   "at": 32.9,
+   "what": "The lid now resting on the barrel rim lies across the boss's mouth, then one eye (32.9-33.2), and he seems to drop through its edge at 32.8",
    "weight": "small"
   },
   {
-   "id": "P13",
-   "at": 28.4,
-   "what": "Clerk's face half covered by the envelopes and candle",
+   "at": 61.9,
+   "what": "The creeping man enters half cut by the left frame edge and tiny on 'a man'",
    "weight": "small"
   },
   {
-   "id": "P18",
-   "at": 62.2,
-   "what": "Creeping man reads as standing inside the barrel",
-   "weight": "small"
-  },
-  {
-   "id": "P20",
-   "at": 68.7,
-   "what": "Clerk enters the frame about 0.3 s before 'Behind him'",
-   "weight": "small"
-  },
-  {
-   "at": 18.4,
-   "what": "The folded notice still looks like a blank unfinished sign",
+   "at": 37.9,
+   "what": "The fish crosses the boss's eyes for a moment on its way to his head",
    "weight": "small"
   }
  ],
- "summary": "The serious picture faults are repaired (two arms, visible candle, held lid, card posted), but the postman's new talking mouth swaps his eyes too, so they flicker in close-up: send back for that one. No sound was heard; lip sync was judged from stills and consecutive frames."
+ "summary": "The serious fault is gone: the postman's talking face now moves only its mouth, and the small repairs hold at the seconds sent back. Only small things remain; this was judged from stills with no sound heard, so lip sync timing was not checked by ear."
 }
