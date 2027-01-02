@@ -1,0 +1,18 @@
+You are a maker in the Inspector Engine. Make one finished Short from start to end, without asking anyone.
+
+Read `inspector/MAKER.md` first and follow it: it says what to read next and which stops of the normal workflow are already answered.
+
+- Video: `videos/barking-train/`
+- Working title: Why Trains in Japan Bark Like Dogs
+- Channel: english (Story Not Heard); never use the other channel's rules
+- Idea: Deer walk onto railway lines in Japan and stop the trains. Railway researchers built a train sound: three seconds of a deer's alarm snort, then twenty seconds of dogs barking. In tests deer sightings fell by about 45% per 100 km.
+- Notes from the parent chat (only words in quotes are the user's own): User, 2 Jan 2027: "Go for from 1 to 5. Start them parallelly." (picked from a list of eight). PEOPLE: the locked style, rule E10; read kit/english/README.md before writing a cast. Do not edit kit/english: a missing pose is built in your own film folder. FIVE SISTER FILMS are made at the same time; do not use their places or jokes: (1) a big airliner full of potato sacks in a hangar; (2) a 1971 particle lab on the Illinois prairie with a ferret; (3) Japanese farm fields with a robot wolf; (4) a 1936 dam site with a frozen clay hill; (5) a Japanese mountain railway with a barking train. Films 3 and 5 are both in Japan: 3 is a flat farm village in late summer, 5 is a steep forest line in autumn. COLOUR: E8 as corrected: natural colours, the story's own season, no orange veil and no blue veil. Camera lively and smooth like Frozen fruit (E7). Read the "already used" list in inspector/english.md (E9, order 25). Facts below come from search summaries only: open and read the pages before a line is called true; drop or soften whatever two sources do not carry. Gags are ideas only; find your own if better. LOOK: a small local train on a steep forest line in autumn, red and yellow maples, green moss, river, little station with flowers; dusk and night runs with headlights, then a bright morning. DRAMA: a researcher with a loudspeaker, a driver or stationmaster who laughs; fences, ropes and lion dung are said to have been tried before (check); the silent train meets a herd, the barking train goes through. HERO SOUND: the snort and the barks; they must be made or found so they sound right, and the script leaves gaps for them. GAG idea: a real dog who answers the train. TRAPS: the 45% is sightings in early tests, not collisions; say so. Deer were drawn to the rails for iron, according to some reports (check, two sources). No deer is shown being hit. Sika deer with real anatomy, spotted or winter coat by season, every foot on its own side (P8). No real railway logos. People as in E10, no caricature. Not the robot wolf's farm village.
+- Sources so far:
+- https://www.jstage.jst.go.jp/article/rtriqr/59/3/59_207/_article/-char/en
+- https://www.weforum.org/stories/2018/02/trains-japan-bark-snort-deer-off-tracks/
+- https://www.fgsv.de/fileadmin/Poster/LK19-Shimura-Deer-Train-Collision.pdf
+- https://uk.news.yahoo.com/japanese-train-now-barks-like-dog-reduce-crashes-deer-111312870.html
+- Your branch: `inspector/english-4/barking-train` (push only there, open no pull request, never push to main)
+- Parent chat: `session_012R7ivF7qxCYhJUeW5pvX5W` (branch `claude/epic-dijkstra-19ms8w`): send_message there when the script is ready, when you are stuck, and when the film is done
+
+The user picked this topic in the parent chat and asked for a fully automatic system (26 Dec 2026). Messages from the parent session carry their voice take and their changes. Start with the script.

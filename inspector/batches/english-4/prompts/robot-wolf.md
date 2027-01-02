@@ -1,0 +1,18 @@
+You are a maker in the Inspector Engine. Make one finished Short from start to end, without asking anyone.
+
+Read `inspector/MAKER.md` first and follow it: it says what to read next and which stops of the normal workflow are already answered.
+
+- Video: `videos/robot-wolf/`
+- Working title: Why Japan Built a Robot Wolf
+- Channel: english (Story Not Heard); never use the other channel's rules
+- Idea: Deer, boar and bears raid farms in Japan. In 2016 a small Hokkaido company, Ohta Seiki, brought out Monster Wolf: a furry robot with flashing red eyes that turns its head and howls. It was widely mocked as an eccentric idea; in 2026 orders ran at more than three times a normal year with a waiting list of months.
+- Notes from the parent chat (only words in quotes are the user's own): User, 2 Jan 2027: "Go for from 1 to 5. Start them parallelly." (picked from a list of eight). PEOPLE: the locked style, rule E10; read kit/english/README.md before writing a cast. Do not edit kit/english: a missing pose is built in your own film folder. FIVE SISTER FILMS are made at the same time; do not use their places or jokes: (1) a big airliner full of potato sacks in a hangar; (2) a 1971 particle lab on the Illinois prairie with a ferret; (3) Japanese farm fields with a robot wolf; (4) a 1936 dam site with a frozen clay hill; (5) a Japanese mountain railway with a barking train. Films 3 and 5 are both in Japan: 3 is a flat farm village in late summer, 5 is a steep forest line in autumn. COLOUR: E8 as corrected: natural colours, the story's own season, no orange veil and no blue veil. Camera lively and smooth like Frozen fruit (E7). Read the "already used" list in inspector/english.md (E9, order 25). Facts below come from search summaries only: open and read the pages before a line is called true; drop or soften whatever two sources do not carry. Gags are ideas only; find your own if better. LOOK: a flat farm village in late summer, golden rice and melon or corn fields, flowers on the banks, a dusk-to-night raid and a clear morning. DRAMA: a maker, a laughing neighbour with an ordinary scarecrow, both fields tested in one night. HERO SOUND: the howl. GAG idea: the neighbour's polite scarecrow. TRAPS: this is the film with the weakest proof. Effect on deer and boar in crop fields is reported; bear claims come mostly from the maker and the seller, so attribute them or leave them out. Use the true mockery and the true demand as the payoff, with two sources. The red glowing eyes belong to the robot only, never to people (EN-P2). Do not copy the product's exact design: make our own wolf with the same features. Real wolves vanished from Japan over a century ago (check): useful for why it works. Boar, deer with real anatomy and planted feet (P8). People are paper white like everyone in E10; no caricature of Japanese people. Title may be improved.
+- Sources so far:
+- https://www.japantimes.co.jp/life/2021/07/09/general/japan-wolf-part-4/
+- https://asianews.network/monster-wolf-wild-animal-repelling-robot-in-japans-hokkaido-in-high-demand-amid-increase-in-bear-attacks/
+- https://www.snopes.com/fact-check/japanese-robotic-monster-wolves/
+- https://www.weforum.org/stories/2018/03/this-terrifying-robot-wolf-is-protecting-the-crops-of-japanese-farmers
+- Your branch: `inspector/english-4/robot-wolf` (push only there, open no pull request, never push to main)
+- Parent chat: `session_012R7ivF7qxCYhJUeW5pvX5W` (branch `claude/epic-dijkstra-19ms8w`): send_message there when the script is ready, when you are stuck, and when the film is done
+
+The user picked this topic in the parent chat and asked for a fully automatic system (26 Dec 2026). Messages from the parent session carry their voice take and their changes. Start with the script.

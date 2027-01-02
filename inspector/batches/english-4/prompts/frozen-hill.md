@@ -1,0 +1,18 @@
+You are a maker in the Inspector Engine. Make one finished Short from start to end, without asking anyone.
+
+Read `inspector/MAKER.md` first and follow it: it says what to read next and which stops of the normal workflow are already answered.
+
+- Video: `videos/frozen-hill/`
+- Working title: Why Engineers Froze a Whole Hillside
+- Channel: english (Story Not Heard); never use the other channel's rules
+- Idea: In 1936 a slide of wet clay kept creeping into the excavation for the Grand Coulee Dam in Washington State. Engineers drove about 100 pipes into the clay, pumped super-cooled brine through them and froze part of the hill into a dam of frozen earth. It held for about seven months while the bedrock was dug out.
+- Notes from the parent chat (only words in quotes are the user's own): User, 2 Jan 2027: "Go for from 1 to 5. Start them parallelly." (picked from a list of eight). PEOPLE: the locked style, rule E10; read kit/english/README.md before writing a cast. Do not edit kit/english: a missing pose is built in your own film folder. FIVE SISTER FILMS are made at the same time; do not use their places or jokes: (1) a big airliner full of potato sacks in a hangar; (2) a 1971 particle lab on the Illinois prairie with a ferret; (3) Japanese farm fields with a robot wolf; (4) a 1936 dam site with a frozen clay hill; (5) a Japanese mountain railway with a barking train. Films 3 and 5 are both in Japan: 3 is a flat farm village in late summer, 5 is a steep forest line in autumn. COLOUR: E8 as corrected: natural colours, the story's own season, no orange veil and no blue veil. Camera lively and smooth like Frozen fruit (E7). Read the "already used" list in inspector/english.md (E9, order 25). Facts below come from search summaries only: open and read the pages before a line is called true; drop or soften whatever two sources do not carry. Gags are ideas only; find your own if better. LOOK: a huge sunlit brown canyon beside a big river, sagebrush and yellow flowers, steam shovels, trestles, 1936 work clothes; bare earth is brown, only the frozen wall is white with frost. Check the season: reports broke in summer 1936, so ice in the heat is the picture. DRAMA: shovels dig, the hill slides back, a foreman mocks the man who orders a refrigeration plant for a mountain; then the hill leans on the frozen wall and stops. HERO SOUND: the slide. GAG idea: an ice-cream or lemonade joke is near Frozen fruit's cone, so find another. TRAPS: numbers differ: a 200,000 cubic yard slide, over $100,000 saved, 100 feet wide, 7 months, 100 two-inch pipes; each needs two sources before it is spoken. Do not mix it with the 1934 slide of 1.5 million cubic yards. Not a whole mountain frozen: show what was frozen (the title may say hillside only if the sources carry it). Nobody is shown dying. Keep clear of Ice warship (refrigeration pipes, pykrete), Frozen fruit and Ice trucker in jokes and pictures.
+- Sources so far:
+- https://usbr.gov/pn/grandcoulee/visit/exhibits/scrapbooks/1933-1938/12.html
+- https://www.nps.gov/parkhistory/online_books/dams/columbia_basin/sec8.htm
+- https://www.grandcoulee.com/story/2019/09/04/opinion/a-frozen-dam-solved-a-big-problem/12162.html
+- https://newspapers.lib.utah.edu/details?id=5292457
+- Your branch: `inspector/english-4/frozen-hill` (push only there, open no pull request, never push to main)
+- Parent chat: `session_012R7ivF7qxCYhJUeW5pvX5W` (branch `claude/epic-dijkstra-19ms8w`): send_message there when the script is ready, when you are stuck, and when the film is done
+
+The user picked this topic in the parent chat and asked for a fully automatic system (26 Dec 2026). Messages from the parent session carry their voice take and their changes. Start with the script.

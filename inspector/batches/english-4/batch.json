@@ -1,0 +1,79 @@
+{
+ "batch": "english-4",
+ "channel": "english",
+ "parent": "session_012R7ivF7qxCYhJUeW5pvX5W",
+ "parent_branch": "claude/epic-dijkstra-19ms8w",
+ "made": "2027-01-02 04:05 UTC",
+ "videos": [
+  {
+   "slug": "potato-plane",
+   "title": "Why Boeing Filled a Plane With Potatoes",
+   "idea": "In 2012 Boeing engineers put sacks of potatoes, 20,000 pounds of them, on the seats of a decommissioned plane on the ground. Radio waves meet a potato much as they meet a person, so the sacks stood in for passengers who would have had to sit still for days while the Wi-Fi was measured. Work that had taken two weeks could be done in hours.",
+   "notes": "User, 2 Jan 2027: \"Go for from 1 to 5. Start them parallelly.\" (picked from a list of eight). PEOPLE: the locked style, rule E10; read kit/english/README.md before writing a cast. Do not edit kit/english: a missing pose is built in your own film folder. FIVE SISTER FILMS are made at the same time; do not use their places or jokes: (1) a big airliner full of potato sacks in a hangar; (2) a 1971 particle lab on the Illinois prairie with a ferret; (3) Japanese farm fields with a robot wolf; (4) a 1936 dam site with a frozen clay hill; (5) a Japanese mountain railway with a barking train. Films 3 and 5 are both in Japan: 3 is a flat farm village in late summer, 5 is a steep forest line in autumn. COLOUR: E8 as corrected: natural colours, the story's own season, no orange veil and no blue veil. Camera lively and smooth like Frozen fruit (E7). Read the \"already used\" list in inspector/english.md (E9, order 25). Facts below come from search summaries only: open and read the pages before a line is called true; drop or soften whatever two sources do not carry. Gags are ideas only; find your own if better. LOOK: a bright hangar with open doors onto a green airfield, a real airliner with a long furnished cabin; the lens flies through the door, down the aisle over rows of belted sacks. DRAMA: an engineer loads potatoes, a colleague or cabin chief mocks; human volunteers who cannot sit still (sneeze, stretch, snack) ruin the readings, the potatoes never move. Make the invisible Wi-Fi visible. GAG idea: serving the potatoes like passengers. TRAPS: the plane stands on the ground, it never flies with them. No real logos or liveries (P26). No invented quote from Boeing or a named person. SPUDS = Synthetic Personnel Using Dielectric Substitution. Seated people really sit (order 26). Check the two weeks to hours claim, and where the potatoes went afterwards (one report: a food bank). Avoid Plane-window-hole's and Fish plane's jokes.",
+   "sources": [
+    "https://www.nbcnews.com/tech/tech-news/sacks-potatoes-stand-humans-boeings-air-wi-fi-tests-flna1c7657751",
+    "https://phys.org/news/2012-12-boeing-spuds-in-air-wi-fi.html",
+    "https://www.electronicdesign.com/technologies/communications/article/21202963/spuds-help-boeing-test-airline-wi-fi",
+    "https://www.geekwire.com/2012/boeing-inflight-wifi-breakthrough-plane-full-potatoes/"
+   ],
+   "branch": "inspector/english-4/potato-plane",
+   "session": null
+  },
+  {
+   "slug": "lab-ferret",
+   "title": "The Ferret Who Cleaned a Giant Science Machine",
+   "idea": "In 1971 tiny steel slivers were left in the long vacuum pipes of a new particle accelerator lab in Illinois. A visiting British scientist, Robert Sheldon, suggested a live ferret. Felicia, about 15 inches long, in collar and diaper, ran through the 12-inch pipes trailing a string, and a cleaning swab was pulled through after her.",
+   "notes": "User, 2 Jan 2027: \"Go for from 1 to 5. Start them parallelly.\" (picked from a list of eight). PEOPLE: the locked style, rule E10; read kit/english/README.md before writing a cast. Do not edit kit/english: a missing pose is built in your own film folder. FIVE SISTER FILMS are made at the same time; do not use their places or jokes: (1) a big airliner full of potato sacks in a hangar; (2) a 1971 particle lab on the Illinois prairie with a ferret; (3) Japanese farm fields with a robot wolf; (4) a 1936 dam site with a frozen clay hill; (5) a Japanese mountain railway with a barking train. Films 3 and 5 are both in Japan: 3 is a flat farm village in late summer, 5 is a steep forest line in autumn. COLOUR: E8 as corrected: natural colours, the story's own season, no orange veil and no blue veil. Camera lively and smooth like Frozen fruit (E7). Read the \"already used\" list in inspector/english.md (E9, order 25). Facts below come from search summaries only: open and read the pages before a line is called true; drop or soften whatever two sources do not carry. Gags are ideas only; find your own if better. LOOK: summer prairie, half-built lab, bright 1971 clothes, long shining pipes; the shot of the film is the lens racing through the pipe with her. DRAMA: proud engineers with a grand machine against a cheap ferret; her refusal of the main ring is the true setback; then the 300-foot runs in the Meson Lab pipes. HERO: the ferret needs real anatomy, fur, face and a real bounding gait (P8). GAG idea: the diaper, or a tiny hard hat offered as a joke. TRAPS: she did NOT clean the main ring; be exact about which pipes. She pulled the string, the swab followed; never say she polished it herself. $35 is only seen in a Sun-Times headline so far: find a second source or leave it out. About a dozen runs, then a mechanical replacement by Hans Kautzky. Her later death is not for this film. No invented words from Sheldon or any named person.",
+   "sources": [
+    "https://news.fnal.gov/?p=63369",
+    "https://history.fnal.gov/criers/9-2-1971.pdf",
+    "https://mag.uchicago.edu/science-medicine/fuzzy-concept",
+    "https://bigthink.com/the-past/particle-accelerator-ferret/"
+   ],
+   "branch": "inspector/english-4/lab-ferret",
+   "session": null
+  },
+  {
+   "slug": "robot-wolf",
+   "title": "Why Japan Built a Robot Wolf",
+   "idea": "Deer, boar and bears raid farms in Japan. In 2016 a small Hokkaido company, Ohta Seiki, brought out Monster Wolf: a furry robot with flashing red eyes that turns its head and howls. It was widely mocked as an eccentric idea; in 2026 orders ran at more than three times a normal year with a waiting list of months.",
+   "notes": "User, 2 Jan 2027: \"Go for from 1 to 5. Start them parallelly.\" (picked from a list of eight). PEOPLE: the locked style, rule E10; read kit/english/README.md before writing a cast. Do not edit kit/english: a missing pose is built in your own film folder. FIVE SISTER FILMS are made at the same time; do not use their places or jokes: (1) a big airliner full of potato sacks in a hangar; (2) a 1971 particle lab on the Illinois prairie with a ferret; (3) Japanese farm fields with a robot wolf; (4) a 1936 dam site with a frozen clay hill; (5) a Japanese mountain railway with a barking train. Films 3 and 5 are both in Japan: 3 is a flat farm village in late summer, 5 is a steep forest line in autumn. COLOUR: E8 as corrected: natural colours, the story's own season, no orange veil and no blue veil. Camera lively and smooth like Frozen fruit (E7). Read the \"already used\" list in inspector/english.md (E9, order 25). Facts below come from search summaries only: open and read the pages before a line is called true; drop or soften whatever two sources do not carry. Gags are ideas only; find your own if better. LOOK: a flat farm village in late summer, golden rice and melon or corn fields, flowers on the banks, a dusk-to-night raid and a clear morning. DRAMA: a maker, a laughing neighbour with an ordinary scarecrow, both fields tested in one night. HERO SOUND: the howl. GAG idea: the neighbour's polite scarecrow. TRAPS: this is the film with the weakest proof. Effect on deer and boar in crop fields is reported; bear claims come mostly from the maker and the seller, so attribute them or leave them out. Use the true mockery and the true demand as the payoff, with two sources. The red glowing eyes belong to the robot only, never to people (EN-P2). Do not copy the product's exact design: make our own wolf with the same features. Real wolves vanished from Japan over a century ago (check): useful for why it works. Boar, deer with real anatomy and planted feet (P8). People are paper white like everyone in E10; no caricature of Japanese people. Title may be improved.",
+   "sources": [
+    "https://www.japantimes.co.jp/life/2021/07/09/general/japan-wolf-part-4/",
+    "https://asianews.network/monster-wolf-wild-animal-repelling-robot-in-japans-hokkaido-in-high-demand-amid-increase-in-bear-attacks/",
+    "https://www.snopes.com/fact-check/japanese-robotic-monster-wolves/",
+    "https://www.weforum.org/stories/2018/03/this-terrifying-robot-wolf-is-protecting-the-crops-of-japanese-farmers"
+   ],
+   "branch": "inspector/english-4/robot-wolf",
+   "session": null
+  },
+  {
+   "slug": "frozen-hill",
+   "title": "Why Engineers Froze a Whole Hillside",
+   "idea": "In 1936 a slide of wet clay kept creeping into the excavation for the Grand Coulee Dam in Washington State. Engineers drove about 100 pipes into the clay, pumped super-cooled brine through them and froze part of the hill into a dam of frozen earth. It held for about seven months while the bedrock was dug out.",
+   "notes": "User, 2 Jan 2027: \"Go for from 1 to 5. Start them parallelly.\" (picked from a list of eight). PEOPLE: the locked style, rule E10; read kit/english/README.md before writing a cast. Do not edit kit/english: a missing pose is built in your own film folder. FIVE SISTER FILMS are made at the same time; do not use their places or jokes: (1) a big airliner full of potato sacks in a hangar; (2) a 1971 particle lab on the Illinois prairie with a ferret; (3) Japanese farm fields with a robot wolf; (4) a 1936 dam site with a frozen clay hill; (5) a Japanese mountain railway with a barking train. Films 3 and 5 are both in Japan: 3 is a flat farm village in late summer, 5 is a steep forest line in autumn. COLOUR: E8 as corrected: natural colours, the story's own season, no orange veil and no blue veil. Camera lively and smooth like Frozen fruit (E7). Read the \"already used\" list in inspector/english.md (E9, order 25). Facts below come from search summaries only: open and read the pages before a line is called true; drop or soften whatever two sources do not carry. Gags are ideas only; find your own if better. LOOK: a huge sunlit brown canyon beside a big river, sagebrush and yellow flowers, steam shovels, trestles, 1936 work clothes; bare earth is brown, only the frozen wall is white with frost. Check the season: reports broke in summer 1936, so ice in the heat is the picture. DRAMA: shovels dig, the hill slides back, a foreman mocks the man who orders a refrigeration plant for a mountain; then the hill leans on the frozen wall and stops. HERO SOUND: the slide. GAG idea: an ice-cream or lemonade joke is near Frozen fruit's cone, so find another. TRAPS: numbers differ: a 200,000 cubic yard slide, over $100,000 saved, 100 feet wide, 7 months, 100 two-inch pipes; each needs two sources before it is spoken. Do not mix it with the 1934 slide of 1.5 million cubic yards. Not a whole mountain frozen: show what was frozen (the title may say hillside only if the sources carry it). Nobody is shown dying. Keep clear of Ice warship (refrigeration pipes, pykrete), Frozen fruit and Ice trucker in jokes and pictures.",
+   "sources": [
+    "https://usbr.gov/pn/grandcoulee/visit/exhibits/scrapbooks/1933-1938/12.html",
+    "https://www.nps.gov/parkhistory/online_books/dams/columbia_basin/sec8.htm",
+    "https://www.grandcoulee.com/story/2019/09/04/opinion/a-frozen-dam-solved-a-big-problem/12162.html",
+    "https://newspapers.lib.utah.edu/details?id=5292457"
+   ],
+   "branch": "inspector/english-4/frozen-hill",
+   "session": null
+  },
+  {
+   "slug": "barking-train",
+   "title": "Why Trains in Japan Bark Like Dogs",
+   "idea": "Deer walk onto railway lines in Japan and stop the trains. Railway researchers built a train sound: three seconds of a deer's alarm snort, then twenty seconds of dogs barking. In tests deer sightings fell by about 45% per 100 km.",
+   "notes": "User, 2 Jan 2027: \"Go for from 1 to 5. Start them parallelly.\" (picked from a list of eight). PEOPLE: the locked style, rule E10; read kit/english/README.md before writing a cast. Do not edit kit/english: a missing pose is built in your own film folder. FIVE SISTER FILMS are made at the same time; do not use their places or jokes: (1) a big airliner full of potato sacks in a hangar; (2) a 1971 particle lab on the Illinois prairie with a ferret; (3) Japanese farm fields with a robot wolf; (4) a 1936 dam site with a frozen clay hill; (5) a Japanese mountain railway with a barking train. Films 3 and 5 are both in Japan: 3 is a flat farm village in late summer, 5 is a steep forest line in autumn. COLOUR: E8 as corrected: natural colours, the story's own season, no orange veil and no blue veil. Camera lively and smooth like Frozen fruit (E7). Read the \"already used\" list in inspector/english.md (E9, order 25). Facts below come from search summaries only: open and read the pages before a line is called true; drop or soften whatever two sources do not carry. Gags are ideas only; find your own if better. LOOK: a small local train on a steep forest line in autumn, red and yellow maples, green moss, river, little station with flowers; dusk and night runs with headlights, then a bright morning. DRAMA: a researcher with a loudspeaker, a driver or stationmaster who laughs; fences, ropes and lion dung are said to have been tried before (check); the silent train meets a herd, the barking train goes through. HERO SOUND: the snort and the barks; they must be made or found so they sound right, and the script leaves gaps for them. GAG idea: a real dog who answers the train. TRAPS: the 45% is sightings in early tests, not collisions; say so. Deer were drawn to the rails for iron, according to some reports (check, two sources). No deer is shown being hit. Sika deer with real anatomy, spotted or winter coat by season, every foot on its own side (P8). No real railway logos. People as in E10, no caricature. Not the robot wolf's farm village.",
+   "sources": [
+    "https://www.jstage.jst.go.jp/article/rtriqr/59/3/59_207/_article/-char/en",
+    "https://www.weforum.org/stories/2018/02/trains-japan-bark-snort-deer-off-tracks/",
+    "https://www.fgsv.de/fileadmin/Poster/LK19-Shimura-Deer-Train-Collision.pdf",
+    "https://uk.news.yahoo.com/japanese-train-now-barks-like-dog-reduce-crashes-deer-111312870.html"
+   ],
+   "branch": "inspector/english-4/barking-train",
+   "session": null
+  }
+ ]
+}

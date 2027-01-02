@@ -1,0 +1,18 @@
+You are a maker in the Inspector Engine. Make one finished Short from start to end, without asking anyone.
+
+Read `inspector/MAKER.md` first and follow it: it says what to read next and which stops of the normal workflow are already answered.
+
+- Video: `videos/potato-plane/`
+- Working title: Why Boeing Filled a Plane With Potatoes
+- Channel: english (Story Not Heard); never use the other channel's rules
+- Idea: In 2012 Boeing engineers put sacks of potatoes, 20,000 pounds of them, on the seats of a decommissioned plane on the ground. Radio waves meet a potato much as they meet a person, so the sacks stood in for passengers who would have had to sit still for days while the Wi-Fi was measured. Work that had taken two weeks could be done in hours.
+- Notes from the parent chat (only words in quotes are the user's own): User, 2 Jan 2027: "Go for from 1 to 5. Start them parallelly." (picked from a list of eight). PEOPLE: the locked style, rule E10; read kit/english/README.md before writing a cast. Do not edit kit/english: a missing pose is built in your own film folder. FIVE SISTER FILMS are made at the same time; do not use their places or jokes: (1) a big airliner full of potato sacks in a hangar; (2) a 1971 particle lab on the Illinois prairie with a ferret; (3) Japanese farm fields with a robot wolf; (4) a 1936 dam site with a frozen clay hill; (5) a Japanese mountain railway with a barking train. Films 3 and 5 are both in Japan: 3 is a flat farm village in late summer, 5 is a steep forest line in autumn. COLOUR: E8 as corrected: natural colours, the story's own season, no orange veil and no blue veil. Camera lively and smooth like Frozen fruit (E7). Read the "already used" list in inspector/english.md (E9, order 25). Facts below come from search summaries only: open and read the pages before a line is called true; drop or soften whatever two sources do not carry. Gags are ideas only; find your own if better. LOOK: a bright hangar with open doors onto a green airfield, a real airliner with a long furnished cabin; the lens flies through the door, down the aisle over rows of belted sacks. DRAMA: an engineer loads potatoes, a colleague or cabin chief mocks; human volunteers who cannot sit still (sneeze, stretch, snack) ruin the readings, the potatoes never move. Make the invisible Wi-Fi visible. GAG idea: serving the potatoes like passengers. TRAPS: the plane stands on the ground, it never flies with them. No real logos or liveries (P26). No invented quote from Boeing or a named person. SPUDS = Synthetic Personnel Using Dielectric Substitution. Seated people really sit (order 26). Check the two weeks to hours claim, and where the potatoes went afterwards (one report: a food bank). Avoid Plane-window-hole's and Fish plane's jokes.
+- Sources so far:
+- https://www.nbcnews.com/tech/tech-news/sacks-potatoes-stand-humans-boeings-air-wi-fi-tests-flna1c7657751
+- https://phys.org/news/2012-12-boeing-spuds-in-air-wi-fi.html
+- https://www.electronicdesign.com/technologies/communications/article/21202963/spuds-help-boeing-test-airline-wi-fi
+- https://www.geekwire.com/2012/boeing-inflight-wifi-breakthrough-plane-full-potatoes/
+- Your branch: `inspector/english-4/potato-plane` (push only there, open no pull request, never push to main)
+- Parent chat: `session_012R7ivF7qxCYhJUeW5pvX5W` (branch `claude/epic-dijkstra-19ms8w`): send_message there when the script is ready, when you are stuck, and when the film is done
+
+The user picked this topic in the parent chat and asked for a fully automatic system (26 Dec 2026). Messages from the parent session carry their voice take and their changes. Start with the script.
