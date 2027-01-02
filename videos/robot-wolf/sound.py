@@ -61,7 +61,7 @@ for i, last in ((0, W(212)), (1, 63.3)):
     for n in range(120, 134):
         t = (n + 0.80 - 0.5 * i) / 2.1
         if 60.4 < t < last: c(t, 'clang' if i else 'clank', -16 - 3 * i, pan=(-0.25, 0.2)[i])
-c(W(212, 0.34), 'clank', -21, pan=-0.1)      # her hammer drops on the sledge
+c(W(212, 0.26), 'clank', -21, pan=-0.1)      # her hammer drops on the sledge
 c(W(212), 'clicks', -13, n=2); c(W(212, 0.06), 'cheer', -18); c(63.0, 'whoosh', -16, dur=0.6)
 # ---- 17: give it back
 c(W(214), 'laugh', -14, pitch=300, n=4, pan=-0.3); c(W(214, 0.06), 'laugh', -15, pitch=170, n=4, pan=0.1); c(EV['tried'] - 0.22, 'gasp', -14, pitch=280); c(W(218, 0.1), 'chime', -18)

@@ -1,0 +1,211 @@
+{
+ "gate": "picture",
+ "round": 1,
+ "passed": false,
+ "time": "2027-01-02 06:09 UTC",
+ "subject": "scene.js",
+ "subject_sha": "36530fd24865cddf16955dc11f8400b6a3721d22370d020d35b2a7d40bd7b77f",
+ "sources": "19c2a02afcdac2c84241e7d9b44414655fbda6c25db87ae7ea77babca3ea7d86",
+ "items": {
+  "P1": [
+   "pass",
+   "out/onego/report.md: all 19 beats and every camera number pass. I did not rerun qa.mjs; I drew the whole film again every 0.1 s (764 pictures) and looked at all of them"
+  ],
+  "P2": [
+   "pass",
+   "Whole film at 0.1 s steps: no bob or tremble seen; height 2.5 turns per 10 s, trembling 0.43 deg, hardest jolt 70 at 50.4 s"
+  ],
+  "P3": [
+   "pass",
+   "Stills only, drawn without motion blur: faces sharp at 14.4, 28.3, 49.3, 58.4 s; no focus hunting. Motion blur itself can only be judged in the film"
+  ],
+  "P4": [
+   "fail",
+   "57.0 s: a taut red line appears between two pictures (56.95 none, 57.05 there) right across the whole frame, in front of the wolf and its panel, to 57.25; again behind the people 63.5 to 66 s. It is the leash, already tied from wolf 3 in the yard to the scarecrow two fields away"
+  ],
+  "P5": [
+   "pass",
+   "23.6 to 24.1 s day to late sun, 28.6 to 29.6 s to night, 56.9 to 57.8 s to sunrise: all glide. 42.03 s is the collar lamps flashing on 'lights flash'"
+  ],
+  "P6": [
+   "pass",
+   "B and A 8.5 to 9.7 s and 10.7 to 11.6 s, neighbour 24.85 to 26.2 s and 54.1 to 55.3 s: legs alternate and take steps, none seen gliding at 0.1 s steps"
+  ],
+  "P7": [
+   "pass",
+   "11.25 s B and 11.65 s A show their backs at the ladder and while climbing; the deer leave rump to us 46 to 47 s"
+  ],
+  "P8": [
+   "fail",
+   "Wild boars 29.0 to 36.4 and 46.4 to 48 s: the snout is a long thin tube like an anteater's, the open lower jaw a straight rod (33.05, 46.75, 47.35 s); from the front the ears are black ragged blots that read as empty eye sockets (30.15, 30.4, 33.6 s). Deer are good: 38 to 45.9 s"
+  ],
+  "P9": [
+   "pass",
+   "Hands joined and in front: comb 16.9 s, leash 27.05 to 27.45 s, flower 58.4 s, nose knock 55.5 s, fax 67.85 s. One hand leaves the picture, see P24"
+  ],
+  "P10": [
+   "pass",
+   "Coat, comb, leash, flower, orders all have a hand; melons have snouts at 30 s; tag goes with the wind 21.85 s. Hammer at 62.65 s is let go as she throws her arms up, listed as small"
+  ],
+  "P11": [
+   "na",
+   "nobody sits on a seat; Farmer 1 crouches at 57.9 to 59.6 s with bent knees"
+  ],
+  "P12": [
+   "pass",
+   "49.05 to 50.3 s in the scarecrow's arms and 56.35 to 57.0 s in the air: knees bent, limbs out, does not read as a flat card"
+  ],
+  "P13": [
+   "fail",
+   "4.05 to 5.95 s: the steel skull, then his own wrench hand, covers the inventor's face for nearly two seconds of the hook. 7.05 to 7.25 s the lever's red ball sits exactly on his nose like a clown's, 7.95 to 8.3 s on his glasses"
+  ],
+  "P14": [
+   "pass",
+   "Checked 9.35, 27.3, 58.95, 65.4 s: shadows start at the feet, soft, same side"
+  ],
+  "P15": [
+   "pass",
+   "Melon tag 21.75 to 22.05 s, crash burst 47.05 to 48.2 s, gun smoke 52.45 to 53.3 s, howl rings 43.55 to 44.8 s: start, spread and fade are all there"
+  ],
+  "P16": [
+   "pass",
+   "Nearest passes: fence post 13.55 to 13.75 s, photo board 50.75 and 76.15 s, Farmer 1 at 63.35 s, shed front 67.25 s: nothing enters the lens"
+  ],
+  "P17": [
+   "pass",
+   "NIGHT CAMERA 02:14 whole 18.05 to 19.95 s, 2,000 YEN 20.6 to 21.8 s, NORMAL YEAR, MAY, BEAR IN TOWN, SOUND: spelled right, readable. WOLF WORKS 2016 is clipped during its hold, listed as small"
+  ],
+  "P18": [
+   "pass",
+   "No headless coat or chair: checked scarecrow shots 24 to 36 s and shed 60 to 71 s. The stray red line is under P4"
+  ],
+  "P19": [
+   "pass",
+   "report.md: fastest turn 136 deg/s at 71.7 s"
+  ],
+  "P20": [
+   "pass",
+   "Eyes light at 40.1 s on 'light up', roar at 56.3 s on 'see it', hat taken 33.35 s on 'eats'. The photo board flying past at 12.9 s gives nothing away"
+  ],
+  "P21": [
+   "pass",
+   "Emptiest pictures 50.45 to 50.55 and 75.75 to 75.85 s are a full melon field, not blank"
+  ],
+  "P22": [
+   "pass",
+   "Textured soil, fur, rice, tiled roofs, lilies, cluttered shelves: 17.2, 45.5, 62.4, 72.3 s. At the level of the best films"
+  ],
+  "P23": [
+   "pass",
+   "Neighbour's mouth changes with the words 13.1 to 14.2 and 27.6 to 28.4 s; the inventor's stays shut or surprised"
+  ],
+  "P24": [
+   "fail",
+   "Three promised actions cannot be seen: the lever at 10.05 to 10.35 s is hidden behind his head and the wolf on 'flips the switch'; the trotting fingers 28.0 to 28.5 s are outside the left edge; in the tug-of-war 65.05 to 65.95 s the inventor is cut by the right edge. The boars also do not sit down after the crash (47.15 to 47.75 s). Crow, cart and pile changes are listed in answers.md and not worse"
+  ],
+  "P26": [
+   "pass",
+   "Badges, shed sign, television and panel looked at full size: W patch, star, heart, no red cross or real logo"
+  ],
+  "P25": [
+   "pass",
+   "Last word ends 75.16 s, picture rests to about 75.5 s, 76.37 s meets frame 0 (loop sheet)"
+  ],
+  "EN-P1": [
+   "pass",
+   "lock.mjs: LOCKED. White skin, stroke legs with boots, different hair and 3 or more shirt items on inventor, A, B, neighbour, farmers 1 and 3 (9.35, 28.1, 58.4, 64.7 s)"
+  ],
+  "EN-P2": [
+   "pass",
+   "Only the wolf glows red; A's frown at 60.2 to 62.5 s has black eyes"
+  ],
+  "EN-P4": [
+   "pass",
+   "pace.py run by me: travel 3.0 (exactly on the limit), turning 17.1, 32.2 moves a minute, 8.2% nearly still; no slow stretch"
+  ],
+  "EN-P5": [
+   "pass",
+   "cool.py run by me: +5.4. By eye 2, 17, 25, 58, 72 s: end of summer, brown soil, gold rice, warm wood; night has lamp and windows. No veil"
+  ],
+  "EN-P3": [
+   "pass",
+   "report.md against calm.json, same values as the channel limit: jolt 70, tremble 0.43, stops 4.3, turn 136"
+  ]
+ },
+ "faults": [
+  {
+   "id": "P4",
+   "at": 57.0,
+   "what": "Taut red line across the whole picture, over the wolf and its panel, 57.0 to 57.25 s, and again behind the people 63.5 to 66 s. scene.js line 140: from T > 57 the leash is laid from wolf3's collar to the scarecrow's hand, but wolf3 is still in the yard. Keep it hidden (or on the post) until wolf3 stands at the neighbour's",
+   "weight": "serious"
+  },
+  {
+   "id": "P8",
+   "at": 33.0,
+   "what": "Boars look like anteaters: tube snout, rod for a lower jaw, and from the front black ear blots like empty eye sockets. All of 29 to 36.4 and 46.4 to 48 s. Shorter, deeper wedge head, a broad nose disc, jaw that opens less and has thickness, furry upright ears",
+   "weight": "serious"
+  },
+  {
+   "id": "P13",
+   "at": 4.05,
+   "what": "Inventor's face hidden by the skull, then by his wrench hand, 4.05 to 5.95 s",
+   "weight": "small"
+  },
+  {
+   "id": "P13",
+   "at": 7.05,
+   "what": "The lever's red ball lands on the inventor's nose like a clown nose, 7.05 to 7.25 s, and on his glasses 7.95 to 8.3 s",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 10.05,
+   "what": "'flips the switch': the lever is hidden, so the eyes seem to light by themselves",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 28.0,
+   "what": "'his walk': the hand with the trotting fingers is outside the left edge, only a stiff arm is seen",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 65.05,
+   "what": "'wanted to keep it': inventor cut by the right edge, farmers stand facing us, the tug-of-war does not read",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 47.15,
+   "what": "After the crash the boars only stand apart, they do not sit down as planned; at 46.95 s their snouts pass through each other",
+   "weight": "small"
+  },
+  {
+   "at": 60.55,
+   "what": "WOLF WORKS 2016 is clipped at both ends while the lens rests on it, 60.55 to 61.35 s, on the word 2016",
+   "weight": "small"
+  },
+  {
+   "at": 20.65,
+   "what": "Bright white daisies fill the lower half and cover the eaten melon's front, white caption on white flowers, to 21.6 s",
+   "weight": "small"
+  },
+  {
+   "at": 37.4,
+   "what": "'a deer steps': the deer is only a nose at the edge until about 38.0 s",
+   "weight": "small"
+  },
+  {
+   "at": 49.05,
+   "what": "The scarecrow's head comes through to the front of the neighbour's chest between 48.95 and 49.05 s",
+   "weight": "small"
+  },
+  {
+   "at": 62.65,
+   "what": "The hammer hangs beside her raised hand and then drops when she cheers",
+   "weight": "small"
+  }
+ ],
+ "summary": "Lively, colourful and clear, with good deer, a good wolf and a clean loop, but two things must be repaired before the render: a red leash stretched across the whole picture at 57 s (and behind the people 63.5 to 66 s), and wild boars that look like anteaters. Judged from the one-go sheets and my own stills every 0.1 s without motion blur; sound was not part of this gate."
+}
