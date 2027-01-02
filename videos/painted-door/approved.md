@@ -13,3 +13,5 @@
 ## User, 2 Jan 2027, after the picture gate's three rounds
 - "If the girl is facing back the buket should also be. On to her front side not back" (done: anything held by someone seen from behind is on their far side).
 - "Check and render": one more Inspector round on the repairs (a fourth), then the render.
+- Silence of 0.55 s at 63.5 s in the voice is on purpose: the gap made for the stomach growl (hero sound).
+- Thumbnail moved to second 5.35 (face and the two-colour door together, no caption, cooled by 4 Lab b); the planned second did not hold both.

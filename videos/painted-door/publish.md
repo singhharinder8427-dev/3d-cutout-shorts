@@ -15,7 +15,7 @@ Voice: AI generated. Animation: three.js, a world built in code. Music and effec
 
 **Pinned comment:** A made-up story. What was your first guess for the colours? 👇
 
-**Thumbnail:** thumbnail.png (second THUMB): the hatter's face and her half-painted door. No text.
+**Thumbnail:** thumbnail.png (second 5.35): she laughs with her brush, the door half purple, half teal. No text; colour a little toward cold.
 
 **Credits:** script (original fiction), animation, music and effects made for this channel.
 
