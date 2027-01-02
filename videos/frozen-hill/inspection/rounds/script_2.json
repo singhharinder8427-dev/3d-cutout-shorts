@@ -1,0 +1,75 @@
+{
+ "gate": "script",
+ "round": 2,
+ "passed": true,
+ "time": "2027-01-02 04:12 UTC",
+ "subject": "script.txt",
+ "subject_sha": "842a0041fd0b39ae7889dc575ef5cb8499baa62d308f9f93c7ee2576c09bfda8",
+ "sources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "items": {
+  "S1": [
+   "pass",
+   "Re-opened HAER (pp. 18-20, 144-146), Bureau booklet sec2a/2b, TIME and The Star: 200,000 yards, 2 feet an hour, six miles of pipe into the toe, about 100 feet wide, clay moving again on thawing: each in two or more. sources.md now has the six weeks from 24 August and 377 pipes 30 inches apart, matching HAER pp. 144-145. Both round 1 faults are gone."
+  ],
+  "S2": [
+   "pass",
+   "Ran script-check: 12 pass, 1 warn, 0 fail. The warning is new: 248 words, about 71 s."
+  ],
+  "S3": [
+   "pass",
+   "New lines draw well: bottle hung on her pipe (7), bucket of mud tipped then frozen (15), bottle handed to the stuck foreman (18). The other 15 lines are unchanged and each names a thing."
+  ],
+  "S4": [
+   "pass",
+   "Read 1 to 18: bottle is mocked in 3, hung on her pipe in 7, returned in 18; foreman is in by 2, his hand sticks in 13. Nothing arrives unannounced."
+  ],
+  "S5": [
+   "pass",
+   "Searched script.txt in the working tree and all remote branches: no other hot-water bottle, 'Sleep tight' or bucket of mud. Line 7 no longer copies Runway fire's 'For your dragon!'."
+  ],
+  "S6": [
+   "pass",
+   "Only the unnamed engineer and foreman act, quotes in 3 and 7 are theirs; nobody dies."
+  ],
+  "S7": [
+   "pass",
+   "Line 18 ends on the hot-water bottle, line 1 opens in August heat with a freezer; no subscribe."
+  ],
+  "EN-S1": [
+   "pass",
+   "True event; sources.md lists the two roles, bottle, lunch, stuck hand, one-night order and quotes as invented, and now asks for the weeks-long freeze in the description."
+  ],
+  "EN-S2": [
+   "pass",
+   "248 words, about 71 s: eight over the 225-240 band, inside the accepted 76 s. Small fault listed."
+  ],
+  "EN-S3": [
+   "pass",
+   "Line 1 unchanged: freezer hooked to a hill, 'not to go skiing, but to save her dam'."
+  ],
+  "EN-S4": [
+   "pass",
+   "Mockery 3, calm 4, stakes 5, gag 3, 7 and 18, timbers then ice 7-12, 'You see' with numbers 14, 'It's like' 15, gag in last line."
+  ],
+  "EN-S5": [
+   "pass",
+   "'Why Engineers Froze a Hill in Summer': Why shape, 7 plain words, does not say how or what for."
+  ]
+ },
+ "faults": [
+  {
+   "id": "EN-S2",
+   "what": "The repairs took the script from 242 to 248 words (about 71 s), eight over the 225-240 band. Trim a few words if the take runs long.",
+   "weight": "small"
+  },
+  {
+   "what": "Line 15: the clay is already called mud in line 11, so 'like a bucket of mud' compares mud with mud and repeats 'the mud turns hard as rock'. True and drawable, clearer than the peas, but weaker as a picture.",
+   "weight": "small"
+  },
+  {
+   "what": "Line 18: no longer claims the bottle frees him, which fixes the thaw point. He still seems stuck from summer to spring; the picture must play it as a joke.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check, filed as a full verdict because the tool refuses --repair after a passed round. The round 1 points are repaired or noted for the pictures, the repairs broke no fact or story step, and three small points remain, none serious."
+}
