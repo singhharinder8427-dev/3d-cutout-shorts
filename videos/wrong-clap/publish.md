@@ -15,4 +15,4 @@ Voice: AI generated. Animation: three.js, code-built world. Music and all sound 
 
 **Pinned comment:** The manager now has a ticket for tomorrow. Bring your own handbag. 👜 Who have you quietly covered for?
 
-**Thumbnail:** `thumbnail.png`, the frame at about 25.9 s: the man mid-clap in the aisle.
+**Thumbnail:** `thumbnail.png`, the frame at about 26.1 s: the man mid-clap in the aisle.

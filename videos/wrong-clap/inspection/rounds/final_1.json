@@ -1,0 +1,146 @@
+{
+ "gate": "final",
+ "round": 1,
+ "passed": false,
+ "time": "2027-01-02 16:45 UTC",
+ "subject": "out/wrong-clap.mp4",
+ "subject_sha": "d0c3bd53eb98a04c705bf9a90de003b92eaf8dbc7073849fee5502d19356265d",
+ "sources": "3a5e488404e72840166579fffc91ca59ea823d421569e01e4bf4ce8af10c09b2",
+ "items": {
+  "F1": [
+   "pass",
+   "film_check report for this file has no FAIL; both LOOKs opened: P5 (12.97-73.87, mostly pans, cloud shrink, stars) and P8 73.5-73.77 (fast turn at the loop) in the three 'look here' sheets"
+  ],
+  "F2": [
+   "pass",
+   "motion, join and loop sheets plus full-size frames: no shake, soil or water clipping or colour jumps; faces and the NO CLAPPING poster read clean. Small: card turns edge-on at 73.8-73.87, man's hair is cut by the door post at 32.6"
+  ],
+  "F3": [
+   "pass",
+   "captions match the spoken word at 2.1 'claps,', 25.9 'claps', 53.9 'he claps', 68.1 'sends him', 72.45 'for' (last two in the final ten seconds)"
+  ],
+  "F4": [
+   "pass",
+   "numbers only: claps land with the ring at 2.07, 4.3, 25.85, 60.1; slam at 36.3; film_check S5 puts hero peaks 3.8 to 8.0 dB under the voice. No approaching machine in this film"
+  ],
+  "F5": [
+   "pass",
+   "speech recognition on film and bare take: every word found ('three hundred' written as digits in the mix); only 'pries' heard as 'prides', on the bare take too"
+  ],
+  "F6": [
+   "pass",
+   "ring on clap contact 2.07/25.85/60.1, leaves at 10.7, stars on the handbag at 15.63 and 68.1, door shut at 36.4; claps sit on the word 'claps' on purpose and the word is still recognised"
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264, 88 MB for 74.34 s (about 9.5 Mbit/s)"
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title, description saying it is made up, pinned comment, credits, voice line, thumbnail second; sources.md says original fiction"
+  ],
+  "F9": [
+   "pass",
+   "approved.md: user's lines about this video (take, locked kit/english people) hold; lock.mjs says LOCKED"
+  ],
+  "EN-F1": [
+   "pass",
+   "numbers only: voice over bed 13.4 dB (maker's report), -14.1 LUFS, score music; 134 non-footstep cues, above the 70-90 range; hero peaks of three claps and the slam are 3.8 to 4.9 dB under voice, a little hotter than 5-9"
+  ],
+  "EN-F3": [
+   "pass",
+   "cool.py: film +2.2, thumbnail -0.5, both PASS; thumbnail is the 25.9 s frame and publish.md names it. By eye the inside walls are slate blue, see also"
+  ],
+  "EN-F2": [
+   "pass",
+   "description says story, people and hall are invented, no true-story line, 'Voice: AI generated', 6 hashtags, one question"
+  ],
+  "P2": [
+   "pass",
+   "motion sheets and film_check P6 0.92 px, P7 none; no bob or stop-and-go; fastest turn 233 deg/s at the loop 73.7"
+  ],
+  "P3": [
+   "pass",
+   "people sharp in all full-size frames; no focus hunting; only soft frames are the turn at 73.5-73.77"
+  ],
+  "P4": [
+   "pass",
+   "all join pairs (4.9 to 69.37) identical in content; look-here frames are pans, cloud shrink and stars. Small: ticket shrinks away at 12.1-12.3"
+  ],
+  "P9": [
+   "pass",
+   "thin arms with round dark hands on shoulders at claps 2.0-2.4, bite 25.15, hammer 29.1-29.55, bag 68.35"
+  ],
+  "P10": [
+   "fail",
+   "20.8-22.0: each mitten grows from a speck in the manager's hand and jumps about a metre of air onto the man's hand (20.97 and 21.83); the manager never touches him"
+  ],
+  "P13": [
+   "pass",
+   "man smug, laughing, worried, crying; manager cross, struck, sorry; pianist happy, shocked, crying; woman cross; faces clear of the caption on the leads at the frames checked"
+  ],
+  "P16": [
+   "pass",
+   "lens passes doors, rows and the man on the step (73.2-73.6) without going through anything; big foreground heads at 1.0-1.3 and 67.3 do not fill the frame"
+  ]
+ },
+ "faults": [
+  {
+   "id": "P10",
+   "at": 21.0,
+   "what": "'He buttons the man into thick woolly mittens' is not acted: the manager stands about a metre away, a mitten swells out of nothing in his hand and pops onto the man's hand (20.8-21.0), the second the same (21.4-21.85). No hand contact, no buttoning; it is the point of the shot and lasts 1.5 s.",
+   "weight": "serious"
+  },
+  {
+   "at": 35.0,
+   "what": "'pries off his fingers': the manager reaches toward the man's chest and drops his hand; the man's fingers are off the frame edge, never seen being peeled off; at 32.6 his 'gripping' hands end past the door post in front of the wall",
+   "weight": "small"
+  },
+  {
+   "at": 55.6,
+   "what": "the reveal 'so they'll blame him, not her' shows a smug half-lidded face at 54.7-55.4 and a point toward the door jamb; she is not in the picture",
+   "weight": "small"
+  },
+  {
+   "at": 57.4,
+   "what": "'stares at the empty seat': the manager looks into the lens, not at the chair with the mittens",
+   "weight": "small"
+  },
+  {
+   "at": 48.5,
+   "what": "48.3-51.3 holds almost one composition; the thought cloud shows the same icon for three seconds, only tiny dots change",
+   "weight": "small"
+  },
+  {
+   "at": 67.7,
+   "what": "at 'her handbag' the pan shows chairs with neither woman nor bag for a moment; at 66.0-66.7 her 'shriek' frames show gritted teeth",
+   "weight": "small"
+  },
+  {
+   "at": 73.65,
+   "what": "loop: about a quarter second of empty wall and floor, then the man, just seen on the step, turns edge-on as a thin brown sliver in the aisle (73.8)",
+   "weight": "small"
+  },
+  {
+   "at": 0.5,
+   "what": "first 1.6 s the hero is only seen from behind among backs of heads",
+   "weight": "small"
+  },
+  {
+   "at": 12.2,
+   "what": "the bought ticket stays by the counter and shrinks to nothing with no hand on it",
+   "weight": "small"
+  },
+  {
+   "at": 40.0,
+   "what": "hall walls read slate blue-grey (storyboard said cream), a cool cast indoors although cool.py passes",
+   "weight": "small"
+  },
+  {
+   "at": 25.9,
+   "what": "thumbnail: a flying mitten sits on the man's face, the clap hands are tiny and a foreground head is as big as the hero",
+   "weight": "small"
+  }
+ ],
+ "summary": "The film is steady, sharp and clearly told, with one serious fault: the mittens appear and jump onto the man without being put on (20.8-22.0 s). I cannot hear; sound was judged only by loudness numbers, the maker's audio report and speech recognition."
+}
