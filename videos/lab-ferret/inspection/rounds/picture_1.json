@@ -1,0 +1,261 @@
+{
+ "gate": "picture",
+ "round": 1,
+ "passed": false,
+ "time": "2027-01-02 05:55 UTC",
+ "subject": "scene.js",
+ "subject_sha": "f42070302fd1b53999ed6343b13b5d5d2a136a17426c50fd2568ffadc59b7b54",
+ "sources": "b6899a12ab174cec443119b2848546d7440db792fb1df20c0738b489fc3c598f",
+ "items": {
+  "P1": [
+   "pass",
+   "One-go report: all 19 beats and every camera row PASS (height 2.4, tilt 4.9, stops 5.3 per 10 s). Not re-run by me; picture faults that pass the numbers are listed under their own ids."
+  ],
+  "P2": [
+   "pass",
+   "Followed 374 stills at 0.2 s steps: pushes and travels run one way, no bob at 15-16.6, 29-33 or 69-73.6 s; measured tremble 0.74 deg, no wobble. Judged from stills and numbers, not from a moving film."
+  ],
+  "P3": [
+   "pass",
+   "Full-size stills at 12.03, 16.5, 54.1, 62.15, 66.15, 71.9 s: faces and ferret are sharp, no depth blur. Stills carry no motion blur, so smear must be looked at in the final film."
+  ],
+  "P4": [
+   "pass",
+   "Opened all 18 joins and every LOOK: dust puffs 58.4-59.4 are faint, chief/chiefK change at 40.30 behind the hamburger, hood closes in four drawings 63.03-63.17 during the pull. The hamburger slip at 50.90 is under P10."
+  ],
+  "P5": [
+   "pass",
+   "Yard light is even 0-60 s; late sun from about 66.8 s comes in between two places (66.6 to 67.0) without a jump; trace reports no light step."
+  ],
+  "P6": [
+   "pass",
+   "No person changes place in the picture; boots stay planted at 30.6-33.4 and 60-63.6 s. The ferret steps 38.4-39.0 and gallops 47.3-47.8 s with feet on crate and pipe."
+  ],
+  "P7": [
+   "pass",
+   "The only one who leaves is the ferret: seen from behind in the pipe 2.2-4.4 and 47.3-48.0 s, side on at 38.4-39.0 s, never backwards."
+  ],
+  "P8": [
+   "fail",
+   "71.9 s: asleep, her muzzle goes through the tin wall and her pink nose sits alone on the outside. 6.0-6.3 s: dark brown fur breaks through the seat of the white diaper. Gait, front (66.15) and back (2.6-4.0) are otherwise good."
+  ],
+  "P9": [
+   "pass",
+   "Black line arms and round hands joined at the shoulder at 0.1, 13.45, 16.5, 56.05, 71.9 s. The very long arm at 14.6-15.0 s is listed as small under also."
+  ],
+  "P10": [
+   "fail",
+   "50.90 s: the hand is already inside the box while the hamburger hangs in the air beside his face, then drops in by itself until 50.97. 16.5 s: the string's knot is at her paw, not on the collar."
+  ],
+  "P11": [
+   "na",
+   "Nobody sits on a seat in this film; everyone stands."
+  ],
+  "P12": [
+   "pass",
+   "No person lies or falls; cards are seen close to front on at 51.0, 57.0 and 69-73 s, and none shows its edge. The rat on its back at 5.16 s is a solid model."
+  ],
+  "P13": [
+   "fail",
+   "10.37, 10.60-10.67, 11.20-11.43, 13.60-13.70 s: the chief's glasses are empty, no eyes at all, while he shouts the quote. 69.27-69.37 s the lid hides his face. Other faces name a feeling: 21.6 fright, 27.9 strain, 38.7 sad, 72.9 crying."
+  ],
+  "P14": [
+   "pass",
+   "Shadows start at the boots at 1.0, 24.1, 31.6, 62.15 s, fall one way in the yard and are soft brown, not black."
+  ],
+  "P15": [
+   "pass",
+   "Dive: napkins up 8.5, falling 9.2, lying 10.4 s. Bite: gap 40.3, ketchup 40.6-51. Swab: burst 58.4, chips raining 59.0, lying in tray 59.5 s with thinning dust."
+  ],
+  "P16": [
+   "fail",
+   "57.10-57.20 s: the brush head and then the far woman's arm pass right at the lens; at 57.13 the arm is a big brown shape over the lower right and bristles fill the rest. About three frames."
+  ],
+  "P17": [
+   "pass",
+   "MAIN RING 4 MILES 36.4-37.4, plan 29.6-30.2, MESON LAB 43.2-43.5, 12 IN 45.0-45.6, 300 FT 52.9-53.8, MEET FELICIA 64.6-65.6, $35 65.8-66.4, RUNS 67.0-68.2 s: right spelling, inside edges, long enough."
+  ],
+  "P18": [
+   "pass",
+   "Behind 0.1, 13.5, 32, 60-63 and 70-73 s: trailers, trees, barn, small bison; no object reads as a headless person. The see-through tunnel at 20 s is under P22."
+  ],
+  "P19": [
+   "pass",
+   "Fastest turn measured 321 deg/s at 73.9 s, on the way home after the last word; next landings 17.0-17.4 and 41.6-42.2 s take 0.4 s or more."
+  ],
+  "P20": [
+   "fail",
+   "The last joke is given away: her ears, mask and pink nose show from 69.20 s on 'opens', stay in plain view through 'box, and there's no hamburger', and 'just one happy ferret' comes only at 71.2-72.2 s."
+  ],
+  "P21": [
+   "pass",
+   "Plainest stretches: pipe walls 2.5-4.4 and 57.4-58.4 s always hold the ferret or the brush; 19.2 s a magnet side fills half the picture for about 0.2 s only."
+  ],
+  "P22": [
+   "fail",
+   "19.4-20.6 s, on 'through miles of pipe': the tunnel is an arch standing free, with sky and trees seen through it and a flat black board behind half of it. Everywhere else (meadow 42.5, fur 66.15, crates, hall) the detail is rich."
+  ],
+  "P23": [
+   "fail",
+   "10.45-12.9 and 13.14-13.27 s: her tail swings over the chief's mouth through most of the quote, so the lip sync is hidden. Quotes at 31.8-33.4 and 41.0-41.6 s follow the words."
+  ],
+  "P24": [
+   "fail",
+   "Storyboard beat 19 promises her on her back, belly up, paws folded; 71.9 s shows her on her front, half hidden. The chief's napkin: he takes it at 72.65 s yet the bib stays on. Three buffalo on 'prairie': only one cut off at the left edge at 42.3 s."
+  ],
+  "P25": [
+   "pass",
+   "Last word ends 73.38 s, picture held to about 73.7 s, then home over the grass; 74.80 s and 0.00 s match in pose and framing."
+  ],
+  "P26": [
+   "pass",
+   "Looked at hats, patches, signs and trailers at 16.5, 24.1, 41.4, 43.4, 62.15 s: heart, star, shield and atom patches only, no cross and no real logo."
+  ],
+  "EN-P1": [
+   "fail",
+   "lock.mjs says LOCKED, hair and boots differ, paper-white skin throughout. But from 69.4 to 73.7 s the chief's tie, braces and pocket are gone under a plain white bib that reads as a long bare neck."
+  ],
+  "EN-P2": [
+   "pass",
+   "Anger at 12.03, 22.0 and 71.0 s is black eyes, brows and a pink flush; no red glowing eyes."
+  ],
+  "EN-P3": [
+   "pass",
+   "All seven camera numbers are inside the channel limits; closest is stop-and-go 5.3 of 5.5 per 10 s, and no stutter shows in the 0.2 s stills."
+  ],
+  "EN-P4": [
+   "pass",
+   "pace.py run by me: travel 3.7 m/s, turning 19.1 deg/s, 31.3 moves a minute, 21.7% still. Slowest 71.8-73.4 s is the held last joke."
+  ],
+  "EN-P5": [
+   "pass",
+   "cool.py run by me: balance +8.9 of max +10, orange-brown 45%, blue 21%. By eye at 0.1, 20.3, 42.5, 54.1, 62.15 s: green summer, brown soil, natural wood, blue sky, no veil."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P20",
+   "at": 69.2,
+   "what": "The punchline is visible about 2 s before it is spoken: Felicia's head is over the front edge as soon as the lid lifts. Keep her low or behind the front wall, or the lens lower, until 'just one' (71.2), then reveal her.",
+   "weight": "serious"
+  },
+  {
+   "id": "P8",
+   "at": 71.9,
+   "what": "Last and biggest picture: her muzzle goes through the front wall of the lunch box; the gold rim cuts her face and the pink nose sits alone on the green tin outside (69.3 to about 73). Lay the chin on top of the rim or move her back.",
+   "weight": "serious"
+  },
+  {
+   "id": "P13",
+   "at": 11.3,
+   "what": "The chief's eyes vanish while he shouts: empty glasses at 10.37, 10.60-10.67, 11.20-11.43 (8 frames), 12.4, 13.20-13.27, 13.60-13.70. One of the talking faces draws no eyes that can be seen.",
+   "weight": "serious"
+  },
+  {
+   "id": "P8",
+   "at": 6.1,
+   "what": "She sits up and a dark brown spot shows on the seat of the white diaper (6.0-6.3): leg or tail fur coming through the cloth. In this story it reads as a dirty diaper.",
+   "weight": "serious"
+  },
+  {
+   "id": "P10",
+   "at": 16.5,
+   "what": "'Ties a string to her collar': the red knot sits at her front paw, a hand's breadth below and in front of the orange collar, and nothing joins the two. It is the point of the shot.",
+   "weight": "serious"
+  },
+  {
+   "id": "EN-P1",
+   "at": 71.0,
+   "what": "The chief looks undressed in the last scene (69.4-73.7): a plain white bib hides tie, braces and pocket and reads as a long bare neck. Make the napkin read as one (folds, edge, colour) and let shirt and braces show.",
+   "weight": "serious"
+  },
+  {
+   "id": "P24",
+   "at": 73.5,
+   "what": "The bib is still on him after he has taken the napkin from his collar (from 72.65). It should be gone once the napkin is in his hand.",
+   "weight": "serious"
+  },
+  {
+   "id": "P24",
+   "at": 71.9,
+   "what": "She sleeps on her front with the caption over her body, not belly up with folded paws as promised; and the napkin covers the diaper just on 'her diaper' (73.2-73.6).",
+   "weight": "small"
+  },
+  {
+   "id": "P24",
+   "at": 42.4,
+   "what": "'Across the prairie': the three buffalo are missing from the picture except for a cut-off shape at the left edge at 42.3.",
+   "weight": "small"
+  },
+  {
+   "id": "P23",
+   "at": 11.3,
+   "what": "Her tail wags across the chief's mouth during most of '$250 million machine'. Let it wag lower or to the side while he speaks.",
+   "weight": "small"
+  },
+  {
+   "id": "P22",
+   "at": 20.3,
+   "what": "The tunnel arch is open to the sky with a flat black board behind half of it, for about 1.2 s on 'through miles of pipe'. Close it with the grass bank and a dark inside.",
+   "weight": "small"
+  },
+  {
+   "id": "P10",
+   "at": 50.9,
+   "what": "The hamburger hangs in the air for about 3 frames after the hand has jumped into the box, then falls in by itself.",
+   "weight": "small"
+  },
+  {
+   "id": "P16",
+   "at": 57.13,
+   "what": "Brush bristles and a large brown arm sweep across the lens for about 3 frames before the pipe.",
+   "weight": "small"
+  },
+  {
+   "at": 14.8,
+   "what": "The scientist's arm stretches straight out of the picture to the reel, more than twice its normal length (14.6-15.0).",
+   "weight": "small"
+  },
+  {
+   "at": 13.37,
+   "what": "Lifted out of the box, she passes right in front of the chief's face on 'a weasel' and covers an eye (13.30-13.44).",
+   "weight": "small"
+  },
+  {
+   "at": 38.3,
+   "what": "She turns from the pipe to walking away in about 0.15 s; it looks like a flip, not the slow, offended turn.",
+   "weight": "small"
+  },
+  {
+   "at": 47.25,
+   "what": "The red string comes out through her diaper and also sticks out ahead of her head as she jumps into the pipe (47.20-47.27).",
+   "weight": "small"
+  },
+  {
+   "at": 53.6,
+   "what": "The welder's face is cut by the right edge while she reacts to the nose (53.3-53.8).",
+   "weight": "small"
+  },
+  {
+   "at": 56.05,
+   "what": "Brush bristles cover the far woman's mouth and chin while she ties the swab (56.0-56.6).",
+   "weight": "small"
+  },
+  {
+   "at": 62.15,
+   "what": "The bump of the pin travelling round the hood is a dark brown blob that looks like a nut or a beetle, not cloth pushed up from inside.",
+   "weight": "small"
+  },
+  {
+   "at": 12.03,
+   "what": "Grey speckles flicker on the diaper where tail and cloth touch (11.98-12.6).",
+   "weight": "small"
+  },
+  {
+   "at": 24.1,
+   "what": "The welder 'holding her nose': the hand lies open over the nose with fingers up, and reads as a moustache.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Rich, lively and well coloured, and the camera is inside every limit; but the last joke is shown two seconds early with her nose poking through the tin, the chief's eyes vanish while he shouts, and the string is not on the collar. Judged from the one-go sheets, 374 stills at 0.2 s steps and bursts of single frames; no moving film and no sound were judged at this gate."
+}
