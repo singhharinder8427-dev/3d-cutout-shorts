@@ -172,14 +172,14 @@ export function people(w, api) {
     if (T < 32.6) return stand([1.9, -1.25], T < W(88) - 0.1 ? 'down' : 'back', T < W(88) ? 'neutral' : T < W(90) ? 'worried' : 'angry', { broom: 'door', turn: -0.4, lean: T > W(88) - 0.1 && T < W(90) ? 0.06 : 0 });
     if (T < 33.6) return walk(J.crate, { pose: 'down', expr: 'angry', broom: 'door' });
     if (T < 34.35) return stand(TAKE, T < 33.95 ? 'boxL' : 'carry2', 'angry', { broom: 'door', crate: T < 33.95 ? 'ground' : 'hands', turn: -0.5, lean: T < 33.95 ? 0.14 : 0 });
-    if (T < 35.6) return walk(J.away, { pose: 'carry2', expr: 'smug', broom: 'door', crate: 'hands', vis: T < 35.45 });
+    if (T < 35.6) return walk(J.away, { pose: 'carry2', expr: J.away.at(T).z < -1.4 ? 'back' : 'smug', broom: 'door', crate: 'hands', vis: T < 35.45 });
     if (T < 43.0) return { vis: false };
     if (T < 46.9) return walk(J.alley, { pose: 'down', expr: T < J.alley.t1 - 0.3 ? 'back' : 'surprised', y: 0 });
     if (T < 55.0) return stand([-3.0, -6.85], T > W(141) && T < 53 ? 'heart' : 'down', T < W(138) ? 'smug' : T < W(145) ? 'surprised' : T < 51.6 ? 'stunned' : 'sad', { y: 0, turn: 0.45 });
     if (T < W(177) + 0.15) return stand([-2.15, -6.75], 'down', 'back', { y: 0 });
     if (T < W(184) - 0.04) return walk(J.sneak, { pose: 'shrug', expr: T < W(179) ? 'worried' : 'smug', y: 0.035 * Math.abs(Math.sin((T - W(177)) * 7)), turn: J.sneak.at(T).moving ? undefined : -0.6 });
     if (T >= 66.4 && T < 68.75) return walk(J.up, { pose: T < 67.3 ? 'down' : 'carry2', expr: T < 67.5 ? 'surprised' : T < 68.2 ? 'cry' : 'happy', y: 0, turn: J.up.at(T).moving ? undefined : 0.4, marks: T > 67.5 && T < 68.2 ? { tears: 1, flush: 0.4 } : {} });
-    if (T >= 68.75 && T < 69.75) return walk(J.home, { pose: 'carry2', expr: 'happy', y: 0, vis: T < 69.7 });
+    if (T >= 68.75 && T < 69.75) return walk(J.home, { pose: 'carry2', expr: J.home.at(T).x < -3.7 && J.home.at(T).z > -6.2 ? 'back' : 'happy', y: 0, vis: T < 69.7 });
     if (T < 66.4) { const growl = T < W(188), jump = 0.07 * Math.sin(Math.PI * clamp01((T - W(184)) / 0.35)); return stand([-2.75, -6.9], growl || T < W(193) ? 'belly' : T < 67.15 ? 'down' : 'carry2', growl ? 'stunned' : T < W(193) ? 'worried' : T < W(196) ? 'sad' : T < 67.5 ? 'surprised' : T < 68.2 ? 'cry' : 'happy', { y: jump, turn: 0.4, lean: growl ? 0.1 : 0, marks: growl ? { sweat: 2 } : T > 67.5 && T < 68.2 ? { tears: 1, flush: 0.4 } : { flush: T > W(193) && T < W(198) ? 0.6 : 0 }, over: undefined, big: T > 67.15 }); }
     if (T < 70.75) return walk(J.back, { pose: 'carry2', expr: 'worried', broom: 'door', crate: T < 70.65 ? 'hands' : 'ground' });
     return walk(J.stand, { pose: T > W(211) ? 'belly' : 'down', expr: T < W(208) + 0.2 ? 'neutral' : T < W(210) ? 'surprised' : T < W(212) ? 'worried' : T < W(214) ? 'sad' : 'cry', broom: 'door', marks: T > W(215) - 0.1 ? { flush: 0.35 } : {} });
@@ -246,7 +246,7 @@ export function people(w, api) {
     if (b.broom === 'lap') { for (const side of ['L', 'R']) { const f = side === 'R' ? him.fistR : him.fistL, [px, py] = handOf(him.pose, side), [x, y] = local(px, py, true); f.visible = true; f.position.set(x, y, 0.15); } }
     const lift = T < 40 ? sm(33.85, 34.3, T) : 1 - sm(70.4, 70.72, T), bending = (T >= 33.55 && T < 34.3) || (T >= 70.35 && T < 70.75);
     if (bending && him.vis) { const dip = 0.26 * Math.sin(Math.PI * clamp01(lift)) + 0.26 * (1 - lift) * (T < 40 ? sm(33.55, 33.85, T) : 1 - sm(70.72, 70.75, T)); him.group.position.y -= dip; const top = carryPoint(him, [CX, T0 + 250]), p = V(CRATE0[0], 0.02, CRATE0[1]).lerp(top.add(V(0, -0.1, 0)), lift); drop(T_.crate, p.x, p.y, p.z); armTo(him, p.clone().add(V(0, 0.1, 0)), { both: true, half: 0.26 }); }
-    else if (b.crate === 'hands') { hold(T_.crate, him, 'R', { at: [CX, T0 + 250], z: 0.1, dy: -0.04 }); for (const side of ['L', 'R']) { const f = side === 'R' ? him.fistR : him.fistL, [px, py] = handOf(him.pose, side), [x, y] = local(px, py); f.visible = b.vis !== false; f.position.set(x, y, 0.22); } if (b.vis === false) T_.crate.visible = false; }
+    else if (b.crate === 'hands') { hold(T_.crate, him, 'R', { at: [CX, T0 + 250], z: 0.1, dy: -0.04 }); for (const side of ['L', 'R']) { const f = side === 'R' ? him.fistR : him.fistL, [px, py] = handOf(him.pose, side), [x, y] = local(px, py); f.visible = b.vis !== false && b.expr !== 'back'; f.position.set(x, y, 0.22); } if (b.vis === false) T_.crate.visible = false; }
     else if (T < 33.95 || T >= 70.65) drop(T_.crate, CRATE0[0], 0.0, CRATE0[1]); else if (T < 69.75) drop(T_.crate, 3.9, 0.83, -2.6); else T_.crate.visible = false;
     // --- the girl's basket, the boy's bag, the loaves
     if (g.vis !== false && g.basket) { hold(T_.basket, cards.girl, 'R', { at: [CX, T0 + 220], z: 0.09 }); if (g.expr !== 'back') for (const side of ['L', 'R']) { const f = side === 'R' ? cards.girl.fistR : cards.girl.fistL, [px, py] = handOf(cards.girl.pose, side), [x, y] = local(px, py); f.visible = true; f.position.set(x, y, 0.2); } } else T_.basket.visible = false;
@@ -258,7 +258,7 @@ export function people(w, api) {
       if (st.vis === false) { L.visible = false; return; }
       const u = sm(t1, t1 + 0.45, T);
       if (u < 1) { const p = herLoaf(i, t1).lerp(carryPoint(c, pt), u); drop(L, p.x, p.y, p.z); L.scale.setScalar(1); armTo(c, p, { both: i > 0, half: big ? 0.24 : i ? 0.12 : 0 }); if (T < t1 + 0.12) armTo(her, herLoaf(i, t1), { both: big, half: big ? 0.22 : 0 }); return; }
-      hold(L, c, 'R', { at: pt, z: i === 0 ? 0.06 : 0.12 }); if (i) for (const side of ['L', 'R']) { const f = side === 'R' ? c.fistR : c.fistL, [px, py] = handOf(c.pose, side), [x, y] = local(px, py); f.visible = true; f.position.set(x, y, 0.3); } });
+      hold(L, c, 'R', { at: pt, z: i === 0 ? 0.06 : 0.12 }); if (i && c.expr !== 'back') for (const side of ['L', 'R']) { const f = side === 'R' ? c.fistR : c.fistL, [px, py] = handOf(c.pose, side), [x, y] = local(px, py); f.visible = true; f.position.set(x, y, 0.3); } });
     // --- the cat
     const up = sm(44.0, 44.4, T) * (1 - sm(46.5, 47, T)), arch = sm(W(184), W(184) + 0.18, T) * (1 - sm(65.8, 66.3, T)); cat.head.position.set(-0.2, 0.17 + 0.1 * up + 0.1 * arch, -0.02); cat.body.scale.set(1 - 0.12 * arch, 1 + 0.4 * arch, 1); cat.tail.position.y = 0.03 + 0.12 * arch; cat.tail.rotation.z = -0.9 + 1.5 * arch + 0.15 * Math.sin(T * 2.1);
   });
