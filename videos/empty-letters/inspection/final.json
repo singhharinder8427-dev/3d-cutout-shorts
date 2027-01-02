@@ -1,19 +1,19 @@
 {
  "gate": "final",
- "round": 2,
- "passed": false,
- "time": "2027-01-02 06:35 UTC",
+ "round": 3,
+ "passed": true,
+ "time": "2027-01-02 06:57 UTC",
  "subject": "out/empty-letters.mp4",
- "subject_sha": "afddbe23bd163546abe0f01f308d1f856ce28c1cf205699d807e4e177be71765",
- "sources": "198d2bdd5d7316c3b04888ce613e5c2d0dccb17259ecdce394eabb29fb988217",
+ "subject_sha": "ffb5ed82909d7c1e57af28f619569d9ecedb44464bcd7451a4953ad1fe89a77f",
+ "sources": "a8b8ec8a2b5ba8ef772ee70e327da42448b89e650c03d90b016dc33e76d0fe47",
  "items": {
   "F1": [
    "pass",
    "film_check report matches the file hash (0b4382bb...): no FAIL. Opened every sheet. P5 LOOKs (3.8 to 65.0 s) are camera moves, face changes or petals near the lens; P10 is the end shot differing from the first, not a loop"
   ],
   "F2": [
-   "fail",
-   "The three old breaks are gone: 42.05-43.05 s the boss walks from barrel to desk with no pop; 44.5-45.6 s the clerk passes in front of the post with nothing slicing him; no white eyelid blocks. New break from the repair: 4.6-6.0 s the clerk's held envelope and hands are inside the desk"
+   "pass",
+   "Repair check on film ffb5ed82: 4.9-6.0 s the held envelope and the clerk's arm are above the desktop, nothing inside the desk; the envelope reads as held up and shaken on 'send nothing'. Only a 2-3 frame slip at 6.07-6.17 s on the way down (small, listed)"
   ],
   "F3": [
    "pass",
@@ -68,8 +68,8 @@
    "Joins sheet at 41.87/41.90 s and look-here sheet at 3.97, 4.37, 8.8, 15.6 s show no popping prop or person; strips at 42.5-43.1 and 44.6-45.2 s are continuous"
   ],
   "P9": [
-   "fail",
-   "4.6-6.0 s: the clerk sits behind the desk with no hand visible at all while he should be holding up the empty envelope; hands and envelope are inside the desktop"
+   "pass",
+   "Full frames at 4.9, 5.1, 5.4, 5.8, 5.9, 6.0 s: black arm joined at the shoulder holds the envelope, fist partly behind the lamp shade, other hand out of sight behind the desk; 31.1-31.4 s the mug is in his hand. A lone fist at 6.07-6.1 s is two frames during the pan (small)"
   ],
   "P10": [
    "pass",
@@ -86,27 +86,25 @@
  },
  "faults": [
   {
-   "id": "F2",
    "at": 5.0,
-   "what": "Repair broke the hook. The envelope the clerk holds up for 'to send nothing' was lowered into the desk: at 4.9-5.1 s only a corner pokes up through the desktop, from about 5.2 s it is gone, and his hands never show. The clerk just grins behind the desk, so the empty-envelope gag that sets up the story is missing in the first six seconds",
-   "weight": "serious"
+   "what": "The lamp shade covers part of the raised envelope and most of the holding fist (4.9-6.0 s)",
+   "weight": "small"
   },
   {
-   "id": "P9",
-   "at": 5.0,
-   "what": "Same moment: the clerk's hands are hidden inside the desk (4.6-6.0 s). Raise the held envelope and both hands clear of the desktop, below his chin",
-   "weight": "serious"
+   "at": 6.08,
+   "what": "While the envelope goes back down, a black fist floats with no arm for two frames (6.07-6.1 s) and the envelope drops through the desktop by 6.17 s",
+   "weight": "small"
   },
   {
    "at": 31.2,
-   "what": "Thrown tea still reads as a spray of brown pellets or crumbs, not liquid",
+   "what": "The tea is now a stream, but it looks like a thin solid brown arc with pellet drops more than liquid",
    "weight": "small"
   },
   {
-   "at": 42.7,
-   "what": "Boss's walk back to the office and the disguised man's creep (62.6-64.5 s) still cross the legs in some frames",
+   "at": 63.0,
+   "what": "The disguised man's sneaking legs, and the boss's walk back at 42.7-42.9 s, still cross in some frames",
    "weight": "small"
   }
  ],
- "summary": "The boss teleport, the wall walk-through and the white eyelids are fixed, but the repair sank the clerk's held envelope and hands into the desk during 'to send nothing' at 4.6-6 s, so it goes back for that one thing. Sound was judged only by numbers; I cannot hear it."
+ "summary": "The one serious fault is repaired: the clerk now holds the envelope above the desk through 'to send nothing', and the frames checked next to the repair show only small slips. Sound was not re-judged beyond film_check numbers; I cannot hear it."
 }

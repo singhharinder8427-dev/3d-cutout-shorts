@@ -1,0 +1,110 @@
+{
+ "gate": "final",
+ "round": 3,
+ "passed": true,
+ "time": "2027-01-02 06:57 UTC",
+ "subject": "out/empty-letters.mp4",
+ "subject_sha": "ffb5ed82909d7c1e57af28f619569d9ecedb44464bcd7451a4953ad1fe89a77f",
+ "sources": "a8b8ec8a2b5ba8ef772ee70e327da42448b89e650c03d90b016dc33e76d0fe47",
+ "items": {
+  "F1": [
+   "pass",
+   "film_check report matches the file hash (0b4382bb...): no FAIL. Opened every sheet. P5 LOOKs (3.8 to 65.0 s) are camera moves, face changes or petals near the lens; P10 is the end shot differing from the first, not a loop"
+  ],
+  "F2": [
+   "pass",
+   "Repair check on film ffb5ed82: 4.9-6.0 s the held envelope and the clerk's arm are above the desktop, nothing inside the desk; the envelope reads as held up and shaken on 'send nothing'. Only a 2-3 frame slip at 6.07-6.17 s on the way down (small, listed)"
+  ],
+  "F3": [
+   "pass",
+   "Captions at 1.0, 13.5, 36.5, 47.3, 62.5, 63.9, 66.9, 71.0 s are the spoken words; speech recognition start times agree within 0.02 s, including 68.18 and 71.58 s"
+  ],
+  "F4": [
+   "na",
+   "Nothing flies at or over the lens. The four hero sounds (rip, fire and tea, barrel leap, tulip whack) measure -5.0, -2.5, -5.7, -6.2 dB against the voice at peak"
+  ],
+  "F5": [
+   "pass",
+   "small.en on the film and on vo.wav: every script word recognised; only spelling differences (post box, mail bag, 90) and 'petals' for 'pedals' at 23.1 s, the same on the bare take"
+  ],
+  "F6": [
+   "pass",
+   "Rip cue 7.84 s with the envelope splitting at 7.85; ignite 30.19 s with flame at about 30.3; whack slam 40.96 s with petals at 41.05. Hero hits overlap rips, sleeve, leaps and whacks by design, and those words are still recognised"
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264, 59.5 MB. Bit rate 6.6 Mbit/s, under the 8 to 10 named, which fits 'don't make it heavy'; no blocking seen"
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title, description, pinned comment, voice and tool credits, thumbnail second; made-up story so there are no sources (sources.md says so)"
+  ],
+  "F9": [
+   "pass",
+   "approved.md holds the maker's notes and the user's 'Allow extra inspection'; nothing in the film contradicts a user line"
+  ],
+  "EN-F1": [
+   "pass",
+   "audio_report: 90 effect cues, voice 13.8 dB over bed, -14.4 LUFS. film_check S5 hero peaks under the voice: rip 4.5, fire and tea 5.2, leap 4.4, whack 5.8 dB (rip and leap about half a dB short of 5). Numbers only, not heard"
+  ],
+  "EN-F3": [
+   "pass",
+   "cool.py: film +4.6, thumbnail -0.6, both pass; dusk reads warm at 62 to 72 s, brick and wood keep their colour. Thumbnail is the 30.5 s pose, reads small, publish.md names the second; it is graded bluer than the film frame"
+  ],
+  "EN-F2": [
+   "pass",
+   "Says it is made up, 'Voice: AI generated', six hashtags, one question in the description; no sources needed"
+  ],
+  "P2": [
+   "pass",
+   "film_check P6 0.56 px a frame, P7 none; strips at 16-20, 41.8-45.4 and 62.6-65.6 s show a smooth lens, no bob or jolt. Judged from frames and numbers"
+  ],
+  "P3": [
+   "pass",
+   "Full-size frames at 4.5, 5.4, 31.25 and 44.5-45.9 s: faces and notice sharp, no smear on people; film_check P8 none"
+  ],
+  "P4": [
+   "pass",
+   "Joins sheet at 41.87/41.90 s and look-here sheet at 3.97, 4.37, 8.8, 15.6 s show no popping prop or person; strips at 42.5-43.1 and 44.6-45.2 s are continuous"
+  ],
+  "P9": [
+   "pass",
+   "Full frames at 4.9, 5.1, 5.4, 5.8, 5.9, 6.0 s: black arm joined at the shoulder holds the envelope, fist partly behind the lamp shade, other hand out of sight behind the desk; 31.1-31.4 s the mug is in his hand. A lone fist at 6.07-6.1 s is two frames during the pan (small)"
+  ],
+  "P10": [
+   "pass",
+   "41.9-43.1 s the boss walks on his own legs; 31.1-31.4 s tea leaves the raised mug and the shaken-off envelope falls; nothing seen lifting itself"
+  ],
+  "P13": [
+   "pass",
+   "One frame a second 0-71 s: clerk smug then delighted (4-5 s), boss purple and angry (9-12 s), clerk worried when fired (44-45 s), boss pink and pleased at the end (70-71 s); no face cut by captions"
+  ],
+  "P16": [
+   "pass",
+   "44.5-45.6 s and 16-20 s: lens and walkers clear of the widened office wall and post; no wall, barrel or petal fills the lens in the one-a-second pass"
+  ]
+ },
+ "faults": [
+  {
+   "at": 5.0,
+   "what": "The lamp shade covers part of the raised envelope and most of the holding fist (4.9-6.0 s)",
+   "weight": "small"
+  },
+  {
+   "at": 6.08,
+   "what": "While the envelope goes back down, a black fist floats with no arm for two frames (6.07-6.1 s) and the envelope drops through the desktop by 6.17 s",
+   "weight": "small"
+  },
+  {
+   "at": 31.2,
+   "what": "The tea is now a stream, but it looks like a thin solid brown arc with pellet drops more than liquid",
+   "weight": "small"
+  },
+  {
+   "at": 63.0,
+   "what": "The disguised man's sneaking legs, and the boss's walk back at 42.7-42.9 s, still cross in some frames",
+   "weight": "small"
+  }
+ ],
+ "summary": "The one serious fault is repaired: the clerk now holds the envelope above the desk through 'to send nothing', and the frames checked next to the repair show only small slips. Sound was not re-judged beyond film_check numbers; I cannot hear it."
+}

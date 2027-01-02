@@ -59,9 +59,14 @@
    "2027-01-02 05:40 UTC",
    "sound",
    "mixed; final inspection"
+  ],
+  [
+   "2027-01-02 06:57 UTC",
+   "done",
+   "final gate passed"
   ]
  ],
- "stage": "sound",
- "note": "mixed; final inspection",
- "time": "2027-01-02 05:40 UTC"
+ "stage": "done",
+ "note": "final gate passed",
+ "time": "2027-01-02 06:57 UTC"
 }
