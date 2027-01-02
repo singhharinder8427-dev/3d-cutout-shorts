@@ -18,3 +18,7 @@ Small: the cut line is the Maker's to choose (MAKER.md table: longer than 76 s, 
 2. 24.55-24.75 s man blinks out: he stays standing in the aisle after walking there.
 Small: ticket hatch moved into the doorway view (still hardly seen at 11.5); townspeople react to throw, handbag, slam; Frozen fruit comparison and move count written; a second leaf pile where the manager lands; finer slam dust. Left: the manager's head may hide the point to the stage at 55.6.
 Picture: `plan3_fixes.jpg`.
+
+## Before inspection 4 (allowed by the user, 2 Jan 2027)
+A full trace of the built scene was run. Repaired: background people swapped back/front in view at 8.4 s (now only inside a turn); the poster sat on the door before it was hung; poster, hammer, mittens and ticket now unroll or come out instead of appearing in one frame; the pianist held to 46.7 for the missing note.
+Still open for the picture gate (not plan): the beat checks (small heads, heads over heads, throw flights read as floating).
