@@ -19,3 +19,10 @@
 # Plan gate, round 3 (sent back): repaired, not yet re-inspected
 - 42.9 s (serious): the florist no longer vanishes. She walks off to her stall (42.0-46.1) and stays there. The tulips were also following the boss's head after the whack; fixed.
 - Thrown tea: a denser stream. Not changed: the 0.7 s before "Outside"; about 0.4 s with nobody on screen while the lens whips to the office (26.5-26.9).
+
+# Picture: the one-go LOOKs, checked by me before the inspection
+- "arm of ... appears / vanishes" (2.0, 23.8, 31.2, 38.0, 40.7, 44.5, 49.7, 50.6, 68.9): the drawn arm of the card and the reaching 3D arm take each other's place on a change of pose; no arm is missing in the pictures.
+- 4.37, 42.9 clerk "jumps": he sits down / stands up on the spot. 41.77 boss: the hop out of the barrel.
+- 4.37 pencil appears: he picks it up as he sits. 31.4 wet patch: where the thrown tea lands.
+- 59.17 envelope appears: one of the memory envelopes starting its flight to the bag. 68.93 stamp: he brings his hand up with it.
+- 28.4, 30.87, 40.17 "jumps": a reaching hand starting to move. 65.0-65.2 collar / hide / sneak: the disguise changing to the boss's own drawing under the collar and hat, which then move away.
