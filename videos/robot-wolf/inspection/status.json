@@ -24,9 +24,14 @@
    "2027-01-02 04:52 UTC",
    "build",
    "plan passed, building the village"
+  ],
+  [
+   "2027-01-02 05:44 UTC",
+   "build",
+   "one-go check clean, at the picture gate"
   ]
  ],
  "stage": "build",
- "note": "plan passed, building the village",
- "time": "2027-01-02 04:52 UTC"
+ "note": "one-go check clean, at the picture gate",
+ "time": "2027-01-02 05:44 UTC"
 }
