@@ -1,11 +1,11 @@
 {
  "gate": "picture",
- "round": 2,
+ "round": 3,
  "passed": false,
- "time": "2027-01-02 08:39 UTC",
+ "time": "2027-01-02 09:21 UTC",
  "subject": "scene.js",
- "subject_sha": "e6455724a584e46650dfda2834efc1ac06d968ac4987a8a922cfdabff8972cef",
- "sources": "89cd168658f9ac272820714a0d1122877eecbbaeb869dbc3d3dd6f81190723c3",
+ "subject_sha": "91e8fb545d101abd38a6c7db7522933a8ac11f42cb517a381eba23af633e1465",
+ "sources": "6b487990d625c7318dd44c9f53b6ef10a840523f2c46a2d0b61e8c904fb38ee6",
  "items": {
   "P1": [
    "pass",
@@ -21,7 +21,7 @@
   ],
   "P4": [
    "fail",
-   "The mass front/back flips at 8.8, 40.2 and 47.5 s are gone and the loop no longer pops (74.30 = 0.00). New: at 1.50 to 1.53 s the hero, in the middle of the frame, swaps from back view to front view in one frame."
+   "1.53 s is repaired (a turn through edge-on over about 5 frames, 1.55-1.68). But in the loop swing at 73.80 to 73.833 s the man's big smiling face, lower left, becomes the back of his head in one frame."
   ],
   "P5": [
    "pass",
@@ -44,8 +44,8 @@
    "Hands are black line arms with round hands, joined, on the man, manager, woman and pianist (12 s, 22 s, 43.2 s full frame)."
   ],
   "P10": [
-   "fail",
-   "72.43 to 72.47 s the ticket leaves the man's hand on the right and is in the manager's far hand on the left in one frame. Mitten (21.6) is now held; handbag held at 68.35-68.4; the slam at 36.27 has the arm out."
+   "pass",
+   "The ticket teleport is gone: held between them 71.75-72.9 s and the manager's hand takes it. It does come out with the arm already extended in one frame (71.60 to 71.633 s)."
   ],
   "P11": [
    "pass",
@@ -56,8 +56,8 @@
    "68.3-69.0 s the woman stays front on; no edge-on slices seen."
   ],
   "P13": [
-   "fail",
-   "28.9-29.3 s and 31.8-32.2 s a door leaf and its knob cut through the manager's face."
+   "pass",
+   "28.7-29.5 and 31.6-32.4 s: the door leaf no longer cuts the manager's face. The door jamb clips the man's face a little 32.1-32.4 s."
   ],
   "P14": [
    "pass",
@@ -88,20 +88,20 @@
    "Gold note appears only at 64.1 s with 'finds'; memory cloud starts on 'remembers'; nothing gives the reason away early."
   ],
   "P21": [
-   "fail",
-   "73.70 s bare wall and floor still fill the frame."
+   "pass",
+   "73.53-73.70 s is still mostly wall and floor, but a poster is in frame and it lasts about 0.2 s before heads come in."
   ],
   "P22": [
    "fail",
-   "Walls are still flat panels (now blue-grey), buildings flat boxes, no galleries."
+   "Walls now have panel lines, posters and wall lamps, but walls and street buildings are still flat boxes (72 s, 73.9 s)."
   ],
   "P23": [
    "pass",
    "Shriek 13 s, 'never again' 27.6 s and 'not tonight' 33.6 s open on the speaker only; checked on stills, not frame by frame against the audio."
   ],
   "P24": [
-   "fail",
-   "0.0-1.5 s: the storyboard and hook have the man already out in the aisle in frame 0; now he is not there or is hidden behind a seated head until 1.5 s. Door grip (33.4) and prying (34.8-36.0) are now shown, if weakly."
+   "pass",
+   "0.0-1.5 s: the man (teal jacket) is now in the aisle from frame 0 and walks ahead of the lens; seen from behind until 1.55 s, a foreground white head partly covers him 0.9-1.3 s."
   ],
   "P25": [
    "pass",
@@ -134,61 +134,47 @@
  },
  "faults": [
   {
-   "id": "P24",
-   "at": 0.0,
-   "what": "The opening lost its hero and its action: 0.0-1.5 s show only an aisle, backs of heads and a few leaves; the man appears behind a big seated head. New, from the loop repair.",
-   "weight": "serious"
-  },
-  {
    "id": "P4",
-   "at": 1.53,
-   "what": "The man flips from back view to front view in one frame, centre screen, in the first two seconds.",
+   "at": 73.83,
+   "what": "The man's large smiling face in the lower left turns into the back of his head in one frame (73.80 to 73.833 s) during the loop swing back into the hall.",
    "weight": "serious"
-  },
-  {
-   "id": "P13",
-   "at": 29.0,
-   "what": "A door leaf with its knob slices through the manager's face while he nails the poster (28.9-29.3) and again at the door frame (31.8-32.2).",
-   "weight": "serious"
-  },
-  {
-   "id": "P10",
-   "at": 72.47,
-   "what": "The ticket teleports from the man's hand to the manager's other hand in one frame. Before that it is cut off at the right edge, so 'offers him a ticket' hardly reads.",
-   "weight": "serious"
-  },
-  {
-   "id": "P21",
-   "at": 73.7,
-   "what": "Bare wall and floor fill the frame during the loop swing.",
-   "weight": "small"
   },
   {
    "id": "P22",
    "at": 72.0,
-   "what": "Flat walls and box buildings, below the channel's best detail.",
+   "what": "Flat walls and box buildings, below the channel's best detail (unchanged in kind).",
+   "weight": "small"
+  },
+  {
+   "at": 1.6,
+   "what": "The man turns round edge-on, a thin sliver for about 3 frames, in the middle of the picture (1.58-1.65 s).",
+   "weight": "small"
+  },
+  {
+   "at": 0.0,
+   "what": "The hero is only a back of head for the first 1.6 s; the storyboard's 'hands wide' is not there.",
+   "weight": "small"
+  },
+  {
+   "at": 71.63,
+   "what": "Ticket and outstretched arm appear in one frame.",
    "weight": "small"
   },
   {
    "at": 71.4,
-   "what": "The manager walks through the stone step to take his place; for a few frames his legs are lost in it.",
+   "what": "The manager's legs still pass through the stone step as he comes to sit.",
    "weight": "small"
   },
   {
-   "at": 57.5,
-   "what": "The manager does not look toward the empty chair; the mittens on it are weak.",
+   "at": 28.7,
+   "what": "A black dot shows on the manager's forehead.",
    "weight": "small"
   },
   {
-   "at": 5.8,
-   "what": "The caption 'heads' lies across the man's cheek.",
-   "weight": "small"
-  },
-  {
-   "at": 68.8,
-   "what": "The flying manager crosses the man's face on the way out of the door.",
+   "at": 32.2,
+   "what": "The door jamb slices the edge of the man's face, leaving a white shard beyond it.",
    "weight": "small"
   }
  ],
- "summary": "Most of round 1 is repaired (loop, crowd flips, backwards walking, throw and flight, thought clouds, colour, ticket hatch). Not ready: the first 1.5 s lost the man and he flips in one frame at 1.53, a door cuts the manager's face twice, and the last ticket teleports; sound was not judged at this gate, I cannot hear."
+ "summary": "Repair check: the opening, the 1.53 s flip, the door across the manager's face and the ticket teleport are repaired, but the man's face flips to the back of his head in one frame at 73.83 s in the loop. Sound was not judged; I cannot hear."
 }

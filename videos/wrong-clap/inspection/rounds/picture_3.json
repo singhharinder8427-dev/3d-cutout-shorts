@@ -1,0 +1,180 @@
+{
+ "gate": "picture",
+ "round": 3,
+ "passed": false,
+ "time": "2027-01-02 09:21 UTC",
+ "subject": "scene.js",
+ "subject_sha": "91e8fb545d101abd38a6c7db7522933a8ac11f42cb517a381eba23af633e1465",
+ "sources": "6b487990d625c7318dd44c9f53b6ef10a840523f2c46a2d0b61e8c904fb38ee6",
+ "items": {
+  "P1": [
+   "pass",
+   "onego report 07:00: all 20 beats pass the numbers. Camera rows recomputed from out/camera_path.json (06:32) with calm.json all pass (my own qa.mjs camera rerun timed out at 300 s). Picture faults listed below pass the numbers."
+  ],
+  "P2": [
+   "pass",
+   "height changes 2.6/10 s, tilt 5.5, tremble 0.52 deg, jolt 58, fastest turn 237 deg/s at 73.7 s; no shake seen in the sheets."
+  ],
+  "P3": [
+   "pass",
+   "No focus hunting or smear on any sheet; full frames 43.2 and 72.4 are sharp."
+  ],
+  "P4": [
+   "fail",
+   "1.53 s is repaired (a turn through edge-on over about 5 frames, 1.55-1.68). But in the loop swing at 73.80 to 73.833 s the man's big smiling face, lower left, becomes the back of his head in one frame."
+  ],
+  "P5": [
+   "pass",
+   "Lamp pools and floor shadows steady on the join sheets 4.9 to 69.4 s; report: light none."
+  ],
+  "P6": [
+   "pass",
+   "9.7-10.1 and 68.3-69.0 s are now tumbling flights. Minor: at 71.2-71.5 s the manager goes through the stone step."
+  ],
+  "P7": [
+   "pass",
+   "19.6-20.4, 30.2-30.4 and 56.4-56.8 s: manager and man walk away seen from behind."
+  ],
+  "P8": [
+   "na",
+   "No animals in the film."
+  ],
+  "P9": [
+   "pass",
+   "Hands are black line arms with round hands, joined, on the man, manager, woman and pianist (12 s, 22 s, 43.2 s full frame)."
+  ],
+  "P10": [
+   "pass",
+   "The ticket teleport is gone: held between them 71.75-72.9 s and the manager's hand takes it. It does come out with the arm already extended in one frame (71.60 to 71.633 s)."
+  ],
+  "P11": [
+   "pass",
+   "70.5-72.8 s both sit on the step edge with legs hanging and boots visible; pianist's hands are over the keys at 44.3 s."
+  ],
+  "P12": [
+   "pass",
+   "68.3-69.0 s the woman stays front on; no edge-on slices seen."
+  ],
+  "P13": [
+   "pass",
+   "28.7-29.5 and 31.6-32.4 s: the door leaf no longer cuts the manager's face. The door jamb clips the man's face a little 32.1-32.4 s."
+  ],
+  "P14": [
+   "pass",
+   "Shadows start at the feet and fall one way in the aisle (0.5, 22, 58 s); soft, not black."
+  ],
+  "P15": [
+   "pass",
+   "29.07-29.1 s the hammer lands on the poster; slam dust is only a few specks at 36.5 s."
+  ],
+  "P16": [
+   "pass",
+   "No lens through a wall or person in the sheets or in 73.4 to 74.0 s stills; very large foreground heads noted under 'also'."
+  ],
+  "P17": [
+   "pass",
+   "PIANO TONIGHT whole at 61.25 s; both thought clouds inside the frame and readable (17.3, 19.6, 48.8-50.7). CLAPPING is briefly hidden at 28.8-28.9."
+  ],
+  "P18": [
+   "pass",
+   "56.8-58 s the red pair on the chair now reads roughly as mittens with cuffs, though weakly."
+  ],
+  "P19": [
+   "pass",
+   "Fastest turn 237 deg/s (73.7 s), under 400; no push shorter than 0.3 s seen."
+  ],
+  "P20": [
+   "pass",
+   "Gold note appears only at 64.1 s with 'finds'; memory cloud starts on 'remembers'; nothing gives the reason away early."
+  ],
+  "P21": [
+   "pass",
+   "73.53-73.70 s is still mostly wall and floor, but a poster is in frame and it lasts about 0.2 s before heads come in."
+  ],
+  "P22": [
+   "fail",
+   "Walls now have panel lines, posters and wall lamps, but walls and street buildings are still flat boxes (72 s, 73.9 s)."
+  ],
+  "P23": [
+   "pass",
+   "Shriek 13 s, 'never again' 27.6 s and 'not tonight' 33.6 s open on the speaker only; checked on stills, not frame by frame against the audio."
+  ],
+  "P24": [
+   "pass",
+   "0.0-1.5 s: the man (teal jacket) is now in the aisle from frame 0 and walks ahead of the lens; seen from behind until 1.55 s, a foreground white head partly covers him 0.9-1.3 s."
+  ],
+  "P25": [
+   "pass",
+   "74.30 s and 0.00 s are the same picture."
+  ],
+  "P26": [
+   "pass",
+   "No emblems or logos; only a '$' coin bag and the drawn NO CLAPPING face."
+  ],
+  "EN-P1": [
+   "pass",
+   "lock.mjs says LOCKED; paper-white skin, brush line, boots, differing hair, three or more shirt items on the leads."
+  ],
+  "EN-P2": [
+   "pass",
+   "No red glowing eyes on any face."
+  ],
+  "EN-P4": [
+   "pass",
+   "pace.py: 3.1 m/s, 30.6 deg/s, 30.7 moves a minute, 3.3 % still; no slow stretch over 1.5 s."
+  ],
+  "EN-P5": [
+   "pass",
+   "cool.py: PASS, balance +1.0, orange 22 %, blue 22 %."
+  ],
+  "EN-P3": [
+   "pass",
+   "All calm/english.json numbers are inside limits (jolt 58/420, tremble 0.52/1.0, stops 4.8/5.5, turn 237/375)."
+  ]
+ },
+ "faults": [
+  {
+   "id": "P4",
+   "at": 73.83,
+   "what": "The man's large smiling face in the lower left turns into the back of his head in one frame (73.80 to 73.833 s) during the loop swing back into the hall.",
+   "weight": "serious"
+  },
+  {
+   "id": "P22",
+   "at": 72.0,
+   "what": "Flat walls and box buildings, below the channel's best detail (unchanged in kind).",
+   "weight": "small"
+  },
+  {
+   "at": 1.6,
+   "what": "The man turns round edge-on, a thin sliver for about 3 frames, in the middle of the picture (1.58-1.65 s).",
+   "weight": "small"
+  },
+  {
+   "at": 0.0,
+   "what": "The hero is only a back of head for the first 1.6 s; the storyboard's 'hands wide' is not there.",
+   "weight": "small"
+  },
+  {
+   "at": 71.63,
+   "what": "Ticket and outstretched arm appear in one frame.",
+   "weight": "small"
+  },
+  {
+   "at": 71.4,
+   "what": "The manager's legs still pass through the stone step as he comes to sit.",
+   "weight": "small"
+  },
+  {
+   "at": 28.7,
+   "what": "A black dot shows on the manager's forehead.",
+   "weight": "small"
+  },
+  {
+   "at": 32.2,
+   "what": "The door jamb slices the edge of the man's face, leaving a white shard beyond it.",
+   "weight": "small"
+  }
+ ],
+ "summary": "Repair check: the opening, the 1.53 s flip, the door across the manager's face and the ticket teleport are repaired, but the man's face flips to the back of his head in one frame at 73.83 s in the loop. Sound was not judged; I cannot hear."
+}

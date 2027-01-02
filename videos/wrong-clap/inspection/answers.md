@@ -33,3 +33,7 @@ Still open for the picture gate (not plan): the beat checks (small heads, heads 
 - Handbag, mittens, hammer, tickets, poster, leaf "jumps": they move with a hand whose pose changes on the beat (swing, bite, blow, take).
 - Poster at 28.6: the manager slaps it onto the door. At 68.3: it is nailed to the door and rides it as the door bursts open.
 - The beat checks: every beat passes. Five shots are marked wide (24, 86, 109, 186, 200), one more than one in four: hall shots where the figures are small by design. A few beats name who the shot is about for part of the beat only.
+
+## Picture round 3: 1 serious, repaired afterwards; NOT re-inspected
+- 73.8 s one-frame turn at the loop: now a visible spin over about 8 frames, like the one at 1.5 s (`picture3_fix.jpg`). The second ticket now grows out of the jacket instead of appearing.
+- Left as they are (small): flat walls and street buildings, the thin sliver mid-turn at 1.6 s, the hero seen from behind in the first 1.5 s, the manager's legs at the stone step 71.4 s, a dot on the manager's forehead 28.7 s, the door jamb at 32.2 s.
