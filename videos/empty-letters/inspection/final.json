@@ -1,11 +1,11 @@
 {
  "gate": "final",
- "round": 1,
+ "round": 2,
  "passed": false,
- "time": "2027-01-02 05:45 UTC",
+ "time": "2027-01-02 06:35 UTC",
  "subject": "out/empty-letters.mp4",
- "subject_sha": "0b4382bbca00dae2a8587b8bc03e15c02ce7152daac60c20de3cda2fbd74883e",
- "sources": "db5faeee5329dea83255f908d0ec9db985262fe52f51235d41a3dc328a29ee02",
+ "subject_sha": "afddbe23bd163546abe0f01f308d1f856ce28c1cf205699d807e4e177be71765",
+ "sources": "198d2bdd5d7316c3b04888ce613e5c2d0dccb17259ecdce394eabb29fb988217",
  "items": {
   "F1": [
    "pass",
@@ -13,7 +13,7 @@
   ],
   "F2": [
    "fail",
-   "Calm camera (0.54 px), faces and the notice read clean at full size, but: 42.03 to 42.07 s the boss jumps in one frame from beside the barrel to back inside the office; 44.5 to 44.7 s the clerk walks through the office side wall and post; 44.5 to 44.7 s the boss's eyelids are white blocks"
+   "The three old breaks are gone: 42.05-43.05 s the boss walks from barrel to desk with no pop; 44.5-45.6 s the clerk passes in front of the post with nothing slicing him; no white eyelid blocks. New break from the repair: 4.6-6.0 s the clerk's held envelope and hands are inside the desk"
   ],
   "F3": [
    "pass",
@@ -44,8 +44,8 @@
    "approved.md holds the maker's notes and the user's 'Allow extra inspection'; nothing in the film contradicts a user line"
   ],
   "EN-F1": [
-   "fail",
-   "Score with tension list, voice 13.2 dB over bed, -14.4 LUFS. But audio.json has 190 effect cues (158 a minute) against 70-90 asked, and the fire/tea hero peaks only 2.5 dB under the voice (asked 5 to 9). Judged by numbers, not by ear"
+   "pass",
+   "audio_report: 90 effect cues, voice 13.8 dB over bed, -14.4 LUFS. film_check S5 hero peaks under the voice: rip 4.5, fire and tea 5.2, leap 4.4, whack 5.8 dB (rip and leap about half a dB short of 5). Numbers only, not heard"
   ],
   "EN-F3": [
    "pass",
@@ -54,68 +54,59 @@
   "EN-F2": [
    "pass",
    "Says it is made up, 'Voice: AI generated', six hashtags, one question in the description; no sources needed"
+  ],
+  "P2": [
+   "pass",
+   "film_check P6 0.56 px a frame, P7 none; strips at 16-20, 41.8-45.4 and 62.6-65.6 s show a smooth lens, no bob or jolt. Judged from frames and numbers"
+  ],
+  "P3": [
+   "pass",
+   "Full-size frames at 4.5, 5.4, 31.25 and 44.5-45.9 s: faces and notice sharp, no smear on people; film_check P8 none"
+  ],
+  "P4": [
+   "pass",
+   "Joins sheet at 41.87/41.90 s and look-here sheet at 3.97, 4.37, 8.8, 15.6 s show no popping prop or person; strips at 42.5-43.1 and 44.6-45.2 s are continuous"
+  ],
+  "P9": [
+   "fail",
+   "4.6-6.0 s: the clerk sits behind the desk with no hand visible at all while he should be holding up the empty envelope; hands and envelope are inside the desktop"
+  ],
+  "P10": [
+   "pass",
+   "41.9-43.1 s the boss walks on his own legs; 31.1-31.4 s tea leaves the raised mug and the shaken-off envelope falls; nothing seen lifting itself"
+  ],
+  "P13": [
+   "pass",
+   "One frame a second 0-71 s: clerk smug then delighted (4-5 s), boss purple and angry (9-12 s), clerk worried when fired (44-45 s), boss pink and pleased at the end (70-71 s); no face cut by captions"
+  ],
+  "P16": [
+   "pass",
+   "44.5-45.6 s and 16-20 s: lens and walkers clear of the widened office wall and post; no wall, barrel or petal fills the lens in the one-a-second pass"
   ]
  },
  "faults": [
   {
    "id": "F2",
-   "at": 42.07,
-   "what": "The boss teleports: in frame 1261 he is large, arms up, beside the barrel; in frame 1262 he stands small, hands on hips, back in the office by the desk. No walk, no cut; one continuous camera shows the pop",
+   "at": 5.0,
+   "what": "Repair broke the hook. The envelope the clerk holds up for 'to send nothing' was lowered into the desk: at 4.9-5.1 s only a corner pokes up through the desktop, from about 5.2 s it is gone, and his hands never show. The clerk just grins behind the desk, so the empty-envelope gag that sets up the story is missing in the first six seconds",
    "weight": "serious"
   },
   {
-   "id": "F2",
-   "at": 44.57,
-   "what": "The fired clerk walks through the office side wall and corner post: the post slices his head and body in half (about 44.47 to 44.7 s, frames 1335 to 1341)",
+   "id": "P9",
+   "at": 5.0,
+   "what": "Same moment: the clerk's hands are hidden inside the desk (4.6-6.0 s). Raise the held envelope and both hands clear of the desktop, below his chin",
    "weight": "serious"
   },
   {
-   "id": "F2",
-   "at": 44.57,
-   "what": "The boss's half-closed eyelids render as two white rectangles above his eyes (44.5 to 44.7 s), large enough to see on a phone",
+   "at": 31.2,
+   "what": "Thrown tea still reads as a spray of brown pellets or crumbs, not liquid",
    "weight": "small"
   },
   {
-   "id": "EN-F1",
-   "at": 30.6,
-   "what": "190 effect cues against 70-90 asked; fire and tea hero 2.5 dB under the voice instead of 5 to 9. Numbers only",
-   "weight": "small"
-  },
-  {
-   "at": 8.9,
-   "what": "The voice says 'turns purple' but the face only turns pale pink",
-   "weight": "small"
-  },
-  {
-   "at": 5.4,
-   "what": "The clerk holds the envelope upside down over his nose and mouth with eyes shut: reads as kissing or sniffing it, not sending nothing, and the address is upside down",
-   "weight": "small"
-  },
-  {
-   "at": 31.15,
-   "what": "The thrown tea is brown lumps that look like gravel or crumbs, not liquid",
-   "weight": "small"
-  },
-  {
-   "at": 63.7,
-   "what": "Creeping walk: the legs bend into S shapes and the feet overlap (63.0 to 64.5 s); the user has named crossed legs before",
-   "weight": "small"
-  },
-  {
-   "at": 34.93,
-   "what": "Pale pink petals pass close to the lens as large flat squares (34.93 s over the barrel, 5.7 s over the clerk's glasses) and look like stray paper or a glitch",
-   "weight": "small"
-  },
-  {
-   "at": 30.5,
-   "what": "thumbnail.png is graded much bluer than the film (cyan wall, blue-white faces) and the clerk is cut by the right edge",
-   "weight": "small"
-  },
-  {
-   "at": 72.1,
-   "what": "In the last half second dusk brightens back to day while the shot holds, then cuts on loop to the opening",
+   "at": 42.7,
+   "what": "Boss's walk back to the office and the disguised man's creep (62.6-64.5 s) still cross the legs in some frames",
    "weight": "small"
   }
  ],
- "summary": "Story, captions, voice and colour hold up, but two things break the picture in plain sight: the boss pops across the set in one frame at 42.07 s and the clerk walks through the office wall at 44.5 s. Sound was judged only by numbers and speech recognition; I cannot hear it."
+ "summary": "The boss teleport, the wall walk-through and the white eyelids are fixed, but the repair sank the clerk's held envelope and hands into the desk during 'to send nothing' at 4.6-6 s, so it goes back for that one thing. Sound was judged only by numbers; I cannot hear it."
 }

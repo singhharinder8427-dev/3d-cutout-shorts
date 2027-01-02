@@ -63,9 +63,11 @@ export function folk(w, api) {
   late((T) => { const k = sm(W(6) + 0.02, W(6) + 0.28, T); e0.scale.set(1.2, 1.2 * Math.max(0.05, 1 - 0.95 * k), 1); });
   arm(clerk, 'R', (T) => e0.position.clone().add(V(0.2, -0.11, 0)).lerp(on(clerk, 0.3, 0.85), sm(W(6) + 0.28, W(6) + 0.6, T)), (T) => T < 2.0);
   // what he holds at his desk: this morning's letter, with a pencil; tomorrow's address
-  const e1 = thing(TH.envelope(), (T) => (T >= W(87) - 0.1 || (T > 4.35 && clerk.pose !== 'hold') ? V(DESK[0] - 0.02, 0.93, DESK[1] - 0.2) : T > 4.35 ? on(clerk, -0.03, 0.9 - seatDrop(clerk) + 0.06 * sm(W(17), W(18), T) * (1 - sm(W(20) - 0.1, W(20) + 0.2, T)), 0.24) : null), (T) => 0.06 + (3.14 + 0.18 * Math.sin(T * 28)) * sm(W(18), W(19), T) * (1 - sm(W(20) - 0.1, W(20) + 0.2, T)), { flies: 'in his hands' });
+  const shake = (T) => sm(W(17), W(18), T) * (1 - sm(W(20) - 0.1, W(20) + 0.2, T));
+  const e1 = thing(TH.envelope(), (T) => (T >= W(87) - 0.1 || (T > 4.35 && clerk.pose !== 'hold') ? V(DESK[0] - 0.02, 0.93, DESK[1] - 0.2) : T > 4.35 ? on(clerk, -0.03 - 0.42 * shake(T), 0.9 - seatDrop(clerk) + 0.52 * shake(T), 0.24) : null), (T) => 0.06 + (3.14 + 0.18 * Math.sin(T * 28)) * sm(W(18), W(19), T) * (1 - sm(W(20) - 0.1, W(20) + 0.2, T)), { flies: 'in his hands' });
   const pen = thing(TH.pencil(), (T) => (e1.visible && clerk.pose === 'hold' ? on(clerk, 0.17 + (within(T, W(43), W(46)) ? 0.06 * Math.sin(T * 17) : 0), 0.99 - seatDrop(clerk), 0.2) : null), () => -0.6, { flies: 'in his hand' }); void pen;
-  for (const sx of [-1, 1]) { const f = ball(clerk); late((T) => { f.visible = e1.visible && clerk.pose === 'hold'; if (f.visible) f.position.copy(on(clerk, sx * 0.17, 0.88 - seatDrop(clerk) + 0.06 * sm(W(17), W(18), T) * (1 - sm(W(20) - 0.1, W(20) + 0.2, T)), 0.3)); }); }
+  arm(clerk, 'L', () => e1.position.clone().add(V(-0.15, -0.03, 0)), (T) => e1.visible && clerk.pose === 'hold' && shake(T) > 0.25, 0.12);
+  for (const sx of [-1, 1]) { const f = ball(clerk); late((T) => { f.visible = e1.visible && clerk.pose === 'hold' && shake(T) <= 0.25; if (f.visible) f.position.copy(on(clerk, sx * 0.17 - 0.47 * shake(T), 0.88 - seatDrop(clerk) + 0.52 * shake(T), 0.3)); }); }
   // the mug: he throws the tea on the burning sleeve
   const MUG = V(DESK[0] + 0.22, 0.985, DESK[1] - 0.18), mug = thing(TH.mug(), (T) => { if (!within(T, 30.75, 32.2)) return MUG; const h = on(clerk, -0.5, 1.34 - seatDrop(clerk), 0.2); return MUG.clone().lerp(h, sm(30.75, 31.0, T) * (1 - sm(31.9, 32.2, T))); }, (T) => 1.9 * sm(31.0, 31.25, T) * (1 - sm(31.6, 31.9, T)), { flies: 'stands on the desk or in his hand' });
   arm(clerk, 'L', () => mug.position, (T) => within(T, 30.75, 32.2));
@@ -81,7 +83,7 @@ export function folk(w, api) {
   const bossToDoor = walker([{ t0: 50.6, from: -5.85, to: -0.25, steps: 13, tau: 0.2 }]);
   const bossOut = walker([{ t0: 16.0, from: BX[0], to: 1.75, steps: 15, tau: 0.27 }]);
   const bossBarrel = walker([{ t0: 31.45, from: BX[0], to: BARREL[0] - 0.75, steps: 4, tau: 0.17 }]);
-  const bossBack = walker([{ t0: 42.05, from: BARREL[0] - 0.85, to: -5.85, steps: 5, tau: 0.16 }]);
+  const bossBack = walker([{ t0: 42.05, from: BARREL[0] - 0.85, to: -5.85, steps: 5, tau: 0.16 }], 0.19);
   const shoutA = mouth(32, 36, 'shout', 'angry'), shoutB = mouth(124, 124, 'shout', 'laugh'), readM = mouth(183, 188, 'surprised', 'worried');
   early((T) => {
     boss.motion.lean = 0;
@@ -135,12 +137,14 @@ export function folk(w, api) {
   const fires = Array.from({ length: 11 }, (_, i) => thing(TH.flame(0.13 + 0.09 * hash(i, 3)), (T) => (within(T, W(93) - 0.15, 31.25) ? along(0.36 + 0.052 * i).add(V(0.025 * (hash(i, 4) - 0.5), -0.015 - 0.02 * hash(i, 5), 0.09 + 0.004 * i)) : null), (T) => 0.22 * Math.sin(T * 13 + i * 2.1), { popOk: 'the sleeve catches light and the tea puts it out' }));
   const fireLight = new THREE.PointLight('#ffa040', 0, 3.5, 1.8); add(fireLight);
   late((T) => { const g = sm(W(93) - 0.15, W(93) + 0.2, T) * (1 - sm(31.05, 31.25, T)); fires.forEach((f, i) => { if (f.visible) f.scale.set(g, g * (1 + 0.28 * Math.sin(T * 21 + i * 2.3) + 0.15 * Math.sin(T * 33 + i)), g); }); fireLight.intensity = 2.2 * g * (1 + 0.25 * Math.sin(T * 27)); if (g > 0) fireLight.position.copy(along(0.6)).add(V(0, 0.1, 0.35)); });
-  const splash = noRay(new THREE.InstancedMesh(new THREE.SphereGeometry(0.022, 8, 6), SD('#e0a45a', { transparent: true, opacity: 0.55, roughness: 0.15 }), 70)); splash.frustumCulled = false; splash.name = 'thrown tea'; splash.userData.flies = 'tea thrown from the mug'; add(splash);
+  const splash = noRay(new THREE.InstancedMesh(new THREE.SphereGeometry(0.022, 8, 6), SD('#c8873a', { transparent: true, opacity: 0.6, roughness: 0.1 }), 22)); splash.frustumCulled = false; splash.name = 'thrown tea'; splash.userData.flies = 'tea thrown from the mug'; add(splash);
+  const pour = new THREE.Mesh(new THREE.BufferGeometry(), new THREE.MeshStandardMaterial({ color: '#d59a4c', transparent: true, opacity: 0.62, roughness: 0.08, emissive: '#8a5a20', emissiveIntensity: 0.25, depthWrite: false })); noRay(pour); pour.name = 'stream of tea'; pour.userData.flies = 'tea pouring from the mug'; pour.userData.live = true; pour.frustumCulled = false; add(pour);
+  late((T) => { const a0 = sm(31.28, 31.5, T), a1 = sm(31.06, 31.24, T); pour.visible = a1 - a0 > 0.03; if (!pour.visible) return; const a = mug.position.clone().add(V(-0.06, 0.07, 0.03)), b = on(boss, 0.24, 1.03, 0.24), m = a.clone().lerp(b, 0.5).add(V(0, 0.3, 0)), cv = new THREE.QuadraticBezierCurve3(a, m, b), pts = Array.from({ length: 12 }, (_, i) => cv.getPoint(lerp(a0, a1, i / 11))); pour.geometry.dispose(); pour.geometry = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 24, 0.026, 8); });
   const wet = noRay(M(new THREE.CircleGeometry(0.3, 20).rotateX(-Math.PI / 2), SD('#5a3a1e', { transparent: true, opacity: 0.45, depthWrite: false }), false, true)); wet.name = 'wet patch'; wet.userData.flies = 'tea on the floor'; add(wet); late((T) => { const k = sm(31.35, 31.9, T) * (1 - sm(52, 53, T)); wet.visible = k > 0.01; wet.position.set(-6.25, 0.019, -2.62); wet.scale.set(k * 1.25, 1, k * 0.8); });
   const smoke = noRay(new THREE.InstancedMesh(new THREE.SphereGeometry(1, 10, 8), new THREE.MeshBasicMaterial({ color: '#6f6a74', transparent: true, opacity: 0.5, depthWrite: false }), 24)); smoke.frustumCulled = false; smoke.name = 'smoke'; smoke.userData.flies = 'smoke'; add(smoke);
   const mx = new THREE.Matrix4(), Q = new THREE.Quaternion();
   late((T) => {
-    const u = (T - 31.08) / 0.3; splash.visible = u > 0 && u < 1.8; if (splash.visible) { const a = mug.position, b = on(boss, 0.18, 1.02, 0.22); for (let i = 0; i < 70; i++) { const k = clamp01(u * 1.5 - i * 0.007), p = a.clone().lerp(b, k); p.y += 0.25 * Math.sin(Math.PI * k) + (0.04 + 0.26 * k) * (hash(i, 1) - 0.5); p.x += (0.06 + 0.42 * k) * (hash(i, 2) - 0.5); p.z += 0.2 * k * (hash(i, 6) - 0.5); if (k >= 1) p.y = Math.max(0.03, p.y - (u - 0.67) * (1.0 + 1.4 * hash(i, 3))); const sc = k <= 0 ? 0.001 : (0.4 + 1.2 * hash(i, 5)) * (1 - 0.4 * sm(1, 1.8, u)); mx.compose(p, Q, V(sc * 0.8, sc * 1.4, sc * 0.8)); splash.setMatrixAt(i, mx); } splash.instanceMatrix.needsUpdate = true; }
+    const u = (T - 31.08) / 0.3; splash.visible = u > 0 && u < 1.8; if (splash.visible) { const a = mug.position, b = on(boss, 0.18, 1.02, 0.22); for (let i = 0; i < 22; i++) { const k = clamp01(u * 1.4 - i * 0.022), p = a.clone().lerp(b, k); p.y += 0.25 * Math.sin(Math.PI * k) + (0.04 + 0.26 * k) * (hash(i, 1) - 0.5); p.x += (0.06 + 0.42 * k) * (hash(i, 2) - 0.5); p.z += 0.2 * k * (hash(i, 6) - 0.5); if (k >= 1) p.y = Math.max(0.03, p.y - (u - 0.67) * (1.0 + 1.4 * hash(i, 3))); const sc = k <= 0 ? 0.001 : (0.4 + 1.2 * hash(i, 5)) * (1 - 0.4 * sm(1, 1.8, u)); mx.compose(p, Q, V(sc * 0.6, sc * 1.2, sc * 0.6)); splash.setMatrixAt(i, mx); } splash.instanceMatrix.needsUpdate = true; }
     smoke.visible = T > 31.2 && T < 32.15 && boss.group.visible; if (smoke.visible) { const b = on(boss, 0.42, 1.05, 0.25); for (let i = 0; i < 24; i++) { const t = T - 31.2 - i * 0.045, sc = t > 0 && t < 1.3 ? 0.06 + 0.09 * t : 0.001; mx.compose(V(b.x + 0.08 * Math.sin(i * 2 + t * 3), b.y + 0.4 * Math.max(0, t), b.z), Q, V(sc, sc, sc)); smoke.setMatrixAt(i, mx); } smoke.instanceMatrix.needsUpdate = true; }
   });
   // the barrel lid on his head, and the fish
@@ -214,7 +218,7 @@ export function folk(w, api) {
   late((T) => { const t = T - (W(131) + 0.1); petals.visible = t > 0 && t < 2.2; if (!petals.visible) return; const o = HIT(); for (let i = 0; i < 34; i++) { const a = hash(i, 7) * 6.283, r = (0.4 + hash(i, 8)) * Math.min(t, 0.6), y = o.y + (1.2 + hash(i, 9)) * t - 2.6 * t * t; Q.setFromEuler(new THREE.Euler(t * 7 + i, i, t * 5)); mx.compose(V(o.x + Math.cos(a) * r, Math.max(0.03, y), o.z + 0.1 + Math.sin(a) * r * 0.4), Q, V(1, 1, 1)); petals.setMatrixAt(i, mx); } petals.instanceMatrix.needsUpdate = true; });
 
   // ================================================================ dusk: the man with the collar up
-  const sn = C.sneak, snW = walker([{ t0: 61.1, from: -3.9, to: -1.25, steps: 14, tau: 0.245 }], 0.17);
+  const sn = C.sneak, snW = walker([{ t0: 61.1, from: -3.9, to: -1.25, steps: 14, tau: 0.245 }], 0.24);
   early((T) => {
     sn.motion.lean = 0;
     if (T < 61.0) sn.group.visible = false;
