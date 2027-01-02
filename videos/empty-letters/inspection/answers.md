@@ -36,3 +36,8 @@
 # Picture gate, round 2: what was done
 - Serious: the postman's talking face keeps his own eyes and brows; only the mouth opens (`sadTalk`).
 - Small: lid rests on the barrel rim, so the hand never crosses the wall; the sneaking feet are set wider and he passes in front of the barrel; the clerk's face is clear of the envelope; the clerk comes into view later; greyed lines show through the folded notice.
+
+# Final gate, round 1: what was done
+- Serious: the boss now walks all the way from the barrel to the office (42.05-43.05). The office's side wall stands 0.6 m further out, so the clerk no longer passes through it.
+- Small: no half-closed eyes over a red face; he turns visibly purple; the shaken envelope stays below the clerk's chin; tea lighter streaks; shorter creeping steps; petals kept off the lens; effects cut to about 90 and the fire and tea sounds lowered.
+- Kept: the last half second glides back to morning so the loop meets frame 0.

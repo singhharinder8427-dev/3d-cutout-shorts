@@ -1,0 +1,121 @@
+{
+ "gate": "final",
+ "round": 1,
+ "passed": false,
+ "time": "2027-01-02 05:45 UTC",
+ "subject": "out/empty-letters.mp4",
+ "subject_sha": "0b4382bbca00dae2a8587b8bc03e15c02ce7152daac60c20de3cda2fbd74883e",
+ "sources": "db5faeee5329dea83255f908d0ec9db985262fe52f51235d41a3dc328a29ee02",
+ "items": {
+  "F1": [
+   "pass",
+   "film_check report matches the file hash (0b4382bb...): no FAIL. Opened every sheet. P5 LOOKs (3.8 to 65.0 s) are camera moves, face changes or petals near the lens; P10 is the end shot differing from the first, not a loop"
+  ],
+  "F2": [
+   "fail",
+   "Calm camera (0.54 px), faces and the notice read clean at full size, but: 42.03 to 42.07 s the boss jumps in one frame from beside the barrel to back inside the office; 44.5 to 44.7 s the clerk walks through the office side wall and post; 44.5 to 44.7 s the boss's eyelids are white blocks"
+  ],
+  "F3": [
+   "pass",
+   "Captions at 1.0, 13.5, 36.5, 47.3, 62.5, 63.9, 66.9, 71.0 s are the spoken words; speech recognition start times agree within 0.02 s, including 68.18 and 71.58 s"
+  ],
+  "F4": [
+   "na",
+   "Nothing flies at or over the lens. The four hero sounds (rip, fire and tea, barrel leap, tulip whack) measure -5.0, -2.5, -5.7, -6.2 dB against the voice at peak"
+  ],
+  "F5": [
+   "pass",
+   "small.en on the film and on vo.wav: every script word recognised; only spelling differences (post box, mail bag, 90) and 'petals' for 'pedals' at 23.1 s, the same on the bare take"
+  ],
+  "F6": [
+   "pass",
+   "Rip cue 7.84 s with the envelope splitting at 7.85; ignite 30.19 s with flame at about 30.3; whack slam 40.96 s with petals at 41.05. Hero hits overlap rips, sleeve, leaps and whacks by design, and those words are still recognised"
+  ],
+  "F7": [
+   "pass",
+   "1080x1920, 30 fps, H.264, 59.5 MB. Bit rate 6.6 Mbit/s, under the 8 to 10 named, which fits 'don't make it heavy'; no blocking seen"
+  ],
+  "F8": [
+   "pass",
+   "publish.md has title, description, pinned comment, voice and tool credits, thumbnail second; made-up story so there are no sources (sources.md says so)"
+  ],
+  "F9": [
+   "pass",
+   "approved.md holds the maker's notes and the user's 'Allow extra inspection'; nothing in the film contradicts a user line"
+  ],
+  "EN-F1": [
+   "fail",
+   "Score with tension list, voice 13.2 dB over bed, -14.4 LUFS. But audio.json has 190 effect cues (158 a minute) against 70-90 asked, and the fire/tea hero peaks only 2.5 dB under the voice (asked 5 to 9). Judged by numbers, not by ear"
+  ],
+  "EN-F3": [
+   "pass",
+   "cool.py: film +4.6, thumbnail -0.6, both pass; dusk reads warm at 62 to 72 s, brick and wood keep their colour. Thumbnail is the 30.5 s pose, reads small, publish.md names the second; it is graded bluer than the film frame"
+  ],
+  "EN-F2": [
+   "pass",
+   "Says it is made up, 'Voice: AI generated', six hashtags, one question in the description; no sources needed"
+  ]
+ },
+ "faults": [
+  {
+   "id": "F2",
+   "at": 42.07,
+   "what": "The boss teleports: in frame 1261 he is large, arms up, beside the barrel; in frame 1262 he stands small, hands on hips, back in the office by the desk. No walk, no cut; one continuous camera shows the pop",
+   "weight": "serious"
+  },
+  {
+   "id": "F2",
+   "at": 44.57,
+   "what": "The fired clerk walks through the office side wall and corner post: the post slices his head and body in half (about 44.47 to 44.7 s, frames 1335 to 1341)",
+   "weight": "serious"
+  },
+  {
+   "id": "F2",
+   "at": 44.57,
+   "what": "The boss's half-closed eyelids render as two white rectangles above his eyes (44.5 to 44.7 s), large enough to see on a phone",
+   "weight": "small"
+  },
+  {
+   "id": "EN-F1",
+   "at": 30.6,
+   "what": "190 effect cues against 70-90 asked; fire and tea hero 2.5 dB under the voice instead of 5 to 9. Numbers only",
+   "weight": "small"
+  },
+  {
+   "at": 8.9,
+   "what": "The voice says 'turns purple' but the face only turns pale pink",
+   "weight": "small"
+  },
+  {
+   "at": 5.4,
+   "what": "The clerk holds the envelope upside down over his nose and mouth with eyes shut: reads as kissing or sniffing it, not sending nothing, and the address is upside down",
+   "weight": "small"
+  },
+  {
+   "at": 31.15,
+   "what": "The thrown tea is brown lumps that look like gravel or crumbs, not liquid",
+   "weight": "small"
+  },
+  {
+   "at": 63.7,
+   "what": "Creeping walk: the legs bend into S shapes and the feet overlap (63.0 to 64.5 s); the user has named crossed legs before",
+   "weight": "small"
+  },
+  {
+   "at": 34.93,
+   "what": "Pale pink petals pass close to the lens as large flat squares (34.93 s over the barrel, 5.7 s over the clerk's glasses) and look like stray paper or a glitch",
+   "weight": "small"
+  },
+  {
+   "at": 30.5,
+   "what": "thumbnail.png is graded much bluer than the film (cyan wall, blue-white faces) and the clerk is cut by the right edge",
+   "weight": "small"
+  },
+  {
+   "at": 72.1,
+   "what": "In the last half second dusk brightens back to day while the shot holds, then cuts on loop to the opening",
+   "weight": "small"
+  }
+ ],
+ "summary": "Story, captions, voice and colour hold up, but two things break the picture in plain sight: the boss pops across the set in one frame at 42.07 s and the clerk walks through the office wall at 44.5 s. Sound was judged only by numbers and speech recognition; I cannot hear it."
+}

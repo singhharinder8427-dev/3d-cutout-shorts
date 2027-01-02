@@ -25,12 +25,13 @@ function world() {
     const f = k[6], ch = Math.cos(k[4]); fitSun(w.sun, [k[0] - Math.sin(k[3]) * f * ch, k[2] - Math.cos(k[3]) * f * ch], Math.min(16, 4.5 + 1.2 * f), 0.8);
     for (const c of w.cards) { if (!c.group.visible) continue; c.update(T); c.face(cam); c.light(w.sun, w.grade); if (d > 0) { const u = c.mat.uniforms, m = [lerp(1, 0.97, d), lerp(1, 0.94, d), lerp(1, 0.94, d)]; for (const q of [u.keyCol.value, u.shadowCol.value]) { q.r *= m[0]; q.g *= m[1]; q.b *= m[2]; } } }
     { const pale = sm(W(188), W(190), T) * (1 - sm(W(199), W(201), T)), u = w.api.C.boss.mat.uniforms; if (pale > 0) for (const q of [u.keyCol.value, u.shadowCol.value]) { q.r *= 1 - 0.2 * pale; q.g *= 1 - 0.07 * pale; q.b *= 1 + 0.06 * pale; } }
+    { const purple = sm(W(29), W(31), T) * (1 - sm(W(37), W(39), T)), u = w.api.C.boss.mat.uniforms; if (purple > 0) for (const q of [u.keyCol.value, u.shadowCol.value]) { q.r *= 1 - 0.09 * purple; q.g *= 1 - 0.22 * purple; q.b *= 1 - 0.02 * purple; } }
     for (const g of w.after) g(T, w); return f; } catch (e) { console.error('RUN ' + e.stack); throw e; } };
   const none = () => {}; s.traverse((o) => { o.userData.keep = true; if (o.geometry && !o.userData.live) o.geometry.dispose = none; for (const m of [o.material].flat()) if (m) m.dispose = none; if (o.isInstancedMesh || o.isLight) o.dispose = none; }); s.clear = () => s;
   return (SHARED = w);
 }
 // Whoever is still riding or walking into the picture, or has just been left behind by a moving lens, is not yet (or no longer) what the shot is about.
-const ENTERING = { post: [[20.5, 21.35], [23.1, 23.35], [24.25, 24.75]], florist: [[35.8, 36.85], [38.05, 38.45]], boss: [[44.3, 44.9], [45.95, 46.2], [58.8, 59.5]], clerk: [[44.5, 44.85]] };
+const ENTERING = { post: [[20.5, 21.35], [23.1, 23.35], [24.25, 24.75]], florist: [[35.8, 36.85], [38.05, 38.45]], boss: [[42.3, 42.5], [44.3, 44.9], [45.95, 46.2], [58.8, 59.5]], clerk: [[44.5, 44.85]] };
 /** One beat: a window on the shared world. stars: who the beat is about (everyone else is background for the framing audit). */
 function beat(s, stars, st = () => ({})) {
   const g = world(), w = new World(); w.scene = g.scene; w.cards = g.cards.slice(); w.sun = g.sun; w.grade = g.grade; w.api = g.api; w.len = s.to - s.from;

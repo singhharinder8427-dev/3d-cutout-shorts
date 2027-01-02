@@ -34,11 +34,11 @@ export function buildTown(w) {
   // boats rocking on the sea
   const boats = [[-22, 3, '#c8392f'], [-31, -6, '#2f7d5b'], [-19, 12, '#f2c230'], [4, 20, '#3f6fd0']].map(([x, z, col], i) => { const g = group(`boat ${i}`, [[col, new THREE.SphereGeometry(1, 16, 8, 0, Math.PI * 2, Math.PI / 2, Math.PI / 2).scale(1.9, 0.8, 0.8)], ['#f4f1e8', box(3.4, 0.12, 1.3, 0, 0, 0)], ['#8a5a34', cyl(0.05, 0.05, 3, 0, 1.5, 0)], ['#fff8ea', new THREE.ConeGeometry(0.9, 2.4, 3).scale(1, 1, 0.08).translate(0.5, 1.7, 0)]]); g.userData.flies = 'bobs on the water'; return add(g, x, -0.3, z); });
   // ------------------------------------------------ the office: open front at z = -3, x -8.8 .. -3.9
-  plane(planks([3, 2]), 5.2, 3.8, -6.35, 0.012, -4.9);
+  plane(planks([3, 2]), 5.8, 3.8, -6.05, 0.012, -4.9);
   const wall = board('#9fdccb', [3, 2]); wall.emissive = new THREE.Color('#ffffff'); wall.emissiveMap = wall.map; wall.emissiveIntensity = 0.2;
-  B(wall, 5.3, 3.4, 0.16, -6.35, 1.7, -6.85); B(wall, 0.16, 3.4, 3.9, -9.0, 1.7, -4.9); B(wall, 0.16, 3.4, 3.9, -3.72, 1.7, -4.9);
-  B('#5f8f85', 5.4, 0.5, 0.35, -6.35, 3.3, -3.0); for (const x of [-9.0, -3.72]) B('#f4efe2', 0.22, 3.4, 0.22, x, 1.7, -3.0);
-  B(SD('#b8503a'), 5.9, 0.2, 4.4, -6.35, 3.7, -4.9, false); { const ceil = M(new THREE.PlaneGeometry(5.3, 3.9).rotateX(Math.PI / 2), BS('#cfeadf'), false, false); ceil.position.set(-6.35, 3.52, -4.9); s.add(ceil); } B(BS('#5f9f92'), 5.4, 0.42, 0.06, -6.35, 3.3, -2.79, false);
+  B(wall, 5.9, 3.4, 0.16, -6.05, 1.7, -6.85); B(wall, 0.16, 3.4, 3.9, -9.0, 1.7, -4.9); B(wall, 0.16, 3.4, 3.9, -3.12, 1.7, -4.9);
+  B('#5f8f85', 6.0, 0.5, 0.35, -6.05, 3.3, -3.0); for (const x of [-9.0, -3.12]) B('#f4efe2', 0.22, 3.4, 0.22, x, 1.7, -3.0);
+  B(SD('#b8503a'), 6.5, 0.2, 4.4, -6.05, 3.7, -4.9, false); { const ceil = M(new THREE.PlaneGeometry(5.9, 3.9).rotateX(Math.PI / 2), BS('#cfeadf'), false, false); ceil.position.set(-6.05, 3.52, -4.9); s.add(ceil); } B(BS('#5f9f92'), 6.0, 0.42, 0.06, -6.05, 3.3, -2.79, false);
   { const sg = sheet(3.2, 0.36, (x, W2, H) => { x.fillStyle = '#f4efe2'; x.fillRect(0, 0, W2, H); text(x, 'HARBOUR CHANDLERS', W2 / 2, H / 2, 38, '#25406f'); }); add(sg, -6.35, 3.3, -2.74); }
   // back wall: window on the sea, shelves with ledgers and coiled rope, clock, calendar, coat pegs
   { const win = sheet(1.4, 1.1, (x, W2, H) => { const g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#8fc4f0'); g.addColorStop(0.6, '#d8ecf8'); g.addColorStop(0.6, '#2f86a6'); g.addColorStop(1, '#1f6a88'); x.fillStyle = g; x.fillRect(0, 0, W2, H); x.strokeStyle = '#f4efe2'; x.lineWidth = 26; x.strokeRect(0, 0, W2, H); x.lineWidth = 12; x.beginPath(); x.moveTo(W2 / 2, 0); x.lineTo(W2 / 2, H); x.stroke(); }); add(win, -6.5, 2.05, -6.75); }
@@ -91,7 +91,7 @@ export function buildTown(w) {
       const calm = sm(54.15, 54.75, T) * (1 - sm(LEN - 0.5, LEN, T)); flap.rotation.x = -(2.88 + 0.16 * Math.sin(T * 11) + 0.07 * Math.sin(T * 17)) * (1 - calm); notice.rotation.z = 0.02 * Math.sin(T * 7.7) * (1 - calm);
       boats.forEach((b, i) => { b.position.y = -0.3 + 0.08 * Math.sin(T * 1.7 + i); b.rotation.z = 0.06 * Math.sin(T * 1.4 + i * 2); });
       gulls.forEach((g, i) => { const a = T * (0.22 + 0.03 * i) + i * 2.1, r = 5 + i * 1.1; g.position.set(-6 + i * 2.4 + Math.cos(a) * r, 6.2 + 0.5 * i + 0.4 * Math.sin(T * 1.3 + i), -7 + Math.sin(a) * r * 0.45); g.rotation.y = -a - Math.PI / 2; g.wings.forEach((w2, k) => (w2.rotation.x = (k ? 1 : -1) * 0.5 * Math.sin(T * 8 + i))); });
-      for (let i = 0; i < 90; i++) { const u = (T * (0.9 + 0.5 * hash(i, 1)) + 22 * hash(i, 2)) % 22; e.set(T * 5 + i, T * 3 + i * 2, i); q.setFromEuler(e); mx.compose(V(11 - u, 0.15 + 2.9 * hash(i, 3) + 0.2 * Math.sin(T * 3 + i), -2.6 + 5 * hash(i, 4)), q, one); petals.setMatrixAt(i, mx); } petals.instanceMatrix.needsUpdate = true;
+      for (let i = 0; i < 90; i++) { const u = (T * (0.9 + 0.5 * hash(i, 1)) + 22 * hash(i, 2)) % 22; e.set(T * 5 + i, T * 3 + i * 2, i); q.setFromEuler(e); const p = V(11 - u, 0.15 + 2.9 * hash(i, 3) + 0.2 * Math.sin(T * 3 + i), -2.6 + 5 * hash(i, 4)); mx.compose(p, q, cam && p.distanceTo(cam.position) < 2.2 ? V(0.001, 0.001, 0.001) : one); petals.setMatrixAt(i, mx); } petals.instanceMatrix.needsUpdate = true;
     },
   };
 }

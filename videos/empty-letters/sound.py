@@ -29,8 +29,8 @@ for i in range(11): c(20.4 + .34 * i, 'clicks', -17 + min(i, 4), n=3, pan=.5 - .
 c(20.5, 'bell', -12, .5, pitch=1500); c(20.75, 'bell', -12, .5, pitch=1500); c(W(66), 'chuckle', -20, pitch=200); c(W(68), 'squeak', -17, dur=.3); c(E(69, .02), 'bell', -15, pitch=1500); c(24.1, 'squeak', -13, dur=.4); c(W(73), 'paper', -11); c(E(73, .1), 'chime', -17)
 # ---- 7, 8: the code, the candle, THE FIRE AND THE TEA
 c(25.9, 'whoosh', -9, dur=.9); c(W(79), 'sting_dark', -17, .55); c(W(86, -.1), 'ignite', -12, dur=.4); c(W(87), 'clock', -18, dur=1.2); c(W(89), 'wobble', -19)
-c(W(93, -.15), 'ignite', -2, .4, dur=.6); c(W(93), 'fire', -7, .4, dur=1.4); c(W(94), 'yell', -11, .45, pitch=170); c(W(95, .15), 'sizzle', -10, .5, dur=.5)
-c(30.85, 'whoosh', -10, dur=.4); c(31.08, 'splash', -2, .35, dur=.7); c(31.15, 'sizzle', -5, .45, dur=.9); c(31.4, 'drip', -13); c(31.6, 'drip', -15); c(31.55, 'paper', -16, dur=.3)
+c(W(93, -.15), 'ignite', -5, .4, dur=.6); c(W(93), 'fire', -10, .4, dur=1.4); c(W(94), 'yell', -11, .45, pitch=170); c(W(95, .15), 'sizzle', -10, .5, dur=.5)
+c(30.85, 'whoosh', -10, dur=.4); c(31.08, 'splash', -6, .35, dur=.7); c(31.15, 'sizzle', -9, .45, dur=.9); c(31.4, 'drip', -13); c(31.6, 'drip', -15); c(31.55, 'paper', -16, dur=.3)
 # ---- 9: into the barrel, the lid
 steps(31.5, 32.3, .17, -13); c(32.35, 'whoosh', -12, dur=.5); c(32.85, 'thud', -8, .5, pitch=90); c(32.9, 'creak', -14, dur=.4); c(33.15, 'wood_scrape', -13, dur=.4); c(33.55, 'knock', -10, n=1, pitch=260)
 c(W(104), 'tick', -12); c(W(107), 'tick', -12); c(W(108), 'chuckle', -20, pitch=170); c(W(110), 'riser', -18, .55, dur=.6)
@@ -58,6 +58,11 @@ for i in range(6): c(W(220) + .12 * i, 'paper', -14 - i * .5, dur=.18, pan=-.3 +
 c(W(225, .02), 'chuckle', -19, pitch=170)
 # ---- 20: the clerk behind him
 steps(68.35, 69.35, .15, -15, .4); c(W(232), 'chime', -12); c(W(232, .1), 'gasp', -17, pitch=160); c(W(233), 'chuckle', -18, pitch=300, pan=.4); c(W(236), 'pop', -12); c(E(237, .02), 'bell', -13, .5, pitch=880); c(LEN - .4, 'whoosh', -15, dur=.4)
+# about 90 effects (the channel's measure): where cues crowd within a fifth of a second, the louder one stays
+keep = []
+for q in sorted(S, key=lambda q: -q['gain_db']):
+    if len(keep) < 90 and all(abs(q['t'] - o['t']) > 0.22 for o in keep): keep.append(q)
+S[:] = sorted(keep, key=lambda q: q['t'])
 music = {'style': 'score', 'loop': LEN, 'seed': 37, 'gain_db': -16.4, 'chords': ['C', 'G', 'C', 'F', 'Am', 'G', 'C', 'G', 'F', 'C', 'Am', 'Em', 'Am', 'F', 'G', 'C', 'F', 'G', 'Em', 'Am', 'Dm', 'G', 'Am', 'Am', 'F', 'C', 'G', 'C', 'Am', 'F', 'G', 'C'], 'hits': [W(26), W(93), 31.08, W(117), round(W(131, .1), 2), W(183)], 'lead': [28, 31],
   'breaks': [[W(32, -.2), E(36, .1), .2], [W(153), W(155), .2], [W(167, -.2), E(176, .1), .15], [W(183, -.3), W(192), .15], [W(215), W(217, -.05), .1], [W(226), W(232), .25]]}
 if '--fx' in sys.argv: music['gain_db'] = -80
