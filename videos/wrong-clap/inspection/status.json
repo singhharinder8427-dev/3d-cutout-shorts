@@ -49,9 +49,14 @@
    "2027-01-02 09:23 UTC",
    "stuck",
    "picture gate: 3 rounds used; 1 serious fault repaired, not re-inspected; asking the user"
+  ],
+  [
+   "2027-01-02 15:56 UTC",
+   "render",
+   "user: start the full render"
   ]
  ],
- "stage": "stuck",
- "note": "picture gate: 3 rounds used; 1 serious fault repaired, not re-inspected; asking the user",
- "time": "2027-01-02 09:23 UTC"
+ "stage": "render",
+ "note": "user: start the full render",
+ "time": "2027-01-02 15:56 UTC"
 }
