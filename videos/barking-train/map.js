@@ -8,7 +8,7 @@ export const X0 = 5, XS = 40, XN = 61, XB = 66;      // where the nose stops: st
 /** Height of the land. Flat along the line, up the forest slope to the north, down to the river in the south. */
 export const landY = (x, z) => { const n = sm(-3.6, -16, z) * 3.4 + Math.max(0, -z - 16) * 0.42, s = -sm(10.5, 15.5, z) * 2.3; return n + s; };
 export const groundY = (x, z) => (x > -13 && x < 13 && z > 1.75 && z < 5.6 ? PY : landY(x, z));
-export const SC0 = [6.70, 2.45], BOARD = [7.66, 1.50], BW = 0.9, BOX = [7.20, 3.10], SC1 = [6.80, 2.50], BENCH = [10.4, 4.3], SM0 = [11.75, 4.15], SMT = [6.05, 0.98], SMA = [6.75, 2.62], DOOR = [-2.35, 0.90], CAB = [-0.95, 0.80], PILE = [XS - 1.0, 3.05], MIX = [XS - 1.72, 1.62], SCD = [-2.12, 0.90], DOGD = [-3.1, 0.98], SC3 = [XB + 1.42, -3.5], DB = [XB, -4.6];
+export const SC0 = [6.70, 2.45], BOARD = [7.66, 1.50], BW = 0.9, BOX = [7.20, 3.10], SC1 = [6.80, 2.50], BENCH = [10.4, 4.3], SM0 = [11.75, 4.15], SMT = [6.05, 0.98], SMA = [6.75, 2.62], DOOR = [-2.35, 0.90], CAB = [-1.03, 0.80], PILE = [XS - 1.0, 3.05], MIX = [XS - 1.72, 1.62], SCD = [-2.12, 0.90], DOGD = [-3.1, 0.98], SC3 = [XB + 1.42, -3.5], DB = [XB, -4.6];
 export const GO = E(89) + 0.14, NB = W(176) + 0.06;      // the train leaves the station; the first bark of the night
 export const EV = {
   bark: [0.02, W(8) + 0.10, W(8) + 0.62, W(19) - 0.02, NB, E(176) + 0.06, E(176) + 0.28, W(209), W(215) + 0.05, E(215) + 0.0, LEN - 0.95], snort: [E(27) - 0.50, E(49) - 0.02, E(75) - 0.04, W(94) + 0.06, E(169) - 0.34],

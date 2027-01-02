@@ -6,4 +6,4 @@
 - **Scientist jumps, 37.57 s:** she rides in the cab window and the train brakes; the camera passes her at the same moment. The frames before and after show her in the same window.
 - **Heap appears, bare vanishes, 42.20 s:** the same man: in the doorway without his cap, then falling into the heap. One figure is swapped for the other in the same place, with the change of pose.
 - **Light jumps, 32.03 s:** the headlamp glow passes the edge of the picture as the camera moves; the stills at 32.00 and 32.03 s are alike.
-- **Between 46.6 and 50.2 s the stationmaster is under the leaves on purpose;** he pops out with his hands on his ears when the barking starts.
+- **Between 45.8 and 50.2 s the stationmaster is under the leaves on purpose;** he pops out with his hands on his ears when the barking starts.
