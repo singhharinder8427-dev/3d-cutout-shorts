@@ -20,7 +20,7 @@ export const snow = track([[E(199) + 0.1, 0], [W(203), 1], [E(209) - 0.05, 1], [
 /** Fresh green and spring flowers. */
 export const green = track([[W(209), 0], [W(212), 1], [END, 1], [LEN - 0.05, 0.1]]);
 /** When the frost reaches the pipe at x (it runs west with the lens), and how far along it is there: 0 to 1. */
-export const frostAt = (x) => (x > 6.5 ? EV.frost - 0.05 : EV.frost + (6.5 - x) * 0.262 * (x < -2 ? 0.8 : 1) + (x < -2 ? 0.45 : 0));
+export const frostAt = (x) => (x > 6.5 ? EV.frost - 0.05 : EV.frost + (6.5 - x) * 0.232 * (x < -2 ? 0.8 : 1) + (x < -2 ? 0.45 : 0));
 export const thaw = track([[W(212), 0], [W(216), 0.55], [W(219), 1]]);
 export const furAt = (x, T) => clamp01((T - frostAt(x)) / 0.5) * (1 - thaw(T));
 /** Half the width of the white ring round the pipes. */
