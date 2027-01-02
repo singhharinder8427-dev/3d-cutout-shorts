@@ -153,3 +153,7 @@ Only for English videos. Never apply these to a Hindi one. Moved here from `DIRE
 - **How the ideas were found:** the most viewed Shorts of the reference channel were read from its own page: Why Perfect Railroads Don't Work 38M, The Ancient Jar That Warned an Empire 38M, The Job Nobody Wants in Japan 20M, Why Sailors Carried Storm Oil 18M, This Shape Saved Roller Coasters 17M. We take the shape, never the story.
 - **Ideas offered and not used:** wavy brick wall, cone-shaped train wheels, canary cage with an oxygen tank, bus stop where no bus comes, chicken gun, the night Sweden switched sides, whisky geese, the firefighter's escape fire, Fosbury flop, flying mountain goats.
 - **Thumbnails (ours):** two of the first ones were film frames with a caption word on them. A thumbnail is drawn without the caption, shows the odd act with a face reacting, and does not give the answer away.
+
+## Warm colours (user, 2 Jan 2027, during batch english-4, before any storyboard)
+- **The user:** "I am noticing from few shots ... you have completely removed the orange color from the warm colors. I don't mean that you need to remove all the orange color, all the warm color. Just use them wisely, or the film look oversaturated." Which films was not said.
+- **Now rule E8 (third version) and check EN-B6.** The meter's band moved from -6/+6 to 0/+10 (our numbers).

@@ -7,3 +7,6 @@
 - If the take runs over 76 s, cut line 10 first, then line 15.
 - Line 14-15: the picture shows the sounds changing (they play at random), so the jump scare comparison lands.
 - 2 Jan 2027: script gate passed in round 4 (255 words, about 73 s). Small points left: length, and "by May" in line 18 is a little hard to catch by ear.
+## Colour (user, 2 Jan 2027, passed on by the parent chat; replaces "no orange veil" in the brief)
+"you have completely removed the orange color from the warm colors. I don't mean that you need to remove all the orange color, all the warm color. Just use them wisely, or the film look oversaturated."
+- Rule E8 (third version), check EN-B6, `cool.py` band 0 to +10. Plan two or three clearly warm things per scene, strong in one or two places, never a veil. Night scenes have a lamp or a lit window.
