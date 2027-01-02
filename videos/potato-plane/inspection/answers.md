@@ -1,2 +1,5 @@
 # The maker's answers
 - **Plan, round 1:** all ten faults repaired in storyboard v2, `map.js`, `route_check.mjs` and `trim.py`. Two breaths (after "cabin" and "sneezes") are room tone of the take itself, because the take has no pause there; no word was touched.
+- **Plan, round 2, six small points:** done in the build. The engineer changes place at 59.7 s behind the chief; the bag is drawn away before the potato is alone; the antenna stands on her window side at row 4; the lens goes closer to that potato (lens angle 42 instead of 52); the chief comes in with the gravy at 57.36 s; the final check seats 41 people with the chief in rows 1 to 10 and 13, the two seats by the screen wall do not exist and row 14 stays empty.
+- **Changed from the storyboard in the build:** the next sack is buckled in row 1, not row 3, because the seat backs hid the belt; the engineer shows a raised thumb at row 4 instead of writing with a pen.
+- **The lens inside the plane:** the skin of the plane and of the cabin are marked `openings`, because the lens flies inside them; `route_check.mjs` tests the lens against that skin, the floor, seats, walls and people instead.
